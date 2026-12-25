@@ -142,6 +142,7 @@ const visit = (v) => { try { if (v) sessionStorage.setItem("thiep", v); return s
   const state = visit(); if (state === "xong") return;
   if (!state && document.referrer.startsWith(`${location.origin}${BASE}/`)) return visit("xong");
   visit("cho"); let typing = false; document.addEventListener("input", () => { typing = true; }, { once: true, capture: true });
+  const begun = () => { const a = document.activeElement; return a?.tagName === "INPUT" && a.value !== a.defaultValue; }; // typed before this file had arrived
   if (document.readyState !== "complete") await new Promise((ok) => addEventListener("load", ok, { once: true })); // the page itself comes first
-  const { openCard } = await import(at(__CARD_JS__)); await openCard(at(__CARD_CSS__), { busy: () => typing, closed: () => visit("xong") });
+  const { openCard } = await import(at(__CARD_JS__)); await openCard(at(__CARD_CSS__), { busy: () => typing || begun(), closed: () => visit("xong") });
 })().catch(() => {}); // a gift must never stand in the way of the page
