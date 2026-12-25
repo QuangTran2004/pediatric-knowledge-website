@@ -13,12 +13,87 @@
  "codes": {},
  "claims": [
   {
+   "key": "tu-hai-va-nguy-co-tu-sat:a9",
+   "section": "complications",
+   "text": "Không được xử lý đúng, ý tưởng tự sát ảnh hưởng cả người bệnh và người xung quanh.",
+   "warning": true,
+   "doc": "pmid-33351435",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a4",
+   "section": "differential",
+   "text": "Phải tìm các rối loạn tâm thần, tâm lý và bệnh cơ thể có thể đi kèm hoặc góp phần.",
+   "doc": "pmid-33351435",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tu-hai-va-nguy-co-tu-sat:ab14353",
    "section": "epidemiology",
    "text": "Tại Hoa Kỳ, tự sát là nguyên nhân tử vong thứ 2 ở người 10–24 tuổi.",
    "warning": true,
    "doc": "pmid-33351435",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a5",
+   "section": "nonpharm",
+   "text": "Trị liệu tâm lý tập trung thay đổi suy nghĩ, điều hòa cảm xúc và cách ứng phó.",
+   "doc": "pmid-33351435",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a6",
+   "section": "nonpharm",
+   "text": "Kỹ thuật của liệu pháp nhận thức – hành vi được khuyến cáo mạnh cho người vừa có hành vi tự hại.",
+   "doc": "pmid-33351435",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a2",
+   "section": "pathophysiology",
+   "text": "Ý tưởng tự sát hình thành từ tương tác giữa tâm lý, sinh học, môi trường và văn hóa.",
+   "doc": "pmid-33351435",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a7",
+   "section": "pharm",
+   "text": "Các thuốc này mang cảnh báo mức cao nhất của cơ quan quản lý thuốc Hoa Kỳ về tăng nguy cơ tự sát ở trẻ em và vị thành niên, nên phải theo dõi sát (câu trích không nêu liều).",
+   "warning": true,
+   "doc": "pmid-33351435",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a8",
+   "section": "prevention",
+   "text": "Chỉ sàng lọc thường quy không làm giảm rõ rệt toan tự sát.",
+   "doc": "pmid-33351435",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a10",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc nguyên nhân, mức độ rối loạn tâm thần và hiệu quả điều trị.",
+   "doc": "pmid-33351435",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a1",
+   "section": "risk",
+   "text": "Trầm cảm, rối loạn lưỡng cực, tâm thần phân liệt, sử dụng chất, động kinh và chấn thương sọ não làm tăng nguy cơ tự sát trên 3 lần.",
+   "warning": true,
+   "doc": "pmid-33351435",
+   "locator": "Etiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -29,6 +104,62 @@
    "doc": "pmid-33351435",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-hai-va-nguy-co-tu-sat:a3",
+   "section": "workup",
+   "text": "Thang Columbia hay được dùng để đánh giá mức độ nặng và cấp bách của ý nghĩ tự sát.",
+   "doc": "pmid-33351435",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "risk": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a2"
+   ]
+  ],
+  "workup": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a3"
+   ]
+  ],
+  "differential": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a4"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a5",
+    "tu-hai-va-nguy-co-tu-sat:a6"
+   ]
+  ],
+  "pharm": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a7"
+   ]
+  ],
+  "prevention": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "tu-hai-va-nguy-co-tu-sat:a10"
+   ]
+  ]
+ }
 }

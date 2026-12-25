@@ -65,6 +65,23 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-lennox-gastaut:a5",
+   "section": "age_presentation",
+   "text": "Co giật thường bắt đầu trước 8 tuổi, đỉnh 3–5 tuổi.",
+   "doc": "pmid-30422560",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a12",
+   "section": "complications",
+   "text": "Biến chứng chủ yếu do khó kiểm soát co giật.",
+   "warning": true,
+   "doc": "pmid-30422560",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-lennox-gastaut:ab256045",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -83,11 +100,51 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-lennox-gastaut:a7",
+   "section": "differential",
+   "text": "Có thể phải theo dõi nhiều năm mới khẳng định được, phân biệt với hội chứng Dravet và động kinh giật cơ – mất trương lực.",
+   "doc": "pmid-30422560",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a1",
+   "section": "epidemiology",
+   "text": "Tỷ lệ hiện mắc từ 5,8 đến 60,8/100 000 người.",
+   "doc": "pmid-30422560",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a2",
+   "section": "etiology",
+   "text": "Khoảng 60% là thứ phát, thường do tổn thương não lan tỏa, xơ cứng củ hoặc nhiễm trùng thần kinh trung ương.",
+   "doc": "pmid-30422560",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a3",
+   "section": "etiology",
+   "text": "Khoảng 25% trẻ trước đó có cơn co thắt trẻ thơ, thường nặng hơn.",
+   "doc": "pmid-30422560",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-lennox-gastaut:ab25603",
    "section": "etiology",
    "text": "Khoảng 40% trường hợp không tìm được nguyên nhân.",
    "doc": "pmid-30422560",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a6",
+   "section": "history",
+   "text": "Hỏi thai kỳ, sinh đẻ, bệnh tật, nhận thức, hành vi, phát triển và tiền sử co giật.",
+   "doc": "pmid-30422560",
+   "locator": "Evaluation",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -98,8 +155,116 @@
    "doc": "pmid-30422560",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a4",
+   "section": "pathophysiology",
+   "text": "Bệnh liên quan hoạt động não bất thường và rối loạn kết nối thần kinh.",
+   "doc": "pmid-30422560",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a10",
+   "section": "pharm",
+   "text": "Valproat không được khuyến cáo cho người mang thai vì gây quái thai (câu trích không nêu liều).",
+   "warning": true,
+   "doc": "pmid-30422560",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a11",
+   "section": "pharm",
+   "text": "Lamotrigin hiệu quả với cơn co cứng – co giật, dùng cho trẻ từ 2 tuổi (câu trích không nêu liều).",
+   "doc": "pmid-30422560",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a13",
+   "section": "prognosis",
+   "text": "Tiên lượng chung xấu, phụ thuộc mức kiểm soát co giật.",
+   "warning": true,
+   "doc": "pmid-30422560",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a8",
+   "section": "treatment_goals",
+   "text": "Ưu tiên kiểm soát cơn trương lực và mất trương lực vì gây ngã đột ngột, chấn thương.",
+   "warning": true,
+   "doc": "pmid-30422560",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:a9",
+   "section": "treatment_goals",
+   "text": "Thuốc trị loại cơn này có thể làm nặng loại cơn khác.",
+   "warning": true,
+   "doc": "pmid-30422560",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "hoi-chung-lennox-gastaut:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "hoi-chung-lennox-gastaut:ab25603",
+    "hoi-chung-lennox-gastaut:a2",
+    "hoi-chung-lennox-gastaut:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-lennox-gastaut:a4"
+   ]
+  ],
+  "age_presentation": [
+   [
+    "hoi-chung-lennox-gastaut:a5"
+   ]
+  ],
+  "history": [
+   [
+    "hoi-chung-lennox-gastaut:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "hoi-chung-lennox-gastaut:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "hoi-chung-lennox-gastaut:a8",
+    "hoi-chung-lennox-gastaut:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "hoi-chung-lennox-gastaut:a10",
+    "hoi-chung-lennox-gastaut:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "hoi-chung-lennox-gastaut:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-lennox-gastaut:a13"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Nguồn quốc tế đòi hỏi có cơn trương lực kèm ít nhất một loại cơn khác và khởi phát trước 18 tuổi; đoạn trích của Bộ Y tế năm 2015 nêu phối hợp nhiều dạng co giật, không đòi hỏi riêng cơn trương lực.",

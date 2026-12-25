@@ -10,11 +10,46 @@
  "codes": {},
  "claims": [
   {
+   "key": "nhiem-rotavirus:a5",
+   "section": "clinical",
+   "text": "Ủ bệnh 1–3 ngày rồi khởi phát đột ngột.",
+   "doc": "pmid-32644377",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a6",
+   "section": "clinical",
+   "text": "Triệu chứng nặng nhất khi trẻ nhiễm lần đầu sau 3 tháng tuổi.",
+   "warning": true,
+   "doc": "pmid-32644377",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-rotavirus:ab43774",
    "section": "clinical",
    "text": "Tiêu chảy nhiều, nôn, sốt, mệt; hiếm khi có co giật, viêm não hoặc bệnh não.",
    "doc": "pmid-32644377",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a11",
+   "section": "complications",
+   "text": "Mỗi năm khoảng 500 000 trẻ dưới 5 tuổi tử vong do tiêu chảy, rotavirus là nguyên nhân hàng đầu.",
+   "warning": true,
+   "doc": "pmid-32644377",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a12",
+   "section": "complications",
+   "text": "Nhiễm trùng có thể lan ra ngoài ruột, gây viêm màng não, viêm não và co giật.",
+   "warning": true,
+   "doc": "pmid-32644377",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -27,6 +62,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-rotavirus:a9",
+   "section": "differential",
+   "text": "Trên lâm sàng không phân biệt được với norovirus, adenovirus, E. coli và Salmonella.",
+   "doc": "pmid-32644377",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a1",
+   "section": "epidemiology",
+   "text": "Hầu hết trẻ nhiễm virus trước 5 tuổi.",
+   "doc": "pmid-32644377",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-rotavirus:ab43770",
    "section": "epidemiology",
    "text": "Nguyên nhân hàng đầu gây viêm dạ dày ruột nặng ở trẻ dưới 5 tuổi.",
@@ -34,6 +85,114 @@
    "doc": "pmid-32644377",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a2",
+   "section": "etiology",
+   "text": "Virus lây chủ yếu theo đường phân – miệng.",
+   "doc": "pmid-32644377",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a3",
+   "section": "pathophysiology",
+   "text": "Virus nhân lên trong tế bào ruột non.",
+   "doc": "pmid-32644377",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a4",
+   "section": "pathophysiology",
+   "text": "Đại tràng giảm tái hấp thu nước, gây tiêu chảy phân nước.",
+   "doc": "pmid-32644377",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a13",
+   "section": "prognosis",
+   "text": "Bệnh gây tử vong nhiều hơn ở nước thu nhập thấp.",
+   "doc": "pmid-32644377",
+   "locator": "Pearls and Other Issues",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a10",
+   "section": "treatment_goals",
+   "text": "Giảm triệu chứng, điều trị và phòng mất nước; ưu tiên dung dịch bù nước đường uống.",
+   "doc": "pmid-32644377",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a7",
+   "section": "workup",
+   "text": "Đa số chỉ cần hỏi bệnh và khám.",
+   "doc": "pmid-32644377",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-rotavirus:a8",
+   "section": "workup",
+   "text": "Sốt nhẹ kèm nôn và tiêu chảy phân nước gợi ý bệnh.",
+   "doc": "pmid-32644377",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "epidemiology": [
+   [
+    "nhiem-rotavirus:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "nhiem-rotavirus:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "nhiem-rotavirus:a3",
+    "nhiem-rotavirus:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "nhiem-rotavirus:ab43774",
+    "nhiem-rotavirus:a5",
+    "nhiem-rotavirus:a6"
+   ]
+  ],
+  "workup": [
+   [
+    "nhiem-rotavirus:a7",
+    "nhiem-rotavirus:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-rotavirus:a9"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "nhiem-rotavirus:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "nhiem-rotavirus:a11",
+    "nhiem-rotavirus:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nhiem-rotavirus:a13"
+   ]
+  ]
+ }
 }

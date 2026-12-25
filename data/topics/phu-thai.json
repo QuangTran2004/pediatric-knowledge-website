@@ -77,6 +77,23 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "phu-thai:a4",
+   "section": "clinical",
+   "text": "Mẹ thường không có triệu chứng; đa ối hoặc hội chứng gương có thể gây tử cung to, đau đầu, khó thở và thiểu niệu.",
+   "doc": "pmid-33085361",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a10",
+   "section": "complications",
+   "text": "Hậu quả gồm sảy thai, thai chết lưu, đẻ non và tử vong sơ sinh.",
+   "warning": true,
+   "doc": "pmid-33085361",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "phu-thai:ab53615",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -92,8 +109,130 @@
    "doc": "pmid-33085361",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a6",
+   "section": "differential",
+   "text": "Mọi nguyên nhân có thể gây phù thai đều phải được cân nhắc.",
+   "doc": "pmid-33085361",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a1",
+   "section": "epidemiology",
+   "text": "Thể không miễn dịch gặp ở khoảng 1/1 700 đến 1/3 000 thai kỳ.",
+   "doc": "pmid-33085361",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a5",
+   "section": "imaging",
+   "text": "Đa ối và nhau thai dày thường gặp nhưng không phải tiêu chuẩn chính.",
+   "doc": "pmid-33085361",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a2",
+   "section": "pathophysiology",
+   "text": "Dịch thoát khỏi lòng mạch nhiều hơn hoặc bạch huyết trở về chậm.",
+   "doc": "pmid-33085361",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a3",
+   "section": "pathophysiology",
+   "text": "Cơ chế gồm tăng áp lực mao mạch, giảm áp lực keo, tắc bạch huyết và tổn thương mao mạch.",
+   "doc": "pmid-33085361",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a9",
+   "section": "procedure",
+   "text": "Hội chứng truyền máu song thai có thể được đốt laser mạch nối ở nhau thai.",
+   "doc": "pmid-33085361",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a11",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc nguyên nhân, tuổi thai khi chẩn đoán, thời điểm đẻ và mức độ phù.",
+   "doc": "pmid-33085361",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a7",
+   "section": "treatment_goals",
+   "text": "Hướng xử trí theo nguyên nhân và tuổi thai khi xuất hiện.",
+   "doc": "pmid-33085361",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a8",
+   "section": "treatment_goals",
+   "text": "Sau sinh: hồi sức ban đầu rồi tìm và điều trị nguyên nhân.",
+   "warning": true,
+   "doc": "pmid-33085361",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "phu-thai:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "phu-thai:a2",
+    "phu-thai:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "phu-thai:a4"
+   ]
+  ],
+  "imaging": [
+   [
+    "phu-thai:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "phu-thai:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "phu-thai:a7",
+    "phu-thai:a8"
+   ]
+  ],
+  "procedure": [
+   [
+    "phu-thai:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "phu-thai:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "phu-thai:a11"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

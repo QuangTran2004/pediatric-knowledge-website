@@ -127,12 +127,104 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "ta:a4",
+   "section": "clinical",
+   "text": "Điển hình là tiêu chảy nhiều, không đau bụng, nôn, không sốt.",
+   "doc": "pmid-30252355",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a5",
+   "section": "clinical",
+   "text": "Ca nặng có thể sốc giảm thể tích.",
+   "warning": true,
+   "doc": "pmid-30252355",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a6",
+   "section": "clinical",
+   "text": "Mất trên 10% cân nặng: thiểu niệu, mạch yếu hoặc không bắt được, mắt trũng, thóp lõm.",
+   "warning": true,
+   "doc": "pmid-30252355",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ta:ab23551",
    "section": "clinical",
    "text": "Tiêu chảy cấp, toàn nước, lượng nhiều, có thể mất nước và giảm thể tích rất nhanh.",
    "warning": true,
    "doc": "pmid-30252355",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a13",
+   "section": "complications",
+   "text": "Nguy hiểm nhất là mất nước nặng trong vài giờ, dẫn tới sốc giảm thể tích và toan chuyển hóa.",
+   "warning": true,
+   "doc": "pmid-30252355",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a9",
+   "section": "differential",
+   "text": "Trên lâm sàng có thể không phân biệt được với nhiễm tác nhân khác.",
+   "doc": "pmid-30252355",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a1",
+   "section": "etiology",
+   "text": "Vibrio cholerae là trực khuẩn Gram âm hình dấu phẩy.",
+   "doc": "pmid-30252355",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a2",
+   "section": "etiology",
+   "text": "Vi khuẩn lây qua nước, thức ăn nhiễm bẩn, đồ vật và tiếp xúc trực tiếp.",
+   "doc": "pmid-30252355",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a7",
+   "section": "labs",
+   "text": "Thường hạ kali, hạ calci máu và toan chuyển hóa.",
+   "doc": "pmid-30252355",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a12",
+   "section": "nonpharm",
+   "text": "Trẻ nhỏ vẫn tiếp tục bú mẹ khi uống dung dịch bù nước, và nên bổ sung kẽm.",
+   "doc": "pmid-30252355",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a3",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn không xâm nhập, cư trú ở ruột non và tiết độc tố gây tiêu chảy xuất tiết.",
+   "doc": "pmid-30252355",
+   "locator": "Histopathology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a14",
+   "section": "prognosis",
+   "text": "Trước khi có bù nước đường uống, tử vong ở ca nặng trên 50%.",
+   "warning": true,
+   "doc": "pmid-30252355",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -152,8 +244,91 @@
    "doc": "pmid-30252355",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a10",
+   "section": "treatment_goals",
+   "text": "Bù nước đường uống là nền tảng.",
+   "doc": "pmid-30252355",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a11",
+   "section": "treatment_goals",
+   "text": "Mất dịch trung bình 20 mL/kg/giờ, nên phải bù ngay.",
+   "warning": true,
+   "doc": "pmid-30252355",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:a8",
+   "section": "workup",
+   "text": "Trong vụ dịch tiêu chảy, chẩn đoán chủ yếu dựa vào lâm sàng.",
+   "doc": "pmid-30252355",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "ta:a1",
+    "ta:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ta:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "ta:ab23551",
+    "ta:a4",
+    "ta:a5",
+    "ta:a6"
+   ]
+  ],
+  "labs": [
+   [
+    "ta:a7"
+   ]
+  ],
+  "workup": [
+   [
+    "ta:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "ta:a9"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "ta:a10",
+    "ta:a11"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "ta:a12"
+   ]
+  ],
+  "complications": [
+   [
+    "ta:a13"
+   ]
+  ],
+  "prognosis": [
+   [
+    "ta:ab23553",
+    "ta:a14"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

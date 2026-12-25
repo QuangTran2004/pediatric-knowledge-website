@@ -130,11 +130,29 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "hoi-chung-rett:a6",
+   "section": "clinical",
+   "text": "Trẻ phát triển bình thường một thời gian rồi mất kỹ năng vận động và giao tiếp.",
+   "warning": true,
+   "doc": "pmid-29489169",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-rett:ab91698",
    "section": "clinical",
    "text": "Vòng đầu chậm tăng, dáng đi bất thường, mất động tác tay có mục đích, thay bằng động tác lặp lại như vặn tay.",
    "doc": "pmid-29489169",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a12",
+   "section": "complications",
+   "text": "Biến chứng thần kinh gồm co giật, giảm nhận thức và rối loạn vận động.",
+   "warning": true,
+   "doc": "pmid-29489169",
+   "locator": "Complications",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -146,6 +164,71 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-rett:a10",
+   "section": "differential",
+   "text": "Bệnh hay bị nhầm với rối loạn thần kinh và phát triển khác.",
+   "doc": "pmid-29489169",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a1",
+   "section": "epidemiology",
+   "text": "Tỷ lệ 1/10 000 đến 1/20 000 trẻ sinh sống, chủ yếu ở nữ.",
+   "doc": "pmid-29489169",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a2",
+   "section": "etiology",
+   "text": "Khoảng 95% do đột biến MECP2.",
+   "doc": "pmid-29489169",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a3",
+   "section": "etiology",
+   "text": "Đa số là đột biến mới phát sinh, thường ở nhiễm sắc thể X của bố.",
+   "doc": "pmid-29489169",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a4",
+   "section": "pathophysiology",
+   "text": "Protein MeCP2 gắn ADN, có ở nhiều loại tế bào não, gồm cả mạch máu.",
+   "doc": "pmid-29489169",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a5",
+   "section": "pathophysiology",
+   "text": "Bệnh thường gây chết ở nam.",
+   "warning": true,
+   "doc": "pmid-29489169",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a11",
+   "section": "pharm",
+   "text": "Trofinetid là thuốc đầu tiên được cơ quan quản lý thuốc Hoa Kỳ chấp thuận, cho trẻ từ 2 tuổi (câu trích không nêu liều).",
+   "doc": "pmid-29489169",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a13",
+   "section": "prognosis",
+   "text": "Người bệnh thường sống tới tuổi trung niên.",
+   "doc": "pmid-29489169",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-rett:ab91699",
    "section": "treatment_goals",
    "dimension": "supportive",
@@ -153,8 +236,84 @@
    "doc": "pmid-29489169",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a7",
+   "section": "workup",
+   "text": "Chẩn đoán dựa vào lâm sàng.",
+   "doc": "pmid-29489169",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a8",
+   "section": "workup",
+   "text": "Đột biến MECP2 gặp ở trên 95% thể điển hình và khoảng 75% thể không điển hình.",
+   "doc": "pmid-29489169",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:a9",
+   "section": "workup",
+   "text": "Chỉ có đột biến MECP2 thì chưa đủ để chẩn đoán.",
+   "doc": "pmid-29489169",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "hoi-chung-rett:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "hoi-chung-rett:a2",
+    "hoi-chung-rett:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-rett:a4",
+    "hoi-chung-rett:a5"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-rett:ab91698",
+    "hoi-chung-rett:a6"
+   ]
+  ],
+  "workup": [
+   [
+    "hoi-chung-rett:a7",
+    "hoi-chung-rett:a8",
+    "hoi-chung-rett:a9"
+   ]
+  ],
+  "differential": [
+   [
+    "hoi-chung-rett:a10"
+   ]
+  ],
+  "pharm": [
+   [
+    "hoi-chung-rett:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "hoi-chung-rett:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-rett:a13"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

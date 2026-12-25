@@ -10,6 +10,48 @@
  "codes": {},
  "claims": [
   {
+   "key": "hoi-chung-tang-ige:a1",
+   "section": "classification",
+   "text": "Có hai thể: thể trội do gen STAT3 và thể lặn do gen DOCK8.",
+   "doc": "pmid-30247822",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a4",
+   "section": "clinical",
+   "text": "Phát ban gặp ở trẻ nhỏ, thường hết khi dậy thì.",
+   "doc": "pmid-30247822",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a5",
+   "section": "clinical",
+   "text": "Trẻ sơ sinh và trẻ nhỏ thể STAT3 có thể bị viêm phổi do Pneumocystis jirovecii.",
+   "warning": true,
+   "doc": "pmid-30247822",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a12",
+   "section": "complications",
+   "text": "Bệnh phổi là nguyên nhân chính gây bệnh nặng và tử vong.",
+   "warning": true,
+   "doc": "pmid-30247822",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a8",
+   "section": "criteria",
+   "text": "Thể STAT3 cần IgE trên 1 000 IU/mL kèm đủ điểm lâm sàng.",
+   "doc": "pmid-30247822",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-tang-ige:ab78220",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -25,6 +67,126 @@
    "doc": "pmid-30247822",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a6",
+   "section": "labs",
+   "text": "Xét nghiệm gen là cách chẩn đoán tốt nhất.",
+   "doc": "pmid-30247822",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a7",
+   "section": "labs",
+   "text": "Xét nghiệm DOCK8 khi nhiễm virus nặng, dị ứng thức ăn hoặc chậm lớn nổi bật.",
+   "doc": "pmid-30247822",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a2",
+   "section": "pathophysiology",
+   "text": "Đột biến STAT3 dị hợp tử gây thể trội kinh điển.",
+   "doc": "pmid-30247822",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a3",
+   "section": "pathophysiology",
+   "text": "Protein STAT truyền tín hiệu cytokin vào nhân tế bào.",
+   "doc": "pmid-30247822",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a10",
+   "section": "pharm",
+   "text": "Interferon gamma giúp kiểm soát nhiễm trùng; immunoglobulin tĩnh mạch có thể cải thiện viêm da (câu trích không nêu liều).",
+   "doc": "pmid-30247822",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a11",
+   "section": "procedure",
+   "text": "Vẹo cột sống, gãy xương và thoái hóa khớp có thể phải phẫu thuật chỉnh hình.",
+   "doc": "pmid-30247822",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a13",
+   "section": "prognosis",
+   "text": "Thể trội có tuổi thọ giảm, tử vong chủ yếu ở tuổi trưởng thành do nhiễm trùng phổi mạn.",
+   "warning": true,
+   "doc": "pmid-30247822",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tang-ige:a9",
+   "section": "treatment_goals",
+   "text": "Chích rạch dẫn lưu áp xe và dùng kháng sinh để điều trị, dự phòng.",
+   "doc": "pmid-30247822",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "classification": [
+   [
+    "hoi-chung-tang-ige:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-tang-ige:a2",
+    "hoi-chung-tang-ige:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-tang-ige:a4",
+    "hoi-chung-tang-ige:a5"
+   ]
+  ],
+  "labs": [
+   [
+    "hoi-chung-tang-ige:a6",
+    "hoi-chung-tang-ige:a7"
+   ]
+  ],
+  "criteria": [
+   [
+    "hoi-chung-tang-ige:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "hoi-chung-tang-ige:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "hoi-chung-tang-ige:a10"
+   ]
+  ],
+  "procedure": [
+   [
+    "hoi-chung-tang-ige:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "hoi-chung-tang-ige:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-tang-ige:a13"
+   ]
+  ]
+ }
 }

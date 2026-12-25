@@ -10,11 +10,95 @@
  "codes": {},
  "claims": [
   {
+   "key": "ly-amip:a3",
+   "section": "clinical",
+   "text": "Viêm đại tràng do amip thường gây đau quặn bụng nhiều tuần, sụt cân và tiêu chảy lỏng hoặc có máu.",
+   "doc": "pmid-32491650",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a4",
+   "section": "clinical",
+   "text": "Một số người có triệu chứng cấp sau phơi nhiễm nhiều tháng tới nhiều năm.",
+   "doc": "pmid-32491650",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a11",
+   "section": "complications",
+   "text": "Viêm đại tràng tối cấp hoặc hoại tử gặp dưới 0,5%, nhưng tử vong trên 40%.",
+   "warning": true,
+   "doc": "pmid-32491650",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a1",
+   "section": "epidemiology",
+   "text": "Bệnh lây qua nuốt kén amip theo đường phân – miệng, thường qua thức ăn hoặc nước nhiễm bẩn.",
+   "doc": "pmid-32491650",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ly-amip:ab16500",
    "section": "etiology",
    "text": "Do Entamoeba histolytica, gây bệnh ở ruột và ngoài ruột, đôi khi rất nặng.",
    "doc": "pmid-32491650",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a5",
+   "section": "labs",
+   "text": "Soi phân không phân biệt được E. histolytica với amip không gây bệnh.",
+   "warning": true,
+   "doc": "pmid-32491650",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a6",
+   "section": "labs",
+   "text": "PCR phân có độ nhạy cao nhất để phân biệt với E. dispar.",
+   "doc": "pmid-32491650",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a2",
+   "section": "pathophysiology",
+   "text": "Kén bền vững ngoài môi trường; khi vào ruột giải phóng thể tư dưỡng gây bệnh.",
+   "doc": "pmid-32491650",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a9",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Metronidazol ở trẻ em: 35–50 mg/kg/ngày, chia 3 lần (câu trích không nêu liều tối đa).",
+   "doc": "pmid-32491650",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a10",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Tinidazol ở trẻ em: 50 mg/kg, một lần mỗi ngày, trong 3 ngày (câu trích không nêu liều tối đa).",
+   "doc": "pmid-32491650",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a12",
+   "section": "prognosis",
+   "text": "Không biến chứng và điều trị sớm thì tử vong dưới 1%.",
+   "doc": "pmid-32491650",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -24,6 +108,69 @@
    "doc": "pmid-32491650",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a7",
+   "section": "treatment_goals",
+   "text": "Mọi trường hợp nhiễm E. histolytica đều phải điều trị.",
+   "warning": true,
+   "doc": "pmid-32491650",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-amip:a8",
+   "section": "treatment_goals",
+   "text": "Mục tiêu là diệt thể tư dưỡng và sạch ký sinh trùng ở ruột.",
+   "doc": "pmid-32491650",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "epidemiology": [
+   [
+    "ly-amip:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ly-amip:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "ly-amip:a3",
+    "ly-amip:a4"
+   ]
+  ],
+  "labs": [
+   [
+    "ly-amip:a5",
+    "ly-amip:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "ly-amip:a7",
+    "ly-amip:a8"
+   ]
+  ],
+  "pharm": [
+   [
+    "ly-amip:a9",
+    "ly-amip:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "ly-amip:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "ly-amip:a12"
+   ]
+  ]
+ }
 }

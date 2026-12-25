@@ -50,12 +50,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-trung-duong-mat:a4",
+   "section": "clinical",
+   "text": "Từ thể nhẹ tới nhiễm khuẩn huyết tối cấp.",
+   "warning": true,
+   "doc": "pmid-32644372",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a5",
+   "section": "clinical",
+   "text": "Triệu chứng gồm sốt, rét run, đau bụng, vàng da, ngứa và phân bạc màu.",
+   "doc": "pmid-32644372",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a1",
+   "section": "definition",
+   "text": "Viêm đường mật cấp chỉ xảy ra khi có tắc dòng mật.",
+   "warning": true,
+   "doc": "pmid-32644372",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-trung-duong-mat:ab43720",
    "section": "definition",
    "text": "Viêm đường mật cấp do vi khuẩn đi ngược dòng, đe dọa tính mạng.",
    "warning": true,
    "doc": "pmid-32644372",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a8",
+   "section": "differential",
+   "text": "Triệu chứng giống nhiều bệnh gan và ruột.",
+   "doc": "pmid-32644372",
+   "locator": "Differential Diagnosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -67,6 +101,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-trung-duong-mat:a6",
+   "section": "labs",
+   "text": "Bạch cầu tăng, bạch cầu trung tính chiếm ưu thế; bạch cầu có thể giảm khi nhiễm khuẩn huyết.",
+   "doc": "pmid-32644372",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a7",
+   "section": "labs",
+   "text": "Bilirubin, phosphatase kiềm và GGT tăng theo kiểu ứ mật.",
+   "doc": "pmid-32644372",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-trung-duong-mat:ab437234",
    "section": "nonpharm",
    "dimension": "fluid",
@@ -75,8 +125,107 @@
    "doc": "pmid-32644372",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a2",
+   "section": "pathophysiology",
+   "text": "Tắc mật làm vi khuẩn và nội độc tố vào máu và bạch huyết.",
+   "doc": "pmid-32644372",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a3",
+   "section": "pathophysiology",
+   "text": "Áp lực trong đường mật tăng vượt khả năng bảo vệ của biểu mô, gây viêm nặng.",
+   "warning": true,
+   "doc": "pmid-32644372",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a10",
+   "section": "pharm",
+   "text": "Kháng sinh tĩnh mạch sớm, có nồng độ cao trong mật như penicillin phổ rộng, carbapenem hoặc aminoglycosid (câu trích không nêu liều).",
+   "doc": "pmid-32644372",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a11",
+   "section": "procedure",
+   "text": "Dẫn lưu đường mật là một phần chủ yếu của điều trị.",
+   "doc": "pmid-32644372",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a12",
+   "section": "prognosis",
+   "text": "Ca nhẹ đáp ứng với điều trị nội khoa ở 80–90%.",
+   "doc": "pmid-32644372",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-duong-mat:a9",
+   "section": "treatment_goals",
+   "text": "Phải điều trị cả nhiễm trùng và tắc mật.",
+   "doc": "pmid-32644372",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "nhiem-trung-duong-mat:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "nhiem-trung-duong-mat:a2",
+    "nhiem-trung-duong-mat:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "nhiem-trung-duong-mat:a4",
+    "nhiem-trung-duong-mat:a5"
+   ]
+  ],
+  "labs": [
+   [
+    "nhiem-trung-duong-mat:a6",
+    "nhiem-trung-duong-mat:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-trung-duong-mat:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "nhiem-trung-duong-mat:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "nhiem-trung-duong-mat:a10"
+   ]
+  ],
+  "procedure": [
+   [
+    "nhiem-trung-duong-mat:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nhiem-trung-duong-mat:a12"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "nhitw-2020",

@@ -151,6 +151,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "acid-propionic-mau:a1",
+   "section": "clinical",
+   "text": "Đa số có triệu chứng trong những tuần đầu; 50–60% đã có triệu chứng khi có kết quả sàng lọc sơ sinh.",
+   "warning": true,
+   "doc": "pmid-22593918",
+   "locator": "Clinical Characteristics › Clinical Description › Neonatal-Onset PA",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "acid-propionic-mau:ab39181",
    "section": "clinical",
    "text": "Thể sơ sinh thường gặp nhất: trẻ sinh ra khỏe, vài ngày đầu bú kém, giảm tỉnh táo, rồi bệnh não tiến triển không rõ nguyên nhân.",
@@ -168,11 +177,27 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "acid-propionic-mau:a3",
+   "section": "differential",
+   "text": "C3 tăng còn gặp trong bệnh acid methylmalonic máu do thiếu methylmalonyl-CoA mutase.",
+   "doc": "pmid-22593918",
+   "locator": "Differential Diagnosis › Genetic Disorders · Table 4.",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "acid-propionic-mau:ab391832",
    "section": "genetics",
    "text": "Di truyền lặn trên nhiễm sắc thể thường.",
    "doc": "pmid-22593918",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-propionic-mau:a5",
+   "section": "nonpharm",
+   "text": "Khi dị hóa nhẹ tại nhà, bổ sung carbohydrat, giảm protein tự nhiên và tăng bổ sung carnitin.",
+   "doc": "pmid-22593918",
+   "locator": "Management › Treatment of Manifestations · Table 7.",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -193,6 +218,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "acid-propionic-mau:a4",
+   "section": "treatment_goals",
+   "text": "Nghi ngờ bệnh phải bắt đầu điều trị chuyển hóa ngay.",
+   "warning": true,
+   "doc": "pmid-22593918",
+   "locator": "Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "acid-propionic-mau:ab391814",
    "section": "warning",
    "dimension": "emergency",
@@ -201,8 +235,44 @@
    "doc": "pmid-22593918",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-propionic-mau:a2",
+   "section": "workup",
+   "text": "Sàng lọc sơ sinh dựa vào propionylcarnitin (C3) và tỷ số C3/C2 trên giọt máu khô.",
+   "doc": "pmid-22593918",
+   "locator": "Diagnosis › Suggestive Findings › Scenario 1: Abnormal Newborn Screening (NBS) Result",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "clinical": [
+   [
+    "acid-propionic-mau:ab39181",
+    "acid-propionic-mau:a1"
+   ]
+  ],
+  "workup": [
+   [
+    "acid-propionic-mau:a2"
+   ]
+  ],
+  "differential": [
+   [
+    "acid-propionic-mau:a3"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "acid-propionic-mau:a4"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "acid-propionic-mau:a5"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

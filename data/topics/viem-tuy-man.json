@@ -9,12 +9,176 @@
  "codes": {},
  "claims": [
   {
+   "key": "viem-tuy-man:a4",
+   "section": "clinical",
+   "text": "Điển hình là đau bụng kéo dài, xen kẽ những khoảng không đau.",
+   "doc": "pmid-29493950",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a5",
+   "section": "clinical",
+   "text": "Đau có thể đỡ khi cúi người ra trước.",
+   "doc": "pmid-29493950",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a6",
+   "section": "clinical",
+   "text": "Một số người không có triệu chứng.",
+   "warning": true,
+   "doc": "pmid-29493950",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a12",
+   "section": "complications",
+   "text": "Tổn thương và rối loạn chức năng tụy kéo dài dẫn tới nhiều biến chứng.",
+   "warning": true,
+   "doc": "pmid-29493950",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-tuy-man:ab39506",
    "section": "complications",
    "text": "Suy tụy ngoại tiết, phân mỡ và sụt cân xuất hiện khi trên 90% tụy bị tổn thương.",
    "doc": "pmid-29493950",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a8",
+   "section": "differential",
+   "text": "Vẫn đi ngoài phân mỡ dù đã dùng trên 10 000 đơn vị lipase/kg/ngày thì phải tìm nguyên nhân khác.",
+   "warning": true,
+   "doc": "pmid-29493950",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a1",
+   "section": "etiology",
+   "text": "Yếu tố di truyền và môi trường cùng góp phần gây bệnh.",
+   "doc": "pmid-29493950",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a2",
+   "section": "etiology",
+   "text": "Một số gen làm tăng nguy cơ do mất chức năng.",
+   "doc": "pmid-29493950",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a7",
+   "section": "labs",
+   "text": "Xét nghiệm hỗ trợ gồm amylase, lipase, glucose, IgG4, triglycerid và vitamin A, D, K, B12.",
+   "doc": "pmid-29493950",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a3",
+   "section": "pathophysiology",
+   "text": "Tụy vừa là tuyến nội tiết vừa là tuyến ngoại tiết.",
+   "doc": "pmid-29493950",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a10",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Trẻ nhũ nhi: 2 000–4 000 đơn vị lipase cho mỗi 120 mL sữa; trẻ dưới 4 tuổi: 1 000 đơn vị lipase/kg mỗi bữa (câu trích không nêu liều tối đa).",
+   "doc": "pmid-29493950",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a11",
+   "section": "procedure",
+   "text": "Sỏi tụy gây tắc được lấy bằng rọ; bóng hiếm khi hiệu quả, trừ ở trẻ em vì sỏi có thể mềm hơn.",
+   "doc": "pmid-29493950",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a13",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc tuổi khi chẩn đoán và bệnh kèm theo.",
+   "doc": "pmid-29493950",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-man:a9",
+   "section": "treatment_goals",
+   "text": "Mục tiêu chính là kiểm soát đau và cải thiện hấp thu.",
+   "doc": "pmid-29493950",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "viem-tuy-man:a1",
+    "viem-tuy-man:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-tuy-man:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "viem-tuy-man:a4",
+    "viem-tuy-man:a5",
+    "viem-tuy-man:a6"
+   ]
+  ],
+  "labs": [
+   [
+    "viem-tuy-man:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "viem-tuy-man:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "viem-tuy-man:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-tuy-man:a10"
+   ]
+  ],
+  "procedure": [
+   [
+    "viem-tuy-man:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "viem-tuy-man:ab39506",
+    "viem-tuy-man:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "viem-tuy-man:a13"
+   ]
+  ]
+ }
 }

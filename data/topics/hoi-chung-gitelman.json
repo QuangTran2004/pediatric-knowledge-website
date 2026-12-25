@@ -48,6 +48,31 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-gitelman:a4",
+   "section": "clinical",
+   "text": "Người bệnh thường không có triệu chứng, chỉ tình cờ thấy hạ kali máu, hoặc mệt mỏi không đặc hiệu.",
+   "doc": "pmid-29083583",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a5",
+   "section": "clinical",
+   "text": "Có thể gặp ở trẻ em, thậm chí sơ sinh.",
+   "doc": "pmid-29083583",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a11",
+   "section": "complications",
+   "text": "Hiếm nhưng nặng: co giật, tetani, nhịp nhanh thất và tiêu cơ vân.",
+   "warning": true,
+   "doc": "pmid-29083583",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-gitelman:ab35834",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -64,8 +89,132 @@
    "doc": "pmid-29083583",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a7",
+   "section": "differential",
+   "text": "Phải nghĩ tới lạm dụng thuốc lợi tiểu và nôn kín đáo khi hạ kali máu.",
+   "warning": true,
+   "doc": "pmid-29083583",
+   "locator": "Pearls and Other Issues",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a1",
+   "section": "epidemiology",
+   "text": "Tỷ lệ hiện mắc ước tính 25 ca trên một triệu dân.",
+   "doc": "pmid-29083583",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a2",
+   "section": "pathophysiology",
+   "text": "Đột biến gen mã hóa chất vận chuyển natri, clorid và magnesi ở ống lượn xa.",
+   "doc": "pmid-29083583",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a3",
+   "section": "pathophysiology",
+   "text": "Kênh ion hoạt động bất thường gây rối loạn điện giải ở mức độ khác nhau.",
+   "doc": "pmid-29083583",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a12",
+   "section": "prognosis",
+   "text": "Tiên lượng rất tốt, nhưng một số ít có nguy cơ rối loạn nhịp tim.",
+   "doc": "pmid-29083583",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a6",
+   "section": "signs",
+   "text": "Khám thường không có gì đặc biệt, huyết áp bình thường hoặc thấp.",
+   "doc": "pmid-29083583",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a8",
+   "section": "treatment_goals",
+   "text": "Điều trị triệu chứng bằng bổ sung kali và magnesi.",
+   "doc": "pmid-29083583",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a9",
+   "section": "treatment_goals",
+   "text": "Có thể cần kali clorid liều lớn (câu trích không nêu liều).",
+   "doc": "pmid-29083583",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:a10",
+   "section": "warning",
+   "text": "Phải dùng kali clorid, không dùng muối gluconat hoặc aspartat vì làm nặng thêm kiềm chuyển hóa.",
+   "warning": true,
+   "doc": "pmid-29083583",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "hoi-chung-gitelman:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-gitelman:a2",
+    "hoi-chung-gitelman:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-gitelman:a4",
+    "hoi-chung-gitelman:a5"
+   ]
+  ],
+  "signs": [
+   [
+    "hoi-chung-gitelman:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "hoi-chung-gitelman:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "hoi-chung-gitelman:a8",
+    "hoi-chung-gitelman:a9"
+   ]
+  ],
+  "warning": [
+   [
+    "hoi-chung-gitelman:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "hoi-chung-gitelman:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-gitelman:a12"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

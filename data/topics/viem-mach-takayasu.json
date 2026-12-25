@@ -223,6 +223,23 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "viem-mach-takayasu:a5",
+   "section": "clinical",
+   "text": "Giai đoạn sớm không đặc hiệu: sốt, mệt, đau cơ, sụt cân và chán ăn.",
+   "doc": "pmid-29083666",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a6",
+   "section": "clinical",
+   "text": "Đa số chỉ đi khám ở giai đoạn \"mất mạch\", với tăng huyết áp do hẹp động mạch thận hoặc triệu chứng thần kinh.",
+   "warning": true,
+   "doc": "pmid-29083666",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mach-takayasu:ab36664",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -240,6 +257,71 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-mach-takayasu:a10",
+   "section": "differential",
+   "text": "Phân biệt với hẹp eo động mạch chủ, bệnh Kawasaki, bệnh Behçet và sarcoidosis.",
+   "doc": "pmid-29083666",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a1",
+   "section": "epidemiology",
+   "text": "Bệnh hiếm, 1–2 ca trên một triệu người, chủ yếu ở nữ (9:1).",
+   "doc": "pmid-29083666",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a2",
+   "section": "etiology",
+   "text": "Nguyên nhân phần lớn chưa rõ, có thể do miễn dịch qua tế bào.",
+   "doc": "pmid-29083666",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a8",
+   "section": "imaging",
+   "text": "Chụp mạch cắt lớp vi tính nay là tiêu chuẩn để đánh giá phạm vi bệnh.",
+   "doc": "pmid-29083666",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a9",
+   "section": "imaging",
+   "text": "Phương pháp này cho thấy thành mạch dày và lòng mạch hẹp.",
+   "doc": "pmid-29083666",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a3",
+   "section": "pathophysiology",
+   "text": "Viêm u hạt làm thành động mạch xơ dày, gây hẹp và tắc nhiều nơi.",
+   "doc": "pmid-29083666",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a4",
+   "section": "pathophysiology",
+   "text": "Mất cơ trơn lớp giữa có thể tạo phình mạch.",
+   "warning": true,
+   "doc": "pmid-29083666",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a11",
+   "section": "pharm",
+   "text": "Thuốc ức chế miễn dịch có thể thay thế hoặc phối hợp với corticosteroid, nhưng chưa chứng minh ưu thế chung (câu trích không nêu liều).",
+   "doc": "pmid-29083666",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mach-takayasu:ab36665",
    "section": "pharm",
    "dimension": "corticosteroid",
@@ -247,8 +329,76 @@
    "doc": "pmid-29083666",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a12",
+   "section": "procedure",
+   "text": "Phẫu thuật thường dành cho tắc mạch có triệu chứng kháng thuốc.",
+   "doc": "pmid-29083666",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a7",
+   "section": "signs",
+   "text": "Mạch chi yếu hoặc mất, có thể nghe tiếng thổi mạch.",
+   "warning": true,
+   "doc": "pmid-29083666",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "viem-mach-takayasu:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "viem-mach-takayasu:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-mach-takayasu:a3",
+    "viem-mach-takayasu:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "viem-mach-takayasu:a5",
+    "viem-mach-takayasu:a6"
+   ]
+  ],
+  "signs": [
+   [
+    "viem-mach-takayasu:a7"
+   ]
+  ],
+  "imaging": [
+   [
+    "viem-mach-takayasu:a8",
+    "viem-mach-takayasu:a9"
+   ]
+  ],
+  "differential": [
+   [
+    "viem-mach-takayasu:a10"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-mach-takayasu:ab36665",
+    "viem-mach-takayasu:a11"
+   ]
+  ],
+  "procedure": [
+   [
+    "viem-mach-takayasu:a12"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

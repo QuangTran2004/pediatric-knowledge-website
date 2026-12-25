@@ -47,12 +47,29 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "tang-ap-luc-noi-so-vo-can:a3",
+   "section": "clinical",
+   "text": "Đau đầu gặp ở 84%, thường hằng ngày, lan tỏa, vùng trán hoặc sau hốc mắt.",
+   "doc": "pmid-30725609",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-ap-luc-noi-so-vo-can:ab56091",
    "section": "clinical",
    "text": "Đau đầu, phù gai thị, rối loạn thị giác, nhìn đôi và ù tai theo nhịp mạch.",
    "warning": true,
    "doc": "pmid-30725609",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:a9",
+   "section": "complications",
+   "text": "Nặng nhất là mất thị lực vĩnh viễn.",
+   "warning": true,
+   "doc": "pmid-30725609",
+   "locator": "Complications",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -65,14 +82,130 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-ap-luc-noi-so-vo-can:a4",
+   "section": "criteria",
+   "text": "Ở trẻ em không an thần và không béo phì, ngưỡng áp lực là 25 cmH₂O.",
+   "doc": "pmid-30725609",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-ap-luc-noi-so-vo-can:ab56090",
    "section": "definition",
    "text": "Tăng áp lực nội sọ mà không tìm được nguyên nhân.",
    "doc": "pmid-30725609",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:a6",
+   "section": "differential",
+   "text": "Phân biệt với nguyên nhân thứ phát, gồm huyết khối xoang tĩnh mạch não và do thuốc.",
+   "warning": true,
+   "doc": "pmid-30725609",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:a1",
+   "section": "epidemiology",
+   "text": "Bệnh gặp nhiều nhất ở nữ tuổi sinh đẻ, đỉnh khởi phát 20–44 tuổi.",
+   "doc": "pmid-30725609",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:a2",
+   "section": "etiology",
+   "text": "Nguyên nhân chưa hiểu hết, có thể do tăng sản xuất hoặc giảm hấp thu dịch não tủy.",
+   "doc": "pmid-30725609",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:a5",
+   "section": "imaging",
+   "text": "Cộng hưởng từ và chụp tĩnh mạch não phải loại trừ não úng thủy, khối u và tổn thương cấu trúc.",
+   "warning": true,
+   "doc": "pmid-30725609",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:a10",
+   "section": "prognosis",
+   "text": "Phát hiện sớm và điều trị đúng, đa số giữ được thị lực.",
+   "doc": "pmid-30725609",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:a7",
+   "section": "treatment_goals",
+   "text": "Ba nguyên tắc: điều trị bệnh nền, bảo vệ thị lực và giảm đau đầu.",
+   "doc": "pmid-30725609",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:a8",
+   "section": "treatment_goals",
+   "text": "Giảm thị lực nặng hoặc tiến triển phải can thiệp khẩn.",
+   "warning": true,
+   "doc": "pmid-30725609",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "tang-ap-luc-noi-so-vo-can:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "tang-ap-luc-noi-so-vo-can:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "tang-ap-luc-noi-so-vo-can:ab56091",
+    "tang-ap-luc-noi-so-vo-can:a3"
+   ]
+  ],
+  "criteria": [
+   [
+    "tang-ap-luc-noi-so-vo-can:a4"
+   ]
+  ],
+  "imaging": [
+   [
+    "tang-ap-luc-noi-so-vo-can:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "tang-ap-luc-noi-so-vo-can:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "tang-ap-luc-noi-so-vo-can:a7",
+    "tang-ap-luc-noi-so-vo-can:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "tang-ap-luc-noi-so-vo-can:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "tang-ap-luc-noi-so-vo-can:a10"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

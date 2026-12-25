@@ -77,12 +77,106 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-cyanua:a5",
+   "section": "clinical",
+   "text": "Người bệnh thường giảm ý thức, thở nhanh gắng sức đến ngừng thở.",
+   "warning": true,
+   "doc": "pmid-29939573",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a6",
+   "section": "clinical",
+   "text": "Có thể nhanh chóng trụy tuần hoàn.",
+   "warning": true,
+   "doc": "pmid-29939573",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a12",
+   "section": "complications",
+   "text": "Biến chứng gồm mất trí nhớ, rối loạn nhịp, suy hô hấp, tụt huyết áp, co giật và loạn trương lực cơ.",
+   "warning": true,
+   "doc": "pmid-29939573",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a9",
+   "section": "differential",
+   "text": "Trong hỏa hoạn, ngộ độc cyanua thường kèm ngộ độc carbon monoxid.",
+   "warning": true,
+   "doc": "pmid-29939573",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a1",
+   "section": "etiology",
+   "text": "Hay gặp nhất là hít khí hydro cyanua.",
+   "doc": "pmid-29939573",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-cyanua:ab95735",
    "section": "etiology",
    "text": "Glycosid sinh cyanua trong thực vật như củ sắn cũng có thể gây tử vong.",
    "warning": true,
    "doc": "pmid-29939573",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a4",
+   "section": "history",
+   "text": "Hỏi đường phơi nhiễm vì giúp dự đoán diễn biến.",
+   "doc": "pmid-29939573",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a7",
+   "section": "labs",
+   "text": "Không có xét nghiệm nhanh nào khẳng định được, chẩn đoán dựa chủ yếu vào lâm sàng.",
+   "doc": "pmid-29939573",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a8",
+   "section": "labs",
+   "text": "Nhiễm toan lactic nặng rất gợi ý.",
+   "warning": true,
+   "doc": "pmid-29939573",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a2",
+   "section": "pathophysiology",
+   "text": "Cyanua gắn vào đồng và sắt trong chuỗi hô hấp tế bào, ức chế cytochrom c oxidase.",
+   "doc": "pmid-29939573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a3",
+   "section": "pathophysiology",
+   "text": "Tế bào không tạo được năng lượng, chuyển sang hô hấp kỵ khí.",
+   "doc": "pmid-29939573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a13",
+   "section": "prognosis",
+   "text": "Ca nặng phải dùng thuốc giải độc và hồi sức dễ để lại di chứng thần kinh.",
+   "warning": true,
+   "doc": "pmid-29939573",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -102,8 +196,78 @@
    "doc": "pmid-29939573",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a10",
+   "section": "treatment_goals",
+   "text": "Bước đầu là đánh giá đường thở, hô hấp và tuần hoàn.",
+   "doc": "pmid-29939573",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:a11",
+   "section": "treatment_goals",
+   "text": "Thở oxy 100% trong khi chuẩn bị đặt nội khí quản.",
+   "doc": "pmid-29939573",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "ngo-doc-cyanua:ab95735",
+    "ngo-doc-cyanua:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ngo-doc-cyanua:a2",
+    "ngo-doc-cyanua:a3"
+   ]
+  ],
+  "history": [
+   [
+    "ngo-doc-cyanua:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "ngo-doc-cyanua:vn1",
+    "ngo-doc-cyanua:a5",
+    "ngo-doc-cyanua:a6"
+   ]
+  ],
+  "labs": [
+   [
+    "ngo-doc-cyanua:a7",
+    "ngo-doc-cyanua:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "ngo-doc-cyanua:a9"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "ngo-doc-cyanua:a10",
+    "ngo-doc-cyanua:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "ngo-doc-cyanua:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "ngo-doc-cyanua:vn51",
+    "ngo-doc-cyanua:a13"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3610-2015",

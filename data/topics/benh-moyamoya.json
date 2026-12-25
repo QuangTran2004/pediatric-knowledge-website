@@ -131,12 +131,38 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "benh-moyamoya:a5",
+   "section": "clinical",
+   "text": "Trẻ em thường biểu hiện cơn thiếu máu não thoáng qua hoặc nhồi máu não.",
+   "warning": true,
+   "doc": "pmid-30571076",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a6",
+   "section": "clinical",
+   "text": "Trẻ có thể giảm trí tuệ ở các mức độ khác nhau, nặng dần theo số lần đột quỵ.",
+   "doc": "pmid-30571076",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-moyamoya:ab10764",
    "section": "clinical",
    "text": "Thường biểu hiện bằng đột quỵ thiếu máu hoặc cơn thiếu máu não thoáng qua; xuất huyết nội sọ cũng thường gặp.",
    "warning": true,
    "doc": "pmid-30571076",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a11",
+   "section": "complications",
+   "text": "Biến chứng quanh mổ gồm nhồi máu não, đột quỵ chảy máu, hội chứng tăng tưới máu và co giật.",
+   "warning": true,
+   "doc": "pmid-30571076",
+   "locator": "Complications",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -148,6 +174,63 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-moyamoya:a8",
+   "section": "differential",
+   "text": "Phân biệt với tắc mạch lớn, viêm mạch não và xơ vữa mạch nội sọ.",
+   "doc": "pmid-30571076",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a1",
+   "section": "epidemiology",
+   "text": "Bệnh gặp nhiều hơn hẳn ở châu Á.",
+   "doc": "pmid-30571076",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a2",
+   "section": "etiology",
+   "text": "Bệnh có liên quan với bệnh hồng cầu hình liềm, hội chứng Down và u xơ thần kinh typ 1.",
+   "doc": "pmid-30571076",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a7",
+   "section": "imaging",
+   "text": "Dấu hiệu \"cây thường xuân\" trên T2-FLAIR gặp ở gần nửa số trẻ giai đoạn Suzuki III hoặc IV.",
+   "doc": "pmid-30571076",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a3",
+   "section": "pathophysiology",
+   "text": "Thiếu máu não mạn do hẹp mạch được cho là kích thích yếu tố tăng sinh mạch.",
+   "doc": "pmid-30571076",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a4",
+   "section": "pathophysiology",
+   "text": "Gen RNF213 là gen cảm thụ thường gặp ở người Nhật Bản và Hàn Quốc.",
+   "doc": "pmid-30571076",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a10",
+   "section": "procedure",
+   "text": "Khi gây mê, giữ CO₂, huyết áp, thể tích và thân nhiệt bình thường.",
+   "warning": true,
+   "doc": "pmid-30571076",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-moyamoya:ab10765",
    "section": "procedure",
    "dimension": "preferred_treatment",
@@ -155,8 +238,81 @@
    "doc": "pmid-30571076",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a12",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc nhiều yếu tố.",
+   "doc": "pmid-30571076",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:a9",
+   "section": "treatment_goals",
+   "text": "Điều trị nội khoa chỉ là dự phòng thứ phát, không ngăn bệnh tiến triển.",
+   "warning": true,
+   "doc": "pmid-30571076",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "benh-moyamoya:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "benh-moyamoya:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "benh-moyamoya:a3",
+    "benh-moyamoya:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "benh-moyamoya:ab10764",
+    "benh-moyamoya:a5",
+    "benh-moyamoya:a6"
+   ]
+  ],
+  "imaging": [
+   [
+    "benh-moyamoya:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "benh-moyamoya:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "benh-moyamoya:a9"
+   ]
+  ],
+  "procedure": [
+   [
+    "benh-moyamoya:ab10765",
+    "benh-moyamoya:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "benh-moyamoya:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "benh-moyamoya:a12"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

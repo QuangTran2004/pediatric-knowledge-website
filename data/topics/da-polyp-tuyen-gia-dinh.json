@@ -149,11 +149,37 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "da-polyp-tuyen-gia-dinh:a4",
+   "section": "clinical",
+   "text": "Nội soi thấy rất nhiều polyp, thường trên 100.",
+   "doc": "pmid-30855821",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a5",
+   "section": "clinical",
+   "text": "U nguyên bào gan ít gặp, chủ yếu ở trẻ trai dưới 5 tuổi.",
+   "warning": true,
+   "doc": "pmid-30855821",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "da-polyp-tuyen-gia-dinh:ab58213",
    "section": "clinical",
    "text": "Không điều trị thì có hàng trăm đến hàng nghìn polyp khắp đại trực tràng, thường từ đầu tuổi thiếu niên.",
    "doc": "pmid-30855821",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a10",
+   "section": "complications",
+   "text": "Khoảng 10% bị ung thư tá tràng hoặc bóng Vater, tới 20% có u desmoid.",
+   "warning": true,
+   "doc": "pmid-30855821",
+   "locator": "Complications",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -166,11 +192,68 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "da-polyp-tuyen-gia-dinh:a8",
+   "section": "differential",
+   "text": "Phân biệt với hội chứng polyp do MUTYH, hội chứng polyp thiếu niên và polyp viêm.",
+   "doc": "pmid-30855821",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a1",
+   "section": "epidemiology",
+   "text": "Tỷ lệ ước tính 1/5 000 đến 1/18 000.",
+   "doc": "pmid-30855821",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a2",
+   "section": "etiology",
+   "text": "APC là gen ức chế khối u nằm trên nhiễm sắc thể 5.",
+   "doc": "pmid-30855821",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "da-polyp-tuyen-gia-dinh:ab582101",
    "section": "genetics",
    "text": "Di truyền trội trên nhiễm sắc thể thường, do đột biến dòng mầm gen APC.",
    "doc": "pmid-30855821",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a6",
+   "section": "monitoring",
+   "text": "Bắt đầu nội soi đại tràng lúc 10–15 tuổi.",
+   "doc": "pmid-30855821",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a7",
+   "section": "monitoring",
+   "text": "Nội soi tiêu hóa trên lúc 20–25 tuổi.",
+   "doc": "pmid-30855821",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a3",
+   "section": "pathophysiology",
+   "text": "Đột biến làm giảm chết theo chương trình, tế bào tăng sinh không kiểm soát thành u tuyến rồi ung thư.",
+   "warning": true,
+   "doc": "pmid-30855821",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a9",
+   "section": "procedure",
+   "text": "Phẫu thuật triệt để là cắt bỏ mô đại – trực tràng có nguy cơ.",
+   "doc": "pmid-30855821",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -181,8 +264,69 @@
    "doc": "pmid-30855821",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:a11",
+   "section": "prognosis",
+   "text": "Không điều trị, gần 100% tiến triển thành ung thư đại trực tràng, tuổi thọ giảm.",
+   "warning": true,
+   "doc": "pmid-30855821",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "da-polyp-tuyen-gia-dinh:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "da-polyp-tuyen-gia-dinh:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "da-polyp-tuyen-gia-dinh:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "da-polyp-tuyen-gia-dinh:ab58213",
+    "da-polyp-tuyen-gia-dinh:a4",
+    "da-polyp-tuyen-gia-dinh:a5"
+   ]
+  ],
+  "monitoring": [
+   [
+    "da-polyp-tuyen-gia-dinh:a6",
+    "da-polyp-tuyen-gia-dinh:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "da-polyp-tuyen-gia-dinh:a8"
+   ]
+  ],
+  "procedure": [
+   [
+    "da-polyp-tuyen-gia-dinh:ab58215",
+    "da-polyp-tuyen-gia-dinh:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "da-polyp-tuyen-gia-dinh:ab58214",
+    "da-polyp-tuyen-gia-dinh:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "da-polyp-tuyen-gia-dinh:a11"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

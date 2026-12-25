@@ -28,12 +28,86 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-than-lupus:a4",
+   "section": "clinical",
+   "text": "Giai đoạn sớm thường không có triệu chứng.",
+   "warning": true,
+   "doc": "pmid-29762992",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a5",
+   "section": "clinical",
+   "text": "Hội chứng thận hư đơn thuần gợi ý thể màng hoặc bệnh tế bào chân lồi, thể sau hay gặp hơn ở trẻ em.",
+   "doc": "pmid-29762992",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a11",
+   "section": "complications",
+   "text": "Khoảng 10–30% tiến triển đến bệnh thận giai đoạn cuối trong 10 năm.",
+   "warning": true,
+   "doc": "pmid-29762992",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a8",
+   "section": "differential",
+   "text": "Phân biệt với hội chứng thận hư do nguyên nhân khác, tổn thương thận cấp do thuốc và viêm ống thận mô kẽ cấp.",
+   "doc": "pmid-29762992",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a1",
+   "section": "epidemiology",
+   "text": "Viêm thận lupus gặp ở khoảng 40% người bệnh lupus, thường trong 5 năm đầu.",
+   "doc": "pmid-29762992",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a6",
+   "section": "labs",
+   "text": "Khi lupus hoạt động, C3 và C4 thường thấp, kháng thể kháng dsDNA thường dương tính.",
+   "doc": "pmid-29762992",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a7",
+   "section": "labs",
+   "text": "Nước tiểu có protein, đái máu vi thể hoặc trụ hồng cầu.",
+   "doc": "pmid-29762992",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-than-lupus:ab29928",
    "section": "labs",
    "dimension": "investigations",
    "text": "Xét nghiệm giúp phát hiện creatinin tăng và protein niệu, dấu hiệu thường gặp của viêm thận lupus.",
    "doc": "pmid-29762992",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a2",
+   "section": "pathophysiology",
+   "text": "Cơ chế chính là quá mẫn typ III, tạo phức hợp miễn dịch.",
+   "doc": "pmid-29762992",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a3",
+   "section": "pathophysiology",
+   "text": "Tổn thương cả cầu thận, ống thận – mô kẽ và mạch máu.",
+   "doc": "pmid-29762992",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -46,6 +120,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-than-lupus:a10",
+   "section": "pharm",
+   "text": "Tất cả người bệnh nên dùng hydroxychloroquin trừ khi có chống chỉ định, kèm khám mắt định kỳ tìm độc tính võng mạc (câu trích không nêu liều).",
+   "doc": "pmid-29762992",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a12",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc phân loại mô bệnh học.",
+   "doc": "pmid-29762992",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-lupus:a9",
+   "section": "treatment_goals",
+   "text": "Loại mô bệnh học là căn cứ chính để điều trị.",
+   "doc": "pmid-29762992",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-than-lupus:ab29929",
    "section": "treatment_goals",
    "text": "Điều trị kịp thời là rất quan trọng để ngăn tiến triển đến suy thận giai đoạn cuối.",
@@ -55,6 +153,59 @@
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "viem-than-lupus:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-than-lupus:a2",
+    "viem-than-lupus:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "viem-than-lupus:a4",
+    "viem-than-lupus:a5"
+   ]
+  ],
+  "labs": [
+   [
+    "viem-than-lupus:ab29928",
+    "viem-than-lupus:a6",
+    "viem-than-lupus:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "viem-than-lupus:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "viem-than-lupus:vc24",
+    "viem-than-lupus:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-than-lupus:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "viem-than-lupus:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "viem-than-lupus:vc1",
+    "viem-than-lupus:a12"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "nhitw-2020",

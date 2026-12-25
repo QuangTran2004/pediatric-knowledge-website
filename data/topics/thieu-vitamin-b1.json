@@ -13,6 +13,31 @@
  "codes": {},
  "claims": [
   {
+   "key": "thieu-vitamin-b1:a5",
+   "section": "clinical",
+   "text": "Biểu hiện sớm gồm chán ăn, kích thích và giảm trí nhớ gần.",
+   "doc": "pmid-30725889",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a6",
+   "section": "clinical",
+   "text": "Muộn hơn là mất cảm giác ở chi và dấu hiệu suy tim.",
+   "warning": true,
+   "doc": "pmid-30725889",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a7",
+   "section": "clinical",
+   "text": "Thể khô có giảm phản xạ, rối loạn vận động và cảm giác đối xứng ở chi.",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-vitamin-b1:ab58896",
    "section": "clinical",
    "text": "Ảnh hưởng tim mạch, thần kinh và miễn dịch: beriberi ướt, beriberi khô hoặc hội chứng Wernicke-Korsakoff.",
@@ -28,6 +53,136 @@
    "doc": "pmid-30725889",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a12",
+   "section": "complications",
+   "text": "Biến chứng nặng ở thần kinh, tim mạch và miễn dịch, có thể đe dọa tính mạng.",
+   "warning": true,
+   "doc": "pmid-30725889",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a10",
+   "section": "differential",
+   "text": "Triệu chứng ban đầu không đặc hiệu nên chẩn đoán phân biệt rất rộng.",
+   "doc": "pmid-30725889",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a1",
+   "section": "etiology",
+   "text": "Trên thế giới, nguyên nhân chính là ăn thiếu, nhất là chế độ ăn chủ yếu gồm gạo xát trắng và ngũ cốc.",
+   "doc": "pmid-30725889",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a2",
+   "section": "etiology",
+   "text": "Nuôi dưỡng tĩnh mạch không đủ thiamin cũng gây thiếu.",
+   "warning": true,
+   "doc": "pmid-30725889",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a8",
+   "section": "labs",
+   "text": "Đáp ứng kích thích trên 25% cho thấy hoạt độ enzym bất thường.",
+   "doc": "pmid-30725889",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a9",
+   "section": "labs",
+   "text": "Có thể định lượng thiamin trong máu bằng sắc ký lỏng hiệu năng cao.",
+   "doc": "pmid-30725889",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a3",
+   "section": "pathophysiology",
+   "text": "Vitamin B1 xúc tác quá trình tạo năng lượng.",
+   "doc": "pmid-30725889",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a4",
+   "section": "pathophysiology",
+   "text": "Dự trữ cạn sau khoảng 4 tuần ngừng cung cấp.",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a13",
+   "section": "prognosis",
+   "text": "Tiên lượng tốt; đa số triệu chứng hết khi được bổ sung.",
+   "doc": "pmid-30725889",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:a11",
+   "section": "treatment_goals",
+   "text": "Người có nguy cơ phải được tiêm vitamin B1 trước hoặc cùng lúc với glucose, không chờ xét nghiệm.",
+   "warning": true,
+   "doc": "pmid-30725889",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "thieu-vitamin-b1:a1",
+    "thieu-vitamin-b1:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "thieu-vitamin-b1:a3",
+    "thieu-vitamin-b1:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "thieu-vitamin-b1:a5",
+    "thieu-vitamin-b1:a6",
+    "thieu-vitamin-b1:a7"
+   ]
+  ],
+  "labs": [
+   [
+    "thieu-vitamin-b1:a8",
+    "thieu-vitamin-b1:a9"
+   ]
+  ],
+  "differential": [
+   [
+    "thieu-vitamin-b1:a10"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "thieu-vitamin-b1:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "thieu-vitamin-b1:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "thieu-vitamin-b1:a13"
+   ]
+  ]
+ }
 }

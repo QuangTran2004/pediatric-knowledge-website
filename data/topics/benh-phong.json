@@ -87,11 +87,45 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-phong:a4",
+   "section": "classification",
+   "text": "Phân loại Ridley-Jopling dựa vào đáp ứng miễn dịch và số lượng vi khuẩn.",
+   "doc": "pmid-32644733",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-phong:ab47331",
    "section": "clinical",
    "text": "Chủ yếu tổn thương da, thần kinh ngoại biên, niêm mạc và mắt.",
    "doc": "pmid-32644733",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a9",
+   "section": "complications",
+   "text": "Biến chứng thần kinh có thể tổn thương mắt: liệt dây thần kinh sọ, mất cảm giác giác mạc và hở mi.",
+   "warning": true,
+   "doc": "pmid-32644733",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a6",
+   "section": "differential",
+   "text": "Mất cảm giác nhiệt và đau tại tổn thương kèm dây thần kinh dày giúp phân biệt với bệnh khác.",
+   "warning": true,
+   "doc": "pmid-32644733",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a1",
+   "section": "epidemiology",
+   "text": "Từ năm 2000, WHO tuyên bố loại trừ bệnh phong như một vấn đề y tế công cộng toàn cầu, khi tỷ lệ dưới 1/10 000 dân.",
+   "doc": "pmid-32644733",
+   "locator": "Epidemiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -109,8 +143,112 @@
    "doc": "pmid-32644733",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a2",
+   "section": "pathophysiology",
+   "text": "Bệnh được cho là lây chủ yếu qua giọt bắn hô hấp khi tiếp xúc gần, kéo dài.",
+   "doc": "pmid-32644733",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a3",
+   "section": "pathophysiology",
+   "text": "Khoảng 95% dân số có miễn dịch tự nhiên.",
+   "doc": "pmid-32644733",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a10",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc giai đoạn khi chẩn đoán, điều trị kịp thời và tuân thủ.",
+   "doc": "pmid-32644733",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a7",
+   "section": "treatment_goals",
+   "text": "Phác đồ WHO phối hợp dapson, clofazimin và rifampicin.",
+   "doc": "pmid-32644733",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a8",
+   "section": "warning",
+   "text": "Tránh thalidomid ở phụ nữ có thể mang thai vì gây quái thai.",
+   "warning": true,
+   "doc": "pmid-32644733",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:a5",
+   "section": "workup",
+   "text": "Sinh thiết toàn bộ bề dày da ở bờ tổn thương hoạt động, làm mô bệnh học và PCR.",
+   "doc": "pmid-32644733",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "benh-phong:vne27_1"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "benh-phong:ab47333",
+    "benh-phong:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "benh-phong:a2",
+    "benh-phong:a3"
+   ]
+  ],
+  "classification": [
+   [
+    "benh-phong:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "benh-phong:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "benh-phong:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "benh-phong:a7"
+   ]
+  ],
+  "warning": [
+   [
+    "benh-phong:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "benh-phong:vne27_27_29",
+    "benh-phong:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "benh-phong:a10"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

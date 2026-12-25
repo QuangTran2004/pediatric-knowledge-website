@@ -65,6 +65,32 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "hoi-chung-charge:a4",
+   "section": "clinical",
+   "text": "Biểu hiện gồm khuyết mắt, dị tật tim, teo cửa mũi sau, chậm lớn, bất thường sinh dục, dị dạng tai và điếc.",
+   "doc": "pmid-32644625",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a5",
+   "section": "clinical",
+   "text": "Trẻ sơ sinh có nhiều tình trạng đe dọa tính mạng, không đặt được ống thông dạ dày qua mũi do teo cửa mũi sau.",
+   "warning": true,
+   "doc": "pmid-32644625",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a10",
+   "section": "complications",
+   "text": "Biến chứng gồm nuốt khó, hít sặc, loét giác mạc và bong võng mạc.",
+   "warning": true,
+   "doc": "pmid-32644625",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-charge:ab46253",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -80,8 +106,128 @@
    "doc": "pmid-32644625",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a7",
+   "section": "differential",
+   "text": "Phân biệt với hội chứng Kabuki, Joubert, mắt mèo và các dị tật đơn độc.",
+   "doc": "pmid-32644625",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a1",
+   "section": "epidemiology",
+   "text": "Tỷ lệ khoảng 1/10 000 trẻ sinh ra.",
+   "doc": "pmid-32644625",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a2",
+   "section": "etiology",
+   "text": "Hay gặp nhất là đột biến gen CHD7.",
+   "doc": "pmid-32644625",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a6",
+   "section": "imaging",
+   "text": "Khảo sát gồm siêu âm tim, siêu âm bụng, X-quang ngực, chụp cắt lớp vi tính và cộng hưởng từ sọ.",
+   "doc": "pmid-32644625",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a3",
+   "section": "pathophysiology",
+   "text": "Bất thường ở mô có nguồn gốc mào thần kinh có thể gây hội chứng.",
+   "doc": "pmid-32644625",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a9",
+   "section": "pharm",
+   "text": "Còn ống động mạch và giảm máu lên phổi thì dùng prostaglandin để giữ ống mở (câu trích không nêu liều).",
+   "warning": true,
+   "doc": "pmid-32644625",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a11",
+   "section": "prognosis",
+   "text": "Trẻ nhũ nhi có dị tật nặng có nguy cơ bệnh nặng và tử vong cao.",
+   "warning": true,
+   "doc": "pmid-32644625",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-charge:a8",
+   "section": "treatment_goals",
+   "text": "Cấp cứu sơ sinh hay gặp nhất là tím do tim bẩm sinh hoặc teo cửa mũi sau hai bên.",
+   "warning": true,
+   "doc": "pmid-32644625",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "hoi-chung-charge:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "hoi-chung-charge:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-charge:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-charge:a4",
+    "hoi-chung-charge:a5"
+   ]
+  ],
+  "imaging": [
+   [
+    "hoi-chung-charge:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "hoi-chung-charge:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "hoi-chung-charge:a8"
+   ]
+  ],
+  "pharm": [
+   [
+    "hoi-chung-charge:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "hoi-chung-charge:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-charge:a11"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

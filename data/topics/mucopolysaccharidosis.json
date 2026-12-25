@@ -13,6 +13,106 @@
  "codes": {},
  "claims": [
   {
+   "key": "mucopolysaccharidosis:a1",
+   "section": "classification",
+   "text": "Typ II (hội chứng Hunter) là thể liên kết X do thiếu iduronat-2-sulfatase.",
+   "doc": "pmid-32809664",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a2",
+   "section": "classification",
+   "text": "Typ III tích lũy heparan sulfat.",
+   "doc": "pmid-31536183",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a4",
+   "section": "clinical",
+   "text": "Typ II thường biểu hiện ở tuổi trẻ em.",
+   "doc": "pmid-32809664",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a5",
+   "section": "clinical",
+   "text": "Khoảng hai phần ba người mắc typ II có tổn thương thần kinh.",
+   "warning": true,
+   "doc": "pmid-32809664",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a6",
+   "section": "clinical",
+   "text": "Typ III điển hình khởi phát sớm, tiến triển nhanh.",
+   "warning": true,
+   "doc": "pmid-31536183",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a11",
+   "section": "complications",
+   "text": "Biến chứng do tích lũy glycosaminoglycan và rối loạn chức năng mô.",
+   "warning": true,
+   "doc": "pmid-32809664",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a9",
+   "section": "differential",
+   "text": "Phân biệt với các typ khác và bệnh dự trữ lysosome gây mặt thô, tạng to.",
+   "doc": "pmid-32809664",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a3",
+   "section": "pathophysiology",
+   "text": "Glycosaminoglycan bình thường được thoái giáng lần lượt trong lysosome nhờ nhiều enzym.",
+   "doc": "pmid-32809664",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a12",
+   "section": "prognosis",
+   "text": "Số liệu sống còn cũ từ người chưa điều trị không nên áp dụng cho người được điều trị hiện nay.",
+   "doc": "pmid-32809664",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a10",
+   "section": "treatment_goals",
+   "text": "Typ II nên điều trị càng sớm càng tốt vì tổn thương đã có có thể không hồi phục.",
+   "warning": true,
+   "doc": "pmid-32809664",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a7",
+   "section": "workup",
+   "text": "Typ II: khẳng định bằng hoạt độ iduronat-2-sulfatase giảm và phân tích gen IDS.",
+   "doc": "pmid-32809664",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:a8",
+   "section": "workup",
+   "text": "Sàng lọc sơ sinh đo hoạt độ enzym trên giọt máu khô.",
+   "doc": "pmid-32809664",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "mucopolysaccharidosis:ab13411",
    "section": "classification",
    "text": "Typ I trước đây chia ba hội chứng (Hurler, Hurler-Scheie, Scheie) nhưng không có khác biệt sinh hóa rõ và lâm sàng chồng lấp.",
@@ -53,5 +153,52 @@
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "classification": [
+   [
+    "mucopolysaccharidosis:a1",
+    "mucopolysaccharidosis:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "mucopolysaccharidosis:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "mucopolysaccharidosis:a4",
+    "mucopolysaccharidosis:a5",
+    "mucopolysaccharidosis:a6"
+   ]
+  ],
+  "workup": [
+   [
+    "mucopolysaccharidosis:a7",
+    "mucopolysaccharidosis:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "mucopolysaccharidosis:a9"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "mucopolysaccharidosis:ab134118",
+    "mucopolysaccharidosis:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "mucopolysaccharidosis:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "mucopolysaccharidosis:a12"
+   ]
+  ]
+ }
 }

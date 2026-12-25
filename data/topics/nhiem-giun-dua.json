@@ -10,11 +10,61 @@
  "codes": {},
  "claims": [
   {
+   "key": "nhiem-giun-dua:a4",
+   "section": "clinical",
+   "text": "Đa số không triệu chứng hoặc chỉ nhẹ.",
+   "doc": "pmid-28613547",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a5",
+   "section": "clinical",
+   "text": "Khi có, hay gặp đau bụng, đầy bụng, buồn nôn, nôn, chán ăn và tiêu chảy từng đợt.",
+   "doc": "pmid-28613547",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a6",
+   "section": "clinical",
+   "text": "Trẻ em có thể chậm tăng trưởng và suy dinh dưỡng.",
+   "warning": true,
+   "doc": "pmid-28613547",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a13",
+   "section": "complications",
+   "text": "Biến chứng hay gặp ở người nhiễm nhiều giun, tái nhiễm hoặc điều trị muộn, nhất là trẻ em ở vùng lưu hành.",
+   "warning": true,
+   "doc": "pmid-28613547",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a9",
+   "section": "differential",
+   "text": "Triệu chứng trùng với nhiều bệnh tiêu hóa, gan mật và hô hấp.",
+   "doc": "pmid-28613547",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-giun-dua:ab35472",
    "section": "epidemiology",
    "text": "Gặp nhiều ở trẻ 5–15 tuổi, chủ yếu ở vùng nhiệt đới và cận nhiệt đới, vệ sinh kém.",
    "doc": "pmid-28613547",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a1",
+   "section": "etiology",
+   "text": "Do Ascaris lumbricoides, nhiễm khi nuốt trứng có phôi từ đất, thức ăn hoặc nước.",
+   "doc": "pmid-28613547",
+   "locator": "Etiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -24,6 +74,128 @@
    "doc": "pmid-28613547",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a7",
+   "section": "labs",
+   "text": "WHO khuyến cáo kỹ thuật Kato–Katz ở vùng lưu hành.",
+   "doc": "pmid-28613547",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a8",
+   "section": "labs",
+   "text": "Kỹ thuật này chỉ phát hiện 54–64% ca nhiễm trong một nghiên cứu.",
+   "doc": "pmid-28613547",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a2",
+   "section": "pathophysiology",
+   "text": "Trứng nở ở tá tràng, ấu trùng xuyên thành ruột rồi đến phổi trong khoảng 7–10 ngày.",
+   "doc": "pmid-28613547",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a3",
+   "section": "pathophysiology",
+   "text": "Ấu trùng phát triển trong phế nang gây viêm tạm thời.",
+   "doc": "pmid-28613547",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a11",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Albendazol 400 mg uống liều duy nhất là lựa chọn hàng đầu khi giun trưởng thành đã ở ruột (câu trích không nêu liều tối đa).",
+   "doc": "pmid-28613547",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a14",
+   "section": "prognosis",
+   "text": "Tiên lượng rất tốt khi điều trị đúng.",
+   "doc": "pmid-28613547",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a10",
+   "section": "treatment_goals",
+   "text": "Nên điều trị cả ca nhẹ hoặc không triệu chứng, để tránh biến chứng do giun di chuyển.",
+   "doc": "pmid-28613547",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:a12",
+   "section": "warning",
+   "text": "Thường hoãn thuốc trong giai đoạn ấu trùng ở phổi vì có thể làm nặng viêm phổi tăng bạch cầu ái toan.",
+   "warning": true,
+   "doc": "pmid-28613547",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "nhiem-giun-dua:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "nhiem-giun-dua:a2",
+    "nhiem-giun-dua:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "nhiem-giun-dua:a4",
+    "nhiem-giun-dua:a5",
+    "nhiem-giun-dua:a6"
+   ]
+  ],
+  "labs": [
+   [
+    "nhiem-giun-dua:a7",
+    "nhiem-giun-dua:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-giun-dua:a9"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "nhiem-giun-dua:a10"
+   ]
+  ],
+  "pharm": [
+   [
+    "nhiem-giun-dua:a11"
+   ]
+  ],
+  "warning": [
+   [
+    "nhiem-giun-dua:a12"
+   ]
+  ],
+  "complications": [
+   [
+    "nhiem-giun-dua:a13"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nhiem-giun-dua:a14"
+   ]
+  ]
+ }
 }

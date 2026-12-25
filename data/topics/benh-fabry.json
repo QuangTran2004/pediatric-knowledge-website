@@ -138,6 +138,81 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "benh-fabry:a10",
+   "section": "complications",
+   "text": "Biến chứng gồm tim to, rối loạn nhịp, giảm thính lực, chóng mặt và đục giác mạc hình xoáy.",
+   "warning": true,
+   "doc": "pmid-28613767",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a6",
+   "section": "differential",
+   "text": "Các bệnh cần phân biệt gồm đột quỵ và xơ cứng rải rác.",
+   "doc": "pmid-28613767",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a1",
+   "section": "epidemiology",
+   "text": "Tỷ lệ ở nam giới da trắng khoảng 1/17 000 đến 1/117 000.",
+   "doc": "pmid-28613767",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a9",
+   "section": "monitoring",
+   "text": "Hằng năm hỏi triệu chứng mới, làm công thức máu, chức năng thận và tìm protein niệu.",
+   "doc": "pmid-28613767",
+   "locator": "Pearls and Other Issues",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a2",
+   "section": "pathophysiology",
+   "text": "Xơ hóa, viêm và stress oxy hóa góp phần quan trọng.",
+   "doc": "pmid-28613767",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a11",
+   "section": "prognosis",
+   "text": "Sau đột quỵ lần đầu, nguy cơ tái phát cao hơn.",
+   "warning": true,
+   "doc": "pmid-28613767",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a7",
+   "section": "treatment_goals",
+   "text": "Nam mắc bệnh nên điều trị enzym thay thế ngay khi chẩn đoán, dù chưa có triệu chứng.",
+   "warning": true,
+   "doc": "pmid-28613767",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a4",
+   "section": "workup",
+   "text": "Đánh giá ban đầu gồm chức năng thận, cặn nước tiểu, điện tâm đồ và siêu âm tim.",
+   "doc": "pmid-28613767",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a3",
+   "section": "clinical",
+   "text": "Trẻ còn bị giảm tiết mồ hôi và tổn thương đặc trưng ở giác mạc.",
+   "doc": "pmid-20301469",
+   "locator": "Clinical Characteristics › Clinical Description › Classic Fabry Disease",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-fabry:ab14691",
    "section": "clinical",
    "text": "Thể kinh điển ở nam khởi phát từ tuổi nhỏ hoặc vị thành niên: từng cơn đau dữ dội đầu chi, u mạch sừng hóa ở da và rối loạn tiết mồ hôi.",
@@ -171,6 +246,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-fabry:a8",
+   "section": "pharm",
+   "text": "Enzym an toàn ở trẻ em (câu trích không nêu liều).",
+   "doc": "pmid-20301469",
+   "locator": "Management › Treatment of Manifestations › Targeted Therapies › Enzyme Replacement Therapy (ERT)",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-fabry:ab146911",
    "section": "pharm",
    "dimension": "preferred_treatment",
@@ -178,8 +261,71 @@
    "doc": "pmid-20301469",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-fabry:a5",
+   "section": "workup",
+   "text": "Nghĩ tới bệnh khi có hơn một dấu hiệu gợi ý, ở cả nam và nữ.",
+   "doc": "pmid-20301469",
+   "locator": "Diagnosis › Suggestive Findings",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "benh-fabry:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "benh-fabry:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "benh-fabry:ab14691",
+    "benh-fabry:a3"
+   ]
+  ],
+  "workup": [
+   [
+    "benh-fabry:a4",
+    "benh-fabry:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "benh-fabry:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "benh-fabry:a7"
+   ]
+  ],
+  "pharm": [
+   [
+    "benh-fabry:ab146911",
+    "benh-fabry:a8"
+   ]
+  ],
+  "monitoring": [
+   [
+    "benh-fabry:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "benh-fabry:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "benh-fabry:a11"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

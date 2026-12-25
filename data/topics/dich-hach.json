@@ -125,8 +125,128 @@
    "doc": "pmid-31751045",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a2",
+   "section": "clinical",
+   "text": "Hay gặp nhất là thể hạch, bắt đầu bằng vết bọ chét đốt, ủ bệnh 2–8 ngày.",
+   "doc": "pmid-31751045",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a3",
+   "section": "clinical",
+   "text": "Khoảng 25% có tổn thương da tại chỗ đốt: mụn mủ, mụn nước, sẩn hoặc vảy đen.",
+   "doc": "pmid-31751045",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a5",
+   "section": "differential",
+   "text": "Chẩn đoán phân biệt của từng thể rất rộng.",
+   "doc": "pmid-31751045",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a1",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn làm tắc ruột bọ chét, khiến bọ chét đốt nhiều hơn và truyền vi khuẩn mỗi lần đốt.",
+   "doc": "pmid-31751045",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a8",
+   "section": "pharm",
+   "text": "Thuốc hàng đầu là aminoglycosid, hay dùng gentamicin (câu trích không nêu liều).",
+   "doc": "pmid-31751045",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a9",
+   "section": "prognosis",
+   "text": "Không điều trị thì tiên lượng xấu ở mọi thể; dù điều trị vẫn phải dè dặt.",
+   "warning": true,
+   "doc": "pmid-31751045",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a6",
+   "section": "treatment_goals",
+   "text": "Thể phổi: phòng ngừa chuẩn và phòng ngừa giọt bắn trong 48 giờ sau khi bắt đầu kháng sinh.",
+   "warning": true,
+   "doc": "pmid-31751045",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a7",
+   "section": "treatment_goals",
+   "text": "Điều trị ngay khi nghi ngờ.",
+   "warning": true,
+   "doc": "pmid-31751045",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:a4",
+   "section": "workup",
+   "text": "Phải nghi ngờ cao mới chẩn đoán được.",
+   "doc": "pmid-31751045",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "pathophysiology": [
+   [
+    "dich-hach:a1"
+   ]
+  ],
+  "clinical": [
+   [
+    "dich-hach:a2",
+    "dich-hach:a3"
+   ]
+  ],
+  "workup": [
+   [
+    "dich-hach:a4"
+   ]
+  ],
+  "differential": [
+   [
+    "dich-hach:a5"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "dich-hach:a6",
+    "dich-hach:a7"
+   ]
+  ],
+  "pharm": [
+   [
+    "dich-hach:vn45",
+    "dich-hach:a8"
+   ]
+  ],
+  "prevention": [
+   [
+    "dich-hach:vn55"
+   ]
+  ],
+  "prognosis": [
+   [
+    "dich-hach:a9"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

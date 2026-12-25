@@ -85,6 +85,89 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-methanol:a5",
+   "section": "clinical",
+   "text": "Khám ở giai đoạn sớm thường không thấy gì.",
+   "warning": true,
+   "doc": "pmid-29489213",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a11",
+   "section": "complications",
+   "text": "Biến chứng gồm toan chuyển hóa, giảm thị lực vĩnh viễn, hôn mê, suy hô hấp và suy tuần hoàn.",
+   "warning": true,
+   "doc": "pmid-29489213",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a7",
+   "section": "differential",
+   "text": "Phân biệt với nguyên nhân khác gây toan chuyển hóa và ngộ độc các rượu độc khác.",
+   "doc": "pmid-29489213",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a1",
+   "section": "etiology",
+   "text": "Ngộ độc có thể qua uống, qua da hoặc hít.",
+   "doc": "pmid-29489213",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a2",
+   "section": "etiology",
+   "text": "Trẻ em có thể uống nhầm khi khám phá đồ vật.",
+   "warning": true,
+   "doc": "pmid-29489213",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a6",
+   "section": "labs",
+   "text": "Kết quả từ chỉ tăng khoảng trống áp lực thẩm thấu đến toan chuyển hóa tăng khoảng trống anion kèm tổn thương cơ quan.",
+   "doc": "pmid-29489213",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a3",
+   "section": "pathophysiology",
+   "text": "Methanol được hấp thu nhanh qua đường tiêu hóa.",
+   "doc": "pmid-29489213",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a4",
+   "section": "pathophysiology",
+   "text": "Chất chuyển hóa độc là acid formic, tạo ra nhờ alcohol dehydrogenase.",
+   "doc": "pmid-29489213",
+   "locator": "Pearls and Other Issues",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a9",
+   "section": "pharm",
+   "text": "Fomepizol ức chế alcohol dehydrogenase, là thuốc giải độc được chọn khi đến sớm (câu trích không nêu liều).",
+   "doc": "pmid-29489213",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a10",
+   "section": "pharm",
+   "text": "Không có fomepizol thì dùng ethanol, giữ nồng độ trong máu ít nhất 100 mg/dL (câu trích không nêu liều).",
+   "doc": "pmid-29489213",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-methanol:ab921356",
    "section": "pharm",
    "dimension": "antidote",
@@ -95,6 +178,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-methanol:a12",
+   "section": "prognosis",
+   "text": "Đến sớm và điều trị trước khi hình thành chất độc thường có tiên lượng tốt.",
+   "doc": "pmid-29489213",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-methanol:ab92131",
    "section": "prognosis",
    "text": "Một trong những rượu độc nguy hiểm nhất; tiếp xúc nhiều mà không điều trị thì bệnh tật và tử vong cao.",
@@ -102,8 +193,68 @@
    "doc": "pmid-29489213",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:a8",
+   "section": "treatment_goals",
+   "text": "Gồm hỗ trợ, fomepizol, ethanol và lọc máu.",
+   "doc": "pmid-29489213",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "ngo-doc-methanol:a1",
+    "ngo-doc-methanol:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ngo-doc-methanol:a3",
+    "ngo-doc-methanol:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "ngo-doc-methanol:vn8",
+    "ngo-doc-methanol:a5"
+   ]
+  ],
+  "labs": [
+   [
+    "ngo-doc-methanol:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "ngo-doc-methanol:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "ngo-doc-methanol:a8"
+   ]
+  ],
+  "pharm": [
+   [
+    "ngo-doc-methanol:ab921356",
+    "ngo-doc-methanol:a9",
+    "ngo-doc-methanol:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "ngo-doc-methanol:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "ngo-doc-methanol:a12"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

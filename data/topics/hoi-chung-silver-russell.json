@@ -80,6 +80,14 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "hoi-chung-silver-russell:a3",
+   "section": "clinical",
+   "text": "Trẻ hiếm khi bắt kịp tăng trưởng.",
+   "doc": "pmid-20301499",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-silver-russell:ab14990",
    "section": "clinical",
    "text": "Chậm tăng trưởng trong tử cung, sinh ra nhỏ so với tuổi thai, đầu tương đối to.",
@@ -96,12 +104,60 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-silver-russell:a1",
+   "section": "criteria",
+   "text": "Nghĩ tới bệnh khi có ít nhất bốn trong các tiêu chuẩn NH-CSS.",
+   "doc": "pmid-20301499",
+   "locator": "Diagnosis › Suggestive Findings",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:a2",
+   "section": "criteria",
+   "text": "Hai tiêu chuẩn phải có là đầu tương đối to khi sinh và trán dô.",
+   "doc": "pmid-20301499",
+   "locator": "Diagnosis › Establishing the Diagnosis › Clinical Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:a4",
+   "section": "differential",
+   "text": "Phân biệt với chậm phát triển trong tử cung và tầm vóc thấp do nguyên nhân khác.",
+   "doc": "pmid-20301499",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:a7",
+   "section": "monitoring",
+   "text": "Đánh dấu tăng trưởng trên biểu đồ phù hợp theo tuổi.",
+   "doc": "pmid-20301499",
+   "locator": "Management › Evaluations Following Initial Diagnosis · Table 5.",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:a6",
+   "section": "nonpharm",
+   "text": "Can thiệp sớm gồm hoạt động trị liệu, vật lý trị liệu, ngôn ngữ và tập ăn.",
+   "doc": "pmid-20301499",
+   "locator": "Management › Treatment of Manifestations › Developmental Delay / Intellectual Disability Management Issues",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-silver-russell:ab149913",
    "section": "nonpharm",
    "dimension": "preferred_treatment",
    "text": "Cần theo dõi đa chuyên khoa và can thiệp sớm, gồm chuyển nội tiết sớm.",
    "doc": "pmid-20301499",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:a5",
+   "section": "treatment_goals",
+   "text": "Đồng thuận quốc tế về xử trí đã được công bố.",
+   "doc": "pmid-20301499",
+   "locator": "Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -115,6 +171,40 @@
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "criteria": [
+   [
+    "hoi-chung-silver-russell:a1",
+    "hoi-chung-silver-russell:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-silver-russell:ab14990",
+    "hoi-chung-silver-russell:a3"
+   ]
+  ],
+  "differential": [
+   [
+    "hoi-chung-silver-russell:a4"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "hoi-chung-silver-russell:a5"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "hoi-chung-silver-russell:a6"
+   ]
+  ],
+  "monitoring": [
+   [
+    "hoi-chung-silver-russell:a7"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

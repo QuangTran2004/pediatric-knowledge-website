@@ -63,6 +63,98 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "hoi-chung-brugada:a3",
+   "section": "clinical",
+   "text": "Từ không có triệu chứng tới đột tử.",
+   "warning": true,
+   "doc": "pmid-30137852",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a4",
+   "section": "clinical",
+   "text": "Đột tử hay xảy ra khi ngủ.",
+   "warning": true,
+   "doc": "pmid-30137852",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a5",
+   "section": "clinical",
+   "text": "Trong người bị nhịp nhanh thất hoặc rung thất, khoảng 80% đã từng ngất.",
+   "warning": true,
+   "doc": "pmid-30137852",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a12",
+   "section": "complications",
+   "text": "Sau cấy máy khử rung, biến cố hay gặp nhất liên quan tới thiết bị.",
+   "doc": "pmid-30137852",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a1",
+   "section": "etiology",
+   "text": "Mức biểu hiện khác nhau và có người mang gen không mắc bệnh.",
+   "doc": "pmid-30137852",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a2",
+   "section": "pathophysiology",
+   "text": "Một giả thuyết cho rằng giảm chức năng kênh natri ở tim làm rối loạn tái cực ở thất phải.",
+   "doc": "pmid-30137852",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a13",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc người bệnh có triệu chứng hay không.",
+   "doc": "pmid-30137852",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a10",
+   "section": "treatment_goals",
+   "text": "Bước đầu là loại bỏ yếu tố khởi phát cơn bão điện học.",
+   "doc": "pmid-30137852",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a7",
+   "section": "workup",
+   "text": "Điện tâm đồ 12 chuyển đạo là bắt buộc.",
+   "doc": "pmid-30137852",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a8",
+   "section": "workup",
+   "text": "Ở trẻ em, nghiệm pháp thuốc âm tính có thể phải làm lại sau dậy thì.",
+   "doc": "pmid-30137852",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a6",
+   "section": "age_presentation",
+   "text": "Bệnh có thể biểu hiện bằng đột tử ở trẻ nhỏ.",
+   "warning": true,
+   "doc": "pmid-20301690",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-brugada:ab16901",
    "section": "age_presentation",
    "text": "Chủ yếu biểu hiện ở người lớn, nhưng tuổi chẩn đoán có thể từ nhũ nhi đến cao tuổi.",
@@ -89,11 +181,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-brugada:a9",
+   "section": "differential",
+   "text": "Phải nghĩ tới bệnh này trong mọi ca đột tử hoặc ngất ở người có tim cấu trúc bình thường.",
+   "warning": true,
+   "doc": "pmid-20301690",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-brugada:ab169014",
    "section": "genetics",
    "text": "Đa số di truyền trội trên nhiễm sắc thể thường; thể do gen KCNE5 liên kết X.",
    "doc": "pmid-20301690",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:a11",
+   "section": "monitoring",
+   "text": "Người có nguy cơ do gia đình nên ghi điện tâm đồ mỗi 1–2 năm từ lúc sinh.",
+   "doc": "pmid-20301690",
+   "locator": "Management › Surveillance",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -116,6 +225,62 @@
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "hoi-chung-brugada:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-brugada:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-brugada:a3",
+    "hoi-chung-brugada:a4",
+    "hoi-chung-brugada:a5"
+   ]
+  ],
+  "age_presentation": [
+   [
+    "hoi-chung-brugada:ab16901",
+    "hoi-chung-brugada:a6"
+   ]
+  ],
+  "workup": [
+   [
+    "hoi-chung-brugada:a7",
+    "hoi-chung-brugada:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "hoi-chung-brugada:a9"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "hoi-chung-brugada:a10"
+   ]
+  ],
+  "monitoring": [
+   [
+    "hoi-chung-brugada:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "hoi-chung-brugada:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-brugada:a13"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

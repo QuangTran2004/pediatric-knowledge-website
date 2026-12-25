@@ -34,6 +34,105 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a1",
+   "section": "classification",
+   "text": "Hội chứng thực bào máu gồm thể nguyên phát ở trẻ nhỏ và thể thứ phát kèm bệnh cấp như nhiễm khuẩn huyết hoặc ung thư máu.",
+   "doc": "pmid-32491708",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a5",
+   "section": "clinical",
+   "text": "Triệu chứng thường không đặc hiệu, giống nhiễm trùng nặng, ung thư và bệnh tự miễn.",
+   "warning": true,
+   "doc": "pmid-32491708",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a6",
+   "section": "criteria",
+   "text": "Tiêu chuẩn HLH-94 gồm sốt, giảm ít nhất 2 dòng tế bào máu, lách to, tăng triglycerid hoặc giảm fibrinogen.",
+   "doc": "pmid-32491708",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a8",
+   "section": "differential",
+   "text": "Triệu chứng dễ bị cho là do nhiễm khuẩn huyết hoặc ung thư đã biết.",
+   "warning": true,
+   "doc": "pmid-32491708",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a2",
+   "section": "etiology",
+   "text": "Thể nguyên phát do đột biến gen làm giảm tương tác giữa tế bào NK, lympho T CD8+ và tế bào trình diện kháng nguyên.",
+   "doc": "pmid-32491708",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a3",
+   "section": "etiology",
+   "text": "Yếu tố khởi phát hay gặp nhất ở trẻ em là nhiễm trùng, nhất là virus Epstein-Barr.",
+   "doc": "pmid-32491708",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a4",
+   "section": "pathophysiology",
+   "text": "Miễn dịch bẩm sinh mất điều hòa, chủ yếu ở tế bào NK và lympho T CD8+.",
+   "doc": "pmid-32491708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a10",
+   "section": "pharm",
+   "text": "Phác đồ HLH-94 phối hợp dexamethason và etoposid (câu trích không nêu liều).",
+   "doc": "pmid-32491708",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a11",
+   "section": "prognosis",
+   "text": "Trẻ không điều trị chắc chắn tử vong.",
+   "warning": true,
+   "doc": "pmid-32491708",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a12",
+   "section": "prognosis",
+   "text": "Với phác đồ trên, tỷ lệ sống 3 năm là 55%.",
+   "doc": "pmid-32491708",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a9",
+   "section": "treatment_goals",
+   "text": "Điều trị chính là ức chế miễn dịch và thuốc gây độc tế bào.",
+   "doc": "pmid-32491708",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:a7",
+   "section": "workup",
+   "text": "Thường phải sinh thiết hạch, tủy xương hoặc lách.",
+   "doc": "pmid-32491708",
+   "locator": "Histopathology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-hoat-hoa-dai-thuc-bao:ab76100",
    "section": "definition",
    "text": "Hội chứng tăng viêm toàn thân đe dọa tính mạng, có thể xuất hiện trong hầu hết bối cảnh viêm.",
@@ -61,6 +160,61 @@
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "classification": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a2",
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a5"
+   ]
+  ],
+  "criteria": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a6"
+   ]
+  ],
+  "workup": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:ab76106",
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a11",
+    "hoi-chung-hoat-hoa-dai-thuc-bao:a12"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

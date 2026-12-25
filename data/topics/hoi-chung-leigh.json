@@ -71,11 +71,44 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-leigh:a3",
+   "section": "clinical",
+   "text": "Thường mất đột ngột các kỹ năng đã có ở trẻ nhũ nhi hoặc trẻ nhỏ.",
+   "warning": true,
+   "doc": "pmid-20301352",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:a4",
+   "section": "clinical",
+   "text": "Triệu chứng thần kinh gồm giảm trương lực cơ, co cứng, loạn trương lực, yếu cơ và co giật.",
+   "doc": "pmid-20301352",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-leigh:ab13520",
    "section": "definition",
    "text": "Phổ Leigh do ADN ty thể thuộc nhóm bệnh thoái hóa thần kinh tiến triển do bất thường tạo năng lượng ở ty thể.",
    "doc": "pmid-20301352",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:a1",
+   "section": "etiology",
+   "text": "Phổ Leigh thường do biến thể ở gen trong nhân tế bào.",
+   "doc": "pmid-20301352",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:a2",
+   "section": "etiology",
+   "text": "Khoảng 70% người bệnh có thể do gen trong nhân.",
+   "doc": "pmid-20301352",
+   "locator": "Diagnosis › Establishing the Diagnosis › Molecular Genetic Testing › Option 1",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -96,6 +129,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-leigh:a5",
+   "section": "prognosis",
+   "text": "Khởi phát sau 2 tuổi thường tiến triển chậm hơn.",
+   "doc": "pmid-20301352",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-leigh:ab135218",
    "section": "warning",
    "dimension": "contraindication",
@@ -104,8 +145,49 @@
    "doc": "pmid-20301352",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:a6",
+   "section": "workup",
+   "text": "Tiêu chuẩn chẩn đoán phổ Leigh đã được công bố năm 2023.",
+   "doc": "pmid-20301352",
+   "locator": "Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:a7",
+   "section": "workup",
+   "text": "Sinh thiết cơ ít làm hơn ở trẻ em vì xâm lấn và phải gây mê toàn thân.",
+   "doc": "pmid-20301352",
+   "locator": "Diagnosis › Suggestive Findings",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "hoi-chung-leigh:a1",
+    "hoi-chung-leigh:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-leigh:a3",
+    "hoi-chung-leigh:a4"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-leigh:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "hoi-chung-leigh:a6",
+    "hoi-chung-leigh:a7"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

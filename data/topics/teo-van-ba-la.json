@@ -186,12 +186,88 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "teo-van-ba-la:a3",
+   "section": "clinical",
+   "text": "Triệu chứng tùy mức tắc đường ra phổi, thông liên thất và vị trí đại động mạch.",
+   "doc": "pmid-32119382",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a4",
+   "section": "clinical",
+   "text": "Có tắc đường ra phổi thì thường tím từ sơ sinh, nhất là khi ống động mạch đóng.",
+   "warning": true,
+   "doc": "pmid-32119382",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a5",
+   "section": "clinical",
+   "text": "Một số trẻ không tím nên dễ bị bỏ sót lúc sinh.",
+   "warning": true,
+   "doc": "pmid-32119382",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a12",
+   "section": "complications",
+   "text": "Mỗi giai đoạn phẫu thuật tạm thời đều có nhiều biến chứng ngắn hạn và dài hạn.",
+   "warning": true,
+   "doc": "pmid-32119382",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "teo-van-ba-la:ab938201",
    "section": "definition",
    "text": "Tim bẩm sinh tím do hoàn toàn không có van ba lá, nhĩ phải không thông với thất phải.",
    "warning": true,
    "doc": "pmid-32119382",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a8",
+   "section": "differential",
+   "text": "Phân biệt với teo van động mạch phổi đơn thuần và tứ chứng Fallot.",
+   "doc": "pmid-32119382",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a1",
+   "section": "etiology",
+   "text": "Do rối loạn phát triển van nhĩ – thất từ gối nội tâm mạc.",
+   "doc": "pmid-32119382",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a2",
+   "section": "pathophysiology",
+   "text": "Máu không qua được van ba lá nên thất phải kém phát triển.",
+   "doc": "pmid-32119382",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a10",
+   "section": "pharm",
+   "text": "Trẻ tím do hẹp động mạch phổi nặng phải dùng prostaglandin sớm sau sinh (câu trích không nêu liều).",
+   "warning": true,
+   "doc": "pmid-32119382",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a11",
+   "section": "pharm",
+   "text": "Suy tim do tăng tuần hoàn phổi có thể cần thuốc lợi tiểu (câu trích không nêu liều).",
+   "doc": "pmid-32119382",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -202,8 +278,83 @@
    "doc": "pmid-32119382",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a9",
+   "section": "treatment_goals",
+   "text": "Ban đầu tập trung ổn định trẻ.",
+   "doc": "pmid-32119382",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a6",
+   "section": "workup",
+   "text": "Nay đa số được chẩn đoán trước sinh, trung bình lúc 22 tuần.",
+   "doc": "pmid-32119382",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-van-ba-la:a7",
+   "section": "workup",
+   "text": "Trẻ chưa được chẩn đoán có thể phát hiện nhờ sàng lọc tim bẩm sinh nặng hoặc có tiếng thổi.",
+   "doc": "pmid-32119382",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "teo-van-ba-la:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "teo-van-ba-la:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "teo-van-ba-la:a3",
+    "teo-van-ba-la:a4",
+    "teo-van-ba-la:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "teo-van-ba-la:a6",
+    "teo-van-ba-la:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "teo-van-ba-la:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "teo-van-ba-la:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "teo-van-ba-la:a10",
+    "teo-van-ba-la:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "teo-van-ba-la:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "teo-van-ba-la:ab93824"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

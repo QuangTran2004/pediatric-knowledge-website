@@ -108,6 +108,23 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-mo-bao-langerhans:a4",
+   "section": "clinical",
+   "text": "Phát ban ở trẻ em dễ nhầm với viêm da dầu hoặc viêm da cơ địa đáp ứng kém.",
+   "warning": true,
+   "doc": "pmid-28613635",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a5",
+   "section": "clinical",
+   "text": "Tổn thương xương tiêu gặp ở tới 50%.",
+   "doc": "pmid-28613635",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-mo-bao-langerhans:ab36351",
    "section": "clinical",
    "text": "Có thể ở da, gan, ống tiêu hóa và cấu trúc thần kinh trung ương như xương sọ, tuyến yên.",
@@ -122,8 +139,115 @@
    "doc": "pmid-28613635",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a8",
+   "section": "differential",
+   "text": "Phân biệt với nhiễm Candida bẩm sinh, viêm da đầu chi ruột, lơ xê mi và u lympho.",
+   "doc": "pmid-28613635",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a1",
+   "section": "epidemiology",
+   "text": "Tỷ lệ tới 8,9 ca trên một triệu trẻ dưới 15 tuổi, tuổi trung vị lúc chẩn đoán là 3 tuổi.",
+   "doc": "pmid-28613635",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a2",
+   "section": "pathophysiology",
+   "text": "Tế bào tua gai trưởng thành tăng sinh đơn dòng, biểu hiện CD1a, CD207 và S100.",
+   "doc": "pmid-28613635",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a3",
+   "section": "pathophysiology",
+   "text": "Các tế bào này thu hút lympho T, bạch cầu ái toan và đại thực bào tạo thành u hạt.",
+   "doc": "pmid-28613635",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a10",
+   "section": "prognosis",
+   "text": "Nguy cơ thấp nếu chỉ ở da, hạch hoặc tuyến yên; nguy cơ cao nếu ở lách, gan, tủy xương hoặc phổi.",
+   "warning": true,
+   "doc": "pmid-28613635",
+   "locator": "Pearls and Other Issues",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a9",
+   "section": "treatment_goals",
+   "text": "Hướng điều trị phụ thuộc một hay nhiều cơ quan bị tổn thương.",
+   "doc": "pmid-28613635",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a6",
+   "section": "workup",
+   "text": "Phải sinh thiết tổn thương để khẳng định.",
+   "warning": true,
+   "doc": "pmid-28613635",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-mo-bao-langerhans:a7",
+   "section": "workup",
+   "text": "Xác định đột biến BRAF/MAPK/ERK ở mọi người bệnh.",
+   "doc": "pmid-28613635",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "benh-mo-bao-langerhans:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "benh-mo-bao-langerhans:a2",
+    "benh-mo-bao-langerhans:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "benh-mo-bao-langerhans:vngc_6",
+    "benh-mo-bao-langerhans:a4",
+    "benh-mo-bao-langerhans:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "benh-mo-bao-langerhans:a6",
+    "benh-mo-bao-langerhans:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "benh-mo-bao-langerhans:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "benh-mo-bao-langerhans:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "benh-mo-bao-langerhans:a10"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

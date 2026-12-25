@@ -42,11 +42,102 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "nang-ong-mat-chu:a3",
+   "section": "clinical",
+   "text": "Khoảng 85% không có triệu chứng.",
+   "warning": true,
+   "doc": "pmid-32491694",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a4",
+   "section": "clinical",
+   "text": "Trẻ em hay gặp vàng da, người lớn hay đau hạ sườn phải.",
+   "doc": "pmid-32491694",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a10",
+   "section": "complications",
+   "text": "Nguy cơ ung thư chung khoảng 5%, tăng theo tuổi.",
+   "warning": true,
+   "doc": "pmid-32491694",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nang-ong-mat-chu:ab16940",
    "section": "definition",
    "text": "Dị tật hiếm: giãn một hoặc nhiều đoạn đường mật ngoài gan hoặc trong gan.",
    "doc": "pmid-32491694",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a7",
+   "section": "differential",
+   "text": "Phân biệt với nang gan, giả nang tụy, teo tá tràng, nang mạc treo và nang đôi ống tiêu hóa.",
+   "doc": "pmid-32491694",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a1",
+   "section": "epidemiology",
+   "text": "Khoảng hai phần ba số ca được báo cáo ở Nhật Bản.",
+   "doc": "pmid-32491694",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a2",
+   "section": "etiology",
+   "text": "Nguyên nhân chính xác chưa rõ, có nhiều giả thuyết.",
+   "doc": "pmid-32491694",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a5",
+   "section": "imaging",
+   "text": "Xét nghiệm máu đơn thuần không đủ để chẩn đoán.",
+   "doc": "pmid-32491694",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a6",
+   "section": "imaging",
+   "text": "Xạ hình gan mật giúp phân biệt với teo đường mật ở trẻ sơ sinh.",
+   "doc": "pmid-32491694",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a9",
+   "section": "procedure",
+   "text": "Trẻ được chẩn đoán trước sinh, mổ cắt nang trước 1 tháng tuổi có nguy cơ xơ gan thấp hơn.",
+   "doc": "pmid-32491694",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a11",
+   "section": "prognosis",
+   "text": "Phân tích gộp 2904 ca cho thấy 11% bị ung thư.",
+   "warning": true,
+   "doc": "pmid-32491694",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nang-ong-mat-chu:a8",
+   "section": "treatment_goals",
+   "text": "Điều trị tùy typ nang và mức độ tổn thương gan mật.",
+   "doc": "pmid-32491694",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -58,5 +149,54 @@
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "epidemiology": [
+   [
+    "nang-ong-mat-chu:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "nang-ong-mat-chu:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "nang-ong-mat-chu:a3",
+    "nang-ong-mat-chu:a4"
+   ]
+  ],
+  "imaging": [
+   [
+    "nang-ong-mat-chu:a5",
+    "nang-ong-mat-chu:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "nang-ong-mat-chu:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "nang-ong-mat-chu:a8"
+   ]
+  ],
+  "procedure": [
+   [
+    "nang-ong-mat-chu:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "nang-ong-mat-chu:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nang-ong-mat-chu:a11"
+   ]
+  ]
+ }
 }
