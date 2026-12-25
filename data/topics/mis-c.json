@@ -272,5 +272,118 @@
    "to": 50
   }
  ],
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị hội chứng viêm đa hệ thống",
+   "for": "Trẻ em, theo Quyết định 2959/QĐ-BYT (2023)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt, viêm và rối loạn chức năng đa cơ quan, xuất hiện muộn sau nhiễm SARS-CoV-2",
+     "c": [
+      "mis-c:ab79760",
+      "mis-c:a5"
+     ]
+    },
+    {
+     "t": "Rối loạn chức năng tim mạch hoặc suy hô hấp?",
+     "c": [
+      "mis-c:a8",
+      "mis-c:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hồi sức, có thể cần thuốc tăng co bóp cơ tim",
+         "c": [
+          "mis-c:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi tại viện",
+         "c": [
+          "mis-c:vnc3_149"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "IVIG 2 g/kg, tối đa 100 g, dùng 1 lần hoặc chia 2 lần",
+     "c": [
+      "mis-c:vnc3_95"
+     ]
+    },
+    {
+     "t": "Methylprednisolon 1–2 mg/kg/ngày trong 1–3 ngày (nguồn không nêu liều tối đa)",
+     "c": [
+      "mis-c:vnc3_99"
+     ]
+    },
+    {
+     "t": "Aspirin 3–5 mg/kg/ngày; ngừng nếu tiểu cầu dưới 80 G/L (nguồn không nêu liều tối đa)",
+     "c": [
+      "mis-c:vnc3_116"
+     ]
+    },
+    {
+     "t": "Cải thiện?",
+     "c": [
+      "mis-c:vnc3_101"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điện tim, siêu âm tim nhắc lại mỗi 48 giờ trong giai đoạn cấp",
+         "c": [
+          "mis-c:vnc3_149"
+         ]
+        },
+        {
+         "t": "Không tiêm chủng trong vòng 90 ngày kể từ khi được chẩn đoán",
+         "c": [
+          "mis-c:vnc3_153"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Methylprednisolon 10–30 mg/kg/ngày, tối đa 1 g, trong 3 ngày",
+         "c": [
+          "mis-c:vnc3_101"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Kháng trị: tocilizumab, infliximab hoặc anakinra theo chuyên khoa",
+         "c": [
+          "mis-c:a9"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

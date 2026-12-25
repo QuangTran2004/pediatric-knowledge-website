@@ -31,6 +31,38 @@
  ],
  "claims": [
   {
+   "key": "drug:sotalol:adv0",
+   "section": "drug_adverse",
+   "text": "Hay dẫn tới ngừng thuốc nhất là mệt, nhịp tim chậm, gây loạn nhịp, khó thở và kéo dài khoảng QT.",
+   "warning": true,
+   "doc": "spl-1f33f900-0777-4a92-a7f7-00cf3d57d95c",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reactions leading to discontinuation of oral sotalol were: fatigue 4.6%, bradycardia 2.4%, proarrhythmia 2.2%, dyspnea 2%, and QT interval prolongation 1.4%.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:sotalol:int0",
+   "section": "drug_interaction",
+   "text": "Không nên phối hợp với thuốc chống loạn nhịp nhóm Ia và nhóm III khác; digoxin, diltiazem, verapamil và thuốc chẹn beta làm chậm thêm dẫn truyền nhĩ thất.",
+   "warning": true,
+   "doc": "spl-1f33f900-0777-4a92-a7f7-00cf3d57d95c",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Antiarrhythmics and Other QT Prolonging Drugs",
+   "quote": "Class Ia antiarrhythmic drugs such as disopyramide, quinidine and procainamide and other Class III drugs (for example, amiodarone) are not recommended as concomitant therapy with sotalol because of their potential to prolong refractoriness [see Warnings and Precautions (5.1)]. […] Digitalis glycosides, diltiazem, verapamil, and beta-blockers slow atrioventricular conduction and decrease heart rate.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:sotalol:mech0",
+   "section": "drug_mechanism",
+   "text": "Vừa chẹn beta giao cảm vừa kéo dài điện thế hoạt động của tim.",
+   "doc": "spl-1f33f900-0777-4a92-a7f7-00cf3d57d95c",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Sotalol has both beta-adrenoreceptor blocking (Vaughan Williams Class II) and cardiac action potential duration prolongation (Vaughan Williams Class III) antiarrhythmic properties.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:sotalol:prec0",
    "section": "drug_precaution",
    "text": "Nhãn ghi an toàn và hiệu quả ở trẻ em chưa được xác lập.",

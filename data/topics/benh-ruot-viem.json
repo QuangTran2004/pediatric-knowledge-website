@@ -312,5 +312,119 @@
    "to": 115
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ nghi bệnh ruột viêm",
+   "for": "Trẻ em và vị thành niên",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đau bụng tái diễn, tiêu chảy kéo dài, đi ngoài ra máu",
+     "c": [
+      "benh-ruot-viem:a9",
+      "benh-ruot-viem:a10"
+     ]
+    },
+    {
+     "t": "Loại trừ nhiễm trùng: cấy phân, tìm ký sinh trùng, độc tố Clostridioides difficile",
+     "c": [
+      "benh-ruot-viem:a11"
+     ]
+    },
+    {
+     "t": "Calprotectin trong phân, cộng hưởng từ",
+     "c": [
+      "benh-ruot-viem:a12",
+      "benh-ruot-viem:a13"
+     ]
+    },
+    {
+     "t": "Đặc điểm tổn thương?",
+     "c": [
+      "benh-ruot-viem:a2",
+      "benh-ruot-viem:a3"
+     ],
+     "if": [
+      {
+       "a": "Xuyên thành, bất kỳ đoạn nào",
+       "then": [
+        {
+         "t": "Bệnh Crohn",
+         "c": [
+          "benh-ruot-viem:a2"
+         ]
+        },
+        {
+         "t": "Dinh dưỡng đường ruột hoàn toàn 6–8 tuần, có thể 12 tuần",
+         "c": [
+          "benh-ruot-viem:vnv3_32",
+          "benh-ruot-viem:vnv3_39"
+         ]
+        },
+        {
+         "t": "Hiệu quả sau 2–4 tuần tuân thủ tốt?",
+         "c": [
+          "benh-ruot-viem:vnv3_36"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Tiếp tục, rồi điều trị duy trì",
+             "c": [
+              "benh-ruot-viem:vnv3_39",
+              "benh-ruot-viem:a15"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Xem xét corticosteroid toàn thân",
+             "c": [
+              "benh-ruot-viem:vnv3_36"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nông, lan tỏa ở đại tràng, chảy máu",
+       "then": [
+        {
+         "t": "Viêm loét đại tràng",
+         "c": [
+          "benh-ruot-viem:a3"
+         ]
+        },
+        {
+         "t": "Điều trị tấn công rồi duy trì tại chuyên khoa",
+         "c": [
+          "benh-ruot-viem:a15"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi hẹp ruột, rò, áp xe và nguy cơ ung thư đại trực tràng",
+     "c": [
+      "benh-ruot-viem:a16",
+      "benh-ruot-viem:a17"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

@@ -648,5 +648,106 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Chẩn đoán thấp tim theo tiêu chuẩn Jones sửa đổi",
+   "for": "Trẻ có bằng chứng nhiễm liên cầu nhóm A",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước hiện hành cho bệnh này; sơ đồ dựa trên y văn.",
+   "flow": [
+    {
+     "t": "Triệu chứng 2–4 tuần sau nhiễm liên cầu; trẻ có thể không nhớ đợt viêm họng",
+     "c": [
+      "thap-tim:a9",
+      "thap-tim:a10"
+     ]
+    },
+    {
+     "t": "Đợt đầu hay tái phát?",
+     "c": [
+      "thap-tim:a12",
+      "thap-tim:a13",
+      "thap-tim:a14"
+     ],
+     "if": [
+      {
+       "a": "Đợt đầu",
+       "then": [
+        {
+         "t": "Cần 2 tiêu chuẩn chính, hoặc 1 chính và 2 phụ",
+         "c": [
+          "thap-tim:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tái phát",
+       "then": [
+        {
+         "t": "Cần 2 tiêu chuẩn chính, hoặc 1 chính và 2 phụ, hoặc 3 phụ",
+         "c": [
+          "thap-tim:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Múa giật Sydenham hoặc viêm tim âm ỉ",
+       "then": [
+        {
+         "t": "Có thể chẩn đoán không cần đủ tiêu chuẩn; phải siêu âm tim",
+         "c": [
+          "thap-tim:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đủ tiêu chuẩn?",
+     "c": [
+      "thap-tim:a12",
+      "thap-tim:a17"
+     ],
+     "if": [
+      {
+       "a": "Đủ",
+       "then": [
+        {
+         "t": "Điều trị nội trú đợt đầu: diệt liên cầu, điều trị triệu chứng, dự phòng tái phát",
+         "c": [
+          "thap-tim:a17",
+          "thap-tim:a16"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Theo dõi bệnh van tim do thấp lâu dài",
+         "c": [
+          "thap-tim:a19"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt viêm khớp phản ứng sau liên cầu, viêm khớp nhiễm khuẩn, phản ứng thuốc",
+         "c": [
+          "thap-tim:a15"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

@@ -129,5 +129,38 @@
    "quote_lang": "vi",
    "scanned": true
   }
+ ],
+ "claims": [
+  {
+   "key": "drug:erythromycin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là rối loạn tiêu hóa tăng theo liều: buồn nôn, nôn, đau bụng, tiêu chảy, chán ăn.",
+   "doc": "spl-b455bbdb-a3f1-470f-aa5f-ed83ac2e228d",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "The most frequent side effects of oral erythromycin preparations are gastrointestinal and are dose-related. […] They include nausea, vomiting, abdominal pain, diarrhea and anorexia.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:erythromycin:int0",
+   "section": "drug_interaction",
+   "text": "Phản ứng nặng khi dùng cùng cơ chất của CYP3A4, như ngộ độc colchicin, tiêu cơ vân với simvastatin, lovastatin, atorvastatin.",
+   "warning": true,
+   "doc": "spl-b455bbdb-a3f1-470f-aa5f-ed83ac2e228d",
+   "locator": "WARNINGS › Drug Interactions",
+   "quote": "Serious adverse reactions have been reported in patients taking erythromycin concomitantly with CYP3A4 substrates. […] These include colchicine toxicity with colchicine; rhabdomyolysis with simvastatin, lovastatin, and atorvastatin; and hypotension with calcium channel blockers metabolized by CYP3A4 (e.g., verapamil, amlodipine, diltiazem) (see PRECAUTIONS – Drug Interactions).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:erythromycin:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn vào tiểu đơn vị 50S của ribosom, ức chế tổng hợp protein của vi khuẩn.",
+   "doc": "spl-b455bbdb-a3f1-470f-aa5f-ed83ac2e228d",
+   "locator": "CLINICAL PHARMACOLOGY › Microbiology › Mechanism of Action",
+   "quote": "Erythromycin acts by inhibition of protein synthesis by binding 50S ribosomal subunits of susceptible organisms.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
  ]
 }

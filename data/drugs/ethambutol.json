@@ -38,6 +38,17 @@
  ],
  "claims": [
   {
+   "key": "drug:ethambutol:adv0",
+   "section": "drug_adverse",
+   "text": "Có thể giảm thị lực, kể cả mù không hồi phục, do viêm dây thần kinh thị giác.",
+   "warning": true,
+   "doc": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "ETHAMBUTOL HCl may produce decreases in visual acuity, including irreversible blindness, which appear to be due to optic neuritis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:ethambutol:ci",
    "section": "drug_contraindication",
    "text": "Nhãn Hoa Kỳ chống chỉ định khi đã có viêm thần kinh thị giác, trừ khi cân nhắc lâm sàng cho phép, và ở người không nhận biết, báo được thay đổi thị lực như trẻ nhỏ.",
@@ -45,6 +56,26 @@
    "doc": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
    "locator": "CONTRAINDICATIONS",
    "quote": "It is also contraindicated in patients with known optic neuritis unless clinical judgment determines that it may be used. ETHAMBUTOL HCl is contraindicated in patients who are unable to appreciate and report visual side effects or changes in vision (e.g., young children, unconscious patients).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ethambutol:int0",
+   "section": "drug_interaction",
+   "text": "Thuốc kháng acid chứa nhôm hydroxyd phải uống cách ít nhất 4 giờ sau ethambutol.",
+   "doc": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "It is recommended to avoid concurrent administration of ethambutol with aluminum hydroxide containing antacids for at least 4 hours following ethambutol administration.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ethambutol:mech0",
+   "section": "drug_mechanism",
+   "text": "Có lẽ ức chế tổng hợp một số chất chuyển hóa, làm ngừng nhân lên và chết tế bào vi khuẩn.",
+   "doc": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
+   "locator": "CLINICAL PHARMACOLOGY",
+   "quote": "ETHAMBUTOL HCl appears to inhibit the synthesis of one or more metabolites, thus causing impairment of cell metabolism, arrest of multiplication, and cell death.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

@@ -54,12 +54,33 @@
  ],
  "claims": [
   {
+   "key": "drug:ganaxolon:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là buồn ngủ, sốt và tăng tiết nước bọt.",
+   "doc": "spl-d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reactions (an incidence of at least 5% and at least twice the rate of placebo) were somnolence, pyrexia, salivary hypersecretion, and seasonal allergy (Table 6).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:ganaxolon:dosi0",
    "section": "drug_dosing_note",
    "text": "Chỉ định: co giật do rối loạn thiếu CDKL5, từ 2 tuổi.",
    "doc": "spl-d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
    "locator": "1 INDICATIONS AND USAGE",
    "quote": "ZTALMY is indicated for the treatment of seizures associated with cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder (CDD) in patients 2 years of age and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ganaxolon:int0",
+   "section": "drug_interaction",
+   "text": "Thuốc ức chế UGT như acid valproic có thể làm tăng nồng độ; tránh dùng cùng thuốc cảm ứng CYP3A4 vừa hoặc mạnh.",
+   "warning": true,
+   "doc": "spl-d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Effect of UGT Inhibitors on ZTALMY",
+   "quote": "Concomitant use of ZTALMY and UGT inhibitors (e.g., valproic acid) may increase the exposure of ganaxolone, which may increase the risk of ZTALMY associated adverse reactions in patients who have titrated to a stable ZTALMY dosage. […] It is recommended to avoid concomitant use of strong or moderate CYP3A4 inducers with ZTALMY.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

@@ -214,5 +214,131 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ đau bụng cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho triệu chứng này; sơ đồ dựa trên hướng dẫn nước ngoài và y văn.",
+   "flow": [
+    {
+     "t": "Giảm đau thích hợp ngay; giảm đau không che lấp nguyên nhân nặng",
+     "c": [
+      "dau-bung-cap:rkabd1"
+     ]
+    },
+    {
+     "t": "Trẻ nặng, nghi viêm phúc mạc hoặc nhiễm khuẩn huyết?",
+     "c": [
+      "dau-bung-cap:a10",
+      "dau-bung-cap:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hồi sức song song với đánh giá; mời ngoại khoa, không chờ phim",
+         "c": [
+          "dau-bung-cap:a10"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Kháng sinh phổ rộng",
+         "c": [
+          "dau-bung-cap:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hỏi bệnh và khám quyết định thăm dò; đa số không cần xét nghiệm",
+         "c": [
+          "dau-bung-cap:a6",
+          "dau-bung-cap:rkabd2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dấu hiệu gợi ý?",
+     "c": [
+      "dau-bung-cap:a4",
+      "dau-bung-cap:a5",
+      "dau-bung-cap:rkabd3"
+     ],
+     "if": [
+      {
+       "a": "Nôn dịch mật, đi ngoài ra máu",
+       "then": [
+        {
+         "t": "Xoắn ruột trên nền ruột quay bất thường",
+         "c": [
+          "dau-bung-cap:a4"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đau từng cơn, dữ dội ở trẻ nhỏ",
+       "then": [
+        {
+         "t": "Lồng ruột: xem sơ đồ lồng ruột",
+         "c": [
+          "dau-bung-cap:a5",
+          "long-ruot:sym.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Nghi viêm ruột thừa",
+       "then": [
+        {
+         "t": "Trẻ nhỏ có thể không điển hình hoặc đã thủng",
+         "c": [
+          "dau-bung-cap:rkabd3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có khả năng mang thai",
+       "then": [
+        {
+         "t": "Phải loại trừ có thai",
+         "c": [
+          "dau-bung-cap:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không rõ",
+       "then": [
+        {
+         "t": "Tái khám nhiều lần để thấy dấu hiệu tiến triển",
+         "c": [
+          "dau-bung-cap:rkabd0"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

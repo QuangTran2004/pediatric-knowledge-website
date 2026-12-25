@@ -121,6 +121,16 @@
  ],
  "claims": [
   {
+   "key": "drug:cotrimoxazol:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là rối loạn tiêu hóa (buồn nôn, nôn, chán ăn) và phản ứng da dị ứng như phát ban, mày đay.",
+   "doc": "spl-c62086ea-ba15-40f5-8431-4639c60c9825",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "The most common adverse reactions are gastrointestinal disturbances (nausea, vomiting, anorexia) and allergic skin reactions (such as rash and urticaria).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:cotrimoxazol:u2m",
    "section": "drug_contraindication",
    "text": "Chống chỉ định ở trẻ dưới 2 tháng tuổi.",
@@ -139,6 +149,26 @@
    "doc": "spl-c62086ea-ba15-40f5-8431-4639c60c9825",
    "locator": "CONTRAINDICATIONS",
    "quote": "contraindicated in patients with a known hypersensitivity to trimethoprim or sulfonamides, in patients with a history of drug-induced immune thrombocytopenia with use of trimethoprim and/or sulfonamides, and in patients with documented megaloblastic anemia due to folate deficiency.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cotrimoxazol:int0",
+   "section": "drug_interaction",
+   "text": "Có thể kéo dài thời gian prothrombin ở người đang dùng warfarin.",
+   "doc": "spl-c62086ea-ba15-40f5-8431-4639c60c9825",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "It has been reported that sulfamethoxazole and trimethoprim may prolong the prothrombin time in patients who are receiving the anticoagulant warfarin.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cotrimoxazol:mech0",
+   "section": "drug_mechanism",
+   "text": "Sulfamethoxazol cạnh tranh với PABA, ức chế tổng hợp acid dihydrofolic; trimethoprim ức chế enzym dihydrofolat reductase của vi khuẩn.",
+   "doc": "spl-c62086ea-ba15-40f5-8431-4639c60c9825",
+   "locator": "CLINICAL PHARMACOLOGY › Microbiology",
+   "quote": "Sulfamethoxazole inhibits bacterial synthesis of dihydrofolic acid by competing with para-aminobenzoic acid (PABA). […] Trimethoprim blocks the production of tetrahydrofolic acid from dihydrofolic acid by binding to and reversibly inhibiting the required enzyme, dihydrofolate reductase.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

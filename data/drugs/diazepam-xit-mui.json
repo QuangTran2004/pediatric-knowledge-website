@@ -63,5 +63,38 @@
    "quote": "The recommended dose of VALTOCO nasal spray is 0.2 mg/kg to 0.5 mg/kg, depending on the patient's age and weight. […] Age (Years): 12 and older | Recommended Dose: 0.2 mg/kg […] Second Dose (if needed): A second dose, when required, may be administered after at least 4 hours after the initial dose.",
    "quote_lang": "en"
   }
+ ],
+ "claims": [
+  {
+   "key": "drug:diazepam-xit-mui:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là buồn ngủ, đau đầu và tiêu chảy.",
+   "doc": "spl-1a8bcc90-68fa-474d-832c-0df01e825f39",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most frequent adverse reactions (at least 4%) in the two double-blind, placebo-controlled studies were somnolence, headache, and diarrhea.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:diazepam-xit-mui:int0",
+   "section": "drug_interaction",
+   "text": "Dùng cùng opioid làm tăng nguy cơ ức chế hô hấp.",
+   "warning": true,
+   "doc": "spl-1a8bcc90-68fa-474d-832c-0df01e825f39",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Effect of Concomitant Use of Benzodiazepines and Opioids",
+   "quote": "The concomitant use of benzodiazepines and opioids increases the risk of respiratory depression because of actions at different receptor sites in the CNS that control respiration.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:diazepam-xit-mui:mech0",
+   "section": "drug_mechanism",
+   "text": "Cơ chế chưa rõ hoàn toàn, được cho là tăng dẫn truyền GABA.",
+   "doc": "spl-1a8bcc90-68fa-474d-832c-0df01e825f39",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "The exact mechanism of action for diazepam is not fully understood, but it is thought to involve potentiation of GABAergic neurotransmission resulting from binding at the benzodiazepine site of the GABAA receptor.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
  ]
 }

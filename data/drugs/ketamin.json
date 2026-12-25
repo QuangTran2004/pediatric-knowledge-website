@@ -85,6 +85,16 @@
  ],
  "claims": [
   {
+   "key": "drug:ketamin:adv0",
+   "section": "drug_adverse",
+   "text": "Tăng huyết áp, tăng nhịp tim, cũng có thể giảm; loạn nhịp; song thị, rung giật nhãn cầu, tăng nhãn áp.",
+   "doc": "spl-64a483f2-eb08-4993-84ce-9d8ddc757f2c",
+   "locator": "6 ADVERSE REACTIONS",
+   "quote": "Cardiovascular disorders: Elevated blood pressure, heart rate, and cardiac index; decreases in blood pressure and heart rate; arrhythmias; cardiac decompensation (in patients with suspected catecholamine depletion). […] Eye disorders: Diplopia, nystagmus, elevation in intraocular pressure.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:ketamin:cont1",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi tăng huyết áp đáng kể sẽ gây nguy hiểm cho người bệnh.",
@@ -103,6 +113,26 @@
    "doc": "spl-64a483f2-eb08-4993-84ce-9d8ddc757f2c",
    "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
    "quote": "Safety and effectiveness in pediatric patients below the age of 16 have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ketamin:int0",
+   "section": "drug_interaction",
+   "text": "Theophylin, aminophylin có thể làm hạ ngưỡng co giật; thuốc cường giao cảm và vasopressin làm tăng tác dụng giao cảm của ketamin.",
+   "doc": "spl-64a483f2-eb08-4993-84ce-9d8ddc757f2c",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.9 Drug Interactions",
+   "quote": "Theophylline or Aminophylline: Concomitant administration of ketamine hydrochloride injection and theophylline or aminophylline may lower the seizure threshold [see Drug Interactions (7.1)]. […] Sympathomimetics and Vasopressin: Sympathomimetics and vasopressin may enhance the sympathomimetic effects of ketamine [see Drug Interactions (7.2)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ketamin:mech0",
+   "section": "drug_mechanism",
+   "text": "Đối kháng không chọn lọc, không cạnh tranh thụ thể NMDA.",
+   "doc": "spl-64a483f2-eb08-4993-84ce-9d8ddc757f2c",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Ketamine hydrochloride injection, a racemic mixture of ketamine, is a non-selective, non-competitive antagonist of the N-methyl-D-aspartate (NMDA) receptor, an ionotropic glutamate receptor.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

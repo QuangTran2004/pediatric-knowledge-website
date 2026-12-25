@@ -138,6 +138,17 @@
  ],
  "claims": [
   {
+   "key": "drug:dabigatran:adv0",
+   "section": "drug_adverse",
+   "text": "Hay dẫn tới ngừng thuốc nhất là chảy máu và rối loạn tiêu hóa.",
+   "warning": true,
+   "doc": "spl-ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most frequent adverse reactions leading to discontinuation of PRADAXA Capsules were bleeding and gastrointestinal events (i.e., dyspepsia, nausea, upper abdominal pain, gastrointestinal hemorrhage, and diarrhea).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:dabigatran:dosi0",
    "section": "drug_dosing_note",
    "text": "Chỉ dùng viên nang từ 8 tuổi và khi trẻ nuốt được nguyên viên; dạng khác cho trẻ nhỏ hơn.",
@@ -145,6 +156,27 @@
    "doc": "spl-ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
    "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended PRADAXA Capsules Dosage for Pediatrics",
    "quote": "PRADAXA Capsules can be used in pediatric patients aged 8 to less than 18 years of age who are able to swallow the capsules whole. […] Other age-appropriate pediatric dosage forms of dabigatran etexilate are available for pediatric patients less than 8 years of age.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:dabigatran:int0",
+   "section": "drug_interaction",
+   "text": "Dùng cùng thuốc ức chế P-gp ở người suy thận làm tăng nồng độ dabigatran.",
+   "warning": true,
+   "doc": "spl-ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.5 Effect of P-gp Inducers and Inhibitors on Dabigatran Exposure",
+   "quote": "Concomitant use of P-gp inhibitors in patients with renal impairment is expected to produce increased exposure of dabigatran compared to that seen with either factor alone.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:dabigatran:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế trực tiếp, cạnh tranh thrombin, ngăn chuyển fibrinogen thành fibrin.",
+   "doc": "spl-ba74e3cd-b06f-4145-b284-5fd6b84ff3c9",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Dabigatran and its acyl glucuronides are competitive, direct thrombin inhibitors. […] Because thrombin (serine protease) enables the conversion of fibrinogen into fibrin during the coagulation cascade, its inhibition prevents the development of a thrombus.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

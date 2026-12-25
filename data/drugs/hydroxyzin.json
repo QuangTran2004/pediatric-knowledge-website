@@ -27,12 +27,43 @@
  ],
  "claims": [
   {
+   "key": "drug:hydroxyzin:adv0",
+   "section": "drug_adverse",
+   "text": "Thường nhẹ, thoáng qua; buồn ngủ có thể hết sau vài ngày hoặc khi giảm liều.",
+   "doc": "spl-be6a2f09-c0f3-44e2-aac3-37e3702b93f0",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "Side effects reported with the administration of hydrOXYzine hydrochloride are usually mild and transitory in nature. […] Central Nervous System: Drowsiness is usually transitory and may disappear in a few days of continued therapy or upon reduction of dose.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:hydroxyzin:cont0",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi quá mẫn với hydroxyzin, cetirizin hoặc levocetirizin.",
    "doc": "spl-be6a2f09-c0f3-44e2-aac3-37e3702b93f0",
    "locator": "CONTRAINDICATIONS",
    "quote": "Oral hydrOXYzine hydrochloride is contraindicated in patients with known hypersensitivity to hydrOXYzine hydrochloride products, and in patients with known hypersensitivity to cetirizine hydrochloride or levocetirizine hydrochloride.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:hydroxyzin:int0",
+   "section": "drug_interaction",
+   "text": "Phải giảm liều thuốc ức chế thần kinh trung ương dùng cùng.",
+   "warning": true,
+   "doc": "spl-be6a2f09-c0f3-44e2-aac3-37e3702b93f0",
+   "locator": "PRECAUTIONS",
+   "quote": "Therefore, when central nervous system depressants are administered concomitantly with hydrOXYzine their dosage should be reduced.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:hydroxyzin:mech0",
+   "section": "drug_mechanism",
+   "text": "Có lẽ ức chế một số vùng dưới vỏ của thần kinh trung ương.",
+   "doc": "spl-be6a2f09-c0f3-44e2-aac3-37e3702b93f0",
+   "locator": "CLINICAL PHARMACOLOGY",
+   "quote": "HydrOXYzine is not a cortical depressant, but its action may be due to a suppression of activity in certain key regions of the subcortical area of the central nervous system.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

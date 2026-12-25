@@ -33,6 +33,16 @@
  ],
  "claims": [
   {
+   "key": "drug:sirolimus:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp viêm miệng, tiêu chảy, đau bụng.",
+   "doc": "spl-a522b5e1-fe51-4eb8-9657-3b1d6af8dfd5",
+   "locator": "6 ADVERSE REACTIONS",
+   "quote": "The most common (≥20%) adverse reactions observed with sirolimus in the clinical study for the treatment of LAM are: stomatitis, diarrhea, abdominal pain, nausea, nasopharyngitis, acne, chest pain, peripheral edema, upper respiratory tract infection, headache, dizziness, myalgia, and hypercholesterolemia.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:sirolimus:dosi0",
    "section": "drug_dosing_note",
    "text": "Ghép thận: chỉ định từ 13 tuổi.",
@@ -40,6 +50,26 @@
    "doc": "spl-a522b5e1-fe51-4eb8-9657-3b1d6af8dfd5",
    "locator": "1 INDICATIONS AND USAGE › 1.1 Prophylaxis of Organ Rejection in Renal Transplantation",
    "quote": "Sirolimus oral solution is indicated for the prophylaxis of organ rejection in patients aged 13 years or older receiving renal transplants.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:sirolimus:int0",
+   "section": "drug_interaction",
+   "text": "Cannabidiol làm tăng nồng độ sirolimus; phải theo dõi sát và cân nhắc giảm liều.",
+   "doc": "spl-a522b5e1-fe51-4eb8-9657-3b1d6af8dfd5",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.21 Cannabidiol Drug Interactions",
+   "quote": "When cannabidiol and sirolimus are co-administered, closely monitor for an increase in sirolimus blood levels and for adverse reactions suggestive of sirolimus toxicity. […] A dose reduction of sirolimus should be considered as needed when sirolimus is co-administered with cannabidiol [see Dosage and Administration (2.5) and Drug Interactions (7.5)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:sirolimus:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế hoạt hóa, tăng sinh lympho T và ức chế tạo kháng thể.",
+   "doc": "spl-a522b5e1-fe51-4eb8-9657-3b1d6af8dfd5",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Sirolimus inhibits T-lymphocyte activation and proliferation that occurs in response to antigenic and cytokine (Interleukin [IL]-2, IL-4, and IL-15) stimulation by a mechanism that is distinct from that of other immunosuppressants. […] Sirolimus also inhibits antibody production.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

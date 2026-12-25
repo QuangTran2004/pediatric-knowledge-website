@@ -29,6 +29,37 @@
  ],
  "claims": [
   {
+   "key": "drug:glucarpidase:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là dị cảm, đỏ bừng mặt, buồn nôn và nôn.",
+   "doc": "spl-acaef5a6-b740-40e3-8ffe-74a75c74745c",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reactions (reported in >1%) were paresthesia, flushing, and nausea and/or vomiting.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:glucarpidase:int0",
+   "section": "drug_interaction",
+   "text": "Có thể làm giảm nồng độ leucovorin, ảnh hưởng tác dụng giải cứu.",
+   "warning": true,
+   "doc": "spl-acaef5a6-b740-40e3-8ffe-74a75c74745c",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Effects of VORAXAZE on Leucovorin",
+   "quote": "VORAXAZE can decrease leucovorin concentration, which may decrease the effect of leucovorin rescue unless leucovorin is dosed as recommended [see Dosage and Administration ( 2.2), Clinical Pharmacology ( 12.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:glucarpidase:mech0",
+   "section": "drug_mechanism",
+   "text": "Enzym tái tổ hợp thủy phân methotrexat và acid folic.",
+   "doc": "spl-acaef5a6-b740-40e3-8ffe-74a75c74745c",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Glucarpidase is a recombinant bacterial enzyme that hydrolyzes the carboxyl- terminal glutamate residue from folic acid and classical antifolates such as methotrexate.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:glucarpidase:prec0",
    "section": "drug_precaution",
    "text": "An toàn và hiệu quả đã được xác lập ở trẻ em.",

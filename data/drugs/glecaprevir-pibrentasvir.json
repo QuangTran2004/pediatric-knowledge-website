@@ -94,6 +94,16 @@
  ],
  "claims": [
   {
+   "key": "drug:glecaprevir-pibrentasvir:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là ngứa và mệt.",
+   "doc": "spl-7bf99777-0401-9095-8645-16c6e907fcc0",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reactions observed in greater than or equal to 5% of subjects receiving 12 weeks of treatment with MAVYRET were pruritus (17%), fatigue (12%), nausea (9%), asthenia (7%), and headache (6%).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:glecaprevir-pibrentasvir:cont1",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi suy gan vừa hoặc nặng, hoặc từng mất bù gan.",
@@ -111,6 +121,26 @@
    "doc": "spl-7bf99777-0401-9095-8645-16c6e907fcc0",
    "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Recommended Dosage in Pediatric Patients 3 Years of Age and Older",
    "quote": "Less than 20 kg | 150 mg/60 mg per day | Three 50 mg/20 mg packets of oral pellets once daily […] 20 kg to less than 30 kg | 200 mg/80 mg per day | Four 50 mg/20 mg packets of oral pellets once daily […] 30 kg to less than 45 kg | 250 mg/100 mg per day | Five 50 mg/20 mg packets of oral pellets once daily […] 45 kg and greater OR 12 years of age and older | 300 mg/120 mg per day | Three 100 mg/40 mg tablets once daily1 (see Recommended Dosage in Adults)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:glecaprevir-pibrentasvir:int0",
+   "section": "drug_interaction",
+   "text": "Có thể làm tăng nồng độ cơ chất của P-gp, BCRP, OATP1B1 và OATP1B3; thuốc ức chế các chất vận chuyển này làm tăng nồng độ của glecaprevir và pibrentasvir.",
+   "doc": "spl-7bf99777-0401-9095-8645-16c6e907fcc0",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Mechanisms for the Potential Effect of MAVYRET on Other Drugs",
+   "quote": "Coadministration with MAVYRET may increase plasma concentration of drugs that are substrates of P-gp, BCRP, OATP1B1 or OATP1B3. […] Coadministration of MAVYRET with drugs that inhibit hepatic P-gp, BCRP, or OATP1B1/3 may increase the plasma concentrations of glecaprevir and/or pibrentasvir.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:glecaprevir-pibrentasvir:mech0",
+   "section": "drug_mechanism",
+   "text": "Glecaprevir ức chế protease NS3/4A của virus viêm gan C.",
+   "doc": "spl-7bf99777-0401-9095-8645-16c6e907fcc0",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "Glecaprevir Glecaprevir is an inhibitor of the HCV NS3/4A protease, which is necessary for the proteolytic cleavage of the HCV encoded polyprotein (into mature forms of the NS3, NS4A, NS4B, NS5A, and NS5B proteins) and is essential for viral replication.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

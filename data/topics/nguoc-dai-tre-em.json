@@ -282,5 +282,134 @@
    "to": 14
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Khi nghi trẻ bị ngược đãi, xâm hại",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Ổn định và điều trị vấn đề cấp tính trước",
+     "c": [
+      "nguoc-dai-tre-em:a7"
+     ]
+    },
+    {
+     "t": "Khám từ đầu đến chân; cân nhắc ai có mặt khi hỏi bệnh",
+     "c": [
+      "nguoc-dai-tre-em:rkchi1",
+      "nguoc-dai-tre-em:vnxha_46"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu nghi ngờ?",
+     "c": [
+      "nguoc-dai-tre-em:a5",
+      "nguoc-dai-tre-em:vnxha_49_50_51_52",
+      "nguoc-dai-tre-em:vnxha_49_53"
+     ],
+     "list": [
+      {
+       "t": "Gãy xương ở trẻ chưa biết đi, gãy xương sườn, gãy nhiều xương ở nhiều thời điểm",
+       "c": [
+        "nguoc-dai-tre-em:a5"
+       ]
+      },
+      {
+       "t": "Tổn thương bộ phận sinh dục, bệnh lây truyền qua đường tình dục",
+       "c": [
+        "nguoc-dai-tre-em:vnxha_49_50_51_52"
+       ]
+      },
+      {
+       "t": "Lầm lì, ác mộng, hoảng sợ, đái dầm trở lại",
+       "c": [
+        "nguoc-dai-tre-em:vnxha_49_53"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Trao đổi ngay với bác sĩ có kinh nghiệm, báo cáo theo quy định",
+         "c": [
+          "nguoc-dai-tre-em:rkchi0"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Đường dây nóng 111 tư vấn, hỗ trợ trẻ bị bạo lực, xâm hại",
+         "c": [
+          "nguoc-dai-tre-em:vnxhb_16"
+         ]
+        },
+        {
+         "t": "Xâm hại tình dục trong 72 giờ, chấn thương đầu hoặc ngộ độc?",
+         "c": [
+          "nguoc-dai-tre-em:rkchi2"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Thăm dò khẩn, hội chẩn chuyên khoa ngay",
+             "c": [
+              "nguoc-dai-tre-em:rkchi2"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Bị hiếp dâm: dự phòng HIV tốt nhất trong 24 giờ, không muộn hơn 72 giờ",
+             "c": [
+              "nguoc-dai-tre-em:vnhp_13_23"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Chụp phim theo chỉ định, phân biệt với tai nạn",
+             "c": [
+              "nguoc-dai-tre-em:a5",
+              "nguoc-dai-tre-em:a6"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Hỏi trẻ có nơi ở an toàn không, trẻ khác trong nhà có nguy cơ không",
+         "c": [
+          "nguoc-dai-tre-em:vnxha_55_56_59"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ghi nhận và tiếp tục cảnh giác: bạo hành có thể nằm sau nhiều bệnh cảnh",
+         "c": [
+          "nguoc-dai-tre-em:rkchi1"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

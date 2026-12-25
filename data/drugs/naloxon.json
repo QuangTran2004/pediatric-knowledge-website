@@ -81,12 +81,33 @@
  ],
  "claims": [
   {
+   "key": "drug:naloxon:adv0",
+   "section": "drug_adverse",
+   "text": "Sau mổ có thể gặp tụt huyết áp, tăng huyết áp và loạn nhịp thất.",
+   "warning": true,
+   "doc": "spl-d04ae2d7-01b9-405d-bb7a-bf2d876ce26a",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "Postoperative The following adverse events have been associated with the use of naloxone hydrochloride in postoperative patients: hypotension, hypertension, ventricular tachycardia and fibrillation, dyspnea, pulmonary edema, and cardiac arrest.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:naloxon:inte0",
    "section": "drug_interaction",
    "text": "Cần liều naloxon lớn để đối kháng buprenorphin vì thuốc này tác dụng kéo dài.",
    "doc": "spl-d04ae2d7-01b9-405d-bb7a-bf2d876ce26a",
    "locator": "PRECAUTIONS › Drug Interactions",
    "quote": "Large doses of naloxone are required to antagonize buprenorphine since the latter has a long duration of action due to its slow rate of binding and subsequent slow dissociation from the opioid receptor.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:naloxon:mech0",
+   "section": "drug_mechanism",
+   "text": "Đối kháng tác dụng của opioid bằng cách cạnh tranh tại thụ thể opioid; cơ chế chưa được hiểu đầy đủ.",
+   "doc": "spl-d04ae2d7-01b9-405d-bb7a-bf2d876ce26a",
+   "locator": "CLINICAL PHARMACOLOGY",
+   "quote": "of naloxone hydrochloride is not fully understood, in vitro evidence suggests that naloxone hydrochloride antagonizes opioid effects by competing for the mu, kappa and sigma opiate receptor sites in the CNS, with the greatest affinity for the mu receptor.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

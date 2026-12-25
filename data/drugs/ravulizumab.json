@@ -276,6 +276,16 @@
  ],
  "claims": [
   {
+   "key": "drug:ravulizumab:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là nhiễm trùng đường hô hấp trên và đau đầu.",
+   "doc": "spl-a9a590d9-0217-43c7-908d-e62a71279791",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trial Experience",
+   "quote": "The most frequent adverse reactions (≥ 10%) with ULTOMIRIS were upper respiratory tract infection and headache.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:ravulizumab:cont1",
    "section": "drug_contraindication",
    "text": "Chống chỉ định bắt đầu khi đang nhiễm não mô cầu nặng chưa khỏi.",
@@ -293,6 +303,27 @@
    "doc": "spl-a9a590d9-0217-43c7-908d-e62a71279791",
    "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage for Intravenous Administration in Adult and Pediatric Patients with PNH or aHUS, and in Adult Patients with gMG, NMOSD, or IgAN",
    "quote": "The recommended intravenous (IV) ULTOMIRIS loading and maintenance dosing in adult and pediatric patients, one month of age or older weighing 5 kg or greater, with PNH or aHUS, or in adult patients with gMG, NMOSD or IgAN weighing 40 kg or greater, is based on the patient's body weight, as shown in Table 1, with maintenance doses administered every 4 or 8 weeks, starting 2 weeks after loading dose.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ravulizumab:int0",
+   "section": "drug_interaction",
+   "text": "Thay huyết tương, lọc huyết tương hoặc IVIG có thể làm giảm nồng độ ravulizumab.",
+   "warning": true,
+   "doc": "spl-a9a590d9-0217-43c7-908d-e62a71279791",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Plasma Exchange, Plasmapheresis, and Intravenous Immunoglobulins",
+   "quote": "Concomitant use of ULTOMIRIS with plasma exchange (PE), plasmapheresis (PP), or intravenous immunoglobulin (IVIg) treatment can reduce serum ravulizumab concentrations and requires a supplemental dose of ULTOMIRIS [see Dosage and Administration (2.5)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ravulizumab:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế bổ thể giai đoạn cuối, gắn đặc hiệu C5.",
+   "doc": "spl-a9a590d9-0217-43c7-908d-e62a71279791",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Ravulizumab-cwvz is a terminal complement inhibitor that specifically binds to the complement protein C5 with high affinity, thereby inhibiting its cleavage to C5a (the proinflammatory anaphylatoxin) and C5b (the initiating subunit of the membrane attack complex [MAC or C5b-9]) thus preventing MAC formation.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

@@ -332,6 +332,16 @@
  ],
  "claims": [
   {
+   "key": "drug:meropenem:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là đau đầu, buồn nôn, táo bón, tiêu chảy, thiếu máu và đau.",
+   "doc": "spl-12714f80-d6e5-4453-b66c-62f57c16ddfc",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Adverse Reactions from Clinical Trials",
+   "quote": "The most common adverse events occurring in greater than 5% of the patients were: headache (7.8%), nausea (7.8%), constipation (7%), diarrhea (7%), anemia (5.5%), and pain (5.1%).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:meropenem:ci",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi quá mẫn với meropenem, thuốc cùng nhóm, hoặc từng phản vệ với beta-lactam.",
@@ -339,6 +349,27 @@
    "doc": "spl-12714f80-d6e5-4453-b66c-62f57c16ddfc",
    "locator": "4 CONTRAINDICATIONS",
    "quote": "contraindicated in patients with known hypersensitivity to any component of this product or to other drugs in the same class or in patients who have demonstrated anaphylactic reactions to beta (β)-lactams.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:meropenem:int0",
+   "section": "drug_interaction",
+   "text": "Không nên dùng cùng probenecid; carbapenem làm giảm nồng độ acid valproic.",
+   "warning": true,
+   "doc": "spl-12714f80-d6e5-4453-b66c-62f57c16ddfc",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Probenecid",
+   "quote": "Co-administration of probenecid with meropenem is not recommended. […] Case reports in the literature have shown that co-administration of carbapenems, including meropenem, to patients receiving valproic acid or divalproex sodium results in a reduction in valproic acid concentrations.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:meropenem:mech0",
+   "section": "drug_mechanism",
+   "text": "Diệt khuẩn bằng cách ức chế tổng hợp thành tế bào.",
+   "doc": "spl-12714f80-d6e5-4453-b66c-62f57c16ddfc",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "The bactericidal activity of meropenem results from the inhibition of cell wall synthesis.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

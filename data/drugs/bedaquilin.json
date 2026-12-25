@@ -93,5 +93,39 @@
    "quote": "Body Weight: Greater than or equal to 30 kg | Dosage Recommendation / Weeks 1 and 2: 400 mg (4 of the 100 mg tablets OR 20 of the 20 mg tablets) orally once daily | Dosage Recommendation / Weeks 3 to 24 At least 48 hours between doses: 200 mg (2 of the 100 mg tablets OR 10 of the 20 mg tablets) orally three times per week",
    "quote_lang": "en"
   }
+ ],
+ "claims": [
+  {
+   "key": "drug:bedaquilin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp kéo dài khoảng QT, buồn nôn, nôn, đau khớp và tăng transaminase.",
+   "warning": true,
+   "doc": "spl-1534c9ae-4948-4cf4-9f66-222a99db6d0e",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Studies Experience",
+   "quote": "The most common adverse reactions reported in 10% or more patients in the 40-week SIRTURO arm were QTc prolongation, nausea, vomiting, arthralgia, transaminases increased, abdominal pain, pruritus, dizziness, headache, chest pain, rash, insomnia, dry skin, and palpitations.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:bedaquilin:int0",
+   "section": "drug_interaction",
+   "text": "Tránh dùng cùng thuốc cảm ứng CYP3A4 vừa hoặc mạnh như efavirenz, rifampicin vì làm giảm hiệu quả.",
+   "warning": true,
+   "doc": "spl-1534c9ae-4948-4cf4-9f66-222a99db6d0e",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.5 Drug Interactions",
+   "quote": "CYP3A4 Inducers Coadministration of SIRTURO with a moderate or strong CYP3A4 inducer decreases the systemic exposure of bedaquiline and may reduce the therapeutic effect of SIRTURO. […] Avoid coadministration of SIRTURO with moderate or strong CYP3A4 inducers, such as efavirenz and rifamycins (i.e., rifampin, rifapentine and rifabutin) [see Drug Interactions (7.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:bedaquilin:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế ATP synthase của vi khuẩn lao.",
+   "doc": "spl-1534c9ae-4948-4cf4-9f66-222a99db6d0e",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "SIRTURO is a diarylquinoline antimycobacterial drug that inhibits mycobacterial ATP (adenosine 5'- triphosphate) synthase, by binding to subunit c of the enzyme that is essential for the generation of energy in M. tuberculosis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
  ]
 }

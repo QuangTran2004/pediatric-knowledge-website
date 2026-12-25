@@ -262,5 +262,98 @@
    "to": 75
   }
  ],
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm mũi dị ứng",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Hắt hơi, ngạt, ngứa, chảy mũi trong; chẩn đoán bằng hỏi bệnh và khám",
+     "c": [
+      "viem-mui-di-ung:vb0",
+      "viem-mui-di-ung:a8"
+     ]
+    },
+    {
+     "t": "Dưới 2 tuổi?",
+     "c": [
+      "viem-mui-di-ung:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm hẹp lỗ mũi sau, suy giảm miễn dịch",
+         "c": [
+          "viem-mui-di-ung:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tránh yếu tố khởi phát",
+         "c": [
+          "viem-mui-di-ung:a10"
+         ]
+        },
+        {
+         "t": "Corticosteroid xịt mũi là điều trị đầu tay",
+         "c": [
+          "viem-mui-di-ung:ab42136",
+          "viem-mui-di-ung:vnd6_54"
+         ]
+        },
+        {
+         "t": "Kháng histamin uống: hiệu lực thấp hơn",
+         "c": [
+          "viem-mui-di-ung:vnd6_50"
+         ]
+        },
+        {
+         "t": "Đáp ứng?",
+         "c": [
+          "viem-mui-di-ung:a8"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Tiếp tục tránh dị nguyên",
+             "c": [
+              "viem-mui-di-ung:a11"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Test dị ứng, xem lại chẩn đoán",
+             "c": [
+              "viem-mui-di-ung:a8"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

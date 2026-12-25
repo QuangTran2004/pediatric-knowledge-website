@@ -61,6 +61,17 @@
  ],
  "claims": [
   {
+   "key": "drug:calcitriol:adv0",
+   "section": "drug_adverse",
+   "text": "Tương tự dấu hiệu dùng quá nhiều vitamin D.",
+   "warning": true,
+   "doc": "spl-d1013494-bf62-4e68-9f0c-e6571137f20f",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "Since Rocaltrol is believed to be the active hormone which exerts vitamin D activity in the body, adverse effects are, in general, similar to those encountered with excessive vitamin D intake, i.e., hypercalcemia syndrome or calcium intoxication, depending on the severity and duration of hypercalcemia (see WARNINGS).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:calcitriol:cont0",
    "section": "drug_contraindication",
    "text": "Không dùng khi tăng calci máu hoặc có dấu hiệu ngộ độc vitamin D.",
@@ -68,6 +79,16 @@
    "doc": "spl-d1013494-bf62-4e68-9f0c-e6571137f20f",
    "locator": "CONTRAINDICATIONS",
    "quote": "Rocaltrol should not be given to patients with hypercalcemia or evidence of vitamin D toxicity.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:calcitriol:int0",
+   "section": "drug_interaction",
+   "text": "Cholestyramin có thể làm giảm hấp thu vitamin tan trong dầu.",
+   "doc": "spl-d1013494-bf62-4e68-9f0c-e6571137f20f",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "Cholestyramine Cholestyramine has been reported to reduce intestinal absorption of fat-soluble vitamins; as such it may impair intestinal absorption of Rocaltrol (see WARNINGS and PRECAUTIONS: General).",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

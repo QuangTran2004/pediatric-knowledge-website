@@ -159,6 +159,37 @@
  ],
  "claims": [
   {
+   "key": "drug:clindamycin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là phát ban dạng sởi mức độ nhẹ đến vừa.",
+   "doc": "spl-44fa506b-90ac-42de-831b-5f3f1a500fc0",
+   "locator": "6 ADVERSE REACTIONS",
+   "quote": "Generalized mild to moderate morbilliform-like skin rashes are the most frequently reported of all adverse reactions.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:clindamycin:int0",
+   "section": "drug_interaction",
+   "text": "Có thể làm tăng tác dụng của thuốc giãn cơ, nên tránh dùng cùng.",
+   "warning": true,
+   "doc": "spl-44fa506b-90ac-42de-831b-5f3f1a500fc0",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Neuromuscular Blocking Agents",
+   "quote": "Clindamycin has been shown to have neuromuscular blocking properties that may enhance the action of other neuromuscular blocking agents. […] Therefore, it should be avoided in patients receiving such agents.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:clindamycin:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn vào tiểu đơn vị 50S của ribosom, ức chế tổng hợp protein của vi khuẩn.",
+   "doc": "spl-44fa506b-90ac-42de-831b-5f3f1a500fc0",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology › Mechanism of Action",
+   "quote": "Clindamycin inhibits bacterial protein synthesis by binding to the 23S RNA of the 50S subunit of the ribosome.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:clindamycin:neon0",
    "section": "drug_neonatal",
    "text": "Trẻ có tuổi sau kinh chót đến 40 tuần: nhãn có bảng liều riêng.",

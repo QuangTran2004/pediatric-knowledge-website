@@ -66,5 +66,39 @@
    "quote": "For pediatric patients with pJIA, either administer ORENCIA as an intravenous infusion (only patients 6 years of age and older) or as a subcutaneous injection (only patients 2 years of age and older) [see Use in Specific Populations (8.4)]. […] Body Weight of Pediatric Patient: 25 to less than 50 kg | Dose (once weekly): 87.5 mg",
    "quote_lang": "en"
   }
+ ],
+ "claims": [
+  {
+   "key": "drug:abatacept:adv0",
+   "section": "drug_adverse",
+   "text": "Hay dẫn tới ngừng hoặc gián đoạn thuốc nhất là nhiễm trùng.",
+   "warning": true,
+   "doc": "spl-0836c6ac-ee37-5640-2fed-a3185a0b16eb",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience › Adverse Reactions in Adult Patients with RA",
+   "quote": "The adverse reactions most frequently resulting in clinical intervention (interruption or discontinuation of ORENCIA) were due to infection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:abatacept:int0",
+   "section": "drug_interaction",
+   "text": "Không nên dùng cùng thuốc kháng TNF vì tăng nguy cơ nhiễm trùng nặng.",
+   "warning": true,
+   "doc": "spl-0836c6ac-ee37-5640-2fed-a3185a0b16eb",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Immunosuppressants",
+   "quote": "Concomitant administration of a TNF antagonist with ORENCIA has been associated with an increased risk of serious infections and no significant additional efficacy over use of the TNF antagonists alone. […] Concurrent therapy with ORENCIA and TNF antagonists is not recommended [see Warnings and Precautions (5.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:abatacept:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn CD80 và CD86, ức chế hoạt hóa lympho T.",
+   "doc": "spl-0836c6ac-ee37-5640-2fed-a3185a0b16eb",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Abatacept, a selective costimulation modulator, inhibits T-cell (T lymphocyte) activation by binding to CD80 and CD86, thereby blocking interaction with CD28.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
  ]
 }

@@ -295,5 +295,140 @@
    "to": 55
   }
  ],
+ "figures": [
+  {
+   "id": "nhan-biet",
+   "kind": "EMERGENCY",
+   "title": "Nhận biết suy hô hấp nặng",
+   "for": "Trẻ em, theo Quyết định 3312/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Có dấu hiệu giai đoạn nặng hoặc cuối?",
+     "c": [
+      "suy-ho-hap-cap:vn29",
+      "suy-ho-hap-cap:vn35",
+      "suy-ho-hap-cap:vn37",
+      "suy-ho-hap-cap:vn21"
+     ],
+     "list": [
+      {
+       "t": "Thở rên",
+       "c": [
+        "suy-ho-hap-cap:vn29"
+       ]
+      },
+      {
+       "t": "Tím tái",
+       "c": [
+        "suy-ho-hap-cap:vn37"
+       ]
+      },
+      {
+       "t": "Nhịp tim chậm",
+       "c": [
+        "suy-ho-hap-cap:vn35"
+       ]
+      },
+      {
+       "t": "Nhịp thở chậm sau một thời gian gắng sức",
+       "c": [
+        "suy-ho-hap-cap:vn21"
+       ]
+      },
+      {
+       "t": "Kích thích vật vã hoặc li bì",
+       "c": [
+        "suy-ho-hap-cap:vn39"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị ngay lập tức",
+         "c": [
+          "suy-ho-hap-cap:vn3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đánh giá mức gắng sức: co rút cơ liên sườn, hạ sườn, hõm ức",
+         "c": [
+          "suy-ho-hap-cap:vn23"
+         ],
+         "list": [
+          {
+           "t": "Tiếng thở to hay nhỏ không tương ứng độ nặng",
+           "c": [
+            "suy-ho-hap-cap:vn28"
+           ]
+          },
+          {
+           "t": "Rút lõm lồng ngực mất đi có thể vì trẻ đã kiệt sức",
+           "c": [
+            "suy-ho-hap-cap:vn25"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tăng cung cấp oxy, giảm tiêu thụ oxy",
+     "c": [
+      "suy-ho-hap-cap:a8"
+     ]
+    },
+    {
+     "t": "Thâm nhiễm phổi hai bên không do tim, PaO₂/FiO₂ dưới 300 mmHg?",
+     "c": [
+      "suy-ho-hap-cap:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hội chứng suy hô hấp cấp; nặng khi từ 100 mmHg trở xuống",
+         "c": [
+          "suy-ho-hap-cap:a5",
+          "suy-ho-hap-cap:a6"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Thở máy, tránh thừa dịch, bảo đảm dinh dưỡng",
+         "c": [
+          "suy-ho-hap-cap:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị theo nguyên nhân, đánh giá lại thường xuyên",
+         "c": [
+          "suy-ho-hap-cap:vn43"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

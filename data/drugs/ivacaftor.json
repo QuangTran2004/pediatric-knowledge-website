@@ -70,5 +70,38 @@
    "quote": "Age: 2 months to less than 4 months | Body Weight (kg): 3 kg or greater | KALYDECO Dosage: One packet (containing 13.4 mg ivacaftor) every 12 hours",
    "quote_lang": "en"
   }
+ ],
+ "claims": [
+  {
+   "key": "drug:ivacaftor:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là đau đầu, nhiễm trùng đường hô hấp trên và ngạt mũi.",
+   "doc": "spl-0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reactions in the 221 patients treated with KALYDECO were headache (17%), upper respiratory tract infection (16%), nasal congestion (16%), nausea (10%), rash (10%), rhinitis (6%), dizziness (5%), arthralgia (5%), and bacteria in sputum (5%).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ivacaftor:int0",
+   "section": "drug_interaction",
+   "text": "Phải giảm liều khi dùng cùng thuốc ức chế mạnh CYP3A.",
+   "warning": true,
+   "doc": "spl-0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Inhibitors of CYP3A",
+   "quote": "Based on simulations of these results, a reduction of the KALYDECO dosage is recommended for patients aged 6 months and older taking concomitant strong CYP3A inhibitors, such as ketoconazole, itraconazole, posaconazole, voriconazole, telithromycin, and clarithromycin.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ivacaftor:mech0",
+   "section": "drug_mechanism",
+   "text": "Tăng hoạt động của kênh clorid CFTR trên bề mặt tế bào biểu mô.",
+   "doc": "spl-0ab0c9f8-3eee-4e0f-9f3f-c1e16aaffe25",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Ivacaftor is a potentiator of the CFTR protein. […] The CFTR protein is a chloride channel present at the surface of epithelial cells in multiple organs.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
  ]
 }

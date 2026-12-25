@@ -73,6 +73,16 @@
  ],
  "claims": [
   {
+   "key": "drug:clarithromycin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất ở cả người lớn và trẻ em là đau bụng, tiêu chảy, buồn nôn và nôn.",
+   "doc": "spl-22457862-0f88-4be8-b507-1c8f264269f2",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "Based on pooled data across all indications, the most frequent adverse reactions for both adult and pediatric populations observed in clinical trials are abdominal pain, diarrhea, nausea, vomiting and dysgeusia.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:clarithromycin:ci",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi quá mẫn với clarithromycin, erythromycin hoặc macrolid khác; không dùng cùng cisaprid và pimozid.",
@@ -80,6 +90,27 @@
    "doc": "spl-22457862-0f88-4be8-b507-1c8f264269f2",
    "locator": "4 CONTRAINDICATIONS › 4.1 Hypersensitivity",
    "quote": "contraindicated in patients with a known hypersensitivity to clarithromycin, erythromycin, or any of the macrolide antibacterial drugs […] Concomitant administration of clarithromycin with cisapride and pimozide is contraindicated",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:clarithromycin:int0",
+   "section": "drug_interaction",
+   "text": "Ức chế CYP3A, làm tăng nồng độ các thuốc chuyển hóa chủ yếu qua enzym này.",
+   "warning": true,
+   "doc": "spl-22457862-0f88-4be8-b507-1c8f264269f2",
+   "locator": "7 DRUG INTERACTIONS",
+   "quote": "Co-administration of clarithromycin is known to inhibit CYP3A, and a drug primarily metabolized by CYP3A may be associated with elevations in drug concentrations that could increase or prolong both therapeutic and adverse effects of the concomitant drug.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:clarithromycin:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn vào tiểu đơn vị 50S của ribosom vi khuẩn, ức chế tổng hợp protein.",
+   "doc": "spl-22457862-0f88-4be8-b507-1c8f264269f2",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "Clarithromycin exerts its antibacterial action by binding to the 50S ribosomal subunit of susceptible bacteria resulting in inhibition of protein synthesis.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

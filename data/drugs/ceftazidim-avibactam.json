@@ -103,6 +103,36 @@
  ],
  "claims": [
   {
+   "key": "drug:ceftazidim-avibactam:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là buồn nôn và tiêu chảy.",
+   "doc": "spl-d9c2803f-dc9c-4b19-b4a3-8303bc8c15fd",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trial s Experience",
+   "quote": "The most common adverse reactions occurring in 3% of cUTI patients treated with AVYCAZ were nausea and diarrhea.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ceftazidim-avibactam:int0",
+   "section": "drug_interaction",
+   "text": "Không nên dùng cùng probenecid vì có thể làm giảm thải avibactam.",
+   "doc": "spl-d9c2803f-dc9c-4b19-b4a3-8303bc8c15fd",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Probenecid",
+   "quote": "As a potent OAT inhibitor, probenecid inhibits OAT uptake of avibactam by 56% to 70% in vitro and, therefore, has the potential to decrease the elimination of avibactam when co-administered. […] Because a clinical interaction study of AVYCAZ or avibactam alone with probenecid has not been conducted, co-administration of AVYCAZ with probenecid is not recommended [ see Clinical Pharmacology ( 12.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ceftazidim-avibactam:mech0",
+   "section": "drug_mechanism",
+   "text": "Ceftazidim gắn protein gắn penicillin; avibactam bất hoạt một số beta-lactamase phân hủy ceftazidim.",
+   "doc": "spl-d9c2803f-dc9c-4b19-b4a3-8303bc8c15fd",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "The bactericidal action of ceftazidime is mediated through binding to essential penicillin-binding proteins (PBPs). […] The avibactam component of AVYCAZ is a non-beta-lactam beta-lactamase inhibitor that inactivates certain beta-lactamases that degrade ceftazidime.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:ceftazidim-avibactam:rena0",
    "section": "drug_renal",
    "text": "Phải chỉnh liều khi eGFR từ 50 mL/phút/1,73 m² trở xuống ở trẻ 2 đến dưới 18 tuổi.",

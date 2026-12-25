@@ -32,12 +32,42 @@
  ],
  "claims": [
   {
+   "key": "drug:levofloxacin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay dẫn tới ngừng thuốc nhất là rối loạn tiêu hóa, chủ yếu buồn nôn và nôn.",
+   "doc": "spl-804ec547-5b89-4fd0-89b3-7445543e563e",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trial Experience",
+   "quote": "The most common adverse drug reactions leading to discontinuation with the 250 and 500 mg doses were gastrointestinal (1.4%), primarily nausea (0.6%); vomiting (0.4%); dizziness (0.3%); and headache (0.2%).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:levofloxacin:cont1",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi quá mẫn với levofloxacin hoặc quinolon khác.",
    "doc": "spl-804ec547-5b89-4fd0-89b3-7445543e563e",
    "locator": "4 CONTRAINDICATIONS",
    "quote": "Levofloxacin tablets are contraindicated in persons with known hypersensitivity to levofloxacin, or other quinolone antibacterials [see Warnings and Precautions ( 5.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:levofloxacin:int0",
+   "section": "drug_interaction",
+   "text": "Làm tăng tác dụng của warfarin; phải theo dõi sát thời gian prothrombin hoặc INR.",
+   "doc": "spl-804ec547-5b89-4fd0-89b3-7445543e563e",
+   "locator": "7 DRUG INTERACTIONS › 7.2 Warfarin",
+   "quote": "However, there have been reports during the postmarketing experience in patients that levofloxacin enhances the effects of warfarin. […] Prothrombin time, International Normalized Ratio (INR), or other suitable anticoagulation tests should be closely monitored if levofloxacin is administered concomitantly with warfarin.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:levofloxacin:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế topoisomerase IV và DNA gyrase của vi khuẩn.",
+   "doc": "spl-804ec547-5b89-4fd0-89b3-7445543e563e",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "The mechanism of action of levofloxacin and other fluoroquinolone antimicrobials involves inhibition of bacterial topoisomerase IV and DNA gyrase (both of which are type II topoisomerases), enzymes required for DNA replication, transcription, repair and recombination.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

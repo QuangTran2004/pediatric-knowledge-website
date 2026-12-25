@@ -67,6 +67,38 @@
  ],
  "claims": [
   {
+   "key": "drug:infliximab:adv0",
+   "section": "drug_adverse",
+   "text": "Nhiễm trùng hay gặp nhất là nhiễm trùng hô hấp và tiết niệu.",
+   "warning": true,
+   "doc": "spl-dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The infections most frequently reported were respiratory tract infections (including sinusitis, pharyngitis, and bronchitis) and urinary tract infections.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:infliximab:int0",
+   "section": "drug_interaction",
+   "text": "Tránh phối hợp với anakinra, abatacept hoặc tocilizumab vì tăng nguy cơ nhiễm trùng nặng, ức chế miễn dịch.",
+   "warning": true,
+   "doc": "spl-dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Other Biological Products",
+   "quote": "An increased risk of serious infections was seen in clinical studies of other TNF blockers used in combination with anakinra or abatacept, with no added clinical benefit. […] The concomitant use of tocilizumab with biological DMARDs such as TNF antagonists, including RENFLEXIS, should be avoided because of the possibility of increased immunosuppression and increased risk of infection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:infliximab:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn và trung hòa TNF alpha.",
+   "doc": "spl-dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Infliximab products neutralize the biological activity of TNFα by binding with high affinity to the soluble and transmembrane forms of TNFα and inhibit binding of TNFα with its receptors.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:infliximab:prec0",
    "section": "drug_precaution",
    "text": "Tăng nguy cơ nhiễm trùng nặng có thể phải nhập viện hoặc tử vong.",

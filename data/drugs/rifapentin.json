@@ -102,5 +102,39 @@
    "quote": "Pediatric Patients 2 to 11 years: The recommended dose of PRIFTIN should be determined based on weight of the patient up to a maximum of 900 mg once weekly (see Table 1). […] Weight range: >50 kg | PRIFTIN dose: 900 mg | Number of PRIFTIN tablets: 6",
    "quote_lang": "en"
   }
+ ],
+ "claims": [
+  {
+   "key": "drug:rifapentin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay dẫn tới ngừng thuốc nhất khi phối hợp isoniazid là phản ứng quá mẫn.",
+   "warning": true,
+   "doc": "spl-3a64fb70-b85e-43d9-8bcd-7e893f568ae1",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "In the 3RPT/INH group, the most frequent treatment related adverse reaction resulting in treatment discontinuation was hypersensitivity reaction, occurring in 120 (3%) patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:rifapentin:int0",
+   "section": "drug_interaction",
+   "text": "Có thể làm mất hiệu quả của thuốc ức chế protease và một số thuốc ức chế enzym phiên mã ngược.",
+   "warning": true,
+   "doc": "spl-3a64fb70-b85e-43d9-8bcd-7e893f568ae1",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Protease Inhibitors and Reverse Transcriptase Inhibitors",
+   "quote": "Concomitant use of PRIFTIN with other drugs metabolized by these enzymes, such as protease inhibitors and certain reverse transcriptase inhibitors, may cause a significant decrease in plasma concentrations and loss of therapeutic effect of the protease inhibitor or reverse transcriptase inhibitor [see Warnings and Precautions (5.6) and Clinical Pharmacology (12.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:rifapentin:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế RNA polymerase của vi khuẩn lao, chặn khởi đầu tổng hợp RNA.",
+   "doc": "spl-3a64fb70-b85e-43d9-8bcd-7e893f568ae1",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "Rifapentine, a cyclopentyl rifamycin, inhibits DNA-dependent RNA polymerase in susceptible strains of Mycobacterium tuberculosis but does not affect mammalian cells at concentrations that are active against these bacteria. […] At therapeutic levels, rifapentine inhibits RNA transcription by preventing the initiation of RNA chain formation.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
  ]
 }

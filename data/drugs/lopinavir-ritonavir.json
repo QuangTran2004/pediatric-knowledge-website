@@ -299,12 +299,43 @@
  ],
  "claims": [
   {
+   "key": "drug:lopinavir-ritonavir:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là tiêu chảy, thường nhẹ đến vừa.",
+   "doc": "spl-c7fc2d1e-802e-4da1-9763-3355f8aafe3a",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Adults - Clinical Trials Experience",
+   "quote": "The most common adverse reaction was diarrhea, which was generally of mild to moderate severity.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:lopinavir-ritonavir:dosi0",
    "section": "drug_dosing_note",
    "text": "Liều tính theo cân nặng hoặc diện tích da cho từng trẻ, không vượt liều người lớn; không dùng một lần mỗi ngày ở trẻ dưới 18 tuổi.",
    "doc": "spl-c7fc2d1e-802e-4da1-9763-3355f8aafe3a",
    "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Pediatric Patients",
    "quote": "KALETRA tablets and oral solution should not be administered once daily in pediatric patients < 18 years of age. […] Prescribers should calculate the appropriate dose of KALETRA for each individual child based on body weight (kg) or body surface area (BSA) and should not exceed the recommended adult dose.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lopinavir-ritonavir:int0",
+   "section": "drug_interaction",
+   "text": "Ức chế CYP3A, có thể làm tăng nồng độ các thuốc chuyển hóa chủ yếu qua enzym này.",
+   "warning": true,
+   "doc": "spl-c7fc2d1e-802e-4da1-9763-3355f8aafe3a",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Potential for KALETRA to Affect Other Drugs",
+   "quote": "Lopinavir/ritonavir is an inhibitor of CYP3A and may increase plasma concentrations of agents that are primarily metabolized by CYP3A.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lopinavir-ritonavir:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế protease của HIV-1, làm tạo ra virus chưa trưởng thành, không lây nhiễm.",
+   "doc": "spl-c7fc2d1e-802e-4da1-9763-3355f8aafe3a",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "Lopinavir, an inhibitor of the HIV-1 protease, prevents cleavage of the Gag-Pol polyprotein, resulting in the production of immature, non-infectious viral particles.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

@@ -84,12 +84,43 @@
  ],
  "claims": [
   {
+   "key": "drug:adalimumab:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là phản ứng tại chỗ tiêm.",
+   "doc": "spl-4cab600d-6950-409f-a6d8-d447da22cd95",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reaction with adalimumab was injection site reactions.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:adalimumab:dosi0",
    "section": "drug_dosing_note",
    "text": "Viêm khớp tự phát thiếu niên thể đa khớp và viêm màng bồ đào từ 2 tuổi, bệnh Crohn từ 6 tuổi: liều theo khoảng cân nặng trong nhãn.",
    "doc": "spl-4cab600d-6950-409f-a6d8-d447da22cd95",
    "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage in Juvenile Idiopathic Arthritis or Pediatric Patients with Uveitis",
    "quote": "The recommended subcutaneous dosage of YUSIMRY for pediatric patients 2 years of age and older with polyarticular juvenile idiopathic arthritis (JIA) or pediatric uveitis [see Indications and Usage (1.2, 1.9)], based on weight, is shown below. […] The recommended subcutaneous dosage of YUSIMRY for pediatric patients 6 years of age and older with moderately to severely active Crohn’s disease (CD), based on body weight, is shown below:",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:adalimumab:int0",
+   "section": "drug_interaction",
+   "text": "Phối hợp với anakinra hoặc abatacept làm tăng nguy cơ nhiễm trùng nặng.",
+   "warning": true,
+   "doc": "spl-4cab600d-6950-409f-a6d8-d447da22cd95",
+   "locator": "7 DRUG INTERACTIONS › 7.2 Biological Products",
+   "quote": "In clinical studies in patients with RA, an increased risk of serious infections has been observed with the combination of TNF blockers with anakinra or abatacept, with no added benefit; therefore, use of YUSIMRY with abatacept or anakinra is not recommended in patients with RA [see Warnings and Precautions (5.7, 5.11)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:adalimumab:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn đặc hiệu TNF alpha, chặn tương tác với thụ thể trên bề mặt tế bào.",
+   "doc": "spl-4cab600d-6950-409f-a6d8-d447da22cd95",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Adalimumab products bind specifically to TNF-alpha and block its interaction with the p55 and p75 cell surface TNF receptors.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

@@ -8,6 +8,16 @@
  "label": "spl-ac16fa15-32e9-4f92-8bc6-d8d41ae002c6",
  "claims": [
   {
+   "key": "drug:zonisamid:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp buồn ngủ và mệt.",
+   "doc": "spl-ac16fa15-32e9-4f92-8bc6-d8d41ae002c6",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.11 Cognitive/Neuropsychiatric Adverse Reactions",
+   "quote": "Somnolence and fatigue were frequently reported CNS adverse events during clinical trials with zonisamide.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:zonisamid:cont1",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi quá mẫn với sulfonamid.",
@@ -26,6 +36,27 @@
    "doc": "spl-ac16fa15-32e9-4f92-8bc6-d8d41ae002c6",
    "locator": "1 INDICATIONS AND USAGE",
    "quote": "ZONISADE is indicated as adjunctive therapy for the treatment of partial-onset seizures in adults and pediatric patients 16 years and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:zonisamid:int0",
+   "section": "drug_interaction",
+   "text": "Thuốc ức chế thần kinh trung ương, kể cả rượu, làm tăng ức chế; dùng cùng thuốc ức chế carbonic anhydrase khác làm toan chuyển hóa nặng hơn.",
+   "warning": true,
+   "doc": "spl-ac16fa15-32e9-4f92-8bc6-d8d41ae002c6",
+   "locator": "7 DRUG INTERACTIONS › 7.1 CNS Depressants",
+   "quote": "Concomitant use of ZONISADE with other CNS depressants, including alcohol, may increase the risk of CNS depression, as well as other cognitive and/or neuropsychiatric adverse events [see Warnings and Precautions (5.11)]. […] Concomitant use of ZONISADE, a carbonic anhydrase inhibitor, with any other carbonic anhydrase inhibitor, may increase the severity of metabolic acidosis and may also increase the risk of kidney stone formation [see Warnings and Precautions (5.8, 5.15)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:zonisamid:mech0",
+   "section": "drug_mechanism",
+   "text": "Cơ chế chính xác chưa rõ, có thể qua kênh natri và kênh calci.",
+   "doc": "spl-ac16fa15-32e9-4f92-8bc6-d8d41ae002c6",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "The precise mechanism(s) by which zonisamide exerts its anticonvulsant effects is unknown. […] Zonisamide may produce these effects through action at sodium and calcium channels.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

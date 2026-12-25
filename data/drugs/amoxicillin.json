@@ -138,6 +138,16 @@
  ],
  "claims": [
   {
+   "key": "drug:amoxicillin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là tiêu chảy, phát ban, nôn và buồn nôn.",
+   "doc": "spl-13bd4214-9b7f-425b-af5f-fc1ddc678230",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reactions (greater than 1%) observed in clinical trials of amoxicillin capsules, tablets or oral suspension were diarrhea, rash, vomiting, and nausea.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:amoxicillin:ci",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi từng có phản ứng quá mẫn nặng (phản vệ, hội chứng Stevens-Johnson) với amoxicillin hoặc beta-lactam khác.",
@@ -145,6 +155,26 @@
    "doc": "spl-13bd4214-9b7f-425b-af5f-fc1ddc678230",
    "locator": "4 CONTRAINDICATIONS",
    "quote": "Amoxicillin is contraindicated in patients who have experienced a serious hypersensitivity reaction (e.g., anaphylaxis or Stevens-Johnson syndrome) to amoxicillin or to other β-lactam antibacterial drugs",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:amoxicillin:int0",
+   "section": "drug_interaction",
+   "text": "Probenecid làm tăng và kéo dài nồng độ amoxicillin; dùng cùng thuốc chống đông đường uống có thể kéo dài thời gian prothrombin.",
+   "doc": "spl-13bd4214-9b7f-425b-af5f-fc1ddc678230",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Probenecid",
+   "quote": "Concurrent use of amoxicillin and probenecid may result in increased and prolonged blood levels of amoxicillin. […] Abnormal prolongation of prothrombin time (increased international normalized ratio [INR]) has been reported in patients receiving amoxicillin and oral anticoagulants.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:amoxicillin:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế tổng hợp thành tế bào, làm vi khuẩn chết.",
+   "doc": "spl-13bd4214-9b7f-425b-af5f-fc1ddc678230",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "It acts through the inhibition of cell wall biosynthesis that leads to the death of the bacteria.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

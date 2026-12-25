@@ -30,5 +30,38 @@
    "quote": "The usual recommended starting dose is 1 mg/kg once daily (up to 40 mg total). […] The dosage should be adjusted according to blood pressure response and tolerability, up to a maximum dose of 4 mg/kg once daily (maximum daily dose 160 mg).",
    "quote_lang": "en"
   }
+ ],
+ "claims": [
+  {
+   "key": "drug:valsartan:adv0",
+   "section": "drug_adverse",
+   "text": "Hay dẫn tới ngừng thuốc nhất là đau đầu và chóng mặt.",
+   "doc": "spl-5ddba454-f3e6-43c2-a7a6-58365d297213",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common reasons for discontinuation of therapy with Diovan were headache and dizziness.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:valsartan:int0",
+   "section": "drug_interaction",
+   "text": "Dùng cùng thuốc chẹn hệ renin – angiotensin khác hoặc thuốc lợi tiểu giữ kali có thể tăng kali máu; nên theo dõi kali.",
+   "warning": true,
+   "doc": "spl-5ddba454-f3e6-43c2-a7a6-58365d297213",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Agents Increasing Serum Potassium",
+   "quote": "Concomitant use of valsartan with other agents that block the renin-angiotensin system, potassium-sparing diuretics (e.g., spironolactone, triamterene, amiloride), potassium supplements, salt substitutes containing potassium or other drugs that may increase potassium levels (e.g., heparin) may lead to increases in serum potassium and in heart failure patients to increases in serum creatinine. […] If co-medication is considered necessary, monitoring of serum potassium is advisable.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:valsartan:mech0",
+   "section": "drug_mechanism",
+   "text": "Chẹn chọn lọc angiotensin II gắn vào thụ thể AT1, làm mất tác dụng co mạch và tiết aldosteron.",
+   "doc": "spl-5ddba454-f3e6-43c2-a7a6-58365d297213",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Diovan (valsartan) blocks the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT1 receptor in many tissues, such as vascular smooth muscle and the adrenal gland.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
  ]
 }

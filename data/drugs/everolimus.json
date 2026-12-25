@@ -48,12 +48,43 @@
  ],
  "claims": [
   {
+   "key": "drug:everolimus:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là viêm miệng, nhiễm trùng, phát ban, mệt, tiêu chảy và chán ăn.",
+   "doc": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reactions (incidence ≥ 30%) were stomatitis, infections, rash, fatigue, diarrhea, and decreased appetite.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:everolimus:dosi0",
    "section": "drug_dosing_note",
    "text": "U tế bào khổng lồ dưới màng não thất do xơ cứng củ: khởi đầu 4,5 mg/m² mỗi ngày một lần.",
    "doc": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
    "locator": "2 DOSAGE AND ADMINISTRATION › 2.6 Recommended Dosage for Tuberous Sclerosis Complex (TSC)-Associated Subependymal Giant Cell Astrocytoma (SEGA)",
    "quote": "The recommended starting dosage of AFINITOR/AFINITOR DISPERZ is 4.5 mg/m^2 orally once daily until disease progression or unacceptable toxicity [see Dosage and Administration (2.8)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:everolimus:int0",
+   "section": "drug_interaction",
+   "text": "Tránh dùng cùng thuốc ức chế mạnh CYP3A và P-glycoprotein.",
+   "warning": true,
+   "doc": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.11 Dosage Modifications for Drug Interactions",
+   "quote": "Strong or Moderate CYP3A Inhibitor and P-glycoprotein (P-gp) Inhibitor Avoid the coadministration of a strong CYP3A inhibitor and P-gp inhibitor [see Drug Interactions (7.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:everolimus:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế mTOR qua gắn protein FKBP-12.",
+   "doc": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Everolimus is an inhibitor of mammalian target of rapamycin (mTOR), a serine-threonine kinase, downstream of the PI3K/AKT pathway. […] Everolimus binds to an intracellular protein, FKBP-12, resulting in an inhibitory complex formation with mTOR complex 1 (mTORC1) and thus inhibition of mTOR kinase activity.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

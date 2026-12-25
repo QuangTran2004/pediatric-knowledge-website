@@ -34,6 +34,17 @@
  ],
  "claims": [
   {
+   "key": "drug:calci-folinat:adv0",
+   "section": "drug_adverse",
+   "text": "Có thể gây dị ứng, mày đay và phản vệ.",
+   "warning": true,
+   "doc": "spl-d5d4f0fd-7520-43a9-9acc-f7e117e1f6ee",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "Allergic sensitization, including anaphylactoid reactions and urticaria, has been reported following the administration of both oral and parenteral leucovorin. […] Anaphylactic reactions, including shock, have been reported.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:calci-folinat:cont0",
    "section": "drug_contraindication",
    "text": "Không dùng để điều trị thiếu máu hồng cầu to do thiếu vitamin B12.",
@@ -41,6 +52,26 @@
    "doc": "spl-d5d4f0fd-7520-43a9-9acc-f7e117e1f6ee",
    "locator": "CONTRAINDICATIONS",
    "quote": "Leucovorin is improper therapy for pernicious anemia and other megaloblastic anemias secondary to the lack of vitamin B12.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:calci-folinat:int0",
+   "section": "drug_interaction",
+   "text": "Acid folic lượng lớn có thể làm giảm tác dụng của phenobarbital, phenytoin, primidon và tăng tần suất co giật; liều cao calci folinat có thể làm giảm hiệu quả methotrexat tiêm tủy sống.",
+   "doc": "spl-d5d4f0fd-7520-43a9-9acc-f7e117e1f6ee",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "Folic acid in large amounts may counteract the antiepileptic effect of phenobarbital, phenytoin and primidone, and increase the frequency of seizures in susceptible pediatric patients. […] However, high doses of leucovorin may reduce the efficacy of intrathecally administered methotrexate.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:calci-folinat:mech0",
+   "section": "drug_mechanism",
+   "text": "Giải độc thuốc đối kháng acid folic vì không cần enzym dihydrofolat reductase để hoạt động.",
+   "doc": "spl-d5d4f0fd-7520-43a9-9acc-f7e117e1f6ee",
+   "locator": "DESCRIPTION",
+   "quote": "It is useful as an antidote to drugs which act as folic acid antagonists. […] Leucovorin does not require reduction by the enzyme dihydrofolate reductase in order to participate in reactions utilizing folates as a source of “one-carbon” moieties. l-Leucovorin (l-5 formyltetrahydrofolate) is rapidly metabolized (via 5, 10-methenyltetrahydrofolate then 5, 10-methylenetetrahydrofolate) to l-5-methyltetrahydrofolate.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

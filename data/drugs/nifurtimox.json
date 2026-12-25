@@ -262,12 +262,43 @@
  ],
  "claims": [
   {
+   "key": "drug:nifurtimox:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là nôn, đau bụng và đau đầu.",
+   "doc": "spl-90d09714-a8b1-4696-8ada-f99dc54d0721",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most frequently reported adverse reactions in patients treated with LAMPIT for 60 days were vomiting (14.6%), abdominal pain (13.2%), headache (12.8%), decreased appetite (10.5%), nausea (8.2%), pyrexia (7.3%), rash (5.5%).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:nifurtimox:dosi0",
    "section": "drug_dosing_note",
    "text": "Bệnh Chagas từ sơ sinh (từ 2,5 kg) đến dưới 18 tuổi; từ 41 kg tổng liều 8–10 mg/kg mỗi ngày.",
    "doc": "spl-90d09714-a8b1-4696-8ada-f99dc54d0721",
    "locator": "1 INDICATIONS AND USAGE",
    "quote": "LAMPIT is indicated in pediatric patients (birth to less than 18 years of age and weighing at least 2.5 kg) for the treatment of Chagas disease (American Trypanosomiasis) caused by Trypanosoma cruzi [see Clinical Studies (14)]. […] Birtha to less than 18 years | 41 kg or greater | 8 to 10",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:nifurtimox:int0",
+   "section": "drug_interaction",
+   "text": "Chống chỉ định uống rượu khi đang điều trị.",
+   "warning": true,
+   "doc": "spl-90d09714-a8b1-4696-8ada-f99dc54d0721",
+   "locator": "7 DRUG INTERACTIONS",
+   "quote": "Concomitant use of LAMPIT with alcohol may increase the incidence and severity of undesirable effects similar to other nitrofurans and nitroheterocyclic compounds. […] LAMPIT is contraindicated in patients who consume alcohol during treatment [see Dosage and Administration (2.2) Contraindications (4)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:nifurtimox:mech0",
+   "section": "drug_mechanism",
+   "text": "Cơ chế chưa rõ hoàn toàn, có thể được enzym nitroreductase hoạt hóa.",
+   "doc": "spl-90d09714-a8b1-4696-8ada-f99dc54d0721",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology › Mechanism of Action",
+   "quote": "The mechanism of action of nifurtimox is not fully understood. […] Studies suggest that nifurtimox is metabolized/activated, by Type I (oxygen insensitive) and Type II (oxygen sensitive) nitoreductases (NTR) leading to production of toxic intermediate metabolites and/or reactive oxygen species that induce DNA damage and cell death of both intracellular and extracellular forms of T. cruzi.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

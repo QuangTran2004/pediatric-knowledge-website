@@ -321,5 +321,115 @@
    "to": 173
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc nọc cóc",
+   "for": "Trẻ em, theo Quyết định 3610/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Ăn thịt, gan, trứng cóc; triệu chứng tiêu hóa trước, tim mạch xuất hiện muộn sau 6 giờ",
+     "c": [
+      "ngo-doc-noc-coc:vn38",
+      "ngo-doc-noc-coc:vn15"
+     ]
+    },
+    {
+     "t": "Hồi sức, thải độc, theo dõi điện tim chặt trong 12–24 giờ",
+     "c": [
+      "ngo-doc-noc-coc:a9",
+      "ngo-doc-noc-coc:a14"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đo kali máu, glycosid tim 6–8 giờ sau ăn",
+     "c": [
+      "ngo-doc-noc-coc:a7",
+      "ngo-doc-noc-coc:a6"
+     ]
+    },
+    {
+     "t": "Rối loạn nhịp?",
+     "c": [
+      "ngo-doc-noc-coc:a4",
+      "ngo-doc-noc-coc:a10",
+      "ngo-doc-noc-coc:a11"
+     ],
+     "if": [
+      {
+       "a": "Nhịp chậm",
+       "then": [
+        {
+         "t": "Atropin 0,02 mg/kg mỗi 5 phút, tối đa 1 mg",
+         "c": [
+          "ngo-doc-noc-coc:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Nhịp nhanh thất",
+       "then": [
+        {
+         "t": "Magnesi sulfat 100–200 mg/kg truyền tĩnh mạch, tối đa 2 g; không dùng khi nhịp chậm hoặc block nhĩ thất",
+         "c": [
+          "ngo-doc-noc-coc:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục theo dõi vì triệu chứng có thể muộn",
+         "c": [
+          "ngo-doc-noc-coc:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kali máu trên 5 mEq/L?",
+     "c": [
+      "ngo-doc-noc-coc:a12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng thể kháng digoxin; không dùng calci",
+         "c": [
+          "ngo-doc-noc-coc:a12",
+          "ngo-doc-noc-coc:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đo lại: kali có thể tăng sau khoảng 12 giờ",
+         "c": [
+          "ngo-doc-noc-coc:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

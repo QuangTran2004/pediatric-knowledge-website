@@ -256,12 +256,43 @@
  ],
  "claims": [
   {
+   "key": "drug:dupilumab:adv0",
+   "section": "drug_adverse",
+   "text": "Phản ứng tại chỗ tiêm hay gặp nhất ở liều đầu.",
+   "doc": "spl-595f437d-2729-40bb-9c62-c8ece1f82780",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "Injection site reactions were most common with the loading (initial) dose.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:dupilumab:dosi0",
    "section": "drug_dosing_note",
    "text": "Viêm da cơ địa vừa đến nặng: đã xác lập an toàn và hiệu quả từ 6 tháng tuổi khi thuốc bôi không kiểm soát được.",
    "doc": "spl-595f437d-2729-40bb-9c62-c8ece1f82780",
    "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
    "quote": "The safety and effectiveness of DUPIXENT have been established in pediatric patients 6 months of age and older with moderate-to-severe AD, whose disease is not adequately controlled with topical prescription therapies or when those therapies are not advisable.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:dupilumab:int0",
+   "section": "drug_interaction",
+   "text": "Tránh dùng vắc xin sống trong khi điều trị.",
+   "warning": true,
+   "doc": "spl-595f437d-2729-40bb-9c62-c8ece1f82780",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.10 Vaccinations",
+   "quote": "Avoid use of live vaccines during treatment with DUPIXENT.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:dupilumab:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế tín hiệu của IL-4 và IL-13 bằng cách gắn tiểu đơn vị IL-4Rα.",
+   "doc": "spl-595f437d-2729-40bb-9c62-c8ece1f82780",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Dupilumab is a human monoclonal IgG4 antibody that inhibits interleukin-4 (IL-4) and interleukin-13 (IL-13) signaling by specifically binding to the IL-4Rα subunit shared by the IL-4 and IL-13 receptor complexes.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

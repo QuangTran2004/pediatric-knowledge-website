@@ -85,6 +85,17 @@
  ],
  "claims": [
   {
+   "key": "drug:heparin:adv0",
+   "section": "drug_adverse",
+   "text": "Chảy máu tiêu hóa hoặc tiết niệu khi đang dùng có thể là dấu hiệu của tổn thương kín đáo sẵn có.",
+   "warning": true,
+   "doc": "spl-eede8a0c-5ae6-4166-84b3-12081405f08e",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Postmarketing Experience",
+   "quote": "Gastrointestinal or urinary tract bleeding during anticoagulant therapy may indicate the presence of an underlying occult lesion.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:heparin:dosi0",
    "section": "drug_dosing_note",
    "text": "Chưa có nghiên cứu đầy đủ, đối chứng tốt ở trẻ em; khuyến cáo liều dựa trên kinh nghiệm lâm sàng.",
@@ -92,6 +103,27 @@
    "doc": "spl-eede8a0c-5ae6-4166-84b3-12081405f08e",
    "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Pediatric Use",
    "quote": "There are no adequate and well-controlled studies on heparin use in pediatric patients. […] Pediatric dosing recommendations are based on clinical experience.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:heparin:int0",
+   "section": "drug_interaction",
+   "text": "Thuốc kháng viêm không steroid, kể cả aspirin, và các thuốc ức chế tiểu cầu làm tăng nguy cơ chảy máu.",
+   "warning": true,
+   "doc": "spl-eede8a0c-5ae6-4166-84b3-12081405f08e",
+   "locator": "7 DRUG INTERACTIONS › 7.2 Platelet Inhibitors",
+   "quote": "Drugs such as NSAIDS (including acetylsalicylic acid, ibuprofen, indomethacin, and celecoxib), dextran, phenylbutazone, thienopyridines, dipyridamole, hydroxychloroquine, glycoprotein IIv/IIa antagonists (including abciximab, eptifibatide, and tirofiban), and others that interfere with platelet-aggregation reactions (the main hemostatic defense of heparinized patients) may induce bleeding and should be used with caution in patients receiving heparin sodium.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:heparin:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế yếu tố Xa và thrombin, ngăn tạo cục fibrin bền.",
+   "doc": "spl-eede8a0c-5ae6-4166-84b3-12081405f08e",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Small amounts of heparin inhibit Factor Xa, and larger amounts inhibit thrombin (Factor IIa). […] Heparin also prevents the formation of a stable fibrin clot by inhibiting the activation of the fibrin stabilizing factor.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

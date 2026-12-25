@@ -171,12 +171,42 @@
  ],
  "claims": [
   {
+   "key": "drug:lamivudin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là đau đầu, buồn nôn, mệt, triệu chứng ở mũi, tiêu chảy và ho.",
+   "doc": "spl-bed2e227-8d36-40ea-bbbf-d8793bfda425",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common adverse reactions are headache, nausea, malaise, fatigue, nasal signs and symptoms, diarrhea, and cough.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:lamivudin:cont0",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi từng quá mẫn với lamivudin.",
    "doc": "spl-bed2e227-8d36-40ea-bbbf-d8793bfda425",
    "locator": "4 CONTRAINDICATIONS",
    "quote": "Lamivudine oral solution is contraindicated in patients with a previous hypersensitivity reaction to lamivudine.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lamivudin:int0",
+   "section": "drug_interaction",
+   "text": "Sorbitol làm giảm nồng độ lamivudin; nên tránh dùng cùng thuốc chứa sorbitol khi có thể.",
+   "doc": "spl-bed2e227-8d36-40ea-bbbf-d8793bfda425",
+   "locator": "7 DRUG INTERACTIONS › 7.2 Sorbitol",
+   "quote": "Coadministration of single doses of lamivudine and sorbitol resulted in a sorbitol dose-dependent reduction in lamivudine exposures. […] When possible, avoid use of sorbitol-containing medicines with lamivudine [see Warnings and Precautions (5.5), Clinical Pharmacology (12.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lamivudin:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế enzym phiên mã ngược của HIV-1 bằng cách kết thúc chuỗi DNA.",
+   "doc": "spl-bed2e227-8d36-40ea-bbbf-d8793bfda425",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "The principal mode of action of 3TC-TP is inhibition of HIV-1 reverse transcriptase (RT) via DNA chain termination after incorporation of the nucleotide analogue.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

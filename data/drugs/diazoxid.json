@@ -31,6 +31,17 @@
  ],
  "claims": [
   {
+   "key": "drug:diazoxid:adv0",
+   "section": "drug_adverse",
+   "text": "Giữ muối, giữ nước hay gặp nhất ở nhũ nhi, có thể gây suy tim ứ huyết; rậm lông tơ ở trán, lưng và chi.",
+   "warning": true,
+   "doc": "spl-b16c7832-2fd9-49af-b923-1dc0d91fd6e2",
+   "locator": "ADVERSE REACTIONS › Frequent and Serious:",
+   "quote": "Sodium and fluid retention is most common in young infants and in adults and may precipitate congestive heart failure in patients with compromised cardiac reserve (see DRUG INTERACTIONS). […] Hirsutism of the lanugo type, mainly on the forehead, back and limbs, occurs most commonly in children and women and may be cosmetically unacceptable.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:diazoxid:dosi0",
    "section": "drug_dosing_note",
    "text": "Phải bảo đảm đo liều thật chính xác ở nhũ nhi và trẻ nhỏ; nhãn có mức khởi đầu và tối đa khác nhau theo lứa tuổi.",
@@ -38,6 +49,27 @@
    "doc": "spl-b16c7832-2fd9-49af-b923-1dc0d91fd6e2",
    "locator": "DOSAGE AND ADMINISTRATION",
    "quote": "Take special care to ensure the accuracy of the dosage in infants and young children.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:diazoxid:int0",
+   "section": "drug_interaction",
+   "text": "Dùng cùng phenytoin có thể làm mất kiểm soát cơn co giật.",
+   "warning": true,
+   "doc": "spl-b16c7832-2fd9-49af-b923-1dc0d91fd6e2",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "Concomitant administration of PROGLYCEM and diphenylhydantoin may result in a loss of seizure control.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:diazoxid:mech0",
+   "section": "drug_mechanism",
+   "text": "Tăng glucose máu, chủ yếu do ức chế tụy giải phóng insulin.",
+   "doc": "spl-b16c7832-2fd9-49af-b923-1dc0d91fd6e2",
+   "locator": "CLINICAL PHARMACOLOGY",
+   "quote": "PROGLYCEM produces a dose-related increase in blood glucose, due primarily to an inhibition of insulin release from the pancreas, and also to an extrapancreatic effect.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

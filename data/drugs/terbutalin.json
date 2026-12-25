@@ -28,6 +28,16 @@
  ],
  "claims": [
   {
+   "key": "drug:terbutalin:adv0",
+   "section": "drug_adverse",
+   "text": "Giống các thuốc cường giao cảm khác, thường thoáng qua và không cần điều trị.",
+   "doc": "spl-cec31032-f366-4524-9e01-63146e473b2b",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "Adverse reactions observed with terbutaline are similar to those commonly seen with other sympathomimetic agents. […] All these reactions are transient in nature and usually do not require treatment.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:terbutalin:dosi0",
    "section": "drug_dosing_note",
    "text": "Dạng tiêm: không khuyến cáo dưới 12 tuổi vì thiếu dữ liệu về an toàn và hiệu quả.",
@@ -35,6 +45,27 @@
    "doc": "spl-cec31032-f366-4524-9e01-63146e473b2b",
    "locator": "PRECAUTIONS › Pediatric Use",
    "quote": "Terbutaline is not recommended for patients under the age of 12 years because of insufficient clinical data to establish safety and effectiveness.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:terbutalin:int0",
+   "section": "drug_interaction",
+   "text": "Không nên dùng cùng thuốc cường giao cảm khác.",
+   "warning": true,
+   "doc": "spl-cec31032-f366-4524-9e01-63146e473b2b",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "The concomitant use of terbutaline with other sympathomimetic agents is not recommended, since the combined effect on the cardiovascular system may be deleterious to the patient.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:terbutalin:mech0",
+   "section": "drug_mechanism",
+   "text": "Chủ vận thụ thể beta giao cảm.",
+   "doc": "spl-cec31032-f366-4524-9e01-63146e473b2b",
+   "locator": "CLINICAL PHARMACOLOGY",
+   "quote": "Terbutaline is a beta-adrenergic receptor agonist.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

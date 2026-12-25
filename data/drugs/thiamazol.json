@@ -34,6 +34,37 @@
  ],
  "claims": [
   {
+   "key": "drug:thiamazol:adv0",
+   "section": "drug_adverse",
+   "text": "Phản ứng nặng hiếm gặp là ức chế tủy xương, kể cả mất bạch cầu hạt.",
+   "warning": true,
+   "doc": "spl-a86f51a6-1ab8-48c2-a4fc-2439e9986d45",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "Major adverse reactions (which occur with much less frequency than the minor adverse reactions) include inhibition of myelopoiesis (agranulocytosis, granulocytopenia, thrombocytopenia, and aplastic anemia), drug fever, a lupus-like syndrome, insulin autoimmune syndrome (which can result in hypoglycemic coma), hepatitis (jaundice may persist for several weeks after discontinuation of the drug), periarteritis, and hypoprothrombinemia.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:thiamazol:int0",
+   "section": "drug_interaction",
+   "text": "Có thể làm tăng tác dụng thuốc chống đông đường uống; khi trở về bình giáp có thể phải giảm liều thuốc chẹn beta.",
+   "doc": "spl-a86f51a6-1ab8-48c2-a4fc-2439e9986d45",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "Anticoagulants (oral):Due to potential inhibition of vitamin K activity by methimazole, the activity of oral anticoagulants (e.g., warfarin) may be increased; additional monitoring of PT/INR should be considered, especially before surgical procedures. ß-adrenergic blocking agents:Hyperthyroidism may cause an increased clearance of beta blockers with a high extraction ratio. […] A dose reduction of beta-adrenergic blockers may be needed when a hyperthyroid patient becomes euthyroid.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:thiamazol:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế tổng hợp hormon giáp.",
+   "doc": "spl-a86f51a6-1ab8-48c2-a4fc-2439e9986d45",
+   "locator": "CLINICAL PHARMACOLOGY",
+   "quote": "Methimazole inhibits the synthesis of thyroid hormones and thus is effective in the treatment of hyperthyroidism.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:thiamazol:prec0",
    "section": "drug_precaution",
    "text": "Là thuốc kháng giáp được ưu tiên cho trẻ em, vì propylthiouracil từng gây tổn thương gan nặng ở trẻ.",

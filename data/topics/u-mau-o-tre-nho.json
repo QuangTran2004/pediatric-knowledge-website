@@ -315,5 +315,131 @@
    "to": 146
   }
  ],
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Theo dõi hay điều trị u máu",
+   "for": "Trẻ nhỏ, theo Quyết định 4416/QĐ-BYT (2023)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Chẩn đoán chủ yếu bằng lâm sàng; siêu âm khi u nằm sâu",
+     "c": [
+      "u-mau-o-tre-nho:a6",
+      "u-mau-o-tre-nho:a7"
+     ]
+    },
+    {
+     "t": "Trên 5 tổn thương da?",
+     "c": [
+      "u-mau-o-tre-nho:vne21_34"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm u mạch máu nội tạng",
+         "c": [
+          "u-mau-o-tre-nho:vne21_34"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đánh giá từng tổn thương",
+         "c": [
+          "u-mau-o-tre-nho:ab693123"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có biến chứng, ảnh hưởng chức năng hoặc thẩm mỹ?",
+     "c": [
+      "u-mau-o-tre-nho:vne21_67",
+      "u-mau-o-tre-nho:vne21_26"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi, không can thiệp",
+         "c": [
+          "u-mau-o-tre-nho:vne21_67"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có chống chỉ định propranolol?",
+         "c": [
+          "u-mau-o-tre-nho:vne21_85_91_92_93"
+         ],
+         "list": [
+          {
+           "t": "Tiền sử co thắt phế quản, khò khè; quá mẫn",
+           "c": [
+            "u-mau-o-tre-nho:vne21_85_91_92_93"
+           ]
+          },
+          {
+           "t": "Đẻ non có tuổi hiệu chỉnh dưới 5 tuần",
+           "c": [
+            "u-mau-o-tre-nho:vne21_85_91_92_93"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Propranolol uống 1 mg/kg/ngày chia hai lần, tăng lên 2 mg/kg/ngày sau một tuần, tối đa 3 mg/kg/ngày",
+             "c": [
+              "u-mau-o-tre-nho:vne21_100"
+             ]
+            },
+            {
+             "t": "Dùng ngay sau khi ăn để giảm nguy cơ hạ đường huyết",
+             "c": [
+              "u-mau-o-tre-nho:vne21_101"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Hội chẩn chuyên khoa; u nhỏ, nông có thể dùng timolol bôi",
+             "c": [
+              "u-mau-o-tre-nho:a9"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

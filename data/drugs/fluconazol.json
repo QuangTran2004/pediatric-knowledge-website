@@ -152,12 +152,42 @@
  ],
  "claims": [
   {
+   "key": "drug:fluconazol:adv0",
+   "section": "drug_adverse",
+   "text": "Ở trẻ em hay gặp nhất là nôn, đau bụng, buồn nôn và tiêu chảy.",
+   "doc": "spl-f694c617-3383-416c-91b6-b94fda371204",
+   "locator": "ADVERSE REACTIONS › Adverse Reactions in Pediatric Patients:",
+   "quote": "The most commonly reported events were vomiting (5%), abdominal pain (3%), nausea (2%), and diarrhea (2%).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:fluconazol:cont0",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi quá mẫn với fluconazol hoặc tá dược.",
    "doc": "spl-f694c617-3383-416c-91b6-b94fda371204",
    "locator": "CONTRAINDICATIONS",
    "quote": "DIFLUCAN (fluconazole) is contraindicated in patients who have shown hypersensitivity to fluconazole or to any of its excipients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:fluconazol:int0",
+   "section": "drug_interaction",
+   "text": "Phải theo dõi khi dùng cùng thuốc có khoảng điều trị hẹp chuyển hóa qua CYP2C9 và CYP3A4.",
+   "doc": "spl-f694c617-3383-416c-91b6-b94fda371204",
+   "locator": "PRECAUTIONS › Drug Interactions:",
+   "quote": "Patients treated with DIFLUCAN, who are also concomitantly treated with drugs with a narrow therapeutic window metabolized through CYP2C9 and CYP3A4, should be monitored for adverse reactions associated with the concomitantly administered drugs.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:fluconazol:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế chọn lọc enzym 14-α-demethylase của nấm, enzym chuyển lanosterol thành ergosterol.",
+   "doc": "spl-f694c617-3383-416c-91b6-b94fda371204",
+   "locator": "CLINICAL PHARMACOLOGY › Microbiology › Mechanism of Action",
+   "quote": "Fluconazole is a highly selective inhibitor of fungal cytochrome P450 dependent enzyme lanosterol 14-α-demethylase. […] This enzyme functions to convert lanosterol to ergosterol.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

@@ -221,6 +221,17 @@
  ],
  "claims": [
   {
+   "key": "drug:amikacin:adv0",
+   "section": "drug_adverse",
+   "text": "Có thể gây độc với thính giác, tiền đình, thận và ức chế dẫn truyền thần kinh – cơ.",
+   "warning": true,
+   "doc": "spl-f260ff2a-76a0-4672-9516-91c344b67890",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "All aminoglycosides have the potential to induce auditory, vestibular, and renal toxicity and neuromuscular blockade (see WARNINGS box).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:amikacin:ci",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi có tiền sử quá mẫn với amikacin; thận trọng với mọi aminoglycosid khác do phản ứng chéo.",
@@ -228,6 +239,27 @@
    "doc": "spl-f260ff2a-76a0-4672-9516-91c344b67890",
    "locator": "CONTRAINDICATIONS",
    "quote": "A history of hypersensitivity to amikacin is a contraindication for its use. A history of hypersensitivity or serious toxic reactions to aminoglycosides may contraindicate the use of any other aminoglycoside",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:amikacin:int0",
+   "section": "drug_interaction",
+   "text": "Tránh dùng cùng lúc hoặc nối tiếp với thuốc độc tai, độc thận khác vì tác dụng cộng dồn.",
+   "warning": true,
+   "doc": "spl-f260ff2a-76a0-4672-9516-91c344b67890",
+   "locator": "PRECAUTIONS › General",
+   "quote": "The concurrent or serial use of other ototoxic or nephrotoxic agents should be avoided either systemically or topically because of the potential for additive effects.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:amikacin:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn vào ribosom của vi khuẩn, ức chế tổng hợp protein.",
+   "doc": "spl-f260ff2a-76a0-4672-9516-91c344b67890",
+   "locator": "CLINICAL PHARMACOLOGY › Microbiology › Mechanism of Action",
+   "quote": "Amikacin, an aminoglycoside, binds to the prokaryotic ribosome, inhibiting protein synthesis in susceptible bacteria.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

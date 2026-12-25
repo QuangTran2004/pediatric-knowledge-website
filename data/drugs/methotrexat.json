@@ -10,6 +10,38 @@
  "label": "spl-346ec9ce-dc98-4a55-b55e-d3af11f2d703",
  "claims": [
   {
+   "key": "drug:methotrexat:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp viêm loét miệng, giảm bạch cầu, buồn nôn; đã có nhầm lẫn dùng hằng ngày thay vì hằng tuần.",
+   "warning": true,
+   "doc": "spl-346ec9ce-dc98-4a55-b55e-d3af11f2d703",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.19 Risk of Serious Adverse Reactions with Medication Errors",
+   "quote": "Most commonly, these errors occurred in patients who were taking methotrexate daily when a weekly dosing regimen was prescribed. […] Commonly reported adverse reactions include ulcerative stomatitis, leukopenia, nausea, and abdominal distress.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:methotrexat:int0",
+   "section": "drug_interaction",
+   "text": "Dùng cùng thuốc độc với gan hoặc thận làm tăng độc tính trên các cơ quan này.",
+   "warning": true,
+   "doc": "spl-346ec9ce-dc98-4a55-b55e-d3af11f2d703",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Effects of Other Drugs on Methotrexate",
+   "quote": "Increased organ specific adverse reactions may also occur when methotrexate is coadministered with hepatotoxic or nephrotoxic products.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:methotrexat:mech0",
+   "section": "drug_mechanism",
+   "text": "Ức chế dihydrofolat reductase, làm thiếu tetrahydrofolat cần cho tổng hợp purin.",
+   "doc": "spl-346ec9ce-dc98-4a55-b55e-d3af11f2d703",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Methotrexate inhibits dihydrofolic acid reductase. […] Dihydrofolates must be reduced to tetrahydrofolates by this enzyme before they can be utilized as carriers of one-carbon groups in the synthesis of purine nucleotides and thymidylate.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:methotrexat:moni1",
    "section": "drug_monitoring",
    "text": "Liều từ 500 mg/m² trở lên phải giải cứu bằng leucovorin.",

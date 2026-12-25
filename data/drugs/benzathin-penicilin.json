@@ -97,6 +97,17 @@
  ],
  "claims": [
   {
+   "key": "drug:benzathin-penicilin:adv0",
+   "section": "drug_adverse",
+   "text": "Có thể gây phản ứng da nặng như hội chứng Stevens-Johnson, hoại tử thượng bì nhiễm độc và DRESS.",
+   "warning": true,
+   "doc": "spl-012d46f1-d0a0-4676-a879-cd320297ab16",
+   "locator": "WARNINGS › Severe cutaneous adverse reactions",
+   "quote": "Severe cutaneous adverse reactions (SCAR), such as Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), drug reaction with eosinophilia and systemic symptoms (DRESS), and acute generalized exanthematous pustulosis (AGEP) have been reported in patients taking penicillin G (the active moiety in Bicillin L-A).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:benzathin-penicilin:cont2",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi từng quá mẫn với bất kỳ penicillin nào.",
@@ -114,6 +125,26 @@
    "doc": "spl-012d46f1-d0a0-4676-a879-cd320297ab16",
    "locator": "DOSAGE AND ADMINISTRATION",
    "quote": "Adults—a single injection of 1,200,000 units; older pediatric patients—a single injection of 900,000 units; infants and pediatric patients under 60 lbs.—300,000 to 600,000 units.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:benzathin-penicilin:int0",
+   "section": "drug_interaction",
+   "text": "Tránh dùng cùng tetracyclin vì có thể đối kháng tác dụng diệt khuẩn; probenecid làm tăng và kéo dài nồng độ penicillin.",
+   "doc": "spl-012d46f1-d0a0-4676-a879-cd320297ab16",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "Tetracycline, a bacteriostatic antibiotic, may antagonize the bactericidal effect of penicillin, and concurrent use of these drugs should be avoided. […] Concurrent administration of penicillin and probenecid increases and prolongs serum penicillin levels by decreasing the apparent volume of distribution and slowing the rate of excretion by competitively inhibiting renal tubular secretion of penicillin.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:benzathin-penicilin:mech0",
+   "section": "drug_mechanism",
+   "text": "Diệt khuẩn trong giai đoạn nhân lên bằng cách ức chế tổng hợp peptidoglycan của thành tế bào.",
+   "doc": "spl-012d46f1-d0a0-4676-a879-cd320297ab16",
+   "locator": "CLINICAL PHARMACOLOGY › Microbiology › Mechanism of Action",
+   "quote": "Penicillin G exerts a bactericidal action against penicillin-susceptible microorganisms during the stage of active multiplication. […] It acts through the inhibition of biosynthesis of cell-wall peptidoglycan, rendering the cell wall osmotically unstable.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

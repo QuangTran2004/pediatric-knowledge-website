@@ -156,6 +156,16 @@
  ],
  "claims": [
   {
+   "key": "drug:cefazolin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là buồn nôn, đau tại chỗ truyền và đau đầu.",
+   "doc": "spl-d91a8d13-99a0-4d87-88dc-71cbd37922b4",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most frequently reported adverse reactions were nausea (14.8%), infusion site pain (6.6%), and headache (4.9%).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:cefazolin:cont0",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi từng phản ứng quá mẫn tức thì với cefazolin, cephalosporin hoặc penicillin.",
@@ -163,6 +173,26 @@
    "doc": "spl-d91a8d13-99a0-4d87-88dc-71cbd37922b4",
    "locator": "4 CONTRAINDICATIONS › 4.1 Hypersensitivity to Cefazolin or the Cephalosporin Class of Antibacterial Drugs, Penicillins, or Other Beta-lactams",
    "quote": "Cefazolin in Dextrose Injection is contraindicated in patients who have a history of immediate hypersensitivity reactions (e.g., anaphylaxis, serious skin reactions) to cefazolin or the cephalosporin class of antibacterial drugs, penicillins, or other beta-lactams [see Warnings and Precautions (5.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cefazolin:int0",
+   "section": "drug_interaction",
+   "text": "Không nên dùng cùng probenecid.",
+   "doc": "spl-d91a8d13-99a0-4d87-88dc-71cbd37922b4",
+   "locator": "7 DRUG INTERACTIONS",
+   "quote": "Co-administration of probenecid with Cefazolin in Dextrose Injection is not recommended.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cefazolin:mech0",
+   "section": "drug_mechanism",
+   "text": "Diệt khuẩn bằng cách ức chế tổng hợp thành tế bào vi khuẩn.",
+   "doc": "spl-d91a8d13-99a0-4d87-88dc-71cbd37922b4",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "Cefazolin is a bactericidal agent that acts by inhibition of bacterial cell wall synthesis.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

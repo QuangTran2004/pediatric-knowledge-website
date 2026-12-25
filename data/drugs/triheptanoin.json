@@ -8,12 +8,43 @@
  "label": "spl-4cfeb8bd-143e-4dd7-bc34-b0bcda02460d",
  "claims": [
   {
+   "key": "drug:triheptanoin:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là rối loạn tiêu hóa.",
+   "doc": "spl-4cfeb8bd-143e-4dd7-bc34-b0bcda02460d",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trial Experience",
+   "quote": "The most common adverse reactions to DOJOLVI reported in the pooled safety population of Study 1 and Study 2 were gastrointestinal (GI)-related, and included abdominal pain (abdominal discomfort, abdominal distension, abdominal pain, abdominal pain upper, GI pain) [60%], diarrhea [44%], vomiting [44%], and nausea [14%].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:triheptanoin:dosi0",
    "section": "drug_dosing_note",
    "text": "Chỉ định: rối loạn oxy hóa acid béo chuỗi dài đã xác nhận bằng xét nghiệm phân tử; trẻ sơ sinh có thể cần nhiều chất béo hơn.",
    "doc": "spl-4cfeb8bd-143e-4dd7-bc34-b0bcda02460d",
    "locator": "1 INDICATIONS AND USAGE",
    "quote": "DOJOLVI is indicated as a source of calories and fatty acids for the treatment of adult and pediatric patients with molecularly confirmed long-chain fatty acid oxidation disorders (LC-FAOD). […] The neonatal population may require higher fat intake and therefore an increased amount of DOJOLVI.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:triheptanoin:int0",
+   "section": "drug_interaction",
+   "text": "Tránh dùng cùng thuốc ức chế lipase tụy.",
+   "warning": true,
+   "doc": "spl-4cfeb8bd-143e-4dd7-bc34-b0bcda02460d",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Pancreatic Lipase Inhibitors",
+   "quote": "Avoid co-administration of DOJOLVI with pancreatic lipase inhibitors.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:triheptanoin:mech0",
+   "section": "drug_mechanism",
+   "text": "Triglycerid chuỗi trung bình, cung cấp năng lượng và acid béo.",
+   "doc": "spl-4cfeb8bd-143e-4dd7-bc34-b0bcda02460d",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "Triheptanoin is a medium-chain triglyceride consisting of three odd-chain 7-carbon length fatty acids (heptanoate) that provide a source of calories and fatty acids to bypass the long-chain FAOD enzyme deficiencies for energy production and replacement.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }

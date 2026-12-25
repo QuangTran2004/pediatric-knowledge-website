@@ -242,5 +242,104 @@
    "curated": true
   }
  ],
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Chẩn đoán bệnh celiac",
+   "for": "Trẻ vẫn đang ăn gluten",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước cho bệnh này; sơ đồ dựa trên y văn.",
+   "flow": [
+    {
+     "t": "Chậm tăng cân, tiêu chảy, thiếu máu thiếu sắt",
+     "c": [
+      "benh-celiac:a5",
+      "benh-celiac:ab17201"
+     ]
+    },
+    {
+     "t": "tTG-IgA kèm định lượng IgA toàn phần",
+     "c": [
+      "benh-celiac:a7"
+     ]
+    },
+    {
+     "t": "tTG-IgA?",
+     "c": [
+      "benh-celiac:a9",
+      "benh-celiac:a10",
+      "benh-celiac:a8"
+     ],
+     "if": [
+      {
+       "a": "Trên 10 lần giới hạn trên",
+       "then": [
+        {
+         "t": "EMA dương tính có thể đủ để chẩn đoán nếu gia đình chọn không sinh thiết",
+         "c": [
+          "benh-celiac:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tăng",
+       "then": [
+        {
+         "t": "Nội soi, sinh thiết nhiều mảnh tá tràng",
+         "c": [
+          "benh-celiac:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Âm tính nhưng trẻ chậm tăng trưởng",
+       "then": [
+        {
+         "t": "Vẫn phải nghĩ tới thể huyết thanh âm tính",
+         "c": [
+          "benh-celiac:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xác định bệnh?",
+     "c": [
+      "benh-celiac:ab17204"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ăn không gluten nghiêm ngặt suốt đời; theo dõi huyết thanh học và tăng trưởng",
+         "c": [
+          "benh-celiac:ab17208",
+          "benh-celiac:ab172011"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm hội chứng ruột kích thích, bệnh ruột viêm, bệnh kém hấp thu khác",
+         "c": [
+          "benh-celiac:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

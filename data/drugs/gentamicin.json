@@ -221,12 +221,33 @@
  ],
  "claims": [
   {
+   "key": "drug:gentamicin:adv0",
+   "section": "drug_adverse",
+   "text": "Độc với thận và với dây thần kinh số VIII (tiền đình, thính giác), chủ yếu ở người suy thận hoặc dùng liều cao.",
+   "warning": true,
+   "doc": "spl-84f6eb1c-a287-489a-8c3e-aa5954cf1992",
+   "locator": "ADVERSE REACTIONS:",
+   "quote": "Nephrotoxicity Adverse renal effects, as demonstrated by the presence of casts, cells or protein in the urine or by rising BUN, NPN, serum creatinine or oliguria, have been reported. […] Neurotoxicity Serious adverse effects on both vestibular and auditory branches of the eighth nerve have been reported, primarily in patients with renal impairment (especially if hemodialysis is required) and in patients on high doses and/or prolonged therapy.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:gentamicin:int",
    "section": "drug_interaction",
    "text": "Tránh dùng cùng thuốc lợi tiểu mạnh như acid ethacrynic hoặc furosemid vì tăng độc tính tai.",
    "doc": "spl-84f6eb1c-a287-489a-8c3e-aa5954cf1992",
    "locator": "BOXED WARNINGS",
    "quote": "The concurrent use of gentamicin with potent diuretics, such as ethacrynic acid or furosemide, should be avoided, since certain diuretics by themselves may cause ototoxicity.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:gentamicin:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn vào ribosom của vi khuẩn, ức chế tổng hợp protein.",
+   "doc": "spl-84f6eb1c-a287-489a-8c3e-aa5954cf1992",
+   "locator": "CLINICAL PHARMACOLOGY:",
+   "quote": "Gentamicin, an aminoglycoside, binds to the prokaryotic ribosome, inhibiting protein synthesis in susceptible bacteria.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

@@ -271,6 +271,16 @@
  ],
  "claims": [
   {
+   "key": "drug:cefotaxim:adv0",
+   "section": "drug_adverse",
+   "text": "Hay gặp nhất là phản ứng tại chỗ sau tiêm bắp hoặc tĩnh mạch.",
+   "doc": "spl-434fb630-c8d6-4583-b3ee-8e4ba6552c3d",
+   "locator": "ADVERSE REACTIONS",
+   "quote": "The most common adverse reactions have been local reactions following IM or IV injection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:cefotaxim:ci",
    "section": "drug_contraindication",
    "text": "Chống chỉ định khi quá mẫn với cefotaxim hoặc nhóm cephalosporin.",
@@ -278,6 +288,26 @@
    "doc": "spl-434fb630-c8d6-4583-b3ee-8e4ba6552c3d",
    "locator": "CONTRAINDICATIONS",
    "quote": "contraindicated in patients who have shown hypersensitivity to cefotaxime sodium, or the cephalosporin group of antibiotics",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cefotaxim:int0",
+   "section": "drug_interaction",
+   "text": "Có thể làm tăng độc tính trên thận của aminoglycosid, thuốc kháng viêm không steroid và furosemid; probenecid làm tăng nồng độ cefotaxim.",
+   "doc": "spl-434fb630-c8d6-4583-b3ee-8e4ba6552c3d",
+   "locator": "PRECAUTIONS",
+   "quote": "Drug Interactions As with other cephalosporins, CLAFORAN may potentiate the nephrotoxic effects of nephrotoxic drugs such as aminoglycosides, NSAIDs and furosemide. […] Probenecid interferes with the renal tubular transfer of cefotaxime, decreasing the total clearance of cefotaxime by approximately 50% and increasing the plasma concentrations of cefotaxime.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cefotaxim:mech0",
+   "section": "drug_mechanism",
+   "text": "Diệt khuẩn bằng cách ức chế tổng hợp thành tế bào vi khuẩn.",
+   "doc": "spl-434fb630-c8d6-4583-b3ee-8e4ba6552c3d",
+   "locator": "CLINICAL PHARMACOLOGY",
+   "quote": "Cefotaxime sodium is a bactericidal agent that acts by inhibition of bacterial cell wall synthesis.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },

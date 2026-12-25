@@ -271,5 +271,115 @@
    "to": 175
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ đái dầm",
+   "for": "Trẻ từ 5 tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đái dầm 2 lần 1 tuần trong ít nhất 3 tháng?",
+     "c": [
+      "dai-dam:vb12",
+      "dai-dam:vb11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Loại trừ nhiễm khuẩn tiết niệu và nguyên nhân thực thể",
+         "c": [
+          "dai-dam:vb26"
+         ]
+        },
+        {
+         "t": "Có đái gấp, són tiểu ban ngày, tia tiểu yếu?",
+         "c": [
+          "dai-dam:a7",
+          "dai-dam:rkenu2"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Thể không đơn thuần: cần cách tiếp cận khác",
+             "c": [
+              "dai-dam:a7",
+              "dai-dam:rkenu2"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Trẻ thấy khó chịu và muốn điều trị?",
+             "c": [
+              "dai-dam:a10",
+              "dai-dam:a11",
+              "dai-dam:rkenu1",
+              "dai-dam:rkenu3"
+             ],
+             "if": [
+              {
+               "a": "Có, trên 6 tuổi",
+               "then": [
+                {
+                 "t": "Chuông báo là biện pháp hiệu quả nhất",
+                 "c": [
+                  "dai-dam:rkenu3"
+                 ]
+                },
+                {
+                 "t": "Điều trị táo bón, tăng động giảm chú ý đi kèm",
+                 "c": [
+                  "dai-dam:vb37"
+                 ]
+                }
+               ]
+              },
+              {
+               "a": "Chưa, hoặc dưới 6 tuổi",
+               "then": [
+                {
+                 "t": "Có thể hoãn điều trị, tỷ lệ tự khỏi cao",
+                 "c": [
+                  "dai-dam:a11",
+                  "dai-dam:rkenu1"
+                 ],
+                 "tone": "ok"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Giải thích, theo dõi",
+         "c": [
+          "dai-dam:rkenu1"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

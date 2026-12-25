@@ -172,5 +172,38 @@
    "quote": "NHÓM KHÁNG SINH: TÊN THUỐC | NHÓM KHÁNG SINH: ĐƯỜNG DÙNG | NHÓM KHÁNG SINH: Cân nặng ≤ 2 kg | NHÓM KHÁNG SINH: Cân nặng > 2 kg […] NHÓM KHÁNG SINH: TÊN THUỐC | NHÓM KHÁNG SINH: ĐƯỜNG DÙNG | NHÓM KHÁNG SINH: 0-7 ngày | NHÓM KHÁNG SINH: 8-28 ngày | NHÓM KHÁNG SINH: 0-7 ngày | NHÓM KHÁNG SINH: 8-28 ngày […] NHÓM KHÁNG SINH: Linezolid | NHÓM KHÁNG SINH: Uống, TTM | NHÓM KHÁNG SINH: 20 mg/kg/ngày chia mỗi 12 giờ | NHÓM KHÁNG SINH: 30 mg/kg/ngày chia mỗi 8 giờ | NHÓM KHÁNG SINH: 30 mg/kg/ngày chia mỗi 8 giờ | NHÓM KHÁNG SINH: 30 mg/kg/ngày chia mỗi 8 giờ",
    "quote_lang": "vi"
   }
+ ],
+ "claims": [
+  {
+   "key": "drug:linezolid:adv0",
+   "section": "drug_adverse",
+   "text": "Hay dẫn tới ngừng thuốc nhất là buồn nôn, đau đầu, tiêu chảy và nôn.",
+   "doc": "spl-83a84897-ccca-42a1-ab1a-bbf1d43a982b",
+   "locator": "6 ADVERSE REACTIONS › 6.1 Clinical Trials Experience",
+   "quote": "The most common reported drug-related adverse events leading to discontinuation of treatment were nausea, headache, diarrhea, and vomiting.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:linezolid:int0",
+   "section": "drug_interaction",
+   "text": "Ức chế monoamin oxidase có hồi phục, nên có thể tương tác với thuốc cường giao cảm và thuốc tác động serotonin.",
+   "warning": true,
+   "doc": "spl-83a84897-ccca-42a1-ab1a-bbf1d43a982b",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Monoamine Oxidase Inhibitors",
+   "quote": "Linezolid is a reversible, nonselective inhibitor of monoamine oxidase [see Contraindications (4.2) and Clinical Pharmacology (12.3)]. […] Linezolid has the potential for interaction with adrenergic and serotonergic agents [see Warnings and Precautions (5.3, 5.6) and Clinical Pharmacology (12.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:linezolid:mech0",
+   "section": "drug_mechanism",
+   "text": "Gắn vào 23S RNA của tiểu đơn vị 50S, ngăn tạo phức hợp khởi đầu tổng hợp protein của vi khuẩn.",
+   "doc": "spl-83a84897-ccca-42a1-ab1a-bbf1d43a982b",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.4 Microbiology",
+   "quote": "Linezolid binds to a site on the bacterial 23S ribosomal RNA of the 50S subunit and prevents the formation of a functional 70S initiation complex, which is essential for bacterial reproduction.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
  ]
 }

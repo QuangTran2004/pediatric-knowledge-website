@@ -393,5 +393,112 @@
    "to": 52
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc paraquat",
+   "for": "Trẻ em, theo Quyết định 3610/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đau rát miệng họng; loét miệng có thể sau nhiều giờ",
+     "c": [
+      "ngo-doc-paraquat:vn11",
+      "ngo-doc-paraquat:a5"
+     ]
+    },
+    {
+     "t": "Thử nghiệm dithionit trong nước tiểu; dương tính sau 6 giờ",
+     "c": [
+      "ngo-doc-paraquat:vn40",
+      "ngo-doc-paraquat:a9"
+     ]
+    },
+    {
+     "t": "Tẩy độc và tăng thải đồng thời, càng sớm càng tốt",
+     "c": [
+      "ngo-doc-paraquat:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đến trong 2 giờ đầu?",
+     "c": [
+      "ngo-doc-paraquat:a14"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Rửa dạ dày",
+         "c": [
+          "ngo-doc-paraquat:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Dùng ngay than hoạt hoặc Fuller's earth",
+         "c": [
+          "ngo-doc-paraquat:a17",
+          "ngo-doc-paraquat:a18"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Than hoạt hoặc Fuller's earth (nguồn không nêu liều tối đa)",
+     "c": [
+      "ngo-doc-paraquat:a17",
+      "ngo-doc-paraquat:a18"
+     ],
+     "list": [
+      {
+       "t": "Than hoạt 1 g/kg/lần kèm sorbitol",
+       "c": [
+        "ngo-doc-paraquat:a17"
+       ]
+      },
+      {
+       "t": "Hoặc Fuller's earth 2 g/kg",
+       "c": [
+        "ngo-doc-paraquat:a18"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Lọc máu hấp phụ khi còn dương tính, tốt nhất trước 8 giờ",
+     "c": [
+      "ngo-doc-paraquat:a15"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Chỉ thở oxy khi PaO₂ dưới 40 mmHg hoặc SpO₂ dưới 80%",
+     "c": [
+      "ngo-doc-paraquat:a13"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Theo dõi suy thận, suy hô hấp, xơ phổi",
+     "c": [
+      "ngo-doc-paraquat:a7",
+      "ngo-doc-paraquat:a19",
+      "ngo-doc-paraquat:a10"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

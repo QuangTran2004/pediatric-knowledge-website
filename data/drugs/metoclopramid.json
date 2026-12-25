@@ -31,6 +31,37 @@
  ],
  "claims": [
   {
+   "key": "drug:metoclopramid:adv0",
+   "section": "drug_adverse",
+   "text": "Có thể gây loạn trương lực cơ cấp và loạn vận động muộn ở lưỡi, mặt, miệng, hàm.",
+   "warning": true,
+   "doc": "spl-cc739885-e10e-4bcb-a781-c726c518f3d1",
+   "locator": "ADVERSE REACTIONS › Extrapyramidal Reactions (EPS)",
+   "quote": "Acute dystonic reactions, the most common type of EPS associated with metoclopramide, occur in approximately 0.2% of patients (1 in 500) treated with 30 to 40 mg of metoclopramide per day. […] Tardive dyskinesia most frequently is characterized by involuntary movements of the tongue, face, mouth, or jaw and sometimes by involuntary movements of the trunk and/or extremities; movements may be choreoathetotic in appearance (see WARNINGS).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:metoclopramid:int0",
+   "section": "drug_interaction",
+   "text": "Thuốc kháng cholinergic và opioid đối kháng tác dụng tăng nhu động; có thể làm giảm hấp thu thuốc ở dạ dày như digoxin.",
+   "doc": "spl-cc739885-e10e-4bcb-a781-c726c518f3d1",
+   "locator": "PRECAUTIONS › Drug Interactions",
+   "quote": "The effects of metoclopramide on gastrointestinal motility are antagonized by anticholinergic drugs and narcotic analgesics. […] Absorption of drugs from the stomach may be diminished (e.g. digoxin) by metoclopramide, whereas the rate and/or extent of absorption of drugs from the small bowel may be increased (e.g. acetaminophen, tetracycline, levodopa, ethanol, cyclosporine).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:metoclopramid:mech0",
+   "section": "drug_mechanism",
+   "text": "Tăng nhu động đường tiêu hóa trên, có lẽ do làm mô nhạy cảm hơn với acetylcholin.",
+   "doc": "spl-cc739885-e10e-4bcb-a781-c726c518f3d1",
+   "locator": "CLINICAL PHARMACOLOGY",
+   "quote": "Metoclopramide stimulates motility of the upper gastrointestinal tract without stimulating gastric, biliary, or pancreatic secretions. […] It seems to sensitize tissues to the action of acetylcholine.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "drug:metoclopramid:prec0",
    "section": "drug_precaution",
    "text": "Ngoài chỉ định hỗ trợ đặt ống ruột non, an toàn và hiệu quả ở trẻ em chưa được xác lập.",
