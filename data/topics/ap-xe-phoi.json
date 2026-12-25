@@ -73,6 +73,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ap-xe-phoi:a5",
+   "section": "clinical",
+   "text": "Lúc đầu ho khan; khi ổ áp xe thông với phế quản, trẻ ho ra nhiều đờm mủ.",
+   "doc": "pmid-32310380",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ap-xe-phoi:ab03809",
    "section": "clinical",
    "text": "Triệu chứng sớm giống viêm phổi: sốt, rét run, ho, vã mồ hôi đêm, đau ngực; sau đó ho có đờm là dấu hiệu đặc trưng.",
@@ -98,6 +106,31 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ap-xe-phoi:a7",
+   "section": "differential",
+   "text": "Phân biệt với lao hang và nhiễm nấm phổi, tuy các bệnh này hiếm khi có mức nước – hơi.",
+   "doc": "pmid-32310380",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-phoi:a1",
+   "section": "etiology",
+   "text": "Áp xe phổi nguyên phát thường đơn độc, gặp ở người vốn khỏe mạnh; áp xe thứ phát xảy ra trên nền bệnh có sẵn và thường nhiều ổ.",
+   "doc": "pmid-32310380",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-phoi:a6",
+   "section": "imaging",
+   "text": "Hình ảnh mức nước – hơi cũng có thể gặp ở nang sán chó trong phổi.",
+   "warning": true,
+   "doc": "pmid-32310380",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ap-xe-phoi:ab038010",
    "section": "imaging",
    "dimension": "imaging",
@@ -105,8 +138,106 @@
    "doc": "pmid-32310380",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-phoi:a2",
+   "section": "pathophysiology",
+   "text": "Phần lớn áp xe nguyên phát do hít dịch hầu họng chứa vi khuẩn kỵ khí.",
+   "doc": "pmid-32310380",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-phoi:a3",
+   "section": "pathophysiology",
+   "text": "Tổn thương bắt đầu bằng viêm phổi hít, tiến triển thành hoại tử mô sau 1–2 tuần nếu không điều trị.",
+   "doc": "pmid-32310380",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-phoi:a4",
+   "section": "pathophysiology",
+   "text": "Số còn lại do vi khuẩn lan theo đường máu từ ổ nhiễm ngoài phổi như viêm nội tâm mạc.",
+   "doc": "pmid-32310380",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-phoi:a8",
+   "section": "pharm",
+   "text": "Kháng sinh ban đầu cần bao phủ cầu khuẩn Gram dương, vi khuẩn Gram âm hiếu khí và kỵ khí; phối hợp beta-lactam với chất ức chế beta-lactamase được ưu tiên.",
+   "doc": "pmid-32310380",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-phoi:a9",
+   "section": "prognosis",
+   "text": "Điều trị kháng sinh theo kinh nghiệm rồi điều chỉnh theo kết quả cấy đạt tỷ lệ khỏi khoảng 90% ở áp xe nguyên phát.",
+   "doc": "pmid-32310380",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-phoi:a10",
+   "section": "prognosis",
+   "text": "Yếu tố tiên lượng xấu gồm bệnh nền nặng, suy giảm miễn dịch và tắc nghẽn phế quản.",
+   "doc": "pmid-32310380",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "ap-xe-phoi:vnta_138"
+   ]
+  ],
+  "etiology": [
+   [
+    "ap-xe-phoi:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ap-xe-phoi:a2",
+    "ap-xe-phoi:a3",
+    "ap-xe-phoi:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "ap-xe-phoi:ab03809",
+    "ap-xe-phoi:vnta_139_140",
+    "ap-xe-phoi:a5"
+   ]
+  ],
+  "imaging": [
+   [
+    "ap-xe-phoi:vnta_141_142",
+    "ap-xe-phoi:ab038010",
+    "ap-xe-phoi:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "ap-xe-phoi:a7"
+   ]
+  ],
+  "pharm": [
+   [
+    "ap-xe-phoi:vnta_145",
+    "ap-xe-phoi:a8"
+   ]
+  ],
+  "prognosis": [
+   [
+    "ap-xe-phoi:a9",
+    "ap-xe-phoi:a10"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-101-2014",

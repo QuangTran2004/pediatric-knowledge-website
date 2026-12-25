@@ -48,11 +48,78 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vay-nen:a3",
+   "section": "clinical",
+   "text": "Thể đỏ da toàn thân thường được định nghĩa là trên 75% hoặc 90% diện tích da; tình trạng không ổn định quan trọng hơn con số.",
+   "warning": true,
+   "doc": "pmid-28846344",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a9",
+   "section": "complications",
+   "text": "Biến chứng gồm nứt da đau, mất ngủ, hạn chế chức năng, ảnh hưởng tâm lý và bệnh cơ xương khớp.",
+   "warning": true,
+   "doc": "pmid-28846344",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vay-nen:ab63440",
    "section": "definition",
    "text": "Bệnh viêm qua trung gian miễn dịch: mảng ranh giới rõ, vảy, ngứa, có thể tổn thương móng hoặc khớp.",
    "doc": "pmid-28846344",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a6",
+   "section": "differential",
+   "text": "Đỏ da toàn thân còn gặp ở chàm, phản ứng thuốc và u lympho ở da.",
+   "doc": "pmid-28846344",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a1",
+   "section": "pathophysiology",
+   "text": "Chấn thương, nhiễm trùng, thuốc hoặc tự kháng nguyên hoạt hóa bạch cầu trung tính, tế bào sừng và tế bào tua, khởi phát viêm qua tế bào T.",
+   "doc": "pmid-28846344",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a2",
+   "section": "pathophysiology",
+   "text": "Tế bào Th17, Th22, Th1 tiết IL-17, IL-22 và interferon-gamma, làm tế bào sừng tăng sinh và mạch máu tăng tạo.",
+   "doc": "pmid-28846344",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a8",
+   "section": "pharm",
+   "text": "Tránh dùng corticosteroid bôi liên tục kéo dài.",
+   "warning": true,
+   "doc": "pmid-28846344",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a10",
+   "section": "prognosis",
+   "text": "Bệnh mạn tính, hay tái phát; kiểm soát được nhưng chưa chữa khỏi.",
+   "doc": "pmid-28846344",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a7",
+   "section": "treatment_goals",
+   "text": "Điều trị nhằm kiểm soát viêm, giảm triệu chứng, giữ chức năng và hạn chế gánh nặng điều trị.",
+   "doc": "pmid-28846344",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -63,8 +130,75 @@
    "doc": "pmid-28846344",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a4",
+   "section": "workup",
+   "text": "Đa số chẩn đoán bằng lâm sàng; sinh thiết khi hình thái hoặc diễn biến nghi bệnh khác.",
+   "doc": "pmid-28846344",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vay-nen:a5",
+   "section": "workup",
+   "text": "Trẻ có triệu chứng viêm họng mà test nhanh liên cầu âm tính nên được cấy họng.",
+   "doc": "pmid-28846344",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "vay-nen:ab63440"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "vay-nen:a1",
+    "vay-nen:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "vay-nen:vc49",
+    "vay-nen:a3"
+   ]
+  ],
+  "workup": [
+   [
+    "vay-nen:a4",
+    "vay-nen:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "vay-nen:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "vay-nen:a7"
+   ]
+  ],
+  "pharm": [
+   [
+    "vay-nen:vc64",
+    "vay-nen:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "vay-nen:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "vay-nen:a10"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "nhitw-2020",

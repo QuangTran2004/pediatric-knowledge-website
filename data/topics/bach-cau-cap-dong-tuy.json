@@ -43,7 +43,7 @@
    "key": "bach-cau-cap-dong-tuy:vn38",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
-   "text": "Chẩn đoán xác định LXM tuỷ cấp dựa vào biểu hiện lâm sàng và xét nghiệm, cụ thể là.",
+   "text": "Chẩn đoán xác định LXM tủy cấp dựa vào biểu hiện lâm sàng và xét nghiệm, cụ thể là.",
    "doc": "qd-byt-1832-2022",
    "locator": "tr. 203",
    "page": 203,
@@ -52,11 +52,52 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-cau-cap-dong-tuy:a2",
+   "section": "clinical",
+   "text": "Người bệnh có thể thiếu máu, dễ bầm tím, chảy máu, đau đầu và đau xương.",
+   "doc": "pmid-29939652",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a3",
+   "section": "clinical",
+   "text": "Bệnh tiến triển nhanh trong vài ngày đến vài tuần.",
+   "warning": true,
+   "doc": "pmid-29939652",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a4",
+   "section": "clinical",
+   "text": "Khám thấy da xanh, bầm tím và gan lách to; hạch to hiếm gặp.",
+   "doc": "pmid-29939652",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-cau-cap-dong-tuy:ab96520",
    "section": "definition",
    "text": "Tân sinh dòng tủy tiến triển nhanh, tăng sinh tế bào non dòng tủy trong máu ngoại vi và tủy xương.",
    "doc": "pmid-29939652",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a7",
+   "section": "differential",
+   "text": "Phân biệt với bạch cầu cấp dòng lympho, suy tủy xương, hội chứng rối loạn sinh tủy và bạch cầu mạn dòng tủy.",
+   "doc": "pmid-29939652",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a1",
+   "section": "pathophysiology",
+   "text": "Tế bào non dòng tủy tích lũy bất thường gen và nhiễm sắc thể, tăng sinh đơn dòng trong tủy xương.",
+   "doc": "pmid-29939652",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -69,6 +110,23 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-cau-cap-dong-tuy:a9",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc đặc điểm di truyền tế bào và phân tử; t(8;21), t(15;17) và inv(16) thuộc nhóm nguy cơ tốt.",
+   "doc": "pmid-29939652",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a8",
+   "section": "treatment_goals",
+   "text": "Theo dõi sát thân nhiệt trong giai đoạn tấn công vì bạch cầu có thể mất tới 28 ngày để hồi phục, dễ sốt giảm bạch cầu.",
+   "warning": true,
+   "doc": "pmid-29939652",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-cau-cap-dong-tuy:ab96523",
    "section": "treatment_goals",
    "dimension": "preferred_treatment",
@@ -76,8 +134,74 @@
    "doc": "pmid-29939652",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a5",
+   "section": "workup",
+   "text": "Nghĩ tới bệnh khi giảm tế bào máu không rõ nguyên nhân xuất hiện nhanh hoặc có tế bào non trong máu ngoại vi.",
+   "warning": true,
+   "doc": "pmid-29939652",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a6",
+   "section": "workup",
+   "text": "Một số người bệnh đã suy thận do hội chứng ly giải u trước khi hóa trị; đây là cấp cứu.",
+   "warning": true,
+   "doc": "pmid-29939652",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "bach-cau-cap-dong-tuy:ab96520"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "bach-cau-cap-dong-tuy:a1",
+    "bach-cau-cap-dong-tuy:ab96521"
+   ]
+  ],
+  "clinical": [
+   [
+    "bach-cau-cap-dong-tuy:vn9",
+    "bach-cau-cap-dong-tuy:a2",
+    "bach-cau-cap-dong-tuy:a3",
+    "bach-cau-cap-dong-tuy:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "bach-cau-cap-dong-tuy:a5",
+    "bach-cau-cap-dong-tuy:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "bach-cau-cap-dong-tuy:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "bach-cau-cap-dong-tuy:ab96523",
+    "bach-cau-cap-dong-tuy:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "bach-cau-cap-dong-tuy:vn8"
+   ]
+  ],
+  "prognosis": [
+   [
+    "bach-cau-cap-dong-tuy:a9"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-1832-2022",

@@ -61,11 +61,101 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "quai-bi:a6",
+   "section": "clinical",
+   "text": "Lỗ ống Stensen thường đỏ và phù; có thể viêm cả tuyến dưới hàm.",
+   "doc": "pmid-30521206",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a8",
+   "section": "differential",
+   "text": "Quai bị là nguyên nhân thường gặp nhất của viêm tuyến mang tai nhiễm trùng, nhưng cần nghĩ tới nguyên nhân khác khi biểu hiện không điển hình.",
+   "doc": "pmid-30521206",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a1",
+   "section": "epidemiology",
+   "text": "Ở nơi chưa có chương trình tiêm chủng, dịch xảy ra khoảng 5 năm một lần.",
+   "doc": "pmid-30521206",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "quai-bi:ab12060",
    "section": "epidemiology",
    "text": "Từng rất thường gặp, nay giảm rõ nhờ vắc xin sởi – quai bị – rubella, nhưng vẫn là bệnh virus lây lan.",
    "doc": "pmid-30521206",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a7",
+   "section": "labs",
+   "text": "RT-PCR là xét nghiệm xác định được ưu tiên.",
+   "doc": "pmid-30521206",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a2",
+   "section": "pathophysiology",
+   "text": "Virus lây chủ yếu qua giọt bắn đường hô hấp.",
+   "doc": "pmid-30521206",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a3",
+   "section": "pathophysiology",
+   "text": "Protein bề mặt của virus gắn vào acid sialic trên tế bào để xâm nhập.",
+   "doc": "pmid-30521206",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a4",
+   "section": "pathophysiology",
+   "text": "Mỗi người bệnh có thể lây cho 10–12 người chưa có miễn dịch.",
+   "doc": "pmid-30521206",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a5",
+   "section": "pathophysiology",
+   "text": "Tới một phần ba người nhiễm không có triệu chứng nhưng vẫn lây.",
+   "warning": true,
+   "doc": "pmid-30521206",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a10",
+   "section": "pharm",
+   "text": "Dùng thuốc giảm đau, chườm ấm hoặc lạnh vùng mang tai.",
+   "doc": "pmid-30521206",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a11",
+   "section": "pharm",
+   "text": "Chưa chứng minh được lợi ích của corticosteroid trong viêm tinh hoàn do quai bị.",
+   "doc": "pmid-30521206",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a12",
+   "section": "prevention",
+   "text": "Cách ly 5 ngày kể từ khi sưng tuyến mang tai.",
+   "warning": true,
+   "doc": "pmid-30521206",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -76,8 +166,83 @@
    "doc": "pmid-30521206",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a13",
+   "section": "prognosis",
+   "text": "Đa số khỏi hoàn toàn trong 1–2 tuần; biến chứng nặng hiếm gặp.",
+   "doc": "pmid-30521206",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:a9",
+   "section": "treatment_goals",
+   "text": "Bệnh lành tính, tự khỏi; điều trị triệu chứng là chính.",
+   "doc": "pmid-30521206",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "quai-bi:vb0"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "quai-bi:ab12060",
+    "quai-bi:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "quai-bi:a2",
+    "quai-bi:a3",
+    "quai-bi:a4",
+    "quai-bi:a5"
+   ]
+  ],
+  "clinical": [
+   [
+    "quai-bi:vb5",
+    "quai-bi:vb8",
+    "quai-bi:a6"
+   ]
+  ],
+  "labs": [
+   [
+    "quai-bi:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "quai-bi:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "quai-bi:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "quai-bi:a10",
+    "quai-bi:a11"
+   ]
+  ],
+  "prevention": [
+   [
+    "quai-bi:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "quai-bi:a13"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "nhitw-2020",

@@ -276,8 +276,130 @@
    "doc": "rch-pertussis",
    "locator": "Whooping cough (pertussis) › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a8",
+   "section": "differential",
+   "text": "Phân biệt với bệnh do Bordetella parapertussis, thường nhẹ hơn, và Mycoplasma pneumoniae.",
+   "doc": "pmid-30085550",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a1",
+   "section": "etiology",
+   "text": "Tác nhân là Bordetella pertussis, cầu trực khuẩn Gram âm ưa khí; người là ổ chứa duy nhất.",
+   "doc": "pmid-30085550",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a2",
+   "section": "etiology",
+   "text": "Bệnh lây qua giọt bắn khi ho, hắt hơi hoặc tiếp xúc gần.",
+   "doc": "pmid-30085550",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a7",
+   "section": "labs",
+   "text": "Ở trẻ dưới 3 tháng có bệnh cảnh điển hình, bạch cầu trên 20 000/µL với trên 50% lympho rất gợi ý ho gà.",
+   "doc": "pmid-30085550",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a3",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn bám vào biểu mô có lông chuyển của đường hô hấp, nhân lên tại chỗ và thường không vào máu.",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a4",
+   "section": "pathophysiology",
+   "text": "Độc tố của vi khuẩn làm hỏng cơ chế làm sạch nhầy – lông chuyển.",
+   "doc": "pmid-30085550",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a5",
+   "section": "pathophysiology",
+   "text": "Ở thể nặng, tế bào lympho tăng cao kết tụ trong mạch phổi, gây tăng áp động mạch phổi và làm tăng tử vong ở nhũ nhi.",
+   "warning": true,
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a6",
+   "section": "pathophysiology",
+   "text": "Tiếng rít cuối cơn sinh ra khi trẻ hít vào nhanh qua thanh môn đóng một phần; cơn ho lặp lại làm tăng áp lực lồng ngực và gây nôn sau ho.",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a9",
+   "section": "pharm",
+   "text": "Erythromycin thường được tránh ở trẻ nhỏ vì liên quan đến hẹp phì đại cơ môn vị.",
+   "warning": true,
+   "doc": "pmid-30085550",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:a10",
+   "section": "pharm",
+   "text": "Người không dung nạp macrolid và trên 2 tháng tuổi có thể dùng trimethoprim – sulfamethoxazol.",
+   "doc": "pmid-30085550",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "ho-ga:a1",
+    "ho-ga:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ho-ga:a3",
+    "ho-ga:a4",
+    "ho-ga:a5"
+   ],
+   [
+    "ho-ga:a6"
+   ]
+  ],
+  "labs": [
+   [
+    "ho-ga:pcr.rch",
+    "ho-ga:wbc.nhitw",
+    "ho-ga:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "ho-ga:a8"
+   ]
+  ],
+  "pharm": [
+   [
+    "ho-ga:abx.nhitw",
+    "ho-ga:abx.rch",
+    "ho-ga:ery.nhitw",
+    "ho-ga:when.rch",
+    "ho-ga:a9",
+    "ho-ga:a10"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Khác nhau: Bệnh viện Nhi Trung ương dự phòng cho mọi người tiếp xúc gần; RCH chỉ dự phòng cho người nguy cơ cao, nhằm bảo vệ trẻ dưới 6 tháng.",

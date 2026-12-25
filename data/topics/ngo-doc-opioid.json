@@ -16,7 +16,7 @@
    "key": "ngo-doc-opioid:vn67",
    "section": "admission",
    "dimension": "admission",
-   "text": "Các bệnh nhân NĐC heroin cần theo dõi trong viện 24 đến 48 giờ.",
+   "text": "Các người bệnh NĐC heroin cần theo dõi trong viện 24 đến 48 giờ.",
    "doc": "qd-byt-3610-2015",
    "locator": "tr. 197",
    "page": 197,
@@ -28,7 +28,7 @@
    "key": "ngo-doc-opioid:vn63",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
-   "text": "Dựa vào lâm sàng: hoàn cảnh sau chích, hít heroin, tam chứng ức chế thần kinh trung ương, đồng tử co nhỏ, ức chế hô hấp và xét nghiệm opiat nước tiểu.",
+   "text": "Dựa vào lâm sàng: hoàn cảnh sau tiêm, hít heroin, tam chứng ức chế thần kinh trung ương, đồng tử co nhỏ, ức chế hô hấp và xét nghiệm opiat nước tiểu.",
    "warning": true,
    "doc": "qd-byt-3610-2015",
    "locator": "tr. 197",
@@ -51,15 +51,117 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-opioid:a8",
+   "section": "complications",
+   "text": "Tổn thương phổi cấp đã được ghi nhận ở trẻ uống liều cao.",
+   "warning": true,
+   "doc": "pmid-29262202",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:a6",
+   "section": "differential",
+   "text": "Khi dấu hiệu không điển hình và không đáp ứng naloxon, phải nghĩ tới dùng kèm chất khác.",
+   "warning": true,
+   "doc": "pmid-29262202",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:a3",
+   "section": "history",
+   "text": "Đa số người bệnh li bì hoặc hôn mê, nên phải hỏi gia đình và người chứng kiến.",
+   "doc": "pmid-29262202",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:a4",
+   "section": "history",
+   "text": "Tìm vỉ thuốc, lọ thuốc, bơm kim tiêm tại hiện trường.",
+   "doc": "pmid-29262202",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:a1",
+   "section": "pathophysiology",
+   "text": "Opioid tác dụng qua các thụ thể µ, κ và δ.",
+   "doc": "pmid-29262202",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:a2",
+   "section": "pathophysiology",
+   "text": "Thụ thể µ gây giảm đau, an thần, ức chế hô hấp, giảm nhu động ruột và lệ thuộc thuốc.",
+   "doc": "pmid-29262202",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:a7",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Naloxon: trẻ dưới 5 tuổi hoặc dưới 20 kg dùng 0,1 mg/kg (câu trích không nêu liều tối đa).",
+   "doc": "pmid-29262202",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:a5",
+   "section": "signs",
+   "text": "Opioid làm giảm ngưỡng co giật, có thể gây co giật toàn thể, nhất là ở trẻ nhỏ.",
+   "warning": true,
+   "doc": "pmid-29262202",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-opioid:ab220212",
    "section": "warning",
-   "text": "Nghĩ đến ngộ độc opioid ở bệnh nhân lơ mơ hoặc không đáp ứng mà chưa rõ nguyên nhân.",
+   "text": "Nghĩ đến ngộ độc opioid ở người bệnh lơ mơ hoặc không đáp ứng mà chưa rõ nguyên nhân.",
    "warning": true,
    "doc": "pmid-29262202",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "pathophysiology": [
+   [
+    "ngo-doc-opioid:a1",
+    "ngo-doc-opioid:a2"
+   ]
+  ],
+  "history": [
+   [
+    "ngo-doc-opioid:a3",
+    "ngo-doc-opioid:a4"
+   ]
+  ],
+  "signs": [
+   [
+    "ngo-doc-opioid:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "ngo-doc-opioid:a6"
+   ]
+  ],
+  "pharm": [
+   [
+    "ngo-doc-opioid:a7"
+   ]
+  ],
+  "complications": [
+   [
+    "ngo-doc-opioid:a8"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3610-2015",

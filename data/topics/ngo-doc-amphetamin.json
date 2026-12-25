@@ -13,7 +13,7 @@
    "key": "ngo-doc-amphetamin:vn49",
    "section": "nonpharm",
    "dimension": "respiratory_support",
-   "text": "Khai thông đường thở và thông khí nhân tạo nếu cần.",
+   "text": "Khai thông đường thở và hỗ trợ hô hấp nếu cần.",
    "doc": "qd-byt-3610-2015",
    "locator": "tr. 192",
    "page": 192,
@@ -40,8 +40,103 @@
    "doc": "pmid-29262049",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:a7",
+   "section": "complications",
+   "text": "Biến chứng gồm đột quỵ chảy máu, co giật, tăng thân nhiệt, hội chứng serotonin và hội chứng mạch vành cấp.",
+   "warning": true,
+   "doc": "pmid-29262049",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:a4",
+   "section": "differential",
+   "text": "Phân biệt với ngộ độc cocain, methylxanthin, phencyclidin và các chất cường giao cảm khác.",
+   "doc": "pmid-29262049",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:a2",
+   "section": "history",
+   "text": "Hỏi loại chất, đường dùng và thời gian dùng.",
+   "doc": "pmid-29262049",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:a3",
+   "section": "labs",
+   "text": "Xét nghiệm chuyển hóa chất amphetamin giúp xác định, nhưng có dương tính giả và âm tính giả, nên không chẩn đoán chỉ dựa vào xét nghiệm.",
+   "warning": true,
+   "doc": "pmid-29262049",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:a1",
+   "section": "pathophysiology",
+   "text": "Amphetamin làm thay đổi dẫn truyền monoamin qua thụ thể TAAR1 và ức chế chất vận chuyển VMAT2.",
+   "doc": "pmid-29262049",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:a6",
+   "section": "pharm",
+   "text": "Kích động: dùng benzodiazepin đường tiêm (câu trích không nêu liều).",
+   "doc": "pmid-29262049",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:a5",
+   "section": "treatment_goals",
+   "text": "Điều trị là hỗ trợ; không có thuốc giải độc đặc hiệu.",
+   "doc": "pmid-29262049",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "pathophysiology": [
+   [
+    "ngo-doc-amphetamin:a1"
+   ]
+  ],
+  "history": [
+   [
+    "ngo-doc-amphetamin:a2"
+   ]
+  ],
+  "labs": [
+   [
+    "ngo-doc-amphetamin:a3"
+   ]
+  ],
+  "differential": [
+   [
+    "ngo-doc-amphetamin:a4"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "ngo-doc-amphetamin:a5"
+   ]
+  ],
+  "pharm": [
+   [
+    "ngo-doc-amphetamin:a6"
+   ]
+  ],
+  "complications": [
+   [
+    "ngo-doc-amphetamin:a7"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3610-2015",

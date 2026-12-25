@@ -71,7 +71,7 @@
   {
    "key": "suy-ho-hap-cap:vn39",
    "section": "signs",
-   "text": "Thiếu oxy hoặc tăng CO2 máu làm trẻ kích thích vật vã hoặc li bì.",
+   "text": "Thiếu oxy hoặc tăng CO₂ máu làm trẻ kích thích vật vã hoặc li bì.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 23",
    "page": 23,
@@ -138,8 +138,131 @@
    "quote": "Tím tái là dấu hiệu nặng biểu hiện giai đoạn cuối của thiếu ôxy máu",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a4",
+   "section": "clinical",
+   "text": "Khó thở và giảm oxy máu nặng dần trong 6–72 giờ sau yếu tố khởi phát.",
+   "warning": true,
+   "doc": "pmid-28613773",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a10",
+   "section": "complications",
+   "text": "Biến chứng gồm chấn thương áp lực, nhiễm khuẩn bệnh viện và hẹp hạ thanh môn sau rút ống.",
+   "warning": true,
+   "doc": "pmid-28613773",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a5",
+   "section": "criteria",
+   "text": "Tiêu chuẩn chung của hội chứng: khởi phát cấp, thâm nhiễm phổi hai bên không do tim và PaO₂/FiO₂ dưới 300 mmHg.",
+   "doc": "pmid-28613773",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a6",
+   "section": "criteria",
+   "text": "Mức độ nặng khi PaO₂/FiO₂ từ 100 mmHg trở xuống.",
+   "warning": true,
+   "doc": "pmid-28613773",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a7",
+   "section": "differential",
+   "text": "Phân biệt với phù phổi do tim, chảy máu phế nang lan tỏa và viêm phổi kẽ cấp.",
+   "doc": "pmid-28613773",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a1",
+   "section": "etiology",
+   "text": "Hội chứng suy hô hấp cấp tiến triển có thể do viêm phổi, hít sặc, nhiễm khuẩn huyết, chấn thương, truyền máu khối lượng lớn, đuối nước, quá liều thuốc hoặc viêm tụy.",
+   "doc": "pmid-28613773",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a2",
+   "section": "pathophysiology",
+   "text": "Trong hội chứng suy hô hấp cấp tiến triển, nội mô mao mạch và phế nang bị tổn thương lan tỏa.",
+   "doc": "pmid-28613773",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a3",
+   "section": "pathophysiology",
+   "text": "Bệnh qua ba giai đoạn: tổn thương phế nang – mao mạch, tăng sinh và xơ hóa.",
+   "doc": "pmid-28613773",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a8",
+   "section": "treatment_goals",
+   "text": "Điều trị hỗ trợ: tăng cung cấp oxy, giảm tiêu thụ oxy và tránh gây thêm tổn thương phổi.",
+   "doc": "pmid-28613773",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-cap:a9",
+   "section": "treatment_goals",
+   "text": "Người bệnh cần thở máy, tránh thừa dịch và bảo đảm dinh dưỡng.",
+   "doc": "pmid-28613773",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "suy-ho-hap-cap:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "suy-ho-hap-cap:a2",
+    "suy-ho-hap-cap:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "suy-ho-hap-cap:a4"
+   ]
+  ],
+  "criteria": [
+   [
+    "suy-ho-hap-cap:a5",
+    "suy-ho-hap-cap:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "suy-ho-hap-cap:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "suy-ho-hap-cap:a8",
+    "suy-ho-hap-cap:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "suy-ho-hap-cap:a10"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "COMPLICATED_BY",

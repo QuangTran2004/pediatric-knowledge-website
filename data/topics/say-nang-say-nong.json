@@ -18,12 +18,96 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "say-nang-say-nong:a1",
+   "section": "definition",
+   "text": "Các bệnh do nóng là một phổ liên tục, đặc trưng bởi rối loạn khả năng điều hòa thân nhiệt.",
+   "doc": "pmid-31971756",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a6",
+   "section": "differential",
+   "text": "Nhiễm khuẩn huyết và viêm não – màng não cũng gây sốt cao kèm rối loạn ý thức.",
+   "warning": true,
+   "doc": "pmid-31971756",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a3",
+   "section": "history",
+   "text": "Hỏi hoạt động trước khi có triệu chứng và điều kiện môi trường lúc đó.",
+   "doc": "pmid-31971756",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a9",
+   "section": "nonpharm",
+   "text": "Người tỉnh, ổn định và uống được thì bù nước hoặc dung dịch điện giải tại chỗ.",
+   "doc": "pmid-31971756",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a10",
+   "section": "prognosis",
+   "text": "Các thể nhẹ có tiên lượng rất tốt.",
+   "doc": "pmid-31971756",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a2",
+   "section": "risk",
+   "text": "Vị thành niên và người chơi thể thao dễ mắc.",
+   "doc": "pmid-31971756",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a7",
+   "section": "treatment_goals",
+   "text": "Bước quan trọng nhất là đưa ngay ra khỏi nơi nóng tới chỗ mát.",
+   "warning": true,
+   "doc": "pmid-31971756",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a8",
+   "section": "treatment_goals",
+   "text": "Thể nặng cần đánh giá, ổn định đường thở, hô hấp, tuần hoàn và chuyển tuyến khi cần.",
+   "warning": true,
+   "doc": "pmid-31971756",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "say-nang-say-nong:ab17563",
    "section": "warning",
    "text": "Tăng thân nhiệt vừa có thể tiến triển thành say nóng đe dọa tính mạng, nên phải nhận biết và xử trí đúng.",
    "warning": true,
    "doc": "pmid-31971756",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a4",
+   "section": "workup",
+   "text": "Khi nghi say nóng, đo nhiệt độ trung tâm ở trực tràng.",
+   "warning": true,
+   "doc": "pmid-31971756",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:a5",
+   "section": "workup",
+   "text": "Thường không cần xét nghiệm, trừ khi nghi rối loạn điện giải, mất nước nhiều, tiêu cơ vân hoặc tổn thương cơ quan.",
+   "doc": "pmid-31971756",
+   "locator": "Evaluation",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -36,5 +120,49 @@
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "definition": [
+   [
+    "say-nang-say-nong:a1"
+   ]
+  ],
+  "risk": [
+   [
+    "say-nang-say-nong:a2"
+   ]
+  ],
+  "history": [
+   [
+    "say-nang-say-nong:a3"
+   ]
+  ],
+  "workup": [
+   [
+    "say-nang-say-nong:a4",
+    "say-nang-say-nong:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "say-nang-say-nong:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "say-nang-say-nong:a7",
+    "say-nang-say-nong:a8"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "say-nang-say-nong:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "say-nang-say-nong:a10"
+   ]
+  ]
+ }
 }

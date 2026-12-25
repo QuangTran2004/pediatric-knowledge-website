@@ -13,6 +13,24 @@
  "codes": {},
  "claims": [
   {
+   "key": "hoi-chung-ruot-ngan:a3",
+   "section": "clinical",
+   "text": "Hay gặp suy dinh dưỡng, sụt cân, tiêu chảy, phân mỡ, mất nước, thiếu vitamin và rối loạn điện giải.",
+   "warning": true,
+   "doc": "pmid-30725620",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ruot-ngan:a6",
+   "section": "complications",
+   "text": "Bệnh gan liên quan suy ruột là một biến chứng.",
+   "warning": true,
+   "doc": "pmid-30725620",
+   "locator": "Histopathology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-ruot-ngan:ab56207",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -22,12 +40,76 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-ruot-ngan:a1",
+   "section": "etiology",
+   "text": "Ở trẻ em, nguyên nhân hay gặp nhất là xoắn ruột, dị tật ruột và viêm ruột hoại tử.",
+   "doc": "pmid-30725620",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-ruot-ngan:ab56208",
    "section": "etiology",
    "text": "Khoảng 75% xảy ra sau một lần cắt ruột rộng, 25% sau nhiều lần cắt.",
    "doc": "pmid-30725620",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ruot-ngan:a5",
+   "section": "nonpharm",
+   "text": "Nuôi dưỡng tĩnh mạch sớm sau mổ, chuyển sang nuôi đường ruột khi hết liệt ruột; nhờ đó ruột thích nghi dần.",
+   "doc": "pmid-30725620",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ruot-ngan:a2",
+   "section": "pathophysiology",
+   "text": "Diện tích hấp thu giảm và thức ăn qua ruột nhanh gây kém hấp thu.",
+   "doc": "pmid-30725620",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ruot-ngan:a4",
+   "section": "treatment_goals",
+   "text": "Ban đầu giữ dinh dưỡng tốt, tận dụng tối đa diện tích hấp thu còn lại và phòng biến chứng.",
+   "doc": "pmid-30725620",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "hoi-chung-ruot-ngan:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-ruot-ngan:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "hoi-chung-ruot-ngan:a3"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "hoi-chung-ruot-ngan:a4"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "hoi-chung-ruot-ngan:a5"
+   ]
+  ],
+  "complications": [
+   [
+    "hoi-chung-ruot-ngan:a6"
+   ]
+  ]
+ }
 }

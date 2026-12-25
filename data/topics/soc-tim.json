@@ -102,12 +102,45 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "soc-tim:a3",
+   "section": "clinical",
+   "text": "Hạ huyết áp, thay đổi ý thức, thiểu niệu và da lạnh ẩm là biểu hiện chung của sốc.",
+   "doc": "pmid-29489148",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "soc-tim:ab91480",
    "section": "definition",
    "text": "Bệnh tim nguyên phát gây giảm tưới máu mô, có bằng chứng lâm sàng và sinh hóa.",
    "warning": true,
    "doc": "pmid-29489148",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:a5",
+   "section": "differential",
+   "text": "Phân biệt với sốc nhiễm khuẩn, sốc mất máu và sốc thần kinh.",
+   "doc": "pmid-29489148",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:a1",
+   "section": "etiology",
+   "text": "Nguyên nhân thường gặp gồm thiếu máu cơ tim cấp và tổn thương cơ học như hở hai lá cấp; thuốc độc với tim, ngộ độc thuốc chẹn beta hoặc chẹn kênh calci, rối loạn chuyển hóa cũng có thể gây sốc tim.",
+   "doc": "pmid-29489148",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:a2",
+   "section": "pathophysiology",
+   "text": "Thiếu máu cơ tim làm giảm co bóp nặng; cung lượng tim và huyết áp giảm lại làm thiếu máu cơ tim nặng thêm, tạo vòng xoắn bệnh lý.",
+   "warning": true,
+   "doc": "pmid-29489148",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -118,8 +151,93 @@
    "doc": "pmid-29489148",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:a4",
+   "section": "signs",
+   "text": "Có thể thấy tĩnh mạch cổ nổi, tiếng tim mờ, tiếng T3 hoặc T4 và tiếng thổi khi có bệnh van tim.",
+   "doc": "pmid-29489148",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:a6",
+   "section": "treatment_goals",
+   "text": "Sốc tim là cấp cứu, phải hồi sức ngay trước khi tổn thương cơ quan không hồi phục.",
+   "warning": true,
+   "doc": "pmid-29489148",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:a7",
+   "section": "treatment_goals",
+   "text": "Mục tiêu là nhanh chóng khôi phục cung lượng tim.",
+   "doc": "pmid-29489148",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:a8",
+   "section": "treatment_goals",
+   "text": "Lựa chọn thuốc vận mạch tối ưu vẫn chưa rõ.",
+   "doc": "pmid-29489148",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "soc-tim:ab91480"
+   ]
+  ],
+  "etiology": [
+   [
+    "soc-tim:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "soc-tim:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "soc-tim:vn4",
+    "soc-tim:a3"
+   ]
+  ],
+  "signs": [
+   [
+    "soc-tim:a4"
+   ]
+  ],
+  "criteria": [
+   [
+    "soc-tim:vn19",
+    "soc-tim:vn21"
+   ]
+  ],
+  "differential": [
+   [
+    "soc-tim:a5"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "soc-tim:a6",
+    "soc-tim:a7",
+    "soc-tim:vn35",
+    "soc-tim:a8"
+   ]
+  ],
+  "prognosis": [
+   [
+    "soc-tim:ab91485"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

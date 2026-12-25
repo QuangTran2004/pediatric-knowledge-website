@@ -57,12 +57,54 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "bai-liet:a6",
+   "section": "clinical",
+   "text": "Phần lớn không có triệu chứng hoặc tự khỏi.",
+   "doc": "pmid-32644370",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a7",
+   "section": "clinical",
+   "text": "Liệt vận động đơn thuần, xuất hiện nhanh, không rối loạn cảm giác hay nhận thức, sau đợt giống cúm gợi ý bại liệt thể liệt.",
+   "warning": true,
+   "doc": "pmid-32644370",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a13",
+   "section": "complications",
+   "text": "Di chứng do yếu cơ, mất cân bằng cơ và biến dạng.",
+   "warning": true,
+   "doc": "pmid-32644370",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bai-liet:ab22950",
    "section": "definition",
    "text": "Bệnh virus rất dễ lây, có thể để lại tàn tật vĩnh viễn.",
    "warning": true,
    "doc": "pmid-30252295",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a10",
+   "section": "differential",
+   "text": "Liệt mềm cấp gặp ở khoảng 1/100 000 trẻ dưới 15 tuổi mỗi năm.",
+   "doc": "pmid-32644370",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a1",
+   "section": "epidemiology",
+   "text": "Hiện nay bệnh chủ yếu gặp ở trẻ dưới 5 tuổi tại nơi thiếu nước sạch và vệ sinh.",
+   "doc": "pmid-32644370",
+   "locator": "Introduction",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -74,6 +116,55 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bai-liet:a2",
+   "section": "etiology",
+   "text": "Virus bại liệt là virus ARN thuộc họ Picornaviridae, kháng acid.",
+   "doc": "pmid-32644370",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a3",
+   "section": "etiology",
+   "text": "Virus lây chủ yếu qua đường phân – miệng.",
+   "doc": "pmid-32644370",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a8",
+   "section": "labs",
+   "text": "Lấy hai mẫu bệnh phẩm cách nhau ít nhất 24 giờ trong 14 ngày đầu sau khởi phát liệt.",
+   "doc": "pmid-32644370",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a9",
+   "section": "labs",
+   "text": "Mọi trường hợp liệt mềm cấp phải được điều tra nhanh.",
+   "warning": true,
+   "doc": "pmid-32644370",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a4",
+   "section": "pathophysiology",
+   "text": "Virus nhân lên ở hầu họng và đường tiêu hóa.",
+   "doc": "pmid-32644370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a5",
+   "section": "pathophysiology",
+   "text": "Ở trẻ em, mất cân bằng cơ trên bộ xương đang phát triển gây biến dạng dần.",
+   "doc": "pmid-32644370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bai-liet:ab22952",
    "section": "prevention",
    "dimension": "prevention",
@@ -81,8 +172,82 @@
    "doc": "pmid-30252295",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a11",
+   "section": "treatment_goals",
+   "text": "Điều trị hỗ trợ là chủ yếu vì chưa có thuốc kháng virus hiệu quả.",
+   "doc": "pmid-32644370",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a12",
+   "section": "treatment_goals",
+   "text": "Nẹp giúp giảm đau, giảm co thắt và phòng biến dạng.",
+   "doc": "pmid-32644370",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "bai-liet:ab22950"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "bai-liet:ab22951",
+    "bai-liet:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "bai-liet:a2",
+    "bai-liet:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "bai-liet:a4",
+    "bai-liet:a5"
+   ]
+  ],
+  "clinical": [
+   [
+    "bai-liet:a6",
+    "bai-liet:a7"
+   ]
+  ],
+  "labs": [
+   [
+    "bai-liet:a8",
+    "bai-liet:a9"
+   ]
+  ],
+  "differential": [
+   [
+    "bai-liet:a10"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "bai-liet:a11",
+    "bai-liet:a12"
+   ]
+  ],
+  "complications": [
+   [
+    "bai-liet:a13"
+   ]
+  ],
+  "prevention": [
+   [
+    "bai-liet:ab22952"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

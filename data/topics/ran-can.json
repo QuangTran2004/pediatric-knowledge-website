@@ -26,7 +26,7 @@
    "key": "ran-can:vn43",
    "section": "clinical",
    "dimension": "diagnostic_criteria",
-   "text": "Rắn chàm quạp, biểu hiện toàn thân: rối loạn đông máu với bầm máu, ói máu, tiêu máu, xuất huyết não.",
+   "text": "Rắn chàm quạp, biểu hiện toàn thân: rối loạn đông máu với bầm máu, nôn ra máu, đi ngoài ra máu, xuất huyết não.",
    "warning": true,
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 86",
@@ -81,8 +81,163 @@
    "doc": "rch-snakebite",
    "locator": "Snakebite › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a12",
+   "section": "complications",
+   "text": "Hoại tử tại chỗ có thể phải cắt lọc, thậm chí cắt cụt.",
+   "warning": true,
+   "doc": "pmid-31985944",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a8",
+   "section": "differential",
+   "text": "Khi không thấy rắn, nghĩ tới bọ cạp, ve hoặc nhện cắn.",
+   "doc": "pmid-31985944",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a9",
+   "section": "differential",
+   "text": "Khi có liệt, phân biệt với hội chứng Guillain-Barré.",
+   "doc": "pmid-31985944",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a1",
+   "section": "epidemiology",
+   "text": "Mỗi năm trên thế giới có khoảng 1,2–5,5 triệu người bị rắn cắn, tới 94 000 người tử vong.",
+   "doc": "pmid-31985944",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a4",
+   "section": "history",
+   "text": "Hỏi thời điểm, vị trí bị cắn, thời gian xuất hiện triệu chứng và sơ cứu đã làm.",
+   "doc": "pmid-31985944",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a5",
+   "section": "history",
+   "text": "Khai thác thuốc chống đông, thuốc chống kết tập tiểu cầu và tiền sử dị ứng.",
+   "doc": "pmid-31985944",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a10",
+   "section": "nonpharm",
+   "text": "Sơ cứu tối thiểu, đưa nhanh tới cơ sở điều trị gần nhất.",
+   "warning": true,
+   "doc": "pmid-31985944",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a11",
+   "section": "nonpharm",
+   "text": "Tháo đồ trang sức và quần áo chật ở chi bị cắn.",
+   "warning": true,
+   "doc": "pmid-31985944",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a2",
+   "section": "pathophysiology",
+   "text": "Biểu hiện do độc tố trong nọc; thành phần nọc khác nhau tùy loài, từ hoại tử mô tại chỗ tới rối loạn đông máu nặng.",
+   "doc": "pmid-31985944",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a3",
+   "section": "pathophysiology",
+   "text": "Mức độ nặng phụ thuộc độc lực và lượng nọc.",
+   "doc": "pmid-31985944",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a13",
+   "section": "prognosis",
+   "text": "Người được điều trị trong 6 giờ đầu có biến chứng và tử vong thấp hơn rõ.",
+   "doc": "pmid-31985944",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a6",
+   "section": "workup",
+   "text": "Làm công thức máu, đông máu, fibrinogen, creatin kinase, điện giải và nước tiểu.",
+   "doc": "pmid-31985944",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:a7",
+   "section": "workup",
+   "text": "Khi có liệt, theo dõi CO₂ cuối thì thở ra hoặc khí máu để phát hiện toan hô hấp.",
+   "warning": true,
+   "doc": "pmid-31985944",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "ran-can:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ran-can:a2",
+    "ran-can:a3"
+   ]
+  ],
+  "history": [
+   [
+    "ran-can:a4",
+    "ran-can:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "ran-can:a6",
+    "ran-can:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "ran-can:a8",
+    "ran-can:a9"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "ran-can:a10",
+    "ran-can:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "ran-can:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "ran-can:a13"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3312-2015",

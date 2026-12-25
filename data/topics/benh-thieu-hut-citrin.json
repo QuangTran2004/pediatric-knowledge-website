@@ -49,9 +49,25 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-thieu-hut-citrin:a1",
+   "section": "classification",
+   "text": "Bệnh có ba thể theo tuổi: ứ mật trong gan ở sơ sinh, chậm lớn kèm rối loạn lipid máu ở trẻ lớn và thể tăng amoniac máu ở người lớn.",
+   "doc": "pmid-20301360",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-thieu-hut-citrin:a2",
+   "section": "clinical",
+   "text": "Ở sơ sinh và nhũ nhi có nhiều rối loạn chuyển hóa: tăng citrulin máu, tăng galactose máu, hạ đường huyết, đôi khi tăng amoniac máu.",
+   "doc": "pmid-20301360",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-thieu-hut-citrin:ab13601",
    "section": "clinical",
-   "text": "Bệnh nhân thường rất thích thức ăn giàu đạm, giàu béo và ghét thức ăn giàu tinh bột đường.",
+   "text": "Người bệnh thường rất thích thức ăn giàu đạm, giàu béo và ghét thức ăn giàu tinh bột đường.",
    "doc": "pmid-20301360",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
@@ -66,11 +82,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-thieu-hut-citrin:a4",
+   "section": "differential",
+   "text": "Rối loạn chu trình urê cũng gây tăng amoniac máu.",
+   "doc": "pmid-20301360",
+   "locator": "Differential Diagnosis › Neonatal Intrahepatic Cholestasis Caused by Citrin Deficiency (NICCD)",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-thieu-hut-citrin:ab136023",
    "section": "genetics",
    "text": "Di truyền lặn trên nhiễm sắc thể thường.",
    "doc": "pmid-20301360",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-thieu-hut-citrin:a5",
+   "section": "nonpharm",
+   "text": "Chế độ ăn ít đạm, nhiều năng lượng giúp ích cho rối loạn chu trình urê nhưng có hại cho mọi thể thiếu hụt citrin.",
+   "warning": true,
+   "doc": "pmid-20301360",
+   "locator": "Management › Agents/Circumstances to Avoid",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -91,8 +124,43 @@
    "doc": "pmid-20301360",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-thieu-hut-citrin:a3",
+   "section": "workup",
+   "text": "Ở 40% trẻ thể ứ mật sơ sinh, giọt máu khô còn cho thấy tăng galactose, methionin hoặc phenylalanin.",
+   "doc": "pmid-20301360",
+   "locator": "Diagnosis › Suggestive Findings › Scenario 1: NICCD (includes abnormal NBS result and symptomatic newborn)",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "classification": [
+   [
+    "benh-thieu-hut-citrin:a1"
+   ]
+  ],
+  "clinical": [
+   [
+    "benh-thieu-hut-citrin:a2"
+   ]
+  ],
+  "workup": [
+   [
+    "benh-thieu-hut-citrin:a3"
+   ]
+  ],
+  "differential": [
+   [
+    "benh-thieu-hut-citrin:a4"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "benh-thieu-hut-citrin:a5"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "nhitw-2020",

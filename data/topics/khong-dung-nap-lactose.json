@@ -10,6 +10,22 @@
  "codes": {},
  "claims": [
   {
+   "key": "khong-dung-nap-lactose:a4",
+   "section": "clinical",
+   "text": "Triệu chứng xuất hiện 30 phút đến 2 giờ sau khi ăn thức ăn có lactose.",
+   "doc": "pmid-30335318",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a5",
+   "section": "clinical",
+   "text": "Mức độ phụ thuộc lượng lactose và hoạt độ lactase còn lại.",
+   "doc": "pmid-30335318",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "khong-dung-nap-lactose:ab53180",
    "section": "clinical",
    "dimension": "diagnostic_criteria",
@@ -19,12 +35,134 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "khong-dung-nap-lactose:a10",
+   "section": "complications",
+   "text": "Kiêng quá lâu hoặc kém hấp thu không được điều trị có thể gây biến chứng.",
+   "warning": true,
+   "doc": "pmid-30335318",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a7",
+   "section": "differential",
+   "text": "Phân biệt với hội chứng ruột kích thích, bệnh celiac và bệnh ruột viêm.",
+   "doc": "pmid-30335318",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a1",
+   "section": "epidemiology",
+   "text": "Bệnh thường gặp trên thế giới nhưng hiếm ở trẻ dưới 5 tuổi.",
+   "doc": "pmid-30335318",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "khong-dung-nap-lactose:ab53184",
    "section": "etiology",
    "text": "Thiếu lactase hiếm khi bẩm sinh; thường thứ phát sau tổn thương ruột hoặc giảm enzym muộn do di truyền.",
    "doc": "pmid-30335318",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a8",
+   "section": "nonpharm",
+   "text": "Hiếm khi phải bỏ hoàn toàn lactose; đa số dung nạp được tới 15 g mỗi ngày, nhất là khi ăn cùng thức ăn khác.",
+   "doc": "pmid-30335318",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a2",
+   "section": "pathophysiology",
+   "text": "Lactase ở bờ bàn chải ruột non phân giải lactose thành glucose và galactose.",
+   "doc": "pmid-30335318",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a3",
+   "section": "pathophysiology",
+   "text": "Lactose không được tiêu hóa bị lên men, sinh khí hydro, methan và CO₂.",
+   "doc": "pmid-30335318",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a11",
+   "section": "prognosis",
+   "text": "Tiên lượng rất tốt, đa số giảm triệu chứng rõ chỉ nhờ điều chỉnh chế độ ăn.",
+   "doc": "pmid-30335318",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a9",
+   "section": "treatment_goals",
+   "text": "Thể thứ phát cần điều trị bệnh gây ra.",
+   "doc": "pmid-30335318",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khong-dung-nap-lactose:a6",
+   "section": "workup",
+   "text": "Hết triệu chứng khi bỏ lactose và tái diễn khi ăn lại ủng hộ chẩn đoán.",
+   "doc": "pmid-30335318",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "epidemiology": [
+   [
+    "khong-dung-nap-lactose:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "khong-dung-nap-lactose:a2",
+    "khong-dung-nap-lactose:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "khong-dung-nap-lactose:a4",
+    "khong-dung-nap-lactose:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "khong-dung-nap-lactose:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "khong-dung-nap-lactose:a7"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "khong-dung-nap-lactose:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "khong-dung-nap-lactose:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "khong-dung-nap-lactose:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "khong-dung-nap-lactose:a11"
+   ]
+  ]
+ }
 }

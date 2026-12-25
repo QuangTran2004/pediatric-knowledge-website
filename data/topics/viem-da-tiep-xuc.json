@@ -36,11 +36,43 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-da-tiep-xuc:a4",
+   "section": "clinical",
+   "text": "Viêm da kích ứng gây nóng rát, xót và đau; viêm da dị ứng chủ yếu gây ngứa.",
+   "doc": "pmid-29083649",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a5",
+   "section": "clinical",
+   "text": "Giai đoạn cấp có đỏ, phù, rỉ dịch, mụn nước; giai đoạn mạn có lichen hóa.",
+   "doc": "pmid-29083649",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-da-tiep-xuc:ab36496",
    "section": "epidemiology",
    "text": "Thể dị ứng thường gặp hơn từng nghĩ, ảnh hưởng gần 20% trẻ em.",
    "doc": "pmid-29083649",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a8",
+   "section": "nonpharm",
+   "text": "Tránh chất gây bệnh là then chốt.",
+   "doc": "pmid-29083649",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a9",
+   "section": "nonpharm",
+   "text": "Mặc quần áo phù hợp để tránh chất kích ứng.",
+   "doc": "pmid-29083649",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -52,14 +84,121 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-da-tiep-xuc:a3",
+   "section": "pathophysiology",
+   "text": "Chất kích ứng làm hỏng hàng rào da và khiến tế bào sừng giải phóng cytokin gây viêm.",
+   "doc": "pmid-29083649",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a10",
+   "section": "pharm",
+   "text": "Không dùng corticosteroid bôi loại mạnh ở vùng da mỏng như mặt và sinh dục.",
+   "warning": true,
+   "doc": "pmid-29083649",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a11",
+   "section": "pharm",
+   "text": "Kháng histamin giúp giảm ngứa (câu trích không nêu liều).",
+   "doc": "pmid-29083649",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a12",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc nguyên nhân và lối sống.",
+   "doc": "pmid-29083649",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-da-tiep-xuc:ab36497",
    "section": "prognosis",
    "text": "Đa số tự khỏi với biện pháp hỗ trợ đơn giản.",
    "doc": "pmid-29083649",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a1",
+   "section": "risk",
+   "text": "Nguy cơ viêm da kích ứng tăng theo thời gian, cường độ và nồng độ tiếp xúc.",
+   "doc": "pmid-29083649",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a2",
+   "section": "risk",
+   "text": "Nhũ nhi và người có cơ địa dị ứng dễ mắc hơn.",
+   "doc": "pmid-29083649",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a6",
+   "section": "workup",
+   "text": "Hỏi về sở thích, sản phẩm bôi và thuốc uống.",
+   "doc": "pmid-29083649",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:a7",
+   "section": "workup",
+   "text": "Thử nghiệm áp da là tiêu chuẩn vàng để tìm dị nguyên của thể dị ứng.",
+   "doc": "pmid-29083649",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "risk": [
+   [
+    "viem-da-tiep-xuc:a1",
+    "viem-da-tiep-xuc:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-da-tiep-xuc:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "viem-da-tiep-xuc:a4",
+    "viem-da-tiep-xuc:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "viem-da-tiep-xuc:a6",
+    "viem-da-tiep-xuc:a7"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "viem-da-tiep-xuc:a8",
+    "viem-da-tiep-xuc:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-da-tiep-xuc:a10",
+    "viem-da-tiep-xuc:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "viem-da-tiep-xuc:a12"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "nhitw-2020",

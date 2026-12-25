@@ -29,6 +29,23 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "acid-methylmalonic-mau:a4",
+   "section": "prognosis",
+   "text": "Trẻ được phát hiện sớm có tử vong sớm thấp hơn, triệu chứng nhẹ hơn và phát triển thần kinh ngắn hạn thuận lợi hơn.",
+   "doc": "pmid-20301409",
+   "locator": "Clinical Characteristics › Clinical Description › Effect of Newborn Screening",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a3",
+   "section": "treatment_goals",
+   "text": "Khi sàng lọc nghi mắc bệnh, bắt đầu điều trị chuyển hóa ngay trong lúc chờ xác định.",
+   "warning": true,
+   "doc": "pmid-20301409",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "acid-methylmalonic-mau:ab140917",
    "section": "warning",
    "dimension": "contraindication",
@@ -37,6 +54,41 @@
    "doc": "pmid-20301409",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a1",
+   "section": "workup",
+   "text": "Sàng lọc sơ sinh dựa vào định lượng propionylcarnitin (C3) trên giấy thấm máu khô.",
+   "doc": "pmid-20301409",
+   "locator": "Diagnosis › Suggestive Findings › Scenario 1: Abnormal Newborn Screening (NBS) Result",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a2",
+   "section": "workup",
+   "text": "C3 hay cho dương tính giả nên cần phối hợp các tỷ lệ như C3/C2 và C3/C0.",
+   "warning": true,
+   "doc": "pmid-20301409",
+   "locator": "Diagnosis › Suggestive Findings › Scenario 1: Abnormal Newborn Screening (NBS) Result",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "workup": [
+   [
+    "acid-methylmalonic-mau:a1",
+    "acid-methylmalonic-mau:a2"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "acid-methylmalonic-mau:a3"
+   ]
+  ],
+  "prognosis": [
+   [
+    "acid-methylmalonic-mau:a4"
+   ]
+  ]
+ }
 }

@@ -61,7 +61,7 @@
   {
    "key": "phu-mach-di-truyen:vnd11_9_10",
    "section": "epidemiology",
-   "text": "Thường khởi phát trước 20 tuổi; tỉ lệ lưu hành trung bình 1/50.000.",
+   "text": "Thường khởi phát trước 20 tuổi; tỉ lệ lưu hành trung bình 1/50 000.",
    "doc": "qd-byt-3592-2026",
    "locator": "tr. 102",
    "page": 102,
@@ -72,7 +72,7 @@
   {
    "key": "phu-mach-di-truyen:vnd11_8",
    "section": "gaps",
-   "text": "Khoảng 25% bệnh nhân không có tiền sử gia đình.",
+   "text": "Khoảng 25% người bệnh không có tiền sử gia đình.",
    "warning": true,
    "doc": "qd-byt-3592-2026",
    "locator": "tr. 102",
@@ -107,7 +107,7 @@
   {
    "key": "phu-mach-di-truyen:vnd11_20",
    "section": "warning",
-   "text": "Phù thanh quản là biến chứng nặng, gặp ở khoảng 10% bệnh nhân.",
+   "text": "Phù thanh quản là biến chứng nặng, gặp ở khoảng 10% người bệnh.",
    "warning": true,
    "doc": "qd-byt-3592-2026",
    "locator": "tr. 102",
@@ -154,8 +154,132 @@
    "doc": "rch-hereditary-angioedema-c1-esterase-inhibitor-deficiency",
    "locator": "Hereditary angioedema (C1-esterase inhibitor deficiency) › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a5",
+   "section": "clinical",
+   "text": "Bệnh ảnh hưởng đường thở trên, da và đường tiêu hóa; phù ruột gây triệu chứng tắc ruột.",
+   "warning": true,
+   "doc": "pmid-29489144",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a6",
+   "section": "clinical",
+   "text": "Phù đường thở trên chỉ chiếm 1–3% số đợt nhưng có thể gây ngạt.",
+   "warning": true,
+   "doc": "pmid-29489144",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a1",
+   "section": "epidemiology",
+   "text": "Tỷ lệ hiện mắc ước tính 1/50 000, thường biểu hiện trong hai thập niên đầu.",
+   "doc": "pmid-29489144",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a2",
+   "section": "epidemiology",
+   "text": "Khoảng 25% do đột biến mới, không có tiền sử gia đình.",
+   "doc": "pmid-29489144",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a7",
+   "section": "labs",
+   "text": "C4 thường là xét nghiệm sàng lọc đầu tiên.",
+   "doc": "pmid-29489144",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a8",
+   "section": "labs",
+   "text": "Typ 1 có cả lượng và chức năng C1-inhibitor thấp; typ 2 có chức năng thấp nhưng lượng bình thường hoặc tăng.",
+   "doc": "pmid-29489144",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a3",
+   "section": "pathophysiology",
+   "text": "C1-inhibitor ức chế kallikrein, yếu tố Hageman hoạt hóa và các protease bổ thể.",
+   "doc": "pmid-29489144",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a4",
+   "section": "pathophysiology",
+   "text": "Khi thiếu hoặc hỏng, bradykinin được tạo quá mức, gây phù.",
+   "doc": "pmid-29489144",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a9",
+   "section": "pharm",
+   "text": "Kháng histamin, corticosteroid và adrenalin ít tác dụng với phù do bradykinin.",
+   "warning": true,
+   "doc": "pmid-29489144",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a10",
+   "section": "pharm",
+   "text": "Thuốc cắt đợt gồm icatibant, ecallantid và C1-inhibitor.",
+   "doc": "pmid-29489144",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-mach-di-truyen:a11",
+   "section": "pharm",
+   "text": "C1-inhibitor còn dùng để dự phòng ngắn hạn trước thủ thuật và dự phòng lâu dài.",
+   "doc": "pmid-29489144",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "phu-mach-di-truyen:a1",
+    "phu-mach-di-truyen:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "phu-mach-di-truyen:a3",
+    "phu-mach-di-truyen:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "phu-mach-di-truyen:a5",
+    "phu-mach-di-truyen:a6"
+   ]
+  ],
+  "labs": [
+   [
+    "phu-mach-di-truyen:a7",
+    "phu-mach-di-truyen:a8"
+   ]
+  ],
+  "pharm": [
+   [
+    "phu-mach-di-truyen:a9",
+    "phu-mach-di-truyen:a10",
+    "phu-mach-di-truyen:a11"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3592-2026",

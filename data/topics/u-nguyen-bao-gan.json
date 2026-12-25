@@ -197,11 +197,101 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "u-nguyen-bao-gan:a5",
+   "section": "clinical",
+   "text": "Trẻ thường có một khối ở bụng, đau nhẹ, to nhanh, ở thùy gan phải trong 55–60% trường hợp.",
+   "doc": "pmid-30521216",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a6",
+   "section": "clinical",
+   "text": "Có thể sụt cân, chậm lớn hoặc chán ăn.",
+   "doc": "pmid-30521216",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a13",
+   "section": "complications",
+   "text": "Biến chứng gồm vỡ u trong ổ bụng và biến chứng của hóa trị.",
+   "warning": true,
+   "doc": "pmid-30521216",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a1",
+   "section": "definition",
+   "text": "U nguyên bào gan là u gan ác tính xuất phát từ tế bào gốc gan nguyên thủy.",
+   "doc": "pmid-30521216",
+   "locator": "Histopathology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a10",
+   "section": "differential",
+   "text": "Phân biệt với ung thư biểu mô tế bào gan, tăng sản nốt khu trú, u tuyến gan, u lympho và di căn.",
+   "doc": "pmid-30521216",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a2",
+   "section": "epidemiology",
+   "text": "Bệnh chiếm khoảng 1% các u ở trẻ em, nam nhiều hơn nữ một chút.",
+   "doc": "pmid-30521216",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-nguyen-bao-gan:ab12160",
    "section": "epidemiology",
    "text": "U gan ác tính nguyên phát thường gặp nhất ở trẻ em, chủ yếu trong 2 năm đầu đời.",
    "doc": "pmid-30521216",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a3",
+   "section": "etiology",
+   "text": "Khoảng một phần ba trường hợp có thể liên quan với hội chứng Beckwith-Wiedemann, bệnh đa polyp tuyến gia đình, trisomy 18, hội chứng Down; trẻ nhẹ cân khi sinh có nguy cơ cao hơn.",
+   "doc": "pmid-30521216",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a8",
+   "section": "imaging",
+   "text": "Siêu âm kết hợp cắt lớp vi tính hoặc cộng hưởng từ để xác định mức lan rộng trong gan.",
+   "doc": "pmid-30521216",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a9",
+   "section": "imaging",
+   "text": "Cần chụp ngực vì phổi là nơi di căn hay gặp nhất; tới 20% đã di căn khi phát hiện.",
+   "warning": true,
+   "doc": "pmid-30521216",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a7",
+   "section": "labs",
+   "text": "Alpha-fetoprotein tăng rõ ở 90% người bệnh.",
+   "doc": "pmid-30521216",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a4",
+   "section": "pathophysiology",
+   "text": "Đột biến gen thường gặp nhất thuộc đường truyền tín hiệu Wnt, làm tích tụ beta-catenin.",
+   "doc": "pmid-30521216",
+   "locator": "Etiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -214,6 +304,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-nguyen-bao-gan:a11",
+   "section": "treatment_goals",
+   "text": "Phẫu thuật cắt u là nền tảng điều trị.",
+   "doc": "pmid-30521216",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a12",
+   "section": "treatment_goals",
+   "text": "Khoảng 60% u không cắt được lúc phát hiện; nếu hóa trị không làm u nhỏ lại đủ, có thể ghép gan.",
+   "doc": "pmid-30521216",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-nguyen-bao-gan:ab121623",
    "section": "treatment_goals",
    "dimension": "preferred_treatment",
@@ -222,5 +328,67 @@
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "definition": [
+   [
+    "u-nguyen-bao-gan:a1"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "u-nguyen-bao-gan:ab12160",
+    "u-nguyen-bao-gan:a2"
+   ]
+  ],
+  "etiology": [
+   [
+    "u-nguyen-bao-gan:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "u-nguyen-bao-gan:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "u-nguyen-bao-gan:a5",
+    "u-nguyen-bao-gan:a6"
+   ]
+  ],
+  "labs": [
+   [
+    "u-nguyen-bao-gan:a7"
+   ]
+  ],
+  "imaging": [
+   [
+    "u-nguyen-bao-gan:a8",
+    "u-nguyen-bao-gan:a9"
+   ]
+  ],
+  "differential": [
+   [
+    "u-nguyen-bao-gan:a10"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "u-nguyen-bao-gan:a11",
+    "u-nguyen-bao-gan:a12",
+    "u-nguyen-bao-gan:ab121623"
+   ]
+  ],
+  "complications": [
+   [
+    "u-nguyen-bao-gan:a13"
+   ]
+  ],
+  "prognosis": [
+   [
+    "u-nguyen-bao-gan:ab12164"
+   ]
+  ]
+ }
 }

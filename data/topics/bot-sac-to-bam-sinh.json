@@ -11,7 +11,7 @@
   {
    "key": "bot-sac-to-bam-sinh:vne20_3_4_5",
    "section": "classification",
-   "text": "Bớt nhỏ dưới 1,5 cm: khoảng 1/100 trẻ sơ sinh. Bớt lớn 1,5 đến dưới 20 cm: 1/1.000. Bớt khổng lồ trên 20 cm: 1/200.000–1/500.000.",
+   "text": "Bớt nhỏ dưới 1,5 cm: khoảng 1/100 trẻ sơ sinh. Bớt lớn 1,5 đến dưới 20 cm: 1/1 000. Bớt khổng lồ trên 20 cm: 1/200 000–1/500 000.",
    "doc": "qd-byt-4416-2023",
    "locator": "tr. 339",
    "page": 339,
@@ -32,11 +32,52 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bot-sac-to-bam-sinh:a5",
+   "section": "complications",
+   "text": "Bớt lớn hay có biến chứng hơn, từ kích ứng da tại chỗ tới u hắc tố ác tính.",
+   "warning": true,
+   "doc": "pmid-33085315",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bot-sac-to-bam-sinh:ab53150",
    "section": "definition",
    "text": "Tổn thương da lành tính do tăng sinh tế bào hắc tố, có từ lúc sinh hoặc xuất hiện trong vài tuần đầu.",
    "doc": "pmid-33085315",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bot-sac-to-bam-sinh:a3",
+   "section": "differential",
+   "text": "Phân biệt với nốt ruồi mắc phải, bớt xanh, dát Mông Cổ và dát cà phê sữa.",
+   "doc": "pmid-33085315",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bot-sac-to-bam-sinh:a1",
+   "section": "etiology",
+   "text": "Bớt hình thành trong tử cung, muộn nhất là tuần 24 của thai kỳ, do bất thường gen khu trú làm tế bào hắc tố tăng sinh quá mức.",
+   "doc": "pmid-33085315",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bot-sac-to-bam-sinh:a4",
+   "section": "procedure",
+   "text": "Cắt bỏ để giảm nguy cơ ác tính vẫn còn tranh luận.",
+   "doc": "pmid-33085315",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bot-sac-to-bam-sinh:a6",
+   "section": "prognosis",
+   "text": "Bớt nhỏ và vừa ít nguy cơ ác tính hóa và ít kèm bệnh hắc tố thần kinh – da.",
+   "doc": "pmid-33085315",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -47,8 +88,48 @@
    "doc": "pmid-33085315",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bot-sac-to-bam-sinh:a2",
+   "section": "workup",
+   "text": "Chẩn đoán thường dựa vào hình ảnh lâm sàng; khi nghi ngờ thì soi da hoặc sinh thiết.",
+   "doc": "pmid-33085315",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "bot-sac-to-bam-sinh:a1"
+   ]
+  ],
+  "workup": [
+   [
+    "bot-sac-to-bam-sinh:a2"
+   ]
+  ],
+  "differential": [
+   [
+    "bot-sac-to-bam-sinh:a3"
+   ]
+  ],
+  "procedure": [
+   [
+    "bot-sac-to-bam-sinh:a4"
+   ]
+  ],
+  "complications": [
+   [
+    "bot-sac-to-bam-sinh:a5"
+   ]
+  ],
+  "prognosis": [
+   [
+    "bot-sac-to-bam-sinh:a6"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-4416-2023",

@@ -12,7 +12,7 @@
   {
    "key": "chan-an-tam-than:vb6",
    "section": "age_presentation",
-   "text": "Các bệnh nhân trước tuổi dậy thì biểu hiện không đạt được cân nặng phải có trong thời kì lớn lên.",
+   "text": "Các người bệnh trước tuổi dậy thì biểu hiện không đạt được cân nặng phải có trong thời kì lớn lên.",
    "doc": "qd-byt-2058-2020",
    "locator": "tr. 148",
    "page": 148,
@@ -35,7 +35,7 @@
   {
    "key": "chan-an-tam-than:vb0",
    "section": "definition",
-   "text": "Chán ăn tâm thần là một rối loạn được đặc trưng bằng sút cân có dụng ý do bệnh nhân gây ra và duy trì.",
+   "text": "Chán ăn tâm thần là một rối loạn được đặc trưng bằng sút cân có dụng ý do người bệnh gây ra và duy trì.",
    "doc": "qd-byt-2058-2020",
    "locator": "tr. 148",
    "page": 148,
@@ -56,12 +56,65 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "chan-an-tam-than:a9",
+   "section": "admission",
+   "text": "Nhập viện khi cân nặng dưới 70% lý tưởng, sụt cân cấp kèm từ chối ăn, nguy cơ tự sát cao hoặc cần nuôi ăn có giám sát.",
+   "warning": true,
+   "doc": "pmid-29083743",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a3",
+   "section": "clinical",
+   "text": "Người bệnh có vô kinh, chịu lạnh kém, táo bón, phù chi, mệt và cáu kỉnh.",
+   "doc": "pmid-29083743",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a4",
+   "section": "clinical",
+   "text": "Hành vi gồm đếm năng lượng, tự gây nôn, dùng thuốc lợi tiểu hoặc nhuận tràng và tập luyện quá mức.",
+   "warning": true,
+   "doc": "pmid-29083743",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "chan-an-tam-than:ab37431",
    "section": "clinical",
    "text": "Sợ tăng cân dữ dội, hình ảnh cơ thể sai lệch, không nhận ra mức nghiêm trọng của cân nặng thấp.",
    "warning": true,
    "doc": "pmid-29083743",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a10",
+   "section": "complications",
+   "text": "Hội chứng nuôi ăn lại có thể xảy ra sau nhịn đói kéo dài.",
+   "warning": true,
+   "doc": "pmid-29083743",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a11",
+   "section": "complications",
+   "text": "Biến chứng tim gồm nhịp chậm, bệnh cơ tim giãn, rối loạn nhịp do điện giải và hạ huyết áp.",
+   "warning": true,
+   "doc": "pmid-29083743",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a12",
+   "section": "complications",
+   "text": "Ngoài ra có thể dậy thì muộn, loãng xương và hạ đường huyết.",
+   "warning": true,
+   "doc": "pmid-29083743",
+   "locator": "Complications",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -72,8 +125,116 @@
    "doc": "pmid-29083743",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a6",
+   "section": "differential",
+   "text": "Phân biệt với cường giáp, bệnh celiac, kém hấp thu, co thắt tâm vị và ung thư.",
+   "doc": "pmid-29083743",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a1",
+   "section": "epidemiology",
+   "text": "Nữ gặp nhiều hơn nam; khởi phát ở cuối tuổi vị thành niên và đầu tuổi trưởng thành.",
+   "doc": "pmid-29083743",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a2",
+   "section": "pathophysiology",
+   "text": "Có thay đổi chức năng và cấu trúc não, thiếu hụt dopamin (hành vi ăn và phần thưởng) và serotonin (kiểm soát xung động).",
+   "doc": "pmid-29083743",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a13",
+   "section": "prognosis",
+   "text": "Ba phần tư người điều trị ngoại trú lui bệnh trong 5 năm.",
+   "doc": "pmid-29083743",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a7",
+   "section": "treatment_goals",
+   "text": "Trọng tâm là phục hồi dinh dưỡng và trị liệu tâm lý.",
+   "doc": "pmid-29083743",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a8",
+   "section": "treatment_goals",
+   "text": "Trẻ em có lợi từ trị liệu dựa vào gia đình.",
+   "doc": "pmid-29083743",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-an-tam-than:a5",
+   "section": "workup",
+   "text": "Xét nghiệm gồm đông máu, công thức máu, sinh hóa, vitamin D và TSH; làm điện tâm đồ để tìm rối loạn nhịp nguy hiểm.",
+   "warning": true,
+   "doc": "pmid-29083743",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "chan-an-tam-than:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "chan-an-tam-than:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "chan-an-tam-than:a3",
+    "chan-an-tam-than:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "chan-an-tam-than:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "chan-an-tam-than:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "chan-an-tam-than:a7",
+    "chan-an-tam-than:a8"
+   ]
+  ],
+  "admission": [
+   [
+    "chan-an-tam-than:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "chan-an-tam-than:a10",
+    "chan-an-tam-than:a11",
+    "chan-an-tam-than:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "chan-an-tam-than:a13"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Bộ Y tế 2020 đặt mức cân nặng thấp hơn ít nhất 15%; nguồn quốc tế chỉ nêu cân nặng thấp đáng kể, không có con số.",

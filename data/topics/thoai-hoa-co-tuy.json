@@ -91,6 +91,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thoai-hoa-co-tuy:a2",
+   "section": "classification",
+   "text": "Thể 0 biểu hiện từ khi sinh với yếu cơ nặng, giảm trương lực và suy hô hấp; nếu chỉ chăm sóc hỗ trợ, trẻ hiếm khi sống quá 6 tháng.",
+   "warning": true,
+   "doc": "pmid-20301526",
+   "locator": "Clinical Characteristics › Clinical Description › SMA Subtypes",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thoai-hoa-co-tuy:ab15265",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -108,11 +117,43 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thoai-hoa-co-tuy:a4",
+   "section": "differential",
+   "text": "Chấn thương tủy cổ, đặc biệt ở trẻ đẻ ngôi mông, cũng cần được nghĩ tới.",
+   "doc": "pmid-20301526",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thoai-hoa-co-tuy:ab152633",
    "section": "genetics",
    "text": "Di truyền lặn trên nhiễm sắc thể thường.",
    "doc": "pmid-20301526",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoai-hoa-co-tuy:a1",
+   "section": "pathophysiology",
+   "text": "Neuron vận động ở sừng trước tủy sống và nhân thân não thoái hóa dần, mất không hồi phục, dẫn tới yếu và teo cơ.",
+   "doc": "pmid-20301526",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoai-hoa-co-tuy:a5",
+   "section": "treatment_goals",
+   "text": "Thời điểm bắt đầu điều trị đích sau sàng lọc sơ sinh dựa vào kiểu gen và triệu chứng.",
+   "doc": "pmid-20301526",
+   "locator": "Management › Treatment of Manifestations › Targeted Therapies",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoai-hoa-co-tuy:a6",
+   "section": "treatment_goals",
+   "text": "Chăm sóc hỗ trợ theo từng thể, điều chỉnh theo chức năng hiện tại của trẻ: chưa ngồi được, ngồi được hay đi được.",
+   "doc": "pmid-20301526",
+   "locator": "Management › Treatment of Manifestations › Supportive Care",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -124,8 +165,56 @@
    "doc": "pmid-20301526",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoai-hoa-co-tuy:a3",
+   "section": "workup",
+   "text": "Sàng lọc sơ sinh dùng PCR thời gian thực để phát hiện mất đoạn gen SMN1 trên mẫu máu thấm khô.",
+   "doc": "pmid-20301526",
+   "locator": "Diagnosis › Suggestive Findings",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "thoai-hoa-co-tuy:ab15260"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "thoai-hoa-co-tuy:a1"
+   ]
+  ],
+  "classification": [
+   [
+    "thoai-hoa-co-tuy:a2"
+   ]
+  ],
+  "criteria": [
+   [
+    "thoai-hoa-co-tuy:ab15265"
+   ]
+  ],
+  "workup": [
+   [
+    "thoai-hoa-co-tuy:a3",
+    "thoai-hoa-co-tuy:vc50"
+   ]
+  ],
+  "differential": [
+   [
+    "thoai-hoa-co-tuy:vnu159_89",
+    "thoai-hoa-co-tuy:a4"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "thoai-hoa-co-tuy:a5",
+    "thoai-hoa-co-tuy:a6"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "nhitw-2020",

@@ -14,7 +14,7 @@
   {
    "key": "covid-19:vnc1_36_37",
    "section": "age_presentation",
-   "text": "Trẻ 1 đến dưới 12 tháng: ăn kém, nôn ói, sốt không rõ nguyên nhân, ngừng thở; dễ diễn biến nặng.",
+   "text": "Trẻ 1 đến dưới 12 tháng: ăn kém, nôn, sốt không rõ nguyên nhân, ngừng thở; dễ diễn biến nặng.",
    "warning": true,
    "doc": "qd-byt-2959-2023",
    "locator": "tr. 12",
@@ -108,8 +108,109 @@
    "doc": "rch-covid-19",
    "locator": "COVID-19 › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:a4",
+   "section": "clinical",
+   "text": "Biểu hiện thường gặp là mệt, sốt, đau đầu, đau cơ, ho khan và khó thở.",
+   "doc": "pmid-32150360",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:a1",
+   "section": "definition",
+   "text": "COVID-19 là bệnh do SARS-CoV-2, một virus ARN.",
+   "doc": "pmid-32150360",
+   "locator": "Introduction",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:a8",
+   "section": "differential",
+   "text": "Phân biệt với viêm phổi do vi khuẩn, viêm phổi virus khác, cúm và viêm phổi hít.",
+   "doc": "pmid-32150360",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:a5",
+   "section": "labs",
+   "text": "Xét nghiệm PCR bệnh phẩm mũi họng là tiêu chuẩn.",
+   "doc": "pmid-32150360",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:a6",
+   "section": "labs",
+   "text": "Test kháng nguyên kém nhạy hơn nhưng cho kết quả nhanh hơn.",
+   "doc": "pmid-32150360",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:a7",
+   "section": "labs",
+   "text": "Không dùng huyết thanh học để chẩn đoán nhiễm cấp.",
+   "warning": true,
+   "doc": "pmid-32150360",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:a2",
+   "section": "pathophysiology",
+   "text": "Protein S trên bề mặt virus bị cắt thành tiểu đơn vị S1, giúp virus vào tế bào.",
+   "doc": "pmid-32150360",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:a3",
+   "section": "pathophysiology",
+   "text": "Giai đoạn sớm chủ yếu do virus nhân lên; giai đoạn muộn do rối loạn đáp ứng miễn dịch và viêm gây tổn thương mô toàn thân.",
+   "doc": "pmid-32150360",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "covid-19:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "covid-19:a2",
+    "covid-19:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "covid-19:vnc1_24",
+    "covid-19:a4"
+   ]
+  ],
+  "labs": [
+   [
+    "covid-19:a5",
+    "covid-19:a6",
+    "covid-19:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "covid-19:a8"
+   ]
+  ],
+  "prognosis": [
+   [
+    "covid-19:vnc1_8"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-2959-2023",

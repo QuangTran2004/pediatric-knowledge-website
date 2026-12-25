@@ -9,6 +9,32 @@
  "codes": {},
  "claims": [
   {
+   "key": "soi-mat:a3",
+   "section": "clinical",
+   "text": "Cơn đau quặn mật ở hạ sườn phải hoặc thượng vị sau ăn, lan ra lưng hoặc bả vai, hay kèm buồn nôn và nôn.",
+   "doc": "pmid-29083691",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a4",
+   "section": "clinical",
+   "text": "Đau liên tục tăng dần gợi ý viêm túi mật cấp.",
+   "warning": true,
+   "doc": "pmid-29083691",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a12",
+   "section": "complications",
+   "text": "Sỏi kẹt ống mật chủ gây vàng da, giãn đường mật, viêm tụy và viêm đường mật.",
+   "warning": true,
+   "doc": "pmid-29083691",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "soi-mat:ab36912",
    "section": "complications",
    "text": "Có thể gây bệnh cấp ở tụy, đường mật, gan và ống tiêu hóa.",
@@ -18,12 +44,131 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "soi-mat:a7",
+   "section": "differential",
+   "text": "Phân biệt với viêm ruột thừa, viêm dạ dày – ruột, trào ngược và viêm gan.",
+   "doc": "pmid-29083691",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a5",
+   "section": "imaging",
+   "text": "Siêu âm hạ sườn phải có độ đặc hiệu 90%, phát hiện được sỏi từ 2 mm.",
+   "doc": "pmid-29083691",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a6",
+   "section": "imaging",
+   "text": "Chỉ khoảng 10% sỏi thấy được trên X-quang.",
+   "doc": "pmid-29083691",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a9",
+   "section": "nonpharm",
+   "text": "Cơn đau quặn mật: ăn ít mỡ, chống nôn và giảm đau.",
+   "doc": "pmid-29083691",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a1",
+   "section": "pathophysiology",
+   "text": "Sỏi hình thành khi các chất trong mật vượt quá giới hạn hòa tan.",
+   "doc": "pmid-29083691",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a2",
+   "section": "pathophysiology",
+   "text": "Tinh thể nhỏ kết tủa trong chất nhầy túi mật, tạo bùn mật rồi thành sỏi lớn.",
+   "doc": "pmid-29083691",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a10",
+   "section": "procedure",
+   "text": "Đau tái diễn: cắt túi mật nội soi có chuẩn bị.",
+   "doc": "pmid-29083691",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a11",
+   "section": "procedure",
+   "text": "Đau bụng dữ dội hoặc không ăn uống được phải nhập viện và mổ sớm hơn.",
+   "warning": true,
+   "doc": "pmid-29083691",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "soi-mat:ab36914",
    "section": "prognosis",
    "text": "Đa số không triệu chứng; khoảng 10% có triệu chứng trong 5 năm.",
    "doc": "pmid-29083691",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-mat:a8",
+   "section": "treatment_goals",
+   "text": "Điều trị từ theo dõi, điều chỉnh ăn uống tới phẫu thuật.",
+   "doc": "pmid-29083691",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "pathophysiology": [
+   [
+    "soi-mat:a1",
+    "soi-mat:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "soi-mat:a3",
+    "soi-mat:a4"
+   ]
+  ],
+  "imaging": [
+   [
+    "soi-mat:a5",
+    "soi-mat:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "soi-mat:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "soi-mat:a8"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "soi-mat:a9"
+   ]
+  ],
+  "procedure": [
+   [
+    "soi-mat:a10",
+    "soi-mat:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "soi-mat:a12"
+   ]
+  ]
+ }
 }

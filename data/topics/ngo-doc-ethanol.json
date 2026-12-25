@@ -27,7 +27,7 @@
   {
    "key": "ngo-doc-ethanol:vn34",
    "section": "treatment_goals",
-   "text": "Nguyên tắc: Ổn định bệnh nhân và điều trị các triệu chứng, biến chứng.",
+   "text": "Nguyên tắc: Ổn định người bệnh và điều trị các triệu chứng, biến chứng.",
    "doc": "qd-byt-3610-2015",
    "locator": "tr. 180",
    "page": 180,
@@ -62,8 +62,146 @@
    "doc": "rch-ethanol-posioning",
    "locator": "Ethanol poisoning › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a5",
+   "section": "clinical",
+   "text": "Biểu hiện thay đổi theo lượng uống, tốc độ uống và khả năng dung nạp.",
+   "doc": "pmid-32491313",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a11",
+   "section": "complications",
+   "text": "Người say rượu có nguy cơ chấn thương cao hơn.",
+   "doc": "pmid-32491313",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a1",
+   "section": "definition",
+   "text": "Ngộ độc ethanol là tình trạng do uống ethanol đủ nhiều để gây hại về sinh lý và thần kinh.",
+   "doc": "pmid-32491313",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a7",
+   "section": "differential",
+   "text": "Ngộ độc rượu có thể đi kèm chấn thương, rối loạn chuyển hóa hoặc ngộ độc chất khác.",
+   "warning": true,
+   "doc": "pmid-32491313",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a4",
+   "section": "history",
+   "text": "Hỏi số lượng, loại, thời điểm uống và các chất dùng kèm như thuốc an thần, opioid.",
+   "doc": "pmid-32491313",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a6",
+   "section": "labs",
+   "text": "Thử đường huyết mao mạch sớm cho mọi người bệnh rối loạn ý thức.",
+   "warning": true,
+   "doc": "pmid-32491313",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a2",
+   "section": "pathophysiology",
+   "text": "Ethanol tăng tác dụng ức chế qua thụ thể GABA typ A và ức chế thụ thể NMDA.",
+   "doc": "pmid-32491313",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a3",
+   "section": "pathophysiology",
+   "text": "Tân tạo glucose bị ức chế, dễ gây hạ đường huyết, nhất là ở trẻ em và người suy dinh dưỡng.",
+   "warning": true,
+   "doc": "pmid-32491313",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a8",
+   "section": "treatment_goals",
+   "text": "Bắt đầu bằng đường thở, hô hấp và tuần hoàn.",
+   "doc": "pmid-32491313",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a9",
+   "section": "treatment_goals",
+   "text": "Bảo vệ đường thở khi giảm ý thức nhiều, nôn nhiều hoặc mất phản xạ bảo vệ.",
+   "warning": true,
+   "doc": "pmid-32491313",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:a10",
+   "section": "treatment_goals",
+   "text": "Trẻ em cần theo dõi đường huyết sát hơn.",
+   "warning": true,
+   "doc": "pmid-32491313",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "ngo-doc-ethanol:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ngo-doc-ethanol:a2",
+    "ngo-doc-ethanol:a3"
+   ]
+  ],
+  "history": [
+   [
+    "ngo-doc-ethanol:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "ngo-doc-ethanol:a5"
+   ]
+  ],
+  "labs": [
+   [
+    "ngo-doc-ethanol:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "ngo-doc-ethanol:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "ngo-doc-ethanol:a8",
+    "ngo-doc-ethanol:a9",
+    "ngo-doc-ethanol:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "ngo-doc-ethanol:a11"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3610-2015",

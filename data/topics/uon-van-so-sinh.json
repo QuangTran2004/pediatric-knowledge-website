@@ -87,7 +87,7 @@
   {
    "key": "uon-van-so-sinh:vn48_11",
    "section": "warning",
-   "text": "Trong vòng 24-72 giờ, trẻ có biểu hiện: bú kém, bỏ bú, khó mở miệng do cứng hàm, co thắt các cơ nhai gây nuốt khó; co thắt các cơ vùng mặt tạo nên “vẻ mặt uốn ván” hoặc “vẻ mặt cười nhăn”; trẻ cáu kỉnh, quấy khóc liên tục, môi mím chặt như “huýt sáo”.",
+   "text": "Trong vòng 24–72 giờ, trẻ có biểu hiện: bú kém, bỏ bú, khó mở miệng do cứng hàm, co thắt các cơ nhai gây nuốt khó; co thắt các cơ vùng mặt tạo nên “vẻ mặt uốn ván” hoặc “vẻ mặt cười nhăn”; trẻ cáu kỉnh, quấy khóc liên tục, môi mím chặt như “huýt sáo”.",
    "warning": true,
    "doc": "qd-byt-2323-2025",
    "locator": "tr. 467",
@@ -108,14 +108,153 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "uon-van-so-sinh:a5",
+   "section": "clinical",
+   "text": "Thời gian ủ bệnh khoảng 7 ngày.",
+   "doc": "pmid-29494091",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a6",
+   "section": "clinical",
+   "text": "Trẻ bỏ bú, sau đó co cứng toàn thân, thường dẫn tới ưỡn cong người.",
+   "warning": true,
+   "doc": "pmid-29494091",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a9",
+   "section": "complications",
+   "text": "Suy hô hấp do tắc đường thở, hít sặc hoặc thuốc là nguyên nhân chính gây tử vong.",
+   "warning": true,
+   "doc": "pmid-29494091",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a10",
+   "section": "complications",
+   "text": "Rối loạn nhịp tim và huyết áp dao động cũng hay gặp.",
+   "warning": true,
+   "doc": "pmid-29494091",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a1",
+   "section": "epidemiology",
+   "text": "Phần lớn uốn ván xảy ra ở các nước đang phát triển.",
+   "doc": "pmid-29494091",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a2",
+   "section": "etiology",
+   "text": "Uốn ván sơ sinh hay gặp sau đẻ tại nhà, cắt rốn không vô khuẩn.",
+   "warning": true,
+   "doc": "pmid-29494091",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a3",
+   "section": "etiology",
+   "text": "Clostridium tetani là trực khuẩn Gram dương kỵ khí, sinh nha bào, có ở khắp nơi trong đất, phân và bụi.",
+   "doc": "pmid-29494091",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "uon-van-so-sinh:ab40910",
    "section": "etiology",
    "text": "Nguyên nhân gây uốn ván là Clostridium tetani.",
    "doc": "pmid-29494091",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a8",
+   "section": "monitoring",
+   "text": "Theo dõi sát dấu hiệu đe dọa đường thở và chuẩn bị đặt nội khí quản.",
+   "warning": true,
+   "doc": "pmid-29494091",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a7",
+   "section": "nonpharm",
+   "text": "Giảm tối đa tiếng ồn, ánh sáng và kích thích; theo dõi tại khoa hồi sức.",
+   "doc": "pmid-29494091",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a4",
+   "section": "pathophysiology",
+   "text": "Tetanospasmin theo bạch huyết và máu, gắn vào thụ thể ở khớp thần kinh – cơ.",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:a11",
+   "section": "prognosis",
+   "text": "Không có chăm sóc tốt, tử vong gần 100%; khi chăm sóc tối ưu còn 10–20%.",
+   "warning": true,
+   "doc": "pmid-29494091",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "uon-van-so-sinh:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "uon-van-so-sinh:a2",
+    "uon-van-so-sinh:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "uon-van-so-sinh:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "uon-van-so-sinh:a5",
+    "uon-van-so-sinh:a6"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "uon-van-so-sinh:a7"
+   ]
+  ],
+  "monitoring": [
+   [
+    "uon-van-so-sinh:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "uon-van-so-sinh:a9",
+    "uon-van-so-sinh:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "uon-van-so-sinh:a11"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-2323-2025",

@@ -58,6 +58,8 @@ export function buildIndex(data, tools) {
   for (const [name, vs] of quantity) { const url = `/xet-nghiem/#${fold(name).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`; const id = unit({ cat: cat("xet-nghiem"), src: SELF, set: setOf(["xet-nghiem-giai-phau-benh"]), prior: 16, month: 0, view: { t: name, s: vs[0].name_en, u: url, x: cut([...new Set(vs.map((v) => v.age).filter(Boolean))].join("; "), 220), k: `${vs.length} giá trị theo tuổi` } }, () => { add(name, 9, P); add(vs[0].name_en, 8, P); add("giá trị tham chiếu bình thường reference value normal", 3, P); for (const v of vs) { add(v.age, 2, B); add(v.population, 2, B); } }); names.push({ t: name, s: vs[0].name_en ? [vs[0].name_en] : [], c: "xet-nghiem", p: url, u: id, w: 1 }); }
   for (const t of tools) { const id = unit({ cat: cat("cong-cu"), src: SELF, set: setOf([]), prior: 17, month: 0, view: { t: t.name, u: t.path, x: t.purpose, k: "Công cụ tính" } }, () => { add(t.name, 9, P); add(t.purpose, 4, B); add(t.words, 6, P); }); names.push({ t: t.name, s: t.alias ?? [], c: "cong-cu", p: t.path, u: id, w: 1 }); }
 
+  // the shared vocabulary: an English term leads to the Vietnamese one used here
+  for (const g of data.glossary) unit({ cat: cat("chu-de"), src: SELF, set: setOf([]), prior: 5, month: 0, view: { t: g.vi, s: g.en, u: `/thuat-ngu/#${fold(g.vi).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`, x: g.note ?? `Thuật ngữ ${g.field.toLowerCase()}.`, k: "Thuật ngữ" } }, () => { add(g.vi, 6, P); add(g.en, 7, P); for (const x of g.other ?? []) add(x, 3, P); });
   // official texts, in pieces of a few paragraphs
   const chapterTopics = (g, page) => (g.chapters ?? []).filter((c) => c.from <= page && page <= c.to).map((c) => c.topic);
   for (const g of data.guidelines) {

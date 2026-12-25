@@ -50,7 +50,7 @@
   {
    "key": "soc-nhiem-khuan:def.byt",
    "section": "definition",
-   "text": "Sốc nhiễm khuẩn là biến chứng nặng của nhiễm trùng huyết; không điều trị thích hợp, kịp thời sẽ dẫn đến tổn thương tế bào, đa cơ quan và tử vong.",
+   "text": "Sốc nhiễm khuẩn là biến chứng nặng của nhiễm khuẩn huyết; không điều trị thích hợp, kịp thời sẽ dẫn đến tổn thương tế bào, đa cơ quan và tử vong.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 110 · SỐC NHIỄM KHUẨN › 1. ĐẠI CƯƠNG",
    "page": 110,
@@ -185,6 +185,97 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "soc-nhiem-khuan:a6",
+   "section": "clinical",
+   "text": "Trẻ em hay biểu hiện sốc lạnh, ngay cả ở giai đoạn sớm.",
+   "warning": true,
+   "doc": "pmid-28613689",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a10",
+   "section": "complications",
+   "text": "Biến chứng gồm hội chứng suy hô hấp cấp và tổn thương thận cấp, có thể tiến triển thành bệnh thận mạn.",
+   "warning": true,
+   "doc": "pmid-28613689",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a9",
+   "section": "differential",
+   "text": "Nghĩ tới nguyên nhân không nhiễm trùng khi không tìm thấy ổ nhiễm hoặc không đáp ứng kháng sinh.",
+   "warning": true,
+   "doc": "pmid-28613689",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a1",
+   "section": "epidemiology",
+   "text": "Năm 2017 ước tính có 48,9 triệu ca nhiễm khuẩn huyết và 11,0 triệu tử vong trên thế giới.",
+   "doc": "pmid-28613689",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a2",
+   "section": "etiology",
+   "text": "Sốc nhiễm khuẩn có thể do vi khuẩn, nấm, virus hoặc ít gặp hơn là ký sinh trùng.",
+   "doc": "pmid-28613689",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a3",
+   "section": "etiology",
+   "text": "Ổ nhiễm thường gặp là viêm phổi, nhiễm trùng ổ bụng, nhiễm khuẩn tiết niệu và da, mô mềm.",
+   "doc": "pmid-28613689",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a8",
+   "section": "labs",
+   "text": "Khuyến cáo đo lactat máu trong đánh giá ban đầu ở trẻ nghi sốc nhiễm khuẩn.",
+   "doc": "pmid-28613689",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a7",
+   "section": "monitoring",
+   "text": "Theo dõi liên tục tim phổi, ý thức, tưới máu ngoại biên và lượng nước tiểu mỗi giờ.",
+   "doc": "pmid-28613689",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a4",
+   "section": "pathophysiology",
+   "text": "Rối loạn tuần hoàn, tế bào và chuyển hóa đủ nặng để làm tăng đáng kể tử vong.",
+   "doc": "pmid-28613689",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a5",
+   "section": "pathophysiology",
+   "text": "Biến chứng là hậu quả của giảm tưới máu mô, tổn thương nội mô, viêm mất điều hòa và cả điều trị hồi sức.",
+   "doc": "pmid-28613689",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:a11",
+   "section": "prognosis",
+   "text": "Tử vong gộp ở châu Âu, Bắc Mỹ và Úc khoảng 35–40%; số liệu chủ yếu từ người lớn.",
+   "doc": "pmid-28613689",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "soc-nhiem-khuan:crit.phoenix",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -194,6 +285,55 @@
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "soc-nhiem-khuan:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "soc-nhiem-khuan:a2",
+    "soc-nhiem-khuan:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "soc-nhiem-khuan:a4",
+    "soc-nhiem-khuan:a5"
+   ]
+  ],
+  "clinical": [
+   [
+    "soc-nhiem-khuan:a6"
+   ]
+  ],
+  "monitoring": [
+   [
+    "soc-nhiem-khuan:a7"
+   ]
+  ],
+  "labs": [
+   [
+    "soc-nhiem-khuan:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "soc-nhiem-khuan:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "soc-nhiem-khuan:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "soc-nhiem-khuan:a11"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Bản 2015: 20 ml/kg mỗi lần, đến 60 ml/kg. NICE 2025: 10 ml/kg mỗi lần, tối đa 250 ml. Bản 2015 dặn phát hiện quá tải dịch sau mỗi lần; NICE nhắc giảm thể tích khi có bệnh tim hoặc thận.",

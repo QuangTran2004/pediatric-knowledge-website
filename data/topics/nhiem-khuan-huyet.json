@@ -24,7 +24,7 @@
    "key": "nhiem-khuan-huyet:crit.byt",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
-   "text": "Nghi ngờ nhiễm trùng huyết khi có trên hai dấu hiệu: sốt cao hoặc hạ thân nhiệt; tim nhanh; thở nhanh; bạch cầu trên 12.000/mm³ hay dưới 4.000/mm³.",
+   "text": "Nghi ngờ nhiễm khuẩn huyết khi có trên hai dấu hiệu: sốt cao hoặc hạ thân nhiệt; tim nhanh; thở nhanh; bạch cầu trên 12 000/mm³ hay dưới 4 000/mm³.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 525 · NHIỄM TRÙNG HUYẾT › 2. CHẨN ĐOÁN › 2.2. Chẩn đoán có thể",
    "page": 525,
@@ -35,7 +35,7 @@
   {
    "key": "nhiem-khuan-huyet:def.byt",
    "section": "definition",
-   "text": "Nhiễm trùng huyết là tình trạng có vi khuẩn trong dòng máu kèm biểu hiện lâm sàng của nhiễm trùng; biến chứng thường gặp và nguy hiểm là sốc nhiễm trùng.",
+   "text": "Nhiễm khuẩn huyết là tình trạng có vi khuẩn trong dòng máu kèm biểu hiện lâm sàng của nhiễm trùng; biến chứng thường gặp và nguy hiểm là sốc nhiễm khuẩn.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 524 · NHIỄM TRÙNG HUYẾT › 1. ĐẠI CƯƠNG",
    "page": 524,
@@ -82,7 +82,7 @@
    "key": "nhiem-khuan-huyet:abxy.byt",
    "section": "pharm",
    "dimension": "antibiotic",
-   "text": "Trẻ dưới 2 tháng: ampicilin + gentamicin + cefotaxim. Đoạn này không nêu liều.",
+   "text": "Trẻ dưới 2 tháng: ampicillin + gentamicin + cefotaxim. Đoạn này không nêu liều.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 528 · NHIỄM TRÙNG HUYẾT › 3. ĐIỀU TRỊ › 3.6. Nhiễm khuẩn cộng đồng không tìm thấy ổ nhiễm khuẩn:",
    "page": 528,
@@ -228,8 +228,95 @@
    "doc": "pmid-38245897",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:a5",
+   "section": "differential",
+   "text": "Phân biệt với suy thượng thận, cường giáp cấp, ngộ độc salicylat, say nóng, viêm tụy, phản vệ và chấn thương nặng.",
+   "doc": "pmid-30725739",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:a1",
+   "section": "pathophysiology",
+   "text": "Đáp ứng của cơ thể gồm cả phản ứng gây viêm và chống viêm.",
+   "doc": "pmid-30725739",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:a2",
+   "section": "pathophysiology",
+   "text": "Mức độ phụ thuộc vào tác nhân (tải lượng, độc lực) và người bệnh (tuổi, di truyền, bệnh kèm theo, thuốc).",
+   "doc": "pmid-30725739",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:a3",
+   "section": "pathophysiology",
+   "text": "Suy tuần hoàn nặng dần do giảm thể tích, ức chế cơ tim, tăng nhu cầu chuyển hóa và rối loạn vận mạch dẫn tới sốc và suy đa tạng.",
+   "warning": true,
+   "doc": "pmid-30725739",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:a7",
+   "section": "prognosis",
+   "text": "Tử vong đã giảm trong hai thập niên qua, một phần nhờ nhận biết và can thiệp sớm hơn.",
+   "doc": "pmid-30725739",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:a6",
+   "section": "treatment_goals",
+   "text": "Bước đầu là đặt chẩn đoán có khả năng, cấy bệnh phẩm, dùng kháng sinh theo kinh nghiệm kịp thời và kiểm soát ổ nhiễm.",
+   "warning": true,
+   "doc": "pmid-30725739",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:a4",
+   "section": "workup",
+   "text": "Chẩn đoán dựa vào ba nhóm dữ liệu: biểu hiện toàn thân, rối loạn chức năng cơ quan và bằng chứng vi sinh.",
+   "doc": "pmid-30725739",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "pathophysiology": [
+   [
+    "nhiem-khuan-huyet:a1",
+    "nhiem-khuan-huyet:a2",
+    "nhiem-khuan-huyet:a3"
+   ]
+  ],
+  "workup": [
+   [
+    "nhiem-khuan-huyet:a4"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-khuan-huyet:a5"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "nhiem-khuan-huyet:a6"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nhiem-khuan-huyet:a7"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Bản 2015 dùng khái niệm đáp ứng viêm toàn thân; tiêu chuẩn Phoenix năm 2024 chuyển sang rối loạn chức năng cơ quan.",

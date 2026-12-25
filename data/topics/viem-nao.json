@@ -103,7 +103,7 @@
    "key": "viem-nao:ox.byt",
    "section": "nonpharm",
    "dimension": "oxygen",
-   "text": "Thở oxy khi co giật, suy hô hấp hoặc SaO₂ dưới 90%. Đặt nội khí quản, thở máy khi ngưng thở, thất bại với oxy hoặc SpO₂ dưới 85% kéo dài.",
+   "text": "Thở oxy khi co giật, suy hô hấp hoặc SaO₂ dưới 90%. Đặt nội khí quản, thở máy khi ngừng thở, thất bại với oxy hoặc SpO₂ dưới 85% kéo dài.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 492 · VIÊM NÃO › 4. ĐIỀU TRỊ › 4.2. Điều trị cụ thể:",
    "page": 492,
@@ -344,8 +344,147 @@
    "doc": "rch-meningitis",
    "locator": "Meningitis and encephalitis › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a7",
+   "section": "clinical",
+   "text": "Trong viêm não Nhật Bản, trẻ em thường biểu hiện bằng co giật.",
+   "doc": "pmid-29262148",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a10",
+   "section": "complications",
+   "text": "Viêm não Nhật Bản có thể để lại liệt, tổn thương dây thần kinh sọ và rối loạn vận động vĩnh viễn.",
+   "warning": true,
+   "doc": "pmid-29262148",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a4",
+   "section": "pathophysiology",
+   "text": "Với viêm não Nhật Bản, virus nhân lên tại chỗ muỗi đốt và hạch lân cận; phần lớn trường hợp virus bị loại trừ trước khi vào não nên không có triệu chứng.",
+   "doc": "pmid-29262148",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a11",
+   "section": "prognosis",
+   "text": "Chỉ khoảng 1% người nhiễm virus viêm não Nhật Bản tiến triển thành viêm não.",
+   "doc": "pmid-29262148",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a5",
+   "section": "clinical",
+   "text": "Thường gặp nhất là sốt, đau đầu, co giật và rối loạn ý thức.",
+   "doc": "pmid-29262035",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a6",
+   "section": "clinical",
+   "text": "Thay đổi hành vi, ảo giác và suy giảm nhận thức cũng hay gặp.",
+   "warning": true,
+   "doc": "pmid-29262035",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a9",
+   "section": "complications",
+   "text": "Có thể để lại giảm trí tuệ, thay đổi khí sắc và hành vi, triệu chứng ngoại tháp, hạ natri máu.",
+   "doc": "pmid-29262035",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a1",
+   "section": "etiology",
+   "text": "Virus chiếm khoảng 70% số viêm não xác định được nguyên nhân; nhiều trường hợp không tìm được nguyên nhân dù đã xét nghiệm kỹ.",
+   "doc": "pmid-29262035",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a8",
+   "section": "history",
+   "text": "Hỏi về tình trạng miễn dịch, tiêm chủng, tiếp xúc côn trùng hoặc động vật, nơi đã đến và mùa trong năm.",
+   "doc": "pmid-29262035",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a2",
+   "section": "pathophysiology",
+   "text": "Virus vào cơ thể, nhân lên ngoài hệ thần kinh trung ương rồi tới não chủ yếu theo đường máu.",
+   "doc": "pmid-29262035",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a3",
+   "section": "pathophysiology",
+   "text": "HSV, virus dại và virus thủy đậu – zona là ngoại lệ quan trọng.",
+   "doc": "pmid-29262035",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:a12",
+   "section": "prognosis",
+   "text": "Trong viêm não HSV, aciclovir dùng sớm làm giảm rõ tử vong và di chứng.",
+   "warning": true,
+   "doc": "pmid-29262035",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "viem-nao:etio.nhitw",
+    "viem-nao:etio.byt",
+    "viem-nao:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-nao:a2",
+    "viem-nao:a3",
+    "viem-nao:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "viem-nao:a5",
+    "viem-nao:a6",
+    "viem-nao:a7"
+   ]
+  ],
+  "history": [
+   [
+    "viem-nao:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "viem-nao:a9",
+    "viem-nao:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "viem-nao:a11",
+    "viem-nao:a12"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Khác nhau quan trọng: bản 2015 dùng aciclovir 10 mg/kg mỗi 8 giờ; RCH dùng 20 mg/kg mỗi 8 giờ cho trẻ 3 tháng đến 12 tuổi.",

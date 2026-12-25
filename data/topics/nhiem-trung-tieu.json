@@ -49,7 +49,7 @@
    "key": "nhiem-trung-tieu:upper.byt",
    "section": "classification",
    "dimension": "severity",
-   "text": "Nhiễm khuẩn tiết niệu cao: sốt trên 38,5 °C, có thể rét run, đau vùng lưng, CRP trên 40 mg/L, bạch cầu máu trên 15.000/mm³; ở trẻ nhỏ có thể không sốt.",
+   "text": "Nhiễm khuẩn tiết niệu cao: sốt trên 38,5 °C, có thể rét run, đau vùng lưng, CRP trên 40 mg/L, bạch cầu máu trên 15 000/mm³; ở trẻ nhỏ có thể không sốt.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 420 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 7. CHẨN ĐOÁN",
    "page": 420,
@@ -60,7 +60,7 @@
   {
    "key": "nhiem-trung-tieu:comp.byt",
    "section": "complications",
-   "text": "Biến chứng khi không điều trị thích hợp: áp xe quanh thận, nhiễm trùng huyết, tăng huyết áp, suy thận cấp, suy thận mạn.",
+   "text": "Biến chứng khi không điều trị thích hợp: áp xe quanh thận, nhiễm khuẩn huyết, tăng huyết áp, suy thận cấp, suy thận mạn.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 423 · TIẾP CẬN CHẨN ĐOÁN › 9. BIẾN CHỨNG",
    "page": 423,
@@ -341,8 +341,162 @@
    "doc": "rch-uti",
    "locator": "Urinary tract infection › Management › Treatment",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a6",
+   "section": "clinical",
+   "text": "Triệu chứng thay đổi theo tuổi và vị trí nhiễm khuẩn.",
+   "doc": "pmid-38261676",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a7",
+   "section": "clinical",
+   "text": "Trẻ dưới 3 tháng có thể sốt hoặc hạ thân nhiệt, nôn, vàng da, bú kém, chậm lớn, kích thích.",
+   "warning": true,
+   "doc": "pmid-38261676",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a8",
+   "section": "clinical",
+   "text": "Ở trẻ dưới 2 tuổi, triệu chứng không đặc hiệu và thường được nhận ra muộn.",
+   "warning": true,
+   "doc": "pmid-38261676",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a12",
+   "section": "complications",
+   "text": "Biến chứng cấp gồm mất nước và rối loạn điện giải.",
+   "doc": "pmid-38261676",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a11",
+   "section": "differential",
+   "text": "Khi trẻ sốt, đau hông lưng và đau góc sườn lưng, cần nghĩ tới cả các bệnh khác ngoài viêm bể thận.",
+   "doc": "pmid-30137822",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a1",
+   "section": "epidemiology",
+   "text": "Đây là một trong những nhiễm khuẩn thường gặp nhất ở trẻ em.",
+   "doc": "pmid-38261676",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a2",
+   "section": "etiology",
+   "text": "Nguồn vi khuẩn chủ yếu từ đại tràng; ở trẻ sơ sinh và trẻ suy giảm miễn dịch, vi khuẩn có thể lan theo đường máu.",
+   "doc": "pmid-38261676",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a9",
+   "section": "labs",
+   "text": "Ở trẻ chưa tự chủ đi tiểu, có thể lấy nước tiểu bằng túi dán, hứng giữa dòng, thông tiểu hoặc chọc hút trên xương mu.",
+   "doc": "pmid-38261676",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a10",
+   "section": "labs",
+   "text": "Kết quả cấy cần 12–24 giờ mới thấy vi khuẩn mọc, thêm 2–3 ngày mới có kháng sinh đồ.",
+   "doc": "pmid-38261676",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a3",
+   "section": "pathophysiology",
+   "text": "Dòng nước tiểu thường xuyên rửa trôi vi khuẩn là cơ chế bảo vệ chính.",
+   "doc": "pmid-38261676",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a4",
+   "section": "pathophysiology",
+   "text": "E. coli có P-fimbriae gắn vào thụ thể trên tế bào biểu mô đường niệu, nhờ đó bám dính và đi ngược lên thận.",
+   "doc": "pmid-30137822",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a5",
+   "section": "pathophysiology",
+   "text": "Bạch cầu đa nhân trung tính kiểm soát sự đi lên của vi khuẩn, còn đại thực bào gây phần lớn phản ứng viêm và tạo sẹo.",
+   "doc": "pmid-30137822",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:a13",
+   "section": "prognosis",
+   "text": "Đa số trẻ có kết cục tốt và không bị tổn thương đường niệu lâu dài.",
+   "doc": "pmid-38261676",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "nhiem-trung-tieu:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "nhiem-trung-tieu:etio.byt",
+    "nhiem-trung-tieu:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "nhiem-trung-tieu:a3",
+    "nhiem-trung-tieu:a4",
+    "nhiem-trung-tieu:a5"
+   ]
+  ],
+  "clinical": [
+   [
+    "nhiem-trung-tieu:a6",
+    "nhiem-trung-tieu:a7",
+    "nhiem-trung-tieu:a8"
+   ]
+  ],
+  "labs": [
+   [
+    "nhiem-trung-tieu:a9",
+    "nhiem-trung-tieu:a10"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-trung-tieu:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "nhiem-trung-tieu:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nhiem-trung-tieu:a13"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Khác biệt lớn nhất: bản 2015 siêu âm mọi trẻ; EAU/ESPU siêu âm sau lần đầu có sốt; NICE chỉ siêu âm trẻ dưới 6 tháng, ca không điển hình hoặc tái phát.",

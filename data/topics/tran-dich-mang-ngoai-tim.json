@@ -13,12 +13,127 @@
  "codes": {},
  "claims": [
   {
+   "key": "tran-dich-mang-ngoai-tim:a4",
+   "section": "clinical",
+   "text": "Biểu hiện từ không triệu chứng tới ép tim đe dọa tính mạng, tùy tốc độ tích dịch.",
+   "warning": true,
+   "doc": "pmid-28613741",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tran-dich-mang-ngoai-tim:ab37410",
    "section": "definition",
    "text": "Tích dịch trong túi màng ngoài tim quanh tim.",
    "doc": "pmid-28613741",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:a6",
+   "section": "differential",
+   "text": "Phân biệt với viêm màng ngoài tim cấp, ép tim, phù phổi do tim, viêm màng ngoài tim co thắt và bệnh cơ tim giãn.",
+   "doc": "pmid-28613741",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:a1",
+   "section": "etiology",
+   "text": "Nguyên nhân nhiễm trùng gồm virus, vi khuẩn, nấm và ký sinh trùng.",
+   "doc": "pmid-28613741",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:a2",
+   "section": "etiology",
+   "text": "Bệnh tự miễn như lupus ban đỏ hệ thống cũng gây tràn dịch.",
+   "doc": "pmid-28613741",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:a5",
+   "section": "imaging",
+   "text": "X-quang ngực có thể không phát hiện được tràn dịch.",
+   "warning": true,
+   "doc": "pmid-28613741",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:a3",
+   "section": "pathophysiology",
+   "text": "Màng ngoài tim ít giãn; tích dịch nhanh có thể gây ép tim.",
+   "warning": true,
+   "doc": "pmid-28613741",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:a8",
+   "section": "procedure",
+   "text": "Tràn dịch nhiều: chọc dịch để tìm nguyên nhân hoặc dẫn lưu giảm triệu chứng.",
+   "doc": "pmid-28613741",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:a9",
+   "section": "procedure",
+   "text": "Dịch tích nhanh gây mất ổn định huyết động phải xử trí cấp cứu.",
+   "warning": true,
+   "doc": "pmid-28613741",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:a7",
+   "section": "treatment_goals",
+   "text": "Tràn dịch ít, không ảnh hưởng huyết động có thể theo dõi bằng siêu âm tim nhiều lần.",
+   "doc": "pmid-28613741",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "tran-dich-mang-ngoai-tim:a1",
+    "tran-dich-mang-ngoai-tim:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "tran-dich-mang-ngoai-tim:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "tran-dich-mang-ngoai-tim:a4"
+   ]
+  ],
+  "imaging": [
+   [
+    "tran-dich-mang-ngoai-tim:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "tran-dich-mang-ngoai-tim:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "tran-dich-mang-ngoai-tim:a7"
+   ]
+  ],
+  "procedure": [
+   [
+    "tran-dich-mang-ngoai-tim:a8",
+    "tran-dich-mang-ngoai-tim:a9"
+   ]
+  ]
+ }
 }

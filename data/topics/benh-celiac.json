@@ -14,6 +14,104 @@
  "codes": {},
  "claims": [
   {
+   "key": "benh-celiac:a5",
+   "section": "clinical",
+   "text": "Ở trẻ em, biểu hiện chính là tăng cân kém, chán ăn, kích thích và tiêu chảy.",
+   "doc": "pmid-28722929",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a1",
+   "section": "epidemiology",
+   "text": "Bệnh ảnh hưởng khoảng 1% dân số thế giới.",
+   "doc": "pmid-28722929",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a2",
+   "section": "genetics",
+   "text": "Yếu tố di truyền chính là HLA-DQ2 và HLA-DQ8, có ở hầu hết người bệnh; nhiều người mang gen này không bao giờ mắc bệnh.",
+   "doc": "pmid-28722929",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a3",
+   "section": "pathophysiology",
+   "text": "Gliadin trong gluten không được tiêu hóa hết và có tính sinh miễn dịch mạnh.",
+   "doc": "pmid-28722929",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a4",
+   "section": "pathophysiology",
+   "text": "Đáp ứng miễn dịch gây teo nhung mao, tăng sản hốc tuyến và thâm nhiễm tế bào miễn dịch, dẫn tới kém hấp thu.",
+   "doc": "pmid-28722929",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a12",
+   "section": "prognosis",
+   "text": "Chẩn đoán sớm và ăn kiêng nghiêm ngặt cho tiên lượng rất tốt.",
+   "doc": "pmid-28722929",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a13",
+   "section": "prognosis",
+   "text": "Triệu chứng giảm sau vài tuần đến vài tháng, niêm mạc lành sau 6–24 tháng.",
+   "doc": "pmid-28722929",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a7",
+   "section": "workup",
+   "text": "Xét nghiệm đầu tiên là tTG-IgA, kèm định lượng IgA toàn phần.",
+   "doc": "pmid-28722929",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a8",
+   "section": "workup",
+   "text": "Phải nghĩ tới thể huyết thanh âm tính ở trẻ chậm tăng trưởng.",
+   "warning": true,
+   "doc": "pmid-28722929",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a9",
+   "section": "workup",
+   "text": "Khi tTG-IgA tăng, bước tiếp theo là nội soi và sinh thiết nhiều mảnh tá tràng.",
+   "doc": "pmid-28722929",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a10",
+   "section": "workup",
+   "text": "Ở trẻ có tTG-IgA trên 10 lần giới hạn trên, EMA dương tính có thể đủ để chẩn đoán nếu gia đình chọn không sinh thiết.",
+   "doc": "pmid-28722929",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a6",
+   "section": "clinical",
+   "text": "Thể không điển hình hay gặp hơn, thường biểu hiện ở trẻ lớn hoặc người lớn.",
+   "warning": true,
+   "doc": "pmid-20301720",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-celiac:ab17201",
    "section": "clinical",
    "text": "Biểu hiện tiêu hóa (tiêu chảy, kém hấp thu, đau và chướng bụng, nôn, sụt cân) và/hoặc ngoài tiêu hóa rất đa dạng như thiếu máu thiếu sắt.",
@@ -39,6 +137,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-celiac:a11",
+   "section": "differential",
+   "text": "Phân biệt với hội chứng ruột kích thích, bệnh viêm ruột, viêm dạ dày do Helicobacter pylori và các bệnh kém hấp thu khác.",
+   "doc": "pmid-20301720",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-celiac:ab172011",
    "section": "monitoring",
    "dimension": "monitoring",
@@ -57,6 +163,65 @@
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "benh-celiac:ab17200"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "benh-celiac:a1"
+   ]
+  ],
+  "genetics": [
+   [
+    "benh-celiac:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "benh-celiac:a3",
+    "benh-celiac:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "benh-celiac:ab17201",
+    "benh-celiac:a5",
+    "benh-celiac:a6"
+   ]
+  ],
+  "workup": [
+   [
+    "benh-celiac:a7",
+    "benh-celiac:a8",
+    "benh-celiac:a9",
+    "benh-celiac:a10"
+   ]
+  ],
+  "differential": [
+   [
+    "benh-celiac:a11"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "benh-celiac:ab17208"
+   ]
+  ],
+  "monitoring": [
+   [
+    "benh-celiac:ab172011"
+   ]
+  ],
+  "prognosis": [
+   [
+    "benh-celiac:a12",
+    "benh-celiac:a13"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "DIFFERENTIAL",
@@ -72,7 +237,7 @@
    "reverse": true,
    "slug": "dai-thao-duong-typ-1",
    "kind": "DISEASE",
-   "vi": "Đái tháo đường týp 1",
+   "vi": "Đái tháo đường typ 1",
    "en": "Type 1 diabetes mellitus",
    "curated": true
   }

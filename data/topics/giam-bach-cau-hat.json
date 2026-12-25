@@ -46,6 +46,65 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "giam-bach-cau-hat:a4",
+   "section": "clinical",
+   "text": "Tiền sử thường có nhiễm trùng tái diễn, nhiễm vi khuẩn hoặc nấm hiếm gặp và dùng kháng sinh nhiều lần.",
+   "warning": true,
+   "doc": "pmid-29939524",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a5",
+   "section": "clinical",
+   "text": "Thể tự miễn có thể kèm gan lách to hoặc dấu hiệu bệnh mô liên kết.",
+   "doc": "pmid-29939524",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a11",
+   "section": "complications",
+   "text": "Biến chứng chính là nhiễm trùng tái diễn, có thể tử vong.",
+   "warning": true,
+   "doc": "pmid-29939524",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a1",
+   "section": "definition",
+   "text": "Số lượng bạch cầu trung tính bình thường phải trên 1,5 G/L.",
+   "doc": "pmid-29939524",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a8",
+   "section": "differential",
+   "text": "Phân biệt với các bệnh thiếu kháng thể.",
+   "doc": "pmid-29939524",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a2",
+   "section": "etiology",
+   "text": "Trẻ sơ sinh đặc biệt dễ giảm bạch cầu trung tính khi nhiễm khuẩn huyết.",
+   "warning": true,
+   "doc": "pmid-29939524",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a3",
+   "section": "etiology",
+   "text": "Đột biến gen ELANE là nguyên nhân thường gặp nhất của thể bẩm sinh và thể chu kỳ.",
+   "doc": "pmid-29939524",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "giam-bach-cau-hat:ab952413",
    "section": "etiology",
    "text": "Nguyên nhân thứ phát: bệnh tự miễn, hóa trị độc tế bào, nhiễm trùng; cả kháng sinh cũng có thể độc với bạch cầu trung tính.",
@@ -60,8 +119,101 @@
    "doc": "pmid-29939524",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a12",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc nguyên nhân; giảm bạch cầu do hóa trị hoặc do thuốc thường hồi phục khi ngừng thuốc hoặc dùng yếu tố tăng trưởng.",
+   "doc": "pmid-29939524",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a9",
+   "section": "treatment_goals",
+   "text": "G-CSF là điều trị chủ yếu.",
+   "doc": "pmid-29939524",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a10",
+   "section": "treatment_goals",
+   "text": "Thể tự miễn chỉ dùng G-CSF khi có nhiễm trùng hoặc viêm miệng.",
+   "doc": "pmid-29939524",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a6",
+   "section": "workup",
+   "text": "Trẻ sơ sinh cần xét nghiệm kháng thể IgG của mẹ kháng bạch cầu trung tính của con.",
+   "doc": "pmid-29939524",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:a7",
+   "section": "workup",
+   "text": "Trẻ dưới 3 tuổi nghi thể tự miễn cần xét nghiệm kháng thể kháng bạch cầu trung tính; kết quả âm tính không loại trừ bệnh.",
+   "warning": true,
+   "doc": "pmid-29939524",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "giam-bach-cau-hat:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "giam-bach-cau-hat:ab952413",
+    "giam-bach-cau-hat:a2",
+    "giam-bach-cau-hat:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "giam-bach-cau-hat:ab95241"
+   ]
+  ],
+  "clinical": [
+   [
+    "giam-bach-cau-hat:a4",
+    "giam-bach-cau-hat:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "giam-bach-cau-hat:a6",
+    "giam-bach-cau-hat:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "giam-bach-cau-hat:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "giam-bach-cau-hat:a9",
+    "giam-bach-cau-hat:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "giam-bach-cau-hat:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "giam-bach-cau-hat:a12"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3312-2015",

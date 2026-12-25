@@ -17,11 +17,60 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-kem:a10",
+   "section": "complications",
+   "text": "Biến chứng gồm tổn thương da rộng, nhiễm trùng thứ phát, tiêu chảy, mất nước, chậm lớn và chậm lành vết thương.",
+   "warning": true,
+   "doc": "pmid-29630283",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a1",
+   "section": "definition",
+   "text": "Kẽm là nguyên tố vi lượng thiết yếu cho cấu trúc protein, tín hiệu tế bào, biểu mô và miễn dịch.",
+   "doc": "pmid-29630283",
+   "locator": "Introduction",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a7",
+   "section": "differential",
+   "text": "Các bệnh dinh dưỡng, chuyển hóa và da liễu khác có thể gây tổn thương da tương tự.",
+   "doc": "pmid-29630283",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a2",
+   "section": "etiology",
+   "text": "Bệnh celiac, bệnh viêm ruột, hội chứng ruột ngắn, bệnh tụy và phẫu thuật tiêu hóa có thể gây thiếu kẽm.",
+   "doc": "pmid-29630283",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a3",
+   "section": "etiology",
+   "text": "Nhu cầu tăng ở nhũ nhi, trẻ đang lớn và trẻ đẻ non.",
+   "doc": "pmid-29630283",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-kem:ab02831",
    "section": "etiology",
    "text": "Do ăn thiếu, kém hấp thu, mất nhiều, nhu cầu tăng hoặc bất thường vận chuyển kẽm di truyền.",
    "doc": "pmid-29630283",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a4",
+   "section": "genetics",
+   "text": "Viêm da đầu chi – ruột cần bổ sung kẽm suốt đời.",
+   "doc": "pmid-29630283",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -31,6 +80,107 @@
    "doc": "pmid-29630283",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a11",
+   "section": "prognosis",
+   "text": "Thiếu kẽm mắc phải thường cải thiện khi bù đủ và xử trí được nguyên nhân.",
+   "doc": "pmid-29630283",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a12",
+   "section": "prognosis",
+   "text": "Da có thể hồi phục nhanh, tóc và tăng trưởng chậm hơn.",
+   "doc": "pmid-29630283",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a8",
+   "section": "treatment_goals",
+   "text": "Điều trị nhằm bù thiếu hụt, làm lành biểu mô, phục hồi tăng trưởng và ngăn tái phát.",
+   "doc": "pmid-29630283",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a9",
+   "section": "treatment_goals",
+   "text": "Ưu tiên đường uống khi ruột còn hấp thu được.",
+   "doc": "pmid-29630283",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a5",
+   "section": "workup",
+   "text": "Hỏi về lượng ăn vào, hấp thu, mất qua đường tiêu hóa và nhu cầu tăng.",
+   "doc": "pmid-29630283",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-kem:a6",
+   "section": "workup",
+   "text": "Xét nghiệm chỉ hỗ trợ, không thay thế đánh giá lâm sàng.",
+   "doc": "pmid-29630283",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "definition": [
+   [
+    "thieu-kem:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "thieu-kem:ab02831",
+    "thieu-kem:a2",
+    "thieu-kem:a3"
+   ]
+  ],
+  "genetics": [
+   [
+    "thieu-kem:ab02834",
+    "thieu-kem:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "thieu-kem:ab02832"
+   ]
+  ],
+  "workup": [
+   [
+    "thieu-kem:a5",
+    "thieu-kem:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "thieu-kem:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "thieu-kem:a8",
+    "thieu-kem:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "thieu-kem:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "thieu-kem:a11",
+    "thieu-kem:a12"
+   ]
+  ]
+ }
 }

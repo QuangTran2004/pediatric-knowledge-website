@@ -211,7 +211,7 @@
    "key": "giang-mai-bam-sinh:vnp1_151_152",
    "section": "pharm",
    "dimension": "dosing",
-   "text": "Benzylpenicilin 100 000–150 000 đơn vị/kg/ngày tiêm tĩnh mạch chậm, hoặc procain penicilin 50 000 đơn vị/kg/ngày tiêm bắp, 10–15 ngày. Văn bản không nêu liều tối đa.",
+   "text": "Benzylpenicilin 100 000–150 000 đơn vị/kg/ngày tiêm tĩnh mạch chậm, hoặc procain penicillin 50 000 đơn vị/kg/ngày tiêm bắp, 10–15 ngày. Văn bản không nêu liều tối đa.",
    "doc": "qd-byt-678-2025",
    "locator": "tr. 12",
    "page": 12,
@@ -235,7 +235,7 @@
    "key": "giang-mai-bam-sinh:vn46_120",
    "section": "pharm",
    "dimension": "alternative_treatment",
-   "text": "Ít khả năng: không cần điều trị, hoặc 1 liều benzathin penicilin G 50 000 UI/kg tiêm bắp nếu không bảo đảm tái khám.",
+   "text": "Ít khả năng: không cần điều trị, hoặc 1 liều benzathin penicillin G 50 000 UI/kg tiêm bắp nếu không bảo đảm tái khám.",
    "doc": "qd-byt-2323-2025",
    "locator": "tr. 441",
    "page": 441,
@@ -270,7 +270,7 @@
    "key": "giang-mai-bam-sinh:vnp1_149",
    "section": "warning",
    "dimension": "risk_group",
-   "text": "Vẫn phải điều trị cho trẻ bình thường nếu mẹ không điều trị, điều trị muộn trong vòng 30 ngày trước sinh, không đủ, hoặc phác đồ không có penicilin.",
+   "text": "Vẫn phải điều trị cho trẻ bình thường nếu mẹ không điều trị, điều trị muộn trong vòng 30 ngày trước sinh, không đủ, hoặc phác đồ không có penicillin.",
    "warning": true,
    "doc": "qd-byt-678-2025",
    "locator": "tr. 12",
@@ -299,8 +299,102 @@
    "doc": "pmid-39714794",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giang-mai-bam-sinh:a5",
+   "section": "clinical",
+   "text": "Phần lớn trẻ (70%) không có triệu chứng khi sinh, nhiều trẻ được chẩn đoán sau 1 tháng hoặc muộn hơn.",
+   "warning": true,
+   "doc": "pmid-30521201",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giang-mai-bam-sinh:a7",
+   "section": "complications",
+   "text": "Bệnh liên quan với sẩy thai, thai chết lưu và tử vong ở nhũ nhi.",
+   "warning": true,
+   "doc": "pmid-30521201",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giang-mai-bam-sinh:a1",
+   "section": "epidemiology",
+   "text": "Ước tính có 1,5 triệu trẻ sinh ra mắc giang mai bẩm sinh mỗi năm trên thế giới.",
+   "doc": "pmid-30521201",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giang-mai-bam-sinh:a2",
+   "section": "etiology",
+   "text": "Trẻ còn có thể nhiễm khi tiếp xúc với tổn thương lúc sinh; mẹ có thể truyền bệnh ở mọi giai đoạn.",
+   "doc": "pmid-30521201",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giang-mai-bam-sinh:a3",
+   "section": "pathophysiology",
+   "text": "Xoắn khuẩn sinh sản chậm, trung bình 30 giờ mới phân chia một lần.",
+   "doc": "pmid-30521201",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giang-mai-bam-sinh:a4",
+   "section": "pathophysiology",
+   "text": "Vì vậy penicillin tác dụng kéo dài được ưu tiên, trừ giang mai thần kinh.",
+   "doc": "pmid-30521201",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giang-mai-bam-sinh:a6",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Một liều benzathin penicillin G 2,4 triệu đơn vị tiêm bắp cho mẹ trước tuần 28 của thai kỳ có hiệu quả 98%.",
+   "doc": "pmid-30521201",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "giang-mai-bam-sinh:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "giang-mai-bam-sinh:ab47940",
+    "giang-mai-bam-sinh:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "giang-mai-bam-sinh:a3",
+    "giang-mai-bam-sinh:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "giang-mai-bam-sinh:a5"
+   ]
+  ],
+  "prevention": [
+   [
+    "giang-mai-bam-sinh:vn46_127",
+    "giang-mai-bam-sinh:a6"
+   ]
+  ],
+  "complications": [
+   [
+    "giang-mai-bam-sinh:a7"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

@@ -36,11 +36,76 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "can-thi:a1",
+   "section": "classification",
+   "text": "Cận thị do trục nhãn cầu dài là thể hay gặp nhất.",
+   "doc": "pmid-35593836",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a3",
+   "section": "clinical",
+   "text": "Người bệnh nhìn xa mờ, không đau, nhìn gần thường vẫn rõ.",
+   "doc": "pmid-35593836",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a4",
+   "section": "clinical",
+   "text": "Trẻ có thể nheo mắt, ngồi sát màn hình hoặc bảng, chép bài sai.",
+   "doc": "pmid-35593836",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a10",
+   "section": "complications",
+   "text": "Phải đánh giá nhược thị ở trẻ nhỏ bị cận thị.",
+   "warning": true,
+   "doc": "pmid-35593836",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a7",
+   "section": "differential",
+   "text": "Giả cận thị do co thắt cơ thể mi, là tình trạng tạm thời.",
+   "doc": "pmid-35593836",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "can-thi:ab38360",
    "section": "epidemiology",
    "text": "Tật khúc xạ thường gặp nhất ở trẻ em và người trẻ.",
    "doc": "pmid-35593836",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a9",
+   "section": "nonpharm",
+   "text": "Kính áp tròng mềm hai tiêu cự, kính gọng giảm lệch tiêu ngoại vi và kính chỉnh hình giác mạc làm chậm dài trục nhãn cầu.",
+   "doc": "pmid-35593836",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a2",
+   "section": "pathophysiology",
+   "text": "Trục nhãn cầu dài thêm 1 mm tương ứng với tăng khoảng 3 D độ cận.",
+   "doc": "pmid-35593836",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a11",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc tuổi khởi phát, tốc độ tiến triển và độ cận cuối cùng.",
+   "doc": "pmid-35593836",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -58,8 +123,83 @@
    "doc": "pmid-35593836",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a8",
+   "section": "treatment_goals",
+   "text": "Mục tiêu là hạn chế tiến triển thành cận thị nặng, vốn có thể gây giảm thị lực không hồi phục.",
+   "warning": true,
+   "doc": "pmid-35593836",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a5",
+   "section": "workup",
+   "text": "Ở trẻ em, đo khúc xạ sau khi liệt điều tiết để biết đúng độ.",
+   "warning": true,
+   "doc": "pmid-35593836",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "can-thi:a6",
+   "section": "workup",
+   "text": "Nên sàng lọc sớm vì cận thị thường bắt đầu ở tuổi đi học.",
+   "doc": "pmid-35593836",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "classification": [
+   [
+    "can-thi:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "can-thi:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "can-thi:a3",
+    "can-thi:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "can-thi:a5",
+    "can-thi:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "can-thi:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "can-thi:a8"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "can-thi:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "can-thi:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "can-thi:a11"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-359-2023",

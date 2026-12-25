@@ -49,7 +49,7 @@
    "key": "viem-cau-than-cap:fu.aspna",
    "section": "followup",
    "dimension": "monitoring",
-   "text": "Mọi bệnh nhân cần theo dõi lâu dài creatinin máu, nước tiểu và huyết áp, nhất là thể liềm hoặc tiến triển nhanh.",
+   "text": "Mọi người bệnh cần theo dõi lâu dài creatinin máu, nước tiểu và huyết áp, nhất là thể liềm hoặc tiến triển nhanh.",
    "doc": "pmid-41627401",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
@@ -103,7 +103,7 @@
    "key": "viem-cau-than-cap:ref.rch",
    "section": "admission",
    "dimension": "referral",
-   "text": "Hội chẩn khi trẻ toàn trạng kém, đái máu kèm bất kỳ dấu hiệu cờ đỏ nào hoặc có biểu hiện viêm thận.",
+   "text": "Hội chẩn khi trẻ toàn trạng kém, đái máu kèm bất kỳ dấu hiệu dấu hiệu cảnh báo nào hoặc có biểu hiện viêm thận.",
    "doc": "rch-haematuria",
    "locator": "Haematuria › Consider consultation with local paediatric team when",
    "status": "SOURCE_CHECKED"
@@ -129,7 +129,7 @@
   {
    "key": "viem-cau-than-cap:warn.rch",
    "section": "warning",
-   "text": "Dấu hiệu cờ đỏ khi có đái máu: protein niệu, tăng huyết áp, quá tải dịch (phù, cổ trướng), đau hông lưng hoặc bụng, suy giảm miễn dịch.",
+   "text": "Dấu hiệu cảnh báo khi có đái máu: protein niệu, tăng huyết áp, quá tải dịch (phù, cổ trướng), đau hông lưng hoặc bụng, suy giảm miễn dịch.",
    "warning": true,
    "doc": "rch-haematuria",
    "locator": "Haematuria › Assessment › Red flags",
@@ -139,9 +139,43 @@
    "key": "viem-cau-than-cap:work.rch",
    "section": "workup",
    "dimension": "investigations",
-   "text": "Đái máu đại thể: soi và cấy nước tiểu; tỷ lệ protein/creatinin và calci/creatinin niệu; công thức máu, chức năng thận, gan, đông máu; siêu âm thận. Không đau thì tầm soát viêm cầu thận.",
+   "text": "Đái máu đại thể: soi và cấy nước tiểu; tỷ lệ protein/creatinin và calci/creatinin niệu; công thức máu, chức năng thận, gan, đông máu; siêu âm thận. Không đau thì sàng lọc viêm cầu thận.",
    "doc": "rch-haematuria",
    "locator": "Haematuria › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a5",
+   "section": "clinical",
+   "text": "Khoảng 50% trẻ không có triệu chứng, được phát hiện khi xét nghiệm nước tiểu.",
+   "warning": true,
+   "doc": "pmid-30855843",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a6",
+   "section": "clinical",
+   "text": "Bộ ba kinh điển là đái máu, phù và tăng huyết áp sau nhiễm liên cầu.",
+   "doc": "pmid-30855843",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a7",
+   "section": "clinical",
+   "text": "Bệnh thường xuất hiện 1–2 tuần sau viêm họng hoặc 6 tuần sau nhiễm khuẩn da.",
+   "doc": "pmid-30855843",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a12",
+   "section": "complications",
+   "text": "Biến chứng cấp gồm tăng huyết áp cấp cứu, bệnh não, quá tải dịch và suy thận cần lọc máu.",
+   "warning": true,
+   "doc": "pmid-30855843",
+   "locator": "Complications",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -154,6 +188,23 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-cau-than-cap:a8",
+   "section": "differential",
+   "text": "Phải phân biệt với viêm cầu thận liên quan tụ cầu, vì thể này cần kháng sinh điều trị nhiễm trùng đang tiến triển.",
+   "warning": true,
+   "doc": "pmid-30855843",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a2",
+   "section": "epidemiology",
+   "text": "Viêm cầu thận cấp sau nhiễm liên cầu có tỷ lệ mắc mới 8,5–28,5 trên 100 000 người mỗi năm ở các nước đang phát triển.",
+   "doc": "pmid-30855843",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-cau-than-cap:epi.np",
    "section": "epidemiology",
    "text": "Ở Nepal, trẻ trên 5 tuổi, nhất là 8 đến 11 tuổi và trẻ nam, bị nặng hơn; nhiễm khuẩn da là đường nhiễm liên cầu chính, không phải họng.",
@@ -161,6 +212,14 @@
    "locator": "Abstract",
    "quote": "Children over five years of age, particularly those aged 8 to 11 years and predominantly male, were more severely affected. […] pyoderma identified as the main route of preceding streptococcal infection rather than throat infection",
    "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a1",
+   "section": "etiology",
+   "text": "Nhiều nhiễm trùng khác cũng có thể gây viêm cầu thận: viêm nội tâm mạc, viêm phổi, viêm gan B và C, HIV, SARS-CoV-2 và ký sinh trùng.",
+   "doc": "pmid-30855843",
+   "locator": "Introduction",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -184,7 +243,7 @@
   {
    "key": "viem-cau-than-cap:lab.np",
    "section": "labs",
-   "text": "Trong các nghiên cứu ở Nepal: ASO dương tính ở 34–72,7% bệnh nhân, C3 giảm ở 61,9–100%, đái máu ở 67–100%.",
+   "text": "Trong các nghiên cứu ở Nepal: ASO dương tính ở 34–72,7% người bệnh, C3 giảm ở 61,9–100%, đái máu ở 67–100%.",
    "doc": "pmid-40119285",
    "locator": "Abstract",
    "quote": "The anti-streptolysin O titre was positive in 34-72.7% of patients, while complement C3 levels were depressed in 61.9-100% of cases. Urinalysis showed haematuria in 67-100% of patients",
@@ -200,10 +259,51 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-cau-than-cap:a3",
+   "section": "pathophysiology",
+   "text": "Kháng nguyên vi khuẩn kích thích tạo kháng thể; phức hợp miễn dịch lắng đọng ở búi mao mạch cầu thận, hoạt hóa bổ thể và gây viêm.",
+   "doc": "pmid-30855843",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a4",
+   "section": "pathophysiology",
+   "text": "Phức hợp có thể hình thành trong máu, tại chỗ ở màng đáy, hoặc do kháng thể phản ứng chéo với thành phần của cầu thận.",
+   "doc": "pmid-30855843",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a9",
+   "section": "pharm",
+   "text": "Hạn chế muối và dùng lợi tiểu quai để giảm quá tải dịch và huyết áp.",
+   "doc": "pmid-30855843",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a10",
+   "section": "pharm",
+   "text": "Có thể thêm thuốc chẹn kênh calci.",
+   "doc": "pmid-30855843",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:a11",
+   "section": "pharm",
+   "text": "Tránh thuốc ức chế men chuyển trong giai đoạn cấp vì làm giảm thêm mức lọc cầu thận và gây tăng kali máu.",
+   "warning": true,
+   "doc": "pmid-30855843",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-cau-than-cap:imm.np",
    "section": "pharm",
    "dimension": "immunosuppression",
-   "text": "Trong các nghiên cứu ở Nepal, chỉ một số ít bệnh nhân cần thuốc ức chế miễn dịch hoặc điều trị thay thế thận.",
+   "text": "Trong các nghiên cứu ở Nepal, chỉ một số ít người bệnh cần thuốc ức chế miễn dịch hoặc điều trị thay thế thận.",
    "doc": "pmid-40119285",
    "locator": "Results › Treatment pattern of APSGN",
    "quote": "only a small percentage of patients needed kidney replacement therapy. […] Immunosuppressive medications (primarily corticosteroids and one patient received cyclophosphamide) were required in only a few patients",
@@ -247,13 +347,56 @@
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "viem-cau-than-cap:etio.ndt",
+    "viem-cau-than-cap:a1"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "viem-cau-than-cap:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-cau-than-cap:a3",
+    "viem-cau-than-cap:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "viem-cau-than-cap:a5",
+    "viem-cau-than-cap:a6",
+    "viem-cau-than-cap:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "viem-cau-than-cap:a8"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-cau-than-cap:a9",
+    "viem-cau-than-cap:a10",
+    "viem-cau-than-cap:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "viem-cau-than-cap:a12"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Các nguồn thống nhất: không sinh thiết thường quy, dành cho ca không điển hình hoặc tiến triển nhanh.",
    "dim": "biopsy"
   },
   {
-   "vi": "Hướng dẫn châu Á chỉ gợi ý ức chế miễn dịch cho thể liềm hoặc tiến triển nhanh; dữ liệu Nepal cho thấy ít bệnh nhân cần đến.",
+   "vi": "Hướng dẫn châu Á chỉ gợi ý ức chế miễn dịch cho thể liềm hoặc tiến triển nhanh; dữ liệu Nepal cho thấy ít người bệnh cần đến.",
    "dim": "immunosuppression"
   }
  ],

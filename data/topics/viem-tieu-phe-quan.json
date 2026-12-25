@@ -127,7 +127,7 @@
    "key": "viem-tieu-phe-quan:steroid.byt",
    "section": "pharm",
    "dimension": "corticosteroid",
-   "text": "Cân nhắc khi sử dụng corticoid; nếu cần có thể dùng methylprednisolon 2 mg/kg/24 giờ. Đoạn này không nêu liều tối đa.",
+   "text": "Cân nhắc khi sử dụng corticosteroid; nếu cần có thể dùng methylprednisolon 2 mg/kg/24 giờ. Đoạn này không nêu liều tối đa.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 277 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 5. XỬ TRÍ › 5.1. Xử trí cấp cứu thể nặng (Có suy hô hấp cấp)",
    "page": 277,
@@ -478,8 +478,114 @@
    "doc": "rch-bronchiolitis",
    "locator": "Bronchiolitis › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a5",
+   "section": "clinical",
+   "text": "Những ngày đầu trẻ ho, ngạt mũi, chảy mũi, có thể sốt hoặc không, tương ứng với giai đoạn virus nhân lên ở đường hô hấp trên.",
+   "doc": "pmid-30137791",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a6",
+   "section": "clinical",
+   "text": "Sau đó xuất hiện phập phồng cánh mũi và rút lõm liên sườn.",
+   "doc": "pmid-30137791",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a7",
+   "section": "clinical",
+   "text": "Khả năng bú là dấu hiệu quan trọng phản ánh mức độ nặng.",
+   "warning": true,
+   "doc": "pmid-30137791",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a8",
+   "section": "clinical",
+   "text": "Trẻ mệt lả, tái và thông khí kém là dấu hiệu sắp suy sụp hô hấp, cần đặt nội khí quản khẩn.",
+   "warning": true,
+   "doc": "pmid-30137791",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a9",
+   "section": "complications",
+   "text": "Biến chứng cấp gồm hít sặc, suy hô hấp, ngừng thở và bội nhiễm vi khuẩn.",
+   "doc": "pmid-30137791",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a1",
+   "section": "etiology",
+   "text": "Theo tài liệu quốc tế, RSV chiếm tới hai phần ba trường hợp; metapneumovirus và virus á cúm typ 3 chiếm gần một nửa số còn lại.",
+   "doc": "pmid-30137791",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a2",
+   "section": "pathophysiology",
+   "text": "Virus xâm nhập qua niêm mạc mũi họng, miệng hoặc kết mạc.",
+   "doc": "pmid-30137791",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a3",
+   "section": "pathophysiology",
+   "text": "RSV nhân lên ở mũi họng trước rồi lan xuống tế bào lót tiểu phế quản tận.",
+   "doc": "pmid-30137791",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:a4",
+   "section": "pathophysiology",
+   "text": "Đường thở của nhũ nhi nhỏ nên dễ tắc, gây khò khè và ứ khí.",
+   "doc": "pmid-30137791",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "viem-tieu-phe-quan:etio.byt",
+    "viem-tieu-phe-quan:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-tieu-phe-quan:a2",
+    "viem-tieu-phe-quan:a3",
+    "viem-tieu-phe-quan:patho.byt",
+    "viem-tieu-phe-quan:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "viem-tieu-phe-quan:a5",
+    "viem-tieu-phe-quan:a6",
+    "viem-tieu-phe-quan:a7"
+   ],
+   [
+    "viem-tieu-phe-quan:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "viem-tieu-phe-quan:comp.byt",
+    "viem-tieu-phe-quan:a9"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Hướng dẫn Bộ Y tế 2015 cho phép khí dung salbutamol khi co thắt phế quản; NICE khuyến cáo không dùng. Tài liệu Việt Nam ban hành năm 2015 và chưa có bản cập nhật trong cơ sở dữ liệu.",

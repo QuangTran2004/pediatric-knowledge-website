@@ -27,7 +27,7 @@
    "key": "xuat-huyet-tieu-hoa:vn91",
    "section": "monitoring",
    "dimension": "monitoring",
-   "text": "Dấu hiệu sinh tồn mỗi 15 – 30 phút trong giai đoạn hồi sức, sau đó mỗi 1-6 giờ.",
+   "text": "Dấu hiệu sinh tồn mỗi 15 – 30 phút trong giai đoạn hồi sức, sau đó mỗi 1–6 giờ.",
    "warning": true,
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 358",
@@ -61,11 +61,60 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xuat-huyet-tieu-hoa:a6",
+   "section": "complications",
+   "text": "Không hồi sức đủ có thể dẫn tới suy hô hấp, ngất và sốc.",
+   "warning": true,
+   "doc": "pmid-29262121",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xuat-huyet-tieu-hoa:ab21211",
    "section": "definition",
    "text": "Xuất huyết tiêu hóa trên là chảy máu từ thực quản, dạ dày hoặc tá tràng.",
    "doc": "pmid-29262121",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-tieu-hoa:a1",
+   "section": "etiology",
+   "text": "Nguyên nhân hay gặp của xuất huyết tiêu hóa trên là loét dạ dày – tá tràng, viêm thực quản, viêm dạ dày – tá tràng và giãn tĩnh mạch.",
+   "doc": "pmid-29262121",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-tieu-hoa:a4",
+   "section": "history",
+   "text": "Hỏi bệnh kèm theo, lần nội soi trước, phẫu thuật bụng và thuốc đang dùng, nhất là thuốc chống viêm không steroid, aspirin, thuốc chống đông.",
+   "doc": "pmid-29262121",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-tieu-hoa:a5",
+   "section": "labs",
+   "text": "Làm công thức máu; thể tích trung bình hồng cầu thấp gợi ý mất máu mạn tính và thiếu sắt.",
+   "doc": "pmid-29262121",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-tieu-hoa:a2",
+   "section": "pathophysiology",
+   "text": "Loét hình thành khi hàng rào bảo vệ niêm mạc bị phá vỡ bởi acid, pepsin, mật, nhiễm khuẩn hoặc thuốc.",
+   "doc": "pmid-29262121",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-tieu-hoa:a3",
+   "section": "symptoms",
+   "text": "Biểu hiện có thể là nôn ra máu đỏ hoặc màu bã cà phê, đi ngoài phân máu hoặc phân đen.",
+   "doc": "pmid-29262121",
+   "locator": "Trong toàn văn",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -78,6 +127,38 @@
    "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "xuat-huyet-tieu-hoa:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "xuat-huyet-tieu-hoa:a2"
+   ]
+  ],
+  "symptoms": [
+   [
+    "xuat-huyet-tieu-hoa:a3"
+   ]
+  ],
+  "history": [
+   [
+    "xuat-huyet-tieu-hoa:a4"
+   ]
+  ],
+  "labs": [
+   [
+    "xuat-huyet-tieu-hoa:a5"
+   ]
+  ],
+  "complications": [
+   [
+    "xuat-huyet-tieu-hoa:a6"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3312-2015",

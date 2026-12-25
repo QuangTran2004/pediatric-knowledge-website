@@ -36,7 +36,7 @@
   {
    "key": "ngo-doc-carbamat:vn41",
    "section": "nonpharm",
-   "text": "Đưa bệnh nhân ra khỏi vùng có hơi độc (nếu ngộ độc qua đường khí – phải đảm bảo an toàn cho người cứu hộ trước).",
+   "text": "Đưa người bệnh ra khỏi vùng có hơi độc (nếu ngộ độc qua đường khí – phải đảm bảo an toàn cho người cứu hộ trước).",
    "warning": true,
    "doc": "qd-byt-3610-2015",
    "locator": "tr. 68",
@@ -68,8 +68,132 @@
    "quote": "Điều trị tích cực, sớm, sử dụng thuốc kháng độc đặc hiệu atropin theo dấu thấm",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a1",
+   "section": "definition",
+   "text": "Carbamat là nhóm thuốc trừ sâu có cấu trúc và cơ chế tương tự phospho hữu cơ.",
+   "doc": "pmid-29489157",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a7",
+   "section": "differential",
+   "text": "Phân biệt với phospho hữu cơ, các chất ức chế cholinesterase khác, chất cường cholin và nicotin.",
+   "doc": "pmid-29489157",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a2",
+   "section": "etiology",
+   "text": "Chất độc vào cơ thể qua da, đường hô hấp và đường tiêu hóa.",
+   "doc": "pmid-29489157",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a8",
+   "section": "nonpharm",
+   "text": "Khử độc da càng sớm càng tốt vì chất độc tiếp tục ngấm qua da.",
+   "warning": true,
+   "doc": "pmid-29489157",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a9",
+   "section": "nonpharm",
+   "text": "Nhân viên y tế mang phương tiện phòng hộ; găng latex không đủ bảo vệ.",
+   "warning": true,
+   "doc": "pmid-29489157",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a3",
+   "section": "pathophysiology",
+   "text": "Carbamat ức chế có hồi phục acetylcholinesterase ở hạch thần kinh, đầu tận muscarin và khớp thần kinh – cơ.",
+   "doc": "pmid-29489157",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a4",
+   "section": "pathophysiology",
+   "text": "Acetylcholin tăng kéo dài làm tăng dẫn truyền thần kinh.",
+   "doc": "pmid-29489157",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a10",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Ở trẻ em, atropin tĩnh mạch liều khởi đầu 0,05 mg/kg, liều tối thiểu 0,1 mg (câu trích không nêu liều tối đa).",
+   "doc": "pmid-29489157",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a5",
+   "section": "workup",
+   "text": "Không chờ xét nghiệm mới điều trị, vì chờ đợi có thể làm chậm biện pháp cứu sống.",
+   "warning": true,
+   "doc": "pmid-29489157",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbamat:a6",
+   "section": "workup",
+   "text": "Có thể đo butyrylcholinesterase và cholinesterase hồng cầu.",
+   "doc": "pmid-29489157",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "ngo-doc-carbamat:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "ngo-doc-carbamat:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "ngo-doc-carbamat:a3",
+    "ngo-doc-carbamat:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "ngo-doc-carbamat:a5",
+    "ngo-doc-carbamat:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "ngo-doc-carbamat:a7"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "ngo-doc-carbamat:a8",
+    "ngo-doc-carbamat:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "ngo-doc-carbamat:a10"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3610-2015",

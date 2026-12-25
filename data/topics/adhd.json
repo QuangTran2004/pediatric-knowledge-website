@@ -136,6 +136,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "adhd:a5",
+   "section": "criteria",
+   "text": "Cần có ít nhất 6 trong 9 triệu chứng theo DSM-5.",
+   "doc": "pmid-28722868",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "adhd:ab28685",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -143,8 +151,114 @@
    "doc": "pmid-28722868",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:a8",
+   "section": "differential",
+   "text": "Phải tìm các rối loạn khác có thể gây triệu chứng tương tự.",
+   "warning": true,
+   "doc": "pmid-28722868",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:a1",
+   "section": "epidemiology",
+   "text": "Nam gặp nhiều hơn nữ với tỷ lệ 2:1.",
+   "doc": "pmid-28722868",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:a2",
+   "section": "etiology",
+   "text": "Bệnh liên quan cả yếu tố di truyền và môi trường, là một trong những rối loạn tâm thần có tính di truyền cao nhất.",
+   "doc": "pmid-28722868",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:a3",
+   "section": "pathophysiology",
+   "text": "Hồi đai trước và vỏ não trước trán lưng bên nhỏ hơn bình thường, được cho là liên quan với giảm khả năng hướng tới mục tiêu.",
+   "doc": "pmid-28722868",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:a4",
+   "section": "pathophysiology",
+   "text": "Hoạt động vùng trán – thể vân cũng giảm trên cộng hưởng từ chức năng.",
+   "doc": "pmid-28722868",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:a9",
+   "section": "prognosis",
+   "text": "Triệu chứng có thể kéo dài tới tuổi vị thành niên, ảnh hưởng đời sống xã hội và học tập.",
+   "doc": "pmid-28722868",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:a6",
+   "section": "workup",
+   "text": "Đây là chẩn đoán lâm sàng, không có xét nghiệm hoặc chẩn đoán hình ảnh đặc hiệu.",
+   "doc": "pmid-28722868",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:a7",
+   "section": "workup",
+   "text": "Thang Vanderbilt thường dùng ở trẻ em vì có phần của giáo viên và của bố mẹ.",
+   "doc": "pmid-28722868",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "adhd:vnu330_3",
+    "adhd:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "adhd:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "adhd:a3",
+    "adhd:a4"
+   ]
+  ],
+  "criteria": [
+   [
+    "adhd:ab28685",
+    "adhd:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "adhd:a6",
+    "adhd:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "adhd:a8"
+   ]
+  ],
+  "prognosis": [
+   [
+    "adhd:a9"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3312-2015",

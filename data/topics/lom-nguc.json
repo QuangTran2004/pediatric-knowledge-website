@@ -10,11 +10,60 @@
  "codes": {},
  "claims": [
   {
+   "key": "lom-nguc:a4",
+   "section": "clinical",
+   "text": "Người bệnh có thể không có triệu chứng hoặc đau ngực, hồi hộp, khó thở khi gắng sức.",
+   "doc": "pmid-28613668",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a5",
+   "section": "clinical",
+   "text": "Biến dạng có thể gây ảnh hưởng tâm lý.",
+   "doc": "pmid-28613668",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a10",
+   "section": "complications",
+   "text": "Biến chứng sau mổ gồm thanh đỡ di lệch, nhiễm trùng, tràn khí màng phổi, chảy máu và tái phát.",
+   "warning": true,
+   "doc": "pmid-28613668",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a7",
+   "section": "differential",
+   "text": "Tìm các hội chứng đi kèm như Ehlers-Danlos, Marfan, Noonan và vẹo cột sống.",
+   "doc": "pmid-28613668",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a1",
+   "section": "epidemiology",
+   "text": "Lõm ngực gặp ở 1/300 đến 1/1 000 trẻ sinh sống.",
+   "doc": "pmid-28613668",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "lom-nguc:ab36680",
    "section": "epidemiology",
    "text": "Dị dạng thành ngực trước chiếm khoảng 95% bất thường thành ngực bẩm sinh, hay gặp nhất là lõm ngực.",
    "doc": "pmid-28613668",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a2",
+   "section": "etiology",
+   "text": "Nguyên nhân chưa rõ.",
+   "doc": "pmid-28613668",
+   "locator": "Etiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -24,6 +73,82 @@
    "doc": "pmid-28613668",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a6",
+   "section": "imaging",
+   "text": "Phim ngực nghiêng thấy xương ức lõm; chụp cắt lớp vi tính cho chi tiết hơn.",
+   "doc": "pmid-28613668",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a3",
+   "section": "pathophysiology",
+   "text": "Thể tích nhát bóp giảm làm giảm khả năng gắng sức; chỉ số tim bình thường khi nghỉ nhưng thấp hơn dự kiến khi gắng sức vừa.",
+   "doc": "pmid-28613668",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a8",
+   "section": "procedure",
+   "text": "Hiện nay thường hoãn mổ tới sau giai đoạn lớn nhanh của dậy thì.",
+   "doc": "pmid-28613668",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lom-nguc:a9",
+   "section": "procedure",
+   "text": "Chỉ định chính là suy giảm chức năng tim phổi, không phải thẩm mỹ.",
+   "doc": "pmid-28613668",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "epidemiology": [
+   [
+    "lom-nguc:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "lom-nguc:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "lom-nguc:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "lom-nguc:a4",
+    "lom-nguc:a5"
+   ]
+  ],
+  "imaging": [
+   [
+    "lom-nguc:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "lom-nguc:a7"
+   ]
+  ],
+  "procedure": [
+   [
+    "lom-nguc:a8",
+    "lom-nguc:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "lom-nguc:a10"
+   ]
+  ]
+ }
 }

@@ -80,7 +80,7 @@
    "key": "nhiem-toan-ceton:labs.byt",
    "section": "labs",
    "dimension": "investigations",
-   "text": "Glucose, beta-hydroxybutyrat, khí máu, điện giải đồ, urê, creatinin; thêm công thức máu, calci, phosphat, magie, HbA1c, CRP, tự kháng thể kháng tụy nếu vào viện lần đầu, áp lực thẩm thấu máu.",
+   "text": "Glucose, beta-hydroxybutyrat, khí máu, điện giải đồ, urê, creatinin; thêm công thức máu, calci, phosphat, magnesi, HbA1c, CRP, tự kháng thể kháng tụy nếu vào viện lần đầu, áp lực thẩm thấu máu.",
    "doc": "qd-byt-1760-2024",
    "locator": "tr. 632 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 2. ĐÁNH GIÁ › 2.2. Các xét nghiệm",
    "page": 15,
@@ -92,7 +92,7 @@
    "key": "nhiem-toan-ceton:mon.byt",
    "section": "monitoring",
    "dimension": "monitoring",
-   "text": "Mỗi giờ: dấu hiệu sinh tồn, điểm Glasgow và dấu hiệu tổn thương não, liều insulin, glucose mao mạch. Mỗi 2–4 giờ: điện giải đồ, glucose, urê, calci, magie, phospho, khí máu.",
+   "text": "Mỗi giờ: dấu hiệu sinh tồn, điểm Glasgow và dấu hiệu tổn thương não, liều insulin, glucose mao mạch. Mỗi 2–4 giờ: điện giải đồ, glucose, urê, calci, magnesi, phospho, khí máu.",
    "doc": "qd-byt-1760-2024",
    "locator": "tr. 636 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 5. CÁC CHỈ SỐ CẦN GIÁM SÁT",
    "page": 20,
@@ -385,12 +385,178 @@
   {
    "key": "nhiem-toan-ceton:risk.rch",
    "section": "risk",
-   "text": "Yếu tố khởi phát: thiếu insulin ở trẻ đã biết đái tháo đường (bỏ liều, hỏng bơm insulin), biểu hiện lần đầu của đái tháo đường týp 1, bệnh cấp tính ở trẻ đã mắc bệnh.",
+   "text": "Yếu tố khởi phát: thiếu insulin ở trẻ đã biết đái tháo đường (bỏ liều, hỏng bơm insulin), biểu hiện lần đầu của đái tháo đường typ 1, bệnh cấp tính ở trẻ đã mắc bệnh.",
    "doc": "rch-dka",
    "locator": "Diabetic ketoacidosis › Background › Precipitants for DKA",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a6",
+   "section": "clinical",
+   "text": "Biểu hiện kinh điển gồm đái nhiều, uống nhiều, ăn nhiều và sụt cân.",
+   "doc": "pmid-29262031",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a7",
+   "section": "clinical",
+   "text": "Đau bụng có thể dữ dội, giống bụng ngoại khoa.",
+   "warning": true,
+   "doc": "pmid-29262031",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a8",
+   "section": "clinical",
+   "text": "Mất nước biểu hiện bằng nhịp tim nhanh, thời gian đổ đầy mao mạch kéo dài, da giảm chun giãn và niêm mạc khô.",
+   "doc": "pmid-29262031",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a12",
+   "section": "complications",
+   "text": "Tổn thương não, gồm phù não, là biến chứng đáng sợ nhất.",
+   "warning": true,
+   "doc": "pmid-29262031",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a13",
+   "section": "complications",
+   "text": "Suy thận hiếm gặp nhưng nặng.",
+   "doc": "pmid-29262031",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a9",
+   "section": "differential",
+   "text": "Phân biệt với viêm dạ dày ruột cấp, tăng áp lực thẩm thấu không nhiễm ceton, nhiễm ceton do nhịn đói và đái tháo đường typ 2.",
+   "doc": "pmid-29262031",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a1",
+   "section": "epidemiology",
+   "text": "Bệnh thường xảy ra ngay lúc mới chẩn đoán đái tháo đường typ 1.",
+   "doc": "pmid-29262031",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a2",
+   "section": "epidemiology",
+   "text": "Trẻ dưới 5 tuổi biểu hiện bằng nhiễm toan ceton nhiều hơn trẻ lớn.",
+   "doc": "pmid-29262031",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a3",
+   "section": "etiology",
+   "text": "Ở trẻ đã biết mắc đái tháo đường, nhiễm toan ceton tái diễn thường do bỏ tiêm insulin hoặc kiểm soát bệnh kém.",
+   "warning": true,
+   "doc": "pmid-29262031",
+   "locator": "Pearls and Other Issues",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a4",
+   "section": "pathophysiology",
+   "text": "Thiếu insulin và tăng hormon đối kháng làm gan, thận tăng tạo glucose trong khi mô ngoại vi giảm sử dụng glucose.",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a5",
+   "section": "pathophysiology",
+   "text": "Hậu quả là tăng đường huyết và tăng áp lực thẩm thấu tiến triển.",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a14",
+   "section": "prognosis",
+   "text": "Tử vong 0,15–0,31% tại Hoa Kỳ, Canada và Anh, phần lớn do tổn thương não; tỷ lệ cao hơn ở nơi thiếu nguồn lực.",
+   "warning": true,
+   "doc": "pmid-29262031",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a10",
+   "section": "treatment_goals",
+   "text": "Mục tiêu là bù dịch, điều chỉnh nhiễm toan, ức chế tạo ceton và hạ dần áp lực thẩm thấu, đường huyết.",
+   "doc": "pmid-29262031",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:a11",
+   "section": "treatment_goals",
+   "text": "Bắt đầu bằng bù dịch đẳng trương, sau đó mới dùng insulin.",
+   "warning": true,
+   "doc": "pmid-29262031",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "nhiem-toan-ceton:a1",
+    "nhiem-toan-ceton:a2"
+   ]
+  ],
+  "etiology": [
+   [
+    "nhiem-toan-ceton:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "nhiem-toan-ceton:a4",
+    "nhiem-toan-ceton:a5",
+    "nhiem-toan-ceton:rkdia3"
+   ]
+  ],
+  "clinical": [
+   [
+    "nhiem-toan-ceton:a6",
+    "nhiem-toan-ceton:a7",
+    "nhiem-toan-ceton:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-toan-ceton:a9"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "nhiem-toan-ceton:a10",
+    "nhiem-toan-ceton:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "nhiem-toan-ceton:a12",
+    "nhiem-toan-ceton:a13"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nhiem-toan-ceton:a14"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Tuổi cần theo dõi tại hồi sức khác nhau: dưới 5 tuổi (Bộ Y tế 2024) và dưới 2 tuổi (RCH). Cả hai cùng lấy mốc pH dưới 7,1.",
@@ -426,7 +592,7 @@
    "type": "ASSOCIATED_WITH",
    "slug": "dai-thao-duong-typ-1",
    "kind": "DISEASE",
-   "vi": "Đái tháo đường týp 1",
+   "vi": "Đái tháo đường typ 1",
    "en": "Type 1 diabetes mellitus",
    "curated": true
   },
@@ -499,7 +665,7 @@
    "reverse": true,
    "slug": "dai-thao-duong-typ-1",
    "kind": "DISEASE",
-   "vi": "Đái tháo đường týp 1",
+   "vi": "Đái tháo đường typ 1",
    "en": "Type 1 diabetes mellitus",
    "curated": true
   }

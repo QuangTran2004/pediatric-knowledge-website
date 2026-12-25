@@ -71,7 +71,7 @@
   {
    "key": "benh-nao-thieu-oxy:vn38_2",
    "section": "epidemiology",
-   "text": "Khoảng 1,5/1.000 trẻ sinh sống ở nước phát triển, có thể đến 30/1.000 ở một số nước đang phát triển.",
+   "text": "Khoảng 1,5/1 000 trẻ sinh sống ở nước phát triển, có thể đến 30/1 000 ở một số nước đang phát triển.",
    "doc": "qd-byt-2323-2025",
    "locator": "tr. 368",
    "page": 368,
@@ -178,8 +178,69 @@
    "doc": "pmid-39073530",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nao-thieu-oxy:a5",
+   "section": "complications",
+   "text": "Biến chứng thường gặp nhất là co giật, giật cơ và tàn tật vĩnh viễn.",
+   "warning": true,
+   "doc": "pmid-30969655",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nao-thieu-oxy:a1",
+   "section": "pathophysiology",
+   "text": "Khi máu lên não giảm, tế bào thiếu oxy và glucose, chuyển sang chuyển hóa yếm khí và giảm tạo ATP.",
+   "doc": "pmid-30969655",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nao-thieu-oxy:a2",
+   "section": "pathophysiology",
+   "text": "Bơm natri – kali ngừng hoạt động, lactat tăng; natri rồi calci tràn vào tế bào, làm tế bào chết.",
+   "doc": "pmid-30969655",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nao-thieu-oxy:a3",
+   "section": "workup",
+   "text": "Cần tìm các rối loạn chuyển hóa làm nhiễu đánh giá: điện giải, chức năng gan, khí máu và hemoglobin.",
+   "doc": "pmid-30969655",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nao-thieu-oxy:a4",
+   "section": "workup",
+   "text": "Tăng natri, hạ natri và hạ đường huyết phải được điều chỉnh trước khi kết luận.",
+   "warning": true,
+   "doc": "pmid-30969655",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "pathophysiology": [
+   [
+    "benh-nao-thieu-oxy:a1",
+    "benh-nao-thieu-oxy:a2"
+   ]
+  ],
+  "workup": [
+   [
+    "benh-nao-thieu-oxy:a3",
+    "benh-nao-thieu-oxy:a4"
+   ]
+  ],
+  "complications": [
+   [
+    "benh-nao-thieu-oxy:a5"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "RISK_FACTOR",

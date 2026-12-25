@@ -10,11 +10,43 @@
  "codes": {},
  "claims": [
   {
+   "key": "dau-nho:a3",
+   "section": "age_presentation",
+   "text": "Đôi khi đầu nhỏ xuất hiện sau sinh nhưng trong năm đầu.",
+   "doc": "pmid-35188728",
+   "locator": "Diagnosis › Suggestive Findings",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-nho:a2",
+   "section": "classification",
+   "text": "Đầu nhỏ nguyên phát là nhóm bệnh hiếm, không đồng nhất, ảnh hưởng sự phát triển của não.",
+   "doc": "pmid-35188728",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dau-nho:ab87283",
    "section": "clinical",
    "text": "Đầu nhỏ nguyên phát di truyền: chậm vận động, khuyết tật trí tuệ nhẹ đến nặng, rối loạn hành vi, động kinh, co cứng, thất điều.",
    "doc": "pmid-35188728",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-nho:a1",
+   "section": "definition",
+   "text": "Đầu nhỏ là vòng đầu thấp hơn trung bình từ 2 độ lệch chuẩn trở lên.",
+   "doc": "pmid-35188728",
+   "locator": "Diagnosis › Suggestive Findings",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-nho:a4",
+   "section": "nonpharm",
+   "text": "Nên chuyển trẻ sớm tới chương trình can thiệp: hoạt động trị liệu, vật lý trị liệu, ngôn ngữ trị liệu và tập ăn.",
+   "doc": "pmid-35188728",
+   "locator": "Management › Treatment of Manifestations › Developmental Delay / Intellectual Disability Management Issues",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -25,5 +57,27 @@
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "definition": [
+   [
+    "dau-nho:a1"
+   ]
+  ],
+  "classification": [
+   [
+    "dau-nho:a2"
+   ]
+  ],
+  "age_presentation": [
+   [
+    "dau-nho:a3"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "dau-nho:a4"
+   ]
+  ]
+ }
 }

@@ -20,7 +20,7 @@
    "key": "cum:sev.byt",
    "section": "classification",
    "dimension": "severity",
-   "text": "Cúm nhẹ: chỉ có triệu chứng đường hô hấp trên. Cúm nặng: có suy hô hấp (khó thở, thở nhanh, thở gắng sức hoặc cần hỗ trợ để SpO₂ trên 95%), hoặc rối loạn tri giác, sốc, suy đa cơ quan.",
+   "text": "Cúm nhẹ: chỉ có triệu chứng đường hô hấp trên. Cúm nặng: có suy hô hấp (khó thở, thở nhanh, thở gắng sức hoặc cần hỗ trợ để SpO₂ trên 95%), hoặc rối loạn tri giác, sốc, suy đa tạng.",
    "doc": "qd-byt-1840-2025",
    "locator": "tr. 7 · II. CHẨN ĐOÁN › 2. Cận lâm sàng › 2.3. Phân độ lâm sàng bệnh",
    "page": 7,
@@ -148,7 +148,7 @@
   {
    "key": "cum:risk.byt",
    "section": "risk",
-   "text": "Nguy cơ cúm nặng ở trẻ em: dưới 5 tuổi, nhất là dưới 2 tuổi; suy giảm miễn dịch; bệnh nền tim mạch, phổi, thận, gan, tiểu đường.",
+   "text": "Nguy cơ cúm nặng ở trẻ em: dưới 5 tuổi, nhất là dưới 2 tuổi; suy giảm miễn dịch; bệnh nền tim mạch, phổi, thận, gan, đái tháo đường.",
    "doc": "qd-byt-1840-2025",
    "locator": "tr. 8 · II. CHẨN ĐOÁN › 2. Cận lâm sàng › 2.3. Phân độ lâm sàng bệnh",
    "page": 8,
@@ -170,7 +170,7 @@
   {
    "key": "cum:warn.byt",
    "section": "warning",
-   "text": "Đau tức ngực, khó thở tăng dần là dấu hiệu viêm phổi; có thể tiến triển nhanh thành suy hô hấp cấp, sốc và suy đa cơ quan.",
+   "text": "Đau tức ngực, khó thở tăng dần là dấu hiệu viêm phổi; có thể tiến triển nhanh thành suy hô hấp cấp, sốc và suy đa tạng.",
    "warning": true,
    "doc": "qd-byt-1840-2025",
    "locator": "tr. 6 · II. CHẨN ĐOÁN › 1. Bệnh cảnh lâm sàng: › 1.2. Biểu hiện nặng của bệnh",
@@ -310,8 +310,121 @@
    "doc": "rch-influenza",
    "locator": "Influenza › Management › Investigations",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a4",
+   "section": "clinical",
+   "text": "Đau đầu vùng trán hoặc sau hốc mắt là biểu hiện hay gặp, có thể kèm sợ ánh sáng.",
+   "doc": "pmid-29083802",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a5",
+   "section": "clinical",
+   "text": "Người đã tiêm vắc xin thường nhẹ hơn và ít biến chứng hơn.",
+   "doc": "pmid-29083802",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a8",
+   "section": "complications",
+   "text": "Biến chứng gồm viêm phổi do bội nhiễm vi khuẩn, hội chứng suy hô hấp cấp, viêm cơ, viêm cơ tim và suy đa tạng.",
+   "warning": true,
+   "doc": "pmid-29083802",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a6",
+   "section": "differential",
+   "text": "Phân biệt với nhiễm adenovirus, echovirus, cytomegalovirus, sốt xuất huyết Dengue và bệnh do Legionella.",
+   "doc": "pmid-29083802",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a1",
+   "section": "etiology",
+   "text": "Virus cúm A và B gây dịch hằng năm ở người; cúm A chia thành các phân typ theo protein H và N trên bề mặt.",
+   "doc": "pmid-29083802",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a2",
+   "section": "pathophysiology",
+   "text": "Virus nhân lên trong tế bào biểu mô đường hô hấp trên và dưới.",
+   "doc": "pmid-29083802",
+   "locator": "Histopathology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a3",
+   "section": "pathophysiology",
+   "text": "Đáp ứng miễn dịch và interferon gây sốt cao, chảy mũi và đau mỏi người.",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a7",
+   "section": "pharm",
+   "text": "Không dùng nhóm adamantan (amantadin, rimantadin) để điều trị hoặc dự phòng cúm A vì tỷ lệ kháng cao.",
+   "warning": true,
+   "doc": "pmid-29083802",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:a9",
+   "section": "prognosis",
+   "text": "Triệu chứng cấp kéo dài 7–10 ngày và tự khỏi ở đa số người khỏe mạnh.",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "cum:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "cum:a2",
+    "cum:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "cum:a4",
+    "cum:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "cum:a6"
+   ]
+  ],
+  "pharm": [
+   [
+    "cum:a7"
+   ]
+  ],
+  "complications": [
+   [
+    "cum:a8"
+   ]
+  ],
+  "prognosis": [
+   [
+    "cum:a9"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Các nguồn cùng ưu tiên trẻ bệnh nặng hoặc có nguy cơ. AAP mở rộng hơn: thuốc kháng virus là một lựa chọn cho mọi trẻ ngoại trú mắc cúm.",

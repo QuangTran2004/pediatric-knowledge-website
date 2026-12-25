@@ -156,7 +156,7 @@
    "key": "con-ong-dong-mach:vn22_125_126_127_128_129_130",
    "section": "pharm",
    "dimension": "contraindication",
-   "text": "Thuốc ibuprofen […] Chống chỉ định […] Shunt qua ống động mạch từ phải→ trái, tăng áp lực động mạch phổi […] Tổn thương thận đáng kể: Nước tiểu <1 mL/kg/giờ hoặc creatinin >120 micromol/L […] Giảm tiểu cầu đáng kể <50 x109 /L (khi bắt đầu dùng thuốc hoặc liều tiếp theo sau truyền tiểu cầu) […] Theo dõi hoặc xác định có viêm ruột hoại tử hoặc thủng ruột.",
+   "text": "Chống chỉ định ibuprofen khi có shunt phải → trái qua ống động mạch hoặc tăng áp lực động mạch phổi; tổn thương thận đáng kể (nước tiểu < 1 mL/kg/giờ hoặc creatinin > 120 µmol/L); tiểu cầu < 50 G/L; theo dõi hoặc đã xác định viêm ruột hoại tử, thủng ruột.",
    "warning": true,
    "doc": "qd-byt-2323-2025",
    "locator": "tr. 212",
@@ -315,8 +315,106 @@
    "doc": "pmid-38997403",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a1",
+   "section": "pathophysiology",
+   "text": "Trong bào thai, ống động mạch cho phép máu giàu oxy từ rau thai đi tắt qua phổi.",
+   "doc": "pmid-28613509",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a2",
+   "section": "pathophysiology",
+   "text": "Sau sinh, phổi giãn, sức cản mạch phổi giảm; ống thường đóng về chức năng sau 12–24 giờ ở trẻ đủ tháng khỏe mạnh.",
+   "doc": "pmid-28613509",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a3",
+   "section": "pathophysiology",
+   "text": "Prostaglandin E2 giữ ống mở; khi rau thai được loại bỏ và máu qua phổi, prostaglandin giảm nên ống co lại.",
+   "doc": "pmid-28613509",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a4",
+   "section": "pathophysiology",
+   "text": "Nếu ống còn mở, máu đi từ động mạch chủ xuống vào tuần hoàn phổi (luồng thông trái – phải).",
+   "doc": "pmid-28613509",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a5",
+   "section": "pathophysiology",
+   "text": "Hậu quả là phù phổi, chảy máu phổi, viêm ruột hoại tử, xuất huyết não thất, suy tim và loạn sản phế quản phổi.",
+   "warning": true,
+   "doc": "pmid-28613509",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a8",
+   "section": "prognosis",
+   "text": "Còn ống động mạch đơn thuần có tiên lượng tốt; ở trẻ đẻ non, tiên lượng phụ thuộc bệnh kèm theo.",
+   "doc": "pmid-28613509",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a9",
+   "section": "prognosis",
+   "text": "Trẻ nặng trên 1 000 g khi sinh hiếm khi cần thuốc để đóng ống.",
+   "doc": "pmid-28613509",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a6",
+   "section": "signs",
+   "text": "Tiếng thổi kinh điển là tiếng thổi liên tục dưới xương đòn, lan ra lưng; trẻ có mỏm tim đập mạnh, nhịp tim nhanh và mạch nảy mạnh.",
+   "doc": "pmid-28613509",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:a7",
+   "section": "signs",
+   "text": "Hiệu áp rộng trên 30 mmHg.",
+   "doc": "pmid-28613509",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "pathophysiology": [
+   [
+    "con-ong-dong-mach:a1",
+    "con-ong-dong-mach:a2",
+    "con-ong-dong-mach:a3"
+   ],
+   [
+    "con-ong-dong-mach:a4",
+    "con-ong-dong-mach:a5"
+   ]
+  ],
+  "signs": [
+   [
+    "con-ong-dong-mach:a6",
+    "con-ong-dong-mach:a7"
+   ]
+  ],
+  "prognosis": [
+   [
+    "con-ong-dong-mach:a8",
+    "con-ong-dong-mach:a9"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Bộ Y tế 2025 đóng ống bằng phẫu thuật hoặc qua catheter khi thuốc thất bại hay chống chỉ định. Hướng dẫn quốc tế 2024 ưu tiên đóng qua ống thông nếu nơi điều trị có đủ chuyên môn.",

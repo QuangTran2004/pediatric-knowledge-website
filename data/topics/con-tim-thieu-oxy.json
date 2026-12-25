@@ -10,6 +10,48 @@
  "codes": {},
  "claims": [
   {
+   "key": "con-tim-thieu-oxy:a2",
+   "section": "age_presentation",
+   "text": "Cơn xảy ra ở nhũ nhi và trẻ em, không gặp ở người lớn.",
+   "doc": "pmid-30020660",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a4",
+   "section": "differential",
+   "text": "Bệnh cảnh tương tự gặp ở các bệnh tim khác có luồng thông phải – trái, như chuyển gốc động mạch kèm hẹp động mạch phổi.",
+   "doc": "pmid-30020660",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a1",
+   "section": "etiology",
+   "text": "Cơn tím thiếu oxy gặp trong tứ chứng Fallot, bệnh tim bẩm sinh có tím thường gặp nhất.",
+   "doc": "pmid-30020660",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a3",
+   "section": "signs",
+   "text": "Cơn có thể biểu hiện bằng suy hô hấp và tím nặng dần.",
+   "warning": true,
+   "doc": "pmid-30020660",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a5",
+   "section": "treatment_goals",
+   "text": "Phải xử trí nhanh: đặt tư thế gối – ngực để tăng sức cản mạch hệ thống, đẩy máu lên phổi, và cho thở oxy.",
+   "warning": true,
+   "doc": "pmid-30020660",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "con-tim-thieu-oxy:ab60905",
    "section": "pharm",
    "text": "Báo cáo ca bệnh: cơn tím sau mổ được kiểm soát bằng noradrenalin, morphin, truyền dịch và oxy.",
@@ -19,5 +61,32 @@
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "con-tim-thieu-oxy:a1"
+   ]
+  ],
+  "age_presentation": [
+   [
+    "con-tim-thieu-oxy:a2"
+   ]
+  ],
+  "signs": [
+   [
+    "con-tim-thieu-oxy:a3"
+   ]
+  ],
+  "differential": [
+   [
+    "con-tim-thieu-oxy:a4"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "con-tim-thieu-oxy:a5"
+   ]
+  ]
+ }
 }

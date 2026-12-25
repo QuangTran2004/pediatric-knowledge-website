@@ -147,6 +147,31 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tu-ky:a10",
+   "section": "complications",
+   "text": "Khoảng 30% trẻ có khuyết tật trí tuệ và 30% nói rất ít.",
+   "doc": "pmid-30247851",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a11",
+   "section": "complications",
+   "text": "Rối loạn tâm thần kèm theo như tăng động giảm chú ý, lo âu gặp ở 70–90%.",
+   "doc": "pmid-30247851",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a12",
+   "section": "complications",
+   "text": "Khi hành vi thay đổi, luôn phải tìm nguyên nhân đau hoặc bệnh thực thể.",
+   "warning": true,
+   "doc": "pmid-30247851",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tu-ky:ab785189",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -162,8 +187,136 @@
    "doc": "pmid-30247851",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a8",
+   "section": "differential",
+   "text": "Phân biệt với phức hợp xơ cứng củ và các hội chứng di truyền khác.",
+   "doc": "pmid-30247851",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a1",
+   "section": "etiology",
+   "text": "Rối loạn phát triển này rất có thể do tương tác giữa cơ địa di truyền và môi trường.",
+   "doc": "pmid-30247851",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a2",
+   "section": "etiology",
+   "text": "Vắc xin và thành phần của vắc xin, kể cả thimerosal, không liên quan với tự kỷ.",
+   "warning": true,
+   "doc": "pmid-30247851",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a3",
+   "section": "pathophysiology",
+   "text": "Cơ chế chưa rõ; giả thuyết được chứng minh nhiều nhất là rối loạn kết nối thần kinh và hình thành synap.",
+   "doc": "pmid-30247851",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a13",
+   "section": "prognosis",
+   "text": "Khoảng 9/10 trẻ được chẩn đoán trước 6 tuổi vẫn đủ tiêu chuẩn một năm hoặc lâu hơn sau đó, nhưng bằng chứng chưa chắc chắn.",
+   "doc": "pmid-30247851",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a4",
+   "section": "risk",
+   "text": "Các yếu tố liên quan gồm bố mẹ lớn tuổi, đẻ non, biến chứng khi đẻ và tiếp xúc với kim loại độc, thuốc, chất ô nhiễm.",
+   "doc": "pmid-30247851",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a9",
+   "section": "treatment_goals",
+   "text": "Tiếp cận phải theo từng người, dựa trên tuổi, điểm mạnh và khó khăn.",
+   "doc": "pmid-30247851",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a5",
+   "section": "workup",
+   "text": "Chẩn đoán dựa vào triệu chứng hành vi theo tiêu chuẩn DSM.",
+   "doc": "pmid-30247851",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a6",
+   "section": "workup",
+   "text": "Đánh giá cần tiền sử y khoa, phát triển, xã hội và gia đình đầy đủ.",
+   "doc": "pmid-30247851",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a7",
+   "section": "workup",
+   "text": "ADOS-2 và CARS-2 là hai công cụ quan sát đã được kiểm chứng.",
+   "doc": "pmid-30247851",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "tu-ky:a1",
+    "tu-ky:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "tu-ky:a3"
+   ]
+  ],
+  "risk": [
+   [
+    "tu-ky:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "tu-ky:a5",
+    "tu-ky:a6",
+    "tu-ky:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "tu-ky:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "tu-ky:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "tu-ky:a10",
+    "tu-ky:a11",
+    "tu-ky:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "tu-ky:a13"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-3312-2015",

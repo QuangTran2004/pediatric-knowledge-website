@@ -60,7 +60,7 @@
    "key": "u-mau-o-tre-nho:vne21_85_91_92_93",
    "section": "pharm",
    "dimension": "contraindication",
-   "text": "Chống chỉ định propranolol: tiền sử co thắt phế quản hoặc khò khè, quá mẫn, trẻ sinh non có tuổi hiệu chỉnh dưới 5 tuần.",
+   "text": "Chống chỉ định propranolol: tiền sử co thắt phế quản hoặc khò khè, quá mẫn, trẻ đẻ non có tuổi hiệu chỉnh dưới 5 tuần.",
    "warning": true,
    "doc": "qd-byt-4416-2023",
    "locator": "tr. 357",
@@ -140,7 +140,7 @@
    "key": "u-mau-o-tre-nho:vb46",
    "section": "pharm",
    "dimension": "preferred_treatment",
-   "text": "Điều trị nội khoa có thể dùng corticoid hoặc propranolol (câu trích không nêu liều).",
+   "text": "Điều trị nội khoa có thể dùng corticosteroid hoặc propranolol (câu trích không nêu liều).",
    "doc": "qd-byt-3108-2015",
    "locator": "tr. 145",
    "page": 145,
@@ -184,8 +184,125 @@
    "doc": "pmid-26416931",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a3",
+   "section": "clinical",
+   "text": "Khi sinh thường chưa thấy u, có thể chỉ có vùng da nhạt, dát đỏ, giãn mạch hoặc mảng giống vết bầm.",
+   "doc": "pmid-30855820",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a4",
+   "section": "clinical",
+   "text": "U rõ dần trong 1–4 tuần, lớn nhanh trong 3 tháng đầu rồi chậm lại.",
+   "doc": "pmid-30855820",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a5",
+   "section": "clinical",
+   "text": "U máu bẩm sinh thì đã thấy ngay khi sinh.",
+   "doc": "pmid-30855820",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a1",
+   "section": "epidemiology",
+   "text": "Đây là u mạch máu lành tính thường gặp nhất ở nhũ nhi, gặp ở khoảng 4–5% trẻ sơ sinh.",
+   "doc": "pmid-30855820",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a2",
+   "section": "pathophysiology",
+   "text": "Cơ chế chưa rõ; giả thuyết được ủng hộ nhiều nhất là thiếu oxy làm tăng GLUT1 và VEGF, huy động tế bào tiền thân nội mô.",
+   "doc": "pmid-30855820",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a8",
+   "section": "pharm",
+   "text": "Propranolol uống là lựa chọn đầu tay; tác dụng không mong muốn gồm nhịp chậm, hạ huyết áp, co thắt phế quản và hạ đường huyết.",
+   "warning": true,
+   "doc": "pmid-30855820",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a9",
+   "section": "pharm",
+   "text": "Timolol bôi dùng cho u nhỏ, nông, không biến chứng.",
+   "doc": "pmid-30855820",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a10",
+   "section": "prognosis",
+   "text": "Khoảng 50% thoái lui khi 5 tuổi, 70% khi 7 tuổi và 90% khi 9 tuổi.",
+   "doc": "pmid-30855820",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a6",
+   "section": "workup",
+   "text": "Đa số chẩn đoán bằng lâm sàng; u máu trẻ nhỏ dương tính với GLUT1.",
+   "doc": "pmid-30855820",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:a7",
+   "section": "workup",
+   "text": "Siêu âm hoặc cộng hưởng từ khi u nằm sâu mà da không thay đổi.",
+   "doc": "pmid-30855820",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "u-mau-o-tre-nho:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "u-mau-o-tre-nho:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "u-mau-o-tre-nho:a3",
+    "u-mau-o-tre-nho:a4",
+    "u-mau-o-tre-nho:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "u-mau-o-tre-nho:a6",
+    "u-mau-o-tre-nho:a7"
+   ]
+  ],
+  "pharm": [
+   [
+    "u-mau-o-tre-nho:a8",
+    "u-mau-o-tre-nho:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "u-mau-o-tre-nho:a10"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-4416-2023",

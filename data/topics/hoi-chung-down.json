@@ -272,10 +272,44 @@
    "key": "hoi-chung-down:vc43",
    "section": "workup",
    "dimension": "screening",
-   "text": "Tầm soát bệnh tuyến giáp sau sinh, lúc 6 tháng tuổi và hằng năm sau đó.",
+   "text": "Sàng lọc bệnh tuyến giáp sau sinh, lúc 6 tháng tuổi và hằng năm sau đó.",
    "doc": "nhitw-2020",
    "locator": "tr. 184",
    "page": 184,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a7",
+   "section": "complications",
+   "text": "Dị tật tim bẩm sinh gặp ở tới 50% trẻ.",
+   "warning": true,
+   "doc": "pmid-30252272",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a8",
+   "section": "complications",
+   "text": "Sơ sinh có thể có thông sàn nhĩ thất, tăng áp phổi, giảm trương lực, mềm thanh quản, tắc tá tràng và bệnh Hirschsprung.",
+   "warning": true,
+   "doc": "pmid-30252272",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a6",
+   "section": "differential",
+   "text": "Phân biệt với suy giáp bẩm sinh, trisomy 18, trisomy 13 và hội chứng Zellweger.",
+   "doc": "pmid-30252272",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a1",
+   "section": "genetics",
+   "text": "Khoảng 95% trường hợp do nhiễm sắc thể 21 không phân ly trong giảm phân; 3–4% do chuyển đoạn Robertson và 1–2% thể khảm.",
+   "doc": "pmid-30252272",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -285,8 +319,88 @@
    "doc": "pmid-30252272",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a2",
+   "section": "pathophysiology",
+   "text": "Một giả thuyết là mất cân bằng liều gen: thừa bản sao làm tăng biểu hiện gen trên nhiễm sắc thể 21, rối loạn quá trình phát triển.",
+   "doc": "pmid-30252272",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a9",
+   "section": "prognosis",
+   "text": "Tiến bộ trong y học và phẫu thuật đã cải thiện rõ thời gian sống.",
+   "doc": "pmid-30252272",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a3",
+   "section": "workup",
+   "text": "Trước sinh, khoảng sáng sau gáy trên 3 mm phản ánh bạch huyết phát triển bất thường.",
+   "doc": "pmid-30252272",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a4",
+   "section": "workup",
+   "text": "Chỉ dùng khoảng sáng sau gáy kết hợp tuổi mẹ phát hiện được khoảng 70%.",
+   "doc": "pmid-30252272",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:a5",
+   "section": "workup",
+   "text": "Trẻ sơ sinh nghi mắc bệnh phải được làm nhiễm sắc thể đồ.",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "hoi-chung-down:vnu364_4_5"
+   ]
+  ],
+  "genetics": [
+   [
+    "hoi-chung-down:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "hoi-chung-down:a2"
+   ]
+  ],
+  "workup": [
+   [
+    "hoi-chung-down:a3",
+    "hoi-chung-down:a4",
+    "hoi-chung-down:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "hoi-chung-down:a6"
+   ]
+  ],
+  "complications": [
+   [
+    "hoi-chung-down:a7",
+    "hoi-chung-down:a8"
+   ]
+  ],
+  "prognosis": [
+   [
+    "hoi-chung-down:a9"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "HAS_PHENOTYPE",

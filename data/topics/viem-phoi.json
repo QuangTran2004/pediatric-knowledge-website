@@ -24,7 +24,7 @@
    "key": "viem-phoi:vn17_85",
    "section": "pharm",
    "dimension": "antibiotic",
-   "text": "Sơ sinh, khởi phát sớm: ampicilin hoặc penicilin phối hợp gentamicin ít nhất 5 ngày.",
+   "text": "Sơ sinh, khởi phát sớm: ampicillin hoặc penicillin phối hợp gentamicin ít nhất 5 ngày.",
    "doc": "qd-byt-2323-2025",
    "locator": "tr. 177",
    "page": 177,
@@ -36,7 +36,7 @@
    "key": "viem-phoi:out.byt",
    "section": "admission",
    "dimension": "admission",
-   "text": "Viêm phổi (không nặng): điều trị ngoại trú, hướng dẫn chăm sóc tại nhà và cách phát hiện dấu hiệu nặng để khám lại ngay. Viêm phổi nặng: điều trị tại bệnh viện.",
+   "text": "Viêm phổi (không nặng): điều trị ngoại trú, hướng dẫn chăm sóc tại nhà và cách phát hiện dấu hiệu nặng để tái khám ngay. Viêm phổi nặng: điều trị tại bệnh viện.",
    "doc": "qd-byt-3312-2015",
    "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ",
    "page": 263,
@@ -277,7 +277,7 @@
    "key": "viem-phoi:vnta_82_85",
    "section": "followup",
    "dimension": "monitoring",
-   "text": "Khám lại sau 3 ngày hoặc sớm hơn; không giảm sốt, còn thở nhanh hoặc có dấu hiệu nặng thì nhập viện.",
+   "text": "Tái khám sau 3 ngày hoặc sớm hơn; không giảm sốt, còn thở nhanh hoặc có dấu hiệu nặng thì nhập viện.",
    "warning": true,
    "doc": "qd-byt-101-2014",
    "locator": "tr. 6",
@@ -354,7 +354,7 @@
    "key": "viem-phoi:abx.it",
    "section": "pharm",
    "dimension": "antibiotic",
-   "text": "Amoxicillin là lựa chọn đầu tay nếu trẻ đã tiêm chủng tối thiểu với Haemophilus influenzae týp b; trẻ chưa hoặc chưa tiêm đủ vắc-xin Hib và phế cầu: amoxicillin – clavulanat hoặc cephalosporin thế hệ hai, ba.",
+   "text": "Amoxicillin là lựa chọn đầu tay nếu trẻ đã tiêm chủng tối thiểu với Haemophilus influenzae typ b; trẻ chưa hoặc chưa tiêm đủ vắc xin Hib và phế cầu: amoxicillin – clavulanat hoặc cephalosporin thế hệ hai, ba.",
    "strength": "STRONG",
    "strength_original": "low/very low quality of evidence, strong recommendations",
    "doc": "pmid-39427174",
@@ -420,7 +420,7 @@
   {
    "key": "viem-phoi:fu.rch",
    "section": "followup",
-   "text": "Trẻ điều trị ngoại trú cần được khám lại trong 24–48 giờ.",
+   "text": "Trẻ điều trị ngoại trú cần được tái khám trong 24–48 giờ.",
    "doc": "rch-cap",
    "locator": "Community acquired pneumonia",
    "status": "SOURCE_CHECKED"
@@ -469,8 +469,98 @@
    "doc": "rch-cap",
    "locator": "Community acquired pneumonia › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:a1",
+   "section": "pathophysiology",
+   "text": "Viêm phổi xảy ra khi vi sinh vật tới được đường hô hấp dưới và vượt qua cơ chế bảo vệ tại chỗ của phổi.",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:a2",
+   "section": "pathophysiology",
+   "text": "Đường xâm nhập chính của vi khuẩn là hít một lượng nhỏ dịch tiết có vi khuẩn cư trú ở đường hô hấp trên; virus chủ yếu vào qua giọt bắn hoặc khí dung.",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:a3",
+   "section": "pathophysiology",
+   "text": "Lan theo đường máu ít gặp hơn.",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:a4",
+   "section": "pathophysiology",
+   "text": "Các hàng rào bảo vệ gồm lọc khí ở đường thở trên, phản xạ ho và thanh môn, hệ nhầy – lông chuyển, surfactant và đại thực bào phế nang.",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:a6",
+   "section": "clinical",
+   "text": "Triệu chứng thường không đặc hiệu: ho, sốt, thở nhanh, khó thở; trẻ nhỏ có thể chỉ kêu đau bụng.",
+   "warning": true,
+   "doc": "pmid-30725625",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:a7",
+   "section": "clinical",
+   "text": "Nhũ nhi có thể biểu hiện bằng bú kém, thở rên hoặc ngừng thở.",
+   "warning": true,
+   "doc": "pmid-30725625",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:a8",
+   "section": "complications",
+   "text": "Biến chứng gồm tràn dịch màng phổi, mủ màng phổi, áp xe phổi, viêm phổi hoại tử và nhiễm khuẩn huyết.",
+   "doc": "pmid-30725625",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:a5",
+   "section": "pathophysiology",
+   "text": "Khi hàng rào bị vượt qua, tế bào viêm di chuyển tới ổ nhiễm trùng, tạo dịch xuất tiết trong phế nang và cản trở trao đổi oxy.",
+   "doc": "pmid-30725625",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "pathophysiology": [
+   [
+    "viem-phoi:a1",
+    "viem-phoi:a2",
+    "viem-phoi:a3"
+   ],
+   [
+    "viem-phoi:a4",
+    "viem-phoi:a5"
+   ]
+  ],
+  "clinical": [
+   [
+    "viem-phoi:a6",
+    "viem-phoi:a7"
+   ]
+  ],
+  "complications": [
+   [
+    "viem-phoi:a8"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Tài liệu Việt Nam mô tả X-quang, công thức máu và CRP trong phần cận lâm sàng; RCH khuyên không làm thường quy và cho rằng CRP không phân biệt được virus với vi khuẩn.",

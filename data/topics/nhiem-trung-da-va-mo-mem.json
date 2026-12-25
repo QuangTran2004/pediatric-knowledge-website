@@ -1,8 +1,11 @@
 {
  "slug": "nhiem-trung-da-va-mo-mem",
  "kind": "DISEASE",
- "name_vi": "Nhiễm trùng da và mô mềm",
+ "name_vi": "Nhiễm khuẩn da và mô mềm",
  "name_en": "Skin and soft tissue infections",
+ "synonyms_vi": [
+  "Nhiễm trùng da và mô mềm"
+ ],
  "specialties": [
   "truyen-nhiem-nhi",
   "da-lieu-nhi"
@@ -23,7 +26,7 @@
   {
    "key": "nhiem-trung-da-va-mo-mem:vn0",
    "section": "definition",
-   "text": "Nhiễm trùng da và mô mềm là nhiễm trùng thường gặp với biểu hiện lâm sàng đa dạng ở các mức độ khác nhau.",
+   "text": "Nhiễm khuẩn da và mô mềm là bệnh nhiễm khuẩn thường gặp với biểu hiện lâm sàng đa dạng ở các mức độ khác nhau.",
    "doc": "qd-byt-5642-2015",
    "locator": "tr. 65",
    "page": 65,
@@ -35,7 +38,7 @@
    "key": "nhiem-trung-da-va-mo-mem:vn34",
    "section": "labs",
    "dimension": "investigations",
-   "text": "Đối với các trường hợp nhiễm trùng da và mô mềm nhẹ, không bắt buộc tiến hành các xét nghiệm thăm dò.",
+   "text": "Đối với các trường hợp nhiễm khuẩn da và mô mềm nhẹ, không bắt buộc tiến hành các xét nghiệm thăm dò.",
    "doc": "qd-byt-5642-2015",
    "locator": "tr. 66",
    "page": 66,
@@ -66,8 +69,50 @@
    "quote": "Đối với các trường hợp nặng, cần phối hợp với các biện pháp hồi sức phù hợp",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-da-va-mo-mem:a3",
+   "section": "complications",
+   "text": "Không chẩn đoán và điều trị kịp thời có thể dẫn tới vi khuẩn vào máu.",
+   "warning": true,
+   "doc": "pmid-31747177",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-da-va-mo-mem:a2",
+   "section": "differential",
+   "text": "Viêm mô tế bào ở trung bì sâu và mô dưới da, còn viêm quầng nông hơn, ở trung bì trên và hệ bạch huyết nông.",
+   "doc": "pmid-31747177",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-da-va-mo-mem:a1",
+   "section": "pathophysiology",
+   "text": "Da là hàng rào bảo vệ, ngăn vi khuẩn thường trú và tác nhân khác vào mô dưới da và hệ bạch huyết.",
+   "doc": "pmid-31747177",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "pathophysiology": [
+   [
+    "nhiem-trung-da-va-mo-mem:a1"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-trung-da-va-mo-mem:a2"
+   ]
+  ],
+  "complications": [
+   [
+    "nhiem-trung-da-va-mo-mem:a3"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-5642-2015",

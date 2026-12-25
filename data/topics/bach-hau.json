@@ -109,7 +109,7 @@
    "key": "bach-hau:pep.byt",
    "section": "prevention",
    "dimension": "post_exposure",
-   "text": "Kháng sinh dự phòng cho mọi người tiếp xúc gần càng sớm càng tốt: benzathin penicilin tiêm bắp 1 liều, trẻ ≤ 5 tuổi 600 000 đơn vị, trẻ > 5 tuổi 1 200 000 đơn vị; hoặc azithromycin 7 ngày; hoặc erythromycin 7 ngày.",
+   "text": "Kháng sinh dự phòng cho mọi người tiếp xúc gần càng sớm càng tốt: benzathin penicillin tiêm bắp 1 liều, trẻ ≤ 5 tuổi 600 000 đơn vị, trẻ > 5 tuổi 1 200 000 đơn vị; hoặc azithromycin 7 ngày; hoặc erythromycin 7 ngày.",
    "warning": true,
    "doc": "qd-byt-3593-2020",
    "locator": "tr. 7 · IV. CÁC BIỆN PHÁP CHỐNG DỊCH › 3. Sử dụng kháng sinh dự phòng trong ổ dịch",
@@ -144,6 +144,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-hau:a5",
+   "section": "clinical",
+   "text": "Thể hô hấp có giả mạc dày, xám, dính chặt ở amidan, họng hoặc thanh quản.",
+   "warning": true,
+   "doc": "pmid-32809746",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-hau:ab974612",
    "section": "clinical",
    "dimension": "diagnostic_criteria",
@@ -154,11 +163,45 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-hau:a1",
+   "section": "definition",
+   "text": "Bạch hầu là bệnh nhiễm khuẩn phòng được bằng vắc xin, chủ yếu do Corynebacterium diphtheriae tiết ngoại độc tố mạnh.",
+   "doc": "pmid-32809746",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:a7",
+   "section": "differential",
+   "text": "Phải phân biệt với các nhiễm khuẩn hô hấp trên có biểu hiện tương tự.",
+   "warning": true,
+   "doc": "pmid-32809746",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-hau:ab97460",
    "section": "etiology",
    "text": "Do Corynebacterium diphtheriae tiết ngoại độc tố mạnh; phòng được bằng vắc xin.",
    "doc": "pmid-32809746",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:a6",
+   "section": "history",
+   "text": "Hỏi tiền sử tiêm chủng và đi tới vùng lưu hành.",
+   "doc": "pmid-32809746",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:a9",
+   "section": "monitoring",
+   "text": "Theo dõi điện tim liên tục để phát hiện biến chứng tim.",
+   "warning": true,
+   "doc": "pmid-32809746",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -171,14 +214,102 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-hau:a2",
+   "section": "pathophysiology",
+   "text": "Biểu hiện do nhiễm trùng tại chỗ và do ngoại độc tố.",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:a3",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn chỉ tạo độc tố khi mang thể thực khuẩn có gen tox.",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:a4",
+   "section": "pathophysiology",
+   "text": "Độc tố vào máu gây biến chứng ở tim, thần kinh và thận.",
+   "warning": true,
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:a10",
+   "section": "prognosis",
+   "text": "Tử vong 5–10%, có thể trên 20% ở trẻ dưới 5 tuổi.",
+   "warning": true,
+   "doc": "pmid-32809746",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-hau:ab97468",
    "section": "risk",
    "text": "Nguy cơ cao nhất: chưa tiêm đủ, miễn dịch giảm hoặc tiếp xúc gần người bệnh, người mang trùng.",
    "doc": "pmid-32809746",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:a8",
+   "section": "treatment_goals",
+   "text": "Điều trị chính là giải độc tố bạch hầu và kháng sinh.",
+   "doc": "pmid-32809746",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "definition": [
+   [
+    "bach-hau:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "bach-hau:a2",
+    "bach-hau:a3",
+    "bach-hau:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "bach-hau:incub.byt",
+    "bach-hau:a5"
+   ]
+  ],
+  "history": [
+   [
+    "bach-hau:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "bach-hau:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "bach-hau:treat.byt",
+    "bach-hau:a8"
+   ]
+  ],
+  "monitoring": [
+   [
+    "bach-hau:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "bach-hau:a10"
+   ]
+  ]
+ },
  "relations": [
   {
    "type": "DIFFERENTIAL",

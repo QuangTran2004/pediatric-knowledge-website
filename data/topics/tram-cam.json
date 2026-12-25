@@ -61,12 +61,37 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tram-cam:a3",
+   "section": "clinical",
+   "text": "Người bệnh thường đến khám vì triệu chứng cơ thể.",
+   "doc": "pmid-32644504",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a4",
+   "section": "clinical",
+   "text": "Gần một nửa phủ nhận cảm giác trầm buồn, được gia đình đưa tới vì thu mình và giảm hoạt động.",
+   "warning": true,
+   "doc": "pmid-32644504",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tram-cam:ab45042",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
    "text": "Theo DSM-5 phải có năm triệu chứng, trong đó có khí sắc trầm hoặc mất hứng thú, gây suy giảm chức năng.",
    "doc": "pmid-32644504",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a9",
+   "section": "differential",
+   "text": "Triệu chứng trầm cảm có thể thứ phát sau bệnh thần kinh như động kinh, hoặc bệnh nội tiết như đái tháo đường và bệnh tuyến giáp.",
+   "doc": "pmid-32644504",
+   "locator": "Differential Diagnosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -77,8 +102,111 @@
    "doc": "pmid-32644504",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a1",
+   "section": "etiology",
+   "text": "Nguyên nhân nhiều yếu tố: sinh học, di truyền, môi trường và tâm lý xã hội.",
+   "doc": "pmid-32644504",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a2",
+   "section": "etiology",
+   "text": "Sang chấn và trải nghiệm bất lợi ở tuổi nhỏ liên quan với trầm cảm về sau.",
+   "doc": "pmid-32644504",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a11",
+   "section": "prognosis",
+   "text": "Không điều trị, mỗi đợt có thể kéo dài 6–12 tháng.",
+   "doc": "pmid-32644504",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a10",
+   "section": "treatment_goals",
+   "text": "Phối hợp thuốc và trị liệu tâm lý hiệu quả hơn từng phương pháp riêng lẻ.",
+   "doc": "pmid-32644504",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a5",
+   "section": "workup",
+   "text": "Đây là chẩn đoán lâm sàng dựa vào bệnh sử và khám tâm thần.",
+   "doc": "pmid-32644504",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a6",
+   "section": "workup",
+   "text": "Khai thác thêm thông tin từ gia đình.",
+   "doc": "pmid-32644504",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a7",
+   "section": "workup",
+   "text": "Phải loại trừ nguyên nhân thực thể.",
+   "warning": true,
+   "doc": "pmid-32644504",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:a8",
+   "section": "workup",
+   "text": "Đánh giá ý định tự sát ở mỗi lần khám.",
+   "warning": true,
+   "doc": "pmid-32644504",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "tram-cam:a1",
+    "tram-cam:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "tram-cam:a3",
+    "tram-cam:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "tram-cam:a5",
+    "tram-cam:a6",
+    "tram-cam:a7",
+    "tram-cam:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "tram-cam:a9"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "tram-cam:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "tram-cam:a11"
+   ]
+  ]
+ },
  "comparison_notes": [
   {
    "vi": "Bộ Y tế 2020 nêu ba triệu chứng chính, khí sắc trầm ít nhất hai tuần; nguồn theo DSM-5 yêu cầu năm triệu chứng, trong đó có khí sắc trầm hoặc mất hứng thú.",

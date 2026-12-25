@@ -37,6 +37,58 @@
    "doc": "rch-burns",
    "locator": "Burns - acute management › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong:a3",
+   "section": "complications",
+   "text": "Truyền quá nhiều dịch thường do ước tính diện tích bỏng quá lớn.",
+   "warning": true,
+   "doc": "pmid-30480960",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong:a4",
+   "section": "complications",
+   "text": "Hội chứng khoang ổ bụng xảy ra khi áp lực ổ bụng trên 20 mmHg kèm rối loạn chức năng cơ quan.",
+   "warning": true,
+   "doc": "pmid-30480960",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong:a1",
+   "section": "etiology",
+   "text": "Bỏng ở cộng đồng thường do cháy nhà, tai nạn xe và tai nạn lao động.",
+   "doc": "pmid-30480960",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong:a2",
+   "section": "treatment_goals",
+   "text": "Trẻ em cần truyền dịch hồi sức khi bỏng trên 10–15% diện tích cơ thể, ngưỡng cụ thể tùy cơ sở.",
+   "doc": "pmid-30480960",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "bong:a1"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "bong:a2"
+   ]
+  ],
+  "complications": [
+   [
+    "bong:a3",
+    "bong:a4"
+   ]
+  ]
+ }
 }
