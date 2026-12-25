@@ -9,11 +9,28 @@
  "codes": {},
  "claims": [
   {
+   "key": "di-dang-chiari:a3",
+   "section": "clinical",
+   "text": "Typ 1 thường không có triệu chứng; khi có, đau đầu vùng chẩm hoặc đau cổ là hay gặp nhất, tới 88%.",
+   "doc": "pmid-32119496",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "di-dang-chiari:ab94968",
    "section": "clinical",
    "text": "Typ 1 có thể không triệu chứng hoặc gây đau đầu khi ho, rối loạn hô hấp khi ngủ, vẹo cột sống và dấu thần kinh khu trú.",
    "doc": "pmid-32119496",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a10",
+   "section": "complications",
+   "text": "Biến chứng sau mổ hay gặp nhất là rò dịch não tủy và giả thoát vị màng não.",
+   "warning": true,
+   "doc": "pmid-32119496",
+   "locator": "Complications",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -31,6 +48,129 @@
    "doc": "pmid-32119496",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a6",
+   "section": "imaging",
+   "text": "Cộng hưởng từ là phương tiện chẩn đoán chính.",
+   "doc": "pmid-32119496",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a2",
+   "section": "pathophysiology",
+   "text": "Ở typ 1, hạnh nhân tiểu não tụt xuống, chèn ép cấu trúc thần kinh ở lỗ chẩm và cản trở lưu thông dịch não tủy.",
+   "doc": "pmid-32119496",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a11",
+   "section": "prognosis",
+   "text": "Sau mổ typ 1, 73% cải thiện trong 1 năm.",
+   "doc": "pmid-32119496",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a8",
+   "section": "treatment_goals",
+   "text": "Trẻ được phát hiện tình cờ và không có triệu chứng nên được điều trị bảo tồn.",
+   "doc": "pmid-32119496",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a4",
+   "section": "clinical",
+   "text": "Typ 2 biểu hiện chủ yếu do rối loạn chức năng thân não và các dây thần kinh sọ thấp.",
+   "warning": true,
+   "doc": "pmid-32491430",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a5",
+   "section": "clinical",
+   "text": "Trẻ lớn khởi phát âm thầm, ít khi nặng như trẻ sơ sinh.",
+   "doc": "pmid-32491430",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a7",
+   "section": "differential",
+   "text": "Triệu chứng của thể kèm dị tật ống thần kinh có thể trùng với thoát vị tủy – màng tủy, rỗng tủy, não úng thủy hoặc hỏng dẫn lưu.",
+   "warning": true,
+   "doc": "pmid-32491430",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a1",
+   "section": "etiology",
+   "text": "Thuyết thống nhất, được chấp nhận nhiều nhất cho thể kèm thoát vị tủy – màng tủy, cho rằng dị tật ống thần kinh xảy ra trước, các bất thường ở sọ xảy ra sau.",
+   "doc": "pmid-32491430",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-chiari:a9",
+   "section": "procedure",
+   "text": "Phẫu thuật giải ép dưới chẩm sớm khi triệu chứng do chính dị dạng typ 2 gây ra.",
+   "doc": "pmid-32491430",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "di-dang-chiari:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "di-dang-chiari:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "di-dang-chiari:a3",
+    "di-dang-chiari:a4",
+    "di-dang-chiari:a5"
+   ]
+  ],
+  "imaging": [
+   [
+    "di-dang-chiari:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "di-dang-chiari:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "di-dang-chiari:a8"
+   ]
+  ],
+  "procedure": [
+   [
+    "di-dang-chiari:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "di-dang-chiari:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "di-dang-chiari:a11"
+   ]
+  ]
+ }
 }

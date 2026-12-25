@@ -18,11 +18,76 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "rom-say:a5",
+   "section": "clinical",
+   "text": "Thể tinh thể là mụn nước nông 1–2 mm, thường ở trẻ dưới 2 tuần tuổi.",
+   "doc": "pmid-30725861",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a6",
+   "section": "clinical",
+   "text": "Ở trẻ 1–3 tuần tuổi, tổn thương hay ở bẹn, nách và cổ.",
+   "doc": "pmid-30725861",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a10",
+   "section": "complications",
+   "text": "Biến chứng nặng nhất, chủ yếu ở thể sâu, là mất tiết mồ hôi, có thể gây kiệt sức do nóng.",
+   "warning": true,
+   "doc": "pmid-30725861",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a8",
+   "section": "differential",
+   "text": "Phân biệt với phát ban do virus, herpes simplex, thủy đậu, nhiễm Candida da và viêm nang lông.",
+   "doc": "pmid-30725861",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a1",
+   "section": "epidemiology",
+   "text": "Hay gặp ở trẻ sơ sinh và người sống ở vùng nóng ẩm.",
+   "doc": "pmid-30725861",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a9",
+   "section": "nonpharm",
+   "text": "Giữ mát, mặc quần áo thoáng, bỏ vật che bít da và điều trị sốt.",
+   "doc": "pmid-30725861",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "rom-say:ab58610",
    "section": "pathogenesis",
    "text": "Do tắc tuyến mồ hôi, mồ hôi ứ ngược vào thượng bì hoặc trung bì.",
    "doc": "pmid-30725861",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a4",
+   "section": "pathophysiology",
+   "text": "Ống tuyến bị bít bởi mảnh vụn da hoặc vi khuẩn, như S. epidermidis tạo màng sinh học.",
+   "doc": "pmid-30725861",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a11",
+   "section": "prognosis",
+   "text": "Đa số tự khỏi khi đưa trẻ đến nơi mát, ít ẩm hơn.",
+   "doc": "pmid-30725861",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -32,6 +97,80 @@
    "doc": "pmid-30725861",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a2",
+   "section": "risk",
+   "text": "Trẻ nhỏ có nguy cơ cao vì ống tuyến mồ hôi chưa trưởng thành.",
+   "doc": "pmid-30725861",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a3",
+   "section": "risk",
+   "text": "Quần áo chật cũng là yếu tố thuận lợi.",
+   "doc": "pmid-30725861",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a7",
+   "section": "workup",
+   "text": "Chẩn đoán chủ yếu dựa vào lâm sàng; xét nghiệm ít giúp ích.",
+   "doc": "pmid-30725861",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "epidemiology": [
+   [
+    "rom-say:a1"
+   ]
+  ],
+  "risk": [
+   [
+    "rom-say:a2",
+    "rom-say:a3"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "rom-say:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "rom-say:a5",
+    "rom-say:a6"
+   ]
+  ],
+  "workup": [
+   [
+    "rom-say:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "rom-say:a8"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "rom-say:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "rom-say:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "rom-say:ab58614",
+    "rom-say:a11"
+   ]
+  ]
+ }
 }

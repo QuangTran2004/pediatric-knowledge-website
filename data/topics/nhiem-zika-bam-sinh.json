@@ -10,11 +10,92 @@
  "codes": {},
  "claims": [
   {
+   "key": "nhiem-zika-bam-sinh:a3",
+   "section": "clinical",
+   "text": "Thời gian ủ bệnh thường 2–14 ngày.",
+   "doc": "pmid-28613699",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a10",
+   "section": "complications",
+   "text": "Biến chứng nặng hiếm gặp, gồm hội chứng Guillain-Barré, viêm não và viêm não màng não.",
+   "warning": true,
+   "doc": "pmid-28613699",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a7",
+   "section": "differential",
+   "text": "Phân biệt với Dengue, Chikungunya, sốt vàng và sốt rét.",
+   "doc": "pmid-28613699",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a1",
+   "section": "etiology",
+   "text": "Zika là virus RNA sợi đơn thuộc họ Flaviviridae.",
+   "doc": "pmid-28613699",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a2",
+   "section": "etiology",
+   "text": "Ngoài muỗi, virus lây từ mẹ sang thai, qua đường tình dục và truyền máu.",
+   "doc": "pmid-28613699",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a4",
+   "section": "history",
+   "text": "Nghĩ tới bệnh khi người bệnh hoặc bạn tình vừa đi qua vùng nghi có Zika.",
+   "doc": "pmid-28613699",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a5",
+   "section": "labs",
+   "text": "Xét nghiệm thường quy hay bình thường; có thể giảm nhẹ bạch cầu, tiểu cầu và tăng transaminase.",
+   "doc": "pmid-28613699",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a6",
+   "section": "labs",
+   "text": "Xét nghiệm cho phụ nữ mang thai đã phơi nhiễm khi siêu âm thấy thai có bất thường hoặc trẻ sinh ra có dị tật nghi do Zika.",
+   "doc": "pmid-28613699",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-zika-bam-sinh:ab36991",
    "section": "pathogenesis",
    "text": "Lây chủ yếu qua muỗi Aedes aegypti và Aedes albopictus.",
    "doc": "pmid-28613699",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a11",
+   "section": "prognosis",
+   "text": "Đa số người nhiễm sau sinh chỉ có triệu chứng nhẹ và khỏi trong vòng một tuần.",
+   "doc": "pmid-28613699",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a8",
+   "section": "treatment_goals",
+   "text": "Nghỉ ngơi, đủ nước, giảm đau và hạ sốt khi cần.",
+   "doc": "pmid-28613699",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -25,6 +106,64 @@
    "doc": "pmid-28613699",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-zika-bam-sinh:a9",
+   "section": "warning",
+   "text": "Khi chưa loại trừ Dengue, tránh aspirin và thuốc chống viêm không steroid vì nguy cơ chảy máu và hội chứng Reye.",
+   "warning": true,
+   "doc": "pmid-28613699",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "nhiem-zika-bam-sinh:a1",
+    "nhiem-zika-bam-sinh:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "nhiem-zika-bam-sinh:a3"
+   ]
+  ],
+  "history": [
+   [
+    "nhiem-zika-bam-sinh:a4"
+   ]
+  ],
+  "labs": [
+   [
+    "nhiem-zika-bam-sinh:a5",
+    "nhiem-zika-bam-sinh:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-zika-bam-sinh:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "nhiem-zika-bam-sinh:a8"
+   ]
+  ],
+  "warning": [
+   [
+    "nhiem-zika-bam-sinh:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "nhiem-zika-bam-sinh:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nhiem-zika-bam-sinh:a11"
+   ]
+  ]
+ }
 }

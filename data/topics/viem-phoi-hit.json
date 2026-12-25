@@ -9,11 +9,70 @@
  "codes": {},
  "claims": [
   {
+   "key": "viem-phoi-hit:a8",
+   "section": "complications",
+   "text": "Biến chứng hay gặp nhất là áp xe phổi và mủ màng phổi.",
+   "warning": true,
+   "doc": "pmid-29261921",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a6",
+   "section": "differential",
+   "text": "Khó phân biệt với viêm phổi hóa học do hít sặc vì bệnh cảnh chồng lấp.",
+   "warning": true,
+   "doc": "pmid-29261921",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a1",
+   "section": "etiology",
+   "text": "Dịch hít vào có thể là dịch hầu họng, thức ăn hoặc dịch dạ dày.",
+   "doc": "pmid-29261921",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-phoi-hit:ab19210",
    "section": "pathogenesis",
    "text": "Nhiễm trùng phổi khi dịch hầu họng chứa nhiều vi khuẩn lọt vào đường hô hấp dưới.",
    "doc": "pmid-29261921",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a2",
+   "section": "pathophysiology",
+   "text": "Đóng thanh môn và phản xạ ho bình thường ngăn hít sặc.",
+   "doc": "pmid-29261921",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a3",
+   "section": "pathophysiology",
+   "text": "Bệnh xảy ra khi lượng dịch nhiều vi khuẩn đủ lớn để vượt qua các cơ chế bảo vệ này.",
+   "doc": "pmid-29261921",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a7",
+   "section": "pharm",
+   "text": "Không còn khuyến cáo dùng kháng sinh phủ vi khuẩn kỵ khí thường quy khi điều trị theo kinh nghiệm.",
+   "doc": "pmid-29261921",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a9",
+   "section": "prognosis",
+   "text": "Người có nguy cơ hít sặc cao bị viêm phổi cộng đồng có tỷ lệ tử vong cao hơn.",
+   "warning": true,
+   "doc": "pmid-29261921",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -24,6 +83,61 @@
    "doc": "pmid-29261921",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a4",
+   "section": "workup",
+   "text": "Đánh giá phối hợp bệnh sử, chẩn đoán hình ảnh và xét nghiệm.",
+   "doc": "pmid-29261921",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a5",
+   "section": "workup",
+   "text": "Chụp X-quang ngực, cắt lớp vi tính khi phim chưa rõ.",
+   "doc": "pmid-29261921",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "viem-phoi-hit:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-phoi-hit:a2",
+    "viem-phoi-hit:a3"
+   ]
+  ],
+  "workup": [
+   [
+    "viem-phoi-hit:a4",
+    "viem-phoi-hit:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "viem-phoi-hit:a6"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-phoi-hit:a7"
+   ]
+  ],
+  "complications": [
+   [
+    "viem-phoi-hit:a8"
+   ]
+  ],
+  "prognosis": [
+   [
+    "viem-phoi-hit:a9"
+   ]
+  ]
+ }
 }

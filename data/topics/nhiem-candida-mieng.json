@@ -13,11 +13,44 @@
  "codes": {},
  "claims": [
   {
+   "key": "nhiem-candida-mieng:a4",
+   "section": "age_presentation",
+   "text": "Thể giả mạc hay gặp nhất ở trẻ sơ sinh và người suy giảm miễn dịch.",
+   "doc": "pmid-31424866",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-candida-mieng:ab48663",
    "section": "clinical",
    "text": "Thể giả mạc cấp (tưa miệng) là thể thường gặp nhất.",
    "doc": "pmid-31424866",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:a9",
+   "section": "complications",
+   "text": "Ở người suy giảm miễn dịch, nấm có thể lan xuống họng gây khó nuốt và suy hô hấp.",
+   "warning": true,
+   "doc": "pmid-31424866",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:a7",
+   "section": "differential",
+   "text": "Thể ban đỏ cần phân biệt với viêm niêm mạc miệng, bỏng nhiệt, lưỡi bản đồ và thiếu máu.",
+   "doc": "pmid-31424866",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:a1",
+   "section": "etiology",
+   "text": "Candida albicans phân lập được ở trên 80% tổn thương.",
+   "doc": "pmid-31424866",
+   "locator": "Etiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -29,14 +62,107 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-candida-mieng:a2",
+   "section": "pathophysiology",
+   "text": "Nấm gây bệnh khi miễn dịch của cơ thể suy giảm.",
+   "doc": "pmid-31424866",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:a3",
+   "section": "pathophysiology",
+   "text": "Trẻ sơ sinh có thể nhiễm khi đi qua đường sinh dục của mẹ.",
+   "doc": "pmid-31424866",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:a8",
+   "section": "pharm",
+   "text": "Liều thuốc kháng nấm ở trẻ em phải chỉnh theo cân nặng (câu trích không nêu liều).",
+   "warning": true,
+   "doc": "pmid-31424866",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:a10",
+   "section": "prognosis",
+   "text": "Tiên lượng khá tốt khi điều trị đúng.",
+   "doc": "pmid-31424866",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-candida-mieng:ab486612",
    "section": "risk",
    "text": "Yếu tố nguy cơ: suy giảm miễn dịch, sơ sinh, nhiễm HIV, dùng corticosteroid hoặc kháng sinh kéo dài; corticosteroid hít gây ức chế miễn dịch tại chỗ.",
    "doc": "pmid-31424866",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:a5",
+   "section": "workup",
+   "text": "Chẩn đoán dựa vào khám, bệnh sử và yếu tố nguy cơ.",
+   "doc": "pmid-31424866",
+   "locator": "Introduction",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:a6",
+   "section": "workup",
+   "text": "Nuôi cấy và kháng nấm đồ khi điều trị không hiệu quả.",
+   "doc": "pmid-31424866",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "nhiem-candida-mieng:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "nhiem-candida-mieng:a2",
+    "nhiem-candida-mieng:a3"
+   ]
+  ],
+  "age_presentation": [
+   [
+    "nhiem-candida-mieng:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "nhiem-candida-mieng:a5",
+    "nhiem-candida-mieng:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "nhiem-candida-mieng:a7"
+   ]
+  ],
+  "pharm": [
+   [
+    "nhiem-candida-mieng:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "nhiem-candida-mieng:a9"
+   ]
+  ],
+  "prognosis": [
+   [
+    "nhiem-candida-mieng:a10"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-4416-2023",

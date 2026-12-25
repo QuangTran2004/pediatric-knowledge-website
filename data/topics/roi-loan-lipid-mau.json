@@ -40,6 +40,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-lipid-mau:a11",
+   "section": "complications",
+   "text": "Biến chứng hay gặp nhất là xơ vữa động mạch.",
+   "warning": true,
+   "doc": "pmid-36256753",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-lipid-mau:ab97263",
    "section": "complications",
    "text": "Lipid máu bất thường làm tăng nguy cơ bệnh tim mạch.",
@@ -49,14 +58,153 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-lipid-mau:a8",
+   "section": "differential",
+   "text": "Loại trừ nguyên nhân thứ phát trước khi dùng thuốc.",
+   "warning": true,
+   "doc": "pmid-36256753",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a9",
+   "section": "differential",
+   "text": "Tìm hội chứng thận hư, tắc mật, suy giáp và thuốc như corticosteroid.",
+   "doc": "pmid-32809726",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a1",
+   "section": "epidemiology",
+   "text": "Khoảng 20% người 12–19 tuổi tại Hoa Kỳ có rối loạn lipid máu.",
+   "doc": "pmid-36256753",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a2",
+   "section": "etiology",
+   "text": "Nguyên nhân được chia thành nguyên phát và thứ phát.",
+   "doc": "pmid-36256753",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-lipid-mau:ab97266",
    "section": "genetics",
    "text": "Thể nguyên phát do đột biến gen ảnh hưởng chuyển hóa lipid.",
    "doc": "pmid-32809726",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a5",
+   "section": "history",
+   "text": "Hỏi tiền sử gia đình về rối loạn lipid máu, dùng statin và biến cố tim mạch.",
+   "doc": "pmid-36256753",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a6",
+   "section": "labs",
+   "text": "Đo lipid máu lúc đói gồm cholesterol toàn phần, HDL, LDL và triglycerid.",
+   "doc": "pmid-36256753",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a7",
+   "section": "labs",
+   "text": "Kết quả bất thường khi không nhịn đói phải được làm lại lúc đói.",
+   "doc": "pmid-36256753",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a10",
+   "section": "nonpharm",
+   "text": "Giảm chất béo bão hòa, chất béo chuyển hóa và đường tinh chế; tăng chất béo không bão hòa và chất xơ.",
+   "doc": "pmid-32809726",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a3",
+   "section": "pathophysiology",
+   "text": "Lipid không tan trong nước nên được vận chuyển nhờ lipoprotein.",
+   "doc": "pmid-36256753",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a4",
+   "section": "pathophysiology",
+   "text": "LDL và lipoprotein giàu triglycerid bị giữ lại ở thành động mạch, gây viêm và xơ vữa.",
+   "doc": "pmid-32809726",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:a12",
+   "section": "prognosis",
+   "text": "Rối loạn lipid máu ở trẻ em liên quan rõ với thời điểm khởi phát và mức độ xơ vữa.",
+   "doc": "pmid-36256753",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "epidemiology": [
+   [
+    "roi-loan-lipid-mau:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "roi-loan-lipid-mau:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "roi-loan-lipid-mau:a3",
+    "roi-loan-lipid-mau:a4"
+   ]
+  ],
+  "history": [
+   [
+    "roi-loan-lipid-mau:a5"
+   ]
+  ],
+  "labs": [
+   [
+    "roi-loan-lipid-mau:a6",
+    "roi-loan-lipid-mau:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "roi-loan-lipid-mau:a8",
+    "roi-loan-lipid-mau:a9"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "roi-loan-lipid-mau:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "roi-loan-lipid-mau:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "roi-loan-lipid-mau:a12"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "nhitw-2020",

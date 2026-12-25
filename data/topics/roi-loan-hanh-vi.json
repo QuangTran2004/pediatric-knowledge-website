@@ -12,12 +12,77 @@
  "codes": {},
  "claims": [
   {
+   "key": "roi-loan-hanh-vi:a1",
+   "section": "classification",
+   "text": "Thể khởi phát sớm có vấn đề trước 10 tuổi, hay gặp ở nam, gây hấn nhiều hơn và tiên lượng xấu hơn thể khởi phát ở vị thành niên.",
+   "warning": true,
+   "doc": "pmid-29261891",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-hanh-vi:ab18910",
    "section": "definition",
    "dimension": "diagnostic_criteria",
    "text": "Hành vi lặp lại, kéo dài, xâm phạm quyền cơ bản của người khác hoặc chuẩn mực xã hội theo tuổi.",
    "doc": "pmid-29261891",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-hanh-vi:a4",
+   "section": "differential",
+   "text": "Hành vi chống đối thỉnh thoảng có thể gặp ở tuổi phát triển bình thường.",
+   "doc": "pmid-29261891",
+   "locator": "Epidemiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-hanh-vi:a5",
+   "section": "differential",
+   "text": "Phân biệt với rối loạn khí sắc hoặc loạn thần mới khởi phát.",
+   "doc": "pmid-29261891",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-hanh-vi:a2",
+   "section": "etiology",
+   "text": "Nguyên nhân là tương tác giữa nhiều yếu tố sinh học và tâm lý xã hội.",
+   "doc": "pmid-29261891",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-hanh-vi:a6",
+   "section": "nonpharm",
+   "text": "Can thiệp nhiều mặt dựa vào gia đình và cộng đồng cải thiện kết quả.",
+   "doc": "pmid-29261891",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-hanh-vi:a7",
+   "section": "nonpharm",
+   "text": "Trị liệu đa hệ thống nhắm vào gia đình, nhà trường và bản thân trẻ.",
+   "doc": "pmid-29261891",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-hanh-vi:a8",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc bệnh tâm thần kèm theo và việc can thiệp sớm.",
+   "doc": "pmid-29261891",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-hanh-vi:a3",
+   "section": "workup",
+   "text": "Đánh giá ở nhiều môi trường khác nhau và thu thập thông tin từ người liên quan.",
+   "doc": "pmid-29261891",
+   "locator": "Evaluation",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -28,5 +93,39 @@
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "classification": [
+   [
+    "roi-loan-hanh-vi:a1"
+   ]
+  ],
+  "etiology": [
+   [
+    "roi-loan-hanh-vi:a2"
+   ]
+  ],
+  "workup": [
+   [
+    "roi-loan-hanh-vi:a3"
+   ]
+  ],
+  "differential": [
+   [
+    "roi-loan-hanh-vi:a4",
+    "roi-loan-hanh-vi:a5"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "roi-loan-hanh-vi:a6",
+    "roi-loan-hanh-vi:a7"
+   ]
+  ],
+  "prognosis": [
+   [
+    "roi-loan-hanh-vi:a8"
+   ]
+  ]
+ }
 }

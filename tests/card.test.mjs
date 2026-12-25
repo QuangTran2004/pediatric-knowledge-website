@@ -25,8 +25,8 @@ test("lời thư đúng nguyên văn, đủ đoạn, đúng thứ tự", () => {
 });
 test("thiệp nằm ở tệp riêng, trang chỉ tải khi thiệp hiện", () => {
   const files = readdirSync(at("assets")), one = (re) => { const f = files.filter((x) => re.test(x)); assert.equal(f.length, 1, String(re)); return f[0]; };
-  const js = one(/^card\..+\.js$/), css = one(/^card\..+\.css$/), app = read(`assets/${one(/^app\..+\.js$/)}`);
-  assert.ok(app.includes(`/assets/${js}`) && app.includes(`/assets/${css}`)); assert.ok(!app.includes("Ephesis"));
+  const js = one(/^card\.js$/), css = one(/^card\.css$/), app = read(`assets/${one(/^app\.js$/)}`);
+  assert.match(app, /\/assets\/card\.js\?v=[0-9a-f]{10}/); assert.match(app, /\/assets\/card\.css\?v=[0-9a-f]{10}/); assert.ok(js && css); assert.ok(!app.includes("Ephesis"));
   for (const p of ["index.html", "benh/viem-phoi/index.html", "tim-kiem/index.html"]) { const t = read(p); assert.ok(!t.includes("assets/card.") && !t.includes("Thương em!"), p); }
   const sheet = read(`assets/${css}`); for (const [, f] of sheet.matchAll(/url\("(fonts\/[^"]+)"\)/g)) assert.ok(existsSync(at(`assets/${f}`)), f);
   assert.match(sheet, /prefers-reduced-motion/); assert.doesNotMatch(sheet.replaceAll("http://www.w3.org/2000/svg", ""), /https?:/); assert.ok(existsSync(at("assets/fonts/LICENSE-ephesis.txt")));

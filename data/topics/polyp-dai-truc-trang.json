@@ -10,11 +10,85 @@
  "codes": {},
  "claims": [
   {
+   "key": "polyp-dai-truc-trang:a3",
+   "section": "clinical",
+   "text": "Phần lớn không có triệu chứng và được phát hiện tình cờ.",
+   "doc": "pmid-28613512",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a4",
+   "section": "clinical",
+   "text": "Có thể đau bụng, chảy máu trực tràng, phân nhầy, táo bón hoặc tiêu chảy.",
+   "doc": "pmid-28613512",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a5",
+   "section": "clinical",
+   "text": "Chảy máu kín đáo kéo dài gây thiếu máu mạn tính.",
+   "warning": true,
+   "doc": "pmid-28613512",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a10",
+   "section": "complications",
+   "text": "Biến chứng gồm chảy máu, tắc ruột và tiêu chảy xuất tiết kèm rối loạn điện giải.",
+   "warning": true,
+   "doc": "pmid-28613512",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "polyp-dai-truc-trang:ab35121",
    "section": "definition",
    "text": "Khối lồi vào lòng đại tràng, có thể đơn độc hoặc thuộc hội chứng đa polyp.",
    "doc": "pmid-28613512",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a7",
+   "section": "differential",
+   "text": "Cần phân biệt giữa hội chứng di truyền và polyp đơn lẻ.",
+   "doc": "pmid-28613512",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a1",
+   "section": "etiology",
+   "text": "Polyp tân sinh hình thành do phối hợp giữa cơ địa di truyền và môi trường.",
+   "doc": "pmid-28613512",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a2",
+   "section": "pathophysiology",
+   "text": "Đột biến gen APC ở tế bào biểu mô đại tràng được cho là khởi đầu của polyp tuyến.",
+   "doc": "pmid-28613512",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a8",
+   "section": "procedure",
+   "text": "Cắt polyp qua nội soi là điều trị triệt để nhất.",
+   "doc": "pmid-28613512",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a9",
+   "section": "procedure",
+   "text": "Polyp có cuống dễ cắt hơn polyp không cuống.",
+   "doc": "pmid-28613512",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -24,6 +98,54 @@
    "doc": "pmid-28613512",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "polyp-dai-truc-trang:a6",
+   "section": "workup",
+   "text": "Đánh giá phối hợp xét nghiệm máu, phân, nội soi đại tràng và chẩn đoán hình ảnh.",
+   "doc": "pmid-28613512",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "polyp-dai-truc-trang:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "polyp-dai-truc-trang:a2"
+   ]
+  ],
+  "clinical": [
+   [
+    "polyp-dai-truc-trang:a3",
+    "polyp-dai-truc-trang:a4",
+    "polyp-dai-truc-trang:a5"
+   ]
+  ],
+  "workup": [
+   [
+    "polyp-dai-truc-trang:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "polyp-dai-truc-trang:a7"
+   ]
+  ],
+  "procedure": [
+   [
+    "polyp-dai-truc-trang:a8",
+    "polyp-dai-truc-trang:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "polyp-dai-truc-trang:a10"
+   ]
+  ]
+ }
 }

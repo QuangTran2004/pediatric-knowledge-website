@@ -48,6 +48,23 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dinh-thang-luoi:a2",
+   "section": "clinical",
+   "text": "Có thể gặp mẹ đau núm vú, trẻ ngậm bắt vú kém, bú lâu và tăng cân chậm, nhưng các dấu hiệu này không đặc hiệu.",
+   "doc": "pmid-29493920",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dinh-thang-luoi:a8",
+   "section": "complications",
+   "text": "Khi thật sự cản trở bú, trẻ có thể sụt cân nhiều sau sinh, mất nước và tăng cân kém.",
+   "warning": true,
+   "doc": "pmid-29493920",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dinh-thang-luoi:ab39206",
    "section": "controversies",
    "text": "Tiêu chuẩn chẩn đoán giữa các nghiên cứu khác nhau nhiều và độ chắc chắn về lợi ích cắt hãm lưỡi còn thấp.",
@@ -65,6 +82,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dinh-thang-luoi:a5",
+   "section": "differential",
+   "text": "Bú mẹ khó còn do nhiều nguyên nhân khác.",
+   "doc": "pmid-29493920",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dinh-thang-luoi:a1",
+   "section": "etiology",
+   "text": "Nguyên nhân chính xác chưa rõ; đa số trẻ không mắc hội chứng bẩm sinh nào.",
+   "doc": "pmid-29493920",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dinh-thang-luoi:a7",
+   "section": "nonpharm",
+   "text": "Trước hết điều chỉnh tư thế và cách ngậm bắt vú, đánh giá lượng sữa và theo dõi cân nặng.",
+   "doc": "pmid-29493920",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dinh-thang-luoi:a6",
+   "section": "treatment_goals",
+   "text": "Trẻ bú bình thường thì không cần điều trị.",
+   "doc": "pmid-29493920",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dinh-thang-luoi:ab39205",
    "section": "treatment_goals",
    "dimension": "treatment_indication",
@@ -72,8 +121,63 @@
    "doc": "pmid-29493920",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dinh-thang-luoi:a3",
+   "section": "workup",
+   "text": "Chưa có quy trình đánh giá nào được chấp nhận rộng rãi.",
+   "doc": "pmid-29493920",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dinh-thang-luoi:a4",
+   "section": "workup",
+   "text": "Trẻ bú khó cần được đánh giá toàn diện việc bú mẹ trước khi đề nghị điều trị.",
+   "warning": true,
+   "doc": "pmid-29493920",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "dinh-thang-luoi:a1"
+   ]
+  ],
+  "clinical": [
+   [
+    "dinh-thang-luoi:a2"
+   ]
+  ],
+  "workup": [
+   [
+    "dinh-thang-luoi:a3",
+    "dinh-thang-luoi:a4"
+   ]
+  ],
+  "differential": [
+   [
+    "dinh-thang-luoi:a5"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "dinh-thang-luoi:a6"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "dinh-thang-luoi:a7"
+   ]
+  ],
+  "complications": [
+   [
+    "dinh-thang-luoi:a8"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-359-2023",

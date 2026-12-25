@@ -21,11 +21,43 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-tai-ngoai:a12",
+   "section": "complications",
+   "text": "Bệnh cản trở sinh hoạt hằng ngày ở khoảng 25% người bệnh.",
+   "doc": "pmid-32310515",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-tai-ngoai:ab05150",
    "section": "definition",
    "text": "Viêm ống tai ngoài, do nhiễm trùng hoặc không.",
    "doc": "pmid-32310515",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a8",
+   "section": "differential",
+   "text": "Đau tai và chảy dịch tai còn gặp trong nhiều bệnh khác.",
+   "doc": "pmid-32310515",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a1",
+   "section": "etiology",
+   "text": "Hai tác nhân hay gặp nhất là Pseudomonas aeruginosa và tụ cầu vàng.",
+   "doc": "pmid-32310515",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a2",
+   "section": "etiology",
+   "text": "Hiếm khi do nấm Candida hoặc Aspergillus.",
+   "doc": "pmid-32310515",
+   "locator": "Etiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -37,14 +69,124 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-tai-ngoai:a6",
+   "section": "labs",
+   "text": "Ca không biến chứng không cần xét nghiệm hay nuôi cấy.",
+   "doc": "pmid-32310515",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a7",
+   "section": "labs",
+   "text": "Nên nuôi cấy khi tái phát hoặc kháng trị, nhất là ở người suy giảm miễn dịch.",
+   "doc": "pmid-32310515",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a3",
+   "section": "pathophysiology",
+   "text": "Ráy tai tạo hàng rào bảo vệ và môi trường acid, ức chế vi khuẩn và nấm; mất cân bằng pH gây viêm.",
+   "doc": "pmid-32310515",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a9",
+   "section": "pharm",
+   "text": "Nền tảng điều trị là kháng sinh nhỏ tại chỗ và giảm đau (câu trích không nêu liều).",
+   "doc": "pmid-32310515",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a10",
+   "section": "pharm",
+   "text": "Paracetamol hoặc thuốc chống viêm không steroid đủ cho đau nhẹ và vừa (câu trích không nêu liều).",
+   "doc": "pmid-32310515",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a11",
+   "section": "prognosis",
+   "text": "Triệu chứng thường kéo dài khoảng 6 ngày sau khi bắt đầu nhỏ thuốc.",
+   "doc": "pmid-32310515",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-tai-ngoai:ab05153",
    "section": "risk",
    "text": "Hay gặp vào mùa hè, vùng nhiệt đới; đọng nước trong tai làm tăng nguy cơ.",
    "doc": "pmid-32310515",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a4",
+   "section": "signs",
+   "text": "Khám vành tai, da và hạch xung quanh, soi tai có bơm hơi.",
+   "doc": "pmid-32310515",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-ngoai:a5",
+   "section": "signs",
+   "text": "Soi tai thấy ống tai đỏ, phù nề, có chất tiết vàng, trắng hoặc xám.",
+   "doc": "pmid-32310515",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
   }
  ],
+ "article": {
+  "etiology": [
+   [
+    "viem-tai-ngoai:a1",
+    "viem-tai-ngoai:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "viem-tai-ngoai:a3"
+   ]
+  ],
+  "signs": [
+   [
+    "viem-tai-ngoai:a4",
+    "viem-tai-ngoai:a5"
+   ]
+  ],
+  "labs": [
+   [
+    "viem-tai-ngoai:a6",
+    "viem-tai-ngoai:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "viem-tai-ngoai:a8"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-tai-ngoai:a9",
+    "viem-tai-ngoai:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "viem-tai-ngoai:a11"
+   ]
+  ],
+  "complications": [
+   [
+    "viem-tai-ngoai:a12"
+   ]
+  ]
+ },
  "chapters": [
   {
    "doc": "qd-byt-5643-2015",

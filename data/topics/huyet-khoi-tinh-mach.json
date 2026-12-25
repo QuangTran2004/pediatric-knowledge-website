@@ -41,6 +41,32 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "huyet-khoi-tinh-mach:a4",
+   "section": "clinical",
+   "text": "Biểu hiện từ không triệu chứng tới sưng to, tím và đe dọa hoại tử.",
+   "warning": true,
+   "doc": "pmid-29939530",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi-tinh-mach:a5",
+   "section": "clinical",
+   "text": "Huyết khối càng lan lên gốc chi, triệu chứng càng nặng.",
+   "doc": "pmid-29939530",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi-tinh-mach:a9",
+   "section": "complications",
+   "text": "Hai biến chứng chính là thuyên tắc phổi và hội chứng sau huyết khối.",
+   "warning": true,
+   "doc": "pmid-29939530",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "huyet-khoi-tinh-mach:ab95309",
    "section": "complications",
    "text": "Đa số thuyên tắc phổi xuất phát từ huyết khối đoạn gần chi dưới, nên phải chẩn đoán và điều trị sớm.",
@@ -56,6 +82,94 @@
    "doc": "pmid-29939530",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi-tinh-mach:a6",
+   "section": "differential",
+   "text": "Phân biệt với viêm mô tế bào, viêm tĩnh mạch nông, chấn thương và vỡ kén Baker.",
+   "doc": "pmid-29939530",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi-tinh-mach:a3",
+   "section": "pathophysiology",
+   "text": "Tam chứng Virchow gồm tổn thương thành mạch, rối loạn dòng chảy và tăng đông.",
+   "doc": "pmid-29939530",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi-tinh-mach:a8",
+   "section": "pharm",
+   "text": "Luôn cân nhắc nguy cơ chảy máu của thuốc chống đông với lợi ích.",
+   "warning": true,
+   "doc": "pmid-29939530",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi-tinh-mach:a1",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ gồm bất động, phẫu thuật, đột quỵ.",
+   "doc": "pmid-29939530",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi-tinh-mach:a2",
+   "section": "risk",
+   "text": "Bệnh mắc phải như ung thư, nhiễm khuẩn huyết, lupus, bệnh ruột viêm, hội chứng thận hư và bỏng cũng làm tăng nguy cơ.",
+   "doc": "pmid-29939530",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi-tinh-mach:a7",
+   "section": "treatment_goals",
+   "text": "Mục tiêu là phòng thuyên tắc phổi và hội chứng sau huyết khối.",
+   "doc": "pmid-29939530",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "risk": [
+   [
+    "huyet-khoi-tinh-mach:a1",
+    "huyet-khoi-tinh-mach:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "huyet-khoi-tinh-mach:a3"
+   ]
+  ],
+  "clinical": [
+   [
+    "huyet-khoi-tinh-mach:a4",
+    "huyet-khoi-tinh-mach:a5"
+   ]
+  ],
+  "differential": [
+   [
+    "huyet-khoi-tinh-mach:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "huyet-khoi-tinh-mach:a7"
+   ]
+  ],
+  "pharm": [
+   [
+    "huyet-khoi-tinh-mach:a8"
+   ]
+  ],
+  "complications": [
+   [
+    "huyet-khoi-tinh-mach:a9"
+   ]
+  ]
+ }
 }

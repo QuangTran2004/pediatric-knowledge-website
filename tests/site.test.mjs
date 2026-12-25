@@ -51,3 +51,7 @@ test("không đăng nhập, không máy chủ, không khóa, không gọi ra ngo
 });
 test("dòng chân trang có trên mọi loại trang", () => { for (const f of ["/", "/tim-kiem/", "/benh/viem-phoi/", "/thuoc/paracetamol/", "/tai-lieu/", "/hinh-anh/", "/cong-cu/tang-truong/", "/404.html"]) assert.ok(html(f).includes(">Dành tặng em yêu ĐTL 🖤</p>"), f); });
 test("có đủ 40 chuyên khoa", () => { assert.equal(readdirSync(path.join(DIST, "chuyen-khoa")).filter((d) => existsSync(path.join(DIST, "chuyen-khoa", d, "index.html"))).length, 40); });
+test("trang cũ còn trong bộ đệm vẫn dùng được sau khi cập nhật: tên tệp cố định, chỉ mục ghi rõ bản dựng", () => {
+  const meta = JSON.parse(readFileSync(path.join(DIST, "search/meta.json"), "utf8")), build = JSON.parse(readFileSync(path.join(DIST, "build.json"), "utf8")); assert.equal(meta.version, build.version); assert.match(build.version, /^[0-9a-f]{10}$/);
+  const page = html("benh/viem-phoi/"); assert.match(page, /assets\/app\.js\?v=[0-9a-f]{10}"/); assert.match(page, /assets\/site\.css\?v=[0-9a-f]{10}"/); assert.ok(readFileSync(path.join(DIST, "assets/app.js"), "utf8").includes(build.version));
+});

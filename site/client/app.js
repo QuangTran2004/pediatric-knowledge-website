@@ -4,9 +4,11 @@ import { fold, norm, words } from "./text.js";
 
 const BASE = document.documentElement.dataset.base ?? "", V = __VERSION__, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const at = (p) => (/^https?:/.test(p) ? p : BASE + p);
-const load = async (p) => { const r = await fetch(`${BASE}/${p}?v=${V}`); if (!r.ok) throw new Error(`Không tải được ${p}`); return r.json(); };
+/** The table of contents of the index is always asked for anew and names its build; every other part is then fetched from that same build, also by a page opened before an update. */
+let stamp = V;
+const load = async (p) => { const first = p === "search/meta.json", r = await fetch(`${BASE}/${p}?v=${stamp}`, first ? { cache: "no-cache" } : undefined); if (!r.ok) throw new Error(`Không tải được ${p}`); const j = await r.json(); if (first && j.version) stamp = j.version; return j; };
 const engine = createEngine(load);
-const int = (n) => new Intl.NumberFormat("vi-VN").format(n), day = (d) => (!d ? "" : /^\d{4}-\d{2}-\d{2}$/.test(d) ? d.split("-").reverse().join("/") : String(d));
+const int = (n) => new Intl.NumberFormat("vi-VN").format(n), day = (d) => (!d ? "" : /^\d{4}-\d{2}(-\d{2})?$/.test(d) ? d.split("-").reverse().join("/") : String(d));
 /** Builds elements from data; text is always set as text, never as markup. */
 function h(tag, attrs, ...kids) { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs ?? {})) { if (v === null || v === undefined || v === false) continue; if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (k === "class") e.className = v; else e.setAttribute(k, v === true ? "" : v); } e.append(...kids.flat(9).filter((x) => x !== null && x !== undefined && x !== false && x !== "")); return e; }
 const ext = (href, label, c) => (/^https?:\/\//.test(href ?? "") ? h("a", { href, target: "_blank", rel: "noopener noreferrer", class: c }, label) : null);

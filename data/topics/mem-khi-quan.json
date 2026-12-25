@@ -9,11 +9,61 @@
  "codes": {},
  "claims": [
   {
+   "key": "mem-khi-quan:a1",
+   "section": "classification",
+   "text": "Nguyên nhân gồm ba nhóm: khiếm khuyết bẩm sinh của khí quản, bệnh mắc phải làm yếu khí quản và chèn ép từ ngoài.",
+   "doc": "pmid-31985984",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a5",
+   "section": "clinical",
+   "text": "Triệu chứng có thể liên tục hoặc từng lúc, tùy mức độ và phạm vi bệnh.",
+   "doc": "pmid-31985984",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a6",
+   "section": "clinical",
+   "text": "Khí quản có thể bị ép khi trẻ nuốt, dẫn tới chậm lớn.",
+   "warning": true,
+   "doc": "pmid-31985984",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a11",
+   "section": "complications",
+   "text": "Không điều trị, bệnh có thể gây tắc nghẽn đường thở, nhiễm khuẩn hô hấp tái diễn và chậm lớn.",
+   "warning": true,
+   "doc": "pmid-31985984",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "mem-khi-quan:ab59840",
    "section": "definition",
    "text": "Bất thường cấu trúc sụn khí quản làm khí quản dễ xẹp quá mức.",
    "doc": "pmid-31985984",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a8",
+   "section": "differential",
+   "text": "Phân biệt với mềm sụn thanh quản và hẹp hạ thanh môn.",
+   "doc": "pmid-31985984",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a2",
+   "section": "epidemiology",
+   "text": "Thể bẩm sinh nguyên phát hiếm gặp.",
+   "doc": "pmid-31985984",
+   "locator": "Epidemiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -23,6 +73,108 @@
    "doc": "pmid-31985984",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a3",
+   "section": "pathophysiology",
+   "text": "Khí quản được nâng đỡ bởi 16–20 vòng sụn trong.",
+   "doc": "pmid-31985984",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a4",
+   "section": "pathophysiology",
+   "text": "Bình thường khí quản có thể xẹp nhẹ khi thở ra.",
+   "doc": "pmid-31985984",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a10",
+   "section": "pharm",
+   "text": "Thuốc giãn phế quản, thuốc tiêu nhầy và kháng sinh hiện ít bằng chứng có lợi.",
+   "doc": "pmid-31985984",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a12",
+   "section": "prognosis",
+   "text": "Thể bẩm sinh nhẹ thường hết triệu chứng vào khoảng 2 tuổi.",
+   "doc": "pmid-31985984",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a9",
+   "section": "treatment_goals",
+   "text": "Thể bẩm sinh và thể mắc phải nhẹ có thể tự hết, nên điều trị bảo tồn và theo dõi đầy đủ.",
+   "doc": "pmid-31985984",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-khi-quan:a7",
+   "section": "workup",
+   "text": "Chẩn đoán bằng nội soi; chẩn đoán hình ảnh giúp tìm nguyên nhân chèn ép từ ngoài.",
+   "doc": "pmid-31985984",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "classification": [
+   [
+    "mem-khi-quan:a1"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "mem-khi-quan:a2"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "mem-khi-quan:a3",
+    "mem-khi-quan:a4"
+   ]
+  ],
+  "clinical": [
+   [
+    "mem-khi-quan:a5",
+    "mem-khi-quan:a6"
+   ]
+  ],
+  "workup": [
+   [
+    "mem-khi-quan:a7"
+   ]
+  ],
+  "differential": [
+   [
+    "mem-khi-quan:a8"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "mem-khi-quan:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "mem-khi-quan:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "mem-khi-quan:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "mem-khi-quan:a12"
+   ]
+  ]
+ }
 }

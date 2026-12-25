@@ -10,11 +10,76 @@
  "codes": {},
  "claims": [
   {
+   "key": "chan-dong-nao:a11",
+   "section": "complications",
+   "text": "Hay gặp nhất là hội chứng sau chấn động não, kéo dài nhiều tuần đến nhiều tháng.",
+   "doc": "pmid-30725702",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "chan-dong-nao:ab57020",
    "section": "definition",
    "text": "Rối loạn chức năng não thoáng qua do chấn thương, thuộc nhóm chấn thương sọ não.",
    "doc": "pmid-30725702",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a7",
+   "section": "differential",
+   "text": "Ngay sau chấn thương phải nghĩ tới tổn thương cột sống cổ, chảy máu nội sọ và vỡ xương sọ.",
+   "warning": true,
+   "doc": "pmid-30725702",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a1",
+   "section": "etiology",
+   "text": "Do chấn thương trực tiếp hoặc gián tiếp vào đầu.",
+   "doc": "pmid-30725702",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a10",
+   "section": "followup",
+   "text": "Thường có thể theo dõi tại nhà khi có người chịu trách nhiệm biết các dấu hiệu cảnh báo.",
+   "doc": "pmid-30725702",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a3",
+   "section": "history",
+   "text": "Hỏi cơ chế chấn thương, triệu chứng, thời điểm xuất hiện, mức độ nặng và thời gian kéo dài.",
+   "doc": "pmid-30725702",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a6",
+   "section": "imaging",
+   "text": "Tại bệnh viện, cắt lớp vi tính sọ là lựa chọn để nhanh chóng loại trừ cấp cứu ngoại thần kinh.",
+   "doc": "pmid-30725702",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a2",
+   "section": "pathophysiology",
+   "text": "Triệu chứng cấp chủ yếu do rối loạn chức năng, không phải do tổn thương cấu trúc.",
+   "doc": "pmid-30725702",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a12",
+   "section": "prognosis",
+   "text": "Triệu chứng thường cải thiện trong 1–2 tuần đầu.",
+   "doc": "pmid-30725702",
+   "locator": "Prognosis",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -24,6 +89,94 @@
    "doc": "pmid-30725702",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a8",
+   "section": "treatment_goals",
+   "text": "Điều trị chủ yếu là hỗ trợ.",
+   "doc": "pmid-30725702",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a9",
+   "section": "treatment_goals",
+   "text": "Cho trẻ ngừng ngay hoạt động có thể khiến đầu bị va đập lần nữa.",
+   "warning": true,
+   "doc": "pmid-30725702",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a4",
+   "section": "workup",
+   "text": "Chẩn đoán hoàn toàn dựa vào bệnh sử và khám.",
+   "doc": "pmid-30725702",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:a5",
+   "section": "workup",
+   "text": "Thang Child SCAT-6 dùng cho trẻ 5–12 tuổi.",
+   "doc": "pmid-30725702",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "etiology": [
+   [
+    "chan-dong-nao:a1"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "chan-dong-nao:a2"
+   ]
+  ],
+  "history": [
+   [
+    "chan-dong-nao:a3"
+   ]
+  ],
+  "workup": [
+   [
+    "chan-dong-nao:a4",
+    "chan-dong-nao:a5"
+   ]
+  ],
+  "imaging": [
+   [
+    "chan-dong-nao:a6"
+   ]
+  ],
+  "differential": [
+   [
+    "chan-dong-nao:a7"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "chan-dong-nao:a8",
+    "chan-dong-nao:a9"
+   ]
+  ],
+  "followup": [
+   [
+    "chan-dong-nao:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "chan-dong-nao:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "chan-dong-nao:ab57024",
+    "chan-dong-nao:a12"
+   ]
+  ]
+ }
 }

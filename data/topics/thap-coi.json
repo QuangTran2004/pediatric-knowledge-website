@@ -21,6 +21,95 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thap-coi:a10",
+   "section": "complications",
+   "text": "Biến chứng gần đáng chú ý nhất là suy dinh dưỡng nặng thêm.",
+   "warning": true,
+   "doc": "pmid-29083644",
+   "locator": "Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a9",
+   "section": "differential",
+   "text": "Nguyên nhân gây tăng cân kém rất rộng và thường phối hợp nhiều yếu tố.",
+   "doc": "pmid-29083644",
+   "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a3",
+   "section": "etiology",
+   "text": "Phân biệt nguyên nhân do bệnh thực thể, do ăn thiếu năng lượng hoặc cả hai.",
+   "doc": "pmid-29083644",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a8",
+   "section": "nonpharm",
+   "text": "Kiểm tra cách pha sữa công thức có đúng hướng dẫn không.",
+   "doc": "pmid-29083644",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a1",
+   "section": "pathophysiology",
+   "text": "Nền tảng là năng lượng ăn vào không đủ cho nhu cầu tăng trưởng.",
+   "doc": "pmid-29083644",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a2",
+   "section": "pathophysiology",
+   "text": "Thành phần các chất dinh dưỡng, vitamin và khoáng chất cũng quan trọng.",
+   "doc": "pmid-29083644",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a11",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc nguyên nhân làm thiếu năng lượng.",
+   "doc": "pmid-29083644",
+   "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a4",
+   "section": "signs",
+   "text": "Phải xem lại biểu đồ tăng trưởng ở mỗi lần khám.",
+   "doc": "pmid-29083644",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a7",
+   "section": "treatment_goals",
+   "text": "Tối ưu năng lượng ăn vào và tìm nguyên nhân gây tăng cân kém.",
+   "doc": "pmid-29083644",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a5",
+   "section": "workup",
+   "text": "Bắt đầu từ phân tích các số đo nhân trắc sẵn có.",
+   "doc": "pmid-29083644",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-coi:a6",
+   "section": "workup",
+   "text": "Quan sát trực tiếp trẻ nhỏ khi bú cho nhiều thông tin.",
+   "doc": "pmid-29083644",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thap-coi:ab95000",
    "section": "definition",
    "text": "Một dạng suy dinh dưỡng, đặc trưng bởi chậm tăng chiều dài trong hai năm đầu đời; gặp ở một phần tư trẻ em trên thế giới.",
@@ -36,5 +125,55 @@
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
- ]
+ ],
+ "article": {
+  "pathophysiology": [
+   [
+    "thap-coi:a1",
+    "thap-coi:a2"
+   ]
+  ],
+  "etiology": [
+   [
+    "thap-coi:a3"
+   ]
+  ],
+  "signs": [
+   [
+    "thap-coi:a4"
+   ]
+  ],
+  "workup": [
+   [
+    "thap-coi:a5",
+    "thap-coi:a6"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "thap-coi:a7"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "thap-coi:a8"
+   ]
+  ],
+  "differential": [
+   [
+    "thap-coi:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "thap-coi:ab42180",
+    "thap-coi:a10"
+   ]
+  ],
+  "prognosis": [
+   [
+    "thap-coi:a11"
+   ]
+  ]
+ }
 }

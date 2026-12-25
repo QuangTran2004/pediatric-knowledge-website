@@ -23,11 +23,13 @@ const tools = [{ slug: "tang-truong", name: "Đánh giá tăng trưởng theo WH
 
 const { files, stats } = buildIndex(data, tools); step(`chỉ mục: ${stats.units} mục, ${stats.terms} từ khóa, ${stats.shards} tệp`);
 const texts = [...files].map(([p, v]) => [p, JSON.stringify(v)]), version = sha(texts.map(([, s]) => s).join("") + readFileSync(path.join(HERE, "client/app.js")));
-for (const [p, s] of texts) write(p, s);
+// the index says which build it belongs to: a page still open, or kept by a cache, from before an update then asks for parts that fit together
+for (const [p, s] of texts) write(p, p === "search/meta.json" ? JSON.stringify({ ...JSON.parse(s), version }) : s);
 
-const js = async (entry, define = {}) => { const r = await bundle({ entryPoints: [path.join(HERE, `client/${entry}.js`)], bundle: true, minify: true, format: "esm", target: ["es2022", "safari16"], write: false, define: { __VERSION__: JSON.stringify(version), ...define }, legalComments: "none", logLevel: "error" }); const f = `${entry}.${sha(r.outputFiles[0].text)}.js`; write(`assets/${f}`, r.outputFiles[0].text); return f; };
-const css = readFileSync(path.join(HERE, "styles.css"), "utf8"), cssFile = `site.${sha(css)}.css`; write(`assets/${cssFile}`, css); cpSync(path.join(HERE, "assets"), path.join(OUT, "assets"), { recursive: true });
-const card = readFileSync(path.join(HERE, "card.css"), "utf8"), cardCss = `card.${sha(card)}.css`; write(`assets/${cardCss}`, card); // the welcome card: its own files, fetched only when it opens
+// fixed names with the fingerprint in the query: an older page that a cache still holds finds the current file instead of nothing
+const js = async (entry, define = {}) => { const r = await bundle({ entryPoints: [path.join(HERE, `client/${entry}.js`)], bundle: true, minify: true, format: "esm", target: ["es2022", "safari16"], write: false, define: { __VERSION__: JSON.stringify(version), ...define }, legalComments: "none", logLevel: "error" }); write(`assets/${entry}.js`, r.outputFiles[0].text); return `${entry}.js?v=${sha(r.outputFiles[0].text)}`; };
+const css = readFileSync(path.join(HERE, "styles.css"), "utf8"), cssFile = `site.css?v=${sha(css)}`; write("assets/site.css", css); cpSync(path.join(HERE, "assets"), path.join(OUT, "assets"), { recursive: true });
+const card = readFileSync(path.join(HERE, "card.css"), "utf8"), cardCss = `card.css?v=${sha(card)}`; write("assets/card.css", card); // the welcome card: its own files, fetched only when it opens
 const cardJs = await js("card");
 const o = { base: process.env.BASE_PATH ?? "", origin: process.env.SITE_ORIGIN ?? "", repo: process.env.REPO_URL ?? "", css: cssFile, js: await js("app", { __CARD_JS__: JSON.stringify(`/assets/${cardJs}`), __CARD_CSS__: JSON.stringify(`/assets/${cardCss}`) }), tools: await js("tools") };
 
