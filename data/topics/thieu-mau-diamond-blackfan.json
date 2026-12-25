@@ -108,6 +108,33 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "thieu-mau-diamond-blackfan:a15",
+   "section": "definition",
+   "text": "Đây là một nguyên nhân bẩm sinh gây thiếu máu do giảm sản xuất hồng cầu ở trẻ sơ sinh.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 340 · BÀI 33 THIẾU MÁU Ở TRẺ SƠ SINH › 2. NGUYÊN NHÂN › 2.2. Giảm sản xuất hồng cầu:",
+   "page": 340,
+   "quote": "- Bẩm sinh: thiếu máu Diamond-Blackfan, Fanconi - Nhiễm khuẩn: parvovirus B19, CMV, giang mai, toxoplasmosis.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-diamond-blackfan:a16",
+   "section": "pharm",
+   "text": "Đồng thuận quốc tế mới hạ liều prednison duy trì xuống tối đa 0,3 mg/kg/ngày.",
+   "doc": "pmid-38697731",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-diamond-blackfan:a17",
+   "section": "treatment_goals",
+   "text": "Nâng ngưỡng hemoglobin trước truyền máu lên 9–10 g/dL ở mọi lứa tuổi, thải sắt sớm và tích cực, mở rộng chỉ định ghép tế bào gốc tạo máu.",
+   "doc": "pmid-38697731",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-mau-diamond-blackfan:a4",
    "section": "clinical",
    "text": "Khoảng 90% khởi phát trước 12 tháng tuổi.",
@@ -278,12 +305,18 @@
   "pharm": [
    [
     "thieu-mau-diamond-blackfan:a10"
+   ],
+   [
+    "thieu-mau-diamond-blackfan:a16"
    ]
   ],
   "treatment_goals": [
    [
     "thieu-mau-diamond-blackfan:a11",
     "thieu-mau-diamond-blackfan:a12"
+   ],
+   [
+    "thieu-mau-diamond-blackfan:a17"
    ]
   ],
   "complications": [
@@ -294,6 +327,11 @@
   "prognosis": [
    [
     "thieu-mau-diamond-blackfan:a14"
+   ]
+  ],
+  "definition": [
+   [
+    "thieu-mau-diamond-blackfan:a15"
    ]
   ]
  },

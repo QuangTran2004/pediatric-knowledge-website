@@ -197,6 +197,47 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "u-nguyen-bao-gan:a14",
+   "section": "labs",
+   "text": "AFP tăng trong u nguyên bào gan.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 597 · TIẾP CẬN CHẨN ĐOÁN VÀ XỬ TRÍ KHỐI U ĐẶC THƯỜNG GẶP › 2. CHẨN ĐOÁN › 2.2. Cận lâm sàng",
+   "page": 597,
+   "quote": "U tế bào mầm, u nguyên bào gan: tăng AFP.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a16",
+   "section": "classification",
+   "text": "Nên phân giai đoạn PRETEXT khi chẩn đoán vì có giá trị tiên lượng.",
+   "doc": "pmid-42921949",
+   "locator": "Abstract",
+   "quote": "PRETEXT staging at diagnosis is recommended as it provides valuable prognostic information.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a17",
+   "section": "treatment_goals",
+   "text": "Nhóm nguy cơ chuẩn: hóa trị dựa trên cisplatin, không kèm doxorubicin, cho kết quả sống tương đương và ít tác dụng không mong muốn hơn.",
+   "doc": "pmid-42921949",
+   "locator": "Abstract",
+   "quote": "For standard-risk HB (PRETEXT I–III without metastasis and alpha-fetoprotein ≥100 ng/mL), cisplatinbased chemotherapy without doxorubicin is recommended over cisplatin-doxorubicin combination therapy, as it demonstrates equivalent survival outcomes with fewer adverse effects.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-gan:a18",
+   "section": "treatment_goals",
+   "text": "Người bệnh được chọn lọc, cắt được hết u ngay từ đầu, có thể mổ trước mà không cần hóa trị trước mổ.",
+   "doc": "pmid-42921949",
+   "locator": "Abstract",
+   "quote": "In carefully selected patients who are eligible for complete resection at diagnosis, upfront surgery without neoadjuvant chemotherapy should be considered to spare unnecessary chemotherapy and its toxicities.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-nguyen-bao-gan:a5",
    "section": "clinical",
    "text": "Trẻ thường có một khối ở bụng, đau nhẹ, to nhanh, ở thùy gan phải trong 55–60% trường hợp.",
@@ -360,6 +401,9 @@
   "labs": [
    [
     "u-nguyen-bao-gan:a7"
+   ],
+   [
+    "u-nguyen-bao-gan:a14"
    ]
   ],
   "imaging": [
@@ -378,6 +422,10 @@
     "u-nguyen-bao-gan:a11",
     "u-nguyen-bao-gan:a12",
     "u-nguyen-bao-gan:ab121623"
+   ],
+   [
+    "u-nguyen-bao-gan:a17",
+    "u-nguyen-bao-gan:a18"
    ]
   ],
   "complications": [
@@ -388,6 +436,11 @@
   "prognosis": [
    [
     "u-nguyen-bao-gan:ab12164"
+   ]
+  ],
+  "classification": [
+   [
+    "u-nguyen-bao-gan:a16"
    ]
   ]
  },

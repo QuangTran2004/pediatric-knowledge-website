@@ -139,6 +139,57 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "hoi-chung-angelman:a16",
+   "section": "nonpharm",
+   "text": "Trẻ thường gặp vấn đề nhẹ cân.",
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 428 · BÀI 2. CHẾ ĐỘ DINH DƯỠNG TẠI CƠ SỞ Y TẾ VÀ GIA ĐÌNH › 1. Đánh giá nhân trắc › 1.2. Thay đổi nhân trắc ở trẻ khuyết tật",
+   "page": 428,
+   "quote": "Trẻ em mắc hội chứng Angelman thường gặp vấn đề về nhẹ cân. - Hội chứng Chondroplasias là rối loạn phát triển sụn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-angelman:a19",
+   "section": "monitoring",
+   "text": "Sàng lọc rối loạn giấc ngủ.",
+   "doc": "pmid-35150089",
+   "locator": "REVIEW AND PRACTICE GUIDELINES › Sleep",
+   "quote": "Individuals with AS should be screened for sleep problems and, if present, a detailed characterization of the sleep/wake schedule and routines should be investigated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-angelman:a20",
+   "section": "monitoring",
+   "text": "Khi hành vi hoặc giấc ngủ mới thay đổi, tìm bệnh kèm theo như nhiễm trùng, táo bón, trào ngược, đau răng, vẹo cột sống.",
+   "doc": "pmid-35150089",
+   "locator": "REVIEW AND PRACTICE GUIDELINES › Cognitive and behavioral phenotypes",
+   "quote": "New onset behavioral concerns or changes in sleep habits should prompt a thorough exploration for unrecognized medical illness/infection, constipation, dysmenorrhea, esophageal reflux, dental problems, scoliosis or post‐ictal confusion/sedation.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-angelman:a17",
+   "section": "pharm",
+   "text": "Clobazam hoặc levetiracetam là thuốc chống co giật hàng đầu; cân nhắc can thiệp chế độ ăn, gồm chế độ ăn sinh ceton.",
+   "doc": "pmid-35150089",
+   "locator": "REVIEW AND PRACTICE GUIDELINES › Epilepsy and movement disorders",
+   "quote": "The consensus recommendation is to treat with clobazam or levetiracetam as first line therapy and to consider dietary intervention, including a ketogenic diet (KD) (Evangeliou et al., 2010;",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-angelman:a18",
+   "section": "pharm",
+   "text": "Nên kê sẵn thuốc cắt cơn cho cơn co giật kéo dài, ví dụ diazepam đường trực tràng hoặc midazolam xịt mũi.",
+   "doc": "pmid-35150089",
+   "locator": "REVIEW AND PRACTICE GUIDELINES › Epilepsy and movement disorders",
+   "quote": "AS individuals should receive a prescription for a rescue medication such as rectal diazepam gel or intranasal midazolam for prolonged seizures.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-angelman:a5",
    "section": "clinical",
    "text": "Lúc mới sinh thường không có gì bất thường.",
@@ -369,6 +420,23 @@
   "prognosis": [
    [
     "hoi-chung-angelman:a15"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "hoi-chung-angelman:a16"
+   ]
+  ],
+  "pharm": [
+   [
+    "hoi-chung-angelman:a17",
+    "hoi-chung-angelman:a18"
+   ]
+  ],
+  "monitoring": [
+   [
+    "hoi-chung-angelman:a19",
+    "hoi-chung-angelman:a20"
    ]
   ]
  },

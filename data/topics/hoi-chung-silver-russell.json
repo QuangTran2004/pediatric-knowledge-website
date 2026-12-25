@@ -80,6 +80,38 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "hoi-chung-silver-russell:a8",
+   "section": "criteria",
+   "text": "Đồng thuận quốc tế mới nhất dựa chủ yếu vào tiêu chuẩn sinh học phân tử.",
+   "doc": "pmid-42778655",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:a11",
+   "section": "followup",
+   "text": "Nguy cơ bệnh chuyển hóa tăng từ tuổi vị thành niên tới tuổi trưởng thành.",
+   "doc": "pmid-42778655",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:a10",
+   "section": "treatment_goals",
+   "text": "Cần nhóm đa chuyên khoa có kinh nghiệm, chú ý chậm tăng trưởng, khó nuôi dưỡng nặng, hạ đường huyết, dậy thì tiến triển nhanh và bất cân xứng cơ thể.",
+   "doc": "pmid-42778655",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:a9",
+   "section": "criteria",
+   "text": "Đồng thuận trước đó coi đây là chẩn đoán lâm sàng, và kết quả phân tử bình thường không loại trừ bệnh.",
+   "doc": "pmid-27585961",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-silver-russell:a3",
    "section": "clinical",
    "text": "Trẻ hiếm khi bắt kịp tăng trưởng.",
@@ -176,6 +208,10 @@
    [
     "hoi-chung-silver-russell:a1",
     "hoi-chung-silver-russell:a2"
+   ],
+   [
+    "hoi-chung-silver-russell:a8",
+    "hoi-chung-silver-russell:a9"
    ]
   ],
   "clinical": [
@@ -192,6 +228,9 @@
   "treatment_goals": [
    [
     "hoi-chung-silver-russell:a5"
+   ],
+   [
+    "hoi-chung-silver-russell:a10"
    ]
   ],
   "nonpharm": [
@@ -202,6 +241,11 @@
   "monitoring": [
    [
     "hoi-chung-silver-russell:a7"
+   ]
+  ],
+  "followup": [
+   [
+    "hoi-chung-silver-russell:a11"
    ]
   ]
  },

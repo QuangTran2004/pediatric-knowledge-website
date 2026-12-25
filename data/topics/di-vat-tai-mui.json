@@ -10,6 +10,17 @@
  "codes": {},
  "claims": [
   {
+   "key": "di-vat-tai-mui:a15",
+   "section": "clinical",
+   "text": "Dị vật mũi gây viêm mũi cấp, thường chỉ ở một bên.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 134 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ MỘT SỐ BỆNH VỀ TAI MŨI HỌNG › 3. CHẨN ĐOÁN › 3.2. Chẩn đoán phân biệt",
+   "page": 134,
+   "quote": "Cần xác định nguyên nhân chính gây nên viêm mũi họng ở một số trường hợp như dị vật mũi gây viêm mũi cấp thường chỉ điều trị một bên, viêm mũi họng trong giai đoạn đầu một số bệnh nhiễm trùng lây như sởi, thủy đậu, cảm cúm… Lúc này điều trị bệnh chính gây ra là quan trọng chứ không chỉ triệu chứng về mũi họng… 134",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "di-vat-tai-mui:a4",
    "section": "clinical",
    "text": "Thường gặp chảy mũi mủ hôi một bên.",
@@ -141,6 +152,39 @@
    "doc": "pmid-29083647",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-vat-tai-mui:a18",
+   "section": "admission",
+   "text": "Chuyển chuyên khoa tai mũi họng khi dị vật tai cứng hoặc tròn, đã lấy không được, hoặc tai bị tổn thương.",
+   "warning": true,
+   "doc": "pmid-32050118",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-vat-tai-mui:a19",
+   "section": "complications",
+   "text": "Biến chứng nặng của dị vật mũi gồm tụt ra sau và hít vào đường thở, tổn thương do dị vật hoặc do cố lấy, nhiễm khuẩn và hẹp cửa mũi sau.",
+   "doc": "pmid-19018225",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-vat-tai-mui:a16",
+   "section": "epidemiology",
+   "text": "Trẻ có dị vật mũi thường từ 2 đến 4 tuổi; dị vật hay gặp nhất là đồ chơi nhựa hoặc hạt.",
+   "doc": "pmid-19018225",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-vat-tai-mui:a17",
+   "section": "procedure",
+   "text": "Lấy dị vật mũi bằng áp lực dương qua miệng hoặc mũi, rửa bằng nước muối, hoặc dụng cụ như kẹp, móc và ống thông có bóng.",
+   "doc": "pmid-19018225",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -160,6 +204,9 @@
     "di-vat-tai-mui:a4",
     "di-vat-tai-mui:a5",
     "di-vat-tai-mui:a6"
+   ],
+   [
+    "di-vat-tai-mui:a15"
    ]
   ],
   "workup": [
@@ -179,11 +226,27 @@
     "di-vat-tai-mui:a11",
     "di-vat-tai-mui:a12",
     "di-vat-tai-mui:a13"
+   ],
+   [
+    "di-vat-tai-mui:a17"
    ]
   ],
   "complications": [
    [
     "di-vat-tai-mui:a14"
+   ],
+   [
+    "di-vat-tai-mui:a19"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "di-vat-tai-mui:a16"
+   ]
+  ],
+  "admission": [
+   [
+    "di-vat-tai-mui:a18"
    ]
   ]
  },

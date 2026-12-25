@@ -10,6 +10,56 @@
  "codes": {},
  "claims": [
   {
+   "key": "benh-niemann-pick:a15",
+   "section": "age_presentation",
+   "text": "Với typ C, ở trẻ dưới 2 tuổi nghĩ tới bệnh khi vàng da ứ mật sơ sinh kéo dài, gan lách to, bệnh phổi hoặc chậm phát triển.",
+   "doc": "pmid-42036217",
+   "locator": "Is the Clinical Presentation Different in Specific Age Groups? › Differential Diagnosis of NPC · TABLE 3",
+   "quote": "Age group: Early infancy (< 2 years) | Clinical indicators [6, 7]: Prolonged cholestatic neonatal jaundice Hepatosplenomegaly Pulmonary disease Developmental delay Isolated splenomegaly (± hepatomegaly)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-niemann-pick:a16",
+   "section": "age_presentation",
+   "text": "Ở trẻ 2–16 tuổi, dấu hiệu gợi ý là vụng về, học kém, thất điều tăng dần, nói khó, loạn trương lực cơ và lách to đơn độc.",
+   "doc": "pmid-42036217",
+   "locator": "Is the Clinical Presentation Different in Specific Age Groups? › Differential Diagnosis of NPC · TABLE 3",
+   "quote": "Age group: Late infantile and juvenile (2–16 years) | Clinical indicators [6, 7]: Clumsiness Poor school performance Progressive ataxia Dysarthria Dystonia Gelastic cataplexy VSGP Isolated splenomegaly (± hepatomegaly)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-niemann-pick:a17",
+   "section": "genetics",
+   "text": "Khẳng định typ C bằng xét nghiệm gen NPC1 và NPC2.",
+   "doc": "pmid-42036217",
+   "locator": "Section 3: Investigations › Molecular Genetic Studies",
+   "quote": "Genetic testing (NPC1 and NPC2) is recommended to confirm NPC diagnosis [11, 87, 88].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-niemann-pick:a18",
+   "section": "pharm",
+   "text": "Với typ C, levacetylleucin đã được cơ quan quản lý Hoa Kỳ chấp thuận để điều trị biểu hiện thần kinh ở trẻ em và người lớn.",
+   "doc": "pmid-42036217",
+   "locator": "Section 4: Management › Disease‐Modifying Therapy › Levacetylleucine",
+   "quote": "Levacetylleucine (also known as L‐acetylleucine) is a modified amino acid derivative of leucine, approved by the FDA for treating neurological manifestations of NPC in both adult and pediatric patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-niemann-pick:a19",
+   "section": "pharm",
+   "text": "Người bệnh có triệu chứng thần kinh đang dùng miglustat nên được cân nhắc thêm arimoclomol.",
+   "doc": "pmid-42036217",
+   "locator": "Section 4: Management › Disease‐Modifying Therapy › Arimoclomol › Arimoclomol Start Criteria",
+   "quote": "Statement #17: All patients with a confirmed diagnosis of NPC and neurological symptoms using background miglustat treatment should be considered for arimoclomol therapy.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-niemann-pick:a5",
    "section": "clinical",
    "text": "Thể nhũ nhi (typ A cũ) có gan lách to, chậm lớn, thoái hóa thần kinh nhanh và vết đỏ anh đào ở hoàng điểm.",
@@ -208,6 +258,10 @@
   "pharm": [
    [
     "benh-niemann-pick:a12"
+   ],
+   [
+    "benh-niemann-pick:a18",
+    "benh-niemann-pick:a19"
    ]
   ],
   "complications": [
@@ -218,6 +272,17 @@
   "prognosis": [
    [
     "benh-niemann-pick:a14"
+   ]
+  ],
+  "age_presentation": [
+   [
+    "benh-niemann-pick:a15",
+    "benh-niemann-pick:a16"
+   ]
+  ],
+  "genetics": [
+   [
+    "benh-niemann-pick:a17"
    ]
   ]
  },

@@ -66,6 +66,37 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "hoi-chung-peutz-jeghers:a14",
+   "section": "followup",
+   "text": "Trẻ chưa có triệu chứng: nội soi dạ dày – tá tràng và nội soi đại tràng lần đầu lúc 8 tuổi, đồng thời bắt đầu theo dõi ruột non từ 8 tuổi.",
+   "doc": "pmid-33513864",
+   "locator": "4. Recommendations and Statements › 4.2. Gastrointestinal Management",
+   "quote": "Based on recent recommendations of the European Society of Gastrointestinal Endoscopy (ESGE), a baseline oesophagogastroduodenoscopy and colonoscopy is recommended at the age of 8 years in asymptomatic individuals with PJS. […] Level of evidence: low Strength of recommendation: strong Based on recent recommendations of the European Society of Gastrointestinal Endoscopy (ESGE), small bowel surveillance is recommended from the age of 8 years in asymptomatic individuals with PJS.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-peutz-jeghers:a15",
+   "section": "procedure",
+   "text": "Cắt chủ động polyp ruột non lớn hơn 15–20 mm để phòng lồng ruột.",
+   "doc": "pmid-33513864",
+   "locator": "4. Recommendations and Statements › 4.2. Gastrointestinal Management",
+   "quote": "Level of evidence: moderate Strength of recommendation: strong Based on recent recommendations of the European Society of Gastrointestinal Endoscopy (ESGE) elective polypectomy should be performed for small-bowel polyps > 15–20 mm to prevent intussusception.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-peutz-jeghers:a16",
+   "section": "warning",
+   "text": "Khi không loại trừ được lồng ruột non sau khám và chẩn đoán hình ảnh: phẫu thuật cấp cứu.",
+   "warning": true,
+   "doc": "pmid-33513864",
+   "locator": "4. Recommendations and Statements › 4.3. Surgical Management",
+   "quote": "If, after clinical and diagnostic evaluation the event of small bowel intussusception is not ruled out, emergency surgery (even in diagnostic intent) is recommended.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-peutz-jeghers:ab14431",
    "section": "clinical",
    "text": "Polyp thường gặp nhất ở ruột non, cũng có thể ở dạ dày, đại tràng và ngoài ruột.",
@@ -257,6 +288,9 @@
    [
     "hoi-chung-peutz-jeghers:ab144312",
     "hoi-chung-peutz-jeghers:a9"
+   ],
+   [
+    "hoi-chung-peutz-jeghers:a15"
    ]
   ],
   "complications": [
@@ -269,6 +303,16 @@
   "prognosis": [
    [
     "hoi-chung-peutz-jeghers:a13"
+   ]
+  ],
+  "followup": [
+   [
+    "hoi-chung-peutz-jeghers:a14"
+   ]
+  ],
+  "warning": [
+   [
+    "hoi-chung-peutz-jeghers:a16"
    ]
   ]
  },

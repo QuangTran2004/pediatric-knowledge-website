@@ -47,6 +47,36 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-qt-dai:a18",
+   "section": "criteria",
+   "text": "Theo Hội Tim mạch châu Âu 2022: QTc từ 480 ms trở lên ở nhiều lần ghi điện tâm đồ 12 chuyển đạo, hoặc thang điểm chẩn đoán trên 3, hoặc có đột biến gây bệnh.",
+   "doc": "pmid-39077522",
+   "locator": "1. Diagnosis · Table 1.",
+   "quote": "Recommendations for the management of patients with long QT syndrome (Obtained from 2022 ESC guidelines [1]) […] It is recommended that LQTS is diagnosed with either QTc ≥480 ms in repeated 12-lead ECGs with or without symptoms or LQTS diagnostic score >3. […] It is recommended that LQTS is diagnosed in the presence of a pathogenic mutation, irrespective of the QT duration.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-qt-dai:a19",
+   "section": "pharm",
+   "text": "Thuốc chẹn beta, tốt nhất loại không chọn lọc như nadolol hoặc propranolol, được khuyến cáo khi khoảng QT kéo dài.",
+   "doc": "pmid-39077522",
+   "locator": "1. Diagnosis · Table 1.",
+   "quote": "Beta-blockers, ideally non-selective beta-blockers (nadolol or propranolol), are recommended in LQTS patients with documented QT interval prolongation, to reduce risk of arrhythmic events.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-qt-dai:a20",
+   "section": "procedure",
+   "text": "Đặt máy phá rung khi vẫn còn triệu chứng dù đã dùng thuốc chẹn beta và điều trị theo kiểu gen.",
+   "doc": "pmid-39077522",
+   "locator": "1. Diagnosis · Table 1.",
+   "quote": "ICD implantation is recommended in patients with LQTS who are symptomatic while receiving beta-blockers and genotype-specific therapies.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-qt-dai:a5",
    "section": "clinical",
    "text": "Ngất là triệu chứng thường gặp nhất, thường xảy ra khi gắng sức hoặc xúc động mạnh.",
@@ -214,6 +244,9 @@
   "pharm": [
    [
     "hoi-chung-qt-dai:a15"
+   ],
+   [
+    "hoi-chung-qt-dai:a19"
    ]
   ],
   "monitoring": [
@@ -224,6 +257,16 @@
   "prognosis": [
    [
     "hoi-chung-qt-dai:a17"
+   ]
+  ],
+  "criteria": [
+   [
+    "hoi-chung-qt-dai:a18"
+   ]
+  ],
+  "procedure": [
+   [
+    "hoi-chung-qt-dai:a20"
    ]
   ]
  },

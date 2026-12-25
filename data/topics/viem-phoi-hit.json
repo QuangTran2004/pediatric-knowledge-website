@@ -9,6 +9,33 @@
  "codes": {},
  "claims": [
   {
+   "key": "viem-phoi-hit:a10",
+   "section": "prevention",
+   "text": "Trẻ sơ sinh thở nhanh và gắng sức: cho ăn sữa mẹ qua ống thông dạ dày để tránh hít sặc.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 166 · BÀI 15 CHẬM HẤP THU DỊCH PHẾ NANG › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.1. Cấp khám bệnh, chữa bệnh ban đầu",
+   "page": 166,
+   "quote": "- Hỗ trợ hô hấp + Thở oxy: bắt đầu với oxy qua ngạnh mũi liều lượng thấp để duy trì SpO2 mục tiêu 90-95% cho trẻ non tháng và 92-96% cho trẻ đủ tháng - Chăm sóc hỗ trợ + Đảm bảo ổn định thân nhiệt: Trẻ nên được thực hiện da kề da với mẹ + Kháng sinh: Chỉ sử dụng khi nghi ngờ nhiễm khuẩn + Dinh dưỡng: Nếu trẻ thở nhanh và gắng sức, nên cho trẻ ăn sữa mẹ qua ống thông dạ dày để tránh nguy cơ hít sặc nếu cần hỗ trợ hô hấp. - Chuyển viện an toàn: thực hiện khi tình trạng của trẻ vượt quá khả năng điều trị tại cấp khám bệnh, chữa bệnh ban đầu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a11",
+   "section": "pharm",
+   "text": "Tại một nghiên cứu ở trẻ nằm viện, aminopenicillin kết hợp chất ức chế beta-lactamase là kháng sinh được dùng nhiều nhất, cả khi khởi đầu lẫn khi kết thúc điều trị.",
+   "doc": "pmid-34902014",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:a12",
+   "section": "pharm",
+   "text": "Điều trị thất bại ở 4,5% số đợt.",
+   "doc": "pmid-34902014",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-phoi-hit:a8",
    "section": "complications",
    "text": "Biến chứng hay gặp nhất là áp xe phổi và mủ màng phổi.",
@@ -127,6 +154,10 @@
   "pharm": [
    [
     "viem-phoi-hit:a7"
+   ],
+   [
+    "viem-phoi-hit:a11",
+    "viem-phoi-hit:a12"
    ]
   ],
   "complications": [
@@ -137,6 +168,11 @@
   "prognosis": [
    [
     "viem-phoi-hit:a9"
+   ]
+  ],
+  "prevention": [
+   [
+    "viem-phoi-hit:a10"
    ]
   ]
  },

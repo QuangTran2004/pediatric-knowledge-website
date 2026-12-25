@@ -57,6 +57,38 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "bai-liet:a15",
+   "section": "prevention",
+   "text": "Người thân của trẻ suy giảm miễn dịch bẩm sinh dùng vắc xin bất hoạt dạng tiêm (IPV) thay cho vắc xin uống (OPV).",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 19 · CHONG CHỈ ĐỊNH, TẠM HOAN TIÊM CHUNG DOI VỚI TRE EM MAC SUY GIẢM MIỄN DICH BAM SINH",
+   "page": 19,
+   "quote": "- Tránh sử dụng vắc xin sống giảm độc lực (trừ vắc xin phòng bệnh sởi-quai bi-rubella (MMR) và vac xin phòng lao (BCG)) cho những người tiếp xúc gần với bệnh nhân SGMD bẩm sinh thể nặng (như thé: SGMD kết hợp mức độ nặng). - Vắc xin bại liệt: chỉ định tiêm chủng vắc xin bại liệt bất hoạt dạng tiêm (IPV) cho người thân của bệnh nhân thay cho vắc xin bại liệt dạng uống (OPV). - Bệnh nhân SGMD bam sinh không tiếp xúc với người mới được uống vắc xin bOPV trong 24 giờ đầu tiên sau khi tiêm và tránh tiếp xúc gần gũi trong khoảng 4~6 tuần sau đó.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a14",
+   "section": "epidemiology",
+   "text": "Người chưa tiêm phòng ở mọi lứa tuổi đều có thể mắc, nhưng bệnh gặp nhiều hơn ở trẻ dưới 5 tuổi.",
+   "doc": "pmid-41163052",
+   "locator": "Introduction",
+   "quote": "Poliomyelitis is a highly contagious disease that can be contracted by an unvaccinated person of any age, but it more often occurs in children under 5 years of age.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:a16",
+   "section": "prevention",
+   "text": "Một hoặc hai liều IPV chưa đủ tạo mức kháng thể bảo vệ với virus typ 2.",
+   "doc": "pmid-41163052",
+   "locator": "Abstract",
+   "quote": "One or two doses of IPV were insufficient to induce protection levels of antibodies against type 2 poliovirus.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bai-liet:a6",
    "section": "clinical",
    "text": "Phần lớn không có triệu chứng hoặc tự khỏi.",
@@ -200,6 +232,9 @@
    [
     "bai-liet:ab22951",
     "bai-liet:a1"
+   ],
+   [
+    "bai-liet:a14"
    ]
   ],
   "etiology": [
@@ -245,6 +280,10 @@
   "prevention": [
    [
     "bai-liet:ab22952"
+   ],
+   [
+    "bai-liet:a15",
+    "bai-liet:a16"
    ]
   ]
  },

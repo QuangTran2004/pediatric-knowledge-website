@@ -28,6 +28,41 @@
  ],
  "claims": [
   {
+   "key": "tinh-hong-nhiet:a16",
+   "section": "differential",
+   "text": "Bong vảy da do tụ cầu cũng gây ban đỏ dạng tinh hồng nhiệt, thường khu trú ở các nếp gấp.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 21 · HỘI CHỨNG BONG VẢY DA DO TỤ CẦU › 2. CHẨN ĐOÁN › 2.1. Triệu chứng lâm sàng",
+   "page": 21,
+   "quote": "Có 2 hình thái lâm sàng: thể khu trú và thể lan tỏa - Thể khu trú: + Không có dấu hiệu toàn thân, vùng da xung quanh tổn thương bình thường. + Ban đỏ dạng tinh hồng nhiệt, mềm, tập trung chủ yếu ở các nếp gấp (vùng quanh rốn hoặc vùng hăm kẽ, vùng đáy chậu, tầng sinh môn ở trẻ sơ sinh) nhưng không tiến triển thành bọng nước. - Thể lan tỏa: + Thường xảy ra sau một nhiễm trùng ở bất kì vị trí nào như viêm mũi họng, viêm tai giữa, viêm kết mạc, viêm rốn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tinh-hong-nhiet:a19",
+   "section": "workup",
+   "text": "Chỉ dựa vào đánh giá lâm sàng để chẩn đoán viêm họng do liên cầu nhóm A là không đáng tin cậy.",
+   "doc": "pmid-41343363",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tinh-hong-nhiet:a20",
+   "section": "workup",
+   "text": "Nên dùng thang điểm lâm sàng để bớt xét nghiệm không cần thiết ở người ít nguy cơ.",
+   "doc": "pmid-41343363",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tinh-hong-nhiet:a18",
+   "section": "pharm",
+   "text": "Ở trẻ viêm họng do liên cầu nhóm A, macrolid gây nhiều tác dụng không mong muốn hơn penicillin.",
+   "doc": "pmid-37965935",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tinh-hong-nhiet:a3",
    "section": "clinical",
    "text": "Bệnh hay đi kèm viêm họng cấp, cũng có thể sau viêm quầng hoặc nhiễm trùng vết thương.",
@@ -164,6 +199,16 @@
    "doc": "pmid-29939666",
    "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tinh-hong-nhiet:a17",
+   "section": "pharm",
+   "text": "Khi trẻ có triệu chứng điển hình, dùng kháng sinh thích hợp như penicillin V ngay để giảm biến chứng và lây lan.",
+   "doc": "pmid-29081840",
+   "locator": "Abstract",
+   "quote": "In patients who have the typical symptoms, a prescription of a suitable antibiotic such as phenoxymethylpenicillin (Penicillin V) should be made immediately to reduce the risk of complications and the spread of infection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -194,6 +239,9 @@
   "differential": [
    [
     "tinh-hong-nhiet:a9"
+   ],
+   [
+    "tinh-hong-nhiet:a16"
    ]
   ],
   "treatment_goals": [
@@ -205,6 +253,10 @@
    [
     "tinh-hong-nhiet:a11",
     "tinh-hong-nhiet:a12"
+   ],
+   [
+    "tinh-hong-nhiet:a17",
+    "tinh-hong-nhiet:a18"
    ]
   ],
   "followup": [
@@ -220,6 +272,12 @@
   "prognosis": [
    [
     "tinh-hong-nhiet:a15"
+   ]
+  ],
+  "workup": [
+   [
+    "tinh-hong-nhiet:a19",
+    "tinh-hong-nhiet:a20"
    ]
   ]
  },

@@ -68,6 +68,23 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "benh-menkes:a12",
+   "section": "pharm",
+   "text": "Tiêm đồng – histidin làm tăng tỷ lệ sống và giảm tổn thương thần kinh nếu bắt đầu ngay trong thời kỳ sơ sinh.",
+   "warning": true,
+   "doc": "pmid-30594472",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-menkes:a11",
+   "section": "workup",
+   "text": "Đo catecholamin huyết tương giúp chẩn đoán chính xác ở giai đoạn sơ sinh; gia đình đã có người bệnh có thể chẩn đoán gen trước sinh.",
+   "doc": "pmid-30594472",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-menkes:a4",
    "section": "clinical",
    "text": "Thời kỳ sơ sinh có thể vàng da kéo dài, hạ thân nhiệt, giảm trương lực cơ và bú khó.",
@@ -224,6 +241,16 @@
    [
     "benh-menkes:ab97521",
     "benh-menkes:a10"
+   ]
+  ],
+  "workup": [
+   [
+    "benh-menkes:a11"
+   ]
+  ],
+  "pharm": [
+   [
+    "benh-menkes:a12"
    ]
   ]
  },

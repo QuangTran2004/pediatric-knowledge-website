@@ -118,6 +118,41 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "viem-nut-quanh-dong-mach:a16",
+   "section": "etiology",
+   "text": "Bệnh có thể là biểu hiện ngoài gan của viêm gan mạn.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 328 · VIÊM GAN MẠN TÍNH › 3. CHẨN ĐOÁN › 3.1. Triệu chứng lâm sàng: Bệnh thường diễn biến âm thầm, viêm gan mạn",
+   "page": 328,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nut-quanh-dong-mach:a18",
+   "section": "pharm",
+   "text": "Thể nặng: điều trị sớm bằng cyclophosphamid và corticosteroid, hạn chế dùng kéo dài cả hai thuốc để giảm độc tính.",
+   "doc": "pmid-34235889",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nut-quanh-dong-mach:a17",
+   "section": "workup",
+   "text": "Dùng chẩn đoán hình ảnh và sinh thiết mô để chẩn đoán.",
+   "doc": "pmid-34235889",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nut-quanh-dong-mach:a19",
+   "section": "treatment_goals",
+   "text": "Điều trị gồm giai đoạn tấn công khoảng 3–6 tháng, rồi duy trì 12–48 tháng hoặc lâu hơn.",
+   "doc": "pmid-33372616",
+   "locator": "Abstract",
+   "quote": "A distinction is made between the induction therapy, lasting approximately 3–6 months and aimed at putting the disease into remission, and the maintenance treatment, lasting 12–48 months, or even longer.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-nut-quanh-dong-mach:a4",
    "section": "clinical",
    "text": "Người bệnh có thể mệt, sụt cân, sốt, đau khớp và tổn thương da.",
@@ -264,6 +299,9 @@
    [
     "viem-nut-quanh-dong-mach:a1",
     "viem-nut-quanh-dong-mach:a2"
+   ],
+   [
+    "viem-nut-quanh-dong-mach:a16"
    ]
   ],
   "pathophysiology": [
@@ -299,6 +337,9 @@
    [
     "viem-nut-quanh-dong-mach:a12",
     "viem-nut-quanh-dong-mach:a13"
+   ],
+   [
+    "viem-nut-quanh-dong-mach:a19"
    ]
   ],
   "complications": [
@@ -309,6 +350,16 @@
   "prognosis": [
    [
     "viem-nut-quanh-dong-mach:a15"
+   ]
+  ],
+  "workup": [
+   [
+    "viem-nut-quanh-dong-mach:a17"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-nut-quanh-dong-mach:a18"
    ]
   ]
  },

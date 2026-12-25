@@ -10,6 +10,38 @@
  "codes": {},
  "claims": [
   {
+   "key": "rom-say:a12",
+   "section": "differential",
+   "text": "Rôm sảy cần phân biệt với viêm da cơ địa.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 188 · VIÊM DA CƠ ĐỊA › 2. CHẨN ĐOÁN › 2.4. Chẩn đoán phân biệt",
+   "page": 188,
+   "quote": "- Chàm vi trùng - Viêm da dầu - Viêm da tiếp xúc - Ghẻ - Rôm sảy - Nấm da",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a13",
+   "section": "differential",
+   "text": "Ở trẻ sơ sinh, rôm mủ dễ nhầm với nhiễm trùng đe dọa tính mạng.",
+   "warning": true,
+   "doc": "pmid-39522544",
+   "locator": "Abstract",
+   "quote": "When presenting in neonates, its similarity to life‐threatening infections may cause diagnostic confusion.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:a14",
+   "section": "prognosis",
+   "text": "Trong một loạt 9 trẻ sơ sinh, rôm mủ hết hoặc đỡ rõ sau trung bình 2,6 ngày.",
+   "doc": "pmid-39522544",
+   "locator": "Abstract",
+   "quote": "Results: In this case series, miliaria pustulosa presents in nine neonates as clusters of eruptive pustules with resolution or significant improvement noted after an average of 2.6 days (range 1–5 days).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "rom-say:ab58612",
    "section": "classification",
    "text": "Ba thể theo độ sâu chỗ tắc: thể tinh thể, thể đỏ và thể sâu.",
@@ -154,6 +186,10 @@
   "differential": [
    [
     "rom-say:a8"
+   ],
+   [
+    "rom-say:a12",
+    "rom-say:a13"
    ]
   ],
   "nonpharm": [
@@ -170,6 +206,9 @@
    [
     "rom-say:ab58614",
     "rom-say:a11"
+   ],
+   [
+    "rom-say:a14"
    ]
   ]
  },

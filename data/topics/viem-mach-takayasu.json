@@ -223,6 +223,44 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "viem-mach-takayasu:a16",
+   "section": "pharm",
+   "text": "Thuốc ức chế miễn dịch kinh điển được chọn đầu tiên khi tấn công; cân nhắc thuốc kháng TNF hoặc tocilizumab khi tái phát hoặc kháng trị.",
+   "doc": "pmid-40658482",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a13",
+   "section": "epidemiology",
+   "text": "Bệnh gặp nhiều hơn ở phụ nữ trẻ châu Á; 90% người bệnh khởi phát trước 30 tuổi.",
+   "doc": "pmid-38571931",
+   "locator": "Introduction",
+   "quote": "TAK occurs more commonly in young Asian women with the annual incidence approximately 2.6 cases / million people worldwide 90% of patients are younger than 30 at disease onset.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a14",
+   "section": "imaging",
+   "text": "Dùng chụp mạch cắt lớp vi tính hoặc cộng hưởng từ mạch để đánh giá phạm vi và mức độ tổn thương động mạch.",
+   "doc": "pmid-38571931",
+   "locator": "Recommendations › Question 3: How to Choose Imaging Modalities to Assess Disease Activity in TAK?",
+   "quote": "In summary, the expert panel recommend that CTA or MRA should be used to assess the extent and severity of lesions of the involved arteries.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-takayasu:a15",
+   "section": "pharm",
+   "text": "Corticosteroid là điều trị hàng đầu.",
+   "doc": "pmid-38571931",
+   "locator": "Recommendations › Question 5: How to Induce Remission for New Onset Active TAK?",
+   "quote": "Recommendation 5: Glucocorticoid is the first line therapy for TAK.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mach-takayasu:a5",
    "section": "clinical",
    "text": "Giai đoạn sớm không đặc hiệu: sốt, mệt, đau cơ, sụt cân và chán ăn.",
@@ -352,6 +390,9 @@
   "epidemiology": [
    [
     "viem-mach-takayasu:a1"
+   ],
+   [
+    "viem-mach-takayasu:a13"
    ]
   ],
   "etiology": [
@@ -380,6 +421,9 @@
    [
     "viem-mach-takayasu:a8",
     "viem-mach-takayasu:a9"
+   ],
+   [
+    "viem-mach-takayasu:a14"
    ]
   ],
   "differential": [
@@ -391,6 +435,10 @@
    [
     "viem-mach-takayasu:ab36665",
     "viem-mach-takayasu:a11"
+   ],
+   [
+    "viem-mach-takayasu:a15",
+    "viem-mach-takayasu:a16"
    ]
   ],
   "procedure": [

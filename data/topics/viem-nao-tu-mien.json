@@ -12,6 +12,47 @@
  "codes": {},
  "claims": [
   {
+   "key": "viem-nao-tu-mien:a14",
+   "section": "warning",
+   "text": "Viêm não là cấp cứu thần kinh, có nguyên nhân nhiễm trùng, tự miễn và viêm.",
+   "warning": true,
+   "doc": "pmid-43025661",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao-tu-mien:a17",
+   "section": "pharm",
+   "text": "Bắt đầu điều trị trong 4 tuần đầu kể từ khi có triệu chứng.",
+   "doc": "pmid-39089672",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao-tu-mien:a18",
+   "section": "pharm",
+   "text": "Hàng đầu là methylprednisolon phối hợp IVIG hoặc thay huyết tương; hàng hai là rituximab hoặc cyclophosphamid.",
+   "doc": "pmid-39089672",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao-tu-mien:a15",
+   "section": "workup",
+   "text": "Xét nghiệm kháng thể kháng nơ-ron trong cả huyết thanh và dịch não tủy.",
+   "doc": "pmid-39089672",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao-tu-mien:a16",
+   "section": "workup",
+   "text": "Ở trẻ em, xét nghiệm thêm kháng thể kháng MOG.",
+   "doc": "pmid-39089672",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-nao-tu-mien:a5",
    "section": "clinical",
    "text": "Biểu hiện ban đầu thường mơ hồ, không đặc hiệu.",
@@ -172,6 +213,10 @@
    [
     "viem-nao-tu-mien:a7",
     "viem-nao-tu-mien:a8"
+   ],
+   [
+    "viem-nao-tu-mien:a15",
+    "viem-nao-tu-mien:a16"
    ]
   ],
   "differential": [
@@ -193,6 +238,17 @@
   "prognosis": [
    [
     "viem-nao-tu-mien:a13"
+   ]
+  ],
+  "warning": [
+   [
+    "viem-nao-tu-mien:a14"
+   ]
+  ],
+  "pharm": [
+   [
+    "viem-nao-tu-mien:a17",
+    "viem-nao-tu-mien:a18"
    ]
   ]
  },

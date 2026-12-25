@@ -39,6 +39,48 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "benh-meo-cao:a16",
+   "section": "clinical",
+   "text": "Đầu tiên là nốt sần ở da, sau đó hạch cổ to, mềm rồi đau và kéo dài vài tháng, kèm sốt nhẹ và mệt mỏi.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 262 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ MỘT SỐ BỆNH VỀ TAI MŨI HỌNG › 3.2.2. Các khối u vùng cổ do nhiễm trùng › 3.2.2.3. Bệnh mèo cào",
+   "page": 262,
+   "quote": "− Tác nhân: vi khuẩn Bartonella henselae, có thể xảy ra 2 tuần sau khi bị mèo cắn hoặc bị cào. − Triệu chứng: xuất hiện đầu tiên là những tổn thương nốt sần ở da, hạch cổ, mềm (sau đó trở nên đau và kéo dài vài tháng), sốt nhẹ và mệt mỏi, tổn thương mưng mủ có khuynh hướng loét.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-meo-cao:a15",
+   "section": "etiology",
+   "text": "Tác nhân là vi khuẩn Bartonella henselae; bệnh có thể xuất hiện 2 tuần sau khi bị mèo cắn hoặc cào.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 262 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ MỘT SỐ BỆNH VỀ TAI MŨI HỌNG › 3.2.2. Các khối u vùng cổ do nhiễm trùng › 3.2.2.3. Bệnh mèo cào",
+   "page": 262,
+   "quote": "− Tác nhân: vi khuẩn Bartonella henselae, có thể xảy ra 2 tuần sau khi bị mèo cắn hoặc bị cào. − Triệu chứng: xuất hiện đầu tiên là những tổn thương nốt sần ở da, hạch cổ, mềm (sau đó trở nên đau và kéo dài vài tháng), sốt nhẹ và mệt mỏi, tổn thương mưng mủ có khuynh hướng loét.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-meo-cao:a17",
+   "section": "labs",
+   "text": "Hơn một nửa số nghiên cứu cho thấy độ nhạy của xét nghiệm huyết thanh dưới 70%.",
+   "doc": "pmid-36915870",
+   "locator": "Abstract",
+   "quote": "Indeed, more than half of the studies reported a sensitivity lower than 70%, while 71% of them had a sensitivity lower than 80%.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-meo-cao:a18",
+   "section": "labs",
+   "text": "Xét nghiệm sinh học phân tử nên là tiêu chuẩn vàng để khẳng định; cân nhắc sinh thiết hạch khi nghi ngờ.",
+   "doc": "pmid-36915870",
+   "locator": "Abstract",
+   "quote": "Conclusion: It is considered that molecular assays should be the gold standard technique for CSD confirmation, and physicians are reinforced to proceed to lymph node biopsy in suspicious CSD cases.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-meo-cao:a5",
    "section": "clinical",
    "text": "Chưa tới một nửa trẻ có sốt.",
@@ -191,6 +233,9 @@
   "etiology": [
    [
     "benh-meo-cao:a2"
+   ],
+   [
+    "benh-meo-cao:a15"
    ]
   ],
   "pathophysiology": [
@@ -204,11 +249,18 @@
     "benh-meo-cao:ab92524",
     "benh-meo-cao:a5",
     "benh-meo-cao:a6"
+   ],
+   [
+    "benh-meo-cao:a16"
    ]
   ],
   "labs": [
    [
     "benh-meo-cao:a7"
+   ],
+   [
+    "benh-meo-cao:a17",
+    "benh-meo-cao:a18"
    ]
   ],
   "differential": [
