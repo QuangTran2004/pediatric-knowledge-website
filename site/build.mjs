@@ -25,9 +25,11 @@ const { files, stats } = buildIndex(data, tools); step(`chỉ mục: ${stats.uni
 const texts = [...files].map(([p, v]) => [p, JSON.stringify(v)]), version = sha(texts.map(([, s]) => s).join("") + readFileSync(path.join(HERE, "client/app.js")));
 for (const [p, s] of texts) write(p, s);
 
-const js = async (entry) => { const r = await bundle({ entryPoints: [path.join(HERE, `client/${entry}.js`)], bundle: true, minify: true, format: "esm", target: ["es2022", "safari16"], write: false, define: { __VERSION__: JSON.stringify(version) }, legalComments: "none", logLevel: "error" }); const f = `${entry}.${sha(r.outputFiles[0].text)}.js`; write(`assets/${f}`, r.outputFiles[0].text); return f; };
+const js = async (entry, define = {}) => { const r = await bundle({ entryPoints: [path.join(HERE, `client/${entry}.js`)], bundle: true, minify: true, format: "esm", target: ["es2022", "safari16"], write: false, define: { __VERSION__: JSON.stringify(version), ...define }, legalComments: "none", logLevel: "error" }); const f = `${entry}.${sha(r.outputFiles[0].text)}.js`; write(`assets/${f}`, r.outputFiles[0].text); return f; };
 const css = readFileSync(path.join(HERE, "styles.css"), "utf8"), cssFile = `site.${sha(css)}.css`; write(`assets/${cssFile}`, css); cpSync(path.join(HERE, "assets"), path.join(OUT, "assets"), { recursive: true });
-const o = { base: process.env.BASE_PATH ?? "", origin: process.env.SITE_ORIGIN ?? "", repo: process.env.REPO_URL ?? "", css: cssFile, js: await js("app"), tools: await js("tools") };
+const card = readFileSync(path.join(HERE, "card.css"), "utf8"), cardCss = `card.${sha(card)}.css`; write(`assets/${cardCss}`, card); // the welcome card: its own files, fetched only when it opens
+const cardJs = await js("card");
+const o = { base: process.env.BASE_PATH ?? "", origin: process.env.SITE_ORIGIN ?? "", repo: process.env.REPO_URL ?? "", css: cssFile, js: await js("app", { __CARD_JS__: JSON.stringify(`/assets/${cardJs}`), __CARD_CSS__: JSON.stringify(`/assets/${cardCss}`) }), tools: await js("tools") };
 
 let pages = 0; const urls = []; for (const p of buildPages(data, o, tools)) { write(p.path.endsWith("/") ? `${p.path}index.html` : p.path, p.html); pages++; if (!/^\/(404|tim-kiem)/.test(p.path)) urls.push(p.path); } step(`${pages} trang`);
 

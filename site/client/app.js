@@ -134,3 +134,14 @@ for (const input of $$("[data-filter]")) input.addEventListener("input", () => {
   const ws = words(input.value).map(fold); for (const g of $$("[data-group]")) { let any = false; for (const i of $$("[data-item]", g)) { const ok = ws.every((w) => i.dataset.item.includes(w)); i.hidden = !ok; any ||= ok; } g.hidden = !any; }
 });
 document.addEventListener("keydown", (e) => { const m = $(".menu[open]"); if (e.key === "Escape" && m) { m.open = false; $("summary", m).focus(); } });
+
+// ------------------------------------------------------------------ the welcome card
+// Once per visit. A visit is this tab, and the tabs opened from it; nothing is kept after the tab is closed and nothing is sent anywhere.
+const visit = (v) => { try { if (v) sessionStorage.setItem("thiep", v); return sessionStorage.getItem("thiep"); } catch { return "xong"; } };
+(async () => {
+  const state = visit(); if (state === "xong") return;
+  if (!state && document.referrer.startsWith(`${location.origin}${BASE}/`)) return visit("xong");
+  visit("cho"); let typing = false; document.addEventListener("input", () => { typing = true; }, { once: true, capture: true });
+  if (document.readyState !== "complete") await new Promise((ok) => addEventListener("load", ok, { once: true })); // the page itself comes first
+  const { openCard } = await import(at(__CARD_JS__)); await openCard(at(__CARD_CSS__), { busy: () => typing, closed: () => visit("xong") });
+})().catch(() => {}); // a gift must never stand in the way of the page

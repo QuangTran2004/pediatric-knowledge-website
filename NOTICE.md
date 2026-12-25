@@ -15,7 +15,7 @@ Kho này gộp dữ liệu từ nhiều nguồn, mỗi nguồn theo giấy phép
 | CDC PHIL | Hình | Phạm vi công cộng, ghi công CDC |
 | NICE, RCH Melbourne và các tổ chức giữ bản quyền | Thông tin thư mục và liên kết; phát biểu tóm lược do trang này tự soạn | Không đăng lại câu gốc hay toàn văn |
 
-Phông chữ: Be Vietnam Pro và Source Serif 4, giấy phép SIL OFL 1.1 (`site/assets/fonts`). Thư viện tìm kiếm: MiniSearch, giấy phép MIT.
+Phông chữ: Be Vietnam Pro, Source Serif 4 và Ephesis, giấy phép SIL OFL 1.1 (`site/assets/fonts`). Thư viện tìm kiếm: MiniSearch, giấy phép MIT.
 
 Hình được thu nhỏ và đổi định dạng, không sửa nội dung. Hình có điều khoản "không phái sinh" chỉ được dẫn liên kết.
 

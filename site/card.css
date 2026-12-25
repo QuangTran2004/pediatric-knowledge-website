@@ -1,0 +1,60 @@
+/* The welcome card (site/client/card.js). A paper object: it keeps its own colours in light and dark mode. Fetched only when the card opens. */
+@font-face { font-family: "Ephesis"; font-weight: 400; font-display: swap; src: url("fonts/ephesis-vietnamese-400-normal.woff2") format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "Ephesis"; font-weight: 400; font-display: swap; src: url("fonts/ephesis-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+.letter {
+  --paper: #fdf9ef; --ink: #2c241e; --soft: #75644f; --hair: #cdbb9b; --twig: #b5a27e; --hand: "Ephesis", "Segoe Script", cursive;
+  color-scheme: light; position: fixed; inset: 0; margin: auto; padding: 0; border: 0; overflow: hidden; width: min(35rem, 100vw - 1.75rem); height: fit-content; max-width: none; max-height: calc(100dvh - 2.5rem);
+  color: var(--ink); font-family: var(--serif); border-radius: 3px; background-color: var(--paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .105 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), radial-gradient(130% 110% at 50% 0%, #fffefa 0%, #fdf9ef 50%, #f8f1e1 100%);
+  box-shadow: 0 0 0 1px rgb(120 96 60 / .14), 0 2px 5px rgb(40 26 12 / .16), 0 18px 40px rgb(40 26 12 / .26), 0 50px 90px rgb(40 26 12 / .24);
+}
+.letter[open] { display: flex; animation: lt-in 620ms cubic-bezier(.2, .75, .25, 1) both; }
+.letter::backdrop { background: rgb(26 20 15 / .5); -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); animation: lt-veil 480ms ease-out both; }
+.letter.lt-leaving { animation: lt-out 220ms ease-in both; } .letter.lt-leaving::backdrop { animation: lt-veil 220ms ease-in reverse both; }
+@keyframes lt-in { from { opacity: 0; transform: scale(.95) translateY(10px); } }
+@keyframes lt-out { to { opacity: 0; transform: scale(.975); } }
+@keyframes lt-veil { from { opacity: 0; } }
+
+/* the double hairline frame lies on the paper, the letter moves inside it */
+.letter::before { content: ""; position: absolute; inset: 11px; border: 1px solid var(--hair); outline: 1px solid color-mix(in srgb, var(--hair) 45%, transparent); outline-offset: -5px; pointer-events: none; }
+.lt-page { flex: 1; min-height: 0; margin: 17px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--hair) transparent; -webkit-mask-image: linear-gradient(transparent, #000 16px, #000 calc(100% - 16px), transparent); mask-image: linear-gradient(transparent, #000 16px, #000 calc(100% - 16px), transparent); }
+.lt-page:focus { outline: none; } .letter:has(.lt-page:focus-visible)::before { border-color: #b39c70; }
+.lt-sheet { position: relative; padding: 2rem 1.35rem 2.25rem; }
+.lt-leaf { position: relative; }
+.lt-sprig { position: absolute; width: 7.25rem; fill: none; stroke: var(--twig); stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; opacity: .72; pointer-events: none; }
+.lt-sprig .bloom { fill: #fdf9ef; } .lt-one { top: 6px; left: 4px; } .lt-two { bottom: 6px; right: 4px; transform: rotate(180deg); }
+
+.lt-heart { display: block; width: 1.4rem; height: 1.4rem; margin: .4rem auto .55rem; fill: #17120f; }
+.lt-top { font-family: var(--hand); font-size: clamp(1.2rem, 6vw, 1.45rem); text-wrap: balance; line-height: 1.3; text-align: center; color: var(--soft); }
+.lt-title { font-family: var(--hand); font-weight: 400; font-size: clamp(3.1rem, 2.5rem + 2.6vw, 3.9rem); line-height: 1.2; letter-spacing: 0; text-align: center; margin: .35rem 0 1.05rem; }
+.lt-lead, .lt-p { font-size: 1.045rem; line-height: 1.68; text-wrap: pretty; hyphens: manual; } .lt-lead + .lt-p, .lt-p + .lt-p, .lt-leaf + .lt-leaf .lt-p:first-child { margin-top: .95rem; }
+.lt-lead { font-size: 1.19rem; font-weight: 450; text-align: center; text-wrap: balance; }
+.lt-wish { font-family: var(--hand); font-size: 1.72rem; line-height: 1.36; text-align: center; text-wrap: balance; margin: 1.5rem auto 0; max-width: 25rem; }
+.lt-rule { position: relative; height: 1px; border: 0; margin: 1.5rem auto 1.1rem; width: 11rem; background: linear-gradient(90deg, transparent, var(--hair) 18%, var(--hair) 82%, transparent); overflow: visible; }
+.lt-rule::after { content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; background: var(--paper); border: 1px solid #a89369; transform: translate(-50%, -50%) rotate(45deg); box-shadow: 0 0 0 5px var(--paper); }
+.lt-love { font-family: var(--hand); font-size: 2.65rem; line-height: 1.25; text-align: center; }
+.lt-sign { font-size: 1.06rem; line-height: 1.6; font-weight: 500; text-align: center; margin-top: .3rem; }
+
+/* the button sits on the corner of the frame like a small seal: always in reach, never over the words */
+.lt-close { position: absolute; top: 3px; right: 3px; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--ink); display: grid; place-items: center; }
+.lt-close svg { box-sizing: border-box; width: 32px; height: 32px; padding: 9px; border-radius: 50%; border: 1px solid #a89369; background: var(--paper); fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; transition: background 160ms, color 160ms, border-color 160ms; }
+.lt-close:hover svg { background: var(--ink); border-color: var(--ink); color: var(--paper); } .lt-close:focus-visible { outline: none; } .lt-close:focus-visible svg { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+/* tablets: one wide sheet */
+@media (min-width: 44rem) { .letter { width: 41rem; } .lt-sheet { padding: 1.9rem 3.1rem 2.1rem; } .lt-wish { max-width: 27rem; } }
+
+/* from here on the card lies open: two pages and the fold between them */
+@media (min-width: 62rem) {
+  .letter { width: min(62rem, 100vw - 5rem); border-radius: 4px; }
+  .letter::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, transparent 43%, rgb(110 84 48 / .05) 48%, rgb(110 84 48 / .17) 49.97%, rgb(110 84 48 / .05) 50.12%, rgb(255 255 255 / .35) 50.9%, transparent 54%); }
+  .lt-sheet { display: grid; grid-template-columns: 1fr 1fr; padding: 2.1rem 0 2.2rem; min-height: 100%; } .lt-leaf { padding: 0 3.1rem; display: flex; flex-direction: column; justify-content: center; } .lt-leaf + .lt-leaf .lt-p:first-child { margin-top: 0; }
+  .lt-sprig { width: 9.5rem; } .lt-one { top: 8px; left: 8px; } .lt-two { bottom: 8px; right: 8px; } .lt-wish { font-size: 1.82rem; }
+}
+/* laptops: a little tighter, so that the whole letter is seen at once */
+@media (min-width: 62rem) and (max-height: 52rem) {
+  .letter { width: min(65rem, 100vw - 4rem); max-height: calc(100dvh - 1.5rem); } .lt-sheet { padding: 1.1rem 0 1.2rem; } .lt-leaf { padding: 0 3rem; } .lt-lead, .lt-p { font-size: 1rem; line-height: 1.56; } .lt-lead { font-size: 1.12rem; } .lt-lead + .lt-p, .lt-p + .lt-p { margin-top: .7rem; }
+  .lt-title { font-size: 3.4rem; margin: .1rem 0 .6rem; } .lt-wish { font-size: 1.6rem; line-height: 1.3; margin-top: 1rem; } .lt-rule { margin: 1rem auto .6rem; } .lt-love { font-size: 2.3rem; } .lt-sign { margin-top: 0; } .lt-sprig { width: 8.25rem; }
+}
+@media (prefers-reduced-motion: reduce) { .letter[open], .letter::backdrop, .letter.lt-leaving, .letter.lt-leaving::backdrop { animation: none; } }
+@media print { .letter { display: none !important; } }
