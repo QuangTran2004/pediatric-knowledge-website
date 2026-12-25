@@ -323,5 +323,114 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận bệnh sán lá phổi",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Từng ăn cua, tôm chưa chín; ho kéo dài, khạc đờm lẫn máu",
+     "c": [
+      "san-la-phoi:a7",
+      "san-la-phoi:vnx3_41",
+      "san-la-phoi:vnx3_42"
+     ]
+    },
+    {
+     "t": "Tìm trứng trong đờm, phân, dịch màng phổi; ELISA, bạch cầu ái toan; X-quang ngực",
+     "c": [
+      "san-la-phoi:a5",
+      "san-la-phoi:a6"
+     ]
+    },
+    {
+     "t": "Phân biệt với lao phổi",
+     "c": [
+      "san-la-phoi:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tìm thấy trứng hoặc ELISA dương tính?",
+     "c": [
+      "san-la-phoi:a8"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân khác, trước hết là lao phổi",
+         "c": [
+          "san-la-phoi:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có chống chỉ định praziquantel?",
+         "c": [
+          "san-la-phoi:a10"
+         ],
+         "list": [
+          {
+           "t": "Nhiễm trùng cấp, suy gan, suy thận, rối loạn tâm thần, 3 tháng đầu thai kỳ",
+           "c": [
+            "san-la-phoi:a10"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Praziquantel 75 mg/kg/ngày chia 3 lần, trong 2 ngày (nguồn không nêu liều tối đa)",
+             "c": [
+              "san-la-phoi:vnx3_72"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Không dùng praziquantel",
+             "c": [
+              "san-la-phoi:a10"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ho ra nhiều máu: nghỉ ngơi tuyệt đối",
+     "c": [
+      "san-la-phoi:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đánh giá lại sau 3 và 6 tháng",
+     "c": [
+      "san-la-phoi:a12"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

@@ -54,6 +54,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-gan-man-tinh:f1",
+   "section": "labs",
+   "text": "AST, ALT, bilirubin, đông máu, công thức máu",
+   "doc": "nhitw-2020",
+   "locator": "tr. 329 · VIÊM GAN MẠN TÍNH › 3. CHẨN ĐOÁN › 3.2. Cận lâm sàng",
+   "page": 329,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-gan-man-tinh:a12",
    "section": "labs",
    "text": "Viêm gan tự miễn: IgG tăng, kháng thể ANA, SMA hoặc anti-LKM1 dương tính.",
@@ -126,6 +135,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-gan-man-tinh:f3",
+   "section": "treatment_goals",
+   "text": "Thuốc kháng virus khi đủ tiêu chuẩn điều trị",
+   "doc": "nhitw-2020",
+   "locator": "tr. 330 · VIÊM GAN MẠN TÍNH › 4. ĐIỀU TRỊ › 4.2. Điều trị",
+   "page": 330,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-gan-man-tinh:a15",
    "section": "treatment_goals",
    "text": "Điều trị nguyên nhân, hạn chế biến chứng và nâng cao thể trạng.",
@@ -142,6 +160,15 @@
    "doc": "nhitw-2020",
    "locator": "tr. 331 · VIÊM GAN MẠN TÍNH › 4. ĐIỀU TRỊ › 4.2. Điều trị",
    "page": 331,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-gan-man-tinh:f2",
+   "section": "workup",
+   "text": "Chẩn đoán nguyên nhân bằng sinh hóa, di truyền phân tử và mô bệnh học",
+   "doc": "nhitw-2020",
+   "locator": "tr. 330 · VIÊM GAN MẠN TÍNH › 3. CHẨN ĐOÁN › 3.4. Chẩn đoán xác định",
+   "page": 330,
    "status": "SOURCE_CHECKED"
   },
   {
@@ -303,6 +330,98 @@
    "doc": "nhitw-2020",
    "from": 328,
    "to": 332
+  }
+ ],
+ "figures": [
+  {
+   "id": "theo-nguyen-nhan",
+   "kind": "APPROACH",
+   "title": "Tìm nguyên nhân và điều trị viêm gan mạn tính",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Theo phác đồ của Bệnh viện Nhi Trung ương, không phải hướng dẫn quốc gia.",
+   "flow": [
+    {
+     "t": "Viêm gan kéo dài trên 6 tháng",
+     "c": [
+      "viem-gan-man-tinh:ab94365"
+     ]
+    },
+    {
+     "t": "AST, ALT, bilirubin, đông máu, công thức máu",
+     "c": [
+      "viem-gan-man-tinh:vc14",
+      "viem-gan-man-tinh:f1"
+     ]
+    },
+    {
+     "t": "Chẩn đoán nguyên nhân bằng sinh hóa, di truyền phân tử và mô bệnh học",
+     "c": [
+      "viem-gan-man-tinh:f2"
+     ]
+    },
+    {
+     "t": "Nguyên nhân?",
+     "c": [
+      "viem-gan-man-tinh:a8",
+      "viem-gan-man-tinh:a9",
+      "viem-gan-man-tinh:a10"
+     ],
+     "if": [
+      {
+       "a": "Viêm gan B, C",
+       "then": [
+        {
+         "t": "Thuốc kháng virus khi đủ tiêu chuẩn điều trị",
+         "c": [
+          "viem-gan-man-tinh:f3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tự miễn: IgG tăng, có tự kháng thể",
+       "then": [
+        {
+         "t": "Corticosteroid và thuốc ức chế miễn dịch",
+         "c": [
+          "viem-gan-man-tinh:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Wilson: ceruloplasmin giảm, đồng niệu tăng",
+       "then": [
+        {
+         "t": "Thuốc thải đồng, kẽm, hạn chế thức ăn nhiều đồng",
+         "c": [
+          "viem-gan-man-tinh:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thuốc hoặc độc chất",
+       "then": [
+        {
+         "t": "Ngừng tác nhân gây bệnh là bước đầu tiên",
+         "c": [
+          "viem-gan-man-tinh:a19"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hạn chế biến chứng, nâng cao thể trạng",
+     "c": [
+      "viem-gan-man-tinh:a15"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

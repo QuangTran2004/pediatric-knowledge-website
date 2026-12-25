@@ -12,6 +12,18 @@
  "codes": {},
  "claims": [
   {
+   "key": "au-trung-giun-dau-gai:f2",
+   "section": "admission",
+   "text": "Khám chuyên khoa để phối hợp điều trị",
+   "doc": "qd-byt-1574-2022",
+   "locator": "tr. 8 · HƯỚNG DẪN CHAN DOAN; DIEU TRI VÀ PHÒNG BỆNH AU TRÙNG GIUN ĐẦU GAI › 5. DIEU TRI › 5.3. Điều trị triệu chứng",
+   "page": 8,
+   "quote": "Tùy theo triệu chứng lâm sàng để chỉ định các thuốc điều trị phù hợp: - Ngứa, may day: sử dụng thuốc kháng histamin cho đến khi hết triệu chứng. - Sốt: khi bệnh nhân sốt, phối hợp biện pháp hạ sốt cơ học và thuốc hạ sốt. - Thuốc hỗ trợ: men tiêu hóa, vitamin tong hợp, bố gan. - Thể mắt và thé thần kinh: cho bệnh nhân đi khám chuyên khoa phù hợp để có hướng điều trị phối hợp.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "au-trung-giun-dau-gai:a4",
    "section": "clinical",
    "text": "Da: nốt hoặc khối phù nề sưng, nóng, đỏ, đau, di chuyển từng đợt, kèm ngứa và mày đay.",
@@ -224,6 +236,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "au-trung-giun-dau-gai:f3",
+   "section": "procedure",
+   "text": "Tổn thương dưới da: có thể có chỉ định ngoại khoa",
+   "doc": "qd-byt-1574-2022",
+   "locator": "tr. 8 · HƯỚNG DẪN CHAN DOAN; DIEU TRI VÀ PHÒNG BỆNH AU TRÙNG GIUN ĐẦU GAI › 5. DIEU TRI › 5.4. Điều trị ngoại khoa",
+   "page": 8,
+   "quote": "Trong trường hợp bệnh â ấu trùng di chuyển dưới da, mô mềm sát ngoài da, ở mắt có thể có chỉ định ngoại khoa tùy theo từng ca bệnh.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "au-trung-giun-dau-gai:f1",
+   "section": "treatment_goals",
+   "text": "Điều trị triệu chứng, cân nhắc corticosteroid",
+   "doc": "qd-byt-1574-2022",
+   "locator": "tr. 6 · HƯỚNG DẪN CHAN DOAN; DIEU TRI VÀ PHÒNG BỆNH AU TRÙNG GIUN ĐẦU GAI › 5. DIEU TRI › 5.2. Điều trị đặc hiệu › 5.2.1. Phác dé 1: albendazole (viên nén 200mg va 400mg)",
+   "page": 6,
+   "quote": "Điêu trị triệu chứng và cân nhắc sử dụng corticosteroid. c) Chống chỉ định của albendazole - Người có tiền sử quá mẫn với benzimidazole. - Phụ nữ có thai hoặc đang cho con bú. - Trẻ em < 1 tuổi. - Người có tiền sử nhiễm độc tủy xương. d) Lưu ý - Thận trọng khi dùng albendazole với người suy gan, suy thận.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "au-trung-giun-dau-gai:a10",
    "section": "treatment_goals",
    "text": "Phối hợp thuốc đặc hiệu với điều trị triệu chứng.",
@@ -326,5 +362,102 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Chẩn đoán và điều trị bệnh ấu trùng giun đầu gai",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Ăn cá, lươn, ếch chưa chín; khối phù nề di chuyển từng đợt, ngứa",
+     "c": [
+      "au-trung-giun-dau-gai:a8",
+      "au-trung-giun-dau-gai:a4"
+     ]
+    },
+    {
+     "t": "ELISA, bạch cầu ái toan, IgE; chẩn đoán hình ảnh cơ quan nghi tổn thương",
+     "c": [
+      "au-trung-giun-dau-gai:a6",
+      "au-trung-giun-dau-gai:vnx4_55",
+      "au-trung-giun-dau-gai:a7"
+     ]
+    },
+    {
+     "t": "Thể mắt hoặc thể thần kinh?",
+     "c": [
+      "au-trung-giun-dau-gai:a5",
+      "au-trung-giun-dau-gai:vnx4_44_45_46"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không dùng albendazol và ivermectin",
+         "c": [
+          "au-trung-giun-dau-gai:a12"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Điều trị triệu chứng, cân nhắc corticosteroid",
+         "c": [
+          "au-trung-giun-dau-gai:f1"
+         ]
+        },
+        {
+         "t": "Khám chuyên khoa để phối hợp điều trị",
+         "c": [
+          "au-trung-giun-dau-gai:f2"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trên 1 tuổi: albendazol 10–15 mg/kg/ngày, tối đa 800 mg/ngày, chia 2 lần, 21 ngày",
+         "c": [
+          "au-trung-giun-dau-gai:vnx4_81"
+         ],
+         "list": [
+          {
+           "t": "Công thức máu, men gan khi bắt đầu và ít nhất 2 tuần một lần",
+           "c": [
+            "au-trung-giun-dau-gai:a13"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Hoặc ivermectin từ 5 tuổi: 0,2 mg/kg một lần mỗi ngày, trong 2 ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "au-trung-giun-dau-gai:a11"
+         ]
+        },
+        {
+         "t": "Tổn thương dưới da: có thể có chỉ định ngoại khoa",
+         "c": [
+          "au-trung-giun-dau-gai:f3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tái khám lúc 1, 3 và 6 tháng",
+     "c": [
+      "au-trung-giun-dau-gai:a14"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

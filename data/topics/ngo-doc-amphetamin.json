@@ -43,6 +43,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-amphetamin:f1",
+   "section": "criteria",
+   "text": "Nghi ngộ độc: có dùng amphetamin và có triệu chứng cường giao cảm",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 191 · NGỘ ĐỘC CẤP AMPHETAMIN › 3. CHẨN ĐOÁN",
+   "page": 191,
+   "quote": "Lâm sàng: Dựa vào hỏi bệnh có dùng amphetamin và có triệu chứng lâm sàng của ngộ độc thuốc cường giao cảm. - Triệu chứng thần kinh trung ương: nói nhiều, lo âu, mất ngủ, kích thích, co giật và hôn mê.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-amphetamin:a18",
    "section": "imaging",
    "text": "Ghi điện tim 12 chuyển đạo; chụp cắt lớp vi tính sọ khi nghi xuất huyết não.",
@@ -161,6 +172,40 @@
    "locator": "tr. 191 · NGỘ ĐỘC CẤP AMPHETAMIN › 3. CHẨN ĐOÁN",
    "page": 191,
    "quote": "Có thể bị xuất huyết não do tăng huyết áp hoặc do viêm mạch. - Biểu hiện ngoại vi cấp: vã mồ hôi, run, tăng trương lực cơ, nhịp nhanh, tăng huyết áp, nhồi máu cơ tim cấp (thậm chí ngay cả với mạch vành bình th- ường).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:f2",
+   "section": "treatment_goals",
+   "text": "Điều trị kích thích, co giật, hôn mê và tăng thân nhiệt",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 192 · NGỘ ĐỘC CẤP AMPHETAMIN › 4. ĐIỀU TRỊ",
+   "page": 192,
+   "quote": "Điều trị cụ thể […] Cấp cứu và các biện pháp hồi sức: − Khai thông đường thở và thông khí nhân tạo nếu cần. − Điều trị kích thích, co giật, hôn mê và tăng thân nhiệt.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:f3",
+   "section": "treatment_goals",
+   "text": "Co giật, kích động: benzodiazepin",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 192 · NGỘ ĐỘC CẤP AMPHETAMIN › 4. ĐIỀU TRỊ",
+   "page": 192,
+   "quote": "Benzodiazepin có hiệu quả tốt trong điều trị chống co giật, ngoài ra các butyrophenon (Haloperidol",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:f4",
+   "section": "treatment_goals",
+   "text": "Nhịp nhanh: propranolol hoặc esmolol",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 193 · NGỘ ĐỘC CẤP AMPHETAMIN › 4. ĐIỀU TRỊ",
+   "page": 193,
+   "quote": "và Droperidol) cũng được dùng. − Tiếp tục theo dõi thân nhiệt, điện tim và các dấu hiệu sinh tồn khác trong ít nhất là 6 giờ. − Điều trị tăng huyết áp: tốt nhất được điều trị bằng thuốc an thần, nếu không hiệu quả dùng thuốc giãn mạch ngoại vi như phentolamin hoặc nitroprussid. − Cơn nhịp nhanh bằng propranolol hoặc esmolol.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -358,6 +403,150 @@
    "doc": "qd-byt-3610-2015",
    "from": 190,
    "to": 193
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc cấp amphetamin",
+   "for": "Mọi lứa tuổi; nguồn không nêu liều riêng cho trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Nghi ngộ độc: có dùng amphetamin và có triệu chứng cường giao cảm",
+     "c": [
+      "ngo-doc-amphetamin:f1"
+     ]
+    },
+    {
+     "t": "Khai thông đường thở, hỗ trợ hô hấp nếu cần; hồi sức là điều trị cơ bản",
+     "c": [
+      "ngo-doc-amphetamin:vn49",
+      "ngo-doc-amphetamin:vn45"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tìm amphetamin trong nước tiểu; điện giải, đường máu, chức năng thận, CK, troponin, đông máu",
+     "c": [
+      "ngo-doc-amphetamin:a16",
+      "ngo-doc-amphetamin:a17"
+     ]
+    },
+    {
+     "t": "Điện tim 12 chuyển đạo; chụp cắt lớp vi tính sọ khi nghi xuất huyết não",
+     "c": [
+      "ngo-doc-amphetamin:a18"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu nặng?",
+     "c": [
+      "ngo-doc-amphetamin:a13"
+     ],
+     "list": [
+      {
+       "t": "Tăng thân nhiệt, toan chuyển hóa, tiêu cơ vân, suy thận cấp",
+       "c": [
+        "ngo-doc-amphetamin:a13"
+       ]
+      },
+      {
+       "t": "Tăng kali máu, tụt huyết áp, đông máu rải rác trong lòng mạch",
+       "c": [
+        "ngo-doc-amphetamin:a13"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị kích thích, co giật, hôn mê và tăng thân nhiệt",
+         "c": [
+          "ngo-doc-amphetamin:f2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị hỗ trợ",
+         "c": [
+          "ngo-doc-amphetamin:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị hỗ trợ theo biểu hiện",
+     "c": [
+      "ngo-doc-amphetamin:a5"
+     ],
+     "list": [
+      {
+       "t": "Co giật, kích động: benzodiazepin",
+       "c": [
+        "ngo-doc-amphetamin:a6",
+        "ngo-doc-amphetamin:f3"
+       ]
+      },
+      {
+       "t": "Tăng huyết áp: an thần trước, không hiệu quả thì phentolamin hoặc nitroprussid",
+       "c": [
+        "ngo-doc-amphetamin:a19"
+       ]
+      },
+      {
+       "t": "Nhịp nhanh: propranolol hoặc esmolol",
+       "c": [
+        "ngo-doc-amphetamin:f4"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thải độc",
+     "c": [
+      "ngo-doc-amphetamin:a20",
+      "ngo-doc-amphetamin:a21"
+     ],
+     "list": [
+      {
+       "t": "Uống lượng nhỏ hoặc trung bình: không cần than hoạt hay rửa dạ dày",
+       "c": [
+        "ngo-doc-amphetamin:a20"
+       ]
+      },
+      {
+       "t": "Nuốt gói ma túy: cân nhắc rửa ruột toàn bộ",
+       "c": [
+        "ngo-doc-amphetamin:a21"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không acid hóa nước tiểu",
+     "c": [
+      "ngo-doc-amphetamin:a15"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Theo dõi thân nhiệt, điện tim, dấu hiệu sinh tồn ít nhất 6 giờ",
+     "c": [
+      "ngo-doc-amphetamin:a22"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

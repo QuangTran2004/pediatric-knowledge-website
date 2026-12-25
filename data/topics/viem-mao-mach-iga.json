@@ -374,5 +374,112 @@
    "to": 168
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ viêm mao mạch IgA",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Ban xuất huyết ở chi dưới, mông, tiểu cầu bình thường, kèm đau bụng, đau khớp hoặc tổn thương thận",
+     "c": [
+      "viem-mao-mach-iga:vnd16_22_23_24_25_26",
+      "viem-mao-mach-iga:vnd16_16"
+     ]
+    },
+    {
+     "t": "Phân biệt với giảm tiểu cầu miễn dịch, đông máu rải rác, hội chứng tan máu urê huyết",
+     "c": [
+      "viem-mao-mach-iga:a11"
+     ]
+    },
+    {
+     "t": "Xét nghiệm nước tiểu, đo huyết áp",
+     "c": [
+      "viem-mao-mach-iga:a10",
+      "viem-mao-mach-iga:rkhen2"
+     ]
+    },
+    {
+     "t": "Đau bụng cấp dữ dội?",
+     "c": [
+      "viem-mao-mach-iga:rkhen1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá khẩn tìm lồng ruột, chảy máu, thủng ruột",
+         "c": [
+          "viem-mao-mach-iga:rkhen1",
+          "viem-mao-mach-iga:a16"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị triệu chứng và hỗ trợ",
+         "c": [
+          "viem-mao-mach-iga:a12",
+          "viem-mao-mach-iga:vnd16_36_37"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có tổn thương thận?",
+     "c": [
+      "viem-mao-mach-iga:vnd16_9_11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá mức độ và chỉ định sinh thiết thận",
+         "c": [
+          "viem-than-do-viem-mao-mach-iga:a5"
+         ]
+        },
+        {
+         "t": "Giảm đau bằng paracetamol, tránh thuốc chống viêm không steroid",
+         "c": [
+          "viem-mao-mach-iga:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đa số tổn thương thận xuất hiện sau 2–8 tuần: tiếp tục theo dõi",
+         "c": [
+          "viem-mao-mach-iga:vnd16_9_11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi huyết áp và nước tiểu trong 12 tháng",
+     "c": [
+      "viem-mao-mach-iga:rkhen2"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

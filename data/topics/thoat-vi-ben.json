@@ -41,6 +41,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thoat-vi-ben:f1",
+   "section": "differential",
+   "text": "Nước màng tinh hoàn hoặc nang thừng tinh; siêu âm xác định",
+   "doc": "nhitw-2020",
+   "locator": "tr. 426 · ĐIỀU TRỊ BỆNH LÍ CÒN TỒN TẠI ỐNG PHÚC TINH MẠC BẰNG PHẪU THUẬT NỘI SOI CÓ SỬ DỤNG KIM ENDONEEDLE HỖ TRỢ › 2. CHẨN ĐOÁN › 2.2. Nước màng tinh hoàn, nang thừng tinh",
+   "page": 426,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thoat-vi-ben:a11",
    "section": "differential",
    "text": "Phân biệt với nước màng tinh hoàn, nang thừng tinh, hạch bẹn viêm, và các nguyên nhân đau bìu cấp như xoắn tinh hoàn, viêm tinh hoàn – mào tinh hoàn.",
@@ -223,6 +232,107 @@
    "doc": "nhitw-2020",
    "from": 426,
    "to": 428
+  }
+ ],
+ "figures": [
+  {
+   "id": "khoi-phong-ben",
+   "kind": "APPROACH",
+   "title": "Tiếp cận khối phồng vùng bẹn, bìu",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Theo phác đồ của Bệnh viện Nhi Trung ương, không phải hướng dẫn quốc gia.",
+   "flow": [
+    {
+     "t": "Khối phồng ở bẹn, bìu hoặc môi lớn",
+     "c": [
+      "thoat-vi-ben:a6"
+     ]
+    },
+    {
+     "t": "Khối chắc, trẻ đau, quấy khóc, nôn, bí đại tiện?",
+     "c": [
+      "thoat-vi-ben:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới thoát vị nghẹt: cấp cứu ngoại khoa",
+         "c": [
+          "thoat-vi-ben:a8",
+          "thoat-vi-ben:ab38303"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "X-quang bụng tìm tắc ruột; siêu âm",
+         "c": [
+          "thoat-vi-ben:a10"
+         ]
+        },
+        {
+         "t": "Nguy cơ hoại tử ruột, ở trẻ gái là hoại tử buồng trứng",
+         "c": [
+          "thoat-vi-ben:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khối thay đổi thế nào?",
+         "c": [
+          "thoat-vi-ben:a6",
+          "thoat-vi-ben:a12"
+         ],
+         "if": [
+          {
+           "a": "Phồng khi khóc, ho, rặn; hết khi nằm yên",
+           "then": [
+            {
+             "t": "Thoát vị bẹn",
+             "c": [
+              "thoat-vi-ben:a6"
+             ]
+            },
+            {
+             "t": "Phẫu thuật khâu kín ống phúc tinh mạc ở lỗ bẹn sâu",
+             "c": [
+              "thoat-vi-ben:a13"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không đau, căng như nang dịch, không đổi theo tư thế",
+           "then": [
+            {
+             "t": "Nước màng tinh hoàn hoặc nang thừng tinh; siêu âm xác định",
+             "c": [
+              "thoat-vi-ben:a12",
+              "thoat-vi-ben:f1"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt với hạch bẹn viêm và các bệnh đau bìu cấp như xoắn tinh hoàn",
+     "c": [
+      "thoat-vi-ben:a11"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

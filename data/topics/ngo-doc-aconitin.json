@@ -219,6 +219,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-aconitin:f1",
+   "section": "treatment_goals",
+   "text": "Dưới 2 giờ, tỉnh, chưa nôn, không co giật: gây nôn; rửa dạ dày, than hoạt",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 176 · NGỘ ĐỘC ACONITIN › 4. ĐIỀU TRỊ",
+   "page": 176,
+   "quote": "a) Nguyên tắc điều trị - Ngăn chặn chất độc tiếp tục hấp thu vào máu, loại trừ ra khỏi đường tiêu hóa, da và niêm mạc. - Duy trì chức năng tim mạch, hô hấp và điều trị triệu chứng. b) Điều trị cụ thể - Gây nôn: nếu được phát hiện sớm trước 2 giờ sau ăn, bệnh nhân chưa nôn, tỉnh táo và không co giật. - Rửa dạ dày, than hoạt (xem bài nguyên tắc chẩn đoán và xử trí ngộ độc cấp). - Rửa vùng da có tiếp xúc với ô đầu bằng xà phòng. - Nếu có co giật: Tiêm tĩnh mạch diazepam 10mg, nhắc lại đến khi hết co giật - Đảm bảo hô hấp.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-aconitin:f2",
+   "section": "treatment_goals",
+   "text": "Atropin tĩnh mạch; không đáp ứng hoặc kèm tụt huyết áp: truyền adrenalin",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 176 · NGỘ ĐỘC ACONITIN › 4. ĐIỀU TRỊ",
+   "page": 176,
+   "quote": "Nếu bệnh nhân hôn mê, co giật phải đặt nội khí quản, thở oxy hoặc thở máy. - Nếu nhịp tim chậm < 60 lần/phút: atropin 0,5 mg/lần, tiêm tĩnh mạch, nhắc lại đến khi đạt hiệu quả hoặc đạt liều 2 mg. […] Nếu không đáp ứng atropin hoặc nhịp chậm kèm tụt huyết áp thì dùng adrenalin truyền tĩnh mạch: liều khởi dầu 0,02 µg/kg/phút, điều chỉnh theo đáp ứng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-aconitin:a13",
    "section": "treatment_goals",
    "text": "Hôn mê hoặc co giật phải đặt nội khí quản, thở oxy hoặc thở máy.",
@@ -314,6 +336,118 @@
    "doc": "qd-byt-3610-2015",
    "from": 174,
    "to": 177
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc aconitin (củ ấu tàu)",
+   "for": "Mọi lứa tuổi; liều atropin và diazepam trong nguồn là của người lớn",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Tê miệng, lưỡi, đầu chi, nôn, loạn nhịp sau khi dùng ô đầu",
+     "c": [
+      "ngo-doc-aconitin:a7",
+      "ngo-doc-aconitin:a8"
+     ]
+    },
+    {
+     "t": "Điện tâm đồ ngay, theo dõi liên tục; khí máu, điện giải",
+     "c": [
+      "ngo-doc-aconitin:a10",
+      "ngo-doc-aconitin:a15"
+     ]
+    },
+    {
+     "t": "Dưới 2 giờ, tỉnh, chưa nôn, không co giật: gây nôn; rửa dạ dày, than hoạt",
+     "c": [
+      "ngo-doc-aconitin:f1"
+     ]
+    },
+    {
+     "t": "Hôn mê hoặc co giật?",
+     "c": [
+      "ngo-doc-aconitin:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đặt nội khí quản, thở oxy hoặc thở máy",
+         "c": [
+          "ngo-doc-aconitin:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Duy trì chức năng tim mạch, hô hấp",
+         "c": [
+          "ngo-doc-aconitin:vn43"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loạn nhịp?",
+     "c": [
+      "ngo-doc-aconitin:a9"
+     ],
+     "if": [
+      {
+       "a": "Nhịp chậm",
+       "then": [
+        {
+         "t": "Atropin tĩnh mạch; không đáp ứng hoặc kèm tụt huyết áp: truyền adrenalin",
+         "c": [
+          "ngo-doc-aconitin:f2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ngoại tâm thu thất, nhịp nhanh thất, xoắn đỉnh",
+       "then": [
+        {
+         "t": "Lidocain 1–1,5 mg/kg tĩnh mạch, nhắc lại sau 5–10 phút (nguồn không nêu liều tối đa)",
+         "c": [
+          "ngo-doc-aconitin:a14"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Giảm liều ngay khi hết loạn nhịp nguy hiểm",
+           "c": [
+            "ngo-doc-aconitin:a15"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục theo dõi điện tim; loạn nhịp thường hết trong 24 giờ",
+         "c": [
+          "ngo-doc-aconitin:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

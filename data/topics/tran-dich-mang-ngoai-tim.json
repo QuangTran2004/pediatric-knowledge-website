@@ -271,5 +271,110 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Tiếp cận trẻ nghi tràn dịch màng ngoài tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước; sơ đồ dựa trên y văn.",
+   "flow": [
+    {
+     "t": "Khó thở, sốt, phù, ho; tụt huyết áp hoặc tim nhanh không rõ nguyên nhân",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a13",
+      "tran-dich-mang-ngoai-tim:a16"
+     ]
+    },
+    {
+     "t": "Siêu âm tim để xác định; X-quang ngực có thể bỏ sót",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a17",
+      "tran-dich-mang-ngoai-tim:a5"
+     ]
+    },
+    {
+     "t": "Mất ổn định huyết động hoặc ép tim?",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a9",
+      "tran-dich-mang-ngoai-tim:a4"
+     ],
+     "list": [
+      {
+       "t": "Huyết áp tâm thu giảm trên 10 mmHg khi hít vào",
+       "c": [
+        "tran-dich-mang-ngoai-tim:a15"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xử trí cấp cứu: chọc dịch dẫn lưu",
+         "c": [
+          "tran-dich-mang-ngoai-tim:a9",
+          "tran-dich-mang-ngoai-tim:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Lượng dịch?",
+         "c": [
+          "tran-dich-mang-ngoai-tim:a7",
+          "tran-dich-mang-ngoai-tim:a8"
+         ],
+         "if": [
+          {
+           "a": "Nhiều",
+           "then": [
+            {
+             "t": "Chọc dịch tìm nguyên nhân hoặc giảm triệu chứng",
+             "c": [
+              "tran-dich-mang-ngoai-tim:a8"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Ít",
+           "then": [
+            {
+             "t": "Theo dõi bằng siêu âm tim nhiều lần",
+             "c": [
+              "tran-dich-mang-ngoai-tim:a7"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị nguyên nhân",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a20"
+     ]
+    },
+    {
+     "t": "Sơ sinh có ống thông tĩnh mạch trung tâm, đột ngột xấu đi: siêu âm tim ngay",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a10"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

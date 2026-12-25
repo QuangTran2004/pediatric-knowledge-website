@@ -153,11 +153,47 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-nang-sinh-duc:f3",
+   "section": "treatment_goals",
+   "text": "Theo dõi và đánh giá lại là chính",
+   "doc": "nhitw-2020",
+   "locator": "tr. 210 · THIỂU NĂNG SINH DỤC Ở TRẺ EM › 4. ĐIỀU TRỊ",
+   "page": 210,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-nang-sinh-duc:f4",
+   "section": "treatment_goals",
+   "text": "Cân nhắc gây dậy thì khi trẻ lo lắng về chiều cao và chưa có đặc tính sinh dục phụ",
+   "doc": "nhitw-2020",
+   "locator": "tr. 210 · THIỂU NĂNG SINH DỤC Ở TRẺ EM › 4. ĐIỀU TRỊ",
+   "page": 210,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-nang-sinh-duc:a17",
    "section": "treatment_goals",
    "text": "Điều trị có thể giúp ích cho hình thể, mật độ xương và tâm lý của trẻ.",
    "doc": "nhitw-2020",
    "locator": "tr. 210 · THIỂU NĂNG SINH DỤC Ở TRẺ EM › 4. ĐIỀU TRỊ",
+   "page": 210,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-nang-sinh-duc:f1",
+   "section": "workup",
+   "text": "Xem xét test GnRH, inhibin B, cộng hưởng từ não, phân tích gen",
+   "doc": "nhitw-2020",
+   "locator": "tr. 210 · THIỂU NĂNG SINH DỤC Ở TRẺ EM › 2. PHÂN LOẠI VÀ NGUYÊN NHÂN › 3.1. Lâm sàng",
+   "page": 210,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-nang-sinh-duc:f2",
+   "section": "workup",
+   "text": "Nghĩ tới dạng chức năng; tìm nguyên nhân: test kích thích GH, tuyến giáp, prolactin",
+   "doc": "nhitw-2020",
+   "locator": "tr. 210 · THIỂU NĂNG SINH DỤC Ở TRẺ EM › 2. PHÂN LOẠI VÀ NGUYÊN NHÂN › 3.1. Lâm sàng",
    "page": 210,
    "status": "SOURCE_CHECKED"
   },
@@ -303,6 +339,112 @@
    "doc": "nhitw-2020",
    "from": 209,
    "to": 212
+  }
+ ],
+ "figures": [
+  {
+   "id": "cham-day-thi",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ chậm dậy thì",
+   "for": "Trẻ gái từ 13 tuổi, trẻ trai từ 14 tuổi",
+   "updated": "2026-12-25",
+   "note": "Theo phác đồ của Bệnh viện Nhi Trung ương, không phải hướng dẫn quốc gia.",
+   "flow": [
+    {
+     "t": "Chậm dậy thì",
+     "c": [
+      "thieu-nang-sinh-duc:a7"
+     ],
+     "list": [
+      {
+       "t": "Trẻ gái: 13 tuổi chưa phát triển vú, 15 tuổi chưa có kinh",
+       "c": [
+        "thieu-nang-sinh-duc:a7"
+       ]
+      },
+      {
+       "t": "Trẻ trai: 14 tuổi, tinh hoàn dưới 3 ml",
+       "c": [
+        "thieu-nang-sinh-duc:a7"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hỏi tiền sử dậy thì, vô sinh, mất khứu giác trong gia đình; đo chiều cao, tốc độ tăng trưởng, đánh giá Tanner",
+     "c": [
+      "thieu-nang-sinh-duc:a10",
+      "thieu-nang-sinh-duc:a11",
+      "thieu-nang-sinh-duc:a12"
+     ]
+    },
+    {
+     "t": "Tuổi xương, FSH, LH, IGF-1, prolactin, testosteron, chức năng tuyến giáp",
+     "c": [
+      "thieu-nang-sinh-duc:a13"
+     ]
+    },
+    {
+     "t": "FSH, LH và tốc độ tăng trưởng?",
+     "c": [
+      "thieu-nang-sinh-duc:a14",
+      "thieu-nang-sinh-duc:a15"
+     ],
+     "if": [
+      {
+       "a": "FSH tăng cao",
+       "then": [
+        {
+         "t": "Nghĩ tới tổn thương tuyến sinh dục; làm nhiễm sắc thể đồ",
+         "c": [
+          "thieu-nang-sinh-duc:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "FSH, LH thấp hoặc bình thường, tăng trưởng bình thường",
+       "then": [
+        {
+         "t": "Thiếu GnRH hoặc chậm dậy thì tự điều chỉnh",
+         "c": [
+          "thieu-nang-sinh-duc:a15"
+         ]
+        },
+        {
+         "t": "Xem xét test GnRH, inhibin B, cộng hưởng từ não, phân tích gen",
+         "c": [
+          "thieu-nang-sinh-duc:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "FSH, LH thấp hoặc bình thường, tăng trưởng chậm",
+       "then": [
+        {
+         "t": "Nghĩ tới dạng chức năng; tìm nguyên nhân: test kích thích GH, tuyến giáp, prolactin",
+         "c": [
+          "thieu-nang-sinh-duc:f2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi và đánh giá lại là chính",
+     "c": [
+      "thieu-nang-sinh-duc:f3"
+     ]
+    },
+    {
+     "t": "Cân nhắc gây dậy thì khi trẻ lo lắng về chiều cao và chưa có đặc tính sinh dục phụ",
+     "c": [
+      "thieu-nang-sinh-duc:f4"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

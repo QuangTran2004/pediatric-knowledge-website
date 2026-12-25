@@ -227,6 +227,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-beta-ketothiolase:f3",
+   "section": "nonpharm",
+   "text": "Ăn lại khi khí máu và ceton niệu bình thường",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 676 · BỆNH THIẾU HỤT ENZYME BETA – KETOTHIOLASE › 4. ĐIỀU TRỊ › 4.1. Điều trị cơn cấp",
+   "page": 676,
+   "quote": "Sau đó bắt đầu ăn lại khi khí máu và xeton niệu bình thường. - L-carnitine: 50-100 mg/kg/ngày. - Bù nước, cân bằng điện giải. - Bù toan khi PH < 7,1: 1mmol/kg/10 phút. - Kiểm tra khí máu, điện giải đồ, xeton niệu 3 tiếng/lần trong 24 giờ đầu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-beta-ketothiolase:vn36",
    "section": "nonpharm",
    "text": "Chế độ ăn hạn chế protein, tùy từng người bệnh.",
@@ -303,6 +314,28 @@
    "locator": "tr. 675",
    "page": 675,
    "quote": "Bệnh thường khởi phát sau khi cơ thể có các stress như nhiễm trùng, viêm ruột, tiêu chảy, hoặc ăn quá nhiều protein",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-beta-ketothiolase:f1",
+   "section": "treatment_goals",
+   "text": "Bù nước, cân bằng điện giải; L-carnitin 50–100 mg/kg/ngày (nguồn không nêu liều tối đa)",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 676 · BỆNH THIẾU HỤT ENZYME BETA – KETOTHIOLASE › 4. ĐIỀU TRỊ › 4.1. Điều trị cơn cấp",
+   "page": 676,
+   "quote": "Sau đó bắt đầu ăn lại khi khí máu và xeton niệu bình thường. - L-carnitine: 50-100 mg/kg/ngày. - Bù nước, cân bằng điện giải. - Bù toan khi PH < 7,1: 1mmol/kg/10 phút. - Kiểm tra khí máu, điện giải đồ, xeton niệu 3 tiếng/lần trong 24 giờ đầu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-beta-ketothiolase:f4",
+   "section": "treatment_goals",
+   "text": "Bù toan khi pH dưới 7,1.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 676 · BỆNH THIẾU HỤT ENZYME BETA – KETOTHIOLASE › 4. ĐIỀU TRỊ › 4.1. Điều trị cơn cấp",
+   "page": 676,
+   "quote": "Sau đó bắt đầu ăn lại khi khí máu và xeton niệu bình thường. - L-carnitine: 50-100 mg/kg/ngày. - Bù nước, cân bằng điện giải. - Bù toan khi PH < 7,1: 1mmol/kg/10 phút. - Kiểm tra khí máu, điện giải đồ, xeton niệu 3 tiếng/lần trong 24 giờ đầu.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   }
@@ -709,6 +742,97 @@
    "doc": "qd-byt-3312-2015",
    "from": 675,
    "to": 677
+  }
+ ],
+ "figures": [
+  {
+   "id": "con-cap",
+   "kind": "EMERGENCY",
+   "title": "Xử trí cơn cấp thiếu beta-ketothiolase",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Nôn, mất nước, thở nhanh, li bì sau nhiễm trùng hoặc ăn nhiều đạm",
+     "c": [
+      "thieu-beta-ketothiolase:a4",
+      "thieu-beta-ketothiolase:vn6"
+     ]
+    },
+    {
+     "t": "Khí máu, ceton niệu, đường máu, điện giải; lấy nước tiểu làm acid hữu cơ",
+     "c": [
+      "thieu-beta-ketothiolase:vn11",
+      "thieu-beta-ketothiolase:a6",
+      "thieu-beta-ketothiolase:a7"
+     ]
+    },
+    {
+     "t": "Truyền glucose 10 mg/kg/phút, tạm nhịn ăn 24 giờ (nguồn không nêu liều tối đa)",
+     "c": [
+      "thieu-beta-ketothiolase:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bù nước, cân bằng điện giải; L-carnitin 50–100 mg/kg/ngày (nguồn không nêu liều tối đa)",
+     "c": [
+      "thieu-beta-ketothiolase:f1",
+      "thieu-beta-ketothiolase:a11"
+     ]
+    },
+    {
+     "t": "pH dưới 7,1?",
+     "c": [
+      "thieu-beta-ketothiolase:f4"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bù toan",
+         "c": [
+          "thieu-beta-ketothiolase:f4"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục truyền glucose",
+         "c": [
+          "thieu-beta-ketothiolase:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khí máu, điện giải, ceton niệu 3 giờ một lần trong 24 giờ đầu",
+     "c": [
+      "thieu-beta-ketothiolase:a13"
+     ]
+    },
+    {
+     "t": "Ăn lại khi khí máu và ceton niệu bình thường",
+     "c": [
+      "thieu-beta-ketothiolase:f3"
+     ]
+    },
+    {
+     "t": "Lâu dài: hạn chế đạm tùy trẻ, L-carnitin 50 mg/kg/ngày (nguồn không nêu liều tối đa)",
+     "c": [
+      "thieu-beta-ketothiolase:vn36",
+      "thieu-beta-ketothiolase:a12"
+     ],
+     "tone": "ok"
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

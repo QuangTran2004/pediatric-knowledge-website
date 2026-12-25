@@ -80,6 +80,29 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-trung-da-va-mo-mem:f2",
+   "section": "procedure",
+   "text": "Dẫn lưu và cắt lọc",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 68 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ MỘT SỐ BỆNH TRUYỀN NHIỄM",
+   "page": 68,
+   "quote": "Xử trí ổ nhiễm trùng - Chỉ định phẫu thuật trong các trường hợp sau: + Các ổ áp xe quanh hậu môn lan rộng hoặc áp xe nhiều ổ cần dẫn lưu và cắt lọc. + Nhiễm trùng vị trí phẫu thuật: cân nhắc chuyển ngoại khoa để mở rộng vết mổ và dẫn lưu. + Nhiễm trùng hoại tử: cần nhanh chóng phẫu thuật cắt lọc. c.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-da-va-mo-mem:f3",
+   "section": "procedure",
+   "text": "Phẫu thuật cắt lọc nhanh chóng",
+   "warning": true,
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 68 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ MỘT SỐ BỆNH TRUYỀN NHIỄM",
+   "page": 68,
+   "quote": "Xử trí ổ nhiễm trùng - Chỉ định phẫu thuật trong các trường hợp sau: + Các ổ áp xe quanh hậu môn lan rộng hoặc áp xe nhiều ổ cần dẫn lưu và cắt lọc. + Nhiễm trùng vị trí phẫu thuật: cân nhắc chuyển ngoại khoa để mở rộng vết mổ và dẫn lưu. + Nhiễm trùng hoại tử: cần nhanh chóng phẫu thuật cắt lọc. c.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-trung-da-va-mo-mem:a13",
    "section": "procedure",
    "text": "Phẫu thuật khi áp xe lan rộng hoặc nhiều ổ, và mổ khẩn trương khi nhiễm trùng hoại tử.",
@@ -142,6 +165,18 @@
    "locator": "tr. 66 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ MỘT SỐ BỆNH TRUYỀN NHIỄM",
    "page": 66,
    "quote": "- Nhọt: là các nhiễm trùng nang lông thường do S. aureus lan rộng qua hạ bì xuống mô dưới da. - Viêm mô tế bào: là tình trạng nhiễm trùng da cấp tính lan tỏa, gây tổn thương lớp sâu của hạ bì cùng mô mỡ dưới da. […] Biểu hiện lâm sàng là tình trạng tiến triển nhanh sưng nóng, đỏ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-da-va-mo-mem:f1",
+   "section": "treatment_goals",
+   "text": "Kháng sinh kèm hồi sức; đề phòng và điều trị sốc nhiễm khuẩn",
+   "warning": true,
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 68 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ MỘT SỐ BỆNH TRUYỀN NHIỄM",
+   "page": 68,
+   "quote": "Điều trị hỗ trợ và hồi sức - Đề phòng và điều trị sốc nhiễm khuẩn. - Điều chỉnh cân bằng nước, điện giải và thăng bằng kiểm toan. - Hạ sốt, dinh dưỡng nâng cao thể trạng. - Chăm sóc vệ sinh vết thương, chống loét.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -302,6 +337,138 @@
    "doc": "qd-byt-5642-2015",
    "from": 65,
    "to": 68
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí nhiễm khuẩn da và mô mềm",
+   "for": "Mọi lứa tuổi; liều kháng sinh trong nguồn là của người lớn",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Nhận dạng tổn thương",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:vn0"
+     ],
+     "list": [
+      {
+       "t": "Chốc: ở mặt và các chi, vảy dày",
+       "c": [
+        "nhiem-trung-da-va-mo-mem:vn16",
+        "nhiem-trung-da-va-mo-mem:a6"
+       ]
+      },
+      {
+       "t": "Áp xe: ổ mủ đau, đỏ, phù nề quanh",
+       "c": [
+        "nhiem-trung-da-va-mo-mem:a7"
+       ]
+      },
+      {
+       "t": "Viêm mô tế bào: sưng, nóng, đỏ, lan nhanh",
+       "c": [
+        "nhiem-trung-da-va-mo-mem:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nặng, có biến chứng hoặc nghi hoại tử?",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a10",
+      "nhiem-trung-da-va-mo-mem:a11",
+      "nhiem-trung-da-va-mo-mem:vn34"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không bắt buộc làm xét nghiệm",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:vn34"
+         ]
+        },
+        {
+         "t": "Kháng sinh kết hợp xử trí ổ nhiễm trùng",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:vn43"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cấy máu và cấy bệnh phẩm từ ổ nhiễm trùng",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:a12"
+         ]
+        },
+        {
+         "t": "Kháng sinh kèm hồi sức; đề phòng và điều trị sốc nhiễm khuẩn",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:vn44",
+          "nhiem-trung-da-va-mo-mem:f1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có chỉ định ngoại khoa?",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a13"
+     ],
+     "if": [
+      {
+       "a": "Áp xe lan rộng hoặc nhiều ổ",
+       "then": [
+        {
+         "t": "Dẫn lưu và cắt lọc",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:f2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nhiễm trùng hoại tử",
+       "then": [
+        {
+         "t": "Phẫu thuật cắt lọc nhanh chóng",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:f3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chăm sóc và giữ sạch vết thương, hạ sốt, dinh dưỡng, dịch và điện giải",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đánh dấu ranh giới vùng đỏ để theo dõi",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a15"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

@@ -196,5 +196,82 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí cơn tím thiếu oxy",
+   "for": "Nhũ nhi và trẻ nhỏ có bệnh tim bẩm sinh",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho cơn tím; sơ đồ dựa trên y văn và hướng dẫn bệnh viện nước ngoài.",
+   "flow": [
+    {
+     "t": "Trẻ thở nhanh, sâu, tím tăng dần, tiếng thổi ở tim nhỏ đi",
+     "c": [
+      "con-tim-thieu-oxy:a8"
+     ]
+    },
+    {
+     "t": "Tư thế gối – ngực, thở oxy",
+     "c": [
+      "con-tim-thieu-oxy:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Để trẻ ở với cha mẹ, hạn chế thao tác",
+     "c": [
+      "tu-chung-fallot:spelltx.rch"
+     ]
+    },
+    {
+     "t": "Hết cơn?",
+     "c": [
+      "con-tim-thieu-oxy:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Theo dõi cho chắc hết cơn, trẻ không bị an thần do opioid",
+         "c": [
+          "tu-chung-fallot:spellopi.rch"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Gọi bác sĩ có kinh nghiệm; oxy và opioid",
+         "c": [
+          "tu-chung-fallot:spelltx.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chuyển sớm để mổ sửa hoặc phẫu thuật tạm thời",
+     "c": [
+      "con-tim-thieu-oxy:a11"
+     ],
+     "tone": "refer",
+     "list": [
+      {
+       "t": "Chưa mổ sửa được: can thiệp qua ống thông có thể cải thiện oxy máu",
+       "c": [
+        "con-tim-thieu-oxy:a12"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

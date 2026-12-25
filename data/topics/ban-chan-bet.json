@@ -311,5 +311,92 @@
    "to": 197
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ có bàn chân bẹt",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Khám khi chịu lực và không chịu lực, so sánh hai bên",
+     "c": [
+      "ban-chan-bet:a6"
+     ]
+    },
+    {
+     "t": "Bàn chân bẹt mềm hay cứng?",
+     "c": [
+      "ban-chan-bet:a11",
+      "ban-chan-bet:vnu193_43"
+     ],
+     "if": [
+      {
+       "a": "Cứng",
+       "then": [
+        {
+         "t": "Xác định nguyên nhân",
+         "c": [
+          "ban-chan-bet:vnu193_43"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Mềm, không triệu chứng, cải thiện dần",
+       "then": [
+        {
+         "t": "Theo dõi, không can thiệp",
+         "c": [
+          "ban-chan-bet:a15"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Mềm, không triệu chứng, không cải thiện",
+       "then": [
+        {
+         "t": "Tái khám định kỳ; kéo giãn cơ chi dưới, tập cảm thụ bản thể và thăng bằng",
+         "c": [
+          "ban-chan-bet:a16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mềm, có triệu chứng",
+       "then": [
+        {
+         "t": "Giày phù hợp, miếng lót hoặc nẹp chỉnh hình; tập phục hồi chức năng",
+         "c": [
+          "ban-chan-bet:a17",
+          "ban-chan-bet:a18"
+         ],
+         "list": [
+          {
+           "t": "Đế chỉnh hình để giảm triệu chứng, không nhằm tạo lại vòm",
+           "c": [
+            "ban-chan-bet:a19"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Vẫn đau hoặc hạn chế sau ít nhất 6 tháng điều trị bảo tồn: xét phẫu thuật",
+         "c": [
+          "ban-chan-bet:a20"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

@@ -148,6 +148,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-mau-tan-mau-tu-mien:f2",
+   "section": "monitoring",
+   "text": "Giảm liều dần 30% mỗi tuần",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 49 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.1. Methylprednisolone",
+   "page": 49,
+   "quote": "Khi có đáp ứng (huyết sắc tố > 80g/L) thì giảm liều dần (30% liều/ tuần). - Trường hợp cơn tan máu rầm rộ, nguy cơ đe doạ tính mạng có thể dùng methylprednisolone liều cao (bolus): + Liều 1g/ngày trong 3 ngày; sau đó:",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-mau-tan-mau-tu-mien:a17",
    "section": "monitoring",
    "text": "Công thức máu và hồng cầu lưới 2–3 lần mỗi tuần; Coombs 1–2 tuần một lần.",
@@ -274,6 +285,40 @@
    "quote": "Nếu bệnh phối hợp với hội chứng anti-phospholipid hoặc giảm tiểu cầu tự miễn (hội chứng Evans) thì tỉ lệ tử vong sẽ cao hơn.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau-tu-mien:f1",
+   "section": "treatment_goals",
+   "text": "Methylprednisolon liều cao",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 49 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.1. Methylprednisolone",
+   "page": 49,
+   "quote": "Khi có đáp ứng (huyết sắc tố > 80g/L) thì giảm liều dần (30% liều/ tuần). - Trường hợp cơn tan máu rầm rộ, nguy cơ đe doạ tính mạng có thể dùng methylprednisolone liều cao (bolus): + Liều 1g/ngày trong 3 ngày; sau đó:",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau-tu-mien:f4",
+   "section": "treatment_goals",
+   "text": "Cắt lách không hiệu quả: rituximab 375 mg/m²/tuần trong 4 tuần (nguồn không nêu liều tối đa)",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 51 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.5. Rituximab",
+   "page": 51,
+   "quote": "- Chỉ định khi các phương pháp điều trị ức chế miễn dịch và cắt lách không có hiệu quả. - Liều dùng: 375mg/m2/tuần x 4 tuần (4 đợt điều trị).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau-tu-mien:f5",
+   "section": "treatment_goals",
+   "text": "Sau 3 tuần không đáp ứng: phối hợp thuốc ức chế miễn dịch khác",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 50 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.1. Methylprednisolone",
+   "page": 50,
+   "quote": "Lưu ý tác dụng phụ của thuốc, có thể dùng thuốc hỗ trợ: Chống loét dạ dày, hạ huyết áp, can xi, giảm đường huyết… - Sau 3 tuần điều trị nếu không đáp ứng có thể kết hợp với các thuốc ức chế miễn dịch khác.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -349,6 +394,124 @@
    "doc": "qd-byt-1832-2022",
    "from": 48,
    "to": 52
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị thiếu máu tan máu tự miễn",
+   "for": "Hướng dẫn huyết học chung, không có mục riêng cho trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Thiếu máu, vàng da, hồng cầu lưới tăng, Coombs trực tiếp dương tính",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a4",
+      "thieu-mau-tan-mau-tu-mien:a5",
+      "thieu-mau-tan-mau-tu-mien:a7"
+     ]
+    },
+    {
+     "t": "Tìm bệnh hệ thống và u lympho",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a11"
+     ]
+    },
+    {
+     "t": "Cơn tan máu rầm rộ, đe dọa tính mạng?",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Methylprednisolon liều cao",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:f1"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Đáp ứng kém với truyền máu và corticosteroid: globulin miễn dịch tổng liều 2 g/kg (nguồn không nêu liều tối đa)",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Methylprednisolon 1–2 mg/kg/ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đáp ứng: huyết sắc tố trên 80 g/L?",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Giảm liều dần 30% mỗi tuần",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:f2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Sau 3 tuần không đáp ứng: phối hợp thuốc ức chế miễn dịch khác",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:f5"
+         ]
+        },
+        {
+         "t": "Thất bại sau 3–6 tháng hoặc phụ thuộc liều cao: xét cắt lách",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a15"
+         ]
+        },
+        {
+         "t": "Cắt lách không hiệu quả: rituximab 375 mg/m²/tuần trong 4 tuần (nguồn không nêu liều tối đa)",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a14",
+          "thieu-mau-tan-mau-tu-mien:f4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Truyền máu: chọn đơn vị phù hợp nhất, truyền chậm, theo dõi sát",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a16"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Công thức máu, hồng cầu lưới 2–3 lần mỗi tuần; Coombs 1–2 tuần một lần",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a17"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

@@ -10,6 +10,17 @@
  "codes": {},
  "claims": [
   {
+   "key": "da-hong-cau-so-sinh:f4",
+   "section": "admission",
+   "text": "Cơ sở ban đầu: chuyển tuyến, hỗ trợ nuôi con bằng sữa mẹ",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 349 · BÀI 35 ĐA HỒNG CẦU Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám, chữa bệnh › 4.2.1. Cấp khám bệnh, chữa bệnh ban đầu",
+   "page": 349,
+   "quote": "- Trẻ sơ sinh có da đỏ đậm, cần nghĩ đến bệnh đa hồng cầu - Làm xét nghiệm công thức máu, nếu hematocrit máu tĩnh mạch ≥ 65% và/ hoặc hemoglobin ≥ 22g/L thì chuyển tuyến. - Tích cực tư vấn, hỗ trợ nuôi con bằng sữa mẹ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "da-hong-cau-so-sinh:a12",
    "section": "admission",
    "text": "Chuyển cơ sở chuyên sâu khi trẻ có triệu chứng, hoặc khi đã bù đủ dịch mà sau 24 giờ hematocrit không giảm hay vẫn trên 75%.",
@@ -190,6 +201,29 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "da-hong-cau-so-sinh:f3",
+   "section": "treatment_goals",
+   "text": "Điều trị triệu chứng cấp cứu ban đầu, chuyển cấp chuyên sâu",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 349 · BÀI 35 ĐA HỒNG CẦU Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám, chữa bệnh › 4.2.2. Cấp khám bệnh, chữa bệnh cơ bản",
+   "page": 349,
+   "quote": "Nếu tiến triển thành có triệu chứng, xử trí cấp cứu ban đầu và chuyển tuyến. - Nếu đã bù đủ dịch, sau 24 giờ mà hematocrit không giảm hoặc vẫn cao >75%: xem xét chuyển cấp khám bệnh, chữa bệnh chuyên sâu. b) Trẻ sơ sinh đa hồng cầu có triệu chứng: Điều trị các triệu chứng cấp cứu ban đầu và chuyển cấp khám bệnh, chữa bệnh chuyên sâu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-hong-cau-so-sinh:f1",
+   "section": "workup",
+   "text": "Trẻ da đỏ đậm: nghĩ tới đa hồng cầu, làm công thức máu",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 349 · BÀI 35 ĐA HỒNG CẦU Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám, chữa bệnh › 4.2.1. Cấp khám bệnh, chữa bệnh ban đầu",
+   "page": 349,
+   "quote": "- Trẻ sơ sinh có da đỏ đậm, cần nghĩ đến bệnh đa hồng cầu - Làm xét nghiệm công thức máu, nếu hematocrit máu tĩnh mạch ≥ 65% và/ hoặc hemoglobin ≥ 22g/L thì chuyển tuyến. - Tích cực tư vấn, hỗ trợ nuôi con bằng sữa mẹ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "da-hong-cau-so-sinh:ab96843",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -299,6 +333,101 @@
    "doc": "qd-byt-2323-2025",
    "from": 348,
    "to": 350
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí đa hồng cầu sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trẻ da đỏ đậm: nghĩ tới đa hồng cầu, làm công thức máu",
+     "c": [
+      "da-hong-cau-so-sinh:f1"
+     ]
+    },
+    {
+     "t": "Xác định khi hematocrit tĩnh mạch ≥ 65%; mẫu mao mạch có thể cao hơn 5–10%",
+     "c": [
+      "da-hong-cau-so-sinh:ab96843",
+      "da-hong-cau-so-sinh:vn35_19"
+     ],
+     "list": [
+      {
+       "t": "Cơ sở ban đầu: chuyển tuyến, hỗ trợ nuôi con bằng sữa mẹ",
+       "c": [
+        "da-hong-cau-so-sinh:f4"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ có triệu chứng?",
+     "c": [
+      "da-hong-cau-so-sinh:a5",
+      "da-hong-cau-so-sinh:a6"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bù đủ dịch: bú mẹ sớm và đủ, có thể truyền thêm dịch",
+         "c": [
+          "da-hong-cau-so-sinh:a9"
+         ]
+        },
+        {
+         "t": "Kiểm tra lại hematocrit mỗi 6–12 giờ, ít nhất 24 giờ hoặc tới khi bình thường",
+         "c": [
+          "da-hong-cau-so-sinh:a10"
+         ]
+        },
+        {
+         "t": "Sau 24 giờ hematocrit không giảm hoặc vẫn trên 75%: chuyển cấp chuyên sâu",
+         "c": [
+          "da-hong-cau-so-sinh:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị triệu chứng cấp cứu ban đầu, chuyển cấp chuyên sâu",
+         "c": [
+          "da-hong-cau-so-sinh:f3"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Thay máu bán phần khi có chỉ định",
+         "c": [
+          "da-hong-cau-so-sinh:vn35_39_40"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi thần kinh, tim mạch, đường máu, vàng da, nhiễm khuẩn huyết, viêm ruột hoại tử",
+     "c": [
+      "da-hong-cau-so-sinh:a11"
+     ]
+    },
+    {
+     "t": "Ra viện khi hematocrit ≤ 65% và không có triệu chứng",
+     "c": [
+      "da-hong-cau-so-sinh:a14"
+     ],
+     "tone": "ok"
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

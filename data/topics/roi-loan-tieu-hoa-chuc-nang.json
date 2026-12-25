@@ -223,5 +223,95 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "dau-bung",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ đau bụng kéo dài",
+   "for": "Trẻ em và vị thành niên",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước; sơ đồ dựa trên tiêu chuẩn Rome IV và hướng dẫn quốc tế.",
+   "flow": [
+    {
+     "t": "Hỏi thời gian, tần suất đau, thói quen đi ngoài",
+     "c": [
+      "roi-loan-tieu-hoa-chuc-nang:a9",
+      "roi-loan-tieu-hoa-chuc-nang:a5"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu báo động?",
+     "c": [
+      "roi-loan-tieu-hoa-chuc-nang:a10"
+     ],
+     "list": [
+      {
+       "t": "Máu trong phân, nôn kéo dài, nuốt khó, tiêu chảy ban đêm",
+       "c": [
+        "roi-loan-tieu-hoa-chuc-nang:a10"
+       ]
+      },
+      {
+       "t": "Sụt cân, chậm lớn, sốt không rõ nguyên nhân, vàng da, đau khớp",
+       "c": [
+        "roi-loan-tieu-hoa-chuc-nang:a10"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Công thức máu, CRP, máu ẩn trong phân, xét nghiệm bệnh celiac, siêu âm bụng",
+         "c": [
+          "roi-loan-tieu-hoa-chuc-nang:a11"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đau ít nhất 4 lần mỗi tháng trong 2 tháng: đau bụng chức năng, không cần nhiều xét nghiệm",
+         "c": [
+          "roi-loan-tieu-hoa-chuc-nang:a9",
+          "roi-loan-tieu-hoa-chuc-nang:ab59836"
+         ]
+        },
+        {
+         "t": "Giải thích đau là thật nhưng không nguy hiểm, giữ sinh hoạt bình thường",
+         "c": [
+          "roi-loan-tieu-hoa-chuc-nang:a6"
+         ],
+         "tone": "ok"
+        },
+        {
+         "t": "Liệu pháp thôi miên, liệu pháp nhận thức – hành vi",
+         "c": [
+          "roi-loan-tieu-hoa-chuc-nang:a12"
+         ]
+        },
+        {
+         "t": "Hội chứng ruột kích thích: chất xơ hòa tan",
+         "c": [
+          "roi-loan-tieu-hoa-chuc-nang:a13"
+         ]
+        },
+        {
+         "t": "Thuốc chỉ cân nhắc, chứng cứ thấp",
+         "c": [
+          "roi-loan-tieu-hoa-chuc-nang:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

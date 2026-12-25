@@ -10,6 +10,24 @@
  "codes": {},
  "claims": [
   {
+   "key": "viem-than-do-viem-mao-mach-iga:f1",
+   "section": "classification",
+   "text": "Trung bình: hình liềm dưới 50% và mức lọc bình thường, hoặc protein niệu nặng kéo dài",
+   "doc": "nhitw-2020",
+   "locator": "tr. 57 · VIÊM THẬN TRONG VIÊM MAO MẠCH DỊ ỨNG › 2. TIẾP CẬN CHẨN ĐOÁN › 2.2. Chẩn đoán mức độ tổn thương thận › 2.2.2. Mức độ tổn thương thận",
+   "page": 57,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-do-viem-mao-mach-iga:f2",
+   "section": "classification",
+   "text": "Nặng: hình liềm từ 50% và mức lọc ≤ 80, hoặc protein niệu nặng kéo dài",
+   "doc": "nhitw-2020",
+   "locator": "tr. 57 · VIÊM THẬN TRONG VIÊM MAO MẠCH DỊ ỨNG › 2. TIẾP CẬN CHẨN ĐOÁN › 2.2. Chẩn đoán mức độ tổn thương thận › 2.2.2. Mức độ tổn thương thận",
+   "page": 57,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-than-do-viem-mao-mach-iga:a4",
    "section": "classification",
    "text": "Protein niệu nhẹ khi tỷ số protein/creatinin niệu từ 50 đến dưới 100 mg/mmol, trung bình từ 100 đến dưới 200 mg/mmol, nặng từ 200 mg/mmol.",
@@ -103,6 +121,34 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-than-do-viem-mao-mach-iga:f3",
+   "section": "treatment_goals",
+   "text": "Prednison uống",
+   "doc": "nhitw-2020",
+   "locator": "tr. 58 · VIÊM THẬN TRONG VIÊM MAO MẠCH DỊ ỨNG › 4. ĐIỀU TRỊ › 4.1. Thuốc ức chế miễn dịch",
+   "page": 58,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-do-viem-mao-mach-iga:f4",
+   "section": "treatment_goals",
+   "text": "Prednison uống, có thể kèm methylprednisolon tĩnh mạch",
+   "doc": "nhitw-2020",
+   "locator": "tr. 58 · VIÊM THẬN TRONG VIÊM MAO MẠCH DỊ ỨNG › 4. ĐIỀU TRỊ › 4.1. Thuốc ức chế miễn dịch",
+   "page": 58,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-than-do-viem-mao-mach-iga:f5",
+   "section": "treatment_goals",
+   "text": "Methylprednisolon tĩnh mạch kèm cyclophosphamid tĩnh mạch hoặc mycophenolat",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 58 · VIÊM THẬN TRONG VIÊM MAO MẠCH DỊ ỨNG › 4. ĐIỀU TRỊ › 4.1. Thuốc ức chế miễn dịch",
+   "page": 58,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-than-do-viem-mao-mach-iga:a8",
    "section": "warning",
    "text": "Không dùng thuốc chống viêm không steroid khi đang xuất huyết tiêu hóa hoặc có protein niệu.",
@@ -181,6 +227,133 @@
    "doc": "nhitw-2020",
    "from": 56,
    "to": 59
+  }
+ ],
+ "figures": [
+  {
+   "id": "theo-muc-do",
+   "kind": "TREATMENT",
+   "title": "Theo dõi và điều trị tổn thương thận trong viêm mao mạch IgA",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Theo phác đồ của Bệnh viện Nhi Trung ương, không phải hướng dẫn quốc gia. Liều thuốc ức chế miễn dịch xem văn bản gốc.",
+   "flow": [
+    {
+     "t": "Xét nghiệm nước tiểu, tỷ số protein/creatinin niệu, mức lọc cầu thận",
+     "c": [
+      "viem-than-do-viem-mao-mach-iga:a4",
+      "viem-than-do-viem-mao-mach-iga:a5"
+     ]
+    },
+    {
+     "t": "Protein niệu và mức lọc cầu thận?",
+     "c": [
+      "viem-than-do-viem-mao-mach-iga:a4",
+      "viem-than-do-viem-mao-mach-iga:a5"
+     ],
+     "if": [
+      {
+       "a": "Không có protein niệu",
+       "then": [
+        {
+         "t": "Theo dõi huyết áp và nước tiểu trong 12 tháng",
+         "c": [
+          "viem-than-do-viem-mao-mach-iga:rkhen2"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Kéo dài, hoặc nặng, hoặc mức lọc cầu thận ≤ 80 mL/phút/1,73 m²",
+       "then": [
+        {
+         "t": "Sinh thiết thận",
+         "c": [
+          "viem-than-do-viem-mao-mach-iga:a5"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Mức độ tổn thương thận?",
+         "c": [
+          "viem-than-do-viem-mao-mach-iga:a5"
+         ],
+         "list": [
+          {
+           "t": "Trung bình: hình liềm dưới 50% và mức lọc bình thường, hoặc protein niệu nặng kéo dài",
+           "c": [
+            "viem-than-do-viem-mao-mach-iga:f1"
+           ]
+          },
+          {
+           "t": "Nặng: hình liềm từ 50% và mức lọc ≤ 80, hoặc protein niệu nặng kéo dài",
+           "c": [
+            "viem-than-do-viem-mao-mach-iga:f2"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Nhẹ",
+           "then": [
+            {
+             "t": "Prednison uống",
+             "c": [
+              "viem-than-do-viem-mao-mach-iga:f3"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Trung bình",
+           "then": [
+            {
+             "t": "Prednison uống, có thể kèm methylprednisolon tĩnh mạch",
+             "c": [
+              "viem-than-do-viem-mao-mach-iga:f4"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Nặng",
+           "then": [
+            {
+             "t": "Methylprednisolon tĩnh mạch kèm cyclophosphamid tĩnh mạch hoặc mycophenolat",
+             "c": [
+              "viem-than-do-viem-mao-mach-iga:f5"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Protein niệu kéo dài: enalapril 0,08 mg/kg/ngày, tối đa 1 mg/kg/ngày hoặc 40 mg",
+     "c": [
+      "viem-than-do-viem-mao-mach-iga:a6"
+     ]
+    },
+    {
+     "t": "Không dùng thuốc chống viêm không steroid khi xuất huyết tiêu hóa hoặc có protein niệu",
+     "c": [
+      "viem-than-do-viem-mao-mach-iga:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Ăn nhạt, hạn chế dịch khi phù",
+     "c": [
+      "viem-than-do-viem-mao-mach-iga:a9"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

@@ -283,6 +283,14 @@
    "doc": "pmid-30725668",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f1",
+   "section": "treatment_goals",
+   "text": "Phối hợp vitamin K: huyết tương bù ngay yếu tố đông máu, còn vitamin K cần vài giờ mới có tác dụng",
+   "doc": "pmid-30725668",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -357,6 +365,86 @@
    "doc": "qd-byt-2323-2025",
    "from": 351,
    "to": 358
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí chảy máu nghi do thiếu vitamin K",
+   "for": "Trẻ sơ sinh và nhũ nhi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trẻ khỏe, tiểu cầu bình thường, PT và aPTT kéo dài: gợi ý thiếu vitamin K",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:vn36_79"
+     ]
+    },
+    {
+     "t": "Hỏi dự phòng vitamin K, bú mẹ hoàn toàn, thuốc mẹ dùng khi mang thai",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a4",
+      "xuat-huyet-do-thieu-vitamin-k:vn36_7"
+     ]
+    },
+    {
+     "t": "Chảy máu nặng, đe dọa tính mạng?",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:vn36_112"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Truyền huyết tương",
+         "c": [
+          "xuat-huyet-do-thieu-vitamin-k:vn36_112"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Phối hợp vitamin K: huyết tương bù ngay yếu tố đông máu, còn vitamin K cần vài giờ mới có tác dụng",
+         "c": [
+          "xuat-huyet-do-thieu-vitamin-k:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Vitamin K1 tĩnh mạch 250–300 µg/kg (nguồn không nêu liều tối đa)",
+         "c": [
+          "xuat-huyet-do-thieu-vitamin-k:vn36_111"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "PT trở lại bình thường trong 2–4 giờ sau vitamin K ủng hộ chẩn đoán",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a13"
+     ]
+    },
+    {
+     "t": "Tìm bệnh nền: bệnh gan mật, kém hấp thu, tiêu chảy kéo dài, kháng sinh gần đây",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a14"
+     ]
+    },
+    {
+     "t": "Phòng bệnh: tiêm bắp 1 mg vitamin K1 trong 6 giờ sau sinh; 0,5 mg nếu đến 1 500 g",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:vn36_126"
+     ],
+     "tone": "ok"
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

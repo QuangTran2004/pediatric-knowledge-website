@@ -201,5 +201,88 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Bao quy đầu chưa tuột được",
+   "for": "Trẻ trai",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước; sơ đồ dựa trên y văn.",
+   "flow": [
+    {
+     "t": "Không bao giờ cố tuột bao quy đầu",
+     "c": [
+      "hep-bao-quy-dau:rkthe1"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bí tiểu, sưng đỏ kèm sốt, đầu dương vật xanh hoặc đen?",
+     "c": [
+      "hep-bao-quy-dau:rkthe3"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá khẩn",
+         "c": [
+          "hep-bao-quy-dau:rkthe3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Lỗ bao quy đầu có sẹo?",
+         "c": [
+          "hep-bao-quy-dau:a10",
+          "hep-bao-quy-dau:a11"
+         ],
+         "if": [
+          {
+           "a": "Không: mở ra như bông hoa khi kéo nhẹ",
+           "then": [
+            {
+             "t": "Hẹp sinh lý: không cần điều trị, giải thích sẽ tự hết",
+             "c": [
+              "hep-bao-quy-dau:a6",
+              "hep-bao-quy-dau:rkthe0"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Có: nhạt màu, sẹo, lỗ hẹp",
+           "then": [
+            {
+             "t": "Corticosteroid bôi 4–8 tuần có thể giúp khỏi (chứng cứ thấp)",
+             "c": [
+              "hep-bao-quy-dau:a12"
+             ]
+            },
+            {
+             "t": "Cắt bao quy đầu là điều trị ưu tiên cho hẹp bệnh lý",
+             "c": [
+              "hep-bao-quy-dau:a7"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

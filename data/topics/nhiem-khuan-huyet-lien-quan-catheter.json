@@ -73,6 +73,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-khuan-huyet-lien-quan-catheter:f1",
+   "section": "treatment_goals",
+   "text": "Oxacilin hoặc vancomycin phối hợp gentamicin",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 182 · NHIỄM KHUẨN HUYẾT TRÊN BỆNH NHÂN ĐẶT CATHETER MẠCH MÁU › 6. ĐIỀU TRỊ",
+   "page": 182,
+   "quote": "- Thời gian điều trị kháng sinh từ 10 -14 ngày. ● Kháng sinh - Tụ cầu: Oxacilin hoặc Vancomycin phối hợp Gentamycin. - Vi khuẩn Gr (-): + Cephalosporin thế hệ 3 (Cefotaxim hoặc Ceftriaxon) hoặc Ceftazidin. + hoặc Quinolon (Ciprofloxacin/Pefloxacin). + hoặc Carbapenem (Imipenem/Meropenem). + hoặc Ticarcillin –clavulanic hoặc Cefoperazon – Sulbactam. - Phối hợp với Aminoglycosid (Amikacin). - Nấm: Amphotericin B hoặc Fluconazon trong 2 tuần. ● Rút bỏ ngay Catheter, chích Catheter nơi khác nếu cần. ● Chăm sóc vết nhiễm khuẩn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet-lien-quan-catheter:f2",
+   "section": "treatment_goals",
+   "text": "Cephalosporin thế hệ 3, quinolon hoặc carbapenem",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 182 · NHIỄM KHUẨN HUYẾT TRÊN BỆNH NHÂN ĐẶT CATHETER MẠCH MÁU › 6. ĐIỀU TRỊ",
+   "page": 182,
+   "quote": "- Thời gian điều trị kháng sinh từ 10 -14 ngày. ● Kháng sinh - Tụ cầu: Oxacilin hoặc Vancomycin phối hợp Gentamycin. - Vi khuẩn Gr (-): + Cephalosporin thế hệ 3 (Cefotaxim hoặc Ceftriaxon) hoặc Ceftazidin. + hoặc Quinolon (Ciprofloxacin/Pefloxacin). + hoặc Carbapenem (Imipenem/Meropenem). + hoặc Ticarcillin –clavulanic hoặc Cefoperazon – Sulbactam. - Phối hợp với Aminoglycosid (Amikacin). - Nấm: Amphotericin B hoặc Fluconazon trong 2 tuần. ● Rút bỏ ngay Catheter, chích Catheter nơi khác nếu cần. ● Chăm sóc vết nhiễm khuẩn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-khuan-huyet-lien-quan-catheter:a3",
    "section": "clinical",
    "text": "Hay gặp nhất là sốt và rét run.",
@@ -223,6 +245,85 @@
    "doc": "qd-byt-3312-2015",
    "from": 181,
    "to": 184
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Trẻ có ống thông mạch máu bị sốt",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt, rét run; trẻ nhỏ có thể tụt huyết áp, rối loạn ý thức",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a3",
+      "nhiem-khuan-huyet-lien-quan-catheter:a4"
+     ]
+    },
+    {
+     "t": "Cấy máu cặp: một mẫu từ ống thông, một mẫu tĩnh mạch ngoại vi",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a6"
+     ]
+    },
+    {
+     "t": "Kháng sinh ngay trong khi chờ kết quả, phủ cả Gram dương và Gram âm",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a9"
+     ]
+    },
+    {
+     "t": "Vi khuẩn?",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a8"
+     ],
+     "if": [
+      {
+       "a": "Tụ cầu",
+       "then": [
+        {
+         "t": "Oxacilin hoặc vancomycin phối hợp gentamicin",
+         "c": [
+          "nhiem-khuan-huyet-lien-quan-catheter:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Gram âm",
+       "then": [
+        {
+         "t": "Cephalosporin thế hệ 3, quinolon hoặc carbapenem",
+         "c": [
+          "nhiem-khuan-huyet-lien-quan-catheter:f2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Rút ống thông: cấy đầu ống ngay lúc rút",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:vn27"
+     ]
+    },
+    {
+     "t": "Thời gian kháng sinh 10–14 ngày",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:vn29"
+     ]
+    },
+    {
+     "t": "Hằng ngày đánh giá còn cần ống thông không",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:vn57"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

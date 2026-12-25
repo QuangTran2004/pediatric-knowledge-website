@@ -229,5 +229,81 @@
    "to": 372
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Trẻ nuôi dưỡng tĩnh mạch kéo dài bị vàng da",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Theo phác đồ của Bệnh viện Nhi Trung ương, không phải hướng dẫn quốc gia.",
+   "flow": [
+    {
+     "t": "Vàng da, phân nhạt màu, bilirubin trực tiếp tăng",
+     "c": [
+      "benh-gan-do-nuoi-duong-tinh-mach:vc10",
+      "benh-gan-do-nuoi-duong-tinh-mach:a4"
+     ]
+    },
+    {
+     "t": "Kiểm tra catheter và cấy máu tìm nhiễm trùng",
+     "c": [
+      "benh-gan-do-nuoi-duong-tinh-mach:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Loại trừ teo đường mật, nang ống mật chủ, viêm gan virus, thuốc, rối loạn chuyển hóa",
+     "c": [
+      "benh-gan-do-nuoi-duong-tinh-mach:a6"
+     ]
+    },
+    {
+     "t": "Cho ăn đường tiêu hóa đủ được không?",
+     "c": [
+      "benh-gan-do-nuoi-duong-tinh-mach:vc23"
+     ],
+     "if": [
+      {
+       "a": "Được",
+       "then": [
+        {
+         "t": "Hạn chế nuôi dưỡng tĩnh mạch, ăn đường tiêu hóa càng sớm càng tốt",
+         "c": [
+          "benh-gan-do-nuoi-duong-tinh-mach:vc23"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Giảm lipid tĩnh mạch, không quá 0,5 g/kg/ngày",
+         "c": [
+          "benh-gan-do-nuoi-duong-tinh-mach:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Acid ursodeoxycholic 10–30 mg/kg/ngày (nguồn không nêu liều tối đa)",
+     "c": [
+      "benh-gan-do-nuoi-duong-tinh-mach:a9"
+     ]
+    },
+    {
+     "t": "Có thể tiến triển tới xơ gan, suy gan",
+     "c": [
+      "benh-gan-do-nuoi-duong-tinh-mach:a10"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

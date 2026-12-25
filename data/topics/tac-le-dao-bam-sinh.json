@@ -237,5 +237,85 @@
    "to": 27
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Trẻ nhỏ chảy nước mắt, có ghèn",
+   "for": "Trẻ sơ sinh và nhũ nhi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Loại trừ viêm kết mạc, xước giác mạc, glôcôm",
+     "c": [
+      "tac-le-dao-bam-sinh:a6"
+     ]
+    },
+    {
+     "t": "Vùng túi lệ sưng, nóng, đỏ?",
+     "c": [
+      "tac-le-dao-bam-sinh:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Viêm túi lệ cấp: điều trị nội khoa hết nhiễm trùng trước, sau đó mới can thiệp",
+         "c": [
+          "tac-le-dao-bam-sinh:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Day vùng túi lệ 2–3 lần mỗi ngày, lau sạch mi bằng nước ấm",
+         "c": [
+          "tac-le-dao-bam-sinh:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Còn chảy nước mắt lúc 6–10 tháng tuổi?",
+     "c": [
+      "tac-le-dao-bam-sinh:a8"
+     ],
+     "if": [
+      {
+       "a": "Còn",
+       "then": [
+        {
+         "t": "Thông lệ đạo",
+         "c": [
+          "tac-le-dao-bam-sinh:a8",
+          "tac-le-dao-bam-sinh:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hết",
+       "then": [
+        {
+         "t": "Không cần thông lệ đạo",
+         "c": [
+          "tac-le-dao-bam-sinh:a8"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

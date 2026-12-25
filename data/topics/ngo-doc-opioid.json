@@ -38,6 +38,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-opioid:f5",
+   "section": "labs",
+   "text": "Xét nghiệm opiat nước tiểu, khí máu, đường máu, điện giải, CK",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 196 · NGỘ ĐỘC MA TÚY NHÓM ÔPI › 3. CHẨN ĐOÁN › 3.2. Cận lâm sàng",
+   "page": 196,
+   "quote": "Khi bệnh nhân vào viện, lấy mẫu máu làm công thức máu, khí máu động mạch, glucose, urê, creatinin, GPT, GOT, CK, điện giải, barbiturat, các thuốc an thần khác, kháng nguyên và kháng thể của virus viêm gan. […] Lấy nước tiểu để xét nghiệm opiat.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f7",
+   "section": "monitoring",
+   "text": "Theo dõi liên tục điện tim",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 197 · NGỘ ĐỘC MA TÚY NHÓM ÔPI › 4. ĐIỀU TRỊ › 4.2 Điều trị cụ thể › 4.2.1. Hồi sức",
+   "page": 197,
+   "quote": "Theo dõi liên tục điện tim.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-opioid:vn65",
    "section": "pharm",
    "dimension": "antidote",
@@ -47,6 +69,51 @@
    "locator": "tr. 197",
    "page": 197,
    "quote": "Hồi sức hô hấp và sử dụng thuốc giải độc đặc hiệu naloxon là các điều trị cơ bản",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f1",
+   "section": "treatment_goals",
+   "text": "Hồi sức hô hấp: bóp bóng oxy, đặt nội khí quản, thở máy",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 197 · NGỘ ĐỘC MA TÚY NHÓM ÔPI › 4. ĐIỀU TRỊ › 4.2 Điều trị cụ thể › 4.2.1. Hồi sức",
+   "page": 197,
+   "quote": "Hồi sức hô hấp: bóp bóng oxy, đặt NKQ thở máy.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f2",
+   "section": "treatment_goals",
+   "text": "Truyền tĩnh mạch naloxon",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 198 · NGỘ ĐỘC MA TÚY NHÓM ÔPI › 4. ĐIỀU TRỊ › 4.2 Điều trị cụ thể › 4.2.2. Thuốc giải độc đặc hiệu: naloxon",
+   "page": 198,
+   "quote": "Nếu có đáp ứng, bắt đầu truyền tĩnh mạch naloxon. - Phác đồ liều truyền tĩnh mạch liên tục để hồi phục tác dụng giảm đau gây ngủ đã được Goldfrank và cộng sự đề xuất.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f3",
+   "section": "treatment_goals",
+   "text": "Tiêm lại cách 15 phút tới khi tỉnh, thở được hoặc không cải thiện thêm",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 198 · NGỘ ĐỘC MA TÚY NHÓM ÔPI › 4. ĐIỀU TRỊ › 4.2 Điều trị cụ thể › 4.2.2. Thuốc giải độc đặc hiệu: naloxon",
+   "page": 198,
+   "quote": "Nếu có đáp ứng 1 phần, tiêm TM cách 15 phút cho tới khi bệnh nhân tỉnh, thở được hoặc không có cải thiện thêm.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f4",
+   "section": "treatment_goals",
+   "text": "Tụt huyết áp: vận mạch; không truyền nhiều dịch khi phù phổi",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 197 · NGỘ ĐỘC MA TÚY NHÓM ÔPI › 4. ĐIỀU TRỊ › 4.2 Điều trị cụ thể › 4.2.1. Hồi sức",
+   "page": 197,
+   "quote": "Dùng vận mạch cho các bệnh nhân tụt HA. […] Không truyền nhiều dịch ở bệnh nhân phù phổi.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -167,6 +234,104 @@
    "doc": "qd-byt-3610-2015",
    "from": 194,
    "to": 198
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc opioid",
+   "for": "Trẻ em; quy trình theo hướng dẫn chung của Bộ Y tế, liều trẻ em theo y văn",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Lơ mơ hoặc không đáp ứng, đồng tử co nhỏ, thở yếu",
+     "c": [
+      "ngo-doc-opioid:vn63",
+      "ngo-doc-opioid:ab220212"
+     ]
+    },
+    {
+     "t": "Hồi sức hô hấp: bóp bóng oxy, đặt nội khí quản, thở máy",
+     "c": [
+      "ngo-doc-opioid:f1"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Naloxon: trẻ dưới 5 tuổi hoặc dưới 20 kg 0,1 mg/kg (nguồn không nêu liều tối đa)",
+     "c": [
+      "ngo-doc-opioid:a7"
+     ]
+    },
+    {
+     "t": "Đáp ứng với naloxon?",
+     "c": [
+      "ngo-doc-opioid:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Truyền tĩnh mạch naloxon",
+         "c": [
+          "ngo-doc-opioid:f2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Một phần",
+       "then": [
+        {
+         "t": "Tiêm lại cách 15 phút tới khi tỉnh, thở được hoặc không cải thiện thêm",
+         "c": [
+          "ngo-doc-opioid:f3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghĩ tới dùng kèm chất khác",
+         "c": [
+          "ngo-doc-opioid:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tụt huyết áp: vận mạch; không truyền nhiều dịch khi phù phổi",
+     "c": [
+      "ngo-doc-opioid:f4"
+     ]
+    },
+    {
+     "t": "Xét nghiệm opiat nước tiểu, khí máu, đường máu, điện giải, CK",
+     "c": [
+      "ngo-doc-opioid:f5"
+     ]
+    },
+    {
+     "t": "Theo dõi trong viện 24–48 giờ",
+     "c": [
+      "ngo-doc-opioid:vn67"
+     ],
+     "list": [
+      {
+       "t": "Theo dõi liên tục điện tim",
+       "c": [
+        "ngo-doc-opioid:f7"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

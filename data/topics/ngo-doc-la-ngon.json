@@ -243,6 +243,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-la-ngon:f1",
+   "section": "treatment_goals",
+   "text": "Khai thông đường thở, oxy; đặt nội khí quản, bóp bóng hoặc thở máy",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 160 · NGỘ ĐỘC LÁ NGÓN › 4. XỬ TRÍ › 4.2. Các biện pháp cụ thể › 4.2.2. Điều trị triệu chứng:",
+   "page": 160,
+   "quote": "Suy hô hấp: - Đảm bảo đường thở thông thoáng (ngửa đầu, nhấc cằm, hút đờm rãi), thở ôxy hoặc nếu cần bóp bóng mask với ôxy 100đ%. - Đặt nội khí quản cho bệnh nhân. […] Bóp bóng qua nội khí quản với ôxy 100% hoặc thở máy. b.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-la-ngon:f3",
+   "section": "treatment_goals",
+   "text": "Vừa ăn xong, tỉnh: gây nôn bằng cách kích thích họng, không dùng thuốc",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 159 · NGỘ ĐỘC LÁ NGÓN › 4. XỬ TRÍ › 4.2. Các biện pháp cụ thể › 4.2.1. Các biện pháp hạn chế hấp thu",
+   "page": 159,
+   "quote": "Gây nôn: - Tiến hành khi bệnh nhân mới ăn xong, bệnh nhân tỉnh, hợp tác. […] Chỉ dùng biện pháp cơ học (kích thích họng), không dùng thuốc gây nôn vì đến khi thuốc có tác dụng, bệnh nhân nôn thì có thể bệnh nhân bị liệt hầu họng, co giật rất dễ sặc phổi. - Cho bệnh nhân uống nước, khi thấy bắt đầu no thì gây nôn, tổng cộng 1-2 lít. b.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-la-ngon:a14",
    "section": "treatment_goals",
    "text": "Ưu tiên kiểm soát hô hấp, cắt cơn co giật và ổn định tuần hoàn trước các biện pháp khác.",
@@ -264,6 +286,17 @@
    "locator": "tr. 160",
    "page": 160,
    "quote": "Các biện pháp điều trị hỗ trợ là quan trọng, không có thuốc giải độc đặc hiệu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-la-ngon:f4",
+   "section": "warning",
+   "text": "Tốc độ tiêm không quá 5 mg/phút",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 160 · NGỘ ĐỘC LÁ NGÓN › 4. XỬ TRÍ › 4.2. Các biện pháp cụ thể › 4.2.2. Điều trị triệu chứng:",
+   "page": 160,
+   "quote": "Tốc độ tiêm tối đa 5mg/phút.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   }
@@ -337,6 +370,106 @@
    "doc": "qd-byt-3610-2015",
    "from": 156,
    "to": 163
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc lá ngón",
+   "for": "Mọi lứa tuổi; ghi liều cho trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Kiểm soát hô hấp, cắt cơn co giật, ổn định tuần hoàn trước mọi biện pháp khác",
+     "c": [
+      "ngo-doc-la-ngon:a14"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Suy hô hấp, hôn mê hoặc co giật?",
+     "c": [
+      "ngo-doc-la-ngon:a8",
+      "ngo-doc-la-ngon:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khai thông đường thở, oxy; đặt nội khí quản, bóp bóng hoặc thở máy",
+         "c": [
+          "ngo-doc-la-ngon:f1"
+         ]
+        },
+        {
+         "t": "Co giật: diazepam 0,2–0,5 mg/kg/lần tiêm tĩnh mạch, nhắc lại sau 5 phút nếu còn co giật (nguồn không nêu liều tối đa)",
+         "c": [
+          "ngo-doc-la-ngon:a17"
+         ],
+         "list": [
+          {
+           "t": "Tốc độ tiêm không quá 5 mg/phút",
+           "c": [
+            "ngo-doc-la-ngon:f4"
+           ]
+          },
+          {
+           "t": "Không có đường tĩnh mạch: midazolam 0,2 mg/kg tiêm bắp, tối đa 7 mg",
+           "c": [
+            "ngo-doc-la-ngon:a18"
+           ]
+          },
+          {
+           "t": "Không cắt được cơn: phenobarbital 15–20 mg/kg tĩnh mạch chậm; nguồn ghi chưa xác định được liều tối đa",
+           "c": [
+            "ngo-doc-la-ngon:a19"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Vừa ăn xong, tỉnh: gây nôn bằng cách kích thích họng, không dùng thuốc",
+         "c": [
+          "ngo-doc-la-ngon:f3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ăn trong vòng 6 giờ: rửa dạ dày sau khi đã xử trí co giật, suy hô hấp",
+     "c": [
+      "ngo-doc-la-ngon:a15"
+     ]
+    },
+    {
+     "t": "Than hoạt 1 g/kg sau rửa dạ dày (nguồn không nêu liều tối đa)",
+     "c": [
+      "ngo-doc-la-ngon:a16"
+     ]
+    },
+    {
+     "t": "Không dùng than hoạt khi đang co giật, suy hô hấp hoặc hôn mê chưa đặt nội khí quản",
+     "c": [
+      "ngo-doc-la-ngon:a16"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Theo dõi co giật, nhịp tim chậm, liệt cơ",
+     "c": [
+      "ngo-doc-la-ngon:vn81"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

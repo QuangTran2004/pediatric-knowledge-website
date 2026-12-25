@@ -107,6 +107,24 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "cham-phat-trien-ngon-ngu:f1",
+   "section": "nonpharm",
+   "text": "Can thiệp tâm lý phối hợp ngôn ngữ trị liệu và gia đình",
+   "doc": "nhitw-2020",
+   "locator": "tr. 504 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ CHẬM PHÁT TRIỂN NGÔN NGỮ Ở TRẺ EM › 4. ĐIỀU TRỊ › 4.2. Điều trị cụ thể › 4.2.2. Điều trị cụ thể cho trẻ chậm phát triển ngôn ngữ trên trẻ rối loạn phổ",
+   "page": 504,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cham-phat-trien-ngon-ngu:f2",
+   "section": "nonpharm",
+   "text": "Chậm ngôn ngữ đơn thuần: ngôn ngữ trị liệu theo mục tiêu",
+   "doc": "nhitw-2020",
+   "locator": "tr. 504 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ CHẬM PHÁT TRIỂN NGÔN NGỮ Ở TRẺ EM › 4. ĐIỀU TRỊ › 4.2. Điều trị cụ thể › 4.2.1. Điều trị cụ thể cho trẻ chậm phát triển ngôn ngữ đơn thuần",
+   "page": 504,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "cham-phat-trien-ngon-ngu:a8",
    "section": "nonpharm",
    "text": "Trẻ khiếm thính phải dùng thiết bị trợ thính phù hợp trước khi can thiệp ngôn ngữ.",
@@ -220,6 +238,87 @@
    "doc": "qd-byt-359-2023",
    "from": 234,
    "to": 238
+  }
+ ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ chậm nói, chậm ngôn ngữ",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Theo phác đồ của Bệnh viện Nhi Trung ương, không phải hướng dẫn quốc gia.",
+   "flow": [
+    {
+     "t": "Dấu hiệu chậm: 9 tháng không bập bẹ, 15 tháng chưa nói từ đầu tiên, 24 tháng chưa ghép từ",
+     "c": [
+      "cham-phat-trien-ngon-ngu:a2"
+     ]
+    },
+    {
+     "t": "Đo thính lực, đánh giá tâm lý, ngôn ngữ và phát triển",
+     "c": [
+      "cham-phat-trien-ngon-ngu:a4"
+     ]
+    },
+    {
+     "t": "Kết quả?",
+     "c": [
+      "cham-phat-trien-ngon-ngu:a5",
+      "cham-phat-trien-ngon-ngu:a6"
+     ],
+     "if": [
+      {
+       "a": "Nghe kém",
+       "then": [
+        {
+         "t": "Dùng thiết bị trợ thính phù hợp trước khi can thiệp ngôn ngữ",
+         "c": [
+          "cham-phat-trien-ngon-ngu:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Rối loạn phổ tự kỷ hoặc tăng động giảm chú ý",
+       "then": [
+        {
+         "t": "Can thiệp tâm lý phối hợp ngôn ngữ trị liệu và gia đình",
+         "c": [
+          "cham-phat-trien-ngon-ngu:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thính lực và tâm lý bình thường",
+       "then": [
+        {
+         "t": "Chậm ngôn ngữ đơn thuần: ngôn ngữ trị liệu theo mục tiêu",
+         "c": [
+          "cham-phat-trien-ngon-ngu:a5",
+          "cham-phat-trien-ngon-ngu:f2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Can thiệp theo tuổi phát triển, cha mẹ tham gia tích cực",
+     "c": [
+      "cham-phat-trien-ngon-ngu:vnu234_74",
+      "cham-phat-trien-ngon-ngu:a7"
+     ]
+    },
+    {
+     "t": "Đánh giá lại sau mỗi 3 tháng",
+     "c": [
+      "cham-phat-trien-ngon-ngu:a9"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

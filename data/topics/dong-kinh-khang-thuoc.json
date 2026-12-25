@@ -106,6 +106,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dong-kinh-khang-thuoc:f1",
+   "section": "nonpharm",
+   "text": "Thống nhất giữa bác sĩ thần kinh, bác sĩ dinh dưỡng và gia đình",
+   "doc": "qd-byt-2988-2025",
+   "locator": "tr. 20 · PHẦN II. CHẾ ĐỘ DINH DƯỠNG SINH CETON CHO BỆNH ĐỘNG KINH KHÁNG THUỐC Ở TRẺ EM › 3. Nguyên tắc về chế độ DD sinh ceton để điều trị bệnh động kinh kháng thuốc › 3.2. Hướng dẫn thực hiện chế độ dinh dưỡng sinh ceton để điều trị bệnh",
+   "page": 20,
+   "quote": "Hiệu quả đáp ứng phụ thuộc thể bệnh (Theo Bảng 6). • Chỉ định và chống chỉ định − Đối với người bệnh được chẩn đoán là động kinh kháng thuốc theo tiêu chuẩn của ILAE áp dụng từ 2009, cần có sự thống nhất giữa bác sĩ thần kinh, bác sĩ dinh dưỡng và sự phối hợp của gia đình để tiến hành chế độ dinh dưỡng sinh ceton. − Trong một số trường hợp đặc biệt, chế độ dinh dưỡng sinh ceton cần được xem xét để áp dụng điều trị sớm hơn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dong-kinh-khang-thuoc:a11",
    "section": "nonpharm",
    "text": "Đáp ứng tốt với chế độ ăn sinh ceton: hội chứng Angelman, Dravet, Doose, thiếu protein vận chuyển glucose (GLUT-I), thiếu pyruvat dehydrogenase, phức hợp xơ cứng củ.",
@@ -409,6 +420,111 @@
          "t": "Kiểm tra lại chẩn đoán, lựa chọn và tuân thủ thuốc",
          "c": [
           "dong-kinh-khang-thuoc:vnz1_6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sinh-ceton",
+   "kind": "TREATMENT",
+   "title": "Chế độ ăn sinh ceton ở trẻ động kinh kháng thuốc",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Thống nhất giữa bác sĩ thần kinh, bác sĩ dinh dưỡng và gia đình",
+     "c": [
+      "dong-kinh-khang-thuoc:f1"
+     ]
+    },
+    {
+     "t": "Có chống chỉ định?",
+     "c": [
+      "dong-kinh-khang-thuoc:a10"
+     ],
+     "list": [
+      {
+       "t": "Rối loạn oxy hóa acid béo, thiếu pyruvat carboxylase",
+       "c": [
+        "dong-kinh-khang-thuoc:a10"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không áp dụng",
+         "c": [
+          "dong-kinh-khang-thuoc:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bắt đầu tại bệnh viện, tỷ lệ 1:1 hoặc 2:1 rồi tăng dần",
+         "c": [
+          "dong-kinh-khang-thuoc:a12"
+         ]
+        },
+        {
+         "t": "Đường máu trước bữa ăn 4 lần mỗi ngày, ceton máu 2 lần mỗi ngày",
+         "c": [
+          "dong-kinh-khang-thuoc:a13"
+         ]
+        },
+        {
+         "t": "Nôn, lờ đờ: nghĩ tới toan chuyển hóa",
+         "c": [
+          "dong-kinh-khang-thuoc:a14"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Đánh giá sau 3–6 tháng",
+         "c": [
+          "dong-kinh-khang-thuoc:a15"
+         ]
+        },
+        {
+         "t": "Hiệu quả?",
+         "c": [
+          "dong-kinh-khang-thuoc:a15",
+          "dong-kinh-khang-thuoc:a16"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Duy trì 1–2 năm rồi đánh giá tiếp",
+             "c": [
+              "dong-kinh-khang-thuoc:a15"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Số cơn tăng, đã loại trừ nguyên nhân khác",
+           "then": [
+            {
+             "t": "Dừng sớm",
+             "c": [
+              "dong-kinh-khang-thuoc:a16"
+             ]
+            }
+           ]
+          }
          ]
         }
        ]

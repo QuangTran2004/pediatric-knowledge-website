@@ -201,5 +201,90 @@
    "to": 71
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc carbamat",
+   "for": "Trẻ em; liều theo y văn",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đưa ra khỏi vùng hơi độc, người cứu hộ mang phương tiện phòng hộ",
+     "c": [
+      "ngo-doc-carbamat:vn41",
+      "ngo-doc-carbamat:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Khử độc da càng sớm càng tốt",
+     "c": [
+      "ngo-doc-carbamat:a8"
+     ]
+    },
+    {
+     "t": "Có hội chứng cường cholin?",
+     "c": [
+      "ngo-doc-carbamat:vn32",
+      "ngo-doc-carbamat:vn13"
+     ],
+     "list": [
+      {
+       "t": "Co đồng tử, co thắt phế quản, co thắt ruột và bàng quang",
+       "c": [
+        "ngo-doc-carbamat:vn13"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị ngay, không chờ xét nghiệm",
+         "c": [
+          "ngo-doc-carbamat:a5"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Atropin tĩnh mạch liều đầu 0,05 mg/kg, tối thiểu 0,1 mg (nguồn không nêu liều tối đa)",
+         "c": [
+          "ngo-doc-carbamat:a10"
+         ],
+         "list": [
+          {
+           "t": "Chỉnh theo dấu hiệu thấm atropin",
+           "c": [
+            "ngo-doc-carbamat:vn39"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đo cholinesterase và tiếp tục theo dõi",
+         "c": [
+          "ngo-doc-carbamat:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt với ngộ độc phospho hữu cơ, nicotin",
+     "c": [
+      "ngo-doc-carbamat:a7"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

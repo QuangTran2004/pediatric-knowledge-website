@@ -33,6 +33,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-khop-hang-thoang-qua:f2",
+   "section": "differential",
+   "text": "Loại trừ viêm xương tủy, chấn thương, bệnh Legg-Calvé-Perthes",
+   "doc": "qd-byt-361-2014",
+   "locator": "tr. 87 · VIÊM MÀNG HOẠT DỊCH KHỚP HÁNG THOÁNG QUA › 86 HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ CÁC BỆNH CƠ XƯƠNG KHỚP › 3.4. Chẩn đoán phân biệt",
+   "page": 87,
+   "quote": "Chẩn đoán xác định: chọc hút có dịch khớp là dịch mủ, xét nghiệm có tế bào mủ; có thể phân lập được vi khuẩn và làm kháng sinh đồ. − Các nguyên nhân gây đau khớp háng khác như viêm xương, viêm xương tủy; chấn thương như chấn thương phần mềm ở chi dưới, sang chấn gân, dây chằng, gãy xương; bệnh Legg-Calves-Perthes; bệnh lý thần kinh ngoại biên; loạn sản khớp háng, bệnh lý khối u; áp xe cơ thắt lưng chậu, viêm tinh hoàn... − Viêm khớp mạn tính thiếu niên giai đoạn đầu: triệu chứng viêm kéo dài trên 3 tháng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-hang-thoang-qua:f4",
+   "section": "followup",
+   "text": "Thường trong 7–10 ngày, không để lại di chứng; 4–17% tái phát trong 6 tháng đầu",
+   "doc": "qd-byt-361-2014",
+   "locator": "tr. 88 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ CÁC BỆNH CƠ XƯƠNG KHỚP 87 › 5. TIẾN TRIỂN VÀ BIẾN CHỨNG",
+   "page": 88,
+   "quote": "Bệnh lành tính và thường khỏi trong vòng 7 – 10 ngày không để lại di chứng. […] Có 4-17% bệnh nhân tái phát trong vòng 6 tháng đầu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-khop-hang-thoang-qua:vnhe_29",
    "section": "followup",
    "text": "Đau, viêm kéo dài trên 2 tuần: cần tìm nguyên nhân khác.",
@@ -41,6 +63,17 @@
    "locator": "tr. 87",
    "page": 87,
    "quote": "Trường hợp đau, viêm kéo dài trên 2 tuần cần tìm nguyên nhân khác",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-hang-thoang-qua:f1",
+   "section": "imaging",
+   "text": "Công thức máu, máu lắng, CRP; X-quang hai bên, siêu âm khớp háng",
+   "doc": "qd-byt-361-2014",
+   "locator": "tr. 86 · VIÊM MÀNG HOẠT DỊCH KHỚP HÁNG THOÁNG QUA › 3. CHẨN ĐOÁN › 3.2. Cận lâm sàng",
+   "page": 86,
+   "quote": "Cần chụp khớp háng hai bên để dễ quan sát và so sánh.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -263,6 +296,107 @@
    "doc": "qd-byt-361-2014",
    "from": 86,
    "to": 88
+  }
+ ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Trẻ đột ngột đau khớp háng hoặc đi khập khiễng",
+   "for": "Thường gặp ở trẻ 3–10 tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đau một bên, hạn chế dạng và xoay trong; trẻ nhỏ đi khập khiễng hoặc bò lết",
+     "c": [
+      "viem-khop-hang-thoang-qua:vnhe_11",
+      "viem-khop-hang-thoang-qua:vnhe_13"
+     ]
+    },
+    {
+     "t": "Công thức máu, máu lắng, CRP; X-quang hai bên, siêu âm khớp háng",
+     "c": [
+      "viem-khop-hang-thoang-qua:a6",
+      "viem-khop-hang-thoang-qua:f1"
+     ]
+    },
+    {
+     "t": "Sốt cao, thông số viêm tăng mạnh?",
+     "c": [
+      "viem-khop-hang-thoang-qua:vnhe_30_31"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm khớp háng nhiễm khuẩn: chọc hút dịch dưới siêu âm, nuôi cấy",
+         "c": [
+          "viem-khop-hang-thoang-qua:vnhe_30_31",
+          "viem-khop-hang-thoang-qua:vnhe_20"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Loại trừ viêm xương tủy, chấn thương, bệnh Legg-Calvé-Perthes",
+         "c": [
+          "viem-khop-hang-thoang-qua:f2"
+         ]
+        },
+        {
+         "t": "Nghỉ ngơi, tránh chịu lực; ibuprofen mỗi lần 5–10 mg/kg, ngày 3–4 lần (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-khop-hang-thoang-qua:vnhe_35_36_37"
+         ]
+        },
+        {
+         "t": "Chưa chắc chắn: nhập viện theo dõi, khám nhiều lần",
+         "c": [
+          "viem-khop-hang-thoang-qua:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Diễn biến?",
+     "c": [
+      "viem-khop-hang-thoang-qua:vnhe_29"
+     ],
+     "if": [
+      {
+       "a": "Tự khỏi",
+       "then": [
+        {
+         "t": "Thường trong 7–10 ngày, không để lại di chứng; 4–17% tái phát trong 6 tháng đầu",
+         "c": [
+          "viem-khop-hang-thoang-qua:f4"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Kéo dài trên 2 tuần",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân khác",
+         "c": [
+          "viem-khop-hang-thoang-qua:vnhe_29"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"
