@@ -551,5 +551,286 @@
    "from": 103,
    "to": 109
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "cap-cuu",
+   "kind": "EMERGENCY",
+   "title": "Xử trí cấp cứu phản vệ",
+   "for": "Trẻ em nghi phản vệ",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Nghi phản vệ khi tiếp xúc dị nguyên rồi có ít nhất một dấu hiệu",
+     "c": [
+      "phan-ve:susp.byt"
+     ],
+     "list": [
+      {
+       "t": "Mày đay, phù mạch nhanh",
+       "c": [
+        "phan-ve:susp.byt"
+       ]
+      },
+      {
+       "t": "Khó thở, tức ngực, thở rít",
+       "c": [
+        "phan-ve:susp.byt"
+       ]
+      },
+      {
+       "t": "Đau bụng hoặc nôn",
+       "c": [
+        "phan-ve:susp.byt"
+       ]
+      },
+      {
+       "t": "Tụt huyết áp, ngất hoặc rối loạn ý thức",
+       "c": [
+        "phan-ve:susp.byt"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ngừng ngay tiếp xúc dị nguyên; cho trẻ nằm tại chỗ, đầu thấp, không cho đứng hay đi lại",
+     "c": [
+      "phan-ve:pos.byt",
+      "phan-ve:pos.rch"
+     ]
+    },
+    {
+     "t": "Phản vệ độ mấy?",
+     "c": [
+      "phan-ve:sev1.byt",
+      "phan-ve:sev2.byt",
+      "phan-ve:sev3.byt"
+     ],
+     "if": [
+      {
+       "a": "Độ I: chỉ có triệu chứng da, niêm mạc",
+       "c": [
+        "phan-ve:sev1.byt"
+       ],
+       "then": [
+        {
+         "t": "Theo dõi sát vì mức độ có thể nặng lên rất nhanh",
+         "c": [
+          "phan-ve:sev3.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Độ II trở lên",
+       "c": [
+        "phan-ve:when.byt"
+       ],
+       "then": [
+        {
+         "t": "Adrenalin 1 mg/ml tiêm bắp ngay",
+         "c": [
+          "phan-ve:when.byt",
+          "phan-ve:im.byt"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Sơ sinh hoặc dưới 10 kg: 0,2 ml",
+           "c": [
+            "phan-ve:im.byt"
+           ]
+          },
+          {
+           "t": "Khoảng 10 kg: 0,25 ml",
+           "c": [
+            "phan-ve:im.byt"
+           ]
+          },
+          {
+           "t": "Khoảng 20 kg: 0,3 ml",
+           "c": [
+            "phan-ve:im.byt"
+           ]
+          },
+          {
+           "t": "Trên 30 kg: 0,5 ml, liều tối đa của trẻ em",
+           "c": [
+            "phan-ve:im.byt"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Truyền nhanh natri clorid 0,9% 10–20 ml/kg trong 10–20 phút, có thể nhắc lại",
+         "c": [
+          "phan-ve:fluid.byt"
+         ]
+        },
+        {
+         "t": "Huyết áp và mạch ổn định?",
+         "c": [
+          "phan-ve:rep.byt"
+         ],
+         "if": [
+          {
+           "a": "Chưa",
+           "then": [
+            {
+             "t": "Tiêm bắp nhắc lại adrenalin mỗi 3–5 phút",
+             "c": [
+              "phan-ve:rep.byt"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Kém đáp ứng: truyền tĩnh mạch adrenalin liên tục, bắt đầu 0,1 µg/kg/phút, chỉnh mỗi 3–5 phút",
+             "c": [
+              "phan-ve:iv.byt"
+             ],
+             "tone": "refer",
+             "list": [
+              {
+               "t": "Trẻ em không tiêm tĩnh mạch chậm adrenalin",
+               "c": [
+                "phan-ve:iv.byt"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Rồi",
+           "then": [
+            {
+             "t": "Theo dõi tại cơ sở y tế ít nhất 24 giờ sau khi huyết áp ổn định, đề phòng pha 2",
+             "c": [
+              "phan-ve:mon.byt"
+             ]
+            },
+            {
+             "t": "Trước khi về: dặn dấu hiệu phản vệ, cách tránh tác nhân, chuyển khám dị ứng",
+             "c": [
+              "phan-ve:disc.nice"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phan-do",
+   "kind": "SEVERITY",
+   "title": "Phân độ phản vệ",
+   "for": "Người lớn và trẻ em, theo Thông tư 51/2017/TT-BYT",
+   "updated": "2026-12-25",
+   "cols": [
+    "Mức độ",
+    "Biểu hiện",
+    "Xử trí ban đầu"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Độ I (nhẹ)",
+       "c": [
+        "phan-ve:sev1.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Chỉ có mày đay, ngứa, phù mạch",
+       "c": [
+        "phan-ve:sev1.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Theo dõi, vì mức độ có thể nặng lên rất nhanh",
+       "c": [
+        "phan-ve:sev3.byt"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Độ II (nặng)",
+       "c": [
+        "phan-ve:sev2.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Từ 2 biểu hiện ở nhiều cơ quan: mày đay, phù mạch nhanh; khó thở, tức ngực, khàn tiếng; đau bụng, nôn; huyết áp chưa tụt, tim nhanh",
+       "c": [
+        "phan-ve:sev2.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Adrenalin tiêm bắp ngay",
+       "c": [
+        "phan-ve:when.byt"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Độ III (nguy kịch)",
+       "c": [
+        "phan-ve:sev3.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Tiếng rít thanh quản, tím tái, khò khè",
+       "c": [
+        "phan-ve:sev3.byt"
+       ]
+      },
+      {
+       "t": "Vật vã, hôn mê, co giật",
+       "c": [
+        "phan-ve:sev3.byt"
+       ]
+      },
+      {
+       "t": "Sốc, tụt huyết áp",
+       "c": [
+        "phan-ve:sev3.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Adrenalin tiêm bắp ngay, nhắc lại mỗi 3–5 phút đến khi ổn định",
+       "c": [
+        "phan-ve:when.byt",
+        "phan-ve:rep.byt"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

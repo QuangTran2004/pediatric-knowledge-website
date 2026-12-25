@@ -512,5 +512,150 @@
    "from": 198,
    "to": 202
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "theo-do",
+   "kind": "EMERGENCY",
+   "title": "Xử trí khó thở thanh quản theo mức độ",
+   "for": "Trẻ viêm thanh quản, viêm thanh khí phế quản cấp",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Giữ trẻ yên tĩnh trong tay người chăm sóc, để trẻ tự chọn tư thế",
+     "c": [
+      "viem-thanh-khi-phe-quan:calm.rch"
+     ]
+    },
+    {
+     "t": "Mức độ khó thở thanh quản?",
+     "c": [
+      "viem-thanh-khi-phe-quan:sev.byt"
+     ],
+     "if": [
+      {
+       "a": "Độ 1: khàn tiếng khi khóc, rít nhẹ",
+       "c": [
+        "viem-thanh-khi-phe-quan:sev.byt"
+       ],
+       "then": [
+        {
+         "t": "Điều trị ngoại trú",
+         "c": [
+          "viem-thanh-khi-phe-quan:admit.byt"
+         ],
+         "tone": "ok"
+        },
+        {
+         "t": "Dexamethason 0,15 mg/kg liều duy nhất hoặc prednison 2 mg/kg trong 2–3 ngày, tái khám mỗi ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-thanh-khi-phe-quan:t1.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Độ 2: ho ông ổng, rít rõ, co kéo mạnh",
+       "c": [
+        "viem-thanh-khi-phe-quan:sev.byt"
+       ],
+       "then": [
+        {
+         "t": "Nhập viện",
+         "c": [
+          "viem-thanh-khi-phe-quan:admit.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Dexamethason 0,6 mg/kg tiêm bắp hoặc tĩnh mạch một lần, có thể lặp lại sau 6–12 giờ (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-thanh-khi-phe-quan:t2.byt"
+         ],
+         "list": [
+          {
+           "t": "Chống chỉ định corticosteroid toàn thân: khí dung budesonid 1–2 mg",
+           "c": [
+            "viem-thanh-khi-phe-quan:t2.byt"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Độ 3: khó thở dữ dội, tím tái",
+       "c": [
+        "viem-thanh-khi-phe-quan:sev.byt"
+       ],
+       "then": [
+        {
+         "t": "Nằm cấp cứu, thở oxy giữ SpO₂ trên 95%",
+         "c": [
+          "viem-thanh-khi-phe-quan:oxy.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Khí dung adrenalin 1/1000 2–5 ml, tối đa 5 ml; lặp lại sau 30 phút nếu còn khó thở nhiều, tối đa 3 liều",
+         "c": [
+          "viem-thanh-khi-phe-quan:adr.byt"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Kèm dexamethason 0,6 mg/kg (tối đa 12 mg) tiêm bắp hoặc tĩnh mạch",
+           "c": [
+            "viem-thanh-khi-phe-quan:adr.byt",
+            "viem-thanh-khi-phe-quan:mod.rch"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đánh giá lại sau 10–15 phút",
+     "c": [
+      "viem-thanh-khi-phe-quan:mon.byt"
+     ]
+    },
+    {
+     "t": "Thất bại: vẫn tím tái, lơ mơ kiệt sức hoặc ngừng thở?",
+     "c": [
+      "viem-thanh-khi-phe-quan:ett.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đặt nội khí quản",
+         "c": [
+          "viem-thanh-khi-phe-quan:ett.byt"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cho về khi hết thở rít lúc nghỉ và đã theo dõi tối thiểu 3 giờ sau khí dung adrenalin",
+         "c": [
+          "viem-thanh-khi-phe-quan:dc.rch"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

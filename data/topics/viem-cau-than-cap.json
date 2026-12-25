@@ -500,5 +500,121 @@
    "en": "Acute kidney injury",
    "curated": true
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí viêm cầu thận cấp hậu nhiễm liên cầu",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho bệnh này; sơ đồ dựa trên hướng dẫn nước ngoài.",
+   "flow": [
+    {
+     "t": "Đái máu, phù, tăng huyết áp 1–2 tuần sau viêm họng hoặc 6 tuần sau nhiễm khuẩn da",
+     "c": [
+      "viem-cau-than-cap:a6",
+      "viem-cau-than-cap:a7"
+     ]
+    },
+    {
+     "t": "Tổng phân tích nước tiểu, chức năng thận, C3, siêu âm thận",
+     "c": [
+      "viem-cau-than-cap:work.aspna"
+     ]
+    },
+    {
+     "t": "Phù nhiều, tăng huyết áp nặng hoặc tổn thương thận cấp?",
+     "c": [
+      "viem-cau-than-cap:adm.aspna"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nhập viện",
+         "c": [
+          "viem-cau-than-cap:adm.aspna"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Hạn chế dịch và muối, lợi tiểu khi quá tải; thêm thuốc chẹn kênh calci",
+         "c": [
+          "viem-cau-than-cap:tx.aspna"
+         ]
+        },
+        {
+         "t": "Không dùng thuốc ức chế men chuyển trong giai đoạn cấp",
+         "c": [
+          "viem-cau-than-cap:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi ngoại trú: huyết áp, phù, nước tiểu",
+         "c": [
+          "viem-cau-than-cap:rkpos1"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Diễn biến không điển hình?",
+     "c": [
+      "viem-cau-than-cap:bx.aspna"
+     ],
+     "list": [
+      {
+       "t": "Hội chứng thận hư, viêm cầu thận tiến triển nhanh",
+       "c": [
+        "viem-cau-than-cap:bx.aspna"
+       ]
+      },
+      {
+       "t": "C3 thấp kéo dài quá 12 tuần",
+       "c": [
+        "viem-cau-than-cap:bx.aspna"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Sinh thiết thận",
+         "c": [
+          "viem-cau-than-cap:bx.aspna"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi creatinin, nước tiểu, huyết áp lâu dài",
+         "c": [
+          "viem-cau-than-cap:fu.aspna"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

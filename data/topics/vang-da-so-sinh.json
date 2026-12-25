@@ -752,5 +752,352 @@
    "from": 235,
    "to": 251
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ sơ sinh vàng da",
+   "for": "Trẻ sơ sinh, theo Quyết định 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Không chỉ nhìn bằng mắt: đo bilirubin qua da hoặc trong máu",
+     "c": [
+      "vang-da-so-sinh:visual.nice",
+      "vang-da-so-sinh:vn24_29"
+     ]
+    },
+    {
+     "t": "Phân bạc màu, hoặc vàng da kéo dài?",
+     "c": [
+      "vang-da-so-sinh:stool.rch",
+      "vang-da-so-sinh:vn24_78"
+     ],
+     "list": [
+      {
+       "t": "Kéo dài: trên 14 ngày tuổi ở trẻ đủ tháng, trên 21 ngày tuổi ở trẻ non tháng",
+       "c": [
+        "vang-da-so-sinh:vn24_78"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm khẩn bệnh gan ứ mật, gồm teo đường mật: đo bilirubin trực tiếp",
+         "c": [
+          "vang-da-so-sinh:stool.rch",
+          "vang-da-so-sinh:vn24_87"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có tiêu chí nặng?",
+         "c": [
+          "vang-da-so-sinh:vn24_50_51_52_53_54"
+         ],
+         "list": [
+          {
+           "t": "Xuất hiện trước 24 giờ tuổi",
+           "c": [
+            "vang-da-so-sinh:vn24_50_51_52_53_54"
+           ]
+          },
+          {
+           "t": "Vàng đến lòng bàn tay, chân; có biểu hiện thần kinh",
+           "c": [
+            "vang-da-so-sinh:vn24_50_51_52_53_54"
+           ]
+          },
+          {
+           "t": "Bilirubin tăng trên 0,3 mg/dL/giờ trong 24 giờ đầu, hoặc trên 0,2 mg/dL/giờ sau đó",
+           "c": [
+            "vang-da-so-sinh:vn24_50_51_52_53_54"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Xét nghiệm nhóm máu mẹ con, Coombs, công thức máu, G6PD",
+             "c": [
+              "vang-da-so-sinh:vn24_55_57_58_59_61"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Có biểu hiện bệnh não cấp, hoặc bilirubin tới ngưỡng thay máu?",
+             "c": [
+              "vang-da-so-sinh:vn24_131_132_133"
+             ],
+             "if": [
+              {
+               "a": "Có",
+               "then": [
+                {
+                 "t": "Thay máu; trong lúc chờ vẫn chiếu đèn tích cực và bù dịch",
+                 "c": [
+                  "vang-da-so-sinh:vn24_131_132_133",
+                  "vang-da-so-sinh:vn24_134"
+                 ],
+                 "tone": "alert"
+                }
+               ]
+              },
+              {
+               "a": "Không",
+               "then": [
+                {
+                 "go": "den"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Bilirubin tới ngưỡng chiếu đèn?",
+             "c": [
+              "vang-da-so-sinh:vn24_114",
+              "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+             ],
+             "id": "den",
+             "if": [
+              {
+               "a": "Có",
+               "then": [
+                {
+                 "t": "Chiếu đèn; đánh giá lại mỗi 6–12 giờ",
+                 "c": [
+                  "vang-da-so-sinh:vn24_155",
+                  "vang-da-so-sinh:a10"
+                 ]
+                },
+                {
+                 "t": "Ngừng khi bilirubin dưới ngưỡng ít nhất 2 mg/dL",
+                 "c": [
+                  "vang-da-so-sinh:vn24_109_110"
+                 ],
+                 "tone": "ok"
+                }
+               ]
+              },
+              {
+               "a": "Không",
+               "then": [
+                {
+                 "t": "Theo dõi; không dùng ánh nắng mặt trời để điều trị",
+                 "c": [
+                  "vang-da-so-sinh:sun.nice"
+                 ],
+                 "tone": "ok"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chuyển tuyến khi trẻ dưới 34 tuần, vàng da nặng hoặc vượt khả năng điều trị",
+     "c": [
+      "vang-da-so-sinh:vn24_112"
+     ],
+     "tone": "refer"
+    }
+   ]
+  },
+  {
+   "id": "nguong-duoi-35-tuan",
+   "kind": "PROTOCOL",
+   "title": "Ngưỡng chiếu đèn và thay máu ở trẻ dưới 35 tuần",
+   "for": "Trẻ đẻ non dưới 35 tuần, bilirubin toàn phần tính bằng mg/dL",
+   "updated": "2026-12-25",
+   "note": "Trẻ từ 35 tuần dùng biểu đồ theo giờ tuổi trong Quyết định 2323/QĐ-BYT.",
+   "cols": [
+    "Tuổi thai",
+    "Chiếu đèn",
+    "Thay máu"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Dưới 26 tuần",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Ngay sau sinh",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "11–14 (dưới 28 tuần)",
+       "c": [
+        "vang-da-so-sinh:vn24_136_138_139_140_141_142"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Dưới 28 tuần",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "5–6",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "11–14",
+       "c": [
+        "vang-da-so-sinh:vn24_136_138_139_140_141_142"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "28–29 6/7 tuần",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "6–8",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "12–14",
+       "c": [
+        "vang-da-so-sinh:vn24_136_138_139_140_141_142"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "30–31 6/7 tuần",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "8–10",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "13–16",
+       "c": [
+        "vang-da-so-sinh:vn24_136_138_139_140_141_142"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "32–33 6/7 tuần",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "10–12",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "15–18",
+       "c": [
+        "vang-da-so-sinh:vn24_136_138_139_140_141_142"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "34–34 6/7 tuần",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "12–14",
+       "c": [
+        "vang-da-so-sinh:vn24_121_122_123_124_125_126_127"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "17–19",
+       "c": [
+        "vang-da-so-sinh:vn24_136_138_139_140_141_142"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

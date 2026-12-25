@@ -50,6 +50,18 @@ for (const t of topics) { const have = new Map((t.claims ?? []).map((c) => [c.ke
 const quoted = new Set([...topics, ...drugs].flatMap((t) => (t.claims ?? []).map((c) => c.doc))); const undated = [...quoted].filter((id) => { const d = doc.get(id); return d && !d.year && !d.updated; }); if (undated.length) warnings.push(`${undated.length} tài liệu được trích dẫn không ghi năm: ${undated.slice(0, 5).join(", ")}`);
 const glossary = read("glossary.json"); if (!glossary.length) bad("từ điển thuật ngữ trống", "glossary.json"); unique("thuật ngữ", glossary.map((g) => g.vi)); for (const g of glossary) if (!g.vi || !g.en || !g.field) bad("thuật ngữ thiếu tên Việt, tên Anh hoặc lĩnh vực", g.vi ?? g.en);
 
+// ------------------------------------------------------------ 2c. flowcharts and tables: every box rests on a published statement and says no number that is not in it
+const said = new Map([...topics, ...drugs].flatMap((t) => (t.claims ?? []).map((c) => [c.key, c]))), KINDS = read("labels.json").figure_kind ?? {}, flat = (s) => s.normalize("NFC").replace(/(?<![\d.,])(\d{1,3})[ \u00a0\u202f](?=\d{3}(?!\d))/g, "$1"), nums = (s) => (flat(s).match(/\d+(?:[.,]\d+)*/g) ?? []).map((x) => x.replace(",", "."));
+let drawings = 0, boxes = 0;
+for (const t of topics) { const ids = new Set(); for (const f of t.figures ?? []) {
+  const at = `${t.slug}/${f.id}`, targets = new Set(), jumps = []; drawings++; if (ids.has(f.id)) bad("hai lưu đồ cùng tên", at); ids.add(f.id); if (!KINDS[f.kind] || !f.title || !f.for || !/^\d{4}-\d{2}-\d{2}$/.test(f.updated ?? "")) bad("lưu đồ thiếu loại, tên, đối tượng hoặc ngày", at);
+  const piece = (text, keys, own = true) => { boxes++; const cs = (keys ?? []).map((k) => said.get(k)); if (own && !cs.length) bad("ô lưu đồ không có nguồn", `${at}: ${text}`); if (cs.some((c) => !c)) return bad("ô lưu đồ dựa vào phát biểu không có", `${at}: ${text}`); const have = new Set(cs.flatMap((c) => nums(c.text))); for (const n of nums(text)) if (!have.has(n)) bad("số trong lưu đồ không có trong phát biểu", `${at}: ${n} (${text})`); };
+  const walk = (xs) => xs.forEach((s) => { if (s.go) return void jumps.push(s.go); if (s.id) targets.add(s.id); piece(s.t, s.c); for (const i of s.list ?? []) piece(i.t, i.c); if (s.if && s.if.length < 2) bad("câu hỏi trong lưu đồ chỉ có một nhánh", at); for (const b of s.if ?? []) { piece(b.a, [...(b.c ?? []), ...(s.c ?? [])]); if (!b.then?.length) bad("nhánh lưu đồ trống", `${at}: ${b.a}`); else walk(b.then); } });
+  if (f.flow) walk(f.flow); else if (f.rows?.length) for (const r of f.rows) { if (r.length !== f.cols.length) bad("bảng phác đồ lệch cột", at); for (const c of r) for (const i of c) piece(i.t, i.c); } else bad("lưu đồ trống", at);
+  for (const j of jumps) if (!targets.has(j)) bad("lưu đồ chuyển tới ô không có", `${at} → ${j}`);
+} }
+if ((manifest.counts.figures ?? 0) !== drawings) bad("số bản ghi lệch manifest", `lưu đồ: ${drawings} ≠ ${manifest.counts.figures}`); if (manifest.counts.figures_withheld) warnings.push(`${manifest.counts.figures_withheld} lưu đồ bị giữ lại vì phát biểu mà nó dựa vào không còn được đăng`);
+
 // ------------------------------------------------------------ 3. nothing secret, nothing of the kind that must stay private
 const SECRET = [[/-----BEGIN [A-Z ]*PRIVATE KEY-----/, "khóa riêng"], [/\bgh[pousr]_[A-Za-z0-9]{30,}\b|\bgithub_pat_[A-Za-z0-9_]{40,}/, "mã GitHub"], [/\bsk-(ant-|proj-)?[A-Za-z0-9_-]{24,}/, "khóa AI"], [/\bAKIA[0-9A-Z]{16}\b/, "khóa AWS"], [/postgres(ql)?:\/\/[^\s"'<]+:[^\s"'<]+@/, "địa chỉ cơ sở dữ liệu"], [/\bxox[abpr]-[A-Za-z0-9-]{10,}/, "mã Slack"], [/\beyJ[A-Za-z0-9_-]{15,}\.eyJ[A-Za-z0-9_-]{15,}\./, "mã phiên"], [/(POSTGRES_PASSWORD|PK_AI_API_KEY|NCBI_API_KEY|SESSION_SECRET)\s*[=:]\s*["']?[A-Za-z0-9]/, "biến bí mật"], [/\/home\/user\/|\/root\//, "đường dẫn máy nội bộ"]];
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}/, FORBID = /\.(pdf|docx?|xlsx?|pptx?|epub|rar|zip|7z|tar|gz|gpg|dump|sql|sqlite|db|env|pem|key|log|onnx|bin)$|(^|\/)\.env/i;
@@ -71,10 +83,12 @@ if (!process.argv.includes("--skip-dist")) {
   const done = new Set(); for (const [from, href] of links) { const k = href.startsWith("#") ? from + href : href; if (done.has(k)) continue; done.add(k); const e = resolve(from, href); if (e) bad("liên kết hỏng", `${from}: ${e}`); } count.links = done.size;
   // every statement stands on its page, and every source it rests on is in the list of references there
   const plain = (s) => s.replaceAll("&amp;", "&").replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&quot;", '"').replaceAll("&#39;", "'"); let shown = 0;
+  const listing = path.join(DIST, "luu-do/index.html"), listed = existsSync(listing) ? readFileSync(listing, "utf8") : "";
   for (const t of topics) {
     const f = ["benh", "chu-de"].map((k) => path.join(DIST, k, t.slug, "index.html")).find(existsSync); if (!f) { bad("chủ đề không có trang", t.slug); continue; }
     if (!t.claims?.length) continue; const h = readFileSync(f, "utf8"), text = plain(h), refs = (h.match(/<ol class="refs">[\s\S]*?<\/ol>/) ?? [""])[0];
     for (const c of t.claims) if (text.includes(c.text.trim())) shown++; else bad("phát biểu không có trên trang", c.key);
+    for (const g of t.figures ?? []) if (!h.includes(`<figure class="algo" id="hinh-${g.id}">`) || !listed.includes(`/${t.slug}/#hinh-${g.id}"`)) bad("lưu đồ không có trên trang bài hoặc trong danh mục", `${t.slug}/${g.id}`);
     const n = new Set(t.claims.map((c) => c.doc)).size, m = (refs.match(/<li id="tl-/g) ?? []).length; if (m < n) bad("danh mục tài liệu tham khảo thiếu", `${t.slug}: ${m}/${n}`);
   }
   count.shown = shown;
@@ -86,6 +100,7 @@ if (!process.argv.includes("--skip-dist")) {
   let postings = 0; for (let s = 0; s < meta.shards.length; s++) for (const e of Object.values(JSON.parse(readFileSync(path.join(DIST, `search/t/${s}.json`), "utf8")))) for (const l of Object.values(e)) { let u = -1; for (let i = 0; i < l.length; i += 2) { if (!(l[i] > 0)) bad("chỉ mục hỏng", `mảnh ${s}`); u += l[i]; } if (u >= units) bad("chỉ mục trỏ ra ngoài", `mảnh ${s}`); postings += l.length / 2; }
   console.log(`Trang: ${html.length} trang, ${files.length} tệp, ${(size / MB).toFixed(0)} MB; ${done.size} liên kết nội bộ; ${units} mục tìm kiếm, ${postings} vị trí; ${count.shown} phát biểu có đủ trên trang bài.`);
 }
+if (drawings) console.log(`Lưu đồ và bảng phác đồ: ${drawings}, ${boxes} ô, ô nào cũng có nguồn.`);
 console.log(`Dữ liệu ngày ${manifest.generated}: ${docs.length} tài liệu, ${topics.length} chủ đề, ${manifest.counts.statements} phát biểu, ${manifest.counts.doses} dòng liều, ${images.length} hình.`);
 for (const w of warnings) console.log(`Lưu ý: ${w}`);
 if (problems.length) { console.error(`\nKHÔNG ĐƯỢC ĐĂNG. ${Object.entries(count).filter(([k]) => !["bytes", "links", "shown"].includes(k)).map(([k, n]) => `${k} (${n})`).join("; ")}\n${problems.map((p) => `  - ${p}`).join("\n")}`); process.exit(1); }

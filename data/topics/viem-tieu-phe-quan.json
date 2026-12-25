@@ -785,5 +785,270 @@
    "from": 275,
    "to": 278
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Tiếp cận và xử trí viêm tiểu phế quản",
+   "for": "Trẻ dưới 2 tuổi, chủ yếu là nhũ nhi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Chẩn đoán lâm sàng: viêm long 1–3 ngày, sau đó ho, thở nhanh hoặc rút lõm lồng ngực, khò khè hoặc ran nổ",
+     "c": [
+      "viem-tieu-phe-quan:crit.nice"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu phải cấp cứu ngay?",
+     "c": [
+      "viem-tieu-phe-quan:refer.nice",
+      "viem-tieu-phe-quan:a8"
+     ],
+     "list": [
+      {
+       "t": "Ngừng thở, tím trung tâm",
+       "c": [
+        "viem-tieu-phe-quan:refer.nice"
+       ]
+      },
+      {
+       "t": "Thở rên, rút lõm lồng ngực rõ, nhịp thở trên 70 lần/phút",
+       "c": [
+        "viem-tieu-phe-quan:refer.nice"
+       ]
+      },
+      {
+       "t": "Trẻ trông rất nặng, mệt lả",
+       "c": [
+        "viem-tieu-phe-quan:refer.nice",
+        "viem-tieu-phe-quan:a8"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chuyển cấp cứu, thở oxy; suy thở không cải thiện thì thở NCPAP, đặt nội khí quản",
+         "c": [
+          "viem-tieu-phe-quan:refer.nice",
+          "viem-tieu-phe-quan:oxy.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có dấu hiệu cần nhập viện?",
+         "c": [
+          "viem-tieu-phe-quan:admit.nice",
+          "viem-tieu-phe-quan:risk.byt"
+         ],
+         "list": [
+          {
+           "t": "SpO₂ dưới 90%, hoặc dưới 92% ở trẻ dưới 6 tuần tuổi hay có bệnh nền",
+           "c": [
+            "viem-tieu-phe-quan:admit.nice"
+           ]
+          },
+          {
+           "t": "Uống không đủ",
+           "c": [
+            "viem-tieu-phe-quan:admit.nice"
+           ]
+          },
+          {
+           "t": "Cân nhắc cả yếu tố nguy cơ: dưới 6 tháng, tim bẩm sinh, loạn sản phế quản phổi, suy giảm miễn dịch",
+           "c": [
+            "viem-tieu-phe-quan:risk.byt"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nhập viện: hút thông đường hô hấp trên, thở oxy, bù đủ nước và điện giải",
+             "c": [
+              "viem-tieu-phe-quan:oxy.byt"
+             ],
+             "tone": "alert",
+             "list": [
+              {
+               "t": "Bù dịch qua ống thông dạ dày trước, đường tĩnh mạch khi không nuôi ăn qua ống được",
+               "c": [
+                "viem-tieu-phe-quan:fluid.rch"
+               ]
+              }
+             ]
+            },
+            {
+             "t": "Không dùng kháng sinh khi chưa có biểu hiện nhiễm vi khuẩn thứ phát",
+             "c": [
+              "viem-tieu-phe-quan:abx.byt"
+             ]
+            },
+            {
+             "t": "Ra viện khi ổn định, uống đủ, SpO₂ khí trời giữ được 4 giờ trên 90% (trên 92% nếu dưới 6 tuần tuổi hoặc có bệnh nền)",
+             "c": [
+              "viem-tieu-phe-quan:dc.nice"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Chăm sóc tại nhà: bệnh tự giới hạn",
+             "c": [
+              "viem-tieu-phe-quan:care.cps"
+             ],
+             "tone": "ok"
+            },
+            {
+             "t": "Không làm xét nghiệm máu và X-quang ngực thường quy",
+             "c": [
+              "viem-tieu-phe-quan:inv.nice"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thuoc",
+   "kind": "PROTOCOL",
+   "title": "Thuốc và biện pháp: khuyến cáo trong nước và quốc tế",
+   "for": "Trẻ viêm tiểu phế quản",
+   "updated": "2026-12-25",
+   "note": "Hai hướng dẫn khác nhau về thuốc giãn phế quản và corticosteroid. Bảng đặt cạnh nhau, không gộp làm một.",
+   "cols": [
+    "Biện pháp",
+    "Bộ Y tế, 2015",
+    "NICE (Anh)"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Salbutamol khí dung",
+       "c": [
+        "viem-tieu-phe-quan:saba.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "150 µg/lần/kg khi có co thắt phế quản hay thở rít",
+       "c": [
+        "viem-tieu-phe-quan:saba.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Không dùng",
+       "c": [
+        "viem-tieu-phe-quan:saba.nice"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Corticosteroid",
+       "c": [
+        "viem-tieu-phe-quan:steroid.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Cân nhắc; nếu cần, methylprednisolon 2 mg/kg/24 giờ (nguồn không nêu liều tối đa)",
+       "c": [
+        "viem-tieu-phe-quan:steroid.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Không dùng, cả toàn thân và hít",
+       "c": [
+        "viem-tieu-phe-quan:steroid.nice"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Kháng sinh",
+       "c": [
+        "viem-tieu-phe-quan:abx.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Chỉ khi có biểu hiện nhiễm vi khuẩn thứ phát",
+       "c": [
+        "viem-tieu-phe-quan:abx.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Không dùng",
+       "c": [
+        "viem-tieu-phe-quan:abx.nice"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Vật lý trị liệu hô hấp",
+       "c": [
+        "viem-tieu-phe-quan:physio.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Phối hợp, vỗ rung khi không có suy thở",
+       "c": [
+        "viem-tieu-phe-quan:physio.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Không làm nếu trẻ không có bệnh kèm theo liên quan",
+       "c": [
+        "viem-tieu-phe-quan:physio.nice"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

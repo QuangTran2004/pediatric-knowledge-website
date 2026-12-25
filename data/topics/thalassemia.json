@@ -647,5 +647,142 @@
    "from": 398,
    "to": 408
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "truyen-mau-thai-sat",
+   "kind": "TREATMENT",
+   "title": "Truyền máu và thải sắt",
+   "for": "Trẻ thalassemia, theo Quyết định 1832/QĐ-BYT (2022)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Có chỉ định truyền máu định kỳ?",
+     "c": [
+      "thalassemia:tf.byt"
+     ],
+     "list": [
+      {
+       "t": "Hb dưới 70 g/L trong hai lần xét nghiệm cách nhau trên 2 tuần",
+       "c": [
+        "thalassemia:tf.byt"
+       ]
+      },
+      {
+       "t": "Hoặc Hb trên 70–90 g/L mà chậm phát triển, lách to nhiều, biến dạng xương",
+       "c": [
+        "thalassemia:tf.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khối hồng cầu lọc bạch cầu, giữ Hb trước truyền khoảng 90 g/L, truyền mỗi 2–5 tuần",
+         "c": [
+          "thalassemia:target.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Truyền máu trong những điều kiện cụ thể, theo dõi",
+         "c": [
+          "thalassemia:tdt.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có tiêu chuẩn thải sắt?",
+     "c": [
+      "thalassemia:chel.byt"
+     ],
+     "list": [
+      {
+       "t": "Đã nhận từ 10 đơn vị hồng cầu",
+       "c": [
+        "thalassemia:chel.byt"
+       ]
+      },
+      {
+       "t": "Ferritin từ 800 ng/mL, hoặc từ 500 ng/mL kèm nguy cơ tích lũy sắt nhanh",
+       "c": [
+        "thalassemia:chel.byt"
+       ]
+      },
+      {
+       "t": "LIC từ 5 mg/g",
+       "c": [
+        "thalassemia:chel.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thải sắt, nên chọn deferasirox ngay từ đầu nếu có thể",
+         "c": [
+          "thalassemia:drug.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Theo dõi ferritin",
+         "c": [
+          "thalassemia:iron.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thể nặng, dưới 16 tuổi, chưa quá tải sắt nặng và có người cho phù hợp?",
+     "c": [
+      "thalassemia:hsct.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ghép tế bào gốc",
+         "c": [
+          "thalassemia:hsct.byt"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục truyền máu và thải sắt; không khuyến khích cắt lách, nhất là dưới 5 tuổi",
+         "c": [
+          "thalassemia:spl.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

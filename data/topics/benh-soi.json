@@ -654,5 +654,193 @@
    "from": 286,
    "to": 290
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí trẻ mắc sởi",
+   "for": "Trẻ em, theo Quyết định 1019/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt kèm ho, chảy mũi hoặc viêm kết mạc, có hạt Koplik hoặc phát ban dạng sởi",
+     "c": [
+      "benh-soi:crit.byt"
+     ]
+    },
+    {
+     "t": "Cách ly đến ít nhất 4 ngày sau khi bắt đầu phát ban",
+     "c": [
+      "benh-soi:iso.byt"
+     ]
+    },
+    {
+     "t": "Vitamin A uống cho mọi trẻ, 2 lần cách nhau 24 giờ",
+     "c": [
+      "benh-soi:vita.byt"
+     ],
+     "list": [
+      {
+       "t": "Dưới 6 tháng: 50 000 IU mỗi lần",
+       "c": [
+        "benh-soi:vita.byt"
+       ]
+      },
+      {
+       "t": "6–11 tháng: 100 000 IU mỗi lần",
+       "c": [
+        "benh-soi:vita.byt"
+       ]
+      },
+      {
+       "t": "Từ 12 tháng: 200 000 IU mỗi lần",
+       "c": [
+        "benh-soi:vita.byt"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có biến chứng hoặc dấu hiệu nặng?",
+     "c": [
+      "benh-soi:adm.byt",
+      "benh-soi:warn.byt"
+     ],
+     "list": [
+      {
+       "t": "Không ăn uống được, bỏ bú, nôn mọi thứ",
+       "c": [
+        "benh-soi:warn.byt"
+       ]
+      },
+      {
+       "t": "Tím tái, thở nhanh, rối loạn tri giác",
+       "c": [
+        "benh-soi:warn.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị ngoại trú, tái khám mỗi 2–3 ngày đến khi hết sốt",
+         "c": [
+          "benh-soi:adm.byt"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nhập viện",
+         "c": [
+          "benh-soi:adm.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Thở oxy khi SpO₂ dưới 94%, thất bại thì thở NCPAP",
+         "c": [
+          "benh-soi:ox.byt"
+         ]
+        },
+        {
+         "t": "Nghi bội nhiễm: amoxicillin – acid clavulanic uống, hoặc cefotaxim hay ceftriaxon tĩnh mạch",
+         "c": [
+          "benh-soi:ome.byt"
+         ]
+        },
+        {
+         "t": "Vitamin A liều thứ 3 sau 4–6 tuần",
+         "c": [
+          "benh-soi:vita3.byt"
+         ]
+        },
+        {
+         "t": "Suy hô hấp tiến triển nhanh, viêm não: IVIG 0,25 g/kg/ngày trong 3 ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "benh-soi:ivig.byt"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sau-phoi-nhiem",
+   "kind": "PROTOCOL",
+   "title": "Dự phòng sau phơi nhiễm sởi",
+   "for": "Trẻ chưa có miễn dịch, tiếp xúc với người mắc sởi",
+   "updated": "2026-12-25",
+   "cols": [
+    "Đối tượng",
+    "Biện pháp",
+    "Thời hạn"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Trẻ trên 9 tháng khỏe mạnh, chưa tiêm hoặc mới tiêm 1 mũi",
+       "c": [
+        "benh-soi:pep.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Tiêm vắc xin sởi",
+       "c": [
+        "benh-soi:pep.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Trong 72 giờ",
+       "c": [
+        "benh-soi:pep.byt"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Suy giảm miễn dịch nặng; trẻ dưới 9 tháng có bệnh nền nặng",
+       "c": [
+        "benh-soi:ig.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Globulin miễn dịch",
+       "c": [
+        "benh-soi:ig.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Trong 3–6 ngày đầu",
+       "c": [
+        "benh-soi:ig.byt"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

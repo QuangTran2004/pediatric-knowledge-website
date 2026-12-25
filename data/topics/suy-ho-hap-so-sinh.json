@@ -586,5 +586,127 @@
    "from": 170,
    "to": 173
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "benh-mang-trong",
+   "kind": "TREATMENT",
+   "title": "Xử trí suy hô hấp do bệnh màng trong",
+   "for": "Trẻ đẻ non, theo Quyết định 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trẻ non tháng thở nhanh, rút lõm ngực, thở rên, tím ngay sau sinh hoặc nặng dần",
+     "c": [
+      "suy-ho-hap-so-sinh:vn16_9_11"
+     ]
+    },
+    {
+     "t": "CPAP sớm cho trẻ dưới 32 tuần ngay trong phút đầu sau sinh",
+     "c": [
+      "suy-ho-hap-so-sinh:vn16_70"
+     ],
+     "list": [
+      {
+       "t": "Đích: SpO₂ 90–95%, pH trên 7,25, pCO₂ 35–60 mmHg",
+       "c": [
+        "suy-ho-hap-so-sinh:vn16_48"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có chỉ định surfactant?",
+     "c": [
+      "suy-ho-hap-so-sinh:vn16_51_52_53"
+     ],
+     "list": [
+      {
+       "t": "Dưới 30 tuần phải đặt nội khí quản ngay sau đẻ",
+       "c": [
+        "suy-ho-hap-so-sinh:vn16_51_52_53"
+       ]
+      },
+      {
+       "t": "Dưới 32 tuần nặng dần, cần FiO₂ trên 30%",
+       "c": [
+        "suy-ho-hap-so-sinh:vn16_51_52_53"
+       ]
+      },
+      {
+       "t": "Từ 32 tuần nặng dần, cần FiO₂ trên 40–50% với CPAP 6–7 cmH₂O",
+       "c": [
+        "suy-ho-hap-so-sinh:vn16_51_52_53"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bơm surfactant, ưu tiên qua ống thông nhỏ (LISA) khi đủ điều kiện",
+         "c": [
+          "suy-ho-hap-so-sinh:vn16_49"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Vẫn cần oxy cao: lặp lại liều 2, đôi khi liều 3 (100 mg/kg; nguồn không nêu liều tối đa)",
+           "c": [
+            "suy-ho-hap-so-sinh:vn16_54_55"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục CPAP, theo dõi",
+         "c": [
+          "suy-ho-hap-so-sinh:vn16_48"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ngừng thở không đáp ứng, hoặc thất bại với CPAP, NIPPV?",
+     "c": [
+      "suy-ho-hap-so-sinh:vn14_124_125"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thở máy xâm lấn",
+         "c": [
+          "suy-ho-hap-so-sinh:vn14_124_125"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cafein citrat thường quy cho trẻ sinh từ 30 tuần trở xuống",
+         "c": [
+          "suy-ho-hap-so-sinh:caf.nice"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

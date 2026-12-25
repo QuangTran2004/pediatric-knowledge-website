@@ -185,6 +185,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "soc-nhiem-khuan:crit.phoenix",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Tiêu chuẩn Phoenix: nhiễm khuẩn huyết (điểm Phoenix từ 2) kèm từ 1 điểm tim mạch trở lên.",
+   "doc": "pmid-38245897",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "soc-nhiem-khuan:a6",
    "section": "clinical",
    "text": "Trẻ em hay biểu hiện sốc lạnh, ngay cả ở giai đoạn sớm.",
@@ -273,15 +282,6 @@
    "text": "Tử vong gộp ở châu Âu, Bắc Mỹ và Úc khoảng 35–40%; số liệu chủ yếu từ người lớn.",
    "doc": "pmid-28613689",
    "locator": "Prognosis",
-   "status": "SOURCE_CHECKED"
-  },
-  {
-   "key": "soc-nhiem-khuan:crit.phoenix",
-   "section": "criteria",
-   "dimension": "diagnostic_criteria",
-   "text": "Tiêu chuẩn Phoenix: nhiễm khuẩn huyết (điểm Phoenix từ 2) kèm từ 1 điểm tim mạch trở lên.",
-   "doc": "pmid-38245897",
-   "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   }
  ],
@@ -414,5 +414,143 @@
    "from": 110,
    "to": 117
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "gio-dau",
+   "kind": "EMERGENCY",
+   "title": "Hồi sức sốc nhiễm khuẩn trong giờ đầu",
+   "for": "Trẻ em, ngoài giai đoạn sơ sinh",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Nhận biết sốc sớm: tim nhanh, kích thích hoặc mệt mỏi, tiểu dưới 1 ml/kg/giờ; huyết áp bình thường không loại trừ sốc",
+     "c": [
+      "soc-nhiem-khuan:early.byt"
+     ]
+    },
+    {
+     "t": "Kháng sinh phổ rộng trong giờ đầu",
+     "c": [
+      "soc-nhiem-khuan:abx.byt"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Natri clorid 0,9% hoặc Ringer lactat 20 ml/kg trong 15 phút",
+     "c": [
+      "soc-nhiem-khuan:fluid.byt"
+     ],
+     "list": [
+      {
+       "t": "Đánh giá sau mỗi lần, phát hiện quá tải dịch",
+       "c": [
+        "soc-nhiem-khuan:fluid.byt"
+       ]
+      },
+      {
+       "t": "Có thể lặp lại đến 60 ml/kg",
+       "c": [
+        "soc-nhiem-khuan:fluid.byt"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tưới máu cải thiện sau 40 ml/kg?",
+     "c": [
+      "soc-nhiem-khuan:vaso.byt",
+      "soc-nhiem-khuan:goal.byt"
+     ],
+     "list": [
+      {
+       "t": "Refill dưới 2 giây, chi ấm, mạch rõ, tinh thần bình thường",
+       "c": [
+        "soc-nhiem-khuan:goal.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Theo dõi liên tục tim phổi, ý thức, tưới máu và lượng nước tiểu mỗi giờ",
+         "c": [
+          "soc-nhiem-khuan:a7"
+         ]
+        },
+        {
+         "t": "Tìm và loại bỏ ổ nhiễm khuẩn",
+         "c": [
+          "soc-nhiem-khuan:source.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chuyển hồi sức; dopamin truyền tĩnh mạch từ 5 µg/kg/phút, tăng nhanh đến 10 µg/kg/phút",
+         "c": [
+          "soc-nhiem-khuan:icu.rch",
+          "soc-nhiem-khuan:vaso.byt"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Vẫn không đáp ứng, sốc kiểu nào?",
+         "c": [
+          "soc-nhiem-khuan:vaso.byt",
+          "soc-nhiem-khuan:type.byt"
+         ],
+         "if": [
+          {
+           "a": "Sốc lạnh: refill trên 2 giây, chi lạnh ẩm",
+           "c": [
+            "soc-nhiem-khuan:type.byt"
+           ],
+           "then": [
+            {
+             "t": "Adrenalin 0,05–0,3 µg/kg/phút",
+             "c": [
+              "soc-nhiem-khuan:vaso.byt"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Sốc nóng: mạch nảy mạnh",
+           "c": [
+            "soc-nhiem-khuan:type.byt"
+           ],
+           "then": [
+            {
+             "t": "Noradrenalin 0,05–0,3 µg/kg/phút",
+             "c": [
+              "soc-nhiem-khuan:vaso.byt"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Sốc kháng catecholamin: hydrocortison 50 mg/m²/ngày hoặc 2 mg/kg/ngày, chia 4 lần tiêm tĩnh mạch (nguồn không nêu liều tối đa)",
+         "c": [
+          "soc-nhiem-khuan:ste.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

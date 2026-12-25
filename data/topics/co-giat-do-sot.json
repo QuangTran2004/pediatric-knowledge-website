@@ -604,5 +604,146 @@
    "from": 455,
    "to": 458
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ co giật khi sốt",
+   "for": "Trẻ 6–60 tháng tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Cơn đang diễn ra: để trẻ nằm nghiêng, không giữ chặt, không đưa gì vào miệng",
+     "c": [
+      "co-giat-do-sot:aid.rch"
+     ]
+    },
+    {
+     "t": "Cơn kéo dài trên 5 phút?",
+     "c": [
+      "co-giat-do-sot:acute.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Diazepam 0,5 mg/kg đường hậu môn, hoặc 0,2–0,3 mg/kg tĩnh mạch chậm (nguồn không nêu liều tối đa)",
+         "c": [
+          "co-giat-do-sot:acute.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi, tìm nguyên nhân gây sốt",
+         "c": [
+          "co-giat-do-sot:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có dấu hiệu gợi ý nhiễm khuẩn thần kinh trung ương?",
+     "c": [
+      "co-giat-do-sot:red.rch",
+      "co-giat-do-sot:lp.byt"
+     ],
+     "list": [
+      {
+       "t": "Thóp phồng, cứng gáy, sợ ánh sáng, rối loạn ý thức",
+       "c": [
+        "co-giat-do-sot:red.rch"
+       ]
+      },
+      {
+       "t": "Trẻ dưới 6 tháng tuổi",
+       "c": [
+        "co-giat-do-sot:lp.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chọc dò tủy sống",
+         "c": [
+          "co-giat-do-sot:lp.byt",
+          "co-giat-do-sot:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cơn đơn thuần hay phức tạp?",
+         "c": [
+          "co-giat-do-sot:simple.byt"
+         ],
+         "if": [
+          {
+           "a": "Đơn thuần: toàn thể, dưới 15 phút",
+           "c": [
+            "co-giat-do-sot:simple.byt"
+           ],
+           "then": [
+            {
+             "t": "Không cần xét nghiệm thêm ngoài tìm nguyên nhân sốt",
+             "c": [
+              "co-giat-do-sot:inv.rch"
+             ],
+             "tone": "ok"
+            },
+            {
+             "t": "Ra viện khi thần kinh trở lại bình thường, dặn sơ cứu tại nhà",
+             "c": [
+              "co-giat-do-sot:disc.rch"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Phức tạp: cục bộ hoặc kéo dài trên 15 phút",
+           "c": [
+            "co-giat-do-sot:simple.byt"
+           ],
+           "then": [
+            {
+             "t": "Đánh giá kỹ hơn, thường gồm điện não đồ và loại trừ nguyên nhân cấu trúc",
+             "c": [
+              "co-giat-do-sot:a11"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng thuốc kháng động kinh dài hạn thường quy; thuốc hạ sốt không phòng được cơn",
+     "c": [
+      "co-giat-do-sot:prev.byt",
+      "co-giat-do-sot:fever.rch"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

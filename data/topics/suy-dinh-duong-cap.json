@@ -584,5 +584,220 @@
    "from": 416,
    "to": 419
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "phan-loai",
+   "kind": "DIAGNOSIS",
+   "title": "Phân loại và chọn nơi điều trị",
+   "for": "Trẻ 0–59 tháng, theo Quyết định 2989/QĐ-BYT (2026)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đo cân nặng theo chiều cao, chu vi vòng cánh tay (MUAC), tìm phù hai bên",
+     "c": [
+      "suy-dinh-duong-cap:sam",
+      "suy-dinh-duong-cap:mam"
+     ]
+    },
+    {
+     "t": "Phù dinh dưỡng, cân nặng theo chiều cao dưới -3 SD, hoặc MUAC dưới 115 mm?",
+     "c": [
+      "suy-dinh-duong-cap:sam"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Suy dinh dưỡng cấp tính nặng",
+         "c": [
+          "suy-dinh-duong-cap:sam"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không, nhưng từ -3 SD đến dưới -2 SD, hoặc MUAC từ 115 mm đến dưới 125 mm",
+       "c": [
+        "suy-dinh-duong-cap:mam"
+       ],
+       "then": [
+        {
+         "t": "Suy dinh dưỡng cấp tính vừa",
+         "c": [
+          "suy-dinh-duong-cap:mam"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có biến chứng hoặc dấu hiệu nguy hiểm?",
+     "c": [
+      "suy-dinh-duong-cap:inpatient",
+      "suy-dinh-duong-cap:danger"
+     ],
+     "list": [
+      {
+       "t": "Phù dinh dưỡng, mất hoặc giảm rõ cảm giác thèm ăn",
+       "c": [
+        "suy-dinh-duong-cap:inpatient"
+       ]
+      },
+      {
+       "t": "Không uống được, nôn tất cả, li bì, co giật",
+       "c": [
+        "suy-dinh-duong-cap:danger"
+       ]
+      },
+      {
+       "t": "Hạ đường huyết, hạ thân nhiệt, suy hô hấp, nhiễm khuẩn nặng",
+       "c": [
+        "suy-dinh-duong-cap:inpatient"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị nội trú",
+         "c": [
+          "suy-dinh-duong-cap:inpatient"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, còn thèm ăn",
+       "c": [
+        "suy-dinh-duong-cap:outpatient"
+       ],
+       "then": [
+        {
+         "t": "Điều trị ngoại trú",
+         "c": [
+          "suy-dinh-duong-cap:outpatient"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noi-tru",
+   "kind": "TREATMENT",
+   "title": "Điều trị nội trú giai đoạn ổn định",
+   "for": "Trẻ suy dinh dưỡng cấp tính có biến chứng, theo Quyết định 2989/QĐ-BYT (2026)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Glucose máu dưới 3 mmol/L?",
+     "c": [
+      "suy-dinh-duong-cap:hypo"
+     ],
+     "if": [
+      {
+       "a": "Trẻ tỉnh",
+       "then": [
+        {
+         "t": "Uống 50 ml glucose 10%",
+         "c": [
+          "suy-dinh-duong-cap:hypo"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trẻ không tỉnh",
+       "then": [
+        {
+         "t": "Glucose 10% 5 ml/kg tiêm tĩnh mạch hoặc bơm qua ống thông dạ dày (nguồn không nêu liều tối đa)",
+         "c": [
+          "suy-dinh-duong-cap:hypo"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có sốc?",
+     "c": [
+      "suy-dinh-duong-cap:shock",
+      "suy-dinh-duong-cap:oral"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Truyền 15 ml/kg trong 1 giờ; cải thiện và không phù phổi thì truyền tiếp 15 ml/kg trong 1 giờ",
+         "c": [
+          "suy-dinh-duong-cap:shock"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, có mất nước, uống được",
+       "then": [
+        {
+         "t": "ReSoMal 5 ml/kg mỗi 30 phút trong 2 giờ đầu, sau đó 5–10 ml/kg/giờ xen kẽ nuôi dưỡng",
+         "c": [
+          "suy-dinh-duong-cap:oral"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi quá tải: nhịp thở tăng trên 5 lần/phút và mạch tăng trên 25 lần/phút thì giảm dịch",
+     "c": [
+      "suy-dinh-duong-cap:overload"
+     ]
+    },
+    {
+     "t": "Kháng sinh phổ rộng 7–10 ngày cho mọi trẻ nội trú, kể cả khi không có biểu hiện nhiễm khuẩn",
+     "c": [
+      "suy-dinh-duong-cap:abx"
+     ]
+    },
+    {
+     "t": "Không dùng thuốc lợi tiểu dù có phù; không bổ sung sắt trong giai đoạn cấp",
+     "c": [
+      "suy-dinh-duong-cap:diuretic",
+      "suy-dinh-duong-cap:iron"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nuôi dưỡng tăng dần đến 100–135 kcal/kg/ngày trong 2–5 ngày, đề phòng hội chứng nuôi ăn lại",
+     "c": [
+      "suy-dinh-duong-cap:feed",
+      "suy-dinh-duong-cap:refeed"
+     ]
+    },
+    {
+     "t": "Ra viện khi ổn định, hết hoặc giảm rõ phù, thèm ăn tốt, tăng cân trên 5 g/kg/ngày",
+     "c": [
+      "suy-dinh-duong-cap:discharge"
+     ],
+     "tone": "ok"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

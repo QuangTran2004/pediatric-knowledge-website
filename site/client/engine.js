@@ -3,8 +3,8 @@
 import MiniSearch from "minisearch";
 import { fold, hasAccents, near, STOP, STOP_FOLD, words } from "./text.js";
 
-export const CATS = ["benh", "benh-hiem", "thuoc", "huong-dan", "nghien-cuu", "xet-nghiem", "dau-hieu", "chu-de", "cong-cu", "hinh-anh"];
-export const CAT_VI = { benh: "Bệnh", "benh-hiem": "Bệnh hiếm", thuoc: "Thuốc", "huong-dan": "Hướng dẫn", "nghien-cuu": "Nghiên cứu", "xet-nghiem": "Xét nghiệm, thăm dò", "dau-hieu": "Triệu chứng, dấu hiệu", "chu-de": "Chủ đề khác", "cong-cu": "Công cụ", "hinh-anh": "Hình ảnh" };
+export const CATS = ["benh", "benh-hiem", "thuoc", "huong-dan", "nghien-cuu", "xet-nghiem", "dau-hieu", "chu-de", "cong-cu", "hinh-anh", "luu-do"];
+export const CAT_VI = { benh: "Bệnh", "benh-hiem": "Bệnh hiếm", thuoc: "Thuốc", "huong-dan": "Hướng dẫn", "nghien-cuu": "Nghiên cứu", "xet-nghiem": "Xét nghiệm, thăm dò", "dau-hieu": "Triệu chứng, dấu hiệu", "chu-de": "Chủ đề khác", "cong-cu": "Công cụ", "hinh-anh": "Hình ảnh", "luu-do": "Lưu đồ, phác đồ" };
 const at = (s, i) => s.charCodeAt(i) - 40;
 const NAME_OPTIONS = { fields: ["n"], storeFields: ["i"], tokenize: (s) => s.split(" "), processTerm: (t) => t };
 

@@ -781,5 +781,283 @@
    "from": 2,
    "to": 15
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ ho, sốt nghi viêm phổi",
+   "for": "Trẻ em nghi viêm phổi mắc phải ở cộng đồng",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trẻ ho, sốt: đếm nhịp thở, tìm rút lõm lồng ngực và nghe phổi",
+     "c": [
+      "viem-phoi:crit.byt"
+     ]
+    },
+    {
+     "t": "Có ít nhất một dấu hiệu viêm phổi?",
+     "c": [
+      "viem-phoi:crit.byt",
+      "viem-phoi:rr.byt"
+     ],
+     "list": [
+      {
+       "t": "Thở nhanh: dưới 2 tháng tuổi ≥ 60 lần/phút; 2–12 tháng ≥ 50 lần/phút; 1–5 tuổi ≥ 40 lần/phút; trên 5 tuổi ≥ 30 lần/phút",
+       "c": [
+        "viem-phoi:rr.byt"
+       ]
+      },
+      {
+       "t": "Rút lõm lồng ngực",
+       "c": [
+        "viem-phoi:crit.byt"
+       ]
+      },
+      {
+       "t": "Phổi có ran ẩm nhỏ hạt, ran phế quản, ran nổ hoặc giảm thông khí khu trú",
+       "c": [
+        "viem-phoi:crit.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có dấu hiệu nặng, hoặc trẻ dưới 2 tháng tuổi?",
+         "c": [
+          "viem-phoi:severe.byt"
+         ],
+         "list": [
+          {
+           "t": "Bỏ bú hoặc không uống được",
+           "c": [
+            "viem-phoi:severe.byt"
+           ]
+          },
+          {
+           "t": "Lơ mơ, hôn mê, co giật",
+           "c": [
+            "viem-phoi:severe.byt"
+           ]
+          },
+          {
+           "t": "Thở rên, rút lõm lồng ngực rất nặng",
+           "c": [
+            "viem-phoi:severe.byt"
+           ]
+          },
+          {
+           "t": "Tím tái hoặc SpO₂ dưới 90%",
+           "c": [
+            "viem-phoi:severe.byt"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Viêm phổi nặng: điều trị tại bệnh viện",
+             "c": [
+              "viem-phoi:severe.byt",
+              "viem-phoi:out.byt"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Chụp X-quang ngực; nghĩ đến nhiễm khuẩn huyết kèm theo",
+             "c": [
+              "viem-phoi:inv.rch",
+              "viem-phoi:sev.rch"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Viêm phổi không nặng: điều trị ngoại trú",
+             "c": [
+              "viem-phoi:out.byt"
+             ],
+             "tone": "ok"
+            },
+            {
+             "t": "Không cần X-quang ngực và xét nghiệm máu thường quy",
+             "c": [
+              "viem-phoi:inv.rch"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chưa đủ dấu hiệu của viêm phổi",
+         "c": [
+          "viem-phoi:crit.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm phổi cộng đồng",
+   "for": "Trẻ em, theo mức độ nặng",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Mức độ nặng?",
+     "c": [
+      "viem-phoi:severe.byt",
+      "viem-phoi:out.byt"
+     ],
+     "if": [
+      {
+       "a": "Không nặng",
+       "then": [
+        {
+         "t": "Điều trị ngoại trú, dặn cách phát hiện dấu hiệu nặng để tái khám ngay",
+         "c": [
+          "viem-phoi:out.byt"
+         ],
+         "tone": "ok"
+        },
+        {
+         "t": "Amoxicillin 80 mg/kg/24 giờ uống chia 2 lần, trong 5 ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-phoi:abx.byt",
+          "viem-phoi:dur.byt"
+         ],
+         "list": [
+          {
+           "t": "Từ 5 tuổi: ưu tiên macrolid vì hay gặp M. pneumoniae",
+           "c": [
+            "viem-phoi:vnta_78"
+           ]
+          },
+          {
+           "t": "Dị ứng beta-lactam: clarithromycin 15 mg/kg/24 giờ chia 2 lần hoặc azithromycin 10 mg/kg/24 giờ một lần (nguồn không nêu liều tối đa)",
+           "c": [
+            "viem-phoi:macro.byt"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Tái khám sau 3 ngày hoặc sớm hơn: đỡ?",
+         "c": [
+          "viem-phoi:vnta_82_85"
+         ],
+         "if": [
+          {
+           "a": "Đỡ",
+           "then": [
+            {
+             "t": "Uống hết đợt kháng sinh 5 ngày",
+             "c": [
+              "viem-phoi:dur.byt"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Còn sốt, còn thở nhanh hoặc có dấu hiệu nặng",
+           "then": [
+            {
+             "go": "nang"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng",
+       "then": [
+        {
+         "t": "Nhập viện",
+         "c": [
+          "viem-phoi:out.byt",
+          "viem-phoi:vnta_82_85"
+         ],
+         "id": "nang",
+         "tone": "alert"
+        },
+        {
+         "t": "Thông thoáng đường thở; thở oxy khi SpO₂ dưới 90%",
+         "c": [
+          "viem-phoi:oxy.byt"
+         ]
+        },
+        {
+         "t": "Ampicillin 200 mg/kg/24 giờ chia 4 lần tiêm tĩnh mạch chậm, kết hợp gentamicin 7,5 mg/kg một lần (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-phoi:abxsev.byt"
+         ]
+        },
+        {
+         "t": "Sau 2 ngày cải thiện?",
+         "c": [
+          "viem-phoi:vnta_118_119_120"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Tiếp tục kháng sinh, ít nhất 5 ngày",
+             "c": [
+              "viem-phoi:abx3g.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tìm nguyên nhân hoặc biến chứng: tràn dịch, mủ màng phổi, áp xe phổi",
+             "c": [
+              "viem-phoi:vnta_118_119_120",
+              "viem-phoi:a8"
+             ],
+             "tone": "refer"
+            },
+            {
+             "t": "Chuyển ceftriaxon 80 mg/kg/24 giờ một lần hoặc cefotaxim 100–200 mg/kg/24 giờ chia 2–3 lần (nguồn không nêu liều tối đa)",
+             "c": [
+              "viem-phoi:abx3g.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

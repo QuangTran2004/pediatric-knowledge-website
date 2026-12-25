@@ -59,6 +59,40 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-kali-mau:f1",
+   "section": "pharm",
+   "text": "Bù đường uống: 3 mEq/kg/ngày cộng nhu cầu 2–3 mEq/kg/ngày (nguồn không nêu liều tối đa)",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 147 · RỐI LOẠN NATRI VÀ KALI MÁU › 4. RỐI LOẠN KALI MÁU › 4.5. Điều trị › 4.5.2. Điều trị",
+   "page": 147,
+   "quote": "- Hạ kali máu không có triệu chứng: Bù kali bằng đường uống 3 mEq/kg/ngày + kali nhu cầu 2-3 mEq/kg/ngày. - Hạ kali có triệu chứng tim mạch, thần kinh cơ: + Bù kali bằng đường tĩnh mạch: Nồng độ kali trong dịch truyền 40-80 mEq/l, tốc độ truyền 0,3-0,5 mEq/kg/giờ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-kali-mau:f2",
+   "section": "pharm",
+   "text": "Bù kali đường tĩnh mạch với tốc độ 0,3–0,5 mEq/kg/giờ",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 147 · RỐI LOẠN NATRI VÀ KALI MÁU › 4. RỐI LOẠN KALI MÁU › 4.5. Điều trị › 4.5.2. Điều trị",
+   "page": 147,
+   "quote": "- Hạ kali máu không có triệu chứng: Bù kali bằng đường uống 3 mEq/kg/ngày + kali nhu cầu 2-3 mEq/kg/ngày. - Hạ kali có triệu chứng tim mạch, thần kinh cơ: + Bù kali bằng đường tĩnh mạch: Nồng độ kali trong dịch truyền 40-80 mEq/l, tốc độ truyền 0,3-0,5 mEq/kg/giờ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-kali-mau:f3",
+   "section": "pharm",
+   "text": "Không pha hơn 40 mEq kali trong 1 lít dịch và không truyền quá 0,5 mEq/kg/giờ",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 147 · RỐI LOẠN NATRI VÀ KALI MÁU › 4. RỐI LOẠN KALI MÁU › 4.5. Điều trị › 4.5.2. Điều trị",
+   "page": 147,
+   "quote": "Không nên pha hơn 40 mEq K+ trong 1 lít dịch truyền và không truyền quá 0,5 mEq/kg/giờ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-kali-mau:vn98",
    "section": "warning",
    "text": "Kali máu dưới 2 mEq/l thường kèm co mạch và hủy cơ vân.",
@@ -154,5 +188,70 @@
    "from": 305,
    "to": 315
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "bu-kali",
+   "kind": "TREATMENT",
+   "title": "Bù kali trong hạ kali máu",
+   "for": "Trẻ em có kali máu dưới 3,5 mEq/l",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Theo dõi sát ion đồ và điện tim; điều trị nguyên nhân",
+     "c": [
+      "ha-kali-mau:vn102"
+     ]
+    },
+    {
+     "t": "Có triệu chứng tim mạch hoặc thần kinh cơ?",
+     "c": [
+      "ha-kali-mau:rkhyp3",
+      "ha-kali-mau:vn97"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bù đường uống: 3 mEq/kg/ngày cộng nhu cầu 2–3 mEq/kg/ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "ha-kali-mau:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bù kali đường tĩnh mạch với tốc độ 0,3–0,5 mEq/kg/giờ",
+         "c": [
+          "ha-kali-mau:f2"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Không pha hơn 40 mEq kali trong 1 lít dịch và không truyền quá 0,5 mEq/kg/giờ",
+           "c": [
+            "ha-kali-mau:f3"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Kali dưới 2,0 mmol/L hoặc có triệu chứng: hội chẩn chuyên khoa",
+         "c": [
+          "ha-kali-mau:rkhyp3"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

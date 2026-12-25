@@ -676,5 +676,277 @@
    "from": 632,
    "to": 637
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Điều trị nhiễm toan ceton do đái tháo đường",
+   "for": "Trẻ em và thanh thiếu niên, theo Quyết định 1760/QĐ-BYT",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Xác định: glucose trên 11 mmol/L; pH dưới 7,3 hoặc bicarbonat dưới 18 mmol/L; beta-hydroxybutyrat từ 3 mmol/L hoặc ceton niệu từ 2+",
+     "c": [
+      "nhiem-toan-ceton:crit.byt"
+     ]
+    },
+    {
+     "t": "Có sốc?",
+     "c": [
+      "nhiem-toan-ceton:bolus.byt",
+      "nhiem-toan-ceton:dehy.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "NaCl 0,9% 20 ml/kg ngay, đánh giá lại sau mỗi lần",
+         "c": [
+          "nhiem-toan-ceton:bolus.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, có giảm thể tích",
+       "then": [
+        {
+         "t": "NaCl 0,9% 10–20 ml/kg trong 20–30 phút",
+         "c": [
+          "nhiem-toan-ceton:bolus.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bù dịch thiếu cộng nhu cầu duy trì trong 24–48 giờ",
+     "c": [
+      "nhiem-toan-ceton:deficit.byt"
+     ]
+    },
+    {
+     "t": "Insulin truyền tĩnh mạch, bắt đầu 1 giờ sau khi bù dịch: 0,05–0,1 UI/kg/giờ; tuyệt đối không bolus",
+     "c": [
+      "nhiem-toan-ceton:ins.byt"
+     ],
+     "list": [
+      {
+       "t": "pH trên 7,15: 0,05 UI/kg/giờ",
+       "c": [
+        "nhiem-toan-ceton:ins.byt"
+       ]
+      },
+      {
+       "t": "Dưới 3 tuổi và DKA nhẹ: 0,03 UI/kg/giờ",
+       "c": [
+        "nhiem-toan-ceton:ins.byt"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kali máu trước và trong khi truyền insulin?",
+     "c": [
+      "nhiem-toan-ceton:k.byt"
+     ],
+     "if": [
+      {
+       "a": "Hạ kali",
+       "then": [
+        {
+         "t": "Bù kali trước, hoãn insulin đến khi kali trên 3,5; tốc độ bù không quá 0,5 mmol/kg/giờ",
+         "c": [
+          "nhiem-toan-ceton:k.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "3,5–5,5 mmol/L",
+       "then": [
+        {
+         "t": "Dịch chứa kali 40 mmol/L",
+         "c": [
+          "nhiem-toan-ceton:k.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 5,5 mmol/L",
+       "c": [
+        "nhiem-toan-ceton:k.byt"
+       ],
+       "then": [
+        {
+         "t": "Dịch không kali, xét nghiệm lại mỗi giờ",
+         "c": [
+          "nhiem-toan-ceton:k.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thêm glucose vào dịch khi glucose còn 14–17 mmol/L hoặc giảm nhanh trên 5 mmol/L/giờ",
+     "c": [
+      "nhiem-toan-ceton:glu.byt"
+     ]
+    },
+    {
+     "t": "Mỗi giờ: dấu hiệu sinh tồn, Glasgow, glucose; mỗi 2–4 giờ: điện giải đồ, khí máu",
+     "c": [
+      "nhiem-toan-ceton:mon.byt"
+     ]
+    },
+    {
+     "t": "Đau đầu, kích thích, mạch chậm lại hoặc tăng huyết áp?",
+     "c": [
+      "nhiem-toan-ceton:oedemasign.nice"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ đến tổn thương não: điều trị ngay, không đợi chụp não",
+         "c": [
+          "nhiem-toan-ceton:oedematx.byt"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Manitol 0,5–1 g/kg tĩnh mạch trong 10–15 phút (nguồn không nêu liều tối đa)",
+           "c": [
+            "nhiem-toan-ceton:oedematx.byt"
+           ]
+          },
+          {
+           "t": "Hoặc NaCl 3% 2,5–5 ml/kg trong 10–15 phút (nguồn không nêu liều tối đa)",
+           "c": [
+            "nhiem-toan-ceton:oedematx.byt"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Giữ insulin đến khi pH trên 7,3 rồi chuyển tiêm dưới da",
+         "c": [
+          "nhiem-toan-ceton:ins.byt",
+          "nhiem-toan-ceton:sc.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muc-do",
+   "kind": "SEVERITY",
+   "title": "Mức độ nhiễm toan ceton và nơi điều trị",
+   "for": "Trẻ em, theo Quyết định 1760/QĐ-BYT",
+   "updated": "2026-12-25",
+   "cols": [
+    "Mức độ",
+    "Toan máu",
+    "Ước tính mất nước"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Nhẹ",
+       "c": [
+        "nhiem-toan-ceton:sev.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "pH dưới 7,3 hoặc HCO₃ dưới 18 mmol/L",
+       "c": [
+        "nhiem-toan-ceton:sev.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "5%, chưa có triệu chứng",
+       "c": [
+        "nhiem-toan-ceton:dehy.byt"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Trung bình",
+       "c": [
+        "nhiem-toan-ceton:sev.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "pH dưới 7,2 hoặc HCO₃ dưới 10 mmol/L",
+       "c": [
+        "nhiem-toan-ceton:sev.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "7%: mao mạch đổ đầy chậm, nếp véo da mất chậm, mắt trũng",
+       "c": [
+        "nhiem-toan-ceton:dehy.byt"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Nặng: nên điều trị tại hồi sức cấp cứu",
+       "c": [
+        "nhiem-toan-ceton:sev.byt",
+        "nhiem-toan-ceton:icu.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "pH dưới 7,1 hoặc HCO₃ dưới 5 mmol/L",
+       "c": [
+        "nhiem-toan-ceton:sev.byt"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "10%: mạch yếu, hạ huyết áp, chi lạnh, vô niệu",
+       "c": [
+        "nhiem-toan-ceton:dehy.byt"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

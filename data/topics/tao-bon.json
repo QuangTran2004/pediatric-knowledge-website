@@ -39,6 +39,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tao-bon:f3",
+   "section": "nonpharm",
+   "text": "Tăng lượng dịch và chất xơ; lượng chất xơ mỗi ngày (gam) bằng tuổi cộng 5 ở trẻ dưới 2 tuổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 334 · TÁO BÓN › 5. ĐIỀU TRỊ › 5.2. Điều trị cụ thể",
+   "page": 334,
+   "quote": "Glycerin đặt hậu môn. - Chế độ ăn: Tăng lượng dịch, carbonhydrate và chất xơ. […] Lượng chất xơ = tuổi + 5 (gam/ngày) đối với trẻ < 2 tuổi. + Một số trẻ táo bón do bất dung nạp sữa bò: Dùng sữa đậu nành hoặc sữa đạm thủy phân. + Thực phẩm giàu chất xơ: rau quả, bánh mỳ nguyên cám, ngũ cốc nguyên hạt. - Huấn luyện đi ngoài.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tao-bon:vn94",
    "section": "nonpharm",
    "text": "Tư vấn: Giải thích cho cha mẹ và trẻ biết tình trạng và các can thiệp.",
@@ -46,6 +57,39 @@
    "locator": "tr. 333",
    "page": 333,
    "quote": "Tư vấn: Giải thích cho cha mẹ và trẻ biết tình trạng và các can thiệp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:f1",
+   "section": "pharm",
+   "text": "Làm sạch phân trước điều trị duy trì: PEG 1–1,5 g/kg/ngày uống trong 3 ngày; thụt phosphat cho trẻ trên 2 tuổi (câu trích không nêu liều tối đa).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 333 · TÁO BÓN › 5. ĐIỀU TRỊ › 5.2. Điều trị cụ thể",
+   "page": 333,
+   "quote": "Thụt tháo phân (trước khi điều trị duy trì): - PEG (Poly ethylene glycol): 1 – 1,5g/1kg/ngày x 3 ngày (uống). - Thụt hậu môn: Phosphate soda enemas (Fleet): trẻ > 2 tuổi. - Dầu paraffin: trẻ > 1 tuổi: 15- 30ml/tuổi (năm) chia 2 lần. c.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:f2",
+   "section": "pharm",
+   "text": "Duy trì: lactulose 1–3 ml/kg/ngày chia 2 lần, hoặc PEG 3350 không có điện giải 1 g/kg/ngày (câu trích không nêu liều tối đa).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 334 · TÁO BÓN › 5. ĐIỀU TRỊ › 5.2. Điều trị cụ thể",
+   "page": 334,
+   "quote": "Lactulose: 1- 3ml/kg/ngày, chia 2 lần. […] PEG 3350 không có điện giải: 1g/kg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:f4",
+   "section": "treatment_goals",
+   "text": "Tìm và điều trị nguyên nhân: phình đại tràng bẩm sinh, suy giáp, tổn thương tủy sống",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 334 · TÁO BÓN › 5. ĐIỀU TRỊ › 5.3. Điều trị táo bón thực thể:",
+   "page": 334,
+   "quote": "Tùy thuộc vào nguyên nhân: - Bệnh phình đại tràng bẩm sinh: phẫu thuật cắt bỏ đoạn đại tràng vô hạch. - Bệnh suy giáp trạng bẩm sinh: liệu pháp hormone thay thế. - Khối u vùng tủy- thắt lưng, các dị tật thần kinh như thoát vị màng não tủy hoặc tật nứt dọc đốt sống phải được điều trị triệt để bằng phẫu thuật…",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -296,5 +340,114 @@
    "from": 330,
    "to": 334
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị táo bón ở trẻ em",
+   "for": "Trẻ em, theo Quyết định 3312/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Có dấu hiệu gợi ý bệnh thực thể?",
+     "c": [
+      "tao-bon:a9",
+      "tao-bon:a10"
+     ],
+     "list": [
+      {
+       "t": "Yếu chân",
+       "c": [
+        "tao-bon:a9"
+       ]
+      },
+      {
+       "t": "Sốt, chướng bụng, sụt cân hoặc chậm tăng cân, đi ngoài ra máu",
+       "c": [
+        "tao-bon:a10"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm và điều trị nguyên nhân: phình đại tràng bẩm sinh, suy giáp, tổn thương tủy sống",
+         "c": [
+          "tao-bon:f4"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Táo bón chức năng: không cần X-quang",
+         "c": [
+          "tao-bon:rkcon01"
+         ]
+        },
+        {
+         "t": "Có khối phân ứ đọng?",
+         "c": [
+          "tao-bon:a12",
+          "tao-bon:f1"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Làm sạch phân: PEG 1–1,5 g/kg/ngày uống trong 3 ngày (nguồn không nêu liều tối đa)",
+             "c": [
+              "tao-bon:f1"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Chuyển thẳng sang điều trị duy trì",
+             "c": [
+              "tao-bon:f2"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Duy trì: PEG 3350 1 g/kg/ngày, hoặc lactulose 1–3 ml/kg/ngày chia 2 lần (nguồn không nêu liều tối đa)",
+         "c": [
+          "tao-bon:f2"
+         ]
+        },
+        {
+         "t": "Đủ nước và chất xơ; ngồi bồn cầu 5–10 phút vào cùng giờ mỗi ngày sau bữa ăn",
+         "c": [
+          "tao-bon:f3",
+          "tao-bon:a14"
+         ]
+        },
+        {
+         "t": "Điều trị vài tháng, ngừng sớm dễ tái phát",
+         "c": [
+          "tao-bon:rkcon4"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

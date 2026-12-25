@@ -370,5 +370,162 @@
    "from": 215,
    "to": 219
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "so-cuu",
+   "kind": "EMERGENCY",
+   "title": "Sơ cứu trẻ bị dị vật đường thở",
+   "for": "Trẻ đột ngột ho, thở rít, tím khi đang ăn hoặc chơi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trẻ còn ho, còn nói hoặc khóc được không?",
+     "c": [
+      "di-vat-duong-tho:a11",
+      "di-vat-duong-tho:a12"
+     ],
+     "if": [
+      {
+       "a": "Còn",
+       "then": [
+        {
+         "t": "Để trẻ tự ho đẩy dị vật ra",
+         "c": [
+          "di-vat-duong-tho:a11"
+         ]
+        },
+        {
+         "t": "Chuyển viện để lấy dị vật càng sớm càng tốt",
+         "c": [
+          "di-vat-duong-tho:vb59"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Can thiệp ngay",
+         "c": [
+          "di-vat-duong-tho:a12"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Trẻ có tỉnh không?",
+         "c": [
+          "di-vat-duong-tho:a15",
+          "di-vat-duong-tho:a13"
+         ],
+         "if": [
+          {
+           "a": "Tỉnh",
+           "then": [
+            {
+             "t": "Tống dị vật theo tuổi",
+             "c": [
+              "di-vat-duong-tho:a13",
+              "di-vat-duong-tho:a14"
+             ],
+             "list": [
+              {
+               "t": "Dưới 1 tuổi: xen kẽ 5 lần vỗ lưng và 5 lần ấn ngực; không ấn bụng",
+               "c": [
+                "di-vat-duong-tho:a13"
+               ]
+              },
+              {
+               "t": "Trên 1 tuổi: nghiệm pháp Heimlich",
+               "c": [
+                "di-vat-duong-tho:a14"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Mất ý thức",
+           "then": [
+            {
+             "t": "Ép tim ngay",
+             "c": [
+              "di-vat-duong-tho:a15"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nghi-bo-quen",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nghi dị vật đường thở bỏ quên",
+   "for": "Trẻ nhỏ có triệu chứng hô hấp kéo dài hoặc tái diễn",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Hỏi tiền sử hít sặc, có thể đã xảy ra vài ngày hoặc vài tuần trước; thường không ai chứng kiến",
+     "c": [
+      "di-vat-duong-tho:rkfor12"
+     ]
+    },
+    {
+     "t": "Hội chứng xâm nhập là dấu hiệu gợi ý trước tiên",
+     "c": [
+      "di-vat-duong-tho:vb46"
+     ]
+    },
+    {
+     "t": "Chụp X-quang ngực thì hít vào và thở ra; đa số dị vật không cản quang",
+     "c": [
+      "di-vat-duong-tho:a9",
+      "di-vat-duong-tho:a8"
+     ]
+    },
+    {
+     "t": "Còn nghi ngờ dù khám và X-quang bình thường?",
+     "c": [
+      "di-vat-duong-tho:rkfor3"
+     ],
+     "if": [
+      {
+       "a": "Nghi ngờ cao",
+       "then": [
+        {
+         "t": "Nội soi phế quản, không chờ cắt lớp vi tính",
+         "c": [
+          "di-vat-duong-tho:rkfor4"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Chưa chắc chắn",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính liều thấp có thể giúp ích",
+         "c": [
+          "di-vat-duong-tho:rkfor4"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

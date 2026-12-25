@@ -613,5 +613,75 @@
    "from": 417,
    "to": 425
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí viêm ruột hoại tử",
+   "for": "Trẻ sơ sinh, chủ yếu trẻ đẻ non",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Nghi khi giảm dung nạp thức ăn, bụng chướng, phân máu, kèm ngừng thở hoặc li bì",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_17_18",
+      "viem-ruot-hoai-tu:vn44_19"
+     ]
+    },
+    {
+     "t": "Nhịn ăn hoàn toàn, đặt ống thông dạ dày dẫn lưu",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_73_74"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bồi phụ thể tích tuần hoàn, nuôi dưỡng tĩnh mạch",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_75"
+     ]
+    },
+    {
+     "t": "Chụp X-quang bụng, chụp lại mỗi 6–12 giờ; không chụp ruột có cản quang",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_30",
+      "viem-ruot-hoai-tu:vn44_31"
+     ]
+    },
+    {
+     "t": "Thủng ruột, nặng lên hoặc không đáp ứng nội khoa?",
+     "c": [
+      "viem-ruot-hoai-tu:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phẫu thuật",
+         "c": [
+          "viem-ruot-hoai-tu:a8"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục điều trị nội khoa; cho ăn lại khi hết dấu hiệu nhiễm trùng",
+         "c": [
+          "viem-ruot-hoai-tu:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

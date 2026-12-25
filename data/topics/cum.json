@@ -565,5 +565,135 @@
    "from": 231,
    "to": 234
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí trẻ nghi cúm mùa",
+   "for": "Trẻ em, theo Quyết định 1840/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt đột ngột, đau đầu, đau cơ, ho, đau họng kèm yếu tố dịch tễ",
+     "c": [
+      "cum:sym.byt",
+      "cum:crit.byt"
+     ]
+    },
+    {
+     "t": "Cúm nặng?",
+     "c": [
+      "cum:sev.byt"
+     ],
+     "list": [
+      {
+       "t": "Khó thở, thở nhanh, cần hỗ trợ để SpO₂ trên 95%",
+       "c": [
+        "cum:sev.byt"
+       ]
+      },
+      {
+       "t": "Rối loạn tri giác, sốc, suy đa tạng",
+       "c": [
+        "cum:sev.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nhập viện, oseltamivir càng sớm càng tốt",
+         "c": [
+          "cum:ind.byt",
+          "cum:drug.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Oxy gọng, mặt nạ túi; không đáp ứng thì oxy dòng cao hoặc thở máy",
+         "c": [
+          "cum:ox.byt"
+         ]
+        },
+        {
+         "t": "Kháng sinh theo kinh nghiệm, lấy bệnh phẩm nuôi cấy trước",
+         "c": [
+          "cum:abx.byt"
+         ]
+        },
+        {
+         "t": "Không dùng corticosteroid thường quy",
+         "c": [
+          "cum:ster.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có yếu tố nguy cơ diễn biến nặng?",
+         "c": [
+          "cum:risk.byt"
+         ],
+         "list": [
+          {
+           "t": "Dưới 5 tuổi, nhất là dưới 2 tuổi",
+           "c": [
+            "cum:risk.byt"
+           ]
+          },
+          {
+           "t": "Suy giảm miễn dịch; bệnh tim, phổi, thận, gan, đái tháo đường",
+           "c": [
+            "cum:risk.byt"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Oseltamivir càng sớm càng tốt",
+             "c": [
+              "cum:ind.byt",
+              "cum:drug.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Điều trị tại nhà, không dùng kháng sinh",
+             "c": [
+              "cum:abx.byt"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Không dùng thuốc hạ sốt có aspirin vì nguy cơ hội chứng Reye",
+         "c": [
+          "cum:asp.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

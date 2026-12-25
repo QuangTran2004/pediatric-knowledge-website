@@ -162,6 +162,18 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "giam-tieu-cau-mien-dich:f1",
+   "section": "pharm",
+   "text": "Điều trị cấp cứu khi tiểu cầu dưới 10 G/L hoặc xuất huyết nghiêm trọng đe dọa tính mạng: immunoglobulin 1 g/kg/ngày trong 2 ngày truyền tĩnh mạch (câu trích không nêu liều tối đa).",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 63 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.2. Điều trị cấp cứu",
+   "page": 63,
+   "quote": "- Chỉ định: SLTC < 10 G/L và/hoặc bệnh nhân có tình trạng xuất huyết nghiêm trọng đe dọa tính mạng (Xuất huyết não, xuất huyết tiêu hóa, niệu - sinh dục…) (mức độ III, IV - theo WHO) hoặc cần nâng cao SLTC để chuẩn bị phẫu thuật. - Có thể sử dụng một trong các phác đồ sau: + IG: 1g/kg/ngày x 2 ngày (truyền tĩnh mạch); + Methylprednisolone liều cao: 1g/ngày x 3 ngày (truyền tĩnh mạch trong 1 giờ); + Truyền khối tiểu cầu gạn tách (liều gấp 2-3 lần) kết hợp với IVIG (50-100 µg/ kg, tiêm tĩnh mạch trong 3-5 phút); + Anti D: 50 - 75 µg/ kg cân nặng; áp dụng cho bệnh nhân Rh (D) dương, chưa cắt lách; + Yếu tố VII hoạt hóa tái tổ hợp: Liều 90µg/kg/lần cách nhau mỗi 3h đến khi ngừng chảy máu hoặc liều duy nhất 270 µg/kg (nếu thất bại với tất cả các phương pháp trên và bệnh nhân cần cầm máu khẩn cấp).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "giam-tieu-cau-mien-dich:ind.byt",
    "section": "pharm",
    "dimension": "treatment_indication",
@@ -791,5 +803,165 @@
    "from": 58,
    "to": 69
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Quyết định điều trị giảm tiểu cầu miễn dịch",
+   "for": "Trẻ em, theo Quyết định 1832/QĐ-BYT (2022)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Tiểu cầu dưới 100 G/L, công thức máu và tiêu bản máu còn lại bình thường, gan lách hạch không to",
+     "c": [
+      "giam-tieu-cau-mien-dich:def.byt",
+      "giam-tieu-cau-mien-dich:a9",
+      "giam-tieu-cau-mien-dich:sign.byt"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu gợi ý bệnh khác?",
+     "c": [
+      "giam-tieu-cau-mien-dich:red.rch",
+      "giam-tieu-cau-mien-dich:a11"
+     ],
+     "list": [
+      {
+       "t": "Đau xương, sụt cân, sốt, vàng da",
+       "c": [
+        "giam-tieu-cau-mien-dich:red.rch"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm bệnh khác, trước hết là bạch cầu cấp",
+         "c": [
+          "giam-tieu-cau-mien-dich:a11"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiểu cầu và mức xuất huyết?",
+         "c": [
+          "giam-tieu-cau-mien-dich:ind.byt",
+          "giam-tieu-cau-mien-dich:crit2.byt"
+         ],
+         "if": [
+          {
+           "a": "Từ 30 G/L trở lên, không hoặc xuất huyết nhẹ",
+           "c": [
+            "giam-tieu-cau-mien-dich:ind.byt"
+           ],
+           "then": [
+            {
+             "t": "Theo dõi; tránh thể thao va chạm, tiêm bắp, thuốc kháng viêm không steroid",
+             "c": [
+              "giam-tieu-cau-mien-dich:ind.byt",
+              "giam-tieu-cau-mien-dich:act.rch"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Từ 30 G/L trở xuống",
+           "c": [
+            "giam-tieu-cau-mien-dich:ind.byt"
+           ],
+           "then": [
+            {
+             "t": "Methylprednisolon 2–4 mg/kg/ngày, tối đa 120 mg/ngày, trong 5–7 ngày",
+             "c": [
+              "giam-tieu-cau-mien-dich:pred.byt"
+             ],
+             "list": [
+              {
+               "t": "Từ 20 G/L trở xuống: điều trị nội trú",
+               "c": [
+                "giam-tieu-cau-mien-dich:adm.byt"
+               ]
+              },
+              {
+               "t": "Dưới 2 tuổi hoặc cần nâng nhanh tiểu cầu: IVIG",
+               "c": [
+                "giam-tieu-cau-mien-dich:ivig.byt"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Dưới 10 G/L, hoặc chảy máu đe dọa tính mạng",
+           "c": [
+            "giam-tieu-cau-mien-dich:crit2.byt"
+           ],
+           "then": [
+            {
+             "t": "Cấp cứu: immunoglobulin 1 g/kg/ngày trong 2 ngày (nguồn không nêu liều tối đa), phối hợp corticosteroid liều cao và truyền tiểu cầu",
+             "c": [
+              "giam-tieu-cau-mien-dich:f1",
+              "giam-tieu-cau-mien-dich:crit.mc"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Diễn biến?",
+     "c": [
+      "giam-tieu-cau-mien-dich:phase.byt"
+     ],
+     "if": [
+      {
+       "a": "Trên 12 tháng: thể mạn tính",
+       "c": [
+        "giam-tieu-cau-mien-dich:phase.byt"
+       ],
+       "then": [
+        {
+         "t": "Kháng trị: eltrombopag cho trẻ trên 1 tuổi, khởi đầu 25 mg, 1 lần/ngày",
+         "c": [
+          "giam-tieu-cau-mien-dich:elt.byt"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Dưới 12 tháng",
+       "c": [
+        "giam-tieu-cau-mien-dich:phase.byt"
+       ],
+       "then": [
+        {
+         "t": "Tiếp tục theo dõi",
+         "c": [
+          "giam-tieu-cau-mien-dich:ind.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

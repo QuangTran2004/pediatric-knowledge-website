@@ -17,14 +17,6 @@
  "codes": {},
  "claims": [
   {
-   "key": "ho-ga:vom.chest",
-   "section": "symptoms",
-   "text": "Ở trẻ em, nôn sau ho chỉ có độ nhạy 60,0% và độ đặc hiệu 66,0% cho ho gà.",
-   "doc": "pmid-30321509",
-   "locator": "Abstract",
-   "status": "SOURCE_CHECKED"
-  },
-  {
    "key": "ho-ga:cat.nhitw",
    "section": "clinical",
    "text": "Giai đoạn viêm long 3–14 ngày: ngạt mũi, chảy mũi trong, hắt hơi, ho húng hắng. Ở trẻ dưới 3 tháng, giai đoạn này chỉ vài ngày hoặc không có.",
@@ -177,6 +169,14 @@
    "doc": "nhitw-2020",
    "locator": "tr. 271 · BỆNH HO GÀ › 2. CHẨN ĐOÁN › 2.1. Triệu chứng lâm sàng › 2.1.1. Thể điển hình",
    "page": 271,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:vom.chest",
+   "section": "symptoms",
+   "text": "Ở trẻ em, nôn sau ho chỉ có độ nhạy 60,0% và độ đặc hiệu 66,0% cho ho gà.",
+   "doc": "pmid-30321509",
+   "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -494,5 +494,120 @@
    "from": 271,
    "to": 276
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí trẻ nghi ho gà",
+   "for": "Trẻ em, chủ yếu dưới 1 tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Ho cơn dài, mặt đỏ, có tiếng rít cuối cơn; trẻ nhỏ có thể ngừng thở, tím tái",
+     "c": [
+      "ho-ga:par.nhitw"
+     ]
+    },
+    {
+     "t": "Trẻ dưới 6 tháng, hoặc có dấu hiệu nặng?",
+     "c": [
+      "ho-ga:adm.rch"
+     ],
+     "list": [
+      {
+       "t": "Suy hô hấp, tím hoặc ngừng thở",
+       "c": [
+        "ho-ga:adm.rch"
+       ]
+      },
+      {
+       "t": "Không ăn uống được, viêm phổi, co giật",
+       "c": [
+        "ho-ga:adm.rch"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cân nhắc nhập viện",
+         "c": [
+          "ho-ga:adm.rch"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Thở oxy khi SpO₂ dưới 92%; đặt nội khí quản sớm khi suy hô hấp nặng",
+         "c": [
+          "ho-ga:ox.nhitw"
+         ]
+        },
+        {
+         "t": "Phòng yên tĩnh, chia nhỏ bữa ăn, ăn qua ống thông nếu nôn nhiều",
+         "c": [
+          "ho-ga:care.nhitw"
+         ]
+        },
+        {
+         "t": "Bạch cầu trên 100 G/L, hoặc thấp hơn kèm suy hô hấp, tăng áp phổi: chỉ định thay máu",
+         "c": [
+          "ho-ga:exch.nhitw"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị tại nhà",
+         "c": [
+          "ho-ga:adm.rch"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Azithromycin",
+     "c": [
+      "ho-ga:abx.nhitw"
+     ],
+     "list": [
+      {
+       "t": "Dưới 6 tháng: 10 mg/kg/ngày trong 5 ngày (nguồn không nêu liều tối đa)",
+       "c": [
+        "ho-ga:abx.nhitw"
+       ]
+      },
+      {
+       "t": "Trên 6 tháng: 10 mg/kg (tối đa 500 mg) ngày đầu, sau đó 5 mg/kg (tối đa 250 mg) các ngày 2–5",
+       "c": [
+        "ho-ga:abx.nhitw"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cách ly ít nhất 5 ngày sau khi bắt đầu macrolid",
+     "c": [
+      "ho-ga:iso.nhitw"
+     ]
+    },
+    {
+     "t": "Dự phòng bằng macrolid cho người tiếp xúc gần",
+     "c": [
+      "ho-ga:pep.nhitw"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

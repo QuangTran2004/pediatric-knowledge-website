@@ -1,6 +1,7 @@
 // Builds the search index from the same records that become pages, so the two cannot disagree.
 import { fold, norm, STOP, STOP_FOLD, words } from "../client/text.js";
 import { CATS } from "../client/engine.js";
+import { figureAnchor, figureTexts } from "./figure.mjs";
 import { docPath, drugPath, isDisease, rarePath, signPath, sourceOf, sources, topicPath } from "./data.mjs";
 
 const DRUG_EN = { drug_contraindication: ["contraindication", "contraindications"], drug_renal: ["renal impairment", "renal adjustment"], drug_hepatic: ["hepatic impairment"], drug_adverse: ["adverse effects", "side effects"], drug_interaction: ["interactions", "drug interactions"], drug_monitoring: ["drug monitoring"], drug_mechanism: ["mechanism of action"], drug_pharmacokinetics: ["pharmacokinetics", "half-life"] };
@@ -43,6 +44,8 @@ export function buildIndex(data, tools) {
       const label = data.section.get(k)?.vi ?? k;
       unit({ part: 1, cat: cat(c), src: SELF, set, prior: 15, month: 0, view: { t: `${title}: ${label.toLowerCase()}`, u: `${url}#${k}`, x: cut(xs.map((x) => x.text).join(" "), 320), k: `${xs.length} phát biểu có nguồn` } }, () => { add(title, 6, P); add(t.name_en, 5); for (const s of (t.synonyms_vi ?? [])) add(s, 5, P); add(label, 5, P); tag(`~${t.slug}`, 9); tag(`§${k}`, 6); for (const x of xs) add(x.text, 3, B); });
     }
+    // flowcharts and protocol tables: found by the name of the disease, by what they show, and by what stands in their boxes
+    for (const f of t.figures ?? []) { const label = data.labels.figure_kind[f.kind]; unit({ part: 1, cat: cat("luu-do"), src: SELF, set, prior: 19, month: 0, view: { t: f.title, s2: title, u: `${topicPath(t)}#${figureAnchor(f)}`, x: cut(figureTexts(f).join(". "), 320), k: label } }, () => { add(f.title, 8, P); add(title, 7, P); add(t.name_en, 6, P); for (const s of [...(t.synonyms_vi ?? []), ...(t.abbreviations ?? [])]) add(s, 5, P); add(`${label} lưu đồ sơ đồ thuật toán phác đồ xử trí flowchart algorithm protocol`, 7, P); tag(`~${t.slug}`, 8); for (const x of figureTexts(f)) add(x, 2, B); }); }
   }
   // drugs: the whole page, its doses, and each heading
   for (const d of data.drugs) {

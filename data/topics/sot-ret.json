@@ -884,5 +884,159 @@
    "from": 253,
    "to": 258
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Chẩn đoán và điều trị sốt rét",
+   "for": "Trẻ em, theo Quyết định 3377/QĐ-BYT (2023)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt và từng ở vùng lưu hành: xét nghiệm tìm ký sinh trùng",
+     "c": [
+      "sot-ret:vnr1_21",
+      "sot-ret:rkmal01"
+     ],
+     "list": [
+      {
+       "t": "Âm tính mà vẫn nghi: xét nghiệm lại sau 8–24 giờ",
+       "c": [
+        "sot-ret:vnr1_22"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có dấu hiệu sốt rét ác tính?",
+     "c": [
+      "sot-ret:vnr1_65",
+      "sot-ret:vnr1_49"
+     ],
+     "list": [
+      {
+       "t": "Hôn mê, suy sụp, co giật trên 2 cơn trong 24 giờ",
+       "c": [
+        "sot-ret:vnr1_65",
+        "sot-ret:vnr1_49",
+        "sot-ret:vnr1_51"
+       ]
+      },
+      {
+       "t": "Đường huyết dưới 2,2 mmol/L, thiếu máu nặng, suy hô hấp",
+       "c": [
+        "sot-ret:vnr1_61",
+        "sot-ret:vnr1_65"
+       ]
+      },
+      {
+       "t": "Sốc: huyết áp tâm thu dưới 70 mmHg",
+       "c": [
+        "sot-ret:vnr1_55"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chuyển về đơn vị hồi sức cấp cứu",
+         "c": [
+          "sot-ret:vnr1_82"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Artesunat tiêm, mũi thứ hai vào giờ thứ 12 (nguồn không nêu liều tối đa)",
+         "c": [
+          "sot-ret:vnr1_135_137"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Trẻ dưới 20 kg: 3 mg/kg/lần (nguồn không nêu liều tối đa)",
+           "c": [
+            "sot-ret:vnr1_135_137"
+           ]
+          },
+          {
+           "t": "Trên 20 kg: 2,4 mg/kg/lần (nguồn không nêu liều tối đa)",
+           "c": [
+            "sot-ret:vnr1_135_137"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Đếm mật độ ký sinh trùng hằng ngày",
+         "c": [
+          "sot-ret:vnr1_129"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Loài ký sinh trùng?",
+         "c": [
+          "sot-ret:vnr1_87_95_97",
+          "sot-ret:rkmal3"
+         ],
+         "if": [
+          {
+           "a": "P. falciparum",
+           "then": [
+            {
+             "t": "Pyronaridin – artesunat uống 3 ngày và primaquin liều duy nhất",
+             "c": [
+              "sot-ret:vnr1_87_95_97"
+             ]
+            },
+            {
+             "t": "Không dùng một thuốc sốt rét đơn thuần",
+             "c": [
+              "sot-ret:vnr1_79"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "P. vivax, P. ovale",
+           "then": [
+            {
+             "t": "Xét nghiệm G6PD trước khi dùng primaquin",
+             "c": [
+              "sot-ret:rkmal4"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Primaquin diệt thể ngủ: 0,5 mg/kg/ngày trong 7 ngày khi không thiếu G6PD (nguồn không nêu liều tối đa)",
+             "c": [
+              "sot-ret:vnr1_230_231"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Không dùng primaquin cho trẻ dưới 6 tháng tuổi",
+         "c": [
+          "sot-ret:vnr1_92_93"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

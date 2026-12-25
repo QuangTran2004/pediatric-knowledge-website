@@ -80,6 +80,51 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-natri-mau:f3",
+   "section": "monitoring",
+   "text": "Tốc độ dưới 0,5 mEq/l/giờ để tránh phù não",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 145 · RỐI LOẠN NATRI VÀ KALI MÁU › 3. TĂNG NATRI MÁU › 3.4. Điều trị › 3.4.1. Nguyên tắc chung:",
+   "page": 145,
+   "quote": "- Chỉ giảm natri máu dưới 12 mEq/l/ngày và tốc độ dưới 0,5 mEq/l/giờ để tránh nguy cơ phù não.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-natri-mau:f4",
+   "section": "monitoring",
+   "text": "Theo dõi thường xuyên natri máu để chỉnh tốc độ, điều trị nguyên nhân",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 146 · RỐI LOẠN NATRI VÀ KALI MÁU › 3. TĂNG NATRI MÁU › 3.4. Điều trị › 3.4.1. Nguyên tắc chung:",
+   "page": 146,
+   "quote": "- Theo dõi thường xuyên nồng độ natri máu để quyết định tốc độ điều chỉnh. - Điều trị nguyên nhân.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-natri-mau:f1",
+   "section": "treatment_goals",
+   "text": "Bù thể tích tuần hoàn trước, khởi đầu bằng natri clorid 0,45% hoặc 0,9%",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 146 · RỐI LOẠN NATRI VÀ KALI MÁU › 3. TĂNG NATRI MÁU › 3.4. Điều trị › 3.4.2. Điều trị",
+   "page": 146,
+   "quote": "- Tăng natri có mất nước: + Nếu huyết động không ổn định hay có triệu chứng giảm tưới máu các cơ quan: bù đắp thể tích tuần hoàn khởi đầu với NaCl 0,45% hay 0,9% + Sau khi đã bù thể tích tuần hoàn, lượng nước tự do còn thiếu được bù bằng dextrose 5% cho đến khi nồng độ natri giảm, sau đó truyền NaCl 0,45%. - Tăng natri không có mất nước: + Bù lượng nước thiếu hụt = cân nặng x 0,6 x (1-145/Na+ đo được). + Công thức này gần tương đương 3-4 ml nước/kg cân nặng cho 1mEq natri máu cần hạ so với natri máu 145 mEq/L. + Công thức này hiếm khi được áp dụng trên lâm sàng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-natri-mau:f2",
+   "section": "treatment_goals",
+   "text": "Bù lượng nước tự do còn thiếu, giảm natri từ từ",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 146 · RỐI LOẠN NATRI VÀ KALI MÁU › 3. TĂNG NATRI MÁU › 3.4. Điều trị › 3.4.2. Điều trị",
+   "page": 146,
+   "quote": "- Tăng natri có mất nước: + Nếu huyết động không ổn định hay có triệu chứng giảm tưới máu các cơ quan: bù đắp thể tích tuần hoàn khởi đầu với NaCl 0,45% hay 0,9% + Sau khi đã bù thể tích tuần hoàn, lượng nước tự do còn thiếu được bù bằng dextrose 5% cho đến khi nồng độ natri giảm, sau đó truyền NaCl 0,45%. - Tăng natri không có mất nước: + Bù lượng nước thiếu hụt = cân nặng x 0,6 x (1-145/Na+ đo được). + Công thức này gần tương đương 3-4 ml nước/kg cân nặng cho 1mEq natri máu cần hạ so với natri máu 145 mEq/L. + Công thức này hiếm khi được áp dụng trên lâm sàng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-natri-mau:vn64",
    "section": "treatment_goals",
    "text": "Chỉ giảm natri máu chậm, không quá 12 mEq/l/ngày, để tránh phù não.",
@@ -258,5 +303,76 @@
    "from": 305,
    "to": 315
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí tăng natri máu có mất nước",
+   "for": "Trẻ em ngoài tuổi sơ sinh",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Huyết động không ổn định hoặc giảm tưới máu?",
+     "c": [
+      "tang-natri-mau:vn62",
+      "tang-natri-mau:vn64"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bù thể tích tuần hoàn trước, khởi đầu bằng natri clorid 0,45% hoặc 0,9%",
+         "c": [
+          "tang-natri-mau:f1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bù dịch đường uống hoặc qua ống thông khi có thể",
+         "c": [
+          "tang-natri-mau:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bù lượng nước tự do còn thiếu, giảm natri từ từ",
+     "c": [
+      "tang-natri-mau:f2",
+      "tang-natri-mau:vn64"
+     ],
+     "list": [
+      {
+       "t": "Giảm không quá 12 mEq/l/ngày",
+       "c": [
+        "tang-natri-mau:vn64"
+       ]
+      },
+      {
+       "t": "Tốc độ dưới 0,5 mEq/l/giờ để tránh phù não",
+       "c": [
+        "tang-natri-mau:f3"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi thường xuyên natri máu để chỉnh tốc độ, điều trị nguyên nhân",
+     "c": [
+      "tang-natri-mau:f4"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

@@ -70,6 +70,39 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-natri-mau:f1",
+   "section": "pharm",
+   "text": "Natri clorid 3% 4–6 ml/kg bơm tĩnh mạch, có thể lặp lại lần 2 đến khi ngừng co giật hoặc natri máu trên 125 mEq/l (nguồn không nêu liều tối đa)",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 144 · RỐI LOẠN NATRI VÀ KALI MÁU › 2. RỐI LOẠN NATRI MÁU › 2.4. Điều trị › 2.4.2. Điều trị",
+   "page": 144,
+   "quote": "Tất cả các nguyên nhân hạ natri máu có triệu chứng nặng như co giật, hôn mê: bơm tĩnh mạch dung dịch natriclorua 3% 4-6 ml/kg (cứ 1ml natriclorua 3% làm tăng natri máu 1 mEq/l), có thể lập lại lần 2 đến khi ngừng co giật hoặc natri máu > 125 mEq/l (tốc độ điều chỉnh không quá 1,5-2 mEq/l/giờ).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:f4",
+   "section": "pharm",
+   "text": "Nước muối sinh lý 20 ml/kg/giờ, có thể lặp lại lần 2 đến khi huyết động ổn định",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 144 · RỐI LOẠN NATRI VÀ KALI MÁU › 2. RỐI LOẠN NATRI MÁU › 2.4. Điều trị › 2.4.2. Điều trị",
+   "page": 144,
+   "quote": "Hạ natri có mất nước nặng: phục hồi thể tích lòng mạch bằng nước muối sinh lý 20 ml/kg/giờ, có thể lập lại lần 2 đến khi huyết động ổn định.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:f2",
+   "section": "treatment_goals",
+   "text": "Hạn chế muối và nước, điều trị nguyên nhân",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 144 · RỐI LOẠN NATRI VÀ KALI MÁU › 2. RỐI LOẠN NATRI MÁU › 2.4. Điều trị › 2.4.2. Điều trị",
+   "page": 144,
+   "quote": "Bệnh nhân không có triệu chứng nặng - Hạ natri máu thừa nước: hạn chế muối và nước + Hội chứng thận hư: có thể dùng lợi tiểu +/- truyền albumin + Suy thận: chỉ hạn chế dịch hoặc lọc máu + Suy tim: điều trị nguyên nhân - Hạ natri máu thể tích bình thường: Thường thừa nước và thiếu natri nhẹ vì vậy điều trị chủ yếu thải nước thừa. + Suy giáp hoặc suy thượng thận: Điều trị hormon + Hội chứng tăng tiết ADH bất thường: hạn chế nước 1/2 nhu cầu, cho",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-natri-mau:rkhyp1",
    "section": "warning",
    "dimension": "fluid",
@@ -244,5 +277,93 @@
    "from": 305,
    "to": 315
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí hạ natri máu",
+   "for": "Trẻ em ngoài tuổi sơ sinh",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đánh giá triệu chứng thần kinh và tình trạng thể tích dịch",
+     "c": [
+      "ha-natri-mau:vn24",
+      "ha-natri-mau:rkhyp0"
+     ]
+    },
+    {
+     "t": "Có co giật hoặc hôn mê?",
+     "c": [
+      "ha-natri-mau:rkhyp2",
+      "ha-natri-mau:vn24"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Natri clorid 3% 4–6 ml/kg bơm tĩnh mạch, có thể lặp lại lần 2 đến khi ngừng co giật hoặc natri máu trên 125 mEq/l (nguồn không nêu liều tối đa)",
+         "c": [
+          "ha-natri-mau:f1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tình trạng thể tích?",
+         "c": [
+          "ha-natri-mau:rkhyp0"
+         ],
+         "if": [
+          {
+           "a": "Thừa nước",
+           "then": [
+            {
+             "t": "Hạn chế muối và nước, điều trị nguyên nhân",
+             "c": [
+              "ha-natri-mau:f2"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Mất nước nặng",
+           "then": [
+            {
+             "t": "Nước muối sinh lý 20 ml/kg/giờ, có thể lặp lại lần 2 đến khi huyết động ổn định",
+             "c": [
+              "ha-natri-mau:f4"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nâng natri từ từ: tăng không quá 8 mmol/L trong 24 giờ ở trẻ không co giật",
+     "c": [
+      "ha-natri-mau:rkhyp1"
+     ]
+    },
+    {
+     "t": "Theo dõi điện giải đồ mỗi 4 giờ đến khi ổn định",
+     "c": [
+      "ha-natri-mau:vn31"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

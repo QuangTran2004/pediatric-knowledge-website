@@ -587,5 +587,125 @@
    "from": 409,
    "to": 418
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "chay-mau",
+   "kind": "EMERGENCY",
+   "title": "Xử trí chảy máu ở trẻ hemophilia",
+   "for": "Trẻ em, theo Quyết định 472/QĐ-BYT (2024)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Nghi ngờ chảy máu là điều trị ngay: bù yếu tố đông máu, tốt nhất trong 2 giờ",
+     "c": [
+      "hemophilia:early.byt"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chảy máu ở vị trí nguy hiểm?",
+     "c": [
+      "hemophilia:early.rch",
+      "hemophilia:refer.rch"
+     ],
+     "list": [
+      {
+       "t": "Đầu, cổ, ngực, bụng, đường tiêu hóa",
+       "c": [
+        "hemophilia:early.rch"
+       ]
+      },
+      {
+       "t": "Vùng háng; cẳng tay hoặc bắp chân có nguy cơ chèn ép khoang",
+       "c": [
+        "hemophilia:refer.rch"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bù yếu tố trước khi khám xong và chụp phim; yếu tố VIII mỗi 8–12 giờ",
+         "c": [
+          "hemophilia:early.rch",
+          "hemophilia:freq.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Chuyển nơi có chuyên khoa",
+         "c": [
+          "hemophilia:refer.rch"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không: khớp, cơ, niêm mạc",
+       "then": [
+        {
+         "t": "Nghỉ ngơi, chườm lạnh, băng ép nhẹ, nâng cao chi",
+         "c": [
+          "hemophilia:price.rch"
+         ]
+        },
+        {
+         "t": "Niêm mạc: acid tranexamic 15–25 mg/kg × 3–4 lần/ngày uống, trong 5–10 ngày; không dùng khi đái máu (nguồn không nêu liều tối đa)",
+         "c": [
+          "hemophilia:txa.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đáp ứng với bù yếu tố?",
+     "c": [
+      "hemophilia:inh.byt",
+      "hemophilia:inh.rch"
+     ],
+     "if": [
+      {
+       "a": "Kém",
+       "then": [
+        {
+         "t": "Xét nghiệm chất ức chế, dùng chế phẩm bắc cầu",
+         "c": [
+          "hemophilia:inh.byt",
+          "hemophilia:inh.rch"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Tốt",
+       "then": [
+        {
+         "t": "Tập phục hồi chức năng sau đợt chảy máu",
+         "c": [
+          "hemophilia:fu.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng aspirin, ibuprofen; hạn chế tối đa tiêm bắp",
+     "c": [
+      "hemophilia:im.byt",
+      "hemophilia:im.rch"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

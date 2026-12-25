@@ -112,6 +112,29 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ton-thuong-than-cap:f2",
+   "section": "pharm",
+   "text": "Chưa tiểu và không quá tải: có thể lặp lại dịch lần thứ hai 10–20 mL/kg/giờ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
+   "page": 440,
+   "quote": "Nếu vẫn chưa tiểu và không có dấu hiệu quá tải có thể lặp lại dung dịch điện giải lần thứ hai 10-20 mL/kg/giờ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:f3",
+   "section": "pharm",
+   "text": "Không đáp ứng: furosemid liều thứ hai 4–10 mg/kg, tốc độ dưới 4 mg/phút; vẫn không tiểu thì xem như suy thận tại thận và không tiếp tục furosemid (câu trích không nêu liều tối đa).",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
+   "page": 440,
+   "quote": "Nếu không đáp ứng lặp lại Furosemide liều thứ hai 4-10 mg/kg, dùng qua bơm tiêm tốc độ < 4 mg/phút để giảm nguy cơ độc tai. […] Sau đó nếu vẫn không tiểu thì xem như suy thận cấp tại thận và không được tiếp tục Furosemide. c.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ton-thuong-than-cap:furo.byt",
    "section": "pharm",
    "dimension": "diuretic",
@@ -144,6 +167,17 @@
    "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
    "page": 440,
    "quote": "Toan máu: chỉ bù bicarbonate khi toan máu nặng có pH <7,2 và không có dấu hiệu quá tải.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:f1",
+   "section": "procedure",
+   "text": "Suy thận cấp sau thận: hội chẩn ngoại niệu để phẫu thuật điều trị nguyên nhân và giải áp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
+   "page": 440,
+   "quote": "Điều trị suy thận cấp sau thận Hội chẩn ngoại niệu để phẫu thuật điều trị nguyên nhân và giải áp. b.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -585,5 +619,192 @@
    "from": 437,
    "to": 443
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "TREATMENT",
+   "title": "Tiếp cận và xử trí tổn thương thận cấp",
+   "for": "Trẻ em, theo Quyết định 3312/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Creatinin tăng trên 0,3 mg/dL hoặc trên 50% trong 48 giờ, hoặc tiểu dưới 0,5 mL/kg/giờ trong 6 giờ",
+     "c": [
+      "ton-thuong-than-cap:crit.byt"
+     ]
+    },
+    {
+     "t": "Rà lại thuốc độc với thận; tìm nguyên nhân trước thận, tại thận, sau thận",
+     "c": [
+      "ton-thuong-than-cap:a10",
+      "ton-thuong-than-cap:a8"
+     ]
+    },
+    {
+     "t": "Siêu âm thấy tắc nghẽn?",
+     "c": [
+      "ton-thuong-than-cap:f1",
+      "ton-thuong-than-cap:us.nice"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Sau thận: hội chẩn ngoại niệu để giải áp",
+         "c": [
+          "ton-thuong-than-cap:f1"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có dấu mất nước, hoặc không có dấu quá tải?",
+         "c": [
+          "ton-thuong-than-cap:vol.byt",
+          "ton-thuong-than-cap:sign.byt"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Xem như trước thận: muối đẳng trương hoặc Ringer lactat 20 mL/kg trong 1 giờ",
+             "c": [
+              "ton-thuong-than-cap:vol.byt"
+             ]
+            },
+            {
+             "t": "Chưa tiểu, không quá tải: lặp lại 10–20 mL/kg/giờ",
+             "c": [
+              "ton-thuong-than-cap:f2"
+             ]
+            },
+            {
+             "t": "Có nước tiểu?",
+             "c": [
+              "ton-thuong-than-cap:furo.byt",
+              "ton-thuong-than-cap:f3"
+             ],
+             "if": [
+              {
+               "a": "Có",
+               "then": [
+                {
+                 "t": "Tiếp tục bù dịch, theo dõi hằng ngày",
+                 "c": [
+                  "ton-thuong-than-cap:mon.byt"
+                 ]
+                }
+               ]
+              },
+              {
+               "a": "Không",
+               "then": [
+                {
+                 "t": "Thử furosemid 2 mg/kg tĩnh mạch; không đáp ứng thì 4–10 mg/kg, tốc độ dưới 4 mg/phút (nguồn không nêu liều tối đa)",
+                 "c": [
+                  "ton-thuong-than-cap:furo.byt",
+                  "ton-thuong-than-cap:f3"
+                 ]
+                },
+                {
+                 "t": "Vẫn không tiểu: xem như suy thận tại thận, ngừng furosemid",
+                 "c": [
+                  "ton-thuong-than-cap:f3"
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Quá tải: khó thở, ran phổi, gan to",
+           "c": [
+            "ton-thuong-than-cap:sign.byt"
+           ],
+           "then": [
+            {
+             "t": "Tạm không cho thêm dịch",
+             "c": [
+              "ton-thuong-than-cap:restr.byt"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Không quá tải mà tổn thương tại thận: 300–400 mL/m² da/24 giờ cộng lượng nước tiểu và nước mất khác",
+             "c": [
+              "ton-thuong-than-cap:restr.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có chỉ định lọc máu?",
+     "c": [
+      "ton-thuong-than-cap:rrt.byt"
+     ],
+     "list": [
+      {
+       "t": "Quá tải: suy tim, phù phổi cấp, tăng huyết áp",
+       "c": [
+        "ton-thuong-than-cap:rrt.byt"
+       ]
+      },
+      {
+       "t": "Kali trên 7 mEq/L không đáp ứng nội khoa",
+       "c": [
+        "ton-thuong-than-cap:rrt.byt"
+       ]
+      },
+      {
+       "t": "Toan máu không cải thiện với bicarbonat; hội chứng urê huyết cao",
+       "c": [
+        "ton-thuong-than-cap:rrt.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Lọc máu hoặc thẩm phân phúc mạc",
+         "c": [
+          "ton-thuong-than-cap:rrt.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi cân nặng, dịch vào – ra, điện giải, urê, creatinin hằng ngày",
+         "c": [
+          "ton-thuong-than-cap:mon.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

@@ -5,7 +5,7 @@ export const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "
 export const cls = (...c) => c.filter(Boolean).join(" ");
 /** Exact words of the Owner. Never changed, translated, shortened or removed. */
 export const DEDICATION = "Dành tặng em yêu ĐTL 🖤";
-export const NAV = [["/", "Trang chủ"], ["/chuyen-khoa/", "Chuyên khoa"], ["/benh/", "Bệnh"], ["/thuoc/", "Thuốc"], ["/huong-dan/", "Hướng dẫn"], ["/xet-nghiem/", "Xét nghiệm"], ["/tai-lieu/", "Tài liệu tham khảo"], ["/gioi-thieu/", "Giới thiệu"]];
+export const NAV = [["/", "Trang chủ"], ["/chuyen-khoa/", "Chuyên khoa"], ["/benh/", "Bệnh"], ["/thuoc/", "Thuốc"], ["/luu-do/", "Lưu đồ"], ["/huong-dan/", "Hướng dẫn"], ["/xet-nghiem/", "Xét nghiệm"], ["/tai-lieu/", "Tài liệu tham khảo"], ["/gioi-thieu/", "Giới thiệu"]];
 export const day = (d) => (!d ? "" : /^\d{4}-\d{2}(-\d{2})?$/.test(d) ? d.split("-").reverse().join("/") : d);
 export const int = (n) => new Intl.NumberFormat("vi-VN").format(n);
 /** Clinical values: thousands set apart by a space, because "1.500" reads as one and a half next to sources that write decimals with a dot. */

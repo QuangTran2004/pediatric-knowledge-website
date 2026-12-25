@@ -85,6 +85,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "con-ngung-tho-o-tre-de-non:ab078112",
+   "section": "gaps",
+   "text": "Biến chứng thường gặp của đẻ non; hiệu quả so sánh giữa NIPPV và CPAP trên cơn ngừng thở vẫn chưa rõ.",
+   "doc": "pmid-33450781",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:ab662115",
+   "section": "nonpharm",
+   "text": "Tư thế Kangaroo có thể giúp giảm cơn ngừng thở ở trẻ đẻ non.",
+   "doc": "pmid-31916621",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "con-ngung-tho-o-tre-de-non:a1",
    "section": "definition",
    "text": "Cơn ngừng thở là tình trạng ngừng gắng sức hô hấp trên 20 giây, hoặc ngắn hơn nhưng kèm nhịp tim chậm, tím hoặc giảm trương lực cơ.",
@@ -166,22 +182,6 @@
    "doc": "pmid-28722998",
    "locator": "Evaluation",
    "status": "SOURCE_CHECKED"
-  },
-  {
-   "key": "con-ngung-tho-o-tre-de-non:ab078112",
-   "section": "gaps",
-   "text": "Biến chứng thường gặp của đẻ non; hiệu quả so sánh giữa NIPPV và CPAP trên cơn ngừng thở vẫn chưa rõ.",
-   "doc": "pmid-33450781",
-   "locator": "Abstract",
-   "status": "SOURCE_CHECKED"
-  },
-  {
-   "key": "con-ngung-tho-o-tre-de-non:ab662115",
-   "section": "nonpharm",
-   "text": "Tư thế Kangaroo có thể giúp giảm cơn ngừng thở ở trẻ đẻ non.",
-   "doc": "pmid-31916621",
-   "locator": "Abstract",
-   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -259,5 +259,85 @@
    "en": "Bradycardia",
    "frequency": "Frequent (79-30%)"
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí cơn ngừng thở ở trẻ đẻ non",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trẻ có cần hồi sức ngay không?",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hồi sức",
+         "c": [
+          "con-ngung-tho-o-tre-de-non:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân: công thức máu, đường huyết, calci, điện giải; sốt hoặc hạ thân nhiệt thì cấy máu",
+         "c": [
+          "con-ngung-tho-o-tre-de-non:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cơn nhiều, kéo dài, phải kích thích thường xuyên hoặc kèm nhịp chậm?",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cafein: tấn công 20 mg/kg/ngày; duy trì 5 mg/kg/ngày, tối đa 10 mg/kg/ngày",
+         "c": [
+          "con-ngung-tho-o-tre-de-non:vn10_94_95"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi; trẻ đến 30 tuần vẫn dùng cafein dự phòng trong vòng 2 giờ sau sinh",
+         "c": [
+          "con-ngung-tho-o-tre-de-non:vn10_88"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ngừng cafein khi đạt 33–34 tuần tuổi hiệu chỉnh và không còn cơn trong ít nhất 3–5 ngày",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:vn10_99"
+     ],
+     "tone": "ok"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

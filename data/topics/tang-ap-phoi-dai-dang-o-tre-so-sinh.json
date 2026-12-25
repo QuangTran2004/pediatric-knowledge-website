@@ -336,5 +336,101 @@
    "from": 185,
    "to": 191
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "theo-oi",
+   "kind": "TREATMENT",
+   "title": "Xử trí theo chỉ số oxy hóa",
+   "for": "Trẻ sơ sinh, theo Quyết định 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Tím không đáp ứng dù thở oxy 100%; siêu âm tim loại trừ tim bẩm sinh tím",
+     "c": [
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8",
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_14",
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:a7"
+     ]
+    },
+    {
+     "t": "Duy trì thân nhiệt, đường huyết, tuần hoàn; hematocrit trên 40%",
+     "c": [
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:a8",
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_64"
+     ]
+    },
+    {
+     "t": "Chỉ số oxy hóa (OI)?",
+     "c": [
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_15_17_18_19",
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_42_43_44",
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_103_104"
+     ],
+     "if": [
+      {
+       "a": "Trên 15",
+       "c": [
+        "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_38"
+       ],
+       "then": [
+        {
+         "t": "Chuyển cấp chuyên sâu",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_38"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Từ 25",
+       "c": [
+        "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_42_43_44"
+       ],
+       "then": [
+        {
+         "t": "Nitric oxid hít, khởi đầu 20 ppm",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_42_43_44"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Chống chỉ định: tim bẩm sinh có tuần hoàn hệ thống phụ thuộc ống động mạch, xuất huyết não nặng, suy thất trái nặng",
+           "c": [
+            "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_48_49_50_51_52"
+           ]
+          },
+          {
+           "t": "Không ngừng đột ngột ở liều cao",
+           "c": [
+            "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_47"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 40 trong 6 giờ, hoặc trên 20 kéo dài trên 24 giờ",
+       "c": [
+        "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_103_104"
+       ],
+       "then": [
+        {
+         "t": "Chỉ định ECMO",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_103_104"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

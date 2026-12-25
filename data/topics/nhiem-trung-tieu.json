@@ -604,5 +604,105 @@
    "from": 417,
    "to": 423
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Chẩn đoán và điều trị nhiễm khuẩn tiết niệu",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Lấy nước tiểu giữa dòng hoặc thông tiểu; không cấy mẫu lấy bằng túi",
+     "c": [
+      "nhiem-trung-tieu:coll.nice",
+      "nhiem-trung-tieu:bag.rch"
+     ]
+    },
+    {
+     "t": "Tuổi và mức độ?",
+     "c": [
+      "nhiem-trung-tieu:young.nice",
+      "nhiem-trung-tieu:adm.byt",
+      "nhiem-trung-tieu:upper.byt"
+     ],
+     "if": [
+      {
+       "a": "Dưới 3 tháng",
+       "then": [
+        {
+         "t": "Chuyển ngay chuyên khoa nhi, kháng sinh đường tiêm",
+         "c": [
+          "nhiem-trung-tieu:young.nice"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Nhiễm khuẩn trên: sốt trên 38,5 °C, rét run, đau lưng",
+       "c": [
+        "nhiem-trung-tieu:upper.byt"
+       ],
+       "then": [
+        {
+         "t": "Ceftriaxon 50 mg/kg/ngày hoặc cefotaxim 100–150 mg/kg/ngày chia mỗi 8 giờ, kết hợp amikacin 15 mg/kg/ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "nhiem-trung-tieu:abx.byt"
+         ],
+         "list": [
+          {
+           "t": "Dưới 1 tuổi: nhập viện, tĩnh mạch trên 3 ngày, hết sốt chuyển uống đủ 14 ngày",
+           "c": [
+            "nhiem-trung-tieu:adm.byt"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Viêm bàng quang",
+       "then": [
+        {
+         "t": "Uống 5–7 ngày một trong các thuốc (nguồn không nêu liều tối đa)",
+         "c": [
+          "nhiem-trung-tieu:abxl.byt"
+         ],
+         "list": [
+          {
+           "t": "Amoxicillin – clavulanic 50 mg/kg/ngày chia 2 lần",
+           "c": [
+            "nhiem-trung-tieu:abxl.byt"
+           ]
+          },
+          {
+           "t": "Cefuroxim 20 mg/kg/ngày chia 2 lần",
+           "c": [
+            "nhiem-trung-tieu:abxl.byt"
+           ]
+          },
+          {
+           "t": "Cefixim 8–10 mg/kg/ngày chia 2 lần",
+           "c": [
+            "nhiem-trung-tieu:abxl.byt"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm mọi trẻ nhiễm khuẩn tiết niệu để phát hiện dị tật",
+     "c": [
+      "nhiem-trung-tieu:us.byt"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

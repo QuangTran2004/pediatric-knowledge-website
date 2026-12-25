@@ -712,5 +712,143 @@
    "from": 483,
    "to": 494
   }
- ]
+ ],
+ "figures": [
+  {
+   "id": "quyet-dinh",
+   "kind": "TREATMENT",
+   "title": "Khi nào dùng kháng sinh cho trẻ nghi nhiễm khuẩn sơ sinh",
+   "for": "Trẻ sơ sinh, theo Quyết định 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đánh giá yếu tố nguy cơ từ mẹ và dấu hiệu ở con",
+     "c": [
+      "nhiem-khuan-so-sinh:vn50_16_17_18_19_20_21",
+      "nhiem-khuan-so-sinh:vn50_22_23_25_35"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu cảnh báo, hoặc từ 2 yếu tố nguy cơ hay triệu chứng?",
+     "c": [
+      "nhiem-khuan-so-sinh:vn50_50",
+      "nhiem-khuan-so-sinh:vn50_7_8_9_10_11_12_13_14"
+     ],
+     "list": [
+      {
+       "t": "Co giật, sốc hoặc cần hồi sức ngay sau sinh",
+       "c": [
+        "nhiem-khuan-so-sinh:vn50_7_8_9_10_11_12_13_14"
+       ]
+      },
+      {
+       "t": "Suy hô hấp nặng dần, kéo dài trên 4 giờ sau sinh; ngừng thở ở trẻ đủ tháng",
+       "c": [
+        "nhiem-khuan-so-sinh:vn50_7_8_9_10_11_12_13_14"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cấy máu, xét nghiệm và dùng kháng sinh ngay, trong vòng 1 giờ",
+         "c": [
+          "nhiem-khuan-so-sinh:vn50_50",
+          "nhiem-khuan-so-sinh:cult.nice",
+          "nhiem-khuan-so-sinh:time.rch"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Ampicillin và gentamicin; thêm cephalosporin thế hệ 3 khi lâm sàng nặng",
+         "c": [
+          "nhiem-khuan-so-sinh:vn50_92_93"
+         ]
+        },
+        {
+         "t": "Chọc dò tủy sống khi nghi viêm màng não, cấy máu dương tính hoặc không đáp ứng tốt",
+         "c": [
+          "nhiem-khuan-so-sinh:vn50_45_46_47_48_49"
+         ]
+        },
+        {
+         "t": "Cấy máu và lâm sàng?",
+         "c": [
+          "nhiem-khuan-so-sinh:vn50_88_89",
+          "nhiem-khuan-so-sinh:vn50_95_96"
+         ],
+         "if": [
+          {
+           "a": "Âm tính, triệu chứng không rõ, trẻ ổn định",
+           "then": [
+            {
+             "t": "Xem xét ngừng kháng sinh sau 36–48 giờ",
+             "c": [
+              "nhiem-khuan-so-sinh:vn50_88_89"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Âm tính nhưng triệu chứng rõ",
+           "then": [
+            {
+             "t": "Điều trị ít nhất 7 ngày",
+             "c": [
+              "nhiem-khuan-so-sinh:vn50_95_96"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Dương tính",
+           "then": [
+            {
+             "t": "Điều trị khoảng 7–14 ngày tùy tác nhân",
+             "c": [
+              "nhiem-khuan-so-sinh:vn50_95_96"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chỉ 1 yếu tố hoặc 1 triệu chứng",
+       "c": [
+        "nhiem-khuan-so-sinh:decide.nice",
+        "nhiem-khuan-so-sinh:vn50_51"
+       ],
+       "then": [
+        {
+         "t": "Theo dõi liên tục 12 giờ rồi đánh giá lại",
+         "c": [
+          "nhiem-khuan-so-sinh:vn50_51"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không có",
+       "then": [
+        {
+         "t": "Chăm sóc thường quy, tái khám nhiều lần nếu có yếu tố nguy cơ",
+         "c": [
+          "nhiem-khuan-so-sinh:decide.ch"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }
