@@ -10,6 +10,39 @@
  "codes": {},
  "claims": [
   {
+   "key": "dau-nho:a6",
+   "section": "criteria",
+   "text": "Hướng dẫn quốc gia về sơ sinh lấy ngưỡng vòng đầu dưới 10 bách phân vị.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 73 · KHÁM VÀ PHÂN LOẠI TRẺ SƠ SINH › 2. NỘI DUNG CHÍNH › 2.3. Khám lâm sàng › 2.3.2. Khám vùng đầu",
+   "page": 73,
+   "quote": "Chu vi vòng đầu nhỏ hơn 10 bách phân vị.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-nho:a8",
+   "section": "etiology",
+   "text": "Nguyên nhân gồm nhiễm trùng bào thai (rubella, thủy đậu, toxoplasma, cytomegalovirus, Zika), đột biến gen, suy dinh dưỡng, tiếp xúc độc chất, mẹ dùng rượu và phenylceton niệu không được điều trị.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 73 · KHÁM VÀ PHÂN LOẠI TRẺ SƠ SINH › 2. NỘI DUNG CHÍNH › 2.3. Khám lâm sàng › 2.3.2. Khám vùng đầu",
+   "page": 73,
+   "quote": "Nguyên nhân: nhiễm trùng bào thai (rubella, thủy đậu, toxoplasmosis, cytomegalovirus, Zika), đột biến gen, suy dinh dưỡng, tiếp xúc với độc tố, phenylketonuria (PKU) không được điều trị, hoặc do rượu và chất kích thích. - Biến dạng đầu: Là sự bất đối xứng tạm thời của hộp sọ do quá trình chuyển dạ và sinh gây ra.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-nho:a9",
+   "section": "imaging",
+   "text": "Có thể kèm teo não hoặc giảm kích thước não.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 73 · KHÁM VÀ PHÂN LOẠI TRẺ SƠ SINH › 2. NỘI DUNG CHÍNH › 2.3. Khám lâm sàng › 2.3.2. Khám vùng đầu",
+   "page": 73,
+   "quote": "Có thể kèm theo hiện tượng teo não hoặc kích thước não giảm.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dau-nho:a5",
    "section": "nonpharm",
    "text": "Bằng chứng về tác dụng của can thiệp sớm lên trương lực cơ, vận động, trí tuệ và hành vi của trẻ đầu nhỏ còn thấp.",
@@ -42,6 +75,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dau-nho:a11",
+   "section": "complications",
+   "text": "Trong thể di truyền này, cơn co thắt và các cơn động kinh khác chủ yếu xuất hiện trong 2 năm đầu.",
+   "doc": "pmid-35188728",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-nho:a7",
+   "section": "criteria",
+   "text": "Tài liệu di truyền học dùng ngưỡng thấp hơn trung bình từ 2 độ lệch chuẩn.",
+   "doc": "pmid-35188728",
+   "locator": "Diagnosis › Suggestive Findings",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dau-nho:a1",
    "section": "definition",
    "text": "Đầu nhỏ là vòng đầu thấp hơn trung bình từ 2 độ lệch chuẩn trở lên.",
@@ -50,11 +99,27 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dau-nho:a10",
+   "section": "imaging",
+   "text": "Trong một thể đầu nhỏ di truyền, khoảng 80–87% trẻ có bất thường phát triển vỏ não trên cộng hưởng từ.",
+   "doc": "pmid-35188728",
+   "locator": "Diagnosis › Suggestive Findings · Table 1.",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dau-nho:a4",
    "section": "nonpharm",
    "text": "Nên chuyển trẻ sớm tới chương trình can thiệp: hoạt động trị liệu, vật lý trị liệu, ngôn ngữ trị liệu và tập ăn.",
    "doc": "pmid-35188728",
    "locator": "Management › Treatment of Manifestations › Developmental Delay / Intellectual Disability Management Issues",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-nho:a12",
+   "section": "prognosis",
+   "text": "Trong thể di truyền này, vòng đầu ngày càng thấp hơn so với tuổi.",
+   "doc": "pmid-35188728",
+   "locator": "Clinical Characteristics › Clinical Description",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -88,6 +153,33 @@
    ],
    [
     "dau-nho:a5"
+   ]
+  ],
+  "criteria": [
+   [
+    "dau-nho:a6",
+    "dau-nho:a7"
+   ]
+  ],
+  "etiology": [
+   [
+    "dau-nho:a8"
+   ]
+  ],
+  "imaging": [
+   [
+    "dau-nho:a9",
+    "dau-nho:a10"
+   ]
+  ],
+  "complications": [
+   [
+    "dau-nho:a11"
+   ]
+  ],
+  "prognosis": [
+   [
+    "dau-nho:a12"
    ]
   ]
  },

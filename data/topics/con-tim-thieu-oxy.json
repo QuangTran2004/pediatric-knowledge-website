@@ -20,6 +20,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "con-tim-thieu-oxy:a6",
+   "section": "epidemiology",
+   "text": "Trong một nghiên cứu trên 92 trẻ tứ chứng Fallot chưa mổ, 19% có cơn tím trước phẫu thuật.",
+   "doc": "pmid-43089599",
+   "locator": "3. Results › 3.2. Predictors and Triggers of Hypercyanotic Spells in Children with TOF",
+   "quote": "In the more recent cohort reported by Morgan et al., 92 infants with unrepaired TOF were analyzed, 36/92 (39%) received propranolol, and 19% developed hypercyanotic spells before surgical repair.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a7",
+   "section": "pathophysiology",
+   "text": "Luồng thông phải – trái qua lỗ thông liên thất tăng đột ngột, làm giảm nhanh dòng máu lên phổi và độ bão hòa oxy.",
+   "doc": "pmid-43089599",
+   "locator": "1. Introduction",
+   "quote": "Acute worsening of right-to-left shunting across the ventricular septal defect, with a rapid reduction in pulmonary blood flow and systemic arterial oxygen saturation, is the central hemodynamic feature of these episodes.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a10",
+   "section": "pharm",
+   "text": "Propranolol là thuốc phòng cơn được nghiên cứu nhiều nhất.",
+   "doc": "pmid-43089599",
+   "locator": "Abstract",
+   "quote": "Propranolol is the most extensively studied historical therapy, while contemporary catheter-based palliation has been reported in selected symptomatic infants; spell-specific response remains incompletely reported.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a12",
+   "section": "procedure",
+   "text": "Khi chưa mổ sửa ngay được, can thiệp qua ống thông có thể cải thiện dòng máu lên phổi và oxy máu.",
+   "doc": "pmid-43089599",
+   "locator": "1. Introduction",
+   "quote": "In symptomatic infants in whom definitive repair cannot be immediately undertaken, catheter-based approaches have emerged as alternative strategies to improve pulmonary blood flow and systemic oxygenation.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "con-tim-thieu-oxy:a2",
    "section": "age_presentation",
    "text": "Cơn xảy ra ở nhũ nhi và trẻ em, không gặp ở người lớn.",
@@ -44,6 +84,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "con-tim-thieu-oxy:a11",
+   "section": "procedure",
+   "text": "Sau cơn cần chuyển trẻ sớm để mổ sửa toàn bộ hoặc phẫu thuật tạm thời.",
+   "doc": "pmid-30020660",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a13",
+   "section": "prognosis",
+   "text": "Nếu trẻ sống sót mà chưa được mổ, cơn thưa dần và có thể hết khi 4–5 tuổi.",
+   "doc": "pmid-30020660",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "con-tim-thieu-oxy:a3",
    "section": "signs",
    "text": "Cơn có thể biểu hiện bằng suy hô hấp và tím nặng dần.",
@@ -53,12 +109,29 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "con-tim-thieu-oxy:a8",
+   "section": "signs",
+   "text": "Trong cơn, trẻ thở nhanh và sâu, tím nặng dần, có thể quấy khóc không dỗ được; tiếng thổi ở tim nhỏ đi.",
+   "doc": "pmid-30020660",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "con-tim-thieu-oxy:a5",
    "section": "treatment_goals",
    "text": "Phải xử trí nhanh: đặt tư thế gối – ngực để tăng sức cản mạch hệ thống, đẩy máu lên phổi, và cho thở oxy.",
    "warning": true,
    "doc": "pmid-30020660",
    "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:a9",
+   "section": "warning",
+   "text": "Cơn có thể tự hết, nhưng cũng có thể gây ngất, kèm hoặc không kèm ngừng tim.",
+   "warning": true,
+   "doc": "pmid-30020660",
+   "locator": "History and Physical",
    "status": "SOURCE_CHECKED"
   }
  ],
@@ -76,6 +149,9 @@
   "signs": [
    [
     "con-tim-thieu-oxy:a3"
+   ],
+   [
+    "con-tim-thieu-oxy:a8"
    ]
   ],
   "differential": [
@@ -86,6 +162,37 @@
   "treatment_goals": [
    [
     "con-tim-thieu-oxy:a5"
+   ]
+  ],
+  "epidemiology": [
+   [
+    "con-tim-thieu-oxy:a6"
+   ]
+  ],
+  "pathophysiology": [
+   [
+    "con-tim-thieu-oxy:a7"
+   ]
+  ],
+  "warning": [
+   [
+    "con-tim-thieu-oxy:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "con-tim-thieu-oxy:a10"
+   ]
+  ],
+  "procedure": [
+   [
+    "con-tim-thieu-oxy:a11",
+    "con-tim-thieu-oxy:a12"
+   ]
+  ],
+  "prognosis": [
+   [
+    "con-tim-thieu-oxy:a13"
    ]
   ]
  },

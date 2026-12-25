@@ -13,6 +13,14 @@
  "codes": {},
  "claims": [
   {
+   "key": "ho-keo-dai:a13",
+   "section": "workup",
+   "text": "Hướng dẫn của Hội Hô hấp châu Âu nhấn mạnh trẻ em cần lưu đồ xử trí riêng.",
+   "doc": "pmid-31515408",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ho-keo-dai:rkcou0",
    "section": "etiology",
    "text": "Nguyên nhân ho thường gặp nhất là nhiễm trùng hô hấp trên, phần lớn do virus.",
@@ -57,10 +65,34 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ho-keo-dai:a11",
+   "section": "differential",
+   "text": "Viêm phế quản tăng bạch cầu ái toan không do hen: đo chức năng hô hấp bình thường và thử nghiệm methacholin thường âm tính.",
+   "doc": "pmid-28613542",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ho-keo-dai:a3",
    "section": "etiology",
    "text": "Trong hen dạng ho, ho có thể là triệu chứng duy nhất, không kèm khò khè hoặc khó thở.",
    "warning": true,
+   "doc": "pmid-28613542",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-keo-dai:a9",
+   "section": "etiology",
+   "text": "Ho do trào ngược dạ dày – thực quản có thể không kèm ợ nóng, nên khó nhận ra nếu chỉ dựa vào triệu chứng.",
+   "doc": "pmid-28613542",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-keo-dai:a10",
+   "section": "etiology",
+   "text": "Hội chứng ho do đường hô hấp trên là nguyên nhân quan trọng, ngang với hen và trào ngược.",
    "doc": "pmid-28613542",
    "locator": "Etiology",
    "status": "SOURCE_CHECKED"
@@ -79,6 +111,14 @@
    "text": "Hỏi phơi nhiễm khói thuốc, thuốc lá điện tử và yếu tố môi trường.",
    "doc": "pmid-28613542",
    "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-keo-dai:a12",
+   "section": "labs",
+   "text": "Đo chức năng hô hấp và thử nghiệm kích thích phế quản giúp chẩn đoán hen dạng ho.",
+   "doc": "pmid-28613542",
+   "locator": "Etiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -116,6 +156,10 @@
   "etiology": [
    [
     "ho-keo-dai:a3"
+   ],
+   [
+    "ho-keo-dai:a9",
+    "ho-keo-dai:a10"
    ]
   ],
   "history": [
@@ -127,16 +171,27 @@
   "workup": [
    [
     "ho-keo-dai:a6"
+   ],
+   [
+    "ho-keo-dai:a13"
    ]
   ],
   "differential": [
    [
     "ho-keo-dai:a7"
+   ],
+   [
+    "ho-keo-dai:a11"
    ]
   ],
   "complications": [
    [
     "ho-keo-dai:a8"
+   ]
+  ],
+  "labs": [
+   [
+    "ho-keo-dai:a12"
    ]
   ]
  },

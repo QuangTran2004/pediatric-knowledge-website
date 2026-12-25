@@ -37,6 +37,55 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "acid-methylmalonic-mau:a8",
+   "section": "clinical",
+   "text": "Ở trẻ sơ sinh: li bì, nôn, giảm trương lực cơ, hạ thân nhiệt, suy hô hấp, bệnh não hoặc hôn mê, dễ nhầm với nhiễm khuẩn huyết.",
+   "doc": "pmid-20301409",
+   "locator": "Diagnosis › Suggestive Findings › Scenario 2: Symptomatic Individual",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a9",
+   "section": "clinical",
+   "text": "Bệnh diễn biến thành từng đợt mất bù xen kẽ thời kỳ tương đối khỏe; mỗi đợt có thể đe dọa tính mạng.",
+   "warning": true,
+   "doc": "pmid-20301409",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a10",
+   "section": "complications",
+   "text": "Bệnh thận là biến chứng muộn quan trọng; ở thể nặng nhất, khoảng 43–60% trẻ có biểu hiện từ tuổi nhỏ.",
+   "doc": "pmid-20301409",
+   "locator": "Clinical Characteristics › Clinical Description · Table 3.",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a11",
+   "section": "complications",
+   "text": "Viêm tụy cấp gặp ở 10–27% người bệnh.",
+   "doc": "pmid-20301409",
+   "locator": "Clinical Characteristics › Clinical Description › Secondary Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a12",
+   "section": "complications",
+   "text": "Tổn thương nhân xám trung ương vẫn có thể xảy ra sau ghép gan hoặc ghép thận.",
+   "doc": "pmid-20301409",
+   "locator": "Clinical Characteristics › Clinical Description › Secondary Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a14",
+   "section": "followup",
+   "text": "Trong năm đầu, có thể phải tái khám hằng tuần; sau đó khoảng cách tùy số đợt mất bù, tăng trưởng và nhu cầu ăn uống.",
+   "doc": "pmid-20301409",
+   "locator": "Management › Surveillance",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "acid-methylmalonic-mau:ab140921",
    "section": "genetics",
    "text": "Mọi thể đơn độc đều di truyền lặn trên nhiễm sắc thể thường.",
@@ -50,6 +99,14 @@
    "text": "Thể đơn độc do thiếu hoàn toàn hoặc một phần enzym methylmalonyl-CoA mutase, hoặc do khiếm khuyết vận chuyển, tổng hợp đồng yếu tố của enzym này.",
    "doc": "pmid-20301409",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "acid-methylmalonic-mau:a13",
+   "section": "pharm",
+   "text": "Hydroxocobalamin là chế phẩm vitamin B12 được ưu tiên, không dùng cyanocobalamin.",
+   "doc": "pmid-20301409",
+   "locator": "Diagnosis › Establishing the Diagnosis › Responsiveness to Vitamin B12",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -122,11 +179,32 @@
   "pharm": [
    [
     "acid-methylmalonic-mau:a6"
+   ],
+   [
+    "acid-methylmalonic-mau:a13"
    ]
   ],
   "monitoring": [
    [
     "acid-methylmalonic-mau:a7"
+   ]
+  ],
+  "clinical": [
+   [
+    "acid-methylmalonic-mau:a8",
+    "acid-methylmalonic-mau:a9"
+   ]
+  ],
+  "complications": [
+   [
+    "acid-methylmalonic-mau:a10",
+    "acid-methylmalonic-mau:a11",
+    "acid-methylmalonic-mau:a12"
+   ]
+  ],
+  "followup": [
+   [
+    "acid-methylmalonic-mau:a14"
    ]
   ]
  },
