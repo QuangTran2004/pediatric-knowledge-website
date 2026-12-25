@@ -334,5 +334,115 @@
    "to": 166
   }
  ],
+ "figures": [
+  {
+   "id": "sang-loc",
+   "kind": "APPROACH",
+   "title": "Từ dấu hiệu sớm đến can thiệp rối loạn tự kỷ",
+   "for": "Trẻ nhỏ, nhất là 16–30 tháng tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Dấu hiệu sớm: ít giao tiếp mắt, ít đáp ứng khi gọi tên, không chỉ tay",
+     "c": [
+      "tu-ky:vb21",
+      "tu-ky:vn16"
+     ]
+    },
+    {
+     "t": "Sàng lọc bằng bảng hỏi M-CHAT cho trẻ 16–30 tháng",
+     "c": [
+      "tu-ky:vn62",
+      "tu-ky:vnw1_168_216_217_219_220"
+     ]
+    },
+    {
+     "t": "Kết quả sàng lọc?",
+     "c": [
+      "tu-ky:vnw1_168_216_217_219_220",
+      "tu-ky:vb42"
+     ],
+     "if": [
+      {
+       "a": "Tổng 1–2 điểm: nguy cơ thấp",
+       "then": [
+        {
+         "t": "Theo dõi thêm, kiểm tra lại khi trẻ 24 tháng tuổi",
+         "c": [
+          "tu-ky:vnw1_168_216_217_219_220"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Cao hơn, hoặc vẫn lo ngại",
+       "then": [
+        {
+         "t": "Đánh giá chuyên khoa: tiền sử phát triển, quan sát bằng ADOS-2, CARS-2",
+         "c": [
+          "tu-ky:a6",
+          "tu-ky:a7"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Đo thính lực nếu trẻ chậm nói",
+         "c": [
+          "nghe-kem:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đủ tiêu chuẩn chẩn đoán?",
+     "c": [
+      "tu-ky:vb42",
+      "tu-ky:vn59"
+     ],
+     "if": [
+      {
+       "a": "Đủ",
+       "then": [
+        {
+         "t": "Can thiệp giáo dục càng sớm càng tốt, nhất là 2 đến 4 tuổi, phối hợp nhiều phương pháp",
+         "c": [
+          "tu-ky:vn140",
+          "tu-ky:vb74"
+         ]
+        },
+        {
+         "t": "Tìm rối loạn kèm theo: tăng động giảm chú ý, lo âu",
+         "c": [
+          "tu-ky:a11"
+         ]
+        },
+        {
+         "t": "Hành vi thay đổi: tìm nguyên nhân đau hoặc bệnh thực thể",
+         "c": [
+          "tu-ky:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Thận trọng: tránh chẩn đoán quá mức nhưng không bỏ sót",
+         "c": [
+          "tu-ky:vn59"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

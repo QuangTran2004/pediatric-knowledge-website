@@ -530,5 +530,133 @@
    "to": 465
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí thủy đậu",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trẻ thuộc nhóm nào?",
+     "c": [
+      "thuy-dau:ind.rch",
+      "thuy-dau:ind.byt",
+      "thuy-dau:neo.byt"
+     ],
+     "if": [
+      {
+       "a": "Khỏe mạnh, trên 1 tuần tuổi và dưới 12 tuổi",
+       "then": [
+        {
+         "t": "Điều trị hỗ trợ tại nhà: chăm sóc da, chống ngứa, hạ sốt bằng paracetamol",
+         "c": [
+          "thuy-dau:ind.byt",
+          "thuy-dau:skin.byt",
+          "thuy-dau:asp.byt"
+         ],
+         "tone": "ok"
+        },
+        {
+         "t": "Nghỉ học đến khi mọi nốt đã đóng vảy",
+         "c": [
+          "thuy-dau:iso.rch"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Suy giảm miễn dịch hoặc viêm não",
+       "then": [
+        {
+         "t": "Aciclovir tĩnh mạch 10–12,5 mg/kg mỗi 8 giờ, 7 ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "thuy-dau:acv.byt",
+          "thuy-dau:ind.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Sơ sinh, mẹ phát bệnh quanh lúc sinh",
+       "then": [
+        {
+         "t": "Bệnh thường rất nặng: VZIG và aciclovir theo chuyên khoa",
+         "c": [
+          "thuy-dau:neo.byt",
+          "thuy-dau:neo.rch",
+          "thuy-dau:ind.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh aspirin và ibuprofen",
+     "c": [
+      "thuy-dau:asp.byt",
+      "thuy-dau:nsaid.rch"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có biến chứng?",
+     "c": [
+      "thuy-dau:comp.byt"
+     ],
+     "list": [
+      {
+       "t": "Bội nhiễm da, viêm phổi",
+       "c": [
+        "thuy-dau:comp.byt"
+       ]
+      },
+      {
+       "t": "Rối loạn tiểu não, viêm não",
+       "c": [
+        "thuy-dau:comp.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nhập viện; kháng sinh khi bội nhiễm",
+         "c": [
+          "thuy-dau:skin.byt",
+          "thuy-dau:comp.byt"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi tại nhà",
+         "c": [
+          "thuy-dau:ind.rch"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Người tiếp xúc nguy cơ cao: dự phòng trong vòng 72 giờ",
+     "c": [
+      "thuy-dau:pep.byt"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

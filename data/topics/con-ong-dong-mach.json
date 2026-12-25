@@ -517,5 +517,141 @@
    "to": 215
   }
  ],
+ "figures": [
+  {
+   "id": "tre-de-non",
+   "kind": "TREATMENT",
+   "title": "Xử trí còn ống động mạch ở trẻ đẻ non",
+   "for": "Trẻ dưới 34 tuần, theo Quyết định 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Siêu âm thường quy vào ngày thứ 2–3 sau đẻ cho trẻ dưới 32 tuần",
+     "c": [
+      "con-ong-dong-mach:vn22_42"
+     ]
+    },
+    {
+     "t": "Ống có ảnh hưởng huyết động?",
+     "c": [
+      "con-ong-dong-mach:vn22_122",
+      "con-ong-dong-mach:vn22_30_31_35_36"
+     ],
+     "list": [
+      {
+       "t": "Ngừng thở kéo dài, không cai được máy thở, chướng bụng",
+       "c": [
+        "con-ong-dong-mach:vn22_30_31_35_36"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi",
+         "c": [
+          "con-ong-dong-mach:vn22_124"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có chống chỉ định ibuprofen?",
+         "c": [
+          "con-ong-dong-mach:vn22_125_126_127_128_129_130"
+         ],
+         "list": [
+          {
+           "t": "Tổn thương thận đáng kể, tăng áp lực động mạch phổi",
+           "c": [
+            "con-ong-dong-mach:vn22_125_126_127_128_129_130"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Ibuprofen tĩnh mạch: 10 mg/kg, sau đó 5 mg/kg và 5 mg/kg, cách nhau 24 giờ (nguồn không nêu liều tối đa)",
+             "c": [
+              "con-ong-dong-mach:vn22_136"
+             ],
+             "list": [
+              {
+               "t": "Theo dõi điện giải đồ, tiểu cầu, đông máu hằng ngày",
+               "c": [
+                "con-ong-dong-mach:vn22_139"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Paracetamol 15 mg/kg mỗi 6 giờ trong 3 ngày (nguồn không nêu liều tối đa)",
+             "c": [
+              "con-ong-dong-mach:vn22_144_145"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Ống đóng sau hai đợt thuốc?",
+         "c": [
+          "con-ong-dong-mach:vn22_155_157"
+         ],
+         "if": [
+          {
+           "a": "Đóng",
+           "then": [
+            {
+             "t": "Theo dõi",
+             "c": [
+              "con-ong-dong-mach:vn22_124"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Đóng ống bằng phẫu thuật hoặc qua catheter",
+             "c": [
+              "con-ong-dong-mach:vn22_155_157",
+              "con-ong-dong-mach:vn22_166_167"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh furosemid trong 1–2 tuần đầu sau sinh",
+     "c": [
+      "con-ong-dong-mach:vn22_113"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

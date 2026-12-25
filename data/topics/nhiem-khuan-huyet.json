@@ -441,5 +441,144 @@
    "to": 252
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Nhận biết và xử trí nhiễm khuẩn huyết",
+   "for": "Trẻ ngoài tuổi sơ sinh",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trên hai dấu hiệu gợi ý, hoặc có dấu hiệu nguy cơ cao?",
+     "c": [
+      "nhiem-khuan-huyet:crit.byt",
+      "nhiem-khuan-huyet:high.nice"
+     ],
+     "list": [
+      {
+       "t": "Sốt cao hoặc hạ thân nhiệt; tim nhanh; thở nhanh",
+       "c": [
+        "nhiem-khuan-huyet:crit.byt"
+       ]
+      },
+      {
+       "t": "Bạch cầu trên 12 000/mm³ hay dưới 4 000/mm³",
+       "c": [
+        "nhiem-khuan-huyet:crit.byt"
+       ]
+      },
+      {
+       "t": "Trông rất ốm, khó đánh thức, thở rên",
+       "c": [
+        "nhiem-khuan-huyet:high.nice"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cấy máu trước khi tiêm kháng sinh; công thức máu, CRP, đường huyết, lactat",
+         "c": [
+          "nhiem-khuan-huyet:labs.byt",
+          "nhiem-khuan-huyet:lact.rch"
+         ]
+        },
+        {
+         "t": "Tiêu chuẩn nguy cơ cao hoặc lactat trên 4 mmol/L?",
+         "c": [
+          "nhiem-khuan-huyet:time.nice",
+          "nhiem-khuan-huyet:lact.rch"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Kháng sinh phổ rộng trong vòng 1 giờ",
+             "c": [
+              "nhiem-khuan-huyet:time.nice"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Có sốc: xử trí theo sơ đồ sốc nhiễm khuẩn",
+             "c": [
+              "nhiem-khuan-huyet:def.byt"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Chuyển cấp cứu; theo dõi liên tục hoặc tối thiểu mỗi 30 phút",
+             "c": [
+              "nhiem-khuan-huyet:ref.nice",
+              "nhiem-khuan-huyet:mon.nice"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Kháng sinh theo tuổi, theo dõi sát",
+             "c": [
+              "nhiem-khuan-huyet:abx.byt",
+              "nhiem-khuan-huyet:abxy.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Chọn kháng sinh",
+         "c": [
+          "nhiem-khuan-huyet:abx.byt",
+          "nhiem-khuan-huyet:abxy.byt"
+         ],
+         "list": [
+          {
+           "t": "Dưới 2 tháng: ampicillin + gentamicin + cefotaxim",
+           "c": [
+            "nhiem-khuan-huyet:abxy.byt"
+           ]
+          },
+          {
+           "t": "Trên 2 tháng: cefotaxim hoặc ceftriaxon; nghi tụ cầu thì thêm oxacilin",
+           "c": [
+            "nhiem-khuan-huyet:abx.byt"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Đánh giá lại kháng sinh sau 48–72 giờ",
+         "c": [
+          "nhiem-khuan-huyet:dur.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nhiệt độ bình thường không loại trừ bệnh: hạ ngưỡng nghi ngờ ở trẻ dưới 3 tháng, suy giảm miễn dịch",
+         "c": [
+          "nhiem-khuan-huyet:temp.rch",
+          "nhiem-khuan-huyet:risk.rch"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

@@ -165,5 +165,80 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí say nắng, say nóng",
+   "for": "Trẻ em và vị thành niên",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho bệnh này; sơ đồ dựa trên y văn.",
+   "flow": [
+    {
+     "t": "Đưa ngay ra khỏi nơi nóng tới chỗ mát",
+     "c": [
+      "say-nang-say-nong:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đo nhiệt độ trung tâm ở trực tràng",
+     "c": [
+      "say-nang-say-nong:a4"
+     ]
+    },
+    {
+     "t": "Thân nhiệt trên 40 °C kèm rối loạn thần kinh?",
+     "c": [
+      "say-nang-say-nong:ab17100"
+     ],
+     "if": [
+      {
+       "a": "Có: say nóng",
+       "then": [
+        {
+         "t": "Ổn định đường thở, hô hấp, tuần hoàn, chuyển tuyến",
+         "c": [
+          "say-nang-say-nong:a8"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Phân biệt nhiễm khuẩn huyết, viêm não – màng não",
+         "c": [
+          "say-nang-say-nong:a6"
+         ]
+        },
+        {
+         "t": "Xét nghiệm điện giải, tìm tiêu cơ vân, tổn thương cơ quan",
+         "c": [
+          "say-nang-say-nong:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không, trẻ tỉnh và uống được",
+       "then": [
+        {
+         "t": "Bù nước hoặc dung dịch điện giải tại chỗ",
+         "c": [
+          "say-nang-say-nong:a9"
+         ],
+         "tone": "ok"
+        },
+        {
+         "t": "Theo dõi vì có thể tiến triển nặng",
+         "c": [
+          "say-nang-say-nong:ab17563"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

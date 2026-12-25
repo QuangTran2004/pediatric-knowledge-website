@@ -431,5 +431,135 @@
    "to": 37
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí ngộ độc paracetamol cấp",
+   "for": "Trẻ em, theo Quyết định 3610/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trước 24 giờ thường không có triệu chứng; không chờ triệu chứng mới xử trí",
+     "c": [
+      "ngo-doc-paracetamol:early.byt",
+      "ngo-doc-paracetamol:time.byt"
+     ]
+    },
+    {
+     "t": "Thời gian từ lúc uống?",
+     "c": [
+      "ngo-doc-paracetamol:lev.byt",
+      "ngo-doc-paracetamol:time.byt"
+     ],
+     "if": [
+      {
+       "a": "1–8 giờ",
+       "then": [
+        {
+         "t": "Định lượng paracetamol lúc 2 giờ (dạng dung dịch) hoặc 4 giờ (dạng viên)",
+         "c": [
+          "ngo-doc-paracetamol:lev.byt"
+         ]
+        },
+        {
+         "t": "Có kết quả trong vòng 8 giờ?",
+         "c": [
+          "ngo-doc-paracetamol:time.byt"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Quyết định theo toán đồ; kiểm tra đúng đơn vị mg/L hay µmol/L",
+             "c": [
+              "ngo-doc-paracetamol:lev.rch",
+              "ngo-doc-paracetamol:rkpar2"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "go": "nac"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sau 8 giờ, hoặc không rõ",
+       "then": [
+        {
+         "t": "Acetylcystein ngay, xét nghiệm sau",
+         "c": [
+          "ngo-doc-paracetamol:time.byt"
+         ],
+         "id": "nac",
+         "tone": "alert"
+        },
+        {
+         "t": "Trẻ từ 20 kg trở xuống, truyền tĩnh mạch (nguồn không nêu liều tối đa)",
+         "c": [
+          "ngo-doc-paracetamol:dose.byt"
+         ],
+         "list": [
+          {
+           "t": "150 mg/kg trong 15–60 phút",
+           "c": [
+            "ngo-doc-paracetamol:dose.byt"
+           ]
+          },
+          {
+           "t": "50 mg/kg trong 4 giờ",
+           "c": [
+            "ngo-doc-paracetamol:dose.byt"
+           ]
+          },
+          {
+           "t": "50 mg/kg trong 8 giờ, rồi 50 mg/kg trong 8 giờ",
+           "c": [
+            "ngo-doc-paracetamol:dose.byt"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Uống lặp lại quá liều nhiều ngày",
+       "then": [
+        {
+         "t": "Acetylcystein ngay; ngừng nếu paracetamol dưới 20 mg/L và ALT bình thường",
+         "c": [
+          "ngo-doc-paracetamol:chron.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi suy gan: vàng da, bệnh não gan, rối loạn đông máu",
+     "c": [
+      "ngo-doc-paracetamol:comp.byt"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Vị thành niên cố ý uống: tìm chất uống kèm, cân nhắc nhập viện",
+     "c": [
+      "ngo-doc-paracetamol:rkpar0",
+      "ngo-doc-cap:adm.rch"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

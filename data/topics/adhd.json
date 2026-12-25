@@ -51,6 +51,40 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "adhd:f1",
+   "section": "pharm",
+   "text": "Methylphenidat 18–72 mg/ngày tùy lứa tuổi; thuốc thuộc nhóm gây nghiện, phải theo dõi chặt chẽ và làm điện tâm đồ trước khi chỉ định.",
+   "warning": true,
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 170 · RỐI LOẠN TĂNG ĐỘNG GIẢM CHÚ Ý › 4. ĐIỀU TRỊ › 4.2. Sơ đồ/phác đồ điều trị",
+   "page": 170,
+   "quote": "Nhóm thuốc kích thần (Methylphenidate, Dextroamphetamine): là lựa chọn hàng đầu. […] Nhưng thuốc được xếp vào nhóm thuốc gây nghiện, cần được chỉ định và theo dõi chặt chẽ. […] Liều lượng: Methylphenidate 18-72 mg/ngày, tùy lứa tuổi. […] (Chú ý làm điện tâm đồ trước khi chỉ định điều trị).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:f2",
+   "section": "pharm",
+   "text": "Atomoxetin cho trẻ trên 6 tuổi: khởi đầu 0,5 mg/kg/ngày trong 1 tuần, tăng dần mỗi tuần, duy trì khoảng 1,2 mg/kg/ngày, tối đa 100 mg/ngày.",
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 170 · RỐI LOẠN TĂNG ĐỘNG GIẢM CHÚ Ý › 4. ĐIỀU TRỊ › 4.2. Sơ đồ/phác đồ điều trị",
+   "page": 170,
+   "quote": "Atomoxetine: không thuộc nhóm thuốc kích thần nhưng cũng là lựa chọn hàng đầu trong điều trị rối loạn giảm chú ý – tăng động, thuốc có cơ chế tác dụng là ức chế tái hấp thu chất norepinephrin. […] Thuốc được chỉ định cho trẻ trên 6 tuổi. […] Liều dùng và cách dùng: khởi đầu với liều 0,5mg/kg/ngày trong 1 tuần, sau đó cứ mỗi tuần tăng dần tùy vào đáp ứng của bệnh nhân. […] Liều duy trì khoảng 1,2mg/kg/ngày, tối đa không quá 100mg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "adhd:f4",
+   "section": "pharm",
+   "text": "Kháng với thuốc kích thần và atomoxetin, kèm trầm cảm hoặc lo âu: thuốc chống trầm cảm là lựa chọn thứ 2.",
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 170 · RỐI LOẠN TĂNG ĐỘNG GIẢM CHÚ Ý › 4. ĐIỀU TRỊ › 4.2. Sơ đồ/phác đồ điều trị",
+   "page": 170,
+   "quote": "Thuốc chống trầm cảm: là lựa chọn thứ 2 sau các thuốc kích thần và Atomoxetine trong những trường hợp kháng với các thuốc trên và kèm theo rối loạn trầm cảm, lo âu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "adhd:vb53",
    "section": "pharm",
    "dimension": "preferred_treatment",
@@ -274,6 +308,117 @@
    "doc": "qd-byt-359-2023",
    "from": 330,
    "to": 339
+  }
+ ],
+ "figures": [
+  {
+   "id": "chan-doan-dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chẩn đoán và điều trị tăng động giảm chú ý",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Ít nhất 6 trong 9 triệu chứng, có trước 12 tuổi, kéo dài sáu tháng, ở nhiều môi trường?",
+     "c": [
+      "adhd:a5",
+      "adhd:ab28685"
+     ],
+     "if": [
+      {
+       "a": "Đủ",
+       "then": [
+        {
+         "t": "Lấy thông tin từ giáo viên và bố mẹ bằng thang Vanderbilt",
+         "c": [
+          "adhd:a7"
+         ]
+        },
+        {
+         "t": "Tìm rối loạn khác gây triệu chứng tương tự hoặc đi kèm",
+         "c": [
+          "adhd:a8",
+          "adhd:vn42"
+         ]
+        },
+        {
+         "t": "Phối hợp gia đình, nhà trường, trị liệu tâm lý và hành vi",
+         "c": [
+          "adhd:vn48",
+          "adhd:vnu330_47"
+         ]
+        },
+        {
+         "t": "Tăng hoạt động nhiều, cần dùng thuốc?",
+         "c": [
+          "adhd:vn49",
+          "adhd:vb53"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Điện tâm đồ, rồi chọn thuốc (chuyên khoa chỉ định)",
+             "c": [
+              "adhd:f1",
+              "adhd:vb54"
+             ],
+             "list": [
+              {
+               "t": "Methylphenidat 18–72 mg/ngày tùy lứa tuổi",
+               "c": [
+                "adhd:f1"
+               ]
+              },
+              {
+               "t": "Atomoxetin, trên 6 tuổi: khởi đầu 0,5 mg/kg/ngày, duy trì khoảng 1,2 mg/kg/ngày, tối đa 100 mg/ngày",
+               "c": [
+                "adhd:f2"
+               ]
+              }
+             ]
+            },
+            {
+             "t": "Không đáp ứng, kèm trầm cảm hoặc lo âu: thuốc chống trầm cảm là lựa chọn thứ 2",
+             "c": [
+              "adhd:f4"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tiếp tục can thiệp tâm lý, hành vi",
+             "c": [
+              "adhd:vn48"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không đủ",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân khác; không có xét nghiệm hay hình ảnh đặc hiệu",
+         "c": [
+          "adhd:a8",
+          "adhd:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

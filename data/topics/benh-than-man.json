@@ -278,5 +278,111 @@
    "to": 448
   }
  ],
+ "figures": [
+  {
+   "id": "theo-doi",
+   "kind": "APPROACH",
+   "title": "Phát hiện và theo dõi bệnh thận mạn",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Tổn thương thận hoặc mức lọc cầu thận dưới 60 ml/phút/1,73 m² kéo dài trên 3 tháng?",
+     "c": [
+      "benh-than-man:ab10250",
+      "benh-than-man:vnk1_19"
+     ],
+     "if": [
+      {
+       "a": "Chưa rõ thời gian",
+       "then": [
+        {
+         "t": "Đối chiếu kết quả cũ để phân biệt với tổn thương thận cấp",
+         "c": [
+          "benh-than-man:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phân loại theo nguyên nhân và mức lọc cầu thận từ G1 đến G5; siêu âm thận",
+         "c": [
+          "benh-than-man:ab10253",
+          "benh-than-man:a8"
+         ]
+        },
+        {
+         "t": "Tìm nguyên nhân có thể hồi phục: nhiễm trùng, thuốc, hạ huyết áp, giảm thể tích",
+         "c": [
+          "benh-than-man:a10"
+         ]
+        },
+        {
+         "t": "Tránh aminoglycosid, NSAID; chỉnh liều thuốc theo mức lọc cầu thận",
+         "c": [
+          "benh-than-man:a12",
+          "benh-than-man:a11"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Giai đoạn 4 và 5?",
+         "c": [
+          "benh-than-man:a5",
+          "benh-than-man:a14"
+         ],
+         "if": [
+          {
+           "a": "Đúng",
+           "then": [
+            {
+             "t": "Chuẩn bị sớm lọc máu, thẩm phân phúc mạc hoặc ghép thận",
+             "c": [
+              "benh-than-man:a13"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Chưa",
+           "then": [
+            {
+             "t": "Tái khám mỗi 2 tuần – 1 tháng",
+             "c": [
+              "benh-than-man:vn81"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không, nhưng từng tổn thương thận cấp",
+       "then": [
+        {
+         "t": "Theo dõi mức lọc cầu thận và albumin niệu ít nhất hằng năm trong ít nhất 3 năm",
+         "c": [
+          "benh-than-man:vnk1_85"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sàng lọc bằng tỉ số albumin/creatinin niệu",
+     "c": [
+      "benh-than-man:vnk1_93"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

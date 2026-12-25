@@ -65,6 +65,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "beo-phi:f1",
+   "section": "nonpharm",
+   "text": "Hoạt động thể lực mức vừa ít nhất 60 phút/ngày, ít nhất 3 ngày/tuần; không để trẻ ngồi lâu với các hoạt động tĩnh; uống đủ nước.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 392 · BÉO PHÌ Ở TRẺ EM › 9. ĐIỀU TRỊ BÉO PHÌ Ở TRẺ EM › 9.3. Các biện pháp cụ thể:",
+   "page": 392,
+   "quote": "Tăng năng lượng tiêu hao cho hoạt động thể lực: Mục tiêu là trẻ tham gia các hoạt động vừa ít nhất trong 60 phút/ngày, ít nhất 3 ngày/tuần. - Nghiêm cấm trẻ ngồi lâu với các hoạt động tĩnh. - Uống đủ nước để bù lại lượng nước trẻ mất qua mồ hôi trong quá trình luyện tập.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:f2",
+   "section": "nonpharm",
+   "text": "Ăn đều đặn, không bỏ bữa, không để trẻ quá đói; ăn nhiều buổi sáng, giảm buổi chiều và tối; nhiều rau xanh, hoa quả ít ngọt; nhai kỹ, ăn chậm.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 391 · BÉO PHÌ Ở TRẺ EM › 9. ĐIỀU TRỊ BÉO PHÌ Ở TRẺ EM › 9.3. Các biện pháp cụ thể:",
+   "page": 391,
+   "quote": "Nên ăn đều đặn các bữa, tránh bỏ bữa. - Không đẻ trẻ quá đói (vì nếu trẻ bị đói, trẻ bị đói trẻ sẽ ăn nhiều hơn vào các bữa sau làm mỡ tích lũy nhanh hơn). - Nên ăn nhiều vào buổi sáng, giảm ăn về buổi chiều và tối. - Nên ăn nhiều rau xanh, hoa quả ít ngọt. - Giảm bớt gạo thay bằng khoai, ngô là những thức ăn cơ bản giàu chất xơ. […] Chọn ngũ cốc hoặc bánh mỳ có ít hoặc không có chất béo. - Nhai kỹ và cho trẻ ăn chậm, giúp trẻ cảm nhận được no và sẽ ngừng ăn khi no. […] Nếu ăn quá nhanh thì sẽ ăn nhiều hơn nhu cầu cần thiết.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "beo-phi:vn108",
    "section": "prevention",
    "dimension": "prevention",
@@ -73,6 +95,17 @@
    "locator": "tr. 392",
    "page": 392,
    "quote": "Trẻ nhỏ được bú mẹ đầy đủ, ăn bổ sung hợp lý sẽ ngăn ngừa được béo phì",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:f3",
+   "section": "prognosis",
+   "text": "Mục tiêu có thể cần 1 đến 2 năm hoặc hơn, tùy tuổi, cân nặng và sự phát triển của trẻ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 391 · BÉO PHÌ Ở TRẺ EM › 9. ĐIỀU TRỊ BÉO PHÌ Ở TRẺ EM › 9.2. Nguyên tắc:",
+   "page": 391,
+   "quote": "Cho phép trẻ vẫn tiếp tục tăng trưởng từ từ cùng với cân nặng qua thời gian, điều này có thể kéo dài 1 đến 2 năm hoặc hơn phụ thuộc vào tuổi, cân nặng và cách phát triển của trẻ Do đó điều trị béo phì trẻ em gồm 3 vấn đề chính là: - Điều chỉnh chế độ ăn: nhằm giảm năng lượng ăn vào. - Tăng cường hoạt động thể lực: nhằm tăng năng lượng tiêu hao. - Đảm bảo cung cấp đủ vitamin và khoáng chất theo lứa tuổi",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -321,6 +354,128 @@
    "doc": "qd-byt-2892-2022",
    "from": 5,
    "to": 24
+  }
+ ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Đánh giá và xử trí thừa cân, béo phì",
+   "for": "Trẻ từ 2 tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "BMI theo tuổi và giới ở bách phân vị nào?",
+     "c": [
+      "beo-phi:vno2_9_13_14_15_16"
+     ],
+     "if": [
+      {
+       "a": "Dưới 85",
+       "then": [
+        {
+         "t": "Bình thường: tiếp tục theo dõi biểu đồ tăng trưởng",
+         "c": [
+          "beo-phi:vno2_9_13_14_15_16",
+          "beo-phi:a10"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "85 đến dưới 95",
+       "then": [
+        {
+         "t": "Thừa cân",
+         "c": [
+          "beo-phi:vno2_9_13_14_15_16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 95",
+       "then": [
+        {
+         "t": "Béo phì",
+         "c": [
+          "beo-phi:vno2_9_13_14_15_16"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có dấu hiệu gợi ý nguyên nhân bệnh lý?",
+     "c": [
+      "beo-phi:a11",
+      "beo-phi:a13"
+     ],
+     "if": [
+      {
+       "a": "Có: chậm phát triển kèm béo phì nặng",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân hiếm như thiếu leptin bẩm sinh",
+         "c": [
+          "beo-phi:a13"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không: tăng cả cân nặng và chiều cao",
+       "then": [
+        {
+         "t": "Ăn thừa năng lượng: can thiệp lối sống, không chỉ chờ và theo dõi",
+         "c": [
+          "beo-phi:a11",
+          "beo-phi:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mục tiêu là giảm tốc độ tăng cân, không phải giảm cân; có thể cần 1 đến 2 năm",
+     "c": [
+      "beo-phi:vn75",
+      "beo-phi:f3"
+     ],
+     "list": [
+      {
+       "t": "Vận động mức vừa ít nhất 60 phút/ngày, ít nhất 3 ngày/tuần",
+       "c": [
+        "beo-phi:f1"
+       ]
+      },
+      {
+       "t": "Ăn đều bữa, nhiều rau, ăn chậm, giảm ăn buổi tối",
+       "c": [
+        "beo-phi:f2"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm bệnh kèm theo: rối loạn lipid máu, tăng huyết áp, hen, ngừng thở khi ngủ",
+     "c": [
+      "beo-phi:a12",
+      "beo-phi:a16"
+     ]
+    },
+    {
+     "t": "Đau háng kèm giảm xoay trong: nghĩ đến trượt chỏm xương đùi",
+     "c": [
+      "beo-phi:a17"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

@@ -227,5 +227,108 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí đuối nước",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho bệnh này; sơ đồ dựa trên hướng dẫn nước ngoài.",
+   "flow": [
+    {
+     "t": "Thông khí ngay khi an toàn: can thiệp đầu tiên quan trọng nhất",
+     "c": [
+      "duoi-nuoc:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có dấu hiệu sống?",
+     "c": [
+      "ngung-tuan-hoan:rkres0"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hồi sức tim phổi theo sơ đồ ngừng tuần hoàn",
+         "c": [
+          "ngung-tuan-hoan:rkres0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Giữ đủ oxy, phòng sặc, ổn định thân nhiệt",
+         "c": [
+          "duoi-nuoc:rkdro3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chỉ cố định cột sống cổ khi có dấu hiệu hoặc cơ chế chấn thương, ví dụ lao đầu xuống nước",
+     "c": [
+      "duoi-nuoc:a12",
+      "duoi-nuoc:rkdro1"
+     ]
+    },
+    {
+     "t": "X-quang ngực, điện tâm đồ, chức năng thận; X-quang lúc đầu có thể bình thường",
+     "c": [
+      "duoi-nuoc:a9",
+      "duoi-nuoc:a10"
+     ]
+    },
+    {
+     "t": "Có triệu chứng hô hấp trong 7–8 giờ?",
+     "c": [
+      "duoi-nuoc:a8",
+      "duoi-nuoc:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đề phòng suy hô hấp cấp tiến triển; theo dõi sát dấu hiệu sinh tồn, điện tim",
+         "c": [
+          "duoi-nuoc:a7",
+          "duoi-nuoc:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đánh giá lại nhiều lần trước khi kết luận an toàn",
+         "c": [
+          "duoi-nuoc:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm nguyên nhân: bệnh sẵn có, vấn đề trông giữ",
+     "c": [
+      "duoi-nuoc:rkdro2"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

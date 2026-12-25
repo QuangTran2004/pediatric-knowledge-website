@@ -83,6 +83,39 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-calci-mau:f1",
+   "section": "pharm",
+   "text": "Sau liều đầu truyền duy trì calci gluconat 10% 4–6 ml/kg/ngày ít nhất 48 giờ, sau đó chuyển dần sang đường uống; giảm magnesi máu thì phải bù magnesi (câu trích không nêu liều tối đa).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 138 · RỐI LOẠN CAN XI VÀ MA GIÊ MÁU I. RỐI LOẠN CAN XI MÁU › 1. HẠ CAN XI MÁU › 1.4. Điều trị",
+   "page": 138,
+   "quote": "Hoặc: + Can xi clorua 10% 0,3 - 0,5 ml/kg pha loãng 5-10 lần tĩnh mạch chậm. - Sau đó truyền duy trì: + Can xi gluconate 10% 4 - 6 ml/kg/ngày, tốc độ truyền < 120 - 240 mg/kg/giờ và nồng độ < 50 mg/ml. […] + Can xi clorua 10% 1 - 2 ml/kg/ngày. […] Thời gian duy trì tối thiểu là 48 giờ. + Nếu có giảm Mg++ máu thì phải bù Mg++.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-calci-mau:f2",
+   "section": "pharm",
+   "text": "Không triệu chứng: calci carbonat 45–65 mg/kg/ngày uống chia 4 lần (câu trích không nêu liều tối đa).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 139 · RỐI LOẠN CAN XI VÀ MA GIÊ MÁU I. RỐI LOẠN CAN XI MÁU › 1. HẠ CAN XI MÁU › 1.4. Điều trị",
+   "page": 139,
+   "quote": "Nếu có tăng phosphate máu thì phải được điều chỉnh. - Sau 48 giờ bắt đầu chuyển dần sang đường uống như hạ can xi không triệu chứng. * Hạ can xi máu không có triệu chứng: - Cho ăn đường miệng: Sữa mẹ (tốt nhất) hoặc sữa có tỷ lệ can xi và phospho phù hợp (Ca/P = 2/1-2/1,8). - Can xi carbonate 45 - 65 mg/kg/ngày uống chia 4 lần hoặc can xi lactate 400 - 500 mg/kg/ngày uống chia 4 lần. - Nếu thiếu vitamin D do thiếu cung cấp thì cho vitamin D đường uống 5000UI/ ngày. - Nếu kém hấp thu vitamin D thì cung cấp liều cao hơn 25.000- 50.000UI/ngày. - Nếu do suy thận, giả suy cận giáp, suy cận giáp, loãng xương phụ thuộc vitamin D type I cần cung cấp Rocaltrol 0,01-0,08 µg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-calci-mau:f3",
+   "section": "pharm",
+   "text": "Do thiếu cung cấp vitamin D: vitamin D uống 5 000 UI/ngày.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 139 · RỐI LOẠN CAN XI VÀ MA GIÊ MÁU I. RỐI LOẠN CAN XI MÁU › 1. HẠ CAN XI MÁU › 1.4. Điều trị",
+   "page": 139,
+   "quote": "Nếu có tăng phosphate máu thì phải được điều chỉnh. - Sau 48 giờ bắt đầu chuyển dần sang đường uống như hạ can xi không triệu chứng. * Hạ can xi máu không có triệu chứng: - Cho ăn đường miệng: Sữa mẹ (tốt nhất) hoặc sữa có tỷ lệ can xi và phospho phù hợp (Ca/P = 2/1-2/1,8). - Can xi carbonate 45 - 65 mg/kg/ngày uống chia 4 lần hoặc can xi lactate 400 - 500 mg/kg/ngày uống chia 4 lần. - Nếu thiếu vitamin D do thiếu cung cấp thì cho vitamin D đường uống 5000UI/ ngày. - Nếu kém hấp thu vitamin D thì cung cấp liều cao hơn 25.000- 50.000UI/ngày. - Nếu do suy thận, giả suy cận giáp, suy cận giáp, loãng xương phụ thuộc vitamin D type I cần cung cấp Rocaltrol 0,01-0,08 µg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-calci-mau:vn18",
    "section": "pharm",
    "dimension": "preferred_treatment",
@@ -280,6 +313,84 @@
    "doc": "qd-byt-2323-2025",
    "from": 305,
    "to": 315
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí hạ calci máu",
+   "for": "Trẻ em, theo Quyết định 3312/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Calci toàn phần dưới 2,25 mmol/L; đo calci ion hóa hoặc hiệu chỉnh theo albumin",
+     "c": [
+      "ha-calci-mau:vn1",
+      "ha-calci-mau:a6"
+     ]
+    },
+    {
+     "t": "Ghi điện tâm đồ tìm QTc kéo dài; đo magnesi, phosphat",
+     "c": [
+      "ha-calci-mau:a8",
+      "ha-calci-mau:a9"
+     ]
+    },
+    {
+     "t": "Co giật, co cứng cơ, loạn nhịp hoặc hạ nặng?",
+     "c": [
+      "ha-calci-mau:vn18",
+      "ha-calci-mau:rkhyp0",
+      "ha-calci-mau:vn8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Calci gluconat 10% 1–2 ml/kg tĩnh mạch chậm, không quá 1 ml/phút, theo dõi điện tim (nguồn không nêu tổng liều tối đa)",
+         "c": [
+          "ha-calci-mau:vn18",
+          "ha-calci-mau:vn13"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Duy trì calci gluconat 10% 4–6 ml/kg/ngày ít nhất 48 giờ rồi chuyển uống (nguồn không nêu liều tối đa)",
+         "c": [
+          "ha-calci-mau:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Calci carbonat 45–65 mg/kg/ngày uống chia 4 lần (nguồn không nêu liều tối đa)",
+         "c": [
+          "ha-calci-mau:f2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Giảm magnesi máu kèm theo thì phải bù magnesi",
+     "c": [
+      "ha-calci-mau:f1"
+     ]
+    },
+    {
+     "t": "Tìm và điều trị nguyên nhân; thiếu cung cấp vitamin D thì uống 5 000 UI/ngày",
+     "c": [
+      "ha-calci-mau:f3",
+      "ha-calci-mau:a3"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

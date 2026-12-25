@@ -221,5 +221,99 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "dau-biu-cap",
+   "kind": "EMERGENCY",
+   "title": "Đau bìu cấp: không bỏ sót xoắn tinh hoàn",
+   "for": "Trẻ trai mọi lứa tuổi",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho bệnh này; sơ đồ dựa trên hướng dẫn nước ngoài và y văn.",
+   "flow": [
+    {
+     "t": "Đau bìu, đau bẹn hoặc đau bụng dưới đột ngột: khám bìu",
+     "c": [
+      "xoan-tinh-hoan:a7",
+      "xoan-tinh-hoan:a8"
+     ]
+    },
+    {
+     "t": "Thời gian vàng trong vòng 6 giờ từ khi bắt đầu đau",
+     "c": [
+      "xoan-tinh-hoan:a14"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tính điểm TWIST",
+     "c": [
+      "xoan-tinh-hoan:a10"
+     ],
+     "list": [
+      {
+       "t": "Tinh hoàn cứng (2), sưng (2)",
+       "c": [
+        "xoan-tinh-hoan:a10"
+       ]
+      },
+      {
+       "t": "Nôn (1), mất phản xạ da bìu (1), tinh hoàn cao (1)",
+       "c": [
+        "xoan-tinh-hoan:a10"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghi xoắn?",
+     "c": [
+      "xoan-tinh-hoan:rkacu0",
+      "xoan-tinh-hoan:a11"
+     ],
+     "if": [
+      {
+       "a": "Điểm cao",
+       "then": [
+        {
+         "t": "Hội chẩn ngoại ngay, có thể mổ không cần siêu âm",
+         "c": [
+          "xoan-tinh-hoan:a11",
+          "xoan-tinh-hoan:rkacu0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Điểm thấp",
+       "then": [
+        {
+         "t": "Siêu âm sau khi đã khám ngoại",
+         "c": [
+          "xoan-tinh-hoan:a11",
+          "xoan-tinh-hoan:rkacu1"
+         ],
+         "list": [
+          {
+           "t": "Trẻ sơ sinh: siêu âm có thể sai",
+           "c": [
+            "xoan-tinh-hoan:a12"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Phân biệt: viêm mào tinh hoàn, u, tràn dịch màng tinh hoàn",
+         "c": [
+          "xoan-tinh-hoan:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

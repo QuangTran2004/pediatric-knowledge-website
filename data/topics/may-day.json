@@ -35,6 +35,39 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "may-day:f4",
+   "section": "nonpharm",
+   "text": "Tránh tiếp xúc hoặc loại bỏ yếu tố đã biết gây bệnh hoặc làm nặng bệnh như thuốc, thức ăn, nóng, lạnh, ánh nắng.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 60 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.1. Điều trị đặc hiệu",
+   "page": 60,
+   "quote": "- Tránh tiếp xúc hoặc loại bỏ các yếu tố đã được biết gây bệnh hoặc làm nặng bệnh: ngừng dùng thuốc, thức ăn, chuyển chỗ ở, đổi nghề, tránh nóng, lạnh, ánh nắng mặt trời ... - Cân nhắc điều trị giảm mẫn cảm đặc hiệu nếu không thể loại bỏ được dị nguyên gây bệnh.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:f1",
+   "section": "pharm",
+   "text": "Trẻ em: prednisolon hoặc methylprednisolon 1 mg/kg/ngày trong 5–7 ngày, chỉ cho trường hợp nặng không đáp ứng với kháng histamin (câu trích không nêu liều tối đa cho trẻ em).",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 60 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.2. Điều trị triệu chứng › 4.2.1. Các nhóm thuốc chủ yếu › 4.2.1.3. Glucocorticoid",
+   "page": 60,
+   "quote": "Có thể dùng prednisone hoặc prednisolone hoặc methylprednisolone uống hoặc tiêm truyền tĩnh mạch 40-60 mg/ngày (ở người lớn) hoặc 1mg/kg/ngày (ở trẻ em) trong 5-7 ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:f2",
+   "section": "pharm",
+   "text": "Omalizumab dùng khi mày đay mạn tính không đáp ứng với thuốc kháng histamin H1 hoặc tái phát sau khi ngừng thuốc.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 60 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.2. Điều trị triệu chứng › 4.2.1. Các nhóm thuốc chủ yếu › 4.2.1.4. Omalizumab",
+   "page": 60,
+   "quote": "- Chỉ định: điều trị dài hạn các trường hợp mày đay mạn tính không đáp ứng với thuốc kháng histamin H1 hoặc tái phát sau khi ngưng thuốc. - Liều lượng: 150-300mg/tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "may-day:vnd4_73",
    "section": "pharm",
    "dimension": "antihistamine",
@@ -120,5 +153,93 @@
    "to": 63
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí mày đay",
+   "for": "Trẻ em, theo Quyết định 3592/QĐ-BYT (2026)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Có triệu chứng đường thở, hô hấp, tim mạch hoặc tiêu hóa?",
+     "c": [
+      "may-day:rkurt1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghi phản vệ: adrenalin ngay",
+         "c": [
+          "may-day:rkurt1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thời gian bệnh?",
+         "c": [
+          "may-day:vnd4_52",
+          "may-day:vnd4_55"
+         ],
+         "if": [
+          {
+           "a": "Dưới 6 tuần: cấp tính",
+           "then": [
+            {
+             "t": "Kháng histamin không gây ngủ; tránh dị nguyên",
+             "c": [
+              "may-day:rkurt2",
+              "may-day:f4"
+             ]
+            },
+            {
+             "t": "Nặng, không đáp ứng: prednisolon hoặc methylprednisolon 1 mg/kg/ngày trong 5–7 ngày (nguồn không nêu liều tối đa cho trẻ em)",
+             "c": [
+              "may-day:f1"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Từ 6 tuần: mạn tính",
+           "then": [
+            {
+             "t": "Kháng histamin H1",
+             "c": [
+              "may-day:vnd4_73"
+             ]
+            },
+            {
+             "t": "Không đáp ứng: chuyên khoa cân nhắc omalizumab",
+             "c": [
+              "may-day:f2"
+             ],
+             "tone": "refer"
+            },
+            {
+             "t": "Hoặc ciclosporin 2–4 mg/kg/24 giờ phối hợp kháng histamin (nguồn không nêu liều tối đa)",
+             "c": [
+              "may-day:vnd4_88_89"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-25"
 }

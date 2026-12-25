@@ -354,5 +354,184 @@
    "to": 12
   }
  ],
+ "figures": [
+  {
+   "id": "du-phong-me-con",
+   "kind": "PROTOCOL",
+   "title": "Dự phòng lây truyền viêm gan B từ mẹ sang con",
+   "for": "Trẻ sơ sinh, theo Quyết định 678/QĐ-BYT (2025) và 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "cols": [
+    "Thời điểm",
+    "Việc cần làm"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Trong 24 giờ đầu",
+       "c": [
+        "viem-gan-b:vnp1_10"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Mọi trẻ: vắc xin viêm gan B",
+       "c": [
+        "viem-gan-b:vnp1_10"
+       ]
+      },
+      {
+       "t": "Mẹ HBsAg dương tính: thêm huyết thanh kháng viêm gan B, tốt nhất trong 12 giờ, tiêm ở vị trí khác",
+       "c": [
+        "viem-gan-b:vnp1_102_103_104"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Chưa tiêm được ngay",
+       "c": [
+        "viem-gan-b:vn47_12"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "HBIG càng sớm càng tốt, trước 7 ngày tuổi",
+       "c": [
+        "viem-gan-b:vn47_12"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Nuôi dưỡng",
+       "c": [
+        "viem-gan-b:vnp1_106"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Vẫn bú mẹ, kể cả khi mẹ HBsAg dương tính",
+       "c": [
+        "viem-gan-b:vnp1_106",
+        "viem-gan-b:vn47_20"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "7–12 tháng tuổi",
+       "c": [
+        "viem-gan-b:vnp1_108"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Xét nghiệm HBsAg",
+       "c": [
+        "viem-gan-b:vnp1_108"
+       ]
+      },
+      {
+       "t": "Hướng dẫn chăm sóc sơ sinh: HBsAg và anti-HBs từ 12 tháng tuổi",
+       "c": [
+        "viem-gan-b:vn47_16"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào điều trị viêm gan B mạn",
+   "for": "Trẻ có HBsAg tồn tại ít nhất 6 tháng, theo Quyết định 1740/QĐ-BYT (2026)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "viem-gan-b:byt.under2",
+      "viem-gan-b:byt.child",
+      "viem-gan-b:byt.teen"
+     ],
+     "if": [
+      {
+       "a": "Dưới 2 tuổi",
+       "then": [
+        {
+         "t": "Không chỉ định điều trị",
+         "c": [
+          "viem-gan-b:byt.under2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "2–11 tuổi",
+       "then": [
+        {
+         "t": "Bùng phát viêm gan dai dẳng kèm HBV DNA trên 2000 IU/mL, xơ gan hoặc xơ hóa gan tiến triển?",
+         "c": [
+          "viem-gan-b:byt.child"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Điều trị tại chuyên khoa",
+             "c": [
+              "viem-gan-b:byt.child"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Theo dõi; đa số không có triệu chứng",
+             "c": [
+              "viem-gan-b:vc3"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 12 tuổi",
+       "then": [
+        {
+         "t": "Áp dụng tiêu chuẩn chung với người lớn",
+         "c": [
+          "viem-gan-b:byt.teen"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

@@ -266,5 +266,125 @@
    "to": 108
   }
  ],
+ "figures": [
+  {
+   "id": "sang-loc",
+   "kind": "APPROACH",
+   "title": "Sàng lọc và điều trị loạn sản khớp háng",
+   "for": "Trẻ sơ sinh và nhũ nhi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Khám khớp háng mọi trẻ sơ sinh",
+     "c": [
+      "loan-san-khop-hang:a6"
+     ]
+    },
+    {
+     "t": "Kết quả?",
+     "c": [
+      "loan-san-khop-hang:a6",
+      "loan-san-khop-hang:a7"
+     ],
+     "if": [
+      {
+       "a": "Khám bất thường",
+       "then": [
+        {
+         "t": "Chuyển chuyên khoa chỉnh hình; không để chẩn đoán sau 6 tháng tuổi",
+         "c": [
+          "loan-san-khop-hang:a9"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Đai Pavlik là nẹp mềm được chỉ định rộng rãi nhất",
+         "c": [
+          "loan-san-khop-hang:vnu104_41"
+         ],
+         "list": [
+          {
+           "t": "Trẻ không tự duỗi gối: nghĩ tới liệt thần kinh đùi",
+           "c": [
+            "loan-san-khop-hang:a13"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Khám bình thường, có yếu tố nguy cơ",
+       "then": [
+        {
+         "t": "Siêu âm khớp háng lúc 6 tuần tuổi",
+         "c": [
+          "loan-san-khop-hang:a7"
+         ],
+         "list": [
+          {
+           "t": "Yếu tố nguy cơ: trẻ gái, ngôi mông, tiền sử gia đình",
+           "c": [
+            "loan-san-khop-hang:a2"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bình thường, không nguy cơ",
+       "then": [
+        {
+         "t": "Theo dõi khả năng dạng háng khi lớn lên",
+         "c": [
+          "loan-san-khop-hang:a8"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nẹp, bó bột không kết quả, hoặc trên 6 tháng tuổi không còn điều trị bảo tồn được?",
+     "c": [
+      "loan-san-khop-hang:vnu104_34"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phẫu thuật",
+         "c": [
+          "loan-san-khop-hang:vnu104_34"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục điều trị bảo tồn",
+         "c": [
+          "loan-san-khop-hang:vnu104_41"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không quấn tã làm chân duỗi và khép",
+     "c": [
+      "loan-san-khop-hang:a3"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

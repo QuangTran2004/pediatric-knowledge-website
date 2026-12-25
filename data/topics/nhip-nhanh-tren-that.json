@@ -256,5 +256,112 @@
    "to": 65
   }
  ],
+ "figures": [
+  {
+   "id": "cat-con",
+   "kind": "EMERGENCY",
+   "title": "Xử trí cơn nhịp nhanh trên thất",
+   "for": "Trẻ em, theo lưu đồ của Quyết định 3312/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Ghi điện tâm đồ, phân biệt với nhịp nhanh xoang và nhịp nhanh thất",
+     "c": [
+      "nhip-nhanh-tren-that:a10",
+      "nhip-nhanh-tren-that:a12"
+     ]
+    },
+    {
+     "t": "Có suy hô hấp, hạ huyết áp, rối loạn ý thức?",
+     "c": [
+      "nhip-nhanh-tren-that:a9"
+     ],
+     "if": [
+      {
+       "a": "Không: ổn định",
+       "then": [
+        {
+         "t": "Nghiệm pháp Valsalva hoặc chườm đá lên mặt; không xoa xoang cảnh",
+         "c": [
+          "nhip-nhanh-tren-that:a13",
+          "nhip-nhanh-tren-that:a14",
+          "nhip-nhanh-tren-that:rksup2"
+         ]
+        },
+        {
+         "t": "Hết cơn?",
+         "c": [
+          "nhip-nhanh-tren-that:vnsb_4"
+         ],
+         "if": [
+          {
+           "a": "Hết",
+           "then": [
+            {
+             "t": "Theo dõi dấu hiệu suy tim, nhất là ở nhũ nhi",
+             "c": [
+              "nhip-nhanh-tren-that:rksup1"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Còn cơn",
+           "then": [
+            {
+             "t": "Adenosin 100, rồi 200, rồi 300 µg/kg tĩnh mạch nhanh, tối đa 12 mg (sơ sinh tối đa 300 µg/kg)",
+             "c": [
+              "nhip-nhanh-tren-that:vnsb_4"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có: sốc",
+       "then": [
+        {
+         "t": "Đã có đường truyền nhanh?",
+         "c": [
+          "nhip-nhanh-tren-that:vnsb_4"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Adenosin như trên",
+             "c": [
+              "nhip-nhanh-tren-that:vnsb_4"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Chưa",
+           "then": [
+            {
+             "t": "Sốc điện đồng thì 1 J/kg, sau đó 2 J/kg",
+             "c": [
+              "nhip-nhanh-tren-that:vnsb_4"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

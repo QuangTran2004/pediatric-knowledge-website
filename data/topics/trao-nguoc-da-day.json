@@ -31,6 +31,40 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "trao-nguoc-da-day:f2",
+   "section": "nonpharm",
+   "text": "Tăng độ quánh của thức ăn có thể giúp giảm trớ nhưng không khuyến cáo cho trẻ đẻ non dưới 37 tuần tuổi; tránh khói thuốc lá.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 351 · BỆNH TRÀO NGƯỢC DẠ DÀY THỰC QUẢN › 4. ĐIỀU TRỊ › 4.2. Chăm sóc và thay đổi lối sống",
+   "page": 351,
+   "quote": "- Trong 2-4 tuần, không ăn sữa mẹ, chế độ ăn hạn chế sữa và trứng ít nhất về buổi sáng. Áp dụng sữa thủy phân protein hoặc axít amin. - Tăng độ quánh của thức ăn bằng cách cho thêm 1 thìa cà phê bột g ạo vào 30g sữa công thức hoặc sử dụng loại sữa tăng độ quánh nhưng không khuyến cáo dùng cho trẻ sơ sinh đẻ non <37 tuần tuổi . - Tránh thuốc lá thụ động và chủ động, cafein, rượu, chế độ ăn cay. - Tư thế khuyến cáo chung là nằm ngửa hoặc nửa nằm nửa ngồi (2).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:f1",
+   "section": "pharm",
+   "text": "Thuốc ức chế bơm proton hiệu quả hơn nhóm kháng H2; thời gian điều trị trung bình 8–12 tuần.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 352 · BỆNH TRÀO NGƯỢC DẠ DÀY THỰC QUẢN › 4. ĐIỀU TRỊ › 4.3. Điều trị bằng thuốc › 4.3.1. Kháng bài tiết",
+   "page": 352,
+   "quote": "- Thuốc điều trị chủ đạo trong bệnh TNDDTQ là thuốc kháng bài tiết axít. […] Trong đo thuốc ức chế bơm Proton: có hiệu quả hơn hẳn nhóm kháng H 2 (2, 5). […] Thời gian điều trị trung bình từ 8-12 tuần (2).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:f3",
+   "section": "pharm",
+   "text": "Thuốc bảo vệ niêm mạc, trung hòa acid và điều hòa nhu động không được khuyến cáo dùng thường quy vì hiệu quả không rõ và nguy cơ tác dụng phụ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 352 · BỆNH TRÀO NGƯỢC DẠ DÀY THỰC QUẢN › 4. ĐIỀU TRỊ › 4.3. Điều trị bằng thuốc › 4.3.2. Bảo vệ niêm mạc, trung hoà axít và điều hòa nhu động",
+   "page": 352,
+   "quote": "- Ngày nay, các nhóm thuốc này không được khuyến cáo sử dụng thường qui trong bệnh TNDDTQ nữa do hiệu quả không rõ ràng và nguy cơ tác dụng phụ (2).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "trao-nguoc-da-day:vn49",
    "section": "pharm",
    "dimension": "preferred_treatment",
@@ -39,6 +73,17 @@
    "locator": "tr. 352",
    "page": 352,
    "quote": "Thuốc điều trị chủ đạo trong bệnh TNDDTQ là thuốc kháng bài tiết axít",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:f4",
+   "section": "procedure",
+   "text": "Điều trị ngoại khoa khi điều trị nội khoa không đáp ứng hoặc có nguy cơ hít, không bảo vệ được đường thở.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 352 · BỆNH TRÀO NGƯỢC DẠ DÀY THỰC QUẢN › 4. ĐIỀU TRỊ › 4.4. Điều trị ngoại khoa",
+   "page": 352,
+   "quote": "- Điều trị nội khoa không đáp ứng - Nguy cơ hít, không bảo vệ được đường thở (2).",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -245,6 +290,132 @@
    "doc": "qd-byt-3312-2015",
    "from": 349,
    "to": 353
+  }
+ ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Trào ngược sinh lý hay bệnh trào ngược",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trào ngược gây khó chịu, ảnh hưởng bú, tăng trưởng hoặc hô hấp?",
+     "c": [
+      "trao-nguoc-da-day:rkgas1"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trào ngược sinh lý: giải thích, theo dõi cân nặng",
+         "c": [
+          "trao-nguoc-da-day:vn0",
+          "trao-nguoc-da-day:vn41"
+         ],
+         "tone": "ok"
+        },
+        {
+         "t": "Không dùng thuốc ức chế acid cho nhũ nhi quấy khóc",
+         "c": [
+          "trao-nguoc-da-day:rkgas3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nuốt khó, sụt cân nhiều, chảy máu tiêu hóa hoặc chán ăn?",
+         "c": [
+          "trao-nguoc-da-day:a7"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Thăm dò, không chỉ điều trị thử",
+             "c": [
+              "trao-nguoc-da-day:a7"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Nhũ nhi: nghĩ đến dị ứng đạm sữa bò",
+             "c": [
+              "trao-nguoc-da-day:rkgas2"
+             ]
+            },
+            {
+             "t": "Tăng độ quánh thức ăn (không dùng cho trẻ đẻ non dưới 37 tuần), tránh khói thuốc lá",
+             "c": [
+              "trao-nguoc-da-day:f2"
+             ]
+            },
+            {
+             "t": "Thuốc ức chế bơm proton trong 8–12 tuần khi cần",
+             "c": [
+              "trao-nguoc-da-day:f1",
+              "trao-nguoc-da-day:vn49"
+             ]
+            },
+            {
+             "t": "Không dùng thường quy thuốc điều hòa nhu động, trung hòa acid",
+             "c": [
+              "trao-nguoc-da-day:f3"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Đáp ứng với điều trị nội khoa?",
+         "c": [
+          "trao-nguoc-da-day:f4"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Theo dõi tăng trưởng",
+             "c": [
+              "trao-nguoc-da-day:vn41"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Không, hoặc nguy cơ hít",
+           "then": [
+            {
+             "t": "Hội chẩn ngoại khoa",
+             "c": [
+              "trao-nguoc-da-day:f4"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

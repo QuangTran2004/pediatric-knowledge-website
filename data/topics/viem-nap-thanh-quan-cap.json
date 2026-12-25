@@ -279,5 +279,76 @@
    "to": 242
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí nghi viêm nắp thanh quản cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt đột ngột, chảy nước dãi, ngồi chống tay ra trước",
+     "c": [
+      "viem-nap-thanh-quan-cap:a8",
+      "viem-nap-thanh-quan-cap:a9"
+     ]
+    },
+    {
+     "t": "Không đè lưỡi khám họng, không lấy đường truyền, không làm trẻ kích thích",
+     "c": [
+      "viem-nap-thanh-quan-cap:a14"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Không đưa trẻ đi chụp phim một mình",
+     "c": [
+      "viem-nap-thanh-quan-cap:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Khó thở từ độ II?",
+     "c": [
+      "viem-nap-thanh-quan-cap:vb35"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đặt nội khí quản hoặc mở khí quản",
+         "c": [
+          "viem-nap-thanh-quan-cap:vb35"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Theo dõi sát, sẵn sàng kiểm soát đường thở",
+         "c": [
+          "viem-nap-thanh-quan-cap:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đường thở đã ổn định: cấy máu, ceftriaxon hoặc thuốc tương đương",
+     "c": [
+      "viem-nap-thanh-quan-cap:a12",
+      "viem-nap-thanh-quan-cap:a13",
+      "viem-nap-thanh-quan-cap:a15"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

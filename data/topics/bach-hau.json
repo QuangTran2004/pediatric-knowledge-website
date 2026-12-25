@@ -144,6 +144,63 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-hau:f6",
+   "section": "discharge",
+   "text": "Xuất viện khi ổn định sau 2–3 tuần điều trị và soi cấy kiểm tra 2 lần âm tính, không biến chứng; tiêm phòng bạch hầu sau khi xuất viện, theo dõi ngoại trú đủ 60–70 ngày.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 263 · BỆNH BẠCH HẦU › 6. ĐIỀU TRỊ › 6.2. Điều trị cụ thể › 6.2.4. Tiêu chuẩn xuất viện và theo dõi điều trị",
+   "page": 263,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f1",
+   "section": "pharm",
+   "text": "Dùng huyết thanh kháng độc tố bạch hầu ngay khi nghi ngờ; liều phụ thuộc mức độ nặng, không phụ thuộc lứa tuổi và cân nặng.",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 262 · BỆNH BẠCH HẦU › 6. ĐIỀU TRỊ › 6.2. Điều trị cụ thể › 6.2.1. Huyết thanh kháng độc tố bạch hầu (SAD)",
+   "page": 262,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f2",
+   "section": "pharm",
+   "text": "Thử test trước khi tiêm huyết thanh kháng độc tố; dương tính thì áp dụng phương pháp giải mẫn cảm Besredka.",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 262 · BỆNH BẠCH HẦU › 6. ĐIỀU TRỊ › 6.2. Điều trị cụ thể › 6.2.1. Huyết thanh kháng độc tố bạch hầu (SAD)",
+   "page": 262,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f3",
+   "section": "pharm",
+   "text": "Huyết thanh kháng độc tố: bạch hầu họng hoặc thanh quản trong 2 ngày đầu 20 000–40 000 UI; mũi họng 40 000–60 000 UI; ác tính 80 000–100 000 UI.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 262 · BỆNH BẠCH HẦU › 6. ĐIỀU TRỊ › 6.2. Điều trị cụ thể › 6.2.1. Huyết thanh kháng độc tố bạch hầu (SAD)",
+   "page": 262,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f4",
+   "section": "pharm",
+   "text": "Penicillin G 50 000–100 000 đơn vị/kg/ngày chia 2 lần tiêm bắp, hoặc erythromycin uống 30–50 mg/kg/ngày, hoặc azithromycin 10–12 mg/kg/ngày; dùng 14 ngày cho đến khi hết giả mạc (câu trích không nêu liều tối đa).",
+   "doc": "nhitw-2020",
+   "locator": "tr. 262 · BỆNH BẠCH HẦU › 6. ĐIỀU TRỊ › 6.2. Điều trị cụ thể › 6.2.2. Kháng sinh",
+   "page": 262,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f5",
+   "section": "procedure",
+   "text": "Khó thở thanh quản độ II cần chỉ định mở khí quản để thông thoáng đường thở.",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 262 · BỆNH BẠCH HẦU › 6. ĐIỀU TRỊ › 6.2. Điều trị cụ thể › 6.2.3. Các điều trị khác",
+   "page": 262,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-hau:a5",
    "section": "clinical",
    "text": "Thể hô hấp có giả mạc dày, xám, dính chặt ở amidan, họng hoặc thanh quản.",
@@ -331,6 +388,130 @@
    "doc": "qd-byt-3593-2020",
    "from": 1,
    "to": 9
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí khi nghi bạch hầu",
+   "for": "Trẻ em, theo phác đồ Bệnh viện Nhi Trung ương (2020) và Bộ Y tế",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt, đau họng, giả mạc trắng ngà hoặc xám, dai, dính chặt, bóc ra thì chảy máu",
+     "c": [
+      "bach-hau:case.byt"
+     ]
+    },
+    {
+     "t": "Cách ly ngay; lấy mẫu trước khi dùng kháng sinh, không chờ kết quả mới điều trị",
+     "c": [
+      "bach-hau:treat.byt",
+      "bach-hau:sample.byt"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Huyết thanh kháng độc tố ngay khi nghi ngờ; thử test trước khi tiêm",
+     "c": [
+      "bach-hau:f1",
+      "bach-hau:f2"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Họng hoặc thanh quản, trong 2 ngày đầu: 20 000–40 000 UI",
+       "c": [
+        "bach-hau:f3"
+       ]
+      },
+      {
+       "t": "Mũi họng: 40 000–60 000 UI",
+       "c": [
+        "bach-hau:f3"
+       ]
+      },
+      {
+       "t": "Ác tính: 80 000–100 000 UI",
+       "c": [
+        "bach-hau:f3"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kháng sinh 14 ngày, một trong các thuốc (nguồn không nêu liều tối đa)",
+     "c": [
+      "bach-hau:f4"
+     ],
+     "list": [
+      {
+       "t": "Penicillin G 50 000–100 000 đơn vị/kg/ngày chia 2 lần tiêm bắp",
+       "c": [
+        "bach-hau:f4"
+       ]
+      },
+      {
+       "t": "Erythromycin uống 30–50 mg/kg/ngày",
+       "c": [
+        "bach-hau:f4"
+       ]
+      },
+      {
+       "t": "Azithromycin 10–12 mg/kg/ngày",
+       "c": [
+        "bach-hau:f4"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khó thở thanh quản độ II?",
+     "c": [
+      "bach-hau:f5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Mở khí quản",
+         "c": [
+          "bach-hau:f5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi điện tim liên tục để phát hiện biến chứng tim",
+         "c": [
+          "bach-hau:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ra viện khi ổn định sau 2–3 tuần và cấy 2 lần âm tính",
+     "c": [
+      "bach-hau:f6"
+     ],
+     "tone": "ok"
+    },
+    {
+     "t": "Người tiếp xúc gần: theo dõi 14 ngày, kháng sinh dự phòng càng sớm càng tốt",
+     "c": [
+      "bach-hau:contact.byt",
+      "bach-hau:pep.byt"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

@@ -230,5 +230,124 @@
    "to": 16
   }
  ],
+ "figures": [
+  {
+   "id": "du-phong-xu-tri",
+   "kind": "TREATMENT",
+   "title": "Dự phòng và xử trí hội chứng ly giải u",
+   "for": "Trẻ ung thư, theo Quyết định 1514/QĐ-BYT (2020)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Quan trọng nhất là dự đoán trước để phòng",
+     "c": [
+      "hoi-chung-ly-giai-u:a8"
+     ]
+    },
+    {
+     "t": "Nguy cơ?",
+     "c": [
+      "hoi-chung-ly-giai-u:vnga_29_30_31"
+     ],
+     "if": [
+      {
+       "a": "Thấp",
+       "then": [
+        {
+         "t": "Truyền dịch và theo dõi sát",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_29_30_31"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trung bình",
+       "then": [
+        {
+         "t": "Truyền dịch, allopurinol",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_29_30_31"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Cao",
+       "then": [
+        {
+         "t": "Ưu tiên rasburicase",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_29_30_31"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi acid uric, kali, phospho, calci, nhất là trong 72 giờ sau hóa trị",
+     "c": [
+      "hoi-chung-ly-giai-u:vnga_13_14_15_16",
+      "hoi-chung-ly-giai-u:a4"
+     ]
+    },
+    {
+     "t": "Đủ tiêu chuẩn xét nghiệm?",
+     "c": [
+      "hoi-chung-ly-giai-u:vnga_13_14_15_16"
+     ],
+     "list": [
+      {
+       "t": "Acid uric từ 8 mg/dl; kali từ 6 mmol/l",
+       "c": [
+        "hoi-chung-ly-giai-u:vnga_13_14_15_16"
+       ]
+      },
+      {
+       "t": "Phospho từ 6,5 mg/dl; calci từ 7 mg/dl trở xuống",
+       "c": [
+        "hoi-chung-ly-giai-u:vnga_13_14_15_16"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điện tâm đồ tìm dấu hiệu tăng kali, theo dõi sát điện giải và cân bằng nước",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_11",
+          "hoi-chung-ly-giai-u:vnga_26"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Không đáp ứng, tăng kali, toan, suy thận nặng lên: lọc màng bụng hoặc thận nhân tạo",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_43"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục dự phòng",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_26"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

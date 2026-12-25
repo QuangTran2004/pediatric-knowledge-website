@@ -723,5 +723,75 @@
    "curated": true
   }
  ],
+ "figures": [
+  {
+   "id": "con-tim",
+   "kind": "EMERGENCY",
+   "title": "Xử trí cơn tím",
+   "for": "Trẻ tứ chứng Fallot, thường 2–6 tháng tuổi",
+   "updated": "2026-12-25",
+   "note": "Dựa trên hướng dẫn của Bệnh viện Nhi Hoàng gia Melbourne; liều opioid xem tại nguồn gốc.",
+   "flow": [
+    {
+     "t": "Tím nặng hơn thường ngày, thở sâu nhanh, li bì",
+     "c": [
+      "tu-chung-fallot:spellsign.rch"
+     ]
+    },
+    {
+     "t": "Để trẻ ở với cha mẹ, hạn chế thao tác, đặt tư thế gối – ngực",
+     "c": [
+      "tu-chung-fallot:spelltx.rch"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Theo dõi SpO₂; chưa lấy máu khi còn cơn",
+     "c": [
+      "tu-chung-fallot:spellex.rch"
+     ]
+    },
+    {
+     "t": "Cơn tự hết?",
+     "c": [
+      "tu-chung-fallot:spell.rch",
+      "tu-chung-fallot:spelltx.rch"
+     ],
+     "if": [
+      {
+       "a": "Hết",
+       "then": [
+        {
+         "t": "Theo dõi để chắc chắn hết cơn, hội chẩn tim mạch",
+         "c": [
+          "tu-chung-fallot:spellopi.rch"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Kéo dài",
+       "then": [
+        {
+         "t": "Thở oxy và opioid, gọi sớm bác sĩ có kinh nghiệm",
+         "c": [
+          "tu-chung-fallot:spelltx.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bàn thời điểm phẫu thuật: trẻ không triệu chứng thường sửa toàn bộ lúc 3–6 tháng tuổi",
+     "c": [
+      "tu-chung-fallot:tof.aats"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

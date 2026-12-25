@@ -287,5 +287,123 @@
    "to": 107
   }
  ],
+ "figures": [
+  {
+   "id": "chan-doan-xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Phù mạch không kèm mày đay: chẩn đoán và xử trí",
+   "for": "Trẻ em nghi phù mạch di truyền",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sưng phù đau, không ngứa, không mày đay, tái phát không dự báo trước",
+     "c": [
+      "phu-mach-di-truyen:vnd11_13",
+      "phu-mach-di-truyen:rkher0",
+      "phu-mach-di-truyen:vnd11_0_1"
+     ]
+    },
+    {
+     "t": "Phù thanh quản?",
+     "c": [
+      "phu-mach-di-truyen:vnd11_20",
+      "phu-mach-di-truyen:rkher1",
+      "phu-mach-di-truyen:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đe dọa tính mạng: bảo vệ đường thở, dùng ngay thuốc đặc hiệu",
+         "c": [
+          "phu-mach-di-truyen:rkher1",
+          "phu-mach-di-truyen:a10",
+          "phu-mach-di-truyen:rkher3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đau bụng: dễ nhầm với bụng ngoại khoa",
+         "c": [
+          "phu-mach-di-truyen:vnd11_22"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không trông chờ kháng histamin, corticosteroid, adrenalin",
+     "c": [
+      "phu-mach-di-truyen:vnd11_48",
+      "phu-mach-di-truyen:rkher3"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Định lượng C4, nồng độ và chức năng C1-INH",
+     "c": [
+      "phu-mach-di-truyen:vnd11_53"
+     ]
+    },
+    {
+     "t": "Kết quả?",
+     "c": [
+      "phu-mach-di-truyen:vnd11_4_5_6",
+      "phu-mach-di-truyen:a8"
+     ],
+     "if": [
+      {
+       "a": "Nồng độ C1-INH giảm",
+       "then": [
+        {
+         "t": "Type 1",
+         "c": [
+          "phu-mach-di-truyen:vnd11_4_5_6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nồng độ bình thường, chức năng giảm",
+       "then": [
+        {
+         "t": "Type 2",
+         "c": [
+          "phu-mach-di-truyen:vnd11_4_5_6",
+          "phu-mach-di-truyen:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Cả hai bình thường",
+       "then": [
+        {
+         "t": "Type 3",
+         "c": [
+          "phu-mach-di-truyen:vnd11_4_5_6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cắt đợt cấp: icatibant, ecallantid, C1-inhibitor; dự phòng bằng C1-inhibitor",
+     "c": [
+      "phu-mach-di-truyen:a10",
+      "phu-mach-di-truyen:a11"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

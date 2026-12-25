@@ -298,5 +298,115 @@
    "to": 313
   }
  ],
+ "figures": [
+  {
+   "id": "vang-da-u-mat",
+   "kind": "APPROACH",
+   "title": "Vàng da kéo dài, phân bạc màu: không bỏ sót teo đường mật",
+   "for": "Trẻ sơ sinh và nhũ nhi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Vàng da trên 14 ngày, hoặc phân nhạt màu, bạc màu?",
+     "c": [
+      "teo-duong-mat:a4",
+      "teo-duong-mat:rkjau3"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá khẩn bệnh gan ứ mật",
+         "c": [
+          "teo-duong-mat:rkjau3"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Siêu âm: túi mật bất thường, dấu hiệu TC trên 3 mm",
+         "c": [
+          "teo-duong-mat:vn17"
+         ]
+        },
+        {
+         "t": "Phân biệt hội chứng Alagille, thiếu alpha-1 antitrypsin, nhiễm trùng TORCH",
+         "c": [
+          "teo-duong-mat:a9"
+         ]
+        },
+        {
+         "t": "Vẫn nghi teo đường mật?",
+         "c": [
+          "teo-duong-mat:vn24_230",
+          "teo-duong-mat:a7"
+         ],
+         "list": [
+          {
+           "t": "Xạ hình thấy chất đánh dấu xuống ruột thì loại trừ được bệnh",
+           "c": [
+            "teo-duong-mat:a7"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Hội chẩn ngoại khoa ngay, phẫu thuật trước 2 tháng",
+             "c": [
+              "teo-duong-mat:vn24_230",
+              "teo-duong-mat:a10"
+             ],
+             "tone": "refer"
+            },
+            {
+             "t": "Chụp đường mật trong mổ để xác định, phẫu thuật Kasai",
+             "c": [
+              "teo-duong-mat:a8",
+              "teo-duong-mat:vn20"
+             ]
+            },
+            {
+             "t": "Theo dõi tăng áp lực tĩnh mạch cửa, xơ gan; ghép gan khi thất bại",
+             "c": [
+              "teo-duong-mat:a12",
+              "teo-duong-mat:a11"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tìm nguyên nhân ứ mật khác",
+             "c": [
+              "teo-duong-mat:a9"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân có thể lúc đầu còn màu rồi nhạt dần: dặn gia đình theo dõi màu phân",
+         "c": [
+          "teo-duong-mat:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

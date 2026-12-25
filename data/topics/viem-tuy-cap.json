@@ -10,6 +10,42 @@
  "codes": {},
  "claims": [
   {
+   "key": "viem-tuy-cap:f1",
+   "section": "nonpharm",
+   "text": "Thời điểm nuôi dưỡng: thể nhẹ, trung bình trong vòng 24–48 giờ sau nhập viện; thể nặng trong vòng 48–72 giờ khi huyết động ổn định.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 405 · DINH DƯỠNG TRONG ĐIỀU TRỊ VIÊM TỤY CẤP Ở TRẺ EM › 2. ĐIỀU TRỊ › 2.2. Điều trị cụ thể › 2.2.2. Cách nuôi dưỡng › 2.2.2.3. Lưạ chọn công thức dinh dưỡng",
+   "page": 405,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-cap:f2",
+   "section": "nonpharm",
+   "text": "Thể nhẹ đến trung bình nuôi dưỡng qua đường miệng ngay khi trẻ thèm ăn; thể nặng kết hợp đường ruột và tĩnh mạch nếu đường ruột không đạt mục tiêu năng lượng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 405 · DINH DƯỠNG TRONG ĐIỀU TRỊ VIÊM TỤY CẤP Ở TRẺ EM › 2. ĐIỀU TRỊ › 2.2. Điều trị cụ thể › 2.2.2. Cách nuôi dưỡng › 2.2.2.2. Đường nuôi dưỡng",
+   "page": 405,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-cap:f3",
+   "section": "nonpharm",
+   "text": "Ăn lỏng trong 24 giờ đầu, sau đó ăn mềm ít chất béo, tăng dần khi đau bụng và men tụy giảm.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 405 · DINH DƯỠNG TRONG ĐIỀU TRỊ VIÊM TỤY CẤP Ở TRẺ EM › 2. ĐIỀU TRỊ › 2.2. Điều trị cụ thể › 2.2.2. Cách nuôi dưỡng › 2.2.2.3. Lưạ chọn công thức dinh dưỡng",
+   "page": 405,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-cap:f4",
+   "section": "nonpharm",
+   "text": "Chỉ dùng dinh dưỡng tĩnh mạch khi đường ruột không đáp ứng đủ nhu cầu hoặc không dung nạp; ống thông tá hỗng tràng dùng khi ống thông dạ dày không dung nạp.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 406 · DINH DƯỠNG TRONG ĐIỀU TRỊ VIÊM TỤY CẤP Ở TRẺ EM › 2. ĐIỀU TRỊ › 2.2. Điều trị cụ thể › 2.2.2. Cách nuôi dưỡng › 2.2.2.3. Lưạ chọn công thức dinh dưỡng",
+   "page": 406,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-tuy-cap:vc4",
    "section": "nonpharm",
    "text": "Nuôi dưỡng đường ruột sớm ngay khi huyết động ổn định.",
@@ -221,6 +257,116 @@
    "doc": "nhitw-2020",
    "from": 404,
    "to": 406
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí và nuôi dưỡng viêm tụy cấp",
+   "for": "Trẻ em, dinh dưỡng theo Bệnh viện Nhi Trung ương (2020)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đau thượng vị dữ dội, nôn, men tụy tăng: cần ít nhất 2 tiêu chuẩn",
+     "c": [
+      "viem-tuy-cap:a5",
+      "viem-tuy-cap:a7",
+      "viem-tuy-cap:ab40754"
+     ]
+    },
+    {
+     "t": "Bù dịch, giảm đau, tìm sớm nguyên nhân",
+     "c": [
+      "viem-tuy-cap:a11",
+      "viem-tuy-cap:a9"
+     ]
+    },
+    {
+     "t": "Tắc mật hoặc viêm đường mật?",
+     "c": [
+      "viem-tuy-cap:a12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nội soi mật tụy ngược dòng khẩn",
+         "c": [
+          "viem-tuy-cap:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi biến chứng tại chỗ và toàn thân",
+         "c": [
+          "viem-tuy-cap:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "viem-tuy-cap:f1",
+      "viem-tuy-cap:f2"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ, trung bình",
+       "then": [
+        {
+         "t": "Ăn đường miệng trong vòng 24–48 giờ",
+         "c": [
+          "viem-tuy-cap:f1",
+          "viem-tuy-cap:f2"
+         ],
+         "list": [
+          {
+           "t": "Ăn lỏng trong 24 giờ đầu, sau đó ăn mềm ít chất béo",
+           "c": [
+            "viem-tuy-cap:f3"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng",
+       "then": [
+        {
+         "t": "Ổn định huyết động trước",
+         "c": [
+          "viem-tuy-cap:vc4"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Nuôi đường ruột trong vòng 48–72 giờ",
+         "c": [
+          "viem-tuy-cap:f1"
+         ]
+        },
+        {
+         "t": "Chỉ dùng dinh dưỡng tĩnh mạch khi đường ruột không đủ hoặc không dung nạp",
+         "c": [
+          "viem-tuy-cap:f4"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

@@ -219,6 +219,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-nao:f2",
+   "section": "workup",
+   "text": "Tiếp tục đánh giá, đo đường huyết và điện giải",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 494 · VIÊM NÃO › 4. ĐIỀU TRỊ › 4.2. Điều trị cụ thể:",
+   "page": 494,
+   "quote": "- Bồi phụ đủ nước và điện giải. […] Cần thận trọng khi có dấu hiệu phù phổi. - Sử dụng dung dịch Natri Clorua và Glucoza đẳng trương. […] Lượng dịch truyền tính theo trọng lượng cơ thể. - Điều chỉnh rối loạn điện giải và thăng bằng kiềm - toan dựa vào điện giải đồ và khí máu. * Đảm bảo dinh dưỡng và chăm sóc, phục hồi chức năng - Dinh dưỡng: + Cung cấp thức ăn dễ tiêu, năng lượng cao, đủ muối khoáng và vitamin.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-nao:lp.byt",
    "section": "workup",
    "dimension": "lumbar_puncture",
@@ -707,6 +718,146 @@
    "doc": "nhitw-2020",
    "from": 241,
    "to": 246
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ban đầu khi nghi viêm não",
+   "for": "Trẻ em, theo Quyết định 3312/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt, co giật, rối loạn tri giác",
+     "c": [
+      "viem-nao:sym.byt",
+      "viem-nao:sign.byt"
+     ]
+    },
+    {
+     "t": "Thở oxy khi co giật hoặc SaO₂ dưới 90%; đặt nội khí quản khi ngừng thở hoặc SpO₂ dưới 85% kéo dài",
+     "c": [
+      "viem-nao:ox.byt"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Còn co giật?",
+     "c": [
+      "viem-nao:seiz.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Diazepam 0,2–0,3 mg/kg tĩnh mạch chậm hoặc 0,5 mg/kg trực tràng, nhắc lại sau 10 phút (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-nao:seiz.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục đánh giá, đo đường huyết và điện giải",
+         "c": [
+          "viem-nao:f2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dấu hiệu tăng áp lực trong sọ?",
+     "c": [
+      "viem-nao:lp.byt",
+      "viem-nao:oed.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hoãn chọc dò dịch não tủy",
+         "c": [
+          "viem-nao:lp.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Đầu cao 15–30 độ; mannitol 20% 0,5 g/kg trong 15–30 phút, không quá ba lần trong 24 giờ",
+         "c": [
+          "viem-nao:oed.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chọc dò dịch não tủy sớm, gửi PCR và ELISA",
+         "c": [
+          "viem-nao:lp.byt",
+          "viem-nao:csf.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chưa loại trừ herpes simplex?",
+     "c": [
+      "viem-nao:hsv.rch",
+      "viem-nao:acv.byt"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Aciclovir 10 mg/kg mỗi 8 giờ, truyền tĩnh mạch trong 1 giờ (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-nao:acv.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đã loại trừ",
+       "then": [
+        {
+         "t": "Tìm căn nguyên khác: ELISA IgM viêm não Nhật Bản từ ngày thứ 3 của bệnh",
+         "c": [
+          "viem-nao:je.nhitw"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chưa loại trừ viêm màng não mủ thì dùng thêm kháng sinh",
+     "c": [
+      "viem-nao:abx.byt",
+      "viem-nao:abx.rch"
+     ]
+    },
+    {
+     "t": "Phục hồi chức năng sớm khi lâm sàng ổn định",
+     "c": [
+      "viem-nao:rehab.byt"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

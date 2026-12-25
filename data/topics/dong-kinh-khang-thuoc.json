@@ -196,5 +196,100 @@
    "to": 13
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Hướng xử trí động kinh kháng thuốc",
+   "for": "Trẻ em, theo Quyết định 2988/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Thất bại với hai phác đồ thuốc chọn đúng, dùng đủ, dung nạp tốt?",
+     "c": [
+      "dong-kinh-khang-thuoc:vnz1_6"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Chuyển chuyên khoa thần kinh: tìm nguyên nhân, cá thể hóa điều trị",
+         "c": [
+          "dong-kinh-khang-thuoc:a4"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Tổn thương khu trú, mổ được?",
+         "c": [
+          "dong-kinh-khang-thuoc:a6"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Phẫu thuật động kinh",
+             "c": [
+              "dong-kinh-khang-thuoc:a6"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Các lựa chọn khác",
+             "c": [
+              "dong-kinh-khang-thuoc:a5",
+              "dong-kinh-khang-thuoc:vnz1_26_27",
+              "dong-kinh-khang-thuoc:a7"
+             ],
+             "list": [
+              {
+               "t": "Phối hợp thuốc có cơ chế khác nhau",
+               "c": [
+                "dong-kinh-khang-thuoc:a5"
+               ]
+              },
+              {
+               "t": "Chế độ dinh dưỡng sinh ceton, có chuyên gia kiểm soát",
+               "c": [
+                "dong-kinh-khang-thuoc:vnz1_26_27"
+               ]
+              },
+              {
+               "t": "Kích thích dây thần kinh phế vị",
+               "c": [
+                "dong-kinh-khang-thuoc:a7"
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Kiểm tra lại chẩn đoán, lựa chọn và tuân thủ thuốc",
+         "c": [
+          "dong-kinh-khang-thuoc:vnz1_6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

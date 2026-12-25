@@ -13,6 +13,40 @@
  "codes": {},
  "claims": [
   {
+   "key": "ngo-doc-phospho-huu-co:f1",
+   "section": "classification",
+   "text": "Mức độ nhẹ: chỉ có hội chứng muscarin. Trung bình: thêm hội chứng nicotin hoặc hội chứng thần kinh trung ương. Nặng: có cả ba hội chứng, hoặc có hôn mê, trụy mạch.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 39 · R1 O (S) › 2.3. Chẩn đoán mức độ ngộ độc :",
+   "page": 39,
+   "quote": "Chẩn đoán mức độ nặng nhẹ theo các hội chứng bệnh lý lâm sàng - NĐC PHC nhẹ: chỉ có M - NĐC PHC trung bình: M+ N hoặc M + TKTƯ - NĐC PHC nặng: Khi có cả ba M+ N + TKTƯ hoặc có hôn mê, trụy mạch […] Chẩn đoán mức độ nặng nhẹ theo giá trị nồng độ pChE: - NĐC PHC nặng khi pChE < 10% giá trị bình thường tối thiểu (GTBTTT). - Trung bình khi pChE = 10 - 20% GTBTTT. - Nhẹ khi pChE = 20 -50% GTBTTT.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-phospho-huu-co:f2",
+   "section": "nonpharm",
+   "text": "Ngộ độc qua da: cởi bỏ quần áo nhiễm độc, rửa vùng da tiếp xúc với xà phòng và nhiều nước sạch; ngộ độc đường hô hấp: đưa ngay ra khỏi khu vực nhiễm độc.",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 41 · R1 O (S) › 3.2. Các biện pháp hạn chế hấp thu:",
+   "page": 41,
+   "quote": "Ngộ độc đường hô hấp: đưa ngay bệnh nhân ra khỏi khu vực nhiễm độc Ngộ độc đường da: cởi bỏ quần áo nhiễm độc chất, rửa vùng da tiếp xúc độc chất với xà phòng và nhiều nước sạch.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-phospho-huu-co:f3",
+   "section": "nonpharm",
+   "text": "Thở oxy, theo dõi sát",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 42 · R1 O (S) › 3.3. Các điều trị hỗ trợ",
+   "page": 42,
+   "quote": "Bảo đảm hô hấp: - thở oxy qua xông mũi. - Đặt nội khí quản hút đờm dãi và thở máy nếu có suy hô hấp .",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-phospho-huu-co:vn64",
    "section": "procedure",
    "dimension": "respiratory_support",
@@ -254,6 +288,87 @@
    "doc": "qd-byt-3610-2015",
    "from": 38,
    "to": 42
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc phospho hữu cơ",
+   "for": "Trẻ em nghi ngộ độc thuốc trừ sâu",
+   "updated": "2026-12-25",
+   "note": "Liều pralidoxim trong văn bản của Bộ tính bằng gam cho người lớn nên không đưa vào sơ đồ.",
+   "flow": [
+    {
+     "t": "Đồng tử co, vã mồ hôi, tăng tiết, suy hô hấp: điều trị trước khi có xét nghiệm",
+     "c": [
+      "ngo-doc-phospho-huu-co:a6",
+      "ngo-doc-phospho-huu-co:a8"
+     ]
+    },
+    {
+     "t": "Cởi quần áo, rửa da bằng xà phòng; nhân viên tránh tiếp xúc chất nôn và phân",
+     "c": [
+      "ngo-doc-phospho-huu-co:f2",
+      "ngo-doc-phospho-huu-co:a11",
+      "ngo-doc-phospho-huu-co:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có suy hô hấp?",
+     "c": [
+      "ngo-doc-phospho-huu-co:vn64",
+      "ngo-doc-phospho-huu-co:ab190110"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đặt nội khí quản, hút đờm dãi, thở máy",
+         "c": [
+          "ngo-doc-phospho-huu-co:vn64"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thở oxy, theo dõi sát",
+         "c": [
+          "ngo-doc-phospho-huu-co:f3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Atropin tĩnh mạch, liều khởi đầu 0,05 mg/kg (nguồn không nêu liều tối đa cho trẻ em)",
+     "c": [
+      "ngo-doc-phospho-huu-co:a13"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Mức độ ngộ độc? Xếp theo ba hội chứng muscarin, nicotin, thần kinh trung ương",
+     "c": [
+      "ngo-doc-phospho-huu-co:f1"
+     ]
+    },
+    {
+     "t": "Sau 24–96 giờ: đề phòng hội chứng trung gian, yếu cơ gốc chi và suy hô hấp",
+     "c": [
+      "ngo-doc-phospho-huu-co:a14",
+      "ngo-doc-phospho-huu-co:a15"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

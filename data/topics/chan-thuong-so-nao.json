@@ -289,5 +289,97 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ chấn thương đầu",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho bệnh này; sơ đồ dựa trên hướng dẫn nước ngoài và y văn.",
+   "flow": [
+    {
+     "t": "Giữ thông đường thở, tránh giảm oxy và tụt huyết áp",
+     "c": [
+      "chan-thuong-so-nao:a15"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Điểm Glasgow?",
+     "c": [
+      "chan-thuong-so-nao:a10",
+      "chan-thuong-so-nao:rkhea1"
+     ],
+     "if": [
+      {
+       "a": "3–8: nặng",
+       "then": [
+        {
+         "t": "Hồi sức, chuyển chuyên khoa, phòng tổn thương não thứ phát",
+         "c": [
+          "chan-thuong-so-nao:a10",
+          "chan-thuong-so-nao:rkhea1",
+          "chan-thuong-so-nao:a14"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Không đặt nội khí quản đường mũi khi có chấn thương mặt hoặc vỡ nền sọ",
+         "c": [
+          "chan-thuong-so-nao:a16"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trên 8 nhưng có rối loạn ý thức",
+       "then": [
+        {
+         "t": "Xử trí ngay, thăm dò khẩn",
+         "c": [
+          "chan-thuong-so-nao:rkhea1"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Khám thần kinh lặp lại để phát hiện tăng áp lực nội sọ",
+         "c": [
+          "chan-thuong-so-nao:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tỉnh hoàn toàn",
+       "then": [
+        {
+         "t": "Dùng quy tắc PECARN để tránh chụp cắt lớp vi tính không cần thiết",
+         "c": [
+          "chan-thuong-so-nao:a12"
+         ]
+        },
+        {
+         "t": "Nguy cơ rất thấp: có thể cho về ngay",
+         "c": [
+          "chan-thuong-so-nao:rkhea0"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghĩ đến bạo hành ở mọi trẻ",
+     "c": [
+      "chan-thuong-so-nao:rkhea3"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

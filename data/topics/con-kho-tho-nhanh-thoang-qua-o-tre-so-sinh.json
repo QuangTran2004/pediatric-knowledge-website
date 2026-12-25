@@ -276,5 +276,107 @@
    "to": 169
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí cơn khó thở nhanh thoáng qua",
+   "for": "Trẻ sơ sinh, theo Quyết định 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Thở nhanh, thở rên, rút lõm ngay sau sinh hoặc trong 6 giờ",
+     "c": [
+      "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_10_11_12"
+     ]
+    },
+    {
+     "t": "Loại trừ hội chứng suy hô hấp, viêm phổi, hít phân su, tràn khí màng phổi, nhiễm khuẩn huyết",
+     "c": [
+      "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "SpO₂ mục tiêu 90–95% ở trẻ non tháng, 92–96% ở trẻ đủ tháng",
+     "c": [
+      "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_62"
+     ]
+    },
+    {
+     "t": "Đạt mục tiêu với oxy?",
+     "c": [
+      "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_62",
+      "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_70"
+     ],
+     "if": [
+      {
+       "a": "Đạt",
+       "then": [
+        {
+         "t": "Theo dõi; X-quang cải thiện sau 48 đến 72 giờ",
+         "c": [
+          "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_24",
+          "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:ab60399"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "CPAP 5–6 cmH₂O, FiO₂ 21% rồi chỉnh theo SpO₂",
+         "c": [
+          "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_70"
+         ]
+        },
+        {
+         "t": "Cần oxy trên 60%, PEEP 7–8 cmH₂O mà không đáp ứng?",
+         "c": [
+          "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_81"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Đặt nội khí quản",
+             "c": [
+              "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_81"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tiếp tục CPAP, theo dõi sát",
+             "c": [
+              "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:vn15_70",
+              "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:ab60399"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không cải thiện, nặng lên hoặc cần FiO₂ trên 0,40: cân nhắc chuyển tuyến",
+     "c": [
+      "con-kho-tho-nhanh-thoang-qua-o-tre-so-sinh:a7"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

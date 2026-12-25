@@ -264,5 +264,115 @@
    "to": 179
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ ỉa đùn",
+   "for": "Trẻ từ 4 tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đại tiện nơi không phù hợp, ít nhất 1 lần mỗi tháng trong 3 tháng?",
+     "c": [
+      "ia-dun:vb10",
+      "ia-dun:vb11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có bệnh thực thể?",
+         "c": [
+          "ia-dun:a9",
+          "ia-dun:vb12"
+         ],
+         "list": [
+          {
+           "t": "Dị tật hậu môn – trực tràng đã mổ, bệnh Hirschsprung sau mổ, bệnh tủy sống",
+           "c": [
+            "ia-dun:a9"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Điều trị bệnh gốc, không chẩn đoán ỉa đùn chức năng",
+             "c": [
+              "ia-dun:a9",
+              "ia-dun:vb12"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Có táo bón, ứ phân?",
+             "c": [
+              "ia-dun:a2",
+              "ia-dun:a1"
+             ],
+             "if": [
+              {
+               "a": "Có: trên 80% trường hợp",
+               "then": [
+                {
+                 "t": "Điều trị táo bón mạn là nền tảng",
+                 "c": [
+                  "ia-dun:a10"
+                 ]
+                }
+               ]
+              },
+              {
+               "a": "Không",
+               "then": [
+                {
+                 "t": "Can thiệp hành vi, gia đình và nhà trường",
+                 "c": [
+                  "ia-dun:vb41"
+                 ]
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "t": "Giải thích trẻ không cố ý; khen thưởng khi trẻ làm tốt",
+             "c": [
+              "ia-dun:a11",
+              "ia-dun:vb51"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phòng táo bón, theo dõi",
+         "c": [
+          "ia-dun:vb71"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

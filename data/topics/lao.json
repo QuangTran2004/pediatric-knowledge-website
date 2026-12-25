@@ -836,5 +836,232 @@
    "to": 285
   }
  ],
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Chẩn đoán lao phổi ở trẻ em",
+   "for": "Theo Quyết định 162/QĐ-BYT (2024)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Ho, sốt, không tăng cân hoặc khò khè kéo dài không đáp ứng thuốc giãn phế quản; hỏi tiếp xúc nguồn lây",
+     "c": [
+      "lao:sym.byt",
+      "lao:risk.byt"
+     ]
+    },
+    {
+     "t": "Lấy đờm, dịch dạ dày, phân hoặc dịch tỵ hầu làm Xpert; chụp X-quang ngực",
+     "c": [
+      "lao:spec.byt",
+      "lao:crit.byt"
+     ]
+    },
+    {
+     "t": "Có bằng chứng vi khuẩn?",
+     "c": [
+      "lao:trace.byt"
+     ],
+     "if": [
+      {
+       "a": "Có, kể cả Xpert Ultra “vết”",
+       "then": [
+        {
+         "t": "Chẩn đoán lao",
+         "c": [
+          "lao:trace.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "X-quang ngực?",
+         "c": [
+          "lao:crit.byt",
+          "lao:ctneg.byt",
+          "lao:try.byt"
+         ],
+         "if": [
+          {
+           "a": "Nghi lao, có triệu chứng và tiếp xúc nguồn lây",
+           "then": [
+            {
+             "t": "Chẩn đoán lao phổi",
+             "c": [
+              "lao:crit.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Đặc hiệu cao, có triệu chứng",
+           "then": [
+            {
+             "t": "Chẩn đoán lao phổi",
+             "c": [
+              "lao:crit.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không đặc hiệu, không tiếp xúc",
+           "then": [
+            {
+             "t": "Kháng sinh ngoài lao 1–2 tuần rồi đánh giá; không đáp ứng thì điều trị lao",
+             "c": [
+              "lao:try.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Bình thường nhưng có triệu chứng và tiếp xúc",
+           "then": [
+            {
+             "t": "Chụp cắt lớp vi tính lồng ngực",
+             "c": [
+              "lao:ctneg.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "phac-do",
+   "kind": "TREATMENT",
+   "title": "Chọn phác đồ và dự phòng lao",
+   "for": "Trẻ em, theo Quyết định 162/QĐ-BYT (2024)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Lao hoạt động hay chỉ tiếp xúc?",
+     "c": [
+      "lao:tpt.byt",
+      "lao:reg.byt"
+     ],
+     "if": [
+      {
+       "a": "Lao hoạt động",
+       "then": [
+        {
+         "t": "Vị trí và mức độ?",
+         "c": [
+          "lao:cns.byt",
+          "lao:short.byt",
+          "lao:reg.byt"
+         ],
+         "if": [
+          {
+           "a": "Thần kinh trung ương, xương khớp",
+           "then": [
+            {
+             "t": "12 tháng: 2 tháng HRZE và 10 tháng RH",
+             "c": [
+              "lao:cns.byt"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Lao màng não: thêm dexamethason hoặc prednisolon, giảm liều dần trong 6–8 tuần",
+             "c": [
+              "lao:mening.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Thể nhẹ, 3 tháng đến 16 tuổi, đủ cả ba điều kiện",
+           "then": [
+            {
+             "t": "Phác đồ 4 tháng",
+             "c": [
+              "lao:short.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Còn lại, nhạy cảm thuốc",
+           "then": [
+            {
+             "t": "2 tháng HRZE rồi 4 tháng RH, dùng hằng ngày",
+             "c": [
+              "lao:reg.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Luôn phối hợp thuốc; chỉnh liều hằng tháng theo cân nặng",
+         "c": [
+          "lao:mono.byt",
+          "lao:adj.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Tiếp xúc, không có dấu hiệu lao",
+       "then": [
+        {
+         "t": "Tuổi?",
+         "c": [
+          "lao:tpt.byt",
+          "lao:tpt5.byt"
+         ],
+         "if": [
+          {
+           "a": "Dưới 5 tuổi",
+           "then": [
+            {
+             "t": "Điều trị lao tiềm ẩn sau khi loại trừ lao hoạt động trên lâm sàng",
+             "c": [
+              "lao:tpt.byt",
+              "lao:a13"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Từ 5 tuổi trở lên",
+           "then": [
+            {
+             "t": "Cần test da hoặc IGRA dương tính",
+             "c": [
+              "lao:tpt5.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Isoniazid 10 mg/kg/ngày, tối đa 300 mg/ngày, trong 6 tháng (trẻ dưới 10 tuổi)",
+         "c": [
+          "lao:tpt2.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

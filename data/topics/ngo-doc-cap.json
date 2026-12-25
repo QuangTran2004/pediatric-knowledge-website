@@ -445,5 +445,156 @@
    "to": 15
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ nghi ngộ độc cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đường thở, thở oxy, đặt nội khí quản nếu cần; sốc thì bù dịch trước",
+     "c": [
+      "ngo-doc-cap:abc.byt"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi chất gì, bao nhiêu, lúc nào; yêu cầu mang vỏ lọ, bao bì đến",
+     "c": [
+      "ngo-doc-cap:hist.byt",
+      "ngo-doc-cap:hist.rch"
+     ]
+    },
+    {
+     "t": "Hội chứng ngộ độc?",
+     "c": [
+      "ngo-doc-cap:opi.byt",
+      "ngo-doc-cap:chol.byt",
+      "ngo-doc-cap:anti.byt"
+     ],
+     "if": [
+      {
+       "a": "Hôn mê, đồng tử co nhỏ",
+       "then": [
+        {
+         "t": "Nghĩ đến opioid: naloxon",
+         "c": [
+          "ngo-doc-cap:opi.byt",
+          "ngo-doc-cap:ad.rch"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đồng tử co, tăng tiết, máy cơ",
+       "then": [
+        {
+         "t": "Nghĩ đến phospho hữu cơ, carbamat: atropin",
+         "c": [
+          "ngo-doc-cap:chol.byt",
+          "ngo-doc-cap:ad.rch"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đồng tử giãn, da khô đỏ, sảng",
+       "then": [
+        {
+         "t": "Nghĩ đến chất kháng cholinergic",
+         "c": [
+          "ngo-doc-cap:anti.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đã có triệu chứng?",
+     "c": [
+      "ngo-doc-cap:first.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ưu tiên hồi sức và thuốc giải độc đặc hiệu",
+         "c": [
+          "ngo-doc-cap:first.byt",
+          "ngo-doc-cap:ad.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa, đến sớm",
+       "then": [
+        {
+         "t": "Hạn chế hấp thu",
+         "c": [
+          "ngo-doc-cap:first.byt"
+         ],
+         "list": [
+          {
+           "t": "Than hoạt 1 g/kg một lần trong giờ đầu, khi còn tỉnh (nguồn không nêu liều tối đa)",
+           "c": [
+            "ngo-doc-cap:ch.byt",
+            "ngo-doc-cap:ch.rch"
+           ]
+          },
+          {
+           "t": "Không dùng than hoạt cho rượu, acid boric, sắt",
+           "c": [
+            "ngo-doc-cap:ch.byt"
+           ]
+          },
+          {
+           "t": "Rửa dạ dày: vai trò hạn chế, chống chỉ định sau uống chất ăn mòn",
+           "c": [
+            "ngo-doc-cap:lav.rch",
+            "ngo-doc-cap:lav.byt"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Da: rửa nước ấm và xà phòng; mắt: rửa liên tục 15 phút",
+         "c": [
+          "ngo-doc-cap:skin.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Uống nhiều loại hoặc không rõ loại: đo nồng độ paracetamol",
+     "c": [
+      "ngo-doc-cap:lab.rch"
+     ]
+    },
+    {
+     "t": "Mức phát triển không phù hợp với uống nhầm: nghĩ đến bạo hành, đầu độc",
+     "c": [
+      "ngo-doc-cap:abuse.rch",
+      "ngo-doc-cap:rkpoi2"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Vị thành niên cố ý dùng quá liều: cân nhắc nhập viện",
+     "c": [
+      "ngo-doc-cap:adm.rch"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

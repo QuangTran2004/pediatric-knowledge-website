@@ -336,5 +336,77 @@
    "to": 425
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Chẩn đoán và điều trị hẹp phì đại môn vị",
+   "for": "Trẻ nhỏ nôn vọt lúc 3–6 tuần tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Chất nôn có mật?",
+     "c": [
+      "hep-phi-dai-mon-vi:a9",
+      "hep-phi-dai-mon-vi:a14"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ đến xoắn ruột trên nền ruột quay bất toàn",
+         "c": [
+          "hep-phi-dai-mon-vi:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm khối cơ môn vị ở hạ sườn phải, sóng nhu động",
+         "c": [
+          "hep-phi-dai-mon-vi:a10",
+          "hep-phi-dai-mon-vi:a11"
+         ]
+        },
+        {
+         "t": "Siêu âm; làm lại nếu vẫn nghi ngờ",
+         "c": [
+          "hep-phi-dai-mon-vi:a13",
+          "hep-phi-dai-mon-vi:rkpyl1"
+         ]
+        },
+        {
+         "t": "Điện giải, khí máu: kiềm chuyển hóa giảm clo, giảm kali",
+         "c": [
+          "hep-phi-dai-mon-vi:a12"
+         ]
+        },
+        {
+         "t": "Bù nước, điện giải và thăng bằng kiềm toan trước",
+         "c": [
+          "hep-phi-dai-mon-vi:rkpyl23",
+          "hep-phi-dai-mon-vi:vc33"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Sau đó phẫu thuật mở cơ môn vị ngoài niêm mạc",
+         "c": [
+          "hep-phi-dai-mon-vi:vc34"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

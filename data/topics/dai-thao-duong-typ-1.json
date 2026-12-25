@@ -578,5 +578,145 @@
    "to": 410
   }
  ],
+ "figures": [
+  {
+   "id": "moi-chan-doan",
+   "kind": "APPROACH",
+   "title": "Trẻ nghi đái tháo đường mới mắc",
+   "for": "Trẻ em và thanh thiếu niên, theo Quyết định 1760/QĐ-BYT (2024)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đái nhiều, uống nhiều, sụt cân, đái dầm trở lại: đo glucose ngay",
+     "c": [
+      "dai-thao-duong-typ-1:sym.byt",
+      "dai-thao-duong-typ-1:warn.rch"
+     ]
+    },
+    {
+     "t": "Glucose từ 11,1 mmol/L kèm triệu chứng, hoặc lúc đói từ 7,0 mmol/L?",
+     "c": [
+      "dai-thao-duong-typ-1:crit.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đo ceton; dương tính thì làm khí máu tĩnh mạch",
+         "c": [
+          "dai-thao-duong-typ-1:ab.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "pH dưới 7,3 hoặc bicarbonat dưới 18 mmol/L?",
+         "c": [
+          "dai-thao-duong-typ-1:lab.rch"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Xử trí như nhiễm toan ceton",
+             "c": [
+              "dai-thao-duong-typ-1:lab.rch"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Nhập viện; insulin tác dụng nhanh 0,25 UI/kg tiêm dưới da, giảm 50% liều nếu từ 4 tuổi trở xuống (nguồn không nêu liều tối đa)",
+             "c": [
+              "dai-thao-duong-typ-1:adm.byt",
+              "dai-thao-duong-typ-1:stat.byt"
+             ]
+            },
+            {
+             "t": "Phác đồ tiêm nhiều lần: tổng liều bắt đầu 1,0 UI/kg/ngày, insulin nền 0,4 UI/kg buổi tối, phần còn lại chia trước bữa ăn (nguồn không nêu liều tối đa)",
+             "c": [
+              "dai-thao-duong-typ-1:mdi.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Làm tự kháng thể để xác định typ 1",
+         "c": [
+          "dai-thao-duong-typ-1:ab.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "HbA1c dưới 6,5% chưa loại trừ được đái tháo đường ở trẻ em",
+         "c": [
+          "dai-thao-duong-typ-1:a1c.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ha-duong-huyet",
+   "kind": "EMERGENCY",
+   "title": "Hạ đường huyết ở trẻ đái tháo đường",
+   "for": "Trẻ đang dùng insulin, glucose dưới 3,9 mmol/L",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Trẻ tỉnh và nuốt được?",
+     "c": [
+      "dai-thao-duong-typ-1:hypo.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Uống 0,3 g/kg đường, đo lại sau 15 phút (nguồn không nêu liều tối đa)",
+         "c": [
+          "dai-thao-duong-typ-1:hypo.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Glucagon tiêm dưới da hoặc bắp: trên 25 kg 1 mg, dưới 25 kg 0,5 mg",
+         "c": [
+          "dai-thao-duong-typ-1:hypo.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không bao giờ ngừng insulin nền",
+     "c": [
+      "dai-thao-duong-typ-1:rkdia1"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

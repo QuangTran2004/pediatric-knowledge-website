@@ -569,5 +569,114 @@
    "to": 199
   }
  ],
+ "figures": [
+  {
+   "id": "phan-do",
+   "kind": "SEVERITY",
+   "title": "Phân độ và xử trí loạn sản phế quản phổi",
+   "for": "Trẻ đẻ non cần thở oxy hoặc hỗ trợ hô hấp kéo dài",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Nhu cầu oxy khi phân độ?",
+     "c": [
+      "loan-san-phe-quan-phoi:vn20_25_30_31_32"
+     ],
+     "if": [
+      {
+       "a": "Thở khí phòng",
+       "then": [
+        {
+         "t": "Nhẹ",
+         "c": [
+          "loan-san-phe-quan-phoi:vn20_25_30_31_32"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Oxy dưới 30%",
+       "then": [
+        {
+         "t": "Vừa",
+         "c": [
+          "loan-san-phe-quan-phoi:vn20_25_30_31_32"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Oxy từ 30% và/hoặc áp lực dương",
+       "then": [
+        {
+         "t": "Nặng",
+         "c": [
+          "loan-san-phe-quan-phoi:vn20_25_30_31_32"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mục tiêu: pH từ 7,22; pCO₂ sau vài ngày chấp nhận đến 60 mmHg",
+     "c": [
+      "loan-san-phe-quan-phoi:vn20_77"
+     ]
+    },
+    {
+     "t": "Dinh dưỡng tới 140–150 kcal/kg/ngày, 3,5–4 g protein/kg/ngày, ưu tiên sữa mẹ",
+     "c": [
+      "loan-san-phe-quan-phoi:a11"
+     ]
+    },
+    {
+     "t": "Phụ thuộc máy thở thông số cao?",
+     "c": [
+      "loan-san-phe-quan-phoi:vn20_92"
+     ],
+     "if": [
+      {
+       "a": "Có, không có chống chỉ định",
+       "then": [
+        {
+         "t": "Hydrocortison 0,5 mg/kg x 2 lần/ngày trong 7 ngày, rồi 1 lần/ngày trong 3 ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "loan-san-phe-quan-phoi:vn20_92"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đang nhiễm trùng, viêm ruột hoại tử hoặc dùng ibuprofen",
+       "then": [
+        {
+         "t": "Không dùng corticosteroid",
+         "c": [
+          "loan-san-phe-quan-phoi:vn20_101"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Lợi tiểu: đánh giá sau 2–3 ngày, không cải thiện thì ngừng",
+     "c": [
+      "loan-san-phe-quan-phoi:vn20_104"
+     ]
+    },
+    {
+     "t": "Thể vừa hoặc nặng: siêu âm tim tìm tăng áp phổi lúc 36 tuần tuổi hiệu chỉnh",
+     "c": [
+      "loan-san-phe-quan-phoi:a9"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

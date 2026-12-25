@@ -278,5 +278,109 @@
    "to": 98
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Sốt và đau một khớp: nghĩ đến viêm khớp nhiễm khuẩn",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt kèm đau hoặc không chịu cử động một khớp, hay gặp ở khớp gối",
+     "c": [
+      "viem-khop-nhiem-khuan:rkbon0",
+      "viem-khop-nhiem-khuan:a7",
+      "viem-khop-nhiem-khuan:vnhf_7_8"
+     ]
+    },
+    {
+     "t": "Chọc dịch khớp soi, cấy và cấy máu trước khi dùng kháng sinh",
+     "c": [
+      "viem-khop-nhiem-khuan:vnhf_22"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Dịch khớp có mủ, thấy vi khuẩn hoặc bạch cầu trên 50 000?",
+     "c": [
+      "viem-khop-nhiem-khuan:vnhf_16_17_18_19_20_21",
+      "viem-khop-nhiem-khuan:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng sinh tĩnh mạch ngay sau khi lấy bệnh phẩm, thường 4–6 tuần",
+         "c": [
+          "viem-khop-nhiem-khuan:a11",
+          "viem-khop-nhiem-khuan:vnhf_24_25"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Hội chẩn ngoại: hút, dẫn lưu mủ, không làm chậm kháng sinh",
+         "c": [
+          "viem-khop-nhiem-khuan:vnhf_43_44",
+          "viem-khop-nhiem-khuan:rkbon2"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Sau 5–7 ngày hút dẫn lưu nhiều lần vẫn thất bại?",
+         "c": [
+          "viem-khop-nhiem-khuan:vnhf_43_44"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nội soi rửa khớp",
+             "c": [
+              "viem-khop-nhiem-khuan:vnhf_43_44"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tiếp tục kháng sinh, theo dõi biến chứng",
+             "c": [
+              "viem-khop-nhiem-khuan:a12"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Phân biệt viêm khớp do virus, lupus, viêm khớp hệ thống, u",
+         "c": [
+          "viem-khop-nhiem-khuan:a10"
+         ]
+        },
+        {
+         "t": "Sốt vẫn chỉ gặp ở 40–60%: không loại trừ khi không sốt",
+         "c": [
+          "viem-khop-nhiem-khuan:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

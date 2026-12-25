@@ -397,5 +397,125 @@
    "to": 214
   }
  ],
+ "figures": [
+  {
+   "id": "sang-loc",
+   "kind": "APPROACH",
+   "title": "Sàng lọc và chẩn đoán nghe kém",
+   "for": "Trẻ sơ sinh và trẻ nhỏ",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Mọi trẻ được sàng lọc thính lực từ lúc sinh đến 1 tháng tuổi",
+     "c": [
+      "nghe-kem:vnu203_55"
+     ]
+    },
+    {
+     "t": "Kết quả đo lần 1?",
+     "c": [
+      "nghe-kem:vnl1_66"
+     ],
+     "if": [
+      {
+       "a": "Đạt cả hai tai",
+       "then": [
+        {
+         "t": "Theo dõi phát triển ngôn ngữ; trẻ chậm nói vẫn phải đo thính lực",
+         "c": [
+          "nghe-kem:a8"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không đạt ở một hoặc hai tai",
+       "then": [
+        {
+         "t": "Đo lại sau 1 tháng",
+         "c": [
+          "nghe-kem:vnl1_66"
+         ]
+        },
+        {
+         "t": "Lần 2?",
+         "c": [
+          "nghe-kem:vnl1_71_72",
+          "nghe-kem:vnu198_20"
+         ],
+         "if": [
+          {
+           "a": "Đạt",
+           "then": [
+            {
+             "t": "Theo dõi phát triển ngôn ngữ",
+             "c": [
+              "nghe-kem:a8"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Không đạt",
+           "then": [
+            {
+             "t": "Chuyển tai mũi họng đo ABR, ASSR; chẩn đoán trước 3 tháng tuổi",
+             "c": [
+              "nghe-kem:vnl1_71_72",
+              "nghe-kem:vnl1_73_74"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại nghe kém?",
+     "c": [
+      "nghe-kem:a1",
+      "nghe-kem:a13"
+     ],
+     "if": [
+      {
+       "a": "Dẫn truyền",
+       "then": [
+        {
+         "t": "Điều trị bệnh gây ra",
+         "c": [
+          "nghe-kem:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tiếp nhận hoặc hỗn hợp",
+       "then": [
+        {
+         "t": "Can thiệp trước 6 tháng tuổi",
+         "c": [
+          "nghe-kem:vnl1_73_74"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Tìm nguyên nhân",
+         "c": [
+          "nghe-kem:vb107"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

@@ -422,5 +422,112 @@
    "curated": true
   }
  ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí lồng ruột",
+   "for": "Trẻ em, chủ yếu nhũ nhi",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho bệnh này; sơ đồ dựa trên hướng dẫn nước ngoài.",
+   "flow": [
+    {
+     "t": "Đau bụng từng cơn, nôn; li bì có thể là triệu chứng duy nhất",
+     "c": [
+      "long-ruot:sym.rch",
+      "long-ruot:leth.rch"
+     ]
+    },
+    {
+     "t": "Đặt đường truyền, giảm đau, nhịn ăn; sốc thì bolus natri clorid 0,9%",
+     "c": [
+      "long-ruot:res.rch"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Siêu âm là thăm dò đầu tiên",
+     "c": [
+      "long-ruot:us.rch"
+     ]
+    },
+    {
+     "t": "Viêm phúc mạc, sốc, thủng ruột hoặc không ổn định?",
+     "c": [
+      "long-ruot:ci.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phẫu thuật, không tháo lồng bằng hơi hoặc dịch",
+         "c": [
+          "long-ruot:ci.rch"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tháo lồng bằng hơi hoặc dịch, ở nơi có phẫu thuật nhi",
+         "c": [
+          "long-ruot:ene.rch"
+         ]
+        },
+        {
+         "t": "Tháo được?",
+         "c": [
+          "long-ruot:ene.il",
+          "long-ruot:rep.jp"
+         ],
+         "if": [
+          {
+           "a": "Được",
+           "then": [
+            {
+             "t": "Theo dõi tại viện, thử ăn sau 2 giờ",
+             "c": [
+              "long-ruot:dis.rch"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Một phần, trẻ ổn định",
+           "then": [
+            {
+             "t": "Tháo lặp lại sau một khoảng chờ",
+             "c": [
+              "long-ruot:rep.jp"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Thất bại",
+           "then": [
+            {
+             "t": "Phẫu thuật",
+             "c": [
+              "long-ruot:ene.il"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

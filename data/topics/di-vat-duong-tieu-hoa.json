@@ -194,5 +194,79 @@
    "to": 385
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ nuốt dị vật",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "X-quang là thăm dò đầu tiên: kích thước, vị trí, hình dạng",
+     "c": [
+      "di-vat-duong-tieu-hoa:a6"
+     ]
+    },
+    {
+     "t": "Loại dị vật và vị trí?",
+     "c": [
+      "di-vat-duong-tieu-hoa:vc1",
+      "di-vat-duong-tieu-hoa:rkfor2",
+      "di-vat-duong-tieu-hoa:rkfor3",
+      "di-vat-duong-tieu-hoa:a9"
+     ],
+     "if": [
+      {
+       "a": "Pin cúc áo ở thực quản",
+       "then": [
+        {
+         "t": "Lấy ra trong vòng hai giờ",
+         "c": [
+          "di-vat-duong-tieu-hoa:rkfor2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Pin cúc áo từ 20 mm ở dạ dày, không triệu chứng",
+       "then": [
+        {
+         "t": "Nội soi lấy ra nếu còn trong dạ dày sau 48 giờ",
+         "c": [
+          "di-vat-duong-tieu-hoa:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nam châm, dị vật lớn, kẹt họng miệng",
+       "then": [
+        {
+         "t": "Hội chẩn ngoại",
+         "c": [
+          "di-vat-duong-tieu-hoa:rkfor3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Khác",
+       "then": [
+        {
+         "t": "Xử trí theo loại, vị trí và triệu chứng",
+         "c": [
+          "di-vat-duong-tieu-hoa:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

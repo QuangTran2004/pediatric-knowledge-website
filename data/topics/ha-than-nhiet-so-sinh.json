@@ -33,6 +33,29 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-than-nhiet-so-sinh:f2",
+   "section": "monitoring",
+   "text": "Đo thân nhiệt ít nhất mỗi 30 phút cho đến khi ổn định, sau đó kiểm tra lại mỗi 2 giờ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 64 · RỐI LOẠN THÂN NHIỆT Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.1. Nguyên tắc chăm sóc và điều trị",
+   "page": 64,
+   "quote": "Sau khi điều chỉnh, trẻ phải được đo thân nhiệt ít nhất mỗi 30 phút cho đến khi thân nhiệt ổn định và kiểm tra lại sau mỗi 2 giờ khi thân nhiệt đã về bình thường.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-than-nhiet-so-sinh:f1",
+   "section": "nonpharm",
+   "text": "Hạ thân nhiệt nặng: không đưa thân nhiệt về bình thường quá nhanh, bảo đảm tăng 0,3–0,5 °C mỗi giờ.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 64 · RỐI LOẠN THÂN NHIỆT Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.1. Nguyên tắc chăm sóc và điều trị",
+   "page": 64,
+   "quote": "- Phòng ngừa hạ thân nhiệt cho trẻ sơ sinh, đặc biệt trẻ đẻ non, nhẹ cân. - Trong trường hợp các rối loạn thân nhiệt nặng, hạn chế dùng các phương pháp đưa thân nhiệt trẻ về bình thường với tốc độ quá nhanh, đảm bảo tăng nhiệt độ mỗi 0,3oC- 0,5/giờ. - Đối với trẻ sơ sinh đang có rối loạn thân nhiệt, phải tầm soát các tình trạng nguy hiểm là nguyên nhân trực tiếp ảnh hưởng đến thân nhiệt trẻ - Theo dõi thân nhiệt đối với trẻ sơ sinh đang có rối loạn nhiệt cần được thực hiện kỹ lưỡng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-than-nhiet-so-sinh:vn4_31",
    "section": "prognosis",
    "text": "Các nghiên cứu gần đây cho thấy hạ thân nhiệt <35,5°C có thể làm tăng cao nguy cơ tử vong, theo sau là nhiệt độ từ 35,5-36°C và 36-36,4°C, đặc biệt ở trẻ non tháng.",
@@ -349,6 +372,88 @@
    "doc": "qd-byt-2323-2025",
    "from": 62,
    "to": 68
+  }
+ ],
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Phân độ và xử trí hạ thân nhiệt",
+   "for": "Trẻ sơ sinh, theo Quyết định 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Đo nhiệt độ; dưới 36,5°C là hạ thân nhiệt",
+     "c": [
+      "ha-than-nhiet-so-sinh:vn4_25"
+     ]
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "ha-than-nhiet-so-sinh:vn4_33_34_35_36"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ: 36–36,4°C",
+       "then": [
+        {
+         "t": "Cởi đồ ướt, thay đồ khô, ủ ấm",
+         "c": [
+          "ha-than-nhiet-so-sinh:a8",
+          "ha-than-nhiet-so-sinh:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Vừa: 35,5–36°C",
+       "then": [
+        {
+         "t": "Ủ ấm, di chuyển nhẹ nhàng",
+         "c": [
+          "ha-than-nhiet-so-sinh:a7",
+          "ha-than-nhiet-so-sinh:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng: dưới 35,5°C",
+       "then": [
+        {
+         "t": "Cấp cứu: hỗ trợ hô hấp, tuần hoàn",
+         "c": [
+          "ha-than-nhiet-so-sinh:vn4_5",
+          "ha-than-nhiet-so-sinh:a7"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Làm ấm từ từ, tăng 0,3–0,5 °C mỗi giờ",
+         "c": [
+          "ha-than-nhiet-so-sinh:f1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đo đường huyết, công thức máu; tìm nguyên nhân thứ phát",
+     "c": [
+      "ha-than-nhiet-so-sinh:a6",
+      "ha-than-nhiet-so-sinh:a10"
+     ]
+    },
+    {
+     "t": "Đo thân nhiệt mỗi 30 phút đến khi ổn định, sau đó mỗi 2 giờ",
+     "c": [
+      "ha-than-nhiet-so-sinh:f2"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

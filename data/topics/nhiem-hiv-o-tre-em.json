@@ -368,5 +368,119 @@
    "to": 465
   }
  ],
+ "figures": [
+  {
+   "id": "phoi-nhiem",
+   "kind": "APPROACH",
+   "title": "Trẻ sinh từ mẹ nhiễm HIV: dự phòng và chẩn đoán",
+   "for": "Trẻ dưới 18 tháng tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "ARV dự phòng càng sớm càng tốt, trong vòng 72 giờ sau sinh",
+     "c": [
+      "nhiem-hiv-o-tre-em:vn47_42"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nguy cơ lây truyền?",
+     "c": [
+      "nhiem-hiv-o-tre-em:vn47_21_22_23_24_25"
+     ],
+     "if": [
+      {
+       "a": "Cao",
+       "then": [
+        {
+         "t": "AZT và NVP trong 6 tuần; bú mẹ thì thêm 6 tuần",
+         "c": [
+          "nhiem-hiv-o-tre-em:vn47_38_39"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thấp",
+       "then": [
+        {
+         "t": "NVP hoặc AZT trong 6 tuần; bú mẹ dùng NVP",
+         "c": [
+          "nhiem-hiv-o-tre-em:vn47_48_49"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm NAT lúc 4–6 tuần tuổi",
+     "c": [
+      "nhiem-hiv-o-tre-em:vnh1_45_46"
+     ]
+    },
+    {
+     "t": "Kết quả NAT?",
+     "c": [
+      "nhiem-hiv-o-tre-em:vnh1_45_46",
+      "nhiem-hiv-o-tre-em:vnh1_27"
+     ],
+     "if": [
+      {
+       "a": "Dương tính",
+       "then": [
+        {
+         "t": "Điều trị ARV sớm",
+         "c": [
+          "nhiem-hiv-o-tre-em:a12"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Dưới 4 tuần tuổi: AZT (hoặc ABC) + 3TC + RAL",
+           "c": [
+            "nhiem-hiv-o-tre-em:vnh2_27"
+           ]
+          },
+          {
+           "t": "Từ 4 tuần tuổi và từ 3 kg: ABC + 3TC + DTG",
+           "c": [
+            "nhiem-hiv-o-tre-em:vnh2_26",
+            "nhiem-hiv-o-tre-em:vnh2_31"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Dưới 5 tuổi luôn được coi là bệnh HIV tiến triển",
+         "c": [
+          "nhiem-hiv-o-tre-em:vnh3_2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Âm tính",
+       "then": [
+        {
+         "t": "Làm lại NAT lúc đủ 9 tháng",
+         "c": [
+          "nhiem-hiv-o-tre-em:vnh1_45_46"
+         ]
+        },
+        {
+         "t": "Xét nghiệm kháng thể khi đủ 18 tháng tuổi",
+         "c": [
+          "nhiem-hiv-o-tre-em:vnh1_35"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

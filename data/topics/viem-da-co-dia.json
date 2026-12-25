@@ -581,5 +581,144 @@
    "to": 87
   }
  ],
+ "figures": [
+  {
+   "id": "bac-thang",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm da cơ địa theo mức độ",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Xác định: ít nhất 3 tiêu chuẩn chính và 3 tiêu chuẩn phụ; tính SCORAD",
+     "c": [
+      "viem-da-co-dia:crit.nhitw",
+      "viem-da-co-dia:sev.nhitw"
+     ]
+    },
+    {
+     "t": "Nghi chàm dạng herpes: vùng chàm đau, cụm bọng nước, vết trợt lõm?",
+     "c": [
+      "viem-da-co-dia:hsv.nice"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Aciclovir toàn thân ngay, chuyển da liễu trong ngày",
+         "c": [
+          "viem-da-co-dia:hsv.nice"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nền cho mọi mức độ: dưỡng ẩm ít nhất 2 lần/ngày, tránh yếu tố khởi phát",
+         "c": [
+          "viem-da-co-dia:emol.nhitw",
+          "viem-da-co-dia:trig.nice"
+         ]
+        },
+        {
+         "t": "Điểm SCORAD?",
+         "c": [
+          "viem-da-co-dia:sev.nhitw",
+          "viem-da-co-dia:tcs.nice"
+         ],
+         "if": [
+          {
+           "a": "Nhẹ: dưới 25 điểm",
+           "then": [
+            {
+             "t": "Corticosteroid bôi loại nhẹ, 1 hoặc 2 lần/ngày",
+             "c": [
+              "viem-da-co-dia:tcs.nice"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Trung bình: 25–50",
+           "then": [
+            {
+             "t": "Corticosteroid bôi loại vừa; mặt và cổ dùng loại nhẹ",
+             "c": [
+              "viem-da-co-dia:tcs.nice"
+             ]
+            },
+            {
+             "t": "Trên 2 tuổi: có thể dùng thuốc ức chế calcineurin bôi sau đợt cấp",
+             "c": [
+              "viem-da-co-dia:tci.nhitw"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Nặng: trên 50",
+           "then": [
+            {
+             "t": "Corticosteroid bôi loại mạnh; dưới 12 tháng tuổi không dùng loại mạnh khi chưa có ý kiến chuyên khoa",
+             "c": [
+              "viem-da-co-dia:tcs.nice"
+             ]
+            },
+            {
+             "t": "Kém đáp ứng: chuyên khoa cân nhắc thuốc ức chế miễn dịch, thuốc sinh học",
+             "c": [
+              "viem-da-co-dia:sys.nhitw",
+              "viem-da-co-dia:sys.aad"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Hay tái phát sau khi đã kiểm soát?",
+         "c": [
+          "viem-da-co-dia:pro.nhitw",
+          "viem-da-co-dia:pro.nice"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Bôi corticosteroid dự phòng 2 lần/tuần, xem lại sau 3–6 tháng",
+             "c": [
+              "viem-da-co-dia:pro.nhitw",
+              "viem-da-co-dia:pro.nice"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tiếp tục dưỡng ẩm lâu dài",
+             "c": [
+              "viem-da-co-dia:emol.nhitw"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

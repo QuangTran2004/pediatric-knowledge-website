@@ -934,5 +934,207 @@
    "to": 315
   }
  ],
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ đến bệnh Kawasaki",
+   "for": "Trẻ sốt kéo dài, chủ yếu dưới 5 tuổi",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Sốt liên tục từ 5 ngày; dấu hiệu đã hết khi khám vẫn được tính",
+     "c": [
+      "benh-kawasaki:crit.byt",
+      "benh-kawasaki:a7"
+     ]
+    },
+    {
+     "t": "Có bao nhiêu biểu hiện chính?",
+     "c": [
+      "benh-kawasaki:crit.byt",
+      "benh-kawasaki:a8"
+     ],
+     "list": [
+      {
+       "t": "Viêm đỏ kết mạc 2 bên",
+       "c": [
+        "benh-kawasaki:crit.byt"
+       ]
+      },
+      {
+       "t": "Thay đổi khoang miệng",
+       "c": [
+        "benh-kawasaki:crit.byt"
+       ]
+      },
+      {
+       "t": "Thay đổi đầu chi",
+       "c": [
+        "benh-kawasaki:crit.byt"
+       ]
+      },
+      {
+       "t": "Ban đỏ đa dạng toàn thân",
+       "c": [
+        "benh-kawasaki:crit.byt"
+       ]
+      },
+      {
+       "t": "Sưng hạch góc hàm > 1,5 cm không hóa mủ",
+       "c": [
+        "benh-kawasaki:crit.byt"
+       ]
+      }
+     ],
+     "if": [
+      {
+       "a": "Đủ tiêu chuẩn",
+       "then": [
+        {
+         "t": "Điều trị IVIG, siêu âm động mạch vành",
+         "c": [
+          "benh-kawasaki:ivig.byt",
+          "benh-kawasaki:echo.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chỉ 2–3 tiêu chuẩn",
+       "c": [
+        "benh-kawasaki:a8"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ đến thể không điển hình: máu lắng, CRP, siêu âm tim",
+         "c": [
+          "benh-kawasaki:a8",
+          "benh-kawasaki:labs.byt",
+          "benh-kawasaki:incomp.aha"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ dưới 6 tháng sốt trên 7 ngày",
+       "c": [
+        "benh-kawasaki:a9"
+       ],
+       "then": [
+        {
+         "t": "Siêu âm tim dù ít dấu hiệu",
+         "c": [
+          "benh-kawasaki:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị bệnh Kawasaki",
+   "for": "Trẻ đã xác định bệnh, theo Quyết định 3312/QĐ-BYT (2015)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "IVIG 2 g/kg truyền tĩnh mạch liên tục 10–12 giờ, tốt nhất trong 10 ngày đầu (nguồn không nêu liều tối đa)",
+     "c": [
+      "benh-kawasaki:ivig.byt"
+     ]
+    },
+    {
+     "t": "Aspirin 80–100 mg/kg/24 giờ chia 4 lần đến khi hết sốt 3 ngày hoặc ngày thứ 14, sau đó liều thấp (nguồn không nêu liều tối đa)",
+     "c": [
+      "benh-kawasaki:asa.byt"
+     ],
+     "list": [
+      {
+       "t": "Tác giả Nhật Bản khuyến cáo 30–50 mg/kg/24 giờ cho trẻ châu Á",
+       "c": [
+        "benh-kawasaki:asa.byt"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hết sốt sau IVIG?",
+     "c": [
+      "benh-kawasaki:res.byt",
+      "benh-kawasaki:ivig.aha"
+     ],
+     "if": [
+      {
+       "a": "Hết",
+       "then": [
+        {
+         "t": "Siêu âm tim ở tuần thứ 4, 8 và sau 6 tháng",
+         "c": [
+          "benh-kawasaki:fu.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Còn sốt",
+       "then": [
+        {
+         "t": "Truyền lại IVIG 2 g/kg trong 10–12 giờ (nguồn không nêu liều tối đa)",
+         "c": [
+          "benh-kawasaki:res.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Vẫn không đáp ứng: IVIG 1 g/kg kết hợp methylprednisolon 30 mg/kg/ngày trong 1–3 ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "benh-kawasaki:res.byt"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có phình động mạch vành?",
+     "c": [
+      "benh-kawasaki:fu.aha"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Theo dõi tim mạch suốt đời",
+         "c": [
+          "benh-kawasaki:fu.aha"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi ít nhất 6 tháng – 1 năm",
+         "c": [
+          "benh-kawasaki:fu.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

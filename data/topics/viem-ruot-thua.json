@@ -506,5 +506,118 @@
    "curated": true
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ nghi viêm ruột thừa",
+   "for": "Trẻ em đau bụng cấp chưa cắt ruột thừa",
+   "updated": "2026-12-25",
+   "note": "Thư viện chưa có hướng dẫn trong nước riêng cho bệnh này; sơ đồ dựa trên hướng dẫn nước ngoài.",
+   "flow": [
+    {
+     "t": "Giảm đau đầy đủ trước khi khám bụng",
+     "c": [
+      "viem-ruot-thua:pain.rch"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu viêm phúc mạc, hoặc trẻ nặng?",
+     "c": [
+      "viem-ruot-thua:ref.rch",
+      "viem-ruot-thua:abx.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng sinh và bù dịch ngay, hội chẩn ngoại khẩn",
+         "c": [
+          "viem-ruot-thua:abx.rch",
+          "viem-ruot-thua:ref.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điểm theo thang Shera?",
+         "c": [
+          "viem-ruot-thua:score.rch"
+         ],
+         "if": [
+          {
+           "a": "Dưới 3 điểm",
+           "then": [
+            {
+             "t": "Về nhà nếu toàn trạng tốt, dặn quay lại khi nặng lên",
+             "c": [
+              "viem-ruot-thua:score.rch",
+              "viem-ruot-thua:dis.rch"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "3–7 điểm",
+           "then": [
+            {
+             "t": "Tổng phân tích nước tiểu, siêu âm, theo dõi và khám nhiều lần",
+             "c": [
+              "viem-ruot-thua:score.rch",
+              "viem-ruot-thua:lab.rch",
+              "viem-ruot-thua:a15"
+             ],
+             "list": [
+              {
+               "t": "Siêu âm không thấy ruột thừa không loại trừ được bệnh",
+               "c": [
+                "viem-ruot-thua:us.rch"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Từ 8 điểm",
+           "then": [
+            {
+             "t": "Hội chẩn ngoại khẩn",
+             "c": [
+              "viem-ruot-thua:score.rch"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Mổ nội soi là chuẩn; thể không biến chứng có thể trì hoãn trong 24 giờ",
+             "c": [
+              "viem-ruot-thua:op.wses"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dưới 5 tuổi: triệu chứng thường không điển hình, dễ thủng",
+     "c": [
+      "viem-ruot-thua:a10",
+      "viem-ruot-thua:young.rch"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

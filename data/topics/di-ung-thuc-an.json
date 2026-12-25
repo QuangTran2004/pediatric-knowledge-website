@@ -303,5 +303,130 @@
    "to": 69
   }
  ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ nghi dị ứng thức ăn",
+   "for": "Trẻ em",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Có dấu hiệu phản vệ?",
+     "c": [
+      "di-ung-thuc-an:rkfoo0",
+      "di-ung-thuc-an:vn39"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Adrenalin tiêm bắp ngay",
+         "c": [
+          "di-ung-thuc-an:vn39",
+          "di-ung-thuc-an:vnd5_73"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Trẻ nặng 10–25 kg: 0,15 mg",
+           "c": [
+            "di-ung-thuc-an:vnd5_74_75"
+           ]
+          },
+          {
+           "t": "Trên 25 kg: 0,3 mg",
+           "c": [
+            "di-ung-thuc-an:vnd5_74_75"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thời điểm và biểu hiện sau ăn?",
+         "c": [
+          "di-ung-thuc-an:vnd5_20",
+          "di-ung-thuc-an:a7",
+          "di-ung-thuc-an:a6"
+         ],
+         "if": [
+          {
+           "a": "Vài phút tới 1 giờ: mày đay, phù mạch",
+           "then": [
+            {
+             "t": "Nghĩ đến thể qua IgE: test lẩy da, IgE đặc hiệu",
+             "c": [
+              "di-ung-thuc-an:vnd5_20",
+              "di-ung-thuc-an:a8"
+             ],
+             "list": [
+              {
+               "t": "Âm tính có giá trị loại trừ; dương tính chỉ là mẫn cảm",
+               "c": [
+                "di-ung-thuc-an:a8"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Nôn 1–3 giờ sau ăn ở nhũ nhi",
+           "then": [
+            {
+             "t": "Nghĩ đến hội chứng viêm ruột do protein thức ăn, có thể gây sốc giảm thể tích",
+             "c": [
+              "di-ung-thuc-an:a7",
+              "di-ung-thuc-an:a9"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Tiêu chảy, trớ nhiều, chậm tăng cân",
+           "then": [
+            {
+             "t": "Nghĩ đến thể không qua IgE",
+             "c": [
+              "di-ung-thuc-an:a6"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Chưa rõ: test kích thích là tiêu chuẩn vàng",
+         "c": [
+          "di-ung-thuc-an:vnd5_56"
+         ]
+        },
+        {
+         "t": "Tránh thức ăn nghi ngờ, không cần tránh thức ăn đã dung nạp",
+         "c": [
+          "di-ung-thuc-an:rkfoo2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Về nhà phải có kế hoạch xử trí dị ứng và lịch theo dõi",
+     "c": [
+      "di-ung-thuc-an:rkfoo3"
+     ],
+     "tone": "ok"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }

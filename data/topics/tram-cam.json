@@ -29,6 +29,51 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tram-cam:f3",
+   "section": "monitoring",
+   "text": "Điều trị duy trì từ 4–6 tháng để phòng tái phát; phòng tái diễn thường không dưới một năm.",
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 124 · GIAI ĐOẠN TRẦM CẢM › 4. ĐIỀU TRỊ › 4.1. Nguyên tắc điều trị",
+   "page": 124,
+   "quote": "Điều trị duy trì để phòng ngừa tái phát trầm cảm từ 4 – 6 tháng. […] Điều trị phòng ngừa tái diễn trầm cảm dài ngắn khác nhau phụ thuộc vào trạng thái bệnh và mỗi bệnh nhân thường không dưới một năm.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:f4",
+   "section": "monitoring",
+   "text": "Thuốc chống trầm cảm có tác dụng sau 7–10 ngày khi đã đạt liều điều trị; không đáp ứng với thuốc này vẫn có thể đáp ứng với thuốc khác.",
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 124 · GIAI ĐOẠN TRẦM CẢM › 4. ĐIỀU TRỊ › 4.2. Sơ đồ/phác đồ điều trị › 4.2.1. Liệu pháp hóa dược",
+   "page": 124,
+   "quote": "Thời gian để thuốc chống trầm cảm có tác dụng là 7 – 10 ngày sau khi đạt liều điều trị. […] Trầm cảm có thể không đáp ứng với thuốc này vẫn có thể đáp ứng với thuốc chống trầm cảm khác. - Các thuốc chống trầm cảm truyền thống: Thuốc chống trầm cảm loại MAOI hiện nay ít dùng vì có nhiều tương tác thuốc.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:f2",
+   "section": "nonpharm",
+   "text": "Liệu pháp tâm lý gồm liệu pháp nhận thức hành vi, liệu pháp gia đình, liệu pháp cá nhân, thư giãn luyện tập; có thể kết hợp nhiều liệu pháp.",
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 125 · GIAI ĐOẠN TRẦM CẢM › 4. ĐIỀU TRỊ › 4.2. Sơ đồ/phác đồ điều trị › 4.2.4. Liệu pháp tâm lý",
+   "page": 125,
+   "quote": "Liệu pháp nhận thức hành vi, Liệu pháp gia đình, Liệu pháp cá nhân, liệu pháp thư giãn luyện tập… Mỗi trường hợp có thể kết hợp can thiệp nhiều liệu pháp để đạt hiệu quả tối ưu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tram-cam:f1",
+   "section": "procedure",
+   "text": "Trầm cảm nặng có ý tưởng và hành vi tự sát, trầm cảm kháng thuốc: liệu pháp sốc điện được chỉ định ưu tiên, phải tuân thủ chống chỉ định.",
+   "warning": true,
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 125 · GIAI ĐOẠN TRẦM CẢM › 4. ĐIỀU TRỊ › 4.2. Sơ đồ/phác đồ điều trị › 4.2.2. Liệu pháp sốc điện",
+   "page": 125,
+   "quote": "Được chỉ định ưu tiên trong các trường hợp trầm cảm nặng có ý tưởng và hành vi tự sát, trầm cảm kháng thuốc, các liệu pháp điều trị trầm cảm khác không có kết quả.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tram-cam:vb56",
    "section": "treatment_goals",
    "text": "Chẩn đoán chính xác, đánh giá mức độ và nguy cơ tự sát; chọn thuốc phù hợp, đủ liều, kiểm tra dung nạp và tuân thủ; duy trì sau khi hết triệu chứng.",
@@ -218,6 +263,122 @@
    "doc": "qd-byt-2058-2020",
    "from": 121,
    "to": 127
+  }
+ ],
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ nghi trầm cảm",
+   "for": "Trẻ em và vị thành niên",
+   "updated": "2026-12-25",
+   "note": "Liều thuốc trong văn bản của Bộ không ghi riêng cho trẻ em nên không đưa vào sơ đồ; do bác sĩ chuyên khoa tâm thần chỉ định.",
+   "flow": [
+    {
+     "t": "Khí sắc trầm hoặc cáu kỉnh, mất hứng thú, giảm năng lượng kéo dài ít nhất hai tuần",
+     "c": [
+      "tram-cam:vb5",
+      "tram-cam:ab45044"
+     ]
+    },
+    {
+     "t": "Hỏi thêm gia đình; trẻ có thể phủ nhận buồn và chỉ kêu triệu chứng cơ thể",
+     "c": [
+      "tram-cam:a4",
+      "tram-cam:a6",
+      "tram-cam:a3"
+     ]
+    },
+    {
+     "t": "Đánh giá ý định tự sát ở mỗi lần khám",
+     "c": [
+      "tram-cam:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có ý định hoặc hành vi tự sát?",
+     "c": [
+      "tram-cam:vb56",
+      "tram-cam:f1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá ngay mức nặng và cấp bách của ý nghĩ tự sát, ví dụ bằng thang Columbia",
+         "c": [
+          "tu-hai-va-nguy-co-tu-sat:a3",
+          "tram-cam:vb56"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Trầm cảm nặng có ý tưởng hoặc hành vi tự sát: liệu pháp sốc điện được chỉ định ưu tiên, do chuyên khoa thực hiện",
+         "c": [
+          "tram-cam:f1"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có nguyên nhân thực thể hoặc tiền sử hưng cảm?",
+         "c": [
+          "tram-cam:a7",
+          "tram-cam:ab45043",
+          "tram-cam:a9"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Điều trị nguyên nhân: động kinh, đái tháo đường, bệnh tuyến giáp; hưng cảm thì đánh giá lại chẩn đoán",
+             "c": [
+              "tram-cam:a9",
+              "tram-cam:ab45043"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Phối hợp thuốc và trị liệu tâm lý",
+             "c": [
+              "tram-cam:a10",
+              "tram-cam:f2"
+             ]
+            },
+            {
+             "t": "Đánh giá lại sau 7–10 ngày khi đạt liều; không đáp ứng thì đổi thuốc",
+             "c": [
+              "tram-cam:f4"
+             ]
+            },
+            {
+             "t": "Duy trì 4–6 tháng sau khi hết triệu chứng",
+             "c": [
+              "tram-cam:f3"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-25"

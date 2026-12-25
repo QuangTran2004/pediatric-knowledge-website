@@ -518,5 +518,133 @@
    "to": 201
   }
  ],
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ đến bạch cầu cấp và phân nhóm nguy cơ",
+   "for": "Trẻ em, theo Quyết định 1832/QĐ-BYT (2022)",
+   "updated": "2026-12-25",
+   "flow": [
+    {
+     "t": "Mệt mỏi, sốt thất thường, thiếu máu, xuất huyết, đau xương, hạch to, gan lách to",
+     "c": [
+      "bach-cau-cap-lympho:sym.byt",
+      "bach-cau-cap-lympho:sign.byt"
+     ]
+    },
+    {
+     "t": "Công thức máu và tiêu bản máu",
+     "c": [
+      "bach-cau-cap-lympho:cbc.byt"
+     ],
+     "list": [
+      {
+       "t": "Bạch cầu bình thường không loại trừ bệnh",
+       "c": [
+        "bach-cau-cap-lympho:cbc.byt"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bạch cầu tăng rất cao: nguy cơ ứ trệ bạch cầu, xử trí cấp cứu",
+     "c": [
+      "bach-cau-cap-lympho:rkonc1"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chuyển chuyên khoa làm tủy đồ, dấu ấn miễn dịch, di truyền, dịch não tủy",
+     "c": [
+      "bach-cau-cap-lympho:work.byt"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Nguyên bào lympho trên 20% trong tủy?",
+     "c": [
+      "bach-cau-cap-lympho:crit.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có yếu tố nguy cơ cao?",
+         "c": [
+          "bach-cau-cap-lympho:riskB.byt"
+         ],
+         "list": [
+          {
+           "t": "Trên 10 tuổi; bạch cầu trên 50 G/L",
+           "c": [
+            "bach-cau-cap-lympho:riskB.byt"
+           ]
+          },
+          {
+           "t": "Thâm nhiễm thần kinh trung ương; t(9;22) hoặc t(4;11)",
+           "c": [
+            "bach-cau-cap-lympho:riskB.byt"
+           ]
+          }
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nhóm nguy cơ cao; có BCR-ABL1 thì phối hợp thuốc ức chế tyrosine kinase",
+             "c": [
+              "bach-cau-cap-lympho:riskB.byt",
+              "bach-cau-cap-lympho:tki.byt"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Nhóm nguy cơ chuẩn",
+             "c": [
+              "bach-cau-cap-lympho:riskA.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Đa hóa trị liệu theo nhóm nguy cơ, kèm tiêm tủy sống",
+         "c": [
+          "bach-cau-cap-lympho:tx.byt"
+         ]
+        },
+        {
+         "t": "Đánh giá: công thức máu ngày 8, tủy đồ ngày 21, tủy đồ và MRD ngày 35–42",
+         "c": [
+          "bach-cau-cap-lympho:mrd.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt với bạch cầu cấp dòng tủy, u lympho Burkitt, u nguyên bào thần kinh, sarcoma Ewing",
+         "c": [
+          "bach-cau-cap-lympho:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-25"
 }
