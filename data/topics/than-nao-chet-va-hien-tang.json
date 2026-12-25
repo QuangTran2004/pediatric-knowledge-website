@@ -13,6 +13,31 @@
  "codes": {},
  "claims": [
   {
+   "key": "than-nao-chet-va-hien-tang:a12",
+   "section": "criteria",
+   "text": "Ở trẻ sơ sinh đủ tháng và trẻ em, chết não là chẩn đoán lâm sàng: mất chức năng thần kinh, đã biết nguyên nhân hôn mê không hồi phục.",
+   "doc": "pmid-22522447",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "than-nao-chet-va-hien-tang:a13",
+   "section": "criteria",
+   "text": "Tài liệu này không áp dụng cho trẻ đẻ non dưới 37 tuần.",
+   "doc": "pmid-22522447",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "than-nao-chet-va-hien-tang:a14",
+   "section": "warning",
+   "text": "Trước khi đánh giá phải điều chỉnh tụt huyết áp, hạ thân nhiệt, rối loạn chuyển hóa và ngừng các thuốc ảnh hưởng tới khám thần kinh.",
+   "warning": true,
+   "doc": "pmid-22522447",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "than-nao-chet-va-hien-tang:ab41861112",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -154,6 +179,17 @@
   "differential": [
    [
     "than-nao-chet-va-hien-tang:a11"
+   ]
+  ],
+  "criteria": [
+   [
+    "than-nao-chet-va-hien-tang:a12",
+    "than-nao-chet-va-hien-tang:a13"
+   ]
+  ],
+  "warning": [
+   [
+    "than-nao-chet-va-hien-tang:a14"
    ]
   ]
  },

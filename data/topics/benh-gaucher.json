@@ -182,6 +182,14 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "benh-gaucher:a16",
+   "section": "treatment_goals",
+   "text": "Liệu pháp thay thế enzym vẫn là điều trị chuẩn cho typ 1 và typ 3.",
+   "doc": "pmid-43042608",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-gaucher:ab14461",
    "section": "classification",
    "text": "Ba thể lâm sàng chính (1, 2, 3) và hai dạng khác (chu sinh gây tử vong, tim mạch) giúp tiên lượng và xử trí.",
@@ -408,6 +416,11 @@
   "prognosis": [
    [
     "benh-gaucher:a15"
+   ]
+  ],
+  "treatment_goals": [
+   [
+    "benh-gaucher:a16"
    ]
   ]
  },

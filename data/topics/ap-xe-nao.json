@@ -11,6 +11,30 @@
  "codes": {},
  "claims": [
   {
+   "key": "ap-xe-nao:a16",
+   "section": "imaging",
+   "text": "Cộng hưởng từ được khuyến cáo mạnh để chẩn đoán áp xe não.",
+   "doc": "pmid-37648062",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-nao:a17",
+   "section": "pharm",
+   "text": "Corticosteroid được khuyến cáo khi triệu chứng nặng do phù quanh ổ áp xe hoặc sắp thoát vị não.",
+   "doc": "pmid-37648062",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-nao:a18",
+   "section": "pharm",
+   "text": "Không khuyến cáo thường quy dùng tiếp kháng sinh uống củng cố sau khi đã tiêm tĩnh mạch từ 6 tuần trở lên.",
+   "doc": "pmid-37648062",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ap-xe-nao:a4",
    "section": "clinical",
    "text": "Biểu hiện thường không đặc hiệu, dễ làm chậm chẩn đoán.",
@@ -195,6 +219,9 @@
   "imaging": [
    [
     "ap-xe-nao:a9"
+   ],
+   [
+    "ap-xe-nao:a16"
    ]
   ],
   "differential": [
@@ -221,6 +248,12 @@
   "prognosis": [
    [
     "ap-xe-nao:a15"
+   ]
+  ],
+  "pharm": [
+   [
+    "ap-xe-nao:a17",
+    "ap-xe-nao:a18"
    ]
   ]
  },

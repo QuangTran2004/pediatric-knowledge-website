@@ -69,6 +69,31 @@
  "definition_source": "Orphanet, CC BY 4.0",
  "claims": [
   {
+   "key": "phu-thai:a13",
+   "section": "admission",
+   "text": "Thai phù nên được sinh ở nơi có khả năng hồi sức và điều trị trẻ sơ sinh nguy kịch.",
+   "warning": true,
+   "doc": "pmid-25557883",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a14",
+   "section": "prognosis",
+   "text": "Tiên lượng phụ thuộc vào nguyên nhân, đáp ứng điều trị và tuổi thai lúc phát hiện và lúc sinh.",
+   "doc": "pmid-25557883",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:a12",
+   "section": "workup",
+   "text": "Đánh giá bắt đầu bằng sàng lọc kháng thể (Coombs gián tiếp), siêu âm chi tiết thai và bánh rau, siêu âm tim thai và Doppler động mạch não giữa để tìm thiếu máu.",
+   "doc": "pmid-25557883",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "phu-thai:ab536124",
    "section": "classification",
    "text": "Chia thể miễn dịch và không miễn dịch; thể không miễn dịch nay chiếm 85–95%.",
@@ -230,6 +255,19 @@
   "prognosis": [
    [
     "phu-thai:a11"
+   ],
+   [
+    "phu-thai:a14"
+   ]
+  ],
+  "workup": [
+   [
+    "phu-thai:a12"
+   ]
+  ],
+  "admission": [
+   [
+    "phu-thai:a13"
    ]
   ]
  },

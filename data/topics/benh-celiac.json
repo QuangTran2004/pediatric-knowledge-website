@@ -14,6 +14,23 @@
  "codes": {},
  "claims": [
   {
+   "key": "benh-celiac:a15",
+   "section": "followup",
+   "text": "Làm lại huyết thanh học sau chẩn đoán 6 tháng và 12 tháng, sau đó mỗi năm một lần.",
+   "doc": "pmid-30578783",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:a14",
+   "section": "workup",
+   "text": "Không giảm hoặc bỏ gluten trước khi làm xét nghiệm, vì làm giảm độ nhạy của cả huyết thanh học lẫn sinh thiết.",
+   "warning": true,
+   "doc": "pmid-30578783",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-celiac:a5",
    "section": "clinical",
    "text": "Ở trẻ em, biểu hiện chính là tăng cân kém, chán ăn, kích thích và tiêu chảy.",
@@ -198,6 +215,9 @@
     "benh-celiac:a8",
     "benh-celiac:a9",
     "benh-celiac:a10"
+   ],
+   [
+    "benh-celiac:a14"
    ]
   ],
   "differential": [
@@ -219,6 +239,11 @@
    [
     "benh-celiac:a12",
     "benh-celiac:a13"
+   ]
+  ],
+  "followup": [
+   [
+    "benh-celiac:a15"
    ]
   ]
  },
