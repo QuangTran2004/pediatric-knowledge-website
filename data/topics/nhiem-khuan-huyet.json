@@ -1,0 +1,357 @@
+{
+ "slug": "nhiem-khuan-huyet",
+ "kind": "DISEASE",
+ "name_vi": "Nhiễm khuẩn huyết",
+ "name_en": "Sepsis",
+ "synonyms_vi": [
+  "nhiễm trùng huyết"
+ ],
+ "synonyms_en": [
+  "septicemia",
+  "pediatric sepsis"
+ ],
+ "abbreviations": [
+  "NKH"
+ ],
+ "specialties": [
+  "hoi-suc-nhi",
+  "cap-cuu-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "nhiem-khuan-huyet:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Nghi ngờ nhiễm trùng huyết khi có trên hai dấu hiệu: sốt cao hoặc hạ thân nhiệt; tim nhanh; thở nhanh; bạch cầu trên 12.000/mm³ hay dưới 4.000/mm³.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 525 · NHIỄM TRÙNG HUYẾT › 2. CHẨN ĐOÁN › 2.2. Chẩn đoán có thể",
+   "page": 525,
+   "quote": "Nghi ngờ nhiễm trùng huyết khi có trên hai dấu hiệu sau: […] Sốt cao hoặc hạ thân nhiệt. […] Tim nhanh. […] Thở nhanh. […] Bạch cầu >12.000/mm3 hay < 4.000/mm3.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:def.byt",
+   "section": "definition",
+   "text": "Nhiễm trùng huyết là tình trạng có vi khuẩn trong dòng máu kèm biểu hiện lâm sàng của nhiễm trùng; biến chứng thường gặp và nguy hiểm là sốc nhiễm trùng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 524 · NHIỄM TRÙNG HUYẾT › 1. ĐẠI CƯƠNG",
+   "page": 524,
+   "quote": "Nhiễm trùng huyết là tình trạng có sự hiện diện của vi khuẩn trong dòng máu kèm theo biểu hiện lâm sàng của nhiễm trùng. Biến chứng thường gặp và nguy hiểm là sốc nhiễm trùng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:etio.byt",
+   "section": "etiology",
+   "text": "Tác nhân cộng đồng thường gặp: Gram dương gồm liên cầu nhóm B, phế cầu, tụ cầu vàng; Gram âm gồm Haemophilus influenzae.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 524 · NHIỄM TRÙNG HUYẾT › 1. ĐẠI CƯƠNG",
+   "page": 524,
+   "quote": "Tác nhân nhiễm khuẩn cộng đồng thường gặp Vi khuẩn: […] Gram dương: Liên cầu nhóm B, phế cầu, tụ cầu vàng. […] Gram âm: Hemophilus influenzae",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:labs.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Công thức bạch cầu; CRP hoặc procalcitonin nếu có điều kiện; cấy máu trước khi tiêm kháng sinh; điện giải đồ, đường huyết; chức năng đông máu, gan, thận; cấy bệnh phẩm ổ nhiễm trùng nghi ngờ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 525 · NHIỄM TRÙNG HUYẾT › 2. CHẨN ĐOÁN › 2.1. Tiếp cận chẩn đoán",
+   "page": 525,
+   "quote": "Công thức bạch cầu, dạng huyết cầu. […] CRP hoặc Procalcitonine nếu có điều kiện. […] Cấy máu: trước khi tiêm kháng sinh. […] Điện giải đồ, đường huyết. […] Chức năng đông máu, chức năng gan, thận […] Cấy mẫu bệnh phẩm ổ nhiễm trùng nghi ngờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:abx.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Trẻ trên 2 tháng, trước đó khỏe: cefotaxim hoặc ceftriaxon hoặc quinolon, có thể thêm gentamicin; nghi tụ cầu thì thêm oxacilin, hoặc vancomycin khi có sốc. Đoạn này không nêu liều.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 528 · NHIỄM TRÙNG HUYẾT › 3. ĐIỀU TRỊ › 3.6. Nhiễm khuẩn cộng đồng không tìm thấy ổ nhiễm khuẩn:",
+   "page": 528,
+   "quote": "Trẻ > 2 tháng tuổi: […] Cefotaxime hoặc Ceftriaxone hoặc Quinolone ± Gentamycine. […] Nếu nghi tụ cầu: Thêm Oxacillin hoặc Vancomycin khi có sốc",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:abxy.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Trẻ dưới 2 tháng: ampicilin + gentamicin + cefotaxim. Đoạn này không nêu liều.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 528 · NHIỄM TRÙNG HUYẾT › 3. ĐIỀU TRỊ › 3.6. Nhiễm khuẩn cộng đồng không tìm thấy ổ nhiễm khuẩn:",
+   "page": 528,
+   "quote": "Trẻ < 2 tháng tuổi: […] Ampicilline + Gentamycine + Cefotaxime.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:dur.byt",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Đánh giá lại kháng sinh sau 48–72 giờ theo lâm sàng và vi sinh; thời gian trung bình 10–14 ngày hoặc dài hơn tùy ổ nhiễm, tác nhân và đáp ứng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 528 · NHIỄM TRÙNG HUYẾT › 4. KHÁNG SINH TIẾP THEO SAU KHI CÓ KẾT QUẢ VI SINH:",
+   "page": 528,
+   "quote": "Sau 48 -72 giờ đánh giá lại đáp ứng kháng sinh dựa vào lâm sàng và kết quả vi sinh. […] Thời gian điều trị kháng sinh trung bình 10 – 14 ngày hoặc kéo dài hơn tùy ổ nhiễm khuẩn, tác nhân gây bệnh hoặc đáp ứng lâm sàng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:risk.byt",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ: sơ sinh, suy dinh dưỡng hoặc béo phì, giảm bạch cầu, đang dùng corticosteroid, nằm viện, thủ thuật xâm lấn.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 524 · NHIỄM TRÙNG HUYẾT › 1. ĐẠI CƯƠNG",
+   "page": 524,
+   "quote": "Yếu tố nguy cơ: […] Sơ sinh […] Suy dinh dưỡng, béo phì […] Giảm bạch cầu […] Điều trị corticoide […] Nằm viện […] Thủ thuật xâm lấn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:new.ssc",
+   "section": "latest",
+   "dimension": "changes",
+   "text": "Bản cập nhật Surviving Sepsis Campaign nhi khoa có 61 phát biểu, trong đó 20 khuyến cáo mới so với bản 2020; chỉ 3 khuyến cáo dựa trên bằng chứng có độ chắc chắn cao hoặc trung bình. Hệ thống mới đọc tóm tắt.",
+   "doc": "pmid-41869844",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:ref.nice",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Chuyển cấp cứu ngay trẻ dưới 16 tuổi nghi nhiễm khuẩn huyết có bất kỳ tiêu chuẩn nguy cơ cao nào, hoặc bị suy giảm miễn dịch và có tiêu chuẩn nguy cơ trung bình đến cao.",
+   "doc": "nice-ng254",
+   "locator": "Khuyến cáo 1.6.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:mon.nice",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Theo dõi liên tục, hoặc tối thiểu mỗi 30 phút, trẻ có tiêu chuẩn nguy cơ cao; báo bác sĩ chính đến tận nơi nếu không đáp ứng trong 1 giờ sau bất kỳ can thiệp nào.",
+   "doc": "nice-ng254",
+   "locator": "Khuyến cáo 1.7.9 và 1.7.11",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:time.nice",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Có từ một tiêu chuẩn nguy cơ cao: dùng kháng sinh phổ rộng không trì hoãn, trong vòng 1 giờ kể từ khi xác định.",
+   "doc": "nice-ng254",
+   "locator": "Khuyến cáo 1.7.2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:time.se",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Khuyến cáo Thụy Điển: bắt đầu điều trị trong 1 giờ nếu nghi nhiễm khuẩn huyết có sốc, trong 3 giờ nếu không có sốc.",
+   "doc": "pmid-40719519",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:abx.nice",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Dưới 16 tuổi (trừ trẻ dưới 28 ngày), nhiễm khuẩn huyết cộng đồng: ceftriaxon 80 mg/kg ngày một lần, tối đa 4 g mỗi ngày ở mọi tuổi.",
+   "doc": "nice-ng254",
+   "locator": "Khuyến cáo 1.8.8",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:high.nice",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Trẻ nhỏ có nguy cơ cao khi có một trong các dấu hiệu: không đáp ứng giao tiếp, trông rất ốm, không đánh thức được hoặc thức rồi lại lịm, khóc yếu, the thé hoặc liên tục; thở rên, ngừng thở, SpO₂ dưới 90%.",
+   "warning": true,
+   "doc": "nice-ng254",
+   "locator": "Bảng 1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:def.rch",
+   "section": "definition",
+   "text": "Định nghĩa hiện hành: nhiễm khuẩn huyết (sepsis) là rối loạn chức năng cơ quan đe dọa tính mạng do đáp ứng mất điều hòa của cơ thể với nhiễm khuẩn; không được định nghĩa bằng mức độ nặng của ổ nhiễm.",
+   "doc": "rch-sepsis",
+   "locator": "Sepsis › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:lact.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Lactat trên 2 mmol/L khi nghi nhiễm khuẩn huyết là đáng lo; trên 4 mmol/L liên quan tử vong cao hơn và cần bác sĩ có kinh nghiệm đánh giá khẩn. Kết quả bình thường không loại trừ bệnh, và xét nghiệm không được làm chậm điều trị.",
+   "doc": "rch-sepsis",
+   "locator": "Sepsis › Assessment › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:abx.rch",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Cephalosporin thế hệ 3 liều cao: ceftriaxon 100 mg/kg/ngày (tối đa 4 g), hoặc 50 mg/kg/lần (tối đa 2 g) ngày hai lần, hoặc cefotaxim 50 mg/kg/lần (tối đa 2 g) mỗi 6 giờ.",
+   "doc": "rch-sepsis",
+   "locator": "Sepsis › Management › Empiric antimicrobial treatment of the child presenting with community-acquired sepsis or septic shock",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:risk.rch",
+   "section": "risk",
+   "text": "Hạ ngưỡng nghi ngờ khi trẻ dưới 3 tháng, suy giảm miễn dịch, chưa tiêm chủng đủ, có thiết bị y tế đặt trong người, mới phẫu thuật hoặc thủ thuật xâm lấn, hoặc khám nhiều lần trong cùng đợt bệnh.",
+   "doc": "rch-sepsis",
+   "locator": "Sepsis › Assessment › History",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:temp.rch",
+   "section": "warning",
+   "text": "Nhiệt độ bình thường không loại trừ nhiễm khuẩn huyết. Nhịp tim chậm tương đối là dấu hiệu tiền tử vong.",
+   "warning": true,
+   "doc": "rch-sepsis",
+   "locator": "Sepsis › Assessment › History",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:crit.phoenix",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Tiêu chuẩn Phoenix: trẻ nghi nhiễm khuẩn có điểm Phoenix từ 2 là nhiễm khuẩn huyết; thêm từ 1 điểm tim mạch là sốc nhiễm khuẩn. Giá trị tiên đoán dương cao hơn tiêu chuẩn đồng thuận năm 2005.",
+   "doc": "pmid-38245897",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Bản 2015 dùng khái niệm đáp ứng viêm toàn thân; tiêu chuẩn Phoenix năm 2024 chuyển sang rối loạn chức năng cơ quan.",
+   "dim": "diagnostic_criteria"
+  },
+  {
+   "vi": "NICE yêu cầu trong 1 giờ khi có tiêu chuẩn nguy cơ cao; Thụy Điển phân biệt có sốc (1 giờ) và không sốc (3 giờ).",
+   "dim": "antibiotic_timing"
+  },
+  {
+   "vi": "Liều ceftriaxon khác nhau: 80 mg/kg (NICE) và 100 mg/kg mỗi ngày (RCH), cùng mức tối đa 4 g. Bản 2015 không nêu liều trong bài này.",
+   "dim": "antibiotic"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "slug": "phe-cau",
+   "kind": "PATHOGEN",
+   "vi": "Phế cầu",
+   "en": "Streptococcus pneumoniae",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "tu-cau-vang",
+   "kind": "PATHOGEN",
+   "vi": "Tụ cầu vàng",
+   "en": "Staphylococcus aureus",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "nao-mo-cau",
+   "kind": "PATHOGEN",
+   "vi": "Não mô cầu",
+   "en": "Neisseria meningitidis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "soc-nhiem-khuan",
+   "kind": "DISEASE",
+   "vi": "Sốc nhiễm khuẩn",
+   "en": "Septic shock",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sot",
+   "kind": "SYMPTOM",
+   "vi": "Sốt",
+   "en": "Fever",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tho-nhanh",
+   "kind": "SIGN",
+   "vi": "Thở nhanh",
+   "en": "Tachypnea",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "ceftriaxon",
+   "kind": "DRUG",
+   "vi": "Ceftriaxon",
+   "en": "Ceftriaxone",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "khang-sinh-tinh-mach",
+   "kind": "TREATMENT",
+   "vi": "Kháng sinh đường tĩnh mạch",
+   "en": "Intravenous antibiotics",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "soc-nhiem-khuan",
+   "kind": "DISEASE",
+   "vi": "Sốc nhiễm khuẩn",
+   "en": "Septic shock",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 524,
+   "to": 533
+  },
+  {
+   "doc": "qd-byt-5642-2015",
+   "from": 79,
+   "to": 86
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 247,
+   "to": 252
+  }
+ ]
+}

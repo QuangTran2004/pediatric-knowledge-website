@@ -1,0 +1,278 @@
+{
+ "slug": "soc-nhiem-khuan",
+ "kind": "DISEASE",
+ "name_vi": "Sốc nhiễm khuẩn",
+ "name_en": "Septic shock",
+ "synonyms_vi": [
+  "sốc nhiễm trùng"
+ ],
+ "specialties": [
+  "hoi-suc-nhi",
+  "cap-cuu-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "soc-nhiem-khuan:type.byt",
+   "section": "classification",
+   "text": "Sốc nóng: thay đổi tri giác, phục hồi da mất nhanh, mạch ngoại biên nảy mạnh, nước tiểu dưới 1 ml/kg/giờ. Sốc lạnh: thay đổi tri giác, refill trên 2 giây, mạch ngoại biên giảm, chi lạnh ẩm.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 111 · SỐC NHIỄM KHUẨN › 1. ĐẠI CƯƠNG",
+   "page": 111,
+   "quote": "Sốc nóng: giảm tưới máu biểu hiện bằng thay đổi tri giác, phục hồi da (refill) mất nhanh (flash), mạch ngoại biên nảy vọt, chìm nhanh (bounding), giảm thể tích nước tiểu < 1 ml/kg/giờ. […] Sốc lạnh: giảm tưới máu biểu hiện bằng thay đổi tri giác, refill > 2giây, mạch ngoại biên giảm, chi lạnh ẩm.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:conflict.byt",
+   "section": "controversies",
+   "text": "Tài liệu của Bộ Y tế không nhất quán về cấy máu: bài sốc nhiễm khuẩn viết cho kháng sinh “trước khi cấy máu”, nhưng phần cận lâm sàng của chính bài đó ghi cấy máu trước khi tiêm kháng sinh. RCH và NICE đều lấy máu cấy trước, miễn là không làm chậm điều trị.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 113 · SỐC NHIỄM KHUẨN › 2. CHẨN ĐOÁN › 2.1. Công việc chẩn đoán",
+   "page": 113,
+   "quote": "Cấy máu: trước khi tiêm kháng sinh. […] Dùng kháng sinh sớm trong giờ đầu nếu nghĩ đến sốc nhiễm khuẩn, trước khi cấy máu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán xác định: dấu hiệu sốc kèm hội chứng đáp ứng viêm toàn thân và cấy máu dương tính. Có thể chẩn đoán khi có sốc, đáp ứng viêm toàn thân và dấu hiệu gợi ý ổ nhiễm trùng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 113 · SỐC NHIỄM KHUẨN › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định",
+   "page": 113,
+   "quote": "Dấu hiệu sốc + hội chứng đáp ứng viêm toàn thân + cấy máu dương tính […] Dấu hiệu sốc + hội chứng đáp ứng viêm toàn thân + dấu hiệu gợi ý ổ nhiễm trùng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:def.byt",
+   "section": "definition",
+   "text": "Sốc nhiễm khuẩn là biến chứng nặng của nhiễm trùng huyết; không điều trị thích hợp, kịp thời sẽ dẫn đến tổn thương tế bào, đa cơ quan và tử vong.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 110 · SỐC NHIỄM KHUẨN › 1. ĐẠI CƯƠNG",
+   "page": 110,
+   "quote": "Sốc nhiễm khuẩn là tình trạng sốc xảy ra như là một biến chứng nặng của nhiễm trùng huyết, nếu không điều trị thích hợp, kịp thời sẽ dẫn đến tổn thương tế bào, tổn thương đa cơ quan đưa đến tử vong.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:fluid.byt",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Phút 5–15: natri clorid 0,9% hoặc Ringer lactat 20 ml/kg trong 15 phút, có thể lặp lại đến 60 ml/kg cho tới khi tưới máu cải thiện; đánh giá sau mỗi lần và phát hiện quá tải dịch.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 114 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu sốc nhiễm khuẩn › 3.2.1. Điều trị sốc nhiễm khuẩn",
+   "page": 114,
+   "quote": "5 - 15 phút: truyền dịch Natriclorua 0,9% hoặc Lactate Ringer hoặc với liều 20ml/kg/15 phút hoặc dung dịch cao phân tử có thể lặp lại đến 60ml/kg cho tới khi tình trạng tưới máu cải thiện. Đánh giá đáp ứng sau mỗi lần bù dịch, phát hiện tình trạng quá tải dịch",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:vaso.byt",
+   "section": "pharm",
+   "dimension": "vasoactive",
+   "text": "Sốc chưa cải thiện sau 40 ml/kg: dopamin truyền tĩnh mạch từ 5 µg/kg/phút, tăng nhanh đến 10 µg/kg/phút. Không đáp ứng: sốc lạnh dùng adrenalin, sốc nóng dùng noradrenalin, liều 0,05–0,3 µg/kg/phút.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 114 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu sốc nhiễm khuẩn › 3.2.1. Điều trị sốc nhiễm khuẩn",
+   "page": 114,
+   "quote": "nếu sau 02 lần bù dịch (40 ml/kg) sốc chưa cải thiện sử dụng Dopamine sớm truyền TM (có thể dùng đường ngoại biên/truyền trong xương) liều khởi đầu 5µg/kg/phút, tăng nhanh đến 10µg/kg/phút […] Sốc lạnh: truyền Adrenaline liều từ 0,05 - 0,3µg/kg/phút. […] Sốc nóng: truyền Noradrenaline liều từ 0,05 - 0,3µg/kg/phút.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:abx.byt",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Dùng kháng sinh phổ rộng sớm trong giờ đầu khi nghĩ đến sốc nhiễm khuẩn.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 115 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu sốc nhiễm khuẩn › 3.2.2. Kháng sinh",
+   "page": 115,
+   "quote": "Dùng kháng sinh sớm trong giờ đầu nếu nghĩ đến sốc nhiễm khuẩn, trước khi cấy máu. Lựa chọn kháng sinh phổ rộng, bao phủ toàn bộ tác nhân nghi ngờ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:ste.byt",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Hydrocortison khi sốc do não mô cầu hoặc sốc kháng catecholamin: 50 mg/m²/ngày hoặc 2 mg/kg/ngày, chia 4 lần cách 6 giờ, tiêm tĩnh mạch. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 115 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu sốc nhiễm khuẩn › 3.2.3. Điều trị khác",
+   "page": 115,
+   "quote": "khi sốc nhiễm khuẩn do não mô cầu hoặc sốc kháng catecholamine. Thuốc sử dụng là hydrocotisol với liều 50 mg/m2/ngày hoặc 2 mg/kg/ngày chia 4 lần cách 6 giờ tiêm TM.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:source.byt",
+   "section": "procedure",
+   "text": "Tìm và loại bỏ ổ nhiễm khuẩn, như ổ áp xe hoặc catheter mạch máu nghi nhiễm khuẩn.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 115 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.3. Điều trị bước 2 (sau khi thoát sốc)",
+   "page": 115,
+   "quote": "Theo dõi phát hiện loại bỏ ổ nhiễm khuẩn (ổ áp xe, hoặc đường vào mạch máu nghi nhiễm khuẩn như catheter)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:goal.byt",
+   "section": "treatment_goals",
+   "text": "Mục tiêu trong giờ đầu: refill dưới 2 giây, chi ấm, mạch rõ về bình thường theo tuổi, tinh thần bình thường; CVP 8–12 cmH₂O, ScvO₂ từ 70%, lactat dưới 2 mmol/L.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 113 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu sốc nhiễm khuẩn › 3.2.1. Điều trị sốc nhiễm khuẩn",
+   "page": 113,
+   "quote": "Mục tiêu cần đạt trong giờ đầu […] Tưới máu ngoại biên về bình thường: refill < 2s, chi ấm, mạch bắt rõ về bình thường theo tuổi, tinh thần trở về bình thường […] CVP 8 -12 cmH2O […] ScvO2 ≥ 70%, […] Lactate < 2mmol/L",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:early.byt",
+   "section": "warning",
+   "text": "Sốc còn bù: kích thích quấy khóc hoặc mệt mỏi nhưng vẫn tỉnh, mạch nhanh nhẹ hoặc bình thường, huyết áp còn bình thường hoặc tăng nhẹ, tiểu dưới 1 ml/kg/giờ. Huyết áp bình thường không loại trừ sốc.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 112 · SỐC NHIỄM KHUẨN › 2. CHẨN ĐOÁN › 2.1. Công việc chẩn đoán",
+   "page": 112,
+   "quote": "rất quan trọng nếu nhận biết được các dấu hiệu sớm của sốc (sốc còn bù): thay đổi về tinh thần (kích thích quấy khóc, mệt mỏi nhưng vẫn tỉnh), mạch nhanh nhẹ hoặc bình thường, huyết áp tăng nhẹ hoặc trong giới hạn bình thường, tiểu giảm < 1 ml/kg/h",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:fluid.nice",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Dưới 16 tuổi: dịch tinh thể không chứa glucose, natri 130–154 mmol/L, bolus 10 ml/kg trong dưới 10 phút, thể tích mỗi bolus tối đa 250 ml; ít hơn nếu có bệnh tim hoặc thận.",
+   "doc": "nice-ng254",
+   "locator": "Khuyến cáo 1.9.2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:abx.se",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Bắt đầu điều trị, gồm dịch truyền và kháng sinh, trong 1 giờ kể từ khi nghi nhiễm khuẩn huyết có sốc.",
+   "doc": "pmid-40719519",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:icu.rch",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Chuyển hồi sức khi có một trong các dấu hiệu: còn sốc hoặc lactat còn cao dù đã hồi sức ban đầu, rối loạn ý thức, suy hô hấp, rối loạn đông máu, cần thuốc vận mạch.",
+   "doc": "rch-sepsis",
+   "locator": "Sepsis › Consider transfer to intensive care unit when",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:type.rch",
+   "section": "classification",
+   "text": "Hai kiểu huyết động (tưới máu kém và giãn mạch) có thể cùng có và thay đổi theo thời gian; việc phân biệt không được làm chậm hay đổi xử trí ban đầu.",
+   "doc": "rch-sepsis",
+   "locator": "Sepsis › Assessment › Examination including assessment of severity",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:vaso.rch",
+   "section": "pharm",
+   "dimension": "vasoactive",
+   "text": "Dùng adrenalin qua đường ngoại biên trong cấp cứu là an toàn và được khuyến cáo ở giai đoạn sớm.",
+   "doc": "rch-sepsis",
+   "locator": "Sepsis › Management › Approach to early management of suspected sepsis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:crit.phoenix",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Tiêu chuẩn Phoenix: nhiễm khuẩn huyết (điểm Phoenix từ 2) kèm từ 1 điểm tim mạch trở lên.",
+   "doc": "pmid-38245897",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Bản 2015: 20 ml/kg mỗi lần, đến 60 ml/kg. NICE 2025: 10 ml/kg mỗi lần, tối đa 250 ml. Bản 2015 dặn phát hiện quá tải dịch sau mỗi lần; NICE nhắc giảm thể tích khi có bệnh tim hoặc thận.",
+   "dim": "fluid"
+  },
+  {
+   "vi": "Bản 2015 bắt đầu bằng dopamin; RCH khuyên dùng adrenalin sớm, kể cả qua đường ngoại biên.",
+   "dim": "vasoactive"
+  },
+  {
+   "vi": "Tiêu chuẩn Phoenix không cần cấy máu dương tính và không dùng hội chứng đáp ứng viêm toàn thân.",
+   "dim": "diagnostic_criteria"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tut-huyet-ap",
+   "kind": "SIGN",
+   "vi": "Tụt huyết áp",
+   "en": "Hypotension",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "truyen-dich",
+   "kind": "TREATMENT",
+   "vi": "Truyền dịch tĩnh mạch",
+   "en": "Intravenous fluid therapy",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "thuoc-van-mach",
+   "kind": "DRUG_CLASS",
+   "vi": "Thuốc vận mạch",
+   "en": "Vasoactive agents",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "adrenalin",
+   "kind": "DRUG",
+   "vi": "Adrenalin",
+   "en": "Epinephrine (adrenaline)",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 110,
+   "to": 117
+  }
+ ]
+}

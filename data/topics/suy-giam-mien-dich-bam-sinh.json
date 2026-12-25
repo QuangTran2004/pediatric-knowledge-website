@@ -1,0 +1,55 @@
+{
+ "slug": "suy-giam-mien-dich-bam-sinh",
+ "kind": "DISEASE",
+ "name_vi": "Rối loạn miễn dịch bẩm sinh",
+ "name_en": "Inborn errors of immunity",
+ "synonyms_vi": [
+  "suy giảm miễn dịch bẩm sinh",
+  "suy giảm miễn dịch tiên phát"
+ ],
+ "synonyms_en": [
+  "primary immunodeficiency",
+  "severe combined immunodeficiency"
+ ],
+ "abbreviations": [
+  "IEI",
+  "PID",
+  "SCID"
+ ],
+ "specialties": [
+  "di-ung-mien-dich",
+  "di-truyen-hoc-gen",
+  "benh-hiem"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "suy-giam-mien-dich-bam-sinh:rkpri2",
+   "section": "epidemiology",
+   "text": "Đa số trẻ nhỏ hay mắc nhiễm trùng nhẹ tái diễn không bị suy giảm miễn dịch bẩm sinh.",
+   "doc": "rch-primary-immunodeficiencies",
+   "locator": "Primary immunodeficiencies › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-giam-mien-dich-bam-sinh:rkpri1",
+   "section": "workup",
+   "dimension": "referral",
+   "text": "Thăm dò từng bước, có hội chẩn chuyên khoa, giúp chẩn đoán đúng và xử trí sớm.",
+   "doc": "rch-primary-immunodeficiencies",
+   "locator": "Primary immunodeficiencies › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  }
+ ]
+}

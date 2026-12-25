@@ -1,0 +1,65 @@
+{
+ "slug": "cefixim",
+ "name_vi": "Cefixim",
+ "name_en": "Cefixime",
+ "class_vi": "Cephalosporin thế hệ 3, uống",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-068e6edd-a5fe-40d8-8dcf-ac82b78dced4",
+ "doses": [
+  {
+   "key": "cefixim:child",
+   "indication": "Nhiễm khuẩn nhạy cảm",
+   "route": "Uống",
+   "age_min_days": 183,
+   "age_max_days": 4382,
+   "weight_min_kg": 0,
+   "weight_max_kg": 45,
+   "age": "Từ 6 tháng tuổi, đến 45 kg",
+   "basis": "PER_DAY",
+   "low": 8,
+   "high": 8,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 2,
+   "max_note": "Trên 45 kg hoặc trên 12 tuổi dùng liều người lớn; câu trích không nêu mg tối đa.",
+   "doc": "spl-068e6edd-a5fe-40d8-8dcf-ac82b78dced4",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Pediatric Patients (6 months or older)",
+   "quote": "The recommended dose is 8 mg/kg/day of the cefixime for oral suspension. […] This may be administered as a single daily dose or may be given in two divided doses, as 4 mg/kg every 12 hours.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:cefixim:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi dị ứng cefixim hoặc cephalosporin khác.",
+   "warning": true,
+   "doc": "spl-068e6edd-a5fe-40d8-8dcf-ac82b78dced4",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Cefixime for oral suspension is contraindicated in patients with known allergy to cefixime or other cephalosporins.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cefixim:inte1",
+   "section": "drug_interaction",
+   "text": "Có thể làm tăng nồng độ carbamazepin.",
+   "doc": "spl-068e6edd-a5fe-40d8-8dcf-ac82b78dced4",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Carbamazepine",
+   "quote": "Elevated carbamazepine levels have been reported in postmarketing experience when cefixime is administered concomitantly.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cefixim:prec2",
+   "section": "drug_precaution",
+   "text": "Chưa xác lập an toàn và hiệu quả ở trẻ dưới 6 tháng tuổi.",
+   "doc": "spl-068e6edd-a5fe-40d8-8dcf-ac82b78dced4",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of cefixime have been established in pediatric patients 6 months of age and older Safety and effectiveness of cefixime in pediatric patients younger than 6 months of age have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

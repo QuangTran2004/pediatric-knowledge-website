@@ -1,0 +1,66 @@
+{
+ "slug": "tocilizumab",
+ "name_vi": "Tocilizumab",
+ "name_en": "Tocilizumab",
+ "class_vi": "Kháng thụ thể IL-6",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "high_alert": true,
+ "high_alert_basis": "Nguy cơ nhiễm trùng nặng.",
+ "label": "spl-ad76441d-da59-47df-8d9d-2243005180f0",
+ "doses": [
+  {
+   "key": "tocilizumab:c12a",
+   "indication": "COVID-19 nặng ở trẻ em",
+   "route": "Truyền tĩnh mạch trong 60 phút",
+   "age_min_days": 29,
+   "age_max_days": 6574,
+   "weight_max_kg": 29.99,
+   "age": "Dưới 18 tuổi, dưới 30 kg",
+   "basis": "PER_DOSE",
+   "low": 12,
+   "high": 12,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa và không nêu tuổi tối thiểu.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 67 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 67,
+   "quote": "Tocilizumab > 18 tuổi: 8mg/kg TM (tối đa 400mg) < 18 tuổi […] < 30kg: 12mg/kg TM trong 60 phút",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "tocilizumab:c12b",
+   "indication": "COVID-19 nặng ở trẻ em",
+   "route": "Truyền tĩnh mạch trong 60 phút",
+   "age_min_days": 29,
+   "age_max_days": 6574,
+   "weight_min_kg": 30.01,
+   "age": "Dưới 18 tuổi, trên 30 kg",
+   "basis": "PER_DOSE",
+   "low": 8,
+   "high": 8,
+   "unit": "mg/kg",
+   "max_single": 800,
+   "max_unit": "mg",
+   "max_note": "Tối đa 800 mg. Văn bản không nêu tuổi tối thiểu.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 67 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 67,
+   "quote": "Tocilizumab > 18 tuổi: 8mg/kg TM (tối đa 400mg) < 18 tuổi […] < 30kg: 12mg/kg TM trong 60 phút > 30kg: 8mg/kg (tối đa 800mg) TM trong 60 phút Thuốc",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:tocilizumab:prec0",
+   "section": "drug_precaution",
+   "text": "Tăng nguy cơ nhiễm trùng nặng có thể phải nhập viện hoặc tử vong.",
+   "warning": true,
+   "doc": "spl-ad76441d-da59-47df-8d9d-2243005180f0",
+   "locator": "WARNING: RISK OF SERIOUS INFECTIONS",
+   "quote": "Patients treated with tocilizumab products including TYENNE are at increased risk for developing serious infections that may lead to hospitalization or death [see Warnings and Precautions (5.1), Adverse Reactions (6.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

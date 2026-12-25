@@ -1,0 +1,59 @@
+{
+ "slug": "huyet-khoi",
+ "kind": "COMPLICATION",
+ "name_vi": "Huyết khối – tắc mạch",
+ "name_en": "Thromboembolism",
+ "synonyms_vi": [
+  "tắc mạch",
+  "huyết khối"
+ ],
+ "synonyms_en": [
+  "thrombosis"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "huyet-khoi:gp1",
+   "section": "prevention",
+   "text": "Biến chứng tăng đường huyết cấp ở trẻ đái tháo đường: nên dự phòng bằng heparin trọng lượng phân tử thấp ở bệnh nhân có nguy cơ huyết khối tĩnh mạch cao.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 24 · PHẦN 5: CHẨN ĐOÁN VÀ ĐIỀU TRỊ NHIỄM TOAN CETON DO ĐÁI THÁO ĐƯỜNG VÀ TÌNH TRẠNG TĂNG GLUCOSE HUYẾT TĂNG ÁP LỰC THẨM THẤU › 2. Tình trạng tăng Glucose huyết tương tăng áp lực thẩm thấu › 2.2. Điều trị › 2.2.4. Biến chứng của HHS",
+   "page": 24,
+   "quote": "Huyết khối tĩnh mạch: nên dự phòng Heparin trọng lượng phân tử thấp ở bệnh nhân có nguy cơ cao",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "huyet-khoi:gp2",
+   "section": "risk",
+   "text": "Ở nhũ nhi và trẻ nhỏ, nguy cơ huyết khối tăng trong bệnh Kawasaki, bệnh cơ tim và khi làm thủ thuật ở sơ sinh.",
+   "doc": "pmid-42810900",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "nhiem-toan-ceton",
+   "kind": "DISEASE",
+   "vi": "Nhiễm toan ceton do đái tháo đường",
+   "en": "Diabetic ketoacidosis",
+   "curated": true
+  }
+ ]
+}

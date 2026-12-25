@@ -1,0 +1,58 @@
+{
+ "slug": "sirolimus",
+ "name_vi": "Sirolimus",
+ "name_en": "Sirolimus",
+ "synonyms_en": [
+  "rapamycin"
+ ],
+ "class_vi": "Ức chế mTOR",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "high_alert": true,
+ "high_alert_basis": "Tăng nguy cơ nhiễm trùng, u lympho và ung thư.",
+ "label": "spl-a522b5e1-fe51-4eb8-9657-3b1d6af8dfd5",
+ "doses": [
+  {
+   "key": "sirolimus:mt",
+   "indication": "Phòng thải ghép thận",
+   "route": "Uống",
+   "age_min_days": 4748,
+   "age_max_days": 6573,
+   "weight_max_kg": 39.99,
+   "age": "Từ 13 tuổi, dưới 40 kg",
+   "basis": "PER_DAY",
+   "low": 1,
+   "high": 1,
+   "unit": "mg/m2",
+   "max_note": "Chỉnh theo nồng độ đáy của thuốc trong máu.",
+   "doc": "spl-a522b5e1-fe51-4eb8-9657-3b1d6af8dfd5",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.6 Patients with Low Body Weight",
+   "quote": "The initial dosage in patients ≥ 13 years who weigh less than 40 kg should be adjusted, based on body surface area, to 1 mg/m^2/day. The loading dose should be 3 mg/m^2.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:sirolimus:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Ghép thận: chỉ định từ 13 tuổi.",
+   "warning": true,
+   "doc": "spl-a522b5e1-fe51-4eb8-9657-3b1d6af8dfd5",
+   "locator": "1 INDICATIONS AND USAGE › 1.1 Prophylaxis of Organ Rejection in Renal Transplantation",
+   "quote": "Sirolimus oral solution is indicated for the prophylaxis of organ rejection in patients aged 13 years or older receiving renal transplants.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:sirolimus:prec1",
+   "section": "drug_precaution",
+   "text": "Dưới 13 tuổi chưa xác lập an toàn và hiệu quả.",
+   "warning": true,
+   "doc": "spl-a522b5e1-fe51-4eb8-9657-3b1d6af8dfd5",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and efficacy of sirolimus in pediatric patients < 13 years have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

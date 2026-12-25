@@ -1,0 +1,81 @@
+{
+ "slug": "acid-ursodeoxycholic",
+ "name_vi": "Acid ursodeoxycholic",
+ "name_en": "Ursodiol",
+ "synonyms_en": [
+  "udca",
+  "ursodeoxycholic acid"
+ ],
+ "class_vi": "Acid mật",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "label": "spl-be811c61-5f48-4b03-94b6-e6941b595621",
+ "doses": [
+  {
+   "key": "acid-ursodeoxycholic:bytss",
+   "indication": "Vàng da ứ mật sơ sinh",
+   "route": "Uống",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Sơ sinh",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 251 · PHẦN B- VÀNG DA TĂNG BILIRUBIN TRỰC TIẾP › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 251,
+   "quote": "Ursodeoxycholic acid: 10-20 mg/kg/ngày để kích thích dòng mật và thải các acid mật độc từ gan",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "acid-ursodeoxycholic:nhitw",
+   "indication": "Vàng da ứ mật do thiếu alpha-1 antitrypsin",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 30,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 335 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ THIẾU HỤT ALPHA -1 ANTITRYPSIN › 4. ĐIỀU TRỊ › 4.2. Các hướng điều trị › 4.2.1. Điều trị triệu chứng",
+   "page": 335
+  },
+  {
+   "key": "acid-ursodeoxycholic:nhitw2",
+   "indication": "Teo mật bẩm sinh, sau phẫu thuật",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 15,
+   "high": 30,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 312 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ BỆNH TEO MẬT BẨM SINH › 4. ĐIỀU TRỊ › 4.2. Điều trị cụ thể: › 4.2.3. Điều trị hỗ trợ",
+   "page": 312
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:acid-ursodeoxycholic:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA (viên nén): an toàn và hiệu quả ở trẻ em chưa được xác lập, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-be811c61-5f48-4b03-94b6-e6941b595621",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of ursodiol in pediatric patients have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

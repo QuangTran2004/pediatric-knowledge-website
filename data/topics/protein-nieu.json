@@ -1,0 +1,50 @@
+{
+ "slug": "protein-nieu",
+ "kind": "LAB",
+ "name_vi": "Protein niệu",
+ "name_en": "Proteinuria",
+ "specialties": [
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "protein-nieu:vn0",
+   "section": "epidemiology",
+   "text": "Tỉ lệ xuất hiện protein niệu từ 1.5% đến 15% số trẻ em được xét nghiệm sàng lọc nước tiểu bằng que thử.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 408",
+   "page": 408,
+   "quote": "Tỉ lệ xuất hiện protein niệu từ 1.5% đến 15% số trẻ em được xét nghiệm sàng lọc nước tiểu bằng que thử",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 408,
+   "to": 411
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "slug": "hoi-chung-rett",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Rett",
+ "name_en": "Rett syndrome",
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi",
+  "di-truyen-hoc-gen",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "778",
+  "omim": [
+   "312750"
+  ],
+  "icd10": [
+   "F84.2"
+  ],
+  "mesh": [
+   "D015518"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:2063900"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "JAPAN",
+   "sources": [
+    "PMID:2803793"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "3.05",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:21587099"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:21587099"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "Worldwide",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "5.0",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:3571139"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "10.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "1.6",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:3087206"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "5.0",
+   "where": "Europe",
+   "sources": [
+    "PMID:12378695",
+    "PMID:21878110"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:16647997"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "HONG KONG",
+   "sources": [
+    "PMID:18174559"
+   ]
+  }
+ ],
+ "onset": [
+  "Infancy"
+ ],
+ "inheritance": [
+  "X-linked dominant"
+ ],
+ "definition": "A rare neurodevelopmental X-linked disorder affecting girls characterized by rapid developmental regression in infancy, loss of purposeful hand movements, loss of speech, gait abnormalities, and stereotypic hand movements, commonly associated with deceleration of head growth, intellectual disability, seizures, and breathing abnormalities. Comorbidities include gastrointestinal diseases, scoliosis, sleep and behavioral disorders.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-rett:ab91698",
+   "section": "clinical",
+   "text": "Vòng đầu chậm tăng, dáng đi bất thường, mất động tác tay có mục đích, thay bằng động tác lặp lại như vặn tay.",
+   "doc": "pmid-29489169",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:ab91690",
+   "section": "definition",
+   "text": "Rối loạn phát triển thần kinh: trẻ phát triển bình thường một thời gian rồi mất dần kỹ năng, do đột biến gen MECP2.",
+   "doc": "pmid-29489169",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-rett:ab91699",
+   "section": "treatment_goals",
+   "dimension": "supportive",
+   "text": "Chưa có cách chữa khỏi; điều trị triệu chứng.",
+   "doc": "pmid-29489169",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002650",
+   "kind": "PHENOTYPE",
+   "vi": "Vẹo cột sống",
+   "en": "Scoliosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002353",
+   "kind": "PHENOTYPE",
+   "vi": "Điện não đồ bất thường",
+   "en": "EEG abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001508",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn",
+   "en": "Failure to thrive",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001288",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn dáng đi",
+   "en": "Gait disturbance",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002376",
+   "kind": "PHENOTYPE",
+   "vi": "Thoái triển phát triển",
+   "en": "Developmental regression",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002360",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn giấc ngủ",
+   "en": "Sleep abnormality",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012332",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal autonomic nervous system physiology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001263",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển toàn thể",
+   "en": "Global developmental delay",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001510",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tăng trưởng",
+   "en": "Growth delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003202",
+   "kind": "PHENOTYPE",
+   "vi": "Teo cơ",
+   "en": "Skeletal muscle atrophy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008947",
+   "kind": "PHENOTYPE",
+   "vi": "Trẻ mềm nhẽo",
+   "en": "Floppy infant",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002540",
+   "kind": "PHENOTYPE",
+   "vi": "Không đi được",
+   "en": "Inability to walk",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001344",
+   "kind": "PHENOTYPE",
+   "vi": "Không nói được",
+   "en": "Absent speech",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000713",
+   "kind": "PHENOTYPE",
+   "en": "Agitation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001332",
+   "kind": "PHENOTYPE",
+   "vi": "Loạn trương lực cơ",
+   "en": "Dystonia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002490",
+   "kind": "PHENOTYPE",
+   "en": "Increased CSF lactate",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002151",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating lactate concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002793",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pattern of respiration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033850",
+   "kind": "PHENOTYPE",
+   "en": "Coldness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0500231",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal CSF pyruvate family amino acid concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031793",
+   "kind": "PHENOTYPE",
+   "en": "Increased serum leptin",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030217",
+   "kind": "PHENOTYPE",
+   "en": "Limb apraxia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000733",
+   "kind": "PHENOTYPE",
+   "en": "Motor stereotypy",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011451",
+   "kind": "PHENOTYPE",
+   "en": "Primary microcephaly",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025430",
+   "kind": "PHENOTYPE",
+   "en": "High-pitched cry",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001987",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng amoniac máu",
+   "en": "Hyperammonemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003808",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal muscle tone",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003763",
+   "kind": "PHENOTYPE",
+   "en": "Bruxism",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003542",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating pyruvate concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001082",
+   "kind": "PHENOTYPE",
+   "en": "Cholecystitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007064",
+   "kind": "PHENOTYPE",
+   "en": "Progressive language deterioration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012171",
+   "kind": "PHENOTYPE",
+   "en": "Stereotypical hand wringing",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000253",
+   "kind": "PHENOTYPE",
+   "en": "Progressive microcephaly",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002067",
+   "kind": "PHENOTYPE",
+   "en": "Bradykinesia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-mecp2",
+   "kind": "GENE",
+   "en": "MECP2"
+  }
+ ]
+}

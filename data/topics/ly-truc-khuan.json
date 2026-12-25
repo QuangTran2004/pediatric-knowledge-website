@@ -1,0 +1,691 @@
+{
+ "slug": "ly-truc-khuan",
+ "kind": "DISEASE",
+ "name_vi": "Lỵ trực khuẩn",
+ "name_en": "Shigellosis",
+ "synonyms_vi": [
+  "lỵ"
+ ],
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "tieu-hoa-nhi"
+ ],
+ "codes": {
+  "orpha": "810",
+  "icd10": [
+   "A03.1",
+   "A03.8",
+   "A03.3",
+   "A03.0",
+   "A03.9",
+   "A03.2"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.02",
+   "where": "SLOVENIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.74",
+   "where": "GREECE",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "3.32",
+   "where": "UNITED KINGDOM",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.38",
+   "where": "ESTONIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.08",
+   "where": "PORTUGAL",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.3",
+   "where": "ICELAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.02",
+   "where": "POLAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "8.18",
+   "where": "BULGARIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.44",
+   "where": "SPAIN",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.38",
+   "where": "HUNGARY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.18",
+   "where": "ROMANIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.54",
+   "where": "FRANCE",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.34",
+   "where": "LATVIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.6",
+   "where": "LUXEMBOURG",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.7",
+   "where": "GERMANY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.12",
+   "where": "LITHUANIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.68",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.04",
+   "where": "CYPRUS",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.08",
+   "where": "DENMARK",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "6.1",
+   "where": "SLOVAKIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.78",
+   "where": "AUSTRIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.6",
+   "where": "CZECH REPUBLIC",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "3.68",
+   "where": "SWEDEN",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.06",
+   "where": "NORWAY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.33",
+   "where": "CROATIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.34",
+   "where": "MALTA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.82",
+   "where": "FINLAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.4",
+   "where": "NETHERLANDS",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.12",
+   "where": "IRELAND",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare bacterial infectious disease characterized by dysentery caused by Shigella. There are four species (S. dysenteriae, S. flexneri, S. boydii and S. sonnei), all of which cause bacillary dysentery and are strictly limited to human hosts. Affected individuals present with dysenteric syndrome with 10-30 glairy, bloody and watery stools per day, a high temperature (40°C), abdominal pain/cramps and tenesmus following an incubation period of 2-3 days.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "ly-truc-khuan:vn18",
+   "section": "clinical",
+   "text": "Hội chứng nhiễm trùng: sốt cao 39 - 40°C, thường kèm theo ớn lạnh, đau nhức cơ toàn thân, mệt mỏi, chán ăn, buồn nôn hoặc nôn, trẻ nhỏ có thể bị co giật do sốt cao.",
+   "warning": true,
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 44",
+   "page": 44,
+   "quote": "Hội chứng nhiễm trùng: sốt cao 39 - 40°C, thường kèm theo ớn lạnh, đau nhức cơ toàn thân, mệt mỏi, chán ăn, buồn nôn hoặc nôn, trẻ nhỏ có thể bị co giật do sốt cao",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:vn46",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Hội chứng lỵ: đau quặn bụng, mót rặn, phân nhày máu mũi.",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 45",
+   "page": 45,
+   "quote": "Hội chứng lỵ: đau quặn bụng, mót rặn, phân nhày máu mũi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:vn0",
+   "section": "definition",
+   "text": "Bệnh do Shigella là tình trạng viêm nhiễm cấp tính ở đường tiêu hóa do trực khuẩn Shigella gây nên với hội chứng lỵ điển hình là đau quặn bụng, mót rặn và đi ngoài phân lỏng như nước rửa thịt.",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 44",
+   "page": 44,
+   "quote": "Bệnh do Shigella là tình trạng viêm nhiễm cấp tính ở đường tiêu hóa do trực khuẩn Shigella gây nên với hội chứng lỵ điển hình là đau quặn bụng, mót rặn và đi ngoài phân lỏng như nước rửa thịt",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:vn50",
+   "section": "nonpharm",
+   "dimension": "fluid",
+   "text": "Bồi phụ nước và điện giải sớm và kịp thời để tránh để xảy ra tình trạng sốc do mất nước và rối loạn điện giải.",
+   "warning": true,
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 46",
+   "page": 46,
+   "quote": "Bồi phụ nước và điện giải sớm và kịp thời để tránh để xảy ra tình trạng sốc do mất nước và rối loạn điện giải",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:vn49",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Dùng kháng sinh sớm và thích hợp để giảm thời gian bị bệnh và giảm thải vi khuẩn ra ngoài môi trường.",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 46",
+   "page": 46,
+   "quote": "Dùng kháng sinh sớm và thích hợp để giảm thời gian bị bệnh và giảm thải vi khuẩn ra ngoài môi trường",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:vn90",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Vệ sinh thực phẩm, vệ sinh ăn uống, và vệ sinh nước: cần rửa tay cẩn thận trước khi ăn và chế biến thực phẩm.",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 47",
+   "page": 47,
+   "quote": "Vệ sinh thực phẩm, vệ sinh ăn uống, và vệ sinh nước: cần rửa tay cẩn thận trước khi ăn và chế biến thực phẩm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:ab39620",
+   "section": "etiology",
+   "text": "Tiêu chảy cấp do trực khuẩn Gram âm xâm nhập ruột thuộc chi Shigella.",
+   "doc": "pmid-29493962",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:ab39625",
+   "section": "pathogenesis",
+   "text": "Chỉ cần 10–100 vi khuẩn đã có thể gây bệnh vì Shigella chịu được acid dạ dày.",
+   "doc": "pmid-29493962",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:ab39624",
+   "section": "risk",
+   "text": "Trẻ rất nhỏ, người già và người suy giảm miễn dịch có nguy cơ bệnh nặng cao hơn rõ.",
+   "warning": true,
+   "doc": "pmid-29493962",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001369",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm khớp",
+   "en": "Arthritis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001944",
+   "kind": "PHENOTYPE",
+   "vi": "Mất nước",
+   "en": "Dehydration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002902",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ natri máu",
+   "en": "Hyponatremia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001399",
+   "kind": "PHENOTYPE",
+   "vi": "Suy gan",
+   "en": "Hepatic failure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002721",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giảm miễn dịch",
+   "en": "Immunodeficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001943",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ đường huyết",
+   "en": "Hypoglycemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001919",
+   "kind": "PHENOTYPE",
+   "en": "Acute kidney injury",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003201",
+   "kind": "PHENOTYPE",
+   "en": "Rhabdomyolysis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025406",
+   "kind": "PHENOTYPE",
+   "en": "Asthenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009830",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh thần kinh ngoại biên",
+   "en": "Peripheral neuropathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002590",
+   "kind": "PHENOTYPE",
+   "en": "Paralytic ileus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002039",
+   "kind": "PHENOTYPE",
+   "vi": "Chán ăn",
+   "en": "Anorexia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002018",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn",
+   "en": "Nausea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031274",
+   "kind": "PHENOTYPE",
+   "en": "Hypovolemic shock",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001531",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn ở trẻ nhũ nhi",
+   "en": "Failure to thrive in infancy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000509",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm kết mạc",
+   "en": "Conjunctivitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001396",
+   "kind": "PHENOTYPE",
+   "vi": "Ứ mật",
+   "en": "Cholestasis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012819",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm cơ tim",
+   "en": "Myocarditis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002373",
+   "kind": "PHENOTYPE",
+   "en": "Febrile seizure (within the age range of 3 months to 6 years)",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000554",
+   "kind": "PHENOTYPE",
+   "en": "Uveitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001974",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng bạch cầu",
+   "en": "Increased total leukocyte count",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000979",
+   "kind": "PHENOTYPE",
+   "vi": "Ban xuất huyết",
+   "en": "Purpura",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100806",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001025",
+   "kind": "PHENOTYPE",
+   "en": "Urticaria",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002090",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012804",
+   "kind": "PHENOTYPE",
+   "en": "Corneal ulceration",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025615",
+   "kind": "PHENOTYPE",
+   "en": "Abscess",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002586",
+   "kind": "PHENOTYPE",
+   "en": "Peritonitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003111",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal blood ion concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032155",
+   "kind": "PHENOTYPE",
+   "en": "Abdominal cramps",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031368",
+   "kind": "PHENOTYPE",
+   "en": "Intestinal perforation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012702",
+   "kind": "PHENOTYPE",
+   "en": "Tenesmus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025059",
+   "kind": "PHENOTYPE",
+   "en": "Splenic abscess",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0500006",
+   "kind": "PHENOTYPE",
+   "en": "Urethritis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025085",
+   "kind": "PHENOTYPE",
+   "en": "Bloody diarrhea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100279",
+   "kind": "PHENOTYPE",
+   "en": "Ulcerative colitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100282",
+   "kind": "PHENOTYPE",
+   "en": "Acute colitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025086",
+   "kind": "PHENOTYPE",
+   "en": "Bloody mucoid diarrhea",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031864",
+   "kind": "PHENOTYPE",
+   "en": "Bacteremia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001937",
+   "kind": "PHENOTYPE",
+   "en": "Microangiopathic hemolytic anemia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005575",
+   "kind": "PHENOTYPE",
+   "en": "Hemolytic-uremic syndrome",
+   "frequency": "Very rare (<4-1%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-5642-2015",
+   "from": 44,
+   "to": 48
+  }
+ ]
+}

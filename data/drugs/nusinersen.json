@@ -1,0 +1,92 @@
+{
+ "slug": "nusinersen",
+ "name_vi": "Nusinersen",
+ "name_en": "Nusinersen",
+ "class_vi": "Oligonucleotid đối nghĩa",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Tiêm nội tủy, do chuyên khoa thực hiện.",
+ "label": "spl-dd70cd5f-b0fc-4ba4-a5ea-89a34778bd94",
+ "doses": [
+  {
+   "key": "nusinersen:low",
+   "indication": "Teo cơ tủy, phác đồ liều thấp",
+   "route": "Tiêm nội tủy",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 6573,
+   "age": "Mọi lứa tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 12,
+   "high": 12,
+   "unit": "mg",
+   "max_note": "Liều cố định.",
+   "duration": "3 liều cách nhau 14 ngày, liều thứ tư sau 30 ngày, rồi mỗi 4 tháng",
+   "doc": "spl-dd70cd5f-b0fc-4ba4-a5ea-89a34778bd94",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "Low Dose Regimen (Low dose with four loading doses) | Administer a total of four loading doses as follows: one 12 mg dose every 14 days for three doses, then a fourth 12 mg dose 30 days after the third dose. | Administer 12 mg once every 4 months starting 4 months after the last loading dose.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "nusinersen:hi1",
+   "indication": "Teo cơ tủy, phác đồ liều cao, tấn công",
+   "route": "Tiêm nội tủy",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 6573,
+   "age": "Mọi lứa tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "mg",
+   "max_note": "Liều cố định.",
+   "duration": "2 liều cách nhau 14 ngày",
+   "doc": "spl-dd70cd5f-b0fc-4ba4-a5ea-89a34778bd94",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "High Dose Regimen (High dose with two loading doses) | Administer a total of two loading doses as follows: one 50 mg dose followed by a second 50 mg dose 14 days later. | Administer 28 mg once every 4 months starting 4 months after the last loading dose.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "nusinersen:hi2",
+   "indication": "Teo cơ tủy, phác đồ liều cao, duy trì",
+   "route": "Tiêm nội tủy mỗi 4 tháng",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 6573,
+   "age": "Mọi lứa tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 28,
+   "high": 28,
+   "unit": "mg",
+   "max_note": "Liều cố định.",
+   "duration": "Bắt đầu 4 tháng sau liều tấn công cuối",
+   "doc": "spl-dd70cd5f-b0fc-4ba4-a5ea-89a34778bd94",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "High Dose Regimen (High dose with two loading doses) | Administer a total of two loading doses as follows: one 50 mg dose followed by a second 50 mg dose 14 days later. | Administer 28 mg once every 4 months starting 4 months after the last loading dose.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:nusinersen:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Phác đồ liều thấp: 12 mg mỗi 14 ngày trong ba liều, liều thứ tư sau 30 ngày. Phác đồ liều cao: 50 mg, nhắc lại 50 mg sau 14 ngày, rồi 28 mg mỗi 4 tháng.",
+   "doc": "spl-dd70cd5f-b0fc-4ba4-a5ea-89a34778bd94",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "Low Dose Regimen (Low dose with four loading doses) | Administer a total of four loading doses as follows: one 12 mg dose every 14 days for three doses, then a fourth 12 mg dose 30 days after the third dose. | Administer 12 mg once every 4 months starting 4 months after the last loading dose. […] High Dose Regimen (High dose with two loading doses) | Administer a total of two loading doses as follows: one 50 mg dose followed by a second 50 mg dose 14 days later. | Administer 28 mg once every 4 months starting 4 months after the last loading dose.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:nusinersen:prec1",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ sơ sinh đến 17 tuổi.",
+   "doc": "spl-dd70cd5f-b0fc-4ba4-a5ea-89a34778bd94",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of SPINRAZA in pediatric patients from newborn to 17 years have been established [see Clinical Studies (14.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,463 @@
+{
+ "slug": "hoi-chung-stevens-johnson",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Stevens-Johnson",
+ "name_en": "Stevens-Johnson syndrome",
+ "synonyms_vi": [
+  "hoại tử thượng bì nhiễm độc"
+ ],
+ "synonyms_en": [
+  "Dermatostomatitis, Stevens Johnson type"
+ ],
+ "abbreviations": [
+  "SJS",
+  "TEN"
+ ],
+ "rare": true,
+ "specialties": [
+  "da-lieu-nhi",
+  "di-ung-mien-dich",
+  "duoc-lam-sang-nhi"
+ ],
+ "codes": {
+  "orpha": "36426",
+  "omim": [
+   "608579"
+  ],
+  "icd10": [
+   "L51.1"
+  ],
+  "mesh": [
+   "D013262"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.36",
+   "where": "Europe",
+   "sources": [
+    "PMID:23866878"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A limited form of Stevens-Johnson syndrome/toxic epidermal necrolysis spectrum characterized by destruction and detachment of the skin epithelium, involving less than 10% of the body surface area, and mucous membranes. Onset usually occurs 4-28 days after administration of the causal medication and is most frequently associated with anticonvulsants, antibacterial sulfonamides, allopurinol, nevirapine, and oxicams (non-steroidal anti-inflammatory drugs), but many other medications have also been implicated. The disease is not induced by medication in 15% of cases. Histology is characterized by an epidermal necrolysis. Multiple disabling long-term sequelae (especially cutaneous, ocular and psychological) are frequent.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-stevens-johnson:vnd1_58",
+   "section": "age_presentation",
+   "text": "Xuất hiện 4–28 ngày sau khi bắt đầu dùng thuốc.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 15",
+   "page": 15,
+   "quote": "Kiểu phản ứng: SJS/TEN | Khoảng thời gian: 4-28 ngày sau khi bắt đầu phơi nhiễm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-stevens-johnson:vnd1_89_90",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "SJS: dưới 10% diện tích da. TEN: hoại tử trên 30% diện tích, có khả năng đe dọa tính mạng.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 17",
+   "page": 17,
+   "quote": "Biểu hiện: SJS | Đặc điểm lâm sàng: − Sốt, đau họng, mệt mỏi, tổn thương mắt − Loét và các tổn thương khác trên niêm mạc, đặc biệt là ở miệng và môi, cũng như ở vùng thân (<10% diện tích bề mặt da cơ thể) | Thuốc gây dị ứng thường gặp: Sulfonamides, nevirapine, corticosteroid, thuốc chống co giật, NSAID (oxicam), allopurinol, phenytoin, carbamazepine, lamotrigine, barbiturate, thuốc hướng thần, pantoprazole, tramadol, kháng thể đơn dòng […] Biểu hiện: TEN | Đặc điểm lâm sàng: − Tương tự như SJS, nhưng hoại tử thượng bì rộng hơn (>30% diện tích bề mặt cơ thể) − Có khả năng đe dọa tính mạng | Thuốc gây dị ứng thường gặp: Tương tự với SJS",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-stevens-johnson:vnd1_66",
+   "section": "clinical",
+   "text": "Khởi đầu bằng ban dát sẩn, tiến triển thành bọng nước, loét niêm mạc, viêm kết mạc, sốt, đau họng, mệt mỏi.",
+   "warning": true,
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 15",
+   "page": 15,
+   "quote": "SJS bắt đầu bằng phát ban dát sẩn, thường tiến triển thành bọng nước, loét niêm mạc, viêm kết mạc, sốt, đau họng và mệt mỏi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-stevens-johnson:vnd1_69",
+   "section": "pharm",
+   "dimension": "contraindication",
+   "text": "Tuyệt đối tránh dùng lại các thuốc nghi gây SJS và TEN.",
+   "warning": true,
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 16",
+   "page": 16,
+   "quote": "Do mức độ nghiêm trọng của những tình trạng này, bệnh nhân cần tuyệt đối tránh sử dụng các loại thuốc bị nghi ngờ gây ra SJS và TEN",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-stevens-johnson:vne14_46",
+   "section": "complications",
+   "text": "Biến chứng: viêm màng não, nhiễm khuẩn huyết, loét giác mạc, mù lòa, xuất huyết tiêu hóa.",
+   "warning": true,
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 206",
+   "page": 206,
+   "quote": "Nếu không được điều trị sớm có thể có các biến chứng: viêm màng não, nhiễm khuẩn da thứ phát, nhiễm khuẩn huyết, viêm loét kết mạc, giác mạc, mù lòa, xuất huyết tiêu hóa, chít hẹp thực quản, viêm phổi, viêm cơ tim, có thể tử vong do suy đa tạng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-stevens-johnson:ab38278",
+   "section": "classification",
+   "dimension": "diagnostic_criteria",
+   "text": "Theo diện tích da tổn thương: dưới 10% là Stevens-Johnson, 10–30% là thể chồng lấp, trên 30% là hoại tử thượng bì nhiễm độc.",
+   "doc": "pmid-29083827",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-stevens-johnson:ab38270",
+   "section": "definition",
+   "text": "Phản ứng da nặng, cấp, kèm biểu hiện toàn thân.",
+   "warning": true,
+   "doc": "pmid-29083827",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-stevens-johnson:ab382724",
+   "section": "etiology",
+   "text": "Thuốc là nguyên nhân thường gặp nhất; nhiễm trùng, khối u và tiêm chủng cũng có thể gây bệnh.",
+   "warning": true,
+   "doc": "pmid-29083827",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002017",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn và nôn",
+   "en": "Nausea and vomiting",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002015",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuốt",
+   "en": "Dysphagia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001645",
+   "kind": "PHENOTYPE",
+   "en": "Sudden cardiac death",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002205",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn hô hấp tái diễn",
+   "en": "Recurrent respiratory infections",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000505",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thị lực",
+   "en": "Visual impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000613",
+   "kind": "PHENOTYPE",
+   "vi": "Sợ ánh sáng",
+   "en": "Photophobia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000083",
+   "kind": "PHENOTYPE",
+   "vi": "Suy thận",
+   "en": "Renal insufficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002910",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng men gan",
+   "en": "Elevated circulating hepatic transaminase concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001658",
+   "kind": "PHENOTYPE",
+   "en": "Myocardial infarction",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002094",
+   "kind": "PHENOTYPE",
+   "vi": "Khó thở",
+   "en": "Dyspnea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001824",
+   "kind": "PHENOTYPE",
+   "vi": "Sụt cân",
+   "en": "Weight loss",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002091",
+   "kind": "PHENOTYPE",
+   "en": "Restrictive ventilatory defect",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002103",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the pleura",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000509",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm kết mạc",
+   "en": "Conjunctivitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010783",
+   "kind": "PHENOTYPE",
+   "vi": "Ban đỏ",
+   "en": "Erythema",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001637",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal myocardium morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002239",
+   "kind": "PHENOTYPE",
+   "vi": "Xuất huyết tiêu hóa",
+   "en": "Gastrointestinal hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001733",
+   "kind": "PHENOTYPE",
+   "en": "Pancreatitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012735",
+   "kind": "PHENOTYPE",
+   "vi": "Ho",
+   "en": "Cough",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006554",
+   "kind": "PHENOTYPE",
+   "en": "Acute hepatic failure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003781",
+   "kind": "PHENOTYPE",
+   "en": "Excessive salivation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012733",
+   "kind": "PHENOTYPE",
+   "en": "Macule",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100806",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001874",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of neutrophils",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200020",
+   "kind": "PHENOTYPE",
+   "en": "Corneal erosion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000621",
+   "kind": "PHENOTYPE",
+   "en": "Entropion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100518",
+   "kind": "PHENOTYPE",
+   "en": "Dysuria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008066",
+   "kind": "PHENOTYPE",
+   "vi": "Bọng nước da",
+   "en": "Abnormal blistering of the skin",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030016",
+   "kind": "PHENOTYPE",
+   "en": "Dyspareunia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000795",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the urethra",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002043",
+   "kind": "PHENOTYPE",
+   "en": "Esophageal stricture",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100792",
+   "kind": "PHENOTYPE",
+   "en": "Acantholysis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001960",
+   "kind": "PHENOTYPE",
+   "en": "Hypokalemic metabolic alkalosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-hla-b",
+   "kind": "GENE",
+   "en": "HLA-B"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ikzf1",
+   "kind": "GENE",
+   "en": "IKZF1"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 204,
+   "to": 208
+  },
+  {
+   "doc": "qd-byt-3592-2026",
+   "from": 12,
+   "to": 33
+  }
+ ]
+}

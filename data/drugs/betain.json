@@ -1,0 +1,49 @@
+{
+ "slug": "betain",
+ "name_vi": "Betain",
+ "name_en": "Betaine",
+ "class_vi": "Cho nhóm methyl",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-31a684d0-cd98-4e46-b43a-ccbd17c41559",
+ "doses": [
+  {
+   "key": "betain:a0",
+   "indication": "Homocystin niệu, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 0,
+   "age_max_days": 1095,
+   "age": "Dưới 3 tuổi",
+   "basis": "PER_DAY",
+   "low": 100,
+   "high": 100,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Tăng mỗi tuần từng bậc 50 mg/kg; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-31a684d0-cd98-4e46-b43a-ccbd17c41559",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage",
+   "quote": "Pediatric Patients Less than 3 Years of Age […] The recommended starting dosage is 100 mg/kg/day divided in twice daily doses, and then increased weekly by 50 mg/kg increments.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "betain:a3",
+   "indication": "Homocystin niệu",
+   "route": "Uống",
+   "age_min_days": 1096,
+   "age_max_days": 6574,
+   "age": "Từ 3 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 3,
+   "high": 3,
+   "unit": "g",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Tổng 6 g mỗi ngày.",
+   "doc": "spl-31a684d0-cd98-4e46-b43a-ccbd17c41559",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage",
+   "quote": "Adults and Pediatric Patients 3 Years of Age and Older […] The recommended dosage is 6 grams per day, administered orally in divided doses of 3 grams twice daily.",
+   "quote_lang": "en"
+  }
+ ]
+}

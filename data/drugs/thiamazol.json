@@ -1,0 +1,48 @@
+{
+ "slug": "thiamazol",
+ "name_vi": "Thiamazol (methimazol)",
+ "name_en": "Methimazole",
+ "synonyms_en": [
+  "methimazol"
+ ],
+ "class_vi": "Kháng giáp",
+ "group": "Nội tiết",
+ "group_order": 7,
+ "high_alert": true,
+ "high_alert_basis": "Có thể gây mất bạch cầu hạt.",
+ "label": "spl-a86f51a6-1ab8-48c2-a4fc-2439e9986d45",
+ "doses": [
+  {
+   "key": "thiamazol:ini",
+   "indication": "Cường giáp, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 0.4,
+   "high": 0.4,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-a86f51a6-1ab8-48c2-a4fc-2439e9986d45",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Pediatric - Initially, the daily dosage is 0.4 mg/kg of body weight divided into 3 doses and given at 8-hour intervals.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:thiamazol:prec0",
+   "section": "drug_precaution",
+   "text": "Là thuốc kháng giáp được ưu tiên cho trẻ em, vì propylthiouracil từng gây tổn thương gan nặng ở trẻ.",
+   "warning": true,
+   "doc": "spl-a86f51a6-1ab8-48c2-a4fc-2439e9986d45",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Because of postmarketing reports of severe liver injury in pediatric patient treated with propylthiouracil, methimazole is the preferred choice when an antithyroid drug is required for a pediatric patient (see DOSAGE AND ADMINISTRATION).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

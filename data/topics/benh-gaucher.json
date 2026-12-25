@@ -1,0 +1,935 @@
+{
+ "slug": "benh-gaucher",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh Gaucher",
+ "name_en": "Gaucher disease",
+ "synonyms_en": [
+  "Glucocerebrosidase deficiency",
+  "Acid beta-glucosidase deficiency"
+ ],
+ "rare": true,
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "355",
+  "omim": [
+   "610539",
+   "230800",
+   "231005",
+   "230900",
+   "231000",
+   "608013"
+  ],
+  "icd10": [
+   "E75.2"
+  ],
+  "mesh": [
+   "D005776"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.74",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:23046562"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "7.5",
+   "where": "HUNGARY",
+   "sources": [
+    "PMID:23430949"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "5.7",
+   "where": "AUSTRIA",
+   "sources": [
+    "PMID:22133539"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.67",
+   "where": "SPAIN",
+   "sources": [
+    "PMID:22429443"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.7",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.11",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:25274184"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.35",
+   "where": "PORTUGAL",
+   "sources": [
+    "PMID:14685153"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.7",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:9918480"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.45",
+   "where": "TURKEY",
+   "sources": [
+    "PMID:15275696"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.6",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:23046562"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.3",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:23046562"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.0",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:23046562"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "1.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.13",
+   "where": "CZECH REPUBLIC",
+   "sources": [
+    "PMID:20490927"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.16",
+   "where": "NETHERLANDS",
+   "sources": [
+    "PMID:10480370"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.224",
+   "where": "CHINA",
+   "sources": [
+    "PMID:34103049"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Autosomal recessive"
+ ],
+ "definition": "Gaucher disease (GD) is a lysosomal storage disorder encompassing three main forms (types 1, 2 and 3), a fetal form and a variant with cardiac involvement (Gaucher disease - ophthalmoplegia - cardiovascular calcification or Gaucher-like disease).",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "benh-gaucher:ab14461",
+   "section": "classification",
+   "text": "Ba thể lâm sàng chính (1, 2, 3) và hai dạng khác (chu sinh gây tử vong, tim mạch) giúp tiên lượng và xử trí.",
+   "doc": "pmid-20301446",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gaucher:ab14468",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán khi giảm hoạt độ enzym glucocerebrosidase trong bạch cầu, hoặc có hai biến thể gây bệnh của gen GBA1.",
+   "doc": "pmid-20301446",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gaucher:ab14460",
+   "section": "definition",
+   "text": "Phổ biểu hiện liên tục từ thể gây tử vong chu sinh đến thể không triệu chứng.",
+   "doc": "pmid-20301446",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gaucher:ab144622",
+   "section": "genetics",
+   "text": "Di truyền lặn trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301446",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gaucher:ab14469",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Lựa chọn điều trị đích: enzym thay thế hoặc giảm cơ chất.",
+   "doc": "pmid-20301446",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gaucher:ab144616",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Giảm tiểu cầu vừa đến nặng: tránh thuốc kháng viêm không steroid.",
+   "warning": true,
+   "doc": "pmid-20301446",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002093",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp mạn",
+   "en": "Respiratory insufficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002808",
+   "kind": "PHENOTYPE",
+   "vi": "Gù cột sống",
+   "en": "Kyphosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001251",
+   "kind": "PHENOTYPE",
+   "vi": "Thất điều",
+   "en": "Ataxia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002015",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuốt",
+   "en": "Dysphagia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002376",
+   "kind": "PHENOTYPE",
+   "vi": "Thoái triển phát triển",
+   "en": "Developmental regression",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001337",
+   "kind": "PHENOTYPE",
+   "vi": "Run",
+   "en": "Tremor",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001252",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm trương lực cơ",
+   "en": "Hypotonia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000938",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm mật độ xương",
+   "en": "Osteopenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000238",
+   "kind": "PHENOTYPE",
+   "vi": "Não úng thủy",
+   "en": "Hydrocephalus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000365",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thính lực",
+   "en": "Hearing impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007957",
+   "kind": "PHENOTYPE",
+   "vi": "Đục giác mạc",
+   "en": "Corneal opacity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001744",
+   "kind": "PHENOTYPE",
+   "vi": "Lách to",
+   "en": "Splenomegaly",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tuổi xương",
+   "en": "Delayed skeletal maturation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010885",
+   "kind": "PHENOTYPE",
+   "en": "Avascular necrosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001387",
+   "kind": "PHENOTYPE",
+   "vi": "Cứng khớp",
+   "en": "Joint stiffness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004322",
+   "kind": "PHENOTYPE",
+   "vi": "Tầm vóc thấp",
+   "en": "Short stature",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008064",
+   "kind": "PHENOTYPE",
+   "vi": "Vảy cá",
+   "en": "Ichthyosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008872",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuôi ăn ở trẻ nhũ nhi",
+   "en": "Feeding difficulties in infancy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006824",
+   "kind": "PHENOTYPE",
+   "vi": "Liệt dây thần kinh sọ",
+   "en": "Cranial nerve paralysis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000093",
+   "kind": "PHENOTYPE",
+   "vi": "Protein niệu",
+   "en": "Proteinuria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000823",
+   "kind": "PHENOTYPE",
+   "vi": "Dậy thì muộn",
+   "en": "Delayed puberty",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000488",
+   "kind": "PHENOTYPE",
+   "en": "Retinopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001510",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tăng trưởng",
+   "en": "Growth delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001395",
+   "kind": "PHENOTYPE",
+   "en": "Hepatic fibrosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000939",
+   "kind": "PHENOTYPE",
+   "vi": "Loãng xương",
+   "en": "Osteoporosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001789",
+   "kind": "PHENOTYPE",
+   "en": "Hydrops fetalis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010729",
+   "kind": "PHENOTYPE",
+   "vi": "Hoàng điểm đỏ anh đào",
+   "en": "Cherry red spot of the macula",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001399",
+   "kind": "PHENOTYPE",
+   "vi": "Suy gan",
+   "en": "Hepatic failure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001394",
+   "kind": "PHENOTYPE",
+   "vi": "Xơ gan",
+   "en": "Cirrhosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001876",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm ba dòng tế bào máu",
+   "en": "Pancytopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001882",
+   "kind": "PHENOTYPE",
+   "en": "Leukopenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004374",
+   "kind": "PHENOTYPE",
+   "en": "Hemiplegia/hemiparesis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002123",
+   "kind": "PHENOTYPE",
+   "vi": "Cơn giật cơ toàn thể",
+   "en": "Generalized myoclonic seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002179",
+   "kind": "PHENOTYPE",
+   "en": "Opisthotonus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001654",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal heart valve morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100022",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of movement",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002758",
+   "kind": "PHENOTYPE",
+   "en": "Osteoarthritis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000486",
+   "kind": "PHENOTYPE",
+   "vi": "Lác",
+   "en": "Strabismus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012115",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm gan",
+   "en": "Hepatitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000726",
+   "kind": "PHENOTYPE",
+   "en": "Dementia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002069",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật toàn thể co cứng co giật",
+   "en": "Bilateral tonic-clonic seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002092",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng áp động mạch phổi",
+   "en": "Pulmonary arterial hypertension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007141",
+   "kind": "PHENOTYPE",
+   "en": "Sensorimotor neuropathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001081",
+   "kind": "PHENOTYPE",
+   "en": "Cholelithiasis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001637",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal myocardium morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000790",
+   "kind": "PHENOTYPE",
+   "vi": "Tiểu máu",
+   "en": "Hematuria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004382",
+   "kind": "PHENOTYPE",
+   "en": "Mitral valve calcification",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002797",
+   "kind": "PHENOTYPE",
+   "en": "Osteolysis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002757",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent fractures",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002119",
+   "kind": "PHENOTYPE",
+   "vi": "Giãn não thất",
+   "en": "Ventriculomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001522",
+   "kind": "PHENOTYPE",
+   "en": "Death in infancy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034336",
+   "kind": "PHENOTYPE",
+   "en": "Splenic infarction",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002754",
+   "kind": "PHENOTYPE",
+   "en": "Osteomyelitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001300",
+   "kind": "PHENOTYPE",
+   "en": "Parkinsonism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001373",
+   "kind": "PHENOTYPE",
+   "en": "Joint dislocation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002756",
+   "kind": "PHENOTYPE",
+   "en": "Pathologic fracture",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002653",
+   "kind": "PHENOTYPE",
+   "vi": "Đau xương",
+   "en": "Bone pain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000225",
+   "kind": "PHENOTYPE",
+   "en": "Gingival bleeding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002071",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of extrapyramidal motor function",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011001",
+   "kind": "PHENOTYPE",
+   "en": "Increased bone mineral density",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006530",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pulmonary interstitial morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000924",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the skeletal system",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001892",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu bất thường",
+   "en": "Abnormal bleeding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001928",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of coagulation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011227",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng CRP",
+   "en": "Elevated circulating C-reactive protein concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002804",
+   "kind": "PHENOTYPE",
+   "en": "Arthrogryposis multiplex congenita",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003281",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating ferritin concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003233",
+   "kind": "PHENOTYPE",
+   "en": "Decreased HDL cholesterol concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001000",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of skin pigmentation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004380",
+   "kind": "PHENOTYPE",
+   "en": "Aortic valve calcification",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010702",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating immunoglobulin concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000657",
+   "kind": "PHENOTYPE",
+   "en": "Oculomotor apraxia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001103",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal macular morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012223",
+   "kind": "PHENOTYPE",
+   "en": "Splenic rupture",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003330",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal bone structure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-6000213",
+   "kind": "PHENOTYPE",
+   "en": "Elevated circulating Angiotensin-converting enzyme concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002206",
+   "kind": "PHENOTYPE",
+   "en": "Pulmonary fibrosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031047",
+   "kind": "PHENOTYPE",
+   "en": "Paraproteinemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003656",
+   "kind": "PHENOTYPE",
+   "en": "Decreased beta-glucocerebrosidase level",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032640",
+   "kind": "PHENOTYPE",
+   "en": "Elevated circulating CCL18 level",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004975",
+   "kind": "PHENOTYPE",
+   "en": "Erlenmeyer flask deformity of the femurs",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001697",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pericardium morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003459",
+   "kind": "PHENOTYPE",
+   "en": "Polyclonal elevation of IgM",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006775",
+   "kind": "PHENOTYPE",
+   "en": "Multiple myeloma",
+   "frequency": "Occasional (29-5%)"
+  }
+ ]
+}

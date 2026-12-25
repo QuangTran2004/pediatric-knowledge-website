@@ -1,0 +1,225 @@
+{
+ "slug": "benh-moyamoya",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh Moyamoya",
+ "name_en": "Moyamoya disease",
+ "synonyms_en": [
+  "Idiopathic Moyamoya disease"
+ ],
+ "rare": true,
+ "specialties": [
+  "ngoai-than-kinh-nhi",
+  "than-kinh-nhi"
+ ],
+ "codes": {
+  "orpha": "2573",
+  "omim": [
+   "252350",
+   "607151",
+   "621469",
+   "608796",
+   "614042",
+   "620687"
+  ],
+  "icd10": [
+   "I67.5"
+  ],
+  "mesh": [
+   "D009072"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.74",
+   "where": "JAPAN",
+   "sources": [
+    "PMID:9409395",
+    "PMID:18048855"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.035",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.43",
+   "where": "CHINA",
+   "sources": [
+    "PMID:20004511"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.92",
+   "where": "CHINA",
+   "sources": [
+    "PMID:20004511"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.048",
+   "where": "TAIWAN, PROVINCE OF CHINA",
+   "sources": [
+    "PMID:9409399"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.44",
+   "where": "TAIWAN, PROVINCE OF CHINA",
+   "sources": [
+    "PMID:9409399"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "6.2",
+   "where": "JAPAN",
+   "sources": [
+    "PMID:23041378",
+    "PMID:9409395",
+    "PMID:18048855"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.086",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:16186547"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.33",
+   "where": "FRANCE",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Autosomal recessive",
+  "X-linked recessive",
+  "Multigenic/multifactorial",
+  "Autosomal dominant"
+ ],
+ "definition": "Moyamoya disease (MMD) is a rare intracranial arteriopathy involving progressive stenosis of the cerebral vasculature located at the base of the brain causing transient ischemic attacks or strokes.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "benh-moyamoya:ab10764",
+   "section": "clinical",
+   "text": "Thường biểu hiện bằng đột quỵ thiếu máu hoặc cơn thiếu máu não thoáng qua; xuất huyết nội sọ cũng thường gặp.",
+   "warning": true,
+   "doc": "pmid-30571076",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:ab10761",
+   "section": "definition",
+   "text": "Bệnh mạch mạn tính, thường hai bên, chưa rõ nguyên nhân, làm hẹp dần đoạn cuối động mạch cảnh trong và đa giác Willis.",
+   "doc": "pmid-30571076",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-moyamoya:ab10765",
+   "section": "procedure",
+   "dimension": "preferred_treatment",
+   "text": "Phẫu thuật tái tưới máu là điều trị chính cho cả thể thiếu máu và thể xuất huyết.",
+   "doc": "pmid-30571076",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002119",
+   "kind": "PHENOTYPE",
+   "vi": "Giãn não thất",
+   "en": "Ventriculomegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100659",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the cerebral vasculature",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001009",
+   "kind": "PHENOTYPE",
+   "vi": "Giãn mao mạch",
+   "en": "Telangiectasia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-acta2",
+   "kind": "GENE",
+   "en": "ACTA2"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ano1",
+   "kind": "GENE",
+   "en": "ANO1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-rnf213",
+   "kind": "GENE",
+   "en": "RNF213"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-diaph1",
+   "kind": "GENE",
+   "en": "DIAPH1"
+  }
+ ]
+}

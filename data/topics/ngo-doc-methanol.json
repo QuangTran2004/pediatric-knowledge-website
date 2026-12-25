@@ -1,0 +1,329 @@
+{
+ "slug": "ngo-doc-methanol",
+ "kind": "DISEASE",
+ "name_vi": "Ngộ độc methanol",
+ "name_en": "Methanol poisoning",
+ "rare": true,
+ "specialties": [
+  "doc-chat-hoc-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {
+  "orpha": "31825",
+  "icd10": [
+   "T51.1"
+  ]
+ },
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Methanol poisoning is a rare poisoning resulting in elevated anion gap metabolic acidosis, due to the alcohol dehydrogenase (ADH)-mediated production of formic acid (which is poisonous to the central nervous system), and characterized by dizziness, nausea, vomiting, confusion, metabolic acidosis, visual disturbances (which if left untreated can lead to blindness), coma, and death (due to respiratory failure).",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "ngo-doc-methanol:vn7",
+   "section": "clinical",
+   "text": "Triệu chứng thường xuất hiện trong vòng 30 phút sau uống nhưng có thể muộn hơn, tùy số lượng và việc có uống kèm ethanol hay không.",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 183",
+   "page": 183,
+   "quote": "Các triệu chứng nhiễm độc thường xuất hiện trong vòng 30 phút sau uống nhưng có thể muộn hơn, tuỳ thuộc vào số lượng và bệnh nhân có uống ethanol hay không (nếu có triệu chứng xuất hiện chậm hơn)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:vn8",
+   "section": "clinical",
+   "text": "Thường có hai giai đoạn, giai đoạn kín đáo (vài giờ đến 30 giờ đầu) và giai đoạn ngộ độc rõ tiếp theo sau.",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 183",
+   "page": 183,
+   "quote": "Thường có hai giai đoạn, giai đoạn kín đáo (vài giờ đến 30 giờ đầu) và giai đoạn ngộ độc rõ tiếp theo sau",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:vn36",
+   "section": "criteria",
+   "text": "Soi đáy mắt có thể thấy phù gai thị, xuất tiết võng mạc, không giải thích được bằng lý do khác.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 185",
+   "page": 185,
+   "quote": "Soi đáy mắt có thể thấy phù gai thị, xuất tiết võng mạc, không giải thích được bằng lý do khác",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:vn50",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Sử dụng chống giải độc đặc hiệu, chỉ định lọc máu sớm nếu có bằng chứng rõ ràng.",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 186",
+   "page": 186,
+   "quote": "Sử dụng chống giải độc đặc hiệu, chỉ định lọc máu sớm nếu có bằng chứng rõ ràng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:vn109",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Hạn chế uống rượu, chỉ uống các loại rượu thực phẩm có nguồn gốc rõ ràng, quản lý các hóa chất, cồn công nghiệp,… Kiểm soát và ngăn chặn nạn rượu giả.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 189",
+   "page": 189,
+   "quote": "Hạn chế uống rượu, chỉ uống các loại rượu thực phẩm có nguồn gốc rõ ràng, quản lý các hóa chất, cồn công nghiệp,… Kiểm soát và ngăn chặn nạn rượu giả",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:ab921356",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Từ theo dõi xét nghiệm sát đến thuốc giải độc và lọc máu. Điều trị chính là fomepizol; không có thì dùng ethanol (câu trích không nêu liều).",
+   "warning": true,
+   "doc": "pmid-29489213",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:ab92131",
+   "section": "prognosis",
+   "text": "Một trong những rượu độc nguy hiểm nhất; tiếp xúc nhiều mà không điều trị thì bệnh tật và tử vong cao.",
+   "warning": true,
+   "doc": "pmid-29489213",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005978",
+   "kind": "PHENOTYPE",
+   "en": "Type II diabetes mellitus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000505",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thị lực",
+   "en": "Visual impairment",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000618",
+   "kind": "PHENOTYPE",
+   "vi": "Mù",
+   "en": "Blindness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100651",
+   "kind": "PHENOTYPE",
+   "en": "Type I diabetes mellitus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001942",
+   "kind": "PHENOTYPE",
+   "vi": "Toan chuyển hóa",
+   "en": "Metabolic acidosis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003077",
+   "kind": "PHENOTYPE",
+   "en": "Hyperlipidemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001658",
+   "kind": "PHENOTYPE",
+   "en": "Myocardial infarction",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001259",
+   "kind": "PHENOTYPE",
+   "vi": "Hôn mê",
+   "en": "Coma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001289",
+   "kind": "PHENOTYPE",
+   "vi": "Lú lẫn",
+   "en": "Confusion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002500",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal cerebral white matter morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030955",
+   "kind": "PHENOTYPE",
+   "en": "Alcoholism",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002170",
+   "kind": "PHENOTYPE",
+   "en": "Intracranial hemorrhage",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001273",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal corpus callosum morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000622",
+   "kind": "PHENOTYPE",
+   "en": "Blurred vision",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000587",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal optic nerve morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001342",
+   "kind": "PHENOTYPE",
+   "en": "Cerebral hemorrhage",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002453",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal globus pallidus morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031982",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal putamen morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002339",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal caudate nucleus morphology",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007146",
+   "kind": "PHENOTYPE",
+   "en": "Bilateral basal ganglia lesions",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005291",
+   "kind": "PHENOTYPE",
+   "en": "Inflammatory arteriopathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031422",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal morphology of the cerebellar cortex",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012128",
+   "kind": "PHENOTYPE",
+   "en": "Basal ganglia necrosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004754",
+   "kind": "PHENOTYPE",
+   "en": "Permanent atrial fibrillation",
+   "frequency": "Very rare (<4-1%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3610-2015",
+   "from": 183,
+   "to": 189
+  }
+ ]
+}

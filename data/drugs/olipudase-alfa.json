@@ -1,0 +1,62 @@
+{
+ "slug": "olipudase-alfa",
+ "name_vi": "Olipudase alfa",
+ "name_en": "Olipudase",
+ "synonyms_en": [
+  "olipudase alfa"
+ ],
+ "class_vi": "Enzym thay thế",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo phản vệ đe dọa tính mạng.",
+ "label": "spl-01a910ee-a33e-4be3-ac41-322d64c34311",
+ "doses": [
+  {
+   "key": "olipudase-alfa:st",
+   "indication": "Thiếu sphingomyelinase acid, liều đầu tiên",
+   "route": "Truyền tĩnh mạch mỗi 2 tuần",
+   "age_min_days": 29,
+   "age_max_days": 6573,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.03,
+   "high": 0.03,
+   "unit": "mg/kg",
+   "max_note": "Tăng dần theo bảng của nhãn, không bỏ bậc.",
+   "doc": "spl-01a910ee-a33e-4be3-ac41-322d64c34311",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage in Pediatric Patients",
+   "quote": "The recommended starting dose of XENPOZYME in pediatric patients is 0.03 mg/kg. […] Administer XENPOZYME via intravenous infusion every 2 weeks.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "olipudase-alfa:mt",
+   "indication": "Thiếu sphingomyelinase acid, duy trì",
+   "route": "Truyền tĩnh mạch mỗi 2 tuần",
+   "age_min_days": 29,
+   "age_max_days": 6573,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 3,
+   "high": 3,
+   "unit": "mg/kg",
+   "max_note": "Liều duy trì khuyến cáo.",
+   "doc": "spl-01a910ee-a33e-4be3-ac41-322d64c34311",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage in Pediatric Patients",
+   "quote": "The recommended maintenance dosage of XENPOZYME in pediatric patients is 3 mg/kg via intravenous infusion every 2 weeks.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:olipudase-alfa:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Thiếu sphingomyelinase acid (ngoài thần kinh trung ương): tăng dần mỗi hai tuần đến liều duy trì khuyến cáo 3 mg/kg.",
+   "doc": "spl-01a910ee-a33e-4be3-ac41-322d64c34311",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "XENPOZYME is indicated for treatment of non–central nervous system manifestations of acid sphingomyelinase deficiency (ASMD) in adult and pediatric patients. […] Adult Patients (18 years and older): Eighth dose (Week 14)The dose escalation phase includes the first 3 mg/kg dose. | Adult Patients (18 years and older): 3 mg/kg (recommended maintenance dose)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

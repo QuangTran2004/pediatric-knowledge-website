@@ -1,0 +1,349 @@
+{
+ "slug": "viem-nut-quanh-dong-mach",
+ "kind": "DISEASE",
+ "name_vi": "Viêm nút quanh động mạch",
+ "name_en": "Polyarteritis nodosa",
+ "synonyms_en": [
+  "Periarteritis nodosa",
+  "Küssmaul-Maier disease"
+ ],
+ "abbreviations": [
+  "PAN"
+ ],
+ "rare": true,
+ "specialties": [
+  "thap-khop-nhi"
+ ],
+ "codes": {
+  "orpha": "767",
+  "icd10": [
+   "M30.0"
+  ],
+  "mesh": [
+   "D010488"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.16",
+   "where": "Europe",
+   "sources": [
+    "PMID:17553910",
+    "PMID:9805179",
+    "PMID:14872461"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.3",
+   "where": "NORWAY",
+   "sources": [
+    "PMID:9805179"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.1",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:17553910"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.05",
+   "where": "NORWAY",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.07",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:14872461"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.62",
+   "where": "SPAIN",
+   "sources": [
+    "PMID:11156552"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.9",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:11156552",
+    "PMID:10693883"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.11",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:18771432"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.04",
+   "where": "GERMANY",
+   "sources": [
+    "PMID:15696553"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare, clinically heterogeneous, systemic disease characterized by necrotizing inflammatory lesions affecting medium-sized blood vessels. It most commonly affects skin, joints, peripheral nerves and the gastrointestinal tract.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "viem-nut-quanh-dong-mach:ab92581",
+   "section": "definition",
+   "text": "Thường ảnh hưởng động mạch cỡ vừa, có thể cả động mạch nhỏ.",
+   "doc": "pmid-29489258",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nut-quanh-dong-mach:ab92582",
+   "section": "labs",
+   "dimension": "diagnostic_criteria",
+   "text": "Thường không kèm kháng thể ANCA, khác với các viêm mạch nhỏ khác.",
+   "doc": "pmid-29489258",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000707",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the nervous system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003326",
+   "kind": "PHENOTYPE",
+   "vi": "Đau cơ",
+   "en": "Myalgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000077",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the kidney",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001824",
+   "kind": "PHENOTYPE",
+   "vi": "Sụt cân",
+   "en": "Weight loss",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009830",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh thần kinh ngoại biên",
+   "en": "Peripheral neuropathy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030680",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal cardiovascular system morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001638",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh cơ tim",
+   "en": "Cardiomyopathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003390",
+   "kind": "PHENOTYPE",
+   "en": "Sensory axonal neuropathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010783",
+   "kind": "PHENOTYPE",
+   "vi": "Ban đỏ",
+   "en": "Erythema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011024",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the gastrointestinal tract",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001482",
+   "kind": "PHENOTYPE",
+   "vi": "Nốt dưới da",
+   "en": "Subcutaneous nodule",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000478",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the eye",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200042",
+   "kind": "PHENOTYPE",
+   "vi": "Loét da",
+   "en": "Skin ulcer",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030880",
+   "kind": "PHENOTYPE",
+   "en": "Raynaud phenomenon",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005764",
+   "kind": "PHENOTYPE",
+   "en": "Polyarticular arthritis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001701",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm màng ngoài tim",
+   "en": "Pericarditis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002088",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal lung morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002011",
+   "kind": "PHENOTYPE",
+   "en": "Morphological central nervous system abnormality",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011227",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng CRP",
+   "en": "Elevated circulating C-reactive protein concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011121",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal skin morphology",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000965",
+   "kind": "PHENOTYPE",
+   "en": "Cutis marmorata",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002102",
+   "kind": "PHENOTYPE",
+   "en": "Pleuritis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033260",
+   "kind": "PHENOTYPE",
+   "en": "Livedo racemosa",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031003",
+   "kind": "PHENOTYPE",
+   "en": "Polyneuritis",
+   "frequency": "Frequent (79-30%)"
+  }
+ ]
+}

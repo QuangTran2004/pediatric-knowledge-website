@@ -1,0 +1,45 @@
+{
+ "slug": "vamorolon",
+ "name_vi": "Vamorolon",
+ "name_en": "Vamorolone",
+ "class_vi": "Corticosteroid phân ly",
+ "group": "Corticosteroid",
+ "group_order": 4,
+ "label": "spl-fb376f09-cf9c-42b5-b4dd-02d5bcd73211",
+ "doses": [
+  {
+   "key": "vamorolon:dmd",
+   "indication": "Loạn dưỡng cơ Duchenne",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "age": "Từ 2 tuổi",
+   "basis": "PER_DOSE",
+   "low": 6,
+   "high": 6,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_single": 300,
+   "max_unit": "mg",
+   "max_note": "Tối đa 300 mg/ngày khi trên 50 kg.",
+   "doc": "spl-fb376f09-cf9c-42b5-b4dd-02d5bcd73211",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "AGAMREE is indicated for the treatment of Duchenne muscular dystrophy (DMD) in patients 2 years of age and older. […] The recommended dosage of AGAMREE is 6 mg/kg taken orally once daily preferably with a meal, up to a maximum daily dosage of 300 mg for patients weighing more than 50 kg.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:vamorolon:hepa0",
+   "section": "drug_hepatic",
+   "text": "Suy gan nhẹ đến vừa: 2 mg/kg mỗi ngày một lần.",
+   "warning": true,
+   "doc": "spl-fb376f09-cf9c-42b5-b4dd-02d5bcd73211",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage for Hepatic Impairment",
+   "quote": "The recommended dosage of AGAMREE in patients with mild (Child-Pugh A) to moderate (Child-Pugh B) hepatic impairment is 2 mg/kg taken orally once daily preferably with a meal, up to a maximum daily dosage of 100 mg for patients weighing more than 50 kg [see Use in Specific Populations ( 8.6) and Clinical Pharmacology ( 12.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

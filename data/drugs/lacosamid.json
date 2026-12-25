@@ -1,0 +1,53 @@
+{
+ "slug": "lacosamid",
+ "name_vi": "Lacosamid",
+ "name_en": "Lacosamide",
+ "class_vi": "Chống co giật",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-614490ce-a62c-4222-8e4b-ce802cf63028",
+ "doses": [
+  {
+   "key": "lacosamid:w30",
+   "indication": "Động kinh cục bộ, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 6208,
+   "weight_min_kg": 30,
+   "weight_max_kg": 49.9,
+   "age": "30 đến dưới 50 kg",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Tăng mỗi tuần 1 mg/kg ngày hai lần; duy trì 2–4 mg/kg ngày hai lần.",
+   "doc": "spl-614490ce-a62c-4222-8e4b-ce802cf63028",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage Information",
+   "quote": "Pediatric patients weighing 30 kg to less than 50 kg | 1 mg/kg twice daily (2 mg/kg/day) | Increase by 1 mg/kg twice daily (2 mg/kg/day) every week | 2 mg/kg to 4 mg/kg twice daily (4 mg/kg/day to 8 mg/kg/day)",
+   "quote_lang": "en"
+  },
+  {
+   "key": "lacosamid:w50",
+   "indication": "Động kinh cục bộ, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 6208,
+   "weight_min_kg": 50,
+   "weight_max_kg": 150,
+   "age": "Từ 50 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "mg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Tăng mỗi tuần 50 mg ngày hai lần; duy trì đơn trị 150–200 mg ngày hai lần.",
+   "doc": "spl-614490ce-a62c-4222-8e4b-ce802cf63028",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage Information",
+   "quote": "Pediatric patients weighing at least 50 kg | 50 mg twice daily (100 mg per day) | Increase by 50 mg twice daily (100 mg per day) every week | Monotherapy**: 150 mg to 200 mg twice daily (300 mg to 400 mg per day) Adjunctive Therapy: 100 mg to 200 mg twice daily (200 mg to 400 mg per day)",
+   "quote_lang": "en"
+  }
+ ]
+}

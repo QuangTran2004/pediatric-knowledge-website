@@ -1,0 +1,69 @@
+{
+ "slug": "virus-hop-bao",
+ "kind": "PATHOGEN",
+ "name_vi": "Virus hợp bào hô hấp",
+ "name_en": "Respiratory syncytial virus",
+ "abbreviations": [
+  "RSV"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "virus-hop-bao:gp3",
+   "section": "prevention",
+   "text": "Trẻ sinh non mắc loạn sản phế quản phổi: khuyến cáo dùng kháng thể kháng virus hợp bào, tiêm hằng tháng trong 3–5 tháng mùa dịch.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 197 · BÀI 20 LOẠN SẢN PHẾ QUẢN PHỔI Ở TRẺ SINH NON › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 197,
+   "quote": "Kháng thể kháng RSV được khuyến cáo sử dụng cho trẻ sinh non mắc LSPQP, tiêm hằng tháng vào mùa dịch RSV trong thời gian từ 3-5 tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "virus-hop-bao:gp1",
+   "section": "signs",
+   "text": "Viêm phổi sơ sinh do virus hợp bào hô hấp thường có khò khè, xuất tiết mũi.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 175 · BÀI 17 VIÊM PHỔI SƠ SINH › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.2. Triệu chứng lâm sàng",
+   "page": 175,
+   "quote": "Khò khè, xuất tiết mũi gặp nhiều trong viêm phổi do virus điển hình là RSV",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "virus-hop-bao:gp2",
+   "section": "etiology",
+   "text": "Virus hợp bào hô hấp là một trong các nguyên nhân hay gặp nhất của viêm phổi cộng đồng ở trẻ em.",
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 3 · HƯỚNG DAN XỬ TRÍ VIEM PHOI CỘNG ĐÔNG Ở TRE EM",
+   "page": 3,
+   "quote": "Theo WHO, các nguyên nhân hay gặp nhất gặp là Streptococcus pneumoniae (phế cau), Haemophilus influenzae (HI) va Respiratory Synticyal Virus (RSV)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  }
+ ]
+}

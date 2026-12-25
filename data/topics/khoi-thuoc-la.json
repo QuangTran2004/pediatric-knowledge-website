@@ -1,0 +1,58 @@
+{
+ "slug": "khoi-thuoc-la",
+ "kind": "PROGNOSTIC",
+ "name_vi": "Phơi nhiễm khói thuốc lá",
+ "name_en": "Tobacco smoke exposure",
+ "synonyms_vi": [
+  "hút thuốc lá thụ động"
+ ],
+ "synonyms_en": [
+  "passive smoking"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "khoi-thuoc-la:gp2",
+   "section": "prevention",
+   "text": "Người bệnh hen nên tránh phơi nhiễm thụ động với khói thuốc lá (hướng dẫn cho người lớn và thanh thiếu niên).",
+   "doc": "qd-byt-1851-2020",
+   "locator": "tr. 23 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ HEN PH QUẢN NGƯỜI ỚN VÀ TRẺ EM ≥ 12 TUỔI › 3. ĐIỀU TRỊ HEN PH QUẢN › 3.2. Thuốc điều trị và chiến lược kiểm soát triệu chứng và giảm nguy cơ › 3.2.4. Quản lý các yếu tố nguy cơ thay đổi được khác",
+   "page": 23,
+   "quote": "Khuyến khích bệnh nhân hen tránh phơi nhiễm thụ động với khói thuốc lá",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khoi-thuoc-la:gp1",
+   "section": "nonpharm",
+   "text": "Trẻ ho gà cần tránh môi trường có khói thuốc lá, bụi, khô và tiếng ồn.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 275 · BỆNH HO GÀ › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.3. Điều trị biến chứng › 3.2.3.5. Chăm sóc",
+   "page": 275,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  }
+ ]
+}

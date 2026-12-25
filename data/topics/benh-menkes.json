@@ -1,0 +1,520 @@
+{
+ "slug": "benh-menkes",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh Menkes",
+ "name_en": "Menkes disease",
+ "synonyms_en": [
+  "Menkes syndrome",
+  "Menkes kinky hair disease"
+ ],
+ "abbreviations": [
+  "MD"
+ ],
+ "rare": true,
+ "specialties": [
+  "di-truyen-hoc-gen",
+  "than-kinh-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "565",
+  "omim": [
+   "309400"
+  ],
+  "icd10": [
+   "E83.0"
+  ],
+  "mesh": [
+   "D007706"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.5",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:15902550"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.33",
+   "where": "Europe",
+   "sources": [
+    "PMID:1999344"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.28",
+   "where": "JAPAN",
+   "sources": [
+    "PMID:15902550"
+   ]
+  }
+ ],
+ "onset": [
+  "Neonatal"
+ ],
+ "inheritance": [
+  "X-linked recessive"
+ ],
+ "definition": "A rare congenital disorder of copper metabolism with severe multisystemic manifestations that are primarily characterized by progressive neurodegeneration and marked connective tissue anomalies. A pathognomonic feature is the typical sparse, abnormal steely hair.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "benh-menkes:ab97520",
+   "section": "definition",
+   "text": "Bệnh chuyển hóa đồng hiếm gặp, đa cơ quan, tiến triển, di truyền lặn liên kết X.",
+   "doc": "pmid-32809752",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-menkes:ab97524",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Từ đầu năm 2026, FDA phê duyệt đồng histidinat tiêm dưới da là điều trị đầu tiên cho trẻ em; nhận biết sớm càng quan trọng (câu trích không nêu liều).",
+   "doc": "pmid-32809752",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-menkes:ab97521",
+   "section": "prognosis",
+   "text": "Thường diễn biến nặng, tử vong ở tuổi nhỏ.",
+   "warning": true,
+   "doc": "pmid-32809752",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002045",
+   "kind": "PHENOTYPE",
+   "en": "Hypothermia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002017",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn và nôn",
+   "en": "Nausea and vomiting",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002376",
+   "kind": "PHENOTYPE",
+   "vi": "Thoái triển phát triển",
+   "en": "Developmental regression",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002072",
+   "kind": "PHENOTYPE",
+   "vi": "Múa giật",
+   "en": "Chorea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001257",
+   "kind": "PHENOTYPE",
+   "vi": "Co cứng",
+   "en": "Spasticity",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001252",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm trương lực cơ",
+   "en": "Hypotonia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000023",
+   "kind": "PHENOTYPE",
+   "vi": "Thoát vị bẹn",
+   "en": "Inguinal hernia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006487",
+   "kind": "PHENOTYPE",
+   "vi": "Cong xương dài",
+   "en": "Bowing of the long bones",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001537",
+   "kind": "PHENOTYPE",
+   "vi": "Thoát vị rốn",
+   "en": "Umbilical hernia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002024",
+   "kind": "PHENOTYPE",
+   "vi": "Kém hấp thu",
+   "en": "Malabsorption",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000252",
+   "kind": "PHENOTYPE",
+   "vi": "Đầu nhỏ",
+   "en": "Microcephaly",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001276",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng trương lực cơ",
+   "en": "Hypertonia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000939",
+   "kind": "PHENOTYPE",
+   "vi": "Loãng xương",
+   "en": "Osteoporosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000293",
+   "kind": "PHENOTYPE",
+   "vi": "Má phính",
+   "en": "Full cheeks",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001943",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ đường huyết",
+   "en": "Hypoglycemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010318",
+   "kind": "PHENOTYPE",
+   "en": "Aplasia/Hypoplasia of the abdominal wall musculature",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100790",
+   "kind": "PHENOTYPE",
+   "en": "Hernia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000944",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal metaphysis morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001072",
+   "kind": "PHENOTYPE",
+   "en": "Thickened skin",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000774",
+   "kind": "PHENOTYPE",
+   "vi": "Lồng ngực hẹp",
+   "en": "Narrow chest",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000269",
+   "kind": "PHENOTYPE",
+   "en": "Prominent occiput",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000958",
+   "kind": "PHENOTYPE",
+   "vi": "Da khô",
+   "en": "Dry skin",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000767",
+   "kind": "PHENOTYPE",
+   "vi": "Lõm ngực",
+   "en": "Pectus excavatum",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001511",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển trong tử cung",
+   "en": "Intrauterine growth retardation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000987",
+   "kind": "PHENOTYPE",
+   "en": "Atypical scarring of skin",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000347",
+   "kind": "PHENOTYPE",
+   "vi": "Cằm nhỏ",
+   "en": "Micrognathia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000298",
+   "kind": "PHENOTYPE",
+   "en": "Mask-like facies",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001382",
+   "kind": "PHENOTYPE",
+   "vi": "Khớp quá mềm dẻo",
+   "en": "Joint hypermobility",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005599",
+   "kind": "PHENOTYPE",
+   "vi": "Tóc nhạt màu",
+   "en": "Hypopigmentation of hair",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008070",
+   "kind": "PHENOTYPE",
+   "vi": "Tóc thưa",
+   "en": "Sparse hair",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002754",
+   "kind": "PHENOTYPE",
+   "en": "Osteomyelitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100806",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007420",
+   "kind": "PHENOTYPE",
+   "en": "Spontaneous hematomas",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002170",
+   "kind": "PHENOTYPE",
+   "en": "Intracranial hemorrhage",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000015",
+   "kind": "PHENOTYPE",
+   "en": "Bladder diverticulum",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005344",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the carotid arteries",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000934",
+   "kind": "PHENOTYPE",
+   "en": "Chondrocalcinosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006579",
+   "kind": "PHENOTYPE",
+   "en": "Prolonged neonatal jaundice",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000974",
+   "kind": "PHENOTYPE",
+   "en": "Hyperextensible skin",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005293",
+   "kind": "PHENOTYPE",
+   "en": "Venous insufficiency",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002645",
+   "kind": "PHENOTYPE",
+   "en": "Wormian bones",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000174",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal palate morphology",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002224",
+   "kind": "PHENOTYPE",
+   "en": "Woolly hair",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002617",
+   "kind": "PHENOTYPE",
+   "en": "Dilatation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000708",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi bất thường",
+   "en": "Atypical behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008872",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuôi ăn ở trẻ nhũ nhi",
+   "en": "Feeding difficulties in infancy",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002239",
+   "kind": "PHENOTYPE",
+   "vi": "Xuất huyết tiêu hóa",
+   "en": "Gastrointestinal hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002757",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent fractures",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100545",
+   "kind": "PHENOTYPE",
+   "en": "Arterial stenosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100777",
+   "kind": "PHENOTYPE",
+   "en": "Exostoses",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008368",
+   "kind": "PHENOTYPE",
+   "en": "Tarsal synostosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-atp7a",
+   "kind": "GENE",
+   "en": "ATP7A"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "benh-legg-calve-perthes",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh Legg-Calvé-Perthes",
+ "name_en": "Legg-Calvé-Perthes disease",
+ "synonyms_vi": [
+  "hoại tử chỏm xương đùi"
+ ],
+ "synonyms_en": [
+  "Perthes disease",
+  "Osteochondrosis of the capital femoral epiphysis",
+  "Aseptic necrosis of the capital femoral epiphysis"
+ ],
+ "rare": true,
+ "specialties": [
+  "chinh-hinh-nhi"
+ ],
+ "codes": {
+  "orpha": "2380",
+  "omim": [
+   "150600"
+  ],
+  "icd10": [
+   "M91.1"
+  ],
+  "mesh": [
+   "D007873"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.0",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:22223709"
+   ]
+  }
+ ],
+ "onset": [
+  "Childhood"
+ ],
+ "inheritance": [
+  "Autosomal dominant",
+  "Multigenic/multifactorial"
+ ],
+ "definition": "A rare osteochondrosis characterized by uni- or bilateral avascular necrosis (AVN) of the femoral head in children.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "benh-legg-calve-perthes:ab06022",
+   "section": "clinical",
+   "text": "Đi khập khiễng, đau háng hoặc bẹn, có khi đau lan xuống gối, hạn chế dạng và xoay trong khớp háng.",
+   "doc": "pmid-30020602",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-legg-calve-perthes:ab06020",
+   "section": "definition",
+   "text": "Hoại tử vô mạch vô căn chỏm xương đùi ở trẻ em.",
+   "doc": "pmid-30020602",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-legg-calve-perthes:ab06021",
+   "section": "epidemiology",
+   "text": "Thường gặp nhất ở trẻ 4–10 tuổi, nam nhiều hơn rõ rệt.",
+   "doc": "pmid-30020602",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-legg-calve-perthes:ab06027",
+   "section": "treatment_goals",
+   "text": "Mục tiêu là để chỏm xương đùi lành ở dạng cầu, khớp tốt với ổ cối.",
+   "doc": "pmid-30020602",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tuổi xương",
+   "en": "Delayed skeletal maturation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010885",
+   "kind": "PHENOTYPE",
+   "en": "Avascular necrosis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000164",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the dentition",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004322",
+   "kind": "PHENOTYPE",
+   "vi": "Tầm vóc thấp",
+   "en": "Short stature",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003202",
+   "kind": "PHENOTYPE",
+   "vi": "Teo cơ",
+   "en": "Skeletal muscle atrophy",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001373",
+   "kind": "PHENOTYPE",
+   "en": "Joint dislocation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100773",
+   "kind": "PHENOTYPE",
+   "en": "Cartilage destruction",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-col2a1",
+   "kind": "GENE",
+   "en": "COL2A1"
+  }
+ ]
+}

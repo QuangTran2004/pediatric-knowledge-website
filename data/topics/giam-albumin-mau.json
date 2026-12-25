@@ -1,0 +1,49 @@
+{
+ "slug": "giam-albumin-mau",
+ "kind": "LAB",
+ "name_vi": "Giảm albumin máu",
+ "name_en": "Hypoalbuminemia",
+ "synonyms_en": [
+  "hypoalbuminaemia"
+ ],
+ "specialties": [
+  "than-nhi",
+  "gan-mat-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "giam-albumin-mau:gp2",
+   "section": "risk",
+   "text": "Albumin máu dưới 3 g/dL là một yếu tố nguy cơ ngộ độc thần kinh do bilirubin ở trẻ sơ sinh vàng da từ 35 tuần.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 240 · BÀI 24 VÀNG DA SƠ SINH PHẦN A- VÀNG DA TĂNG BILIRUBIN GIÁN TIẾP › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.1. Cấp khám bệnh, chữa bệnh ban đầu",
+   "page": 240,
+   "quote": "Chỉ định chiếu đèn ở trẻ ≥ 35 tuần có yếu tố nguy cơ ngộ độc thần kinh Yếu tố nguy cơ bao gồm: tan máu miễn dịch, thiếu men G6PD, tình trạng không ổn định trong 24 giờ trước đó, nhiễm khuẩn huyết, albumin máu < 3g/dL",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-albumin-mau:gp1",
+   "section": "labs",
+   "text": "Hội chứng thận hư do bệnh cầu thận thay đổi tối thiểu: albumin máu dưới 30 g/L.",
+   "doc": "qd-byt-2388-2024",
+   "locator": "tr. 152 · BỆNH CẦU THẬN THAY ĐỔI TỐI THIỂU › 3. CHẨN ĐOÁN › 3.2. Cận lâm sàng",
+   "page": 152,
+   "quote": "Sinh hoá máu: albumin < 30 g/L",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  }
+ ]
+}

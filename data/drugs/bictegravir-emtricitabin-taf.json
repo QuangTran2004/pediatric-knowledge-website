@@ -1,0 +1,66 @@
+{
+ "slug": "bictegravir-emtricitabin-taf",
+ "name_vi": "Bictegravir/emtricitabin/tenofovir alafenamid",
+ "name_en": "Bictegravir",
+ "class_vi": "Phác đồ HIV một viên",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo viêm gan B bùng phát nặng khi ngừng thuốc.",
+ "label": "spl-664cb8f0-1f65-441b-b0d9-ba3d798be309",
+ "doses": [
+  {
+   "key": "bictegravir-emtricitabin-taf:w14",
+   "indication": "HIV",
+   "route": "Uống, viên 30 mg/120 mg/15 mg",
+   "age_min_days": 29,
+   "age_max_days": 6573,
+   "weight_min_kg": 14,
+   "weight_max_kg": 24.99,
+   "age": "14 đến dưới 25 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "viên",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định theo cân nặng; thanh thải creatinin từ 30 ml/phút.",
+   "doc": "spl-664cb8f0-1f65-441b-b0d9-ba3d798be309",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage in Pediatric Patients Weighing at Least 14 kg to Less than 25 kg",
+   "quote": "The recommended dosage of BIKTARVY is one tablet containing 30 mg of BIC, 120 mg of FTC, and 15 mg of TAF taken orally once daily with or without food in: […] pediatric patients weighing at least 14 kg to less than 25 kg with an estimated creatinine clearance greater than or equal to 30 mL/min",
+   "quote_lang": "en"
+  },
+  {
+   "key": "bictegravir-emtricitabin-taf:w25",
+   "indication": "HIV",
+   "route": "Uống, viên 50 mg/200 mg/25 mg",
+   "age_min_days": 29,
+   "age_max_days": 6573,
+   "weight_min_kg": 25,
+   "age": "Từ 25 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "viên",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định theo cân nặng; thanh thải creatinin từ 30 ml/phút.",
+   "doc": "spl-664cb8f0-1f65-441b-b0d9-ba3d798be309",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage in Adults and Pediatric Patients Weighing at Least 25 kg",
+   "quote": "The recommended dosage of BIKTARVY is one tablet containing 50 mg of BIC, 200 mg of FTC, and 25 mg of TAF taken orally once daily with or without food […] adults and pediatric patients weighing at least 25 kg with an estimated creatinine clearance greater than or equal to 30 mL/min",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:bictegravir-emtricitabin-taf:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhiễm HIV từ 14 kg: viên 30 mg/120 mg/15 mg cho 14 đến dưới 25 kg và viên 50 mg/200 mg/25 mg từ 25 kg, mỗi ngày một lần.",
+   "doc": "spl-664cb8f0-1f65-441b-b0d9-ba3d798be309",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage in Adults and Pediatric Patients Weighing at Least 25 kg",
+   "quote": "The recommended dosage of BIKTARVY is one tablet containing 50 mg of BIC, 200 mg of FTC, and 25 mg of TAF taken orally once daily with or without food in [see Dosage and Administration (2.4)]: […] adults and pediatric patients weighing at least 25 kg with an estimated creatinine clearance greater than or equal to 30 mL/min; or […] The recommended dosage of BIKTARVY is one tablet containing 30 mg of BIC, 120 mg of FTC, and 15 mg of TAF taken orally once daily with or without food in: […] pediatric patients weighing at least 14 kg to less than 25 kg with an estimated creatinine clearance greater than or equal to 30 mL/min [see Use in Specific Populations (8.4, 8.6), and Clinical Pharmacology (12.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

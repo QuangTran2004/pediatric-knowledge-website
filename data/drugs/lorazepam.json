@@ -1,0 +1,35 @@
+{
+ "slug": "lorazepam",
+ "name_vi": "Lorazepam",
+ "name_en": "Lorazepam",
+ "class_vi": "Benzodiazepin",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Dạng tiêm chứa benzyl alcohol.",
+ "label": "spl-5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+ "claims": [
+  {
+   "key": "drug:lorazepam:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA: an toàn và hiệu quả trong trạng thái động kinh ở trẻ em chưa được xác lập, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+   "locator": "PRECAUTIONS › Pediatric Use › STATUS EPILEPTICUS",
+   "quote": "The safety and effectiveness of ATIVAN for status epilepticus have not been established in pediatric patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lorazepam:prec1",
+   "section": "drug_precaution",
+   "text": "Thử nghiệm so với diazepam ở 273 trẻ không chứng minh được hiệu quả của lorazepam trong trạng thái động kinh.",
+   "warning": true,
+   "doc": "spl-5fc0e987-61c9-40c4-b0d5-fcea07c8733e",
+   "locator": "PRECAUTIONS › Pediatric Use › STATUS EPILEPTICUS",
+   "quote": "Open-label studies described in the medical literature included 273 pediatric patients; the age range was from a few hours old to 18 years of age.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

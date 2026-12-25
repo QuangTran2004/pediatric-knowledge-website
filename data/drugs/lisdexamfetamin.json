@@ -1,0 +1,45 @@
+{
+ "slug": "lisdexamfetamin",
+ "name_vi": "Lisdexamfetamin",
+ "name_en": "Lisdexamfetamine",
+ "class_vi": "Kích thích thần kinh trung ương",
+ "group": "Tâm thần",
+ "group_order": 17,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo nguy cơ lạm dụng và nghiện.",
+ "label": "spl-704e4378-ca83-445c-8b45-3cfa51c1ecad",
+ "doses": [
+  {
+   "key": "lisdexamfetamin:start",
+   "indication": "Tăng động giảm chú ý, liều khởi đầu",
+   "route": "Uống buổi sáng",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "age": "Từ 6 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 30,
+   "high": 30,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Tối đa 70 mg mỗi ngày.",
+   "doc": "spl-704e4378-ca83-445c-8b45-3cfa51c1ecad",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Dosage for Treatment of ADHD",
+   "quote": "The recommended starting dosage in adults and pediatric patients 6 years and older is 30 mg once daily in the morning. […] Dosage may be adjusted in increments of 10 mg or 20 mg at approximately weekly intervals up to maximum recommended dosage of 70 mg once daily [see Clinical Studies (14.1)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:lisdexamfetamin:rena0",
+   "section": "drug_renal",
+   "text": "Suy thận nặng: không quá 50 mg mỗi ngày.",
+   "warning": true,
+   "doc": "spl-704e4378-ca83-445c-8b45-3cfa51c1ecad",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Dosage in Patients with Renal Impairment",
+   "quote": "In patients with severe renal impairment (GFR 15 to <30 mL/min/1.73 m^2), the maximum dosage should not exceed 50 mg once daily.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

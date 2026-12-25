@@ -1,0 +1,138 @@
+{
+ "slug": "lamotrigin",
+ "name_vi": "Lamotrigin",
+ "name_en": "Lamotrigine",
+ "synonyms_en": [
+  "lamictal"
+ ],
+ "class_vi": "Thuốc chống động kinh",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo ban da nặng đe dọa tính mạng. Nguy cơ có thể tăng khi dùng cùng valproat, khởi đầu hoặc tăng liều quá nhanh.",
+ "label": "spl-a9a4309e-fe43-4a26-a30f-c6577d650336",
+ "doses": [
+  {
+   "key": "lamotrigin:val12",
+   "indication": "Động kinh, phối hợp – đang dùng valproat, tuần 1–2",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 4383,
+   "age": "2–12 tuổi",
+   "basis": "PER_DAY",
+   "low": 0.15,
+   "high": 0.15,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 2,
+   "max_note": "Làm tròn xuống viên nguyên gần nhất; không khởi đầu cao hơn.",
+   "doc": "spl-a9a4309e-fe43-4a26-a30f-c6577d650336",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Epilepsy-Adjunctive Therapy",
+   "quote": "Weeks 1 and 2 […] 0.15 mg/kg/day in 1 or 2 divided doses, rounded down to the nearest whole tablet",
+   "quote_lang": "en"
+  },
+  {
+   "key": "lamotrigin:val34",
+   "indication": "Động kinh, phối hợp – đang dùng valproat, tuần 3–4",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 4383,
+   "age": "2–12 tuổi",
+   "basis": "PER_DAY",
+   "low": 0.3,
+   "high": 0.3,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 2,
+   "max_note": "Làm tròn xuống viên nguyên gần nhất. Duy trì tối đa 200 mg/ngày.",
+   "doc": "spl-a9a4309e-fe43-4a26-a30f-c6577d650336",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Epilepsy-Adjunctive Therapy",
+   "quote": "Weeks 3 and 4 […] 0.3 mg/kg/day in 1 or 2 divided doses, rounded down to the nearest whole tablet […] 1 to 5 mg/kg/day (maximum 200 mg/day in 1 or 2 divided doses)",
+   "quote_lang": "en"
+  },
+  {
+   "key": "lamotrigin:none12",
+   "indication": "Động kinh, phối hợp – không dùng valproat và không dùng thuốc cảm ứng enzym, tuần 1–2",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 4383,
+   "age": "2–12 tuổi",
+   "basis": "PER_DAY",
+   "low": 0.3,
+   "high": 0.3,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 2,
+   "max_note": "Làm tròn xuống viên nguyên gần nhất. Duy trì tối đa 300 mg/ngày.",
+   "doc": "spl-a9a4309e-fe43-4a26-a30f-c6577d650336",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Epilepsy-Adjunctive Therapy",
+   "quote": "In Patients NOT TAKING Carbamazepine, Phenytoin, Phenobarbital, Primidone […] 0.3 mg/kg/day in 1 or 2 divided doses, rounded down to the nearest whole tablet […] (maximum 300 mg/day in 2 divided doses)",
+   "quote_lang": "en"
+  },
+  {
+   "key": "lamotrigin:ind12",
+   "indication": "Động kinh, phối hợp – đang dùng carbamazepin, phenytoin, phenobarbital hoặc primidon, không dùng valproat, tuần 1–2",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 4383,
+   "age": "2–12 tuổi",
+   "basis": "PER_DAY",
+   "low": 0.6,
+   "high": 0.6,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Làm tròn xuống viên nguyên gần nhất. Duy trì tối đa 400 mg/ngày.",
+   "doc": "spl-a9a4309e-fe43-4a26-a30f-c6577d650336",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Epilepsy-Adjunctive Therapy",
+   "quote": "0.6 mg/kg/day in 2 divided doses, rounded down to the nearest whole tablet […] (maximum 400 mg/day in 2 divided doses)",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:lamotrigin:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi từng quá mẫn với thuốc (ban, phù mạch, mày đay cấp, ngứa lan rộng, loét niêm mạc).",
+   "warning": true,
+   "doc": "spl-a9a4309e-fe43-4a26-a30f-c6577d650336",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "contraindicated in patients who have demonstrated hypersensitivity (e.g., rash, angioedema, acute urticaria, extensive pruritus, mucosal ulceration) to the drug or its ingredients",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lamotrigin:when",
+   "section": "drug_monitoring",
+   "text": "Gần như mọi ban da đe dọa tính mạng xảy ra trong 2–8 tuần đầu điều trị.",
+   "warning": true,
+   "doc": "spl-a9a4309e-fe43-4a26-a30f-c6577d650336",
+   "locator": "WARNING: SERIOUS SKIN RASHES",
+   "quote": "Nearly all cases of life-threatening rashes caused by lamotrigine have occurred within 2 to 8 weeks of treatment initiation.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lamotrigin:rash",
+   "section": "drug_precaution",
+   "text": "Có thể gây ban da nặng phải nhập viện và ngừng thuốc, gồm hội chứng Stevens-Johnson.",
+   "warning": true,
+   "doc": "spl-a9a4309e-fe43-4a26-a30f-c6577d650336",
+   "locator": "WARNING: SERIOUS SKIN RASHES",
+   "quote": "Lamotrigine can cause serious rashes requiring hospitalization and discontinuation of treatment. The incidence of these rashes, which have included Stevens-Johnson syndrome",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  }
+ ]
+}

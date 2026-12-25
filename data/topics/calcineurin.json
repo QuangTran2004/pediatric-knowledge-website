@@ -1,0 +1,49 @@
+{
+ "slug": "calcineurin",
+ "kind": "DRUG_CLASS",
+ "name_vi": "Thuốc ức chế calcineurin",
+ "name_en": "Calcineurin inhibitors",
+ "synonyms_en": [
+  "tacrolimus",
+  "cyclosporin"
+ ],
+ "abbreviations": [
+  "CNI"
+ ],
+ "specialties": [
+  "than-nhi",
+  "duoc-lam-sang-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "calcineurin:ab442101",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Nhóm thuốc ức chế miễn dịch dùng trong nhiều bệnh tự miễn như viêm thận lupus và trong ghép tạng đặc.",
+   "doc": "pmid-32644421",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-da-co-dia",
+   "kind": "DISEASE",
+   "vi": "Viêm da cơ địa",
+   "en": "Atopic dermatitis",
+   "curated": true
+  }
+ ]
+}

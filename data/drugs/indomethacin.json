@@ -1,0 +1,108 @@
+{
+ "slug": "indomethacin",
+ "name_vi": "Indomethacin",
+ "name_en": "Indomethacin",
+ "synonyms_en": [
+  "indometacin"
+ ],
+ "class_vi": "Thuốc kháng viêm không steroid",
+ "group": "Sơ sinh",
+ "group_order": 12,
+ "high_alert": true,
+ "high_alert_basis": "Đếm lượng nước tiểu trước mỗi liều. Không dùng khi tiểu dưới 0,6 mL/kg/giờ, đang chảy máu, nghi viêm ruột hoại tử hoặc tim bẩm sinh phụ thuộc ống động mạch.",
+ "conflict": "Bộ Y tế 2025 dùng ibuprofen hoặc paracetamol để đóng ống động mạch và không khuyến cáo dự phòng bằng indomethacin sớm sau sinh. Các liều dưới đây lấy từ nhãn Hoa Kỳ.",
+ "label": "spl-ec482425-358c-4500-8f5d-79c1379c1fa8",
+ "doses": [
+  {
+   "key": "indomethacin:us1",
+   "indication": "Đóng ống động mạch ở trẻ đẻ non, dưới 48 giờ tuổi, liều thứ nhất",
+   "route": "Tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 1,
+   "age": "Dưới 48 giờ tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.2,
+   "high": 0.2,
+   "unit": "mg/kg",
+   "max_note": "Nhãn không nêu mức trần ngoài ba liều này.",
+   "duration": "Ba liều theo nhãn",
+   "doc": "spl-ec482425-358c-4500-8f5d-79c1379c1fa8",
+   "locator": "2 DOSAGE AND ADMINISTRATION",
+   "quote": "AGE at 1st dose | DOSAGE (mg/kg) […] Less than 48 hours | 1st 0.2 | 2nd 0.1 | 3rd 0.1",
+   "quote_lang": "en"
+  },
+  {
+   "key": "indomethacin:us2",
+   "indication": "Đóng ống động mạch ở trẻ đẻ non, 2–7 ngày tuổi, cả ba liều",
+   "route": "Tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 2,
+   "age_max_days": 7,
+   "age": "2–7 ngày tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.2,
+   "high": 0.2,
+   "unit": "mg/kg",
+   "max_note": "Nhãn không nêu mức trần ngoài ba liều này.",
+   "duration": "Ba liều theo nhãn",
+   "doc": "spl-ec482425-358c-4500-8f5d-79c1379c1fa8",
+   "locator": "2 DOSAGE AND ADMINISTRATION",
+   "quote": "AGE at 1st dose | DOSAGE (mg/kg) […] 2 to 7 days | 0.2 | 0.2 | 0.2",
+   "quote_lang": "en"
+  },
+  {
+   "key": "indomethacin:us3",
+   "indication": "Đóng ống động mạch ở trẻ đẻ non, trên 7 ngày tuổi",
+   "route": "Tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 8,
+   "age_max_days": 28,
+   "age": "Trên 7 ngày tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.2,
+   "high": 0.25,
+   "unit": "mg/kg",
+   "max_note": "Nhãn không nêu mức trần ngoài ba liều này.",
+   "duration": "Ba liều theo nhãn",
+   "doc": "spl-ec482425-358c-4500-8f5d-79c1379c1fa8",
+   "locator": "2 DOSAGE AND ADMINISTRATION",
+   "quote": "AGE at 1st dose | DOSAGE (mg/kg) […] Over 7 days | 0.2 | 0.25 | 0.25",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:indomethacin:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi nhiễm trùng chưa điều trị, đang chảy máu, giảm tiểu cầu hoặc rối loạn đông máu, nghi viêm ruột hoại tử, suy thận đáng kể, hoặc tim bẩm sinh cần ống động mạch mở.",
+   "warning": true,
+   "doc": "spl-ec482425-358c-4500-8f5d-79c1379c1fa8",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "With proven or suspected infection that is untreated […] Who are bleeding, especially those with active intracranial hemorrhage or gastrointestinal bleeding […] With thrombocytopenia or coagulation defects […] With or who are suspected of having necrotizing enterocolitis […] With significant impairment of renal function […] With congenital heart disease in whom patency of the ductus arteriosus is necessary",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:indomethacin:us",
+   "section": "drug_dosing_note",
+   "text": "Nhãn Hoa Kỳ, ba liều lần lượt: dưới 48 giờ tuổi 0,2 – 0,1 – 0,1 mg/kg; 2–7 ngày 0,2 – 0,2 – 0,2 mg/kg; trên 7 ngày 0,2 – 0,25 – 0,25 mg/kg.",
+   "doc": "spl-ec482425-358c-4500-8f5d-79c1379c1fa8",
+   "locator": "2 DOSAGE AND ADMINISTRATION",
+   "quote": "Less than 48 hours | 1st 0.2 | 2nd 0.1 | 3rd 0.1 […] 2 to 7 days | 0.2 | 0.2 | 0.2 […] Over 7 days | 0.2 | 0.25 | 0.25",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:indomethacin:dil",
+   "section": "drug_preparation",
+   "text": "Chỉ pha bằng dung môi không có chất bảo quản: benzyl alcohol gây độc cho trẻ sơ sinh.",
+   "warning": true,
+   "doc": "spl-ec482425-358c-4500-8f5d-79c1379c1fa8",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Directions for Use",
+   "quote": "Benzyl alcohol as a preservative has been associated with toxicity in neonates. Therefore, do not use diluents that contain preservatives.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

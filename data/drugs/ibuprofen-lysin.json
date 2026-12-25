@@ -1,0 +1,64 @@
+{
+ "slug": "ibuprofen-lysin",
+ "name_vi": "Ibuprofen lysin",
+ "name_en": "Ibuprofen lysine",
+ "class_vi": "Chống viêm không steroid",
+ "group": "Sơ sinh",
+ "group_order": 12,
+ "label": "spl-6f5ede6f-b0b7-4fc8-969e-652f60ead047",
+ "doses": [
+  {
+   "key": "ibuprofen-lysin:pda1",
+   "indication": "Đóng ống động mạch ở trẻ đẻ non, liều đầu",
+   "route": "Truyền tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ đẻ non 500–1500 g, không quá 32 tuần tuổi thai",
+   "basis": "PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Tính theo cân nặng lúc sinh; chỉ một liều đầu.",
+   "doc": "spl-6f5ede6f-b0b7-4fc8-969e-652f60ead047",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "NeoProfen is indicated to close a clinically significant patent ductus arteriosus (PDA) in premature infants weighing between 500 and 1500 g, who are no more than 32 weeks gestational age when usual medical management (e.g., fluid restriction, diuretics, respiratory support, etc.) is ineffective. […] An initial dose of 10 mg per kilogram is followed by two doses of 5 mg per kilogram each, after 24 and 48 hours. […] All doses should be based on birth weight.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "ibuprofen-lysin:pda2",
+   "indication": "Đóng ống động mạch ở trẻ đẻ non, liều 2 và 3",
+   "route": "Truyền tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ đẻ non 500–1500 g, không quá 32 tuần tuổi thai",
+   "basis": "PER_DOSE",
+   "low": 5,
+   "high": 5,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Sau liều đầu 24 và 48 giờ; tính theo cân nặng lúc sinh.",
+   "doc": "spl-6f5ede6f-b0b7-4fc8-969e-652f60ead047",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "NeoProfen is indicated to close a clinically significant patent ductus arteriosus (PDA) in premature infants weighing between 500 and 1500 g, who are no more than 32 weeks gestational age when usual medical management (e.g., fluid restriction, diuretics, respiratory support, etc.) is ineffective. […] An initial dose of 10 mg per kilogram is followed by two doses of 5 mg per kilogram each, after 24 and 48 hours. […] All doses should be based on birth weight.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ibuprofen-lysin:prec0",
+   "section": "drug_precaution",
+   "text": "Vô niệu hoặc thiểu niệu rõ (dưới 0,6 mL/kg/giờ) thì không cho liều tiếp theo.",
+   "warning": true,
+   "doc": "spl-6f5ede6f-b0b7-4fc8-969e-652f60ead047",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dose",
+   "quote": "If anuria or marked oliguria (urinary output <0.6 mL/kg/hr) is evident at the scheduled time of the second or third dose of NeoProfen, no additional dosage should be given until laboratory studies indicate that renal function has returned to normal.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

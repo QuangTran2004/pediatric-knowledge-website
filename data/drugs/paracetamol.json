@@ -1,0 +1,117 @@
+{
+ "slug": "paracetamol",
+ "name_vi": "Paracetamol",
+ "name_en": "Acetaminophen (paracetamol)",
+ "synonyms_en": [
+  "Acetaminophen",
+  "APAP",
+  "paracetamol"
+ ],
+ "class_vi": "Giảm đau, hạ sốt",
+ "group": "Hạ sốt, giảm đau",
+ "group_order": 0,
+ "doses": [
+  {
+   "key": "paracetamol:dengue",
+   "indication": "Hạ sốt trong sốt xuất huyết Dengue",
+   "route": "Uống",
+   "age_min_days": 28,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 10,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 4,
+   "per_day_max": 6,
+   "max_single": 1000,
+   "max_daily": 4000,
+   "max_unit": "mg",
+   "max_daily_per_kg": 60,
+   "max_note": "Không quá 60 mg/kg/24 giờ. Mức trần tuyệt đối lấy theo liều người lớn trong cùng tài liệu: 1 g/lần, 4 g/ngày.",
+   "doc": "qd-byt-3848-2026",
+   "locator": "tr. 16 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ SỐT XUẤT HUYẾT DENGUE › 3. ĐIỀU TRỊ › 3.1. Điều trị sốt xuất huyết Dengue › 3.1.2. Điều trị triệu chứng",
+   "page": 16,
+   "quote": "Thuốc hạ nhiệt chỉ được dùng là paracetamol đơn chất, liều dùng từ 10 - 15 mg/kg/lần (người lớn 500 mg – 1 g/lần), cách nhau mỗi 4 - 6 giờ […] Tổng liều paracetamol không quá 60 mg/kg/24 giờ, người lớn không quá 4 g/ngày.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "paracetamol:cogiat",
+   "indication": "Hạ sốt ở trẻ co giật do sốt",
+   "route": "Uống hoặc đặt hậu môn",
+   "age_min_days": 28,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 15,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 4,
+   "per_day_max": 6,
+   "max_daily_per_kg": 60,
+   "max_note": "Không quá 60 mg/kg/24 giờ; đoạn trích không nêu mức trần tuyệt đối.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 4. ĐIỀU TRỊ › 4.1. Điều trị trong đợt sốt",
+   "page": 457,
+   "quote": "hạ sốt bằng Paracetamol 15 mg/kg/1 lần, uống hoặc đặt hậu môn, nhắc lại sau 4-6 giờ (nếu vẫn sốt), nhưng không được quá 60 mg/kg/24 h",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "paracetamol:vnpda",
+   "indication": "Đóng ống động mạch ở trẻ đẻ non",
+   "route": "Tĩnh mạch hoặc uống",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh đẻ non",
+   "basis": "PER_DOSE",
+   "low": 15,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 4,
+   "per_day_max": 4,
+   "max_daily_per_kg": 60,
+   "max_note": "Tổng liều 60 mg/kg/ngày.",
+   "duration": "3 ngày",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 213 · BÀI 22 CÒN ỐNG ĐỘNG MẠCH Ở TRẺ ĐẺ NON › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.2. Cấp khám bệnh, chữa bệnh cơ bản",
+   "page": 213,
+   "quote": "Tiêm tĩnh mạch hoặc uống với liều 15 mg/kg mỗi 6 giờ (tổng liều 60 mg/kg/ ngày) x 3 ngày",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:paracetamol:od",
+   "section": "drug_dosing_note",
+   "text": "Trong sốt xuất huyết Dengue chỉ dùng paracetamol đơn chất để hạ sốt.",
+   "warning": true,
+   "doc": "qd-byt-3848-2026",
+   "locator": "tr. 16 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ SỐT XUẤT HUYẾT DENGUE › 3. ĐIỀU TRỊ › 3.1. Điều trị sốt xuất huyết Dengue › 3.1.2. Điều trị triệu chứng",
+   "page": 16,
+   "quote": "Thuốc hạ nhiệt chỉ được dùng là paracetamol đơn chất",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "co-giat-do-sot",
+   "kind": "DISEASE",
+   "vi": "Co giật do sốt",
+   "en": "Febrile seizures",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "con-ong-dong-mach",
+   "kind": "DISEASE",
+   "vi": "Còn ống động mạch",
+   "en": "Patent ductus arteriosus",
+   "curated": true
+  }
+ ]
+}

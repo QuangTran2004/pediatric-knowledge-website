@@ -1,0 +1,157 @@
+{
+ "slug": "suy-tim",
+ "kind": "DISEASE",
+ "name_vi": "Suy tim",
+ "name_en": "Heart failure",
+ "specialties": [
+  "tim-mach-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "suy-tim:vn32",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Ứ trệ tuần hoàn hệ thống: gan to, phù chân hoặc mặt, tĩnh mạch cổ nổi, khó thở phải ngồi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294",
+   "page": 294,
+   "quote": "Ứ trệ tuần hoàn hệ thống: gan to, phù chân hoặc mặt, tĩnh mạch cổ nổi, khó thở phải ngồi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:vn33",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Phù phổi: khó thở, ho, ran phổi, khạc bọt hồng.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294",
+   "page": 294,
+   "quote": "Phù phổi: khó thở, ho, ran phổi, khạc bọt hồng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:vn34",
+   "section": "criteria",
+   "dimension": "severity",
+   "text": "Da xanh, tím tái, tụt huyết áp (dấu hiệu nặng).",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294",
+   "page": 294,
+   "quote": "Da xanh, tím tái, tụt huyết áp (dấu hiệu nặng)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:vn0",
+   "section": "definition",
+   "text": "Suy tim là tình trạng tim không đủ khả năng bơm máu để đáp ứng nhu cầu chuyển hóa của các mô trong cơ thể.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 293",
+   "page": 293,
+   "quote": "Suy tim là tình trạng tim không đủ khả năng bơm máu để đáp ứng nhu cầu chuyển hóa của các mô trong cơ thể",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:vn48",
+   "section": "nonpharm",
+   "dimension": "oxygen",
+   "text": "Thở oxy ẩm qua canulla, nếu có phù phổi phải thở CPAP hoặc thở máy.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294",
+   "page": 294,
+   "quote": "Thở oxy ẩm qua canulla, nếu có phù phổi phải thở CPAP hoặc thở máy",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:vn44",
+   "section": "treatment_goals",
+   "text": "Điều trị nguyên nhân và yếu tố thúc đẩy.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294",
+   "page": 294,
+   "quote": "Điều trị nguyên nhân và yếu tố thúc đẩy",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:ab89150",
+   "section": "prognosis",
+   "text": "Suy tim ở trẻ em do bệnh cơ tim, bệnh tim mắc phải hoặc tim bẩm sinh có tỷ lệ bệnh tật và tử vong đáng kể.",
+   "warning": true,
+   "doc": "pmid-40838915",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "con-ong-dong-mach",
+   "kind": "DISEASE",
+   "vi": "Còn ống động mạch",
+   "en": "Patent ductus arteriosus",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "tim-bam-sinh",
+   "kind": "DISEASE",
+   "vi": "Bệnh tim bẩm sinh",
+   "en": "Congenital heart disease",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "viem-co-tim",
+   "kind": "DISEASE",
+   "vi": "Viêm cơ tim",
+   "en": "Myocarditis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 293,
+   "to": 296
+  }
+ ]
+}

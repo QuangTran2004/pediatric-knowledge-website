@@ -1,0 +1,481 @@
+{
+ "slug": "viem-da-co-dia",
+ "kind": "DISEASE",
+ "name_vi": "Viêm da cơ địa",
+ "name_en": "Atopic dermatitis",
+ "synonyms_vi": [
+  "chàm sữa",
+  "chàm thể tạng"
+ ],
+ "synonyms_en": [
+  "atopic eczema"
+ ],
+ "abbreviations": [
+  "AD",
+  "VDCĐ"
+ ],
+ "specialties": [
+  "da-lieu-nhi",
+  "di-ung-mien-dich"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-da-co-dia:vnd8_2",
+   "section": "age_presentation",
+   "text": "45% trẻ mắc bệnh trong 6 tháng đầu đời, 60% trong năm đầu tiên.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 82",
+   "page": 82,
+   "quote": "VDCĐ thường gặp ở trẻ em, thanh thiếu niên, kéo dài đến khi trưởng thành nhưng cũng có thể bắt đầu phát bệnh ở tuổi trưởng thành. 45% trẻ em bị VDCĐ trong 6 tháng đầu đời, 60% trong năm đầu tiên và 85% trước 5 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:vnd8_50",
+   "section": "clinical",
+   "text": "Ở trẻ em, tổn thương ở mặt, cổ và mặt duỗi của chi.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 83",
+   "page": 83,
+   "quote": "Liên quan đến mặt, cổ và mặt duỗi của chi ở trẻ em",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:vnd8_16",
+   "section": "complications",
+   "text": "Gãi nhiều tạo cơ hội nhiễm khuẩn, nhất là tụ cầu vàng.",
+   "warning": true,
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 82",
+   "page": 82,
+   "quote": "Ngứa và gãi nhiều là cơ hội cho nhiễm khuẩn xâm nhập, nhất là tụ cầu vàng (staphylococcus aureus)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:vnd8_1",
+   "section": "epidemiology",
+   "text": "Khoảng 15–30% trẻ em.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 82",
+   "page": 82,
+   "quote": "Tỷ lệ gặp của viêm da cơ địa khoảng 15-30% ở trẻ em và 2-10% ở người lớn, tăng gấp 2-3 lần trong 3 thập kỷ gần đây ở những nước phát triển",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:vnd8_94",
+   "section": "pharm",
+   "dimension": "emollient",
+   "text": "Dưỡng ẩm được chỉ định cho mọi bệnh nhân.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 85",
+   "page": 85,
+   "quote": "Dưỡng ẩm là phương pháp điều trị quan trọng trong viêm da cơ địa, được chỉ định cho tất cả bệnh nhân viêm da cơ địa với tần suất và số lượng tùy thuộc vào mức độ nặng và vị trí tổn thương, thông thường được sử dụng 2-3 lần/ngày, trong đó 1 lần dùng ngay sau khi tắm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:vne11_4_5",
+   "section": "epidemiology",
+   "text": "Khởi phát sớm ở trẻ nhỏ; khoảng 5–20% trẻ em trên thế giới mắc bệnh.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 185",
+   "page": 185,
+   "quote": "Bệnh thường khởi phát sớm ở trẻ nhỏ […] Trên thế giới có khoảng 5 – 20% trẻ em bị bệnh này",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:vne11_23",
+   "section": "prognosis",
+   "text": "Hầu hết tự khỏi khi trẻ được 18–24 tháng.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 186",
+   "page": 186,
+   "quote": "Hầu hết bệnh sẽ tự khỏi khi trẻ được 18-24 tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:sys.aad",
+   "section": "pharm",
+   "dimension": "systemic",
+   "text": "Hội Da liễu Hoa Kỳ khuyến cáo mạnh các thuốc sinh học như dupilumab, tralokinumab, lebrikizumab và các thuốc ức chế JAK uống; khuyến cáo mạnh không dùng corticosteroid toàn thân.",
+   "strength": "STRONG",
+   "doc": "pmid-41949508",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:qol.nice",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Mức độ nặng của da không nhất thiết tương ứng với ảnh hưởng đến chất lượng sống; cần đánh giá cả hai.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.2.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:emol.nice",
+   "section": "nonpharm",
+   "dimension": "emollient",
+   "text": "Dưỡng ẩm không mùi dùng hằng ngày, kê lượng lớn 250–500 g mỗi tuần. Không dùng chất dưỡng ẩm pha vào nước tắm.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.5.1.4, 1.5.1.11",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:tcs.nice",
+   "section": "pharm",
+   "dimension": "topical_steroid",
+   "text": "Chọn độ mạnh theo mức độ bệnh: nhẹ dùng loại nhẹ, vừa dùng loại vừa, nặng dùng loại mạnh; bôi 1 hoặc 2 lần/ngày. Mặt và cổ dùng loại nhẹ. Dưới 12 tháng tuổi không dùng loại mạnh nếu không có chuyên khoa da liễu giám sát.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.5.1.13, 1.5.1.14, 1.5.1.17",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:tci.nice",
+   "section": "pharm",
+   "dimension": "calcineurin",
+   "text": "Tacrolimus và pimecrolimus không phải lựa chọn đầu. Tacrolimus là lựa chọn hàng hai cho bệnh vừa đến nặng ở trẻ từ 2 tuổi không kiểm soát bằng corticoid bôi, bắt đầu khi có ý kiến chuyên khoa da liễu.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.5.1.21, 1.5.1.22, 1.5.1.24",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:ah.nice",
+   "section": "pharm",
+   "dimension": "antihistamine",
+   "text": "Không dùng kháng histamin uống thường quy. Bệnh nặng, hoặc ngứa nhiều hay có mày đay: thử loại không gây buồn ngủ 1 tháng.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.5.1.33, 1.5.1.34",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:trig.nice",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Tìm yếu tố khởi phát: chất kích ứng như xà phòng, nhiễm khuẩn da, dị nguyên tiếp xúc, thức ăn, dị nguyên hít.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.4.1.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:prog.nice",
+   "section": "prognosis",
+   "text": "Bệnh thường giảm theo thời gian nhưng không phải trẻ nào cũng hết và có thể nặng lên ở tuổi thiếu niên. Trẻ thường mắc thêm hen hoặc viêm mũi dị ứng.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.3.1.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:pro.nice",
+   "section": "recurrence",
+   "dimension": "maintenance",
+   "text": "Khi đã kiểm soát mà hay bùng phát (2 hoặc 3 lần/tháng): cân nhắc bôi corticoid 2 ngày liên tiếp mỗi tuần, xem lại sau 3–6 tháng.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.5.1.19",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:hsv.nice",
+   "section": "warning",
+   "text": "Nghi chàm dạng herpes (vùng chàm đau, nặng lên nhanh, cụm bọng nước, vết trợt lõm 1–3 mm): dùng ngay aciclovir toàn thân và chuyển chuyên khoa da liễu trong ngày.",
+   "warning": true,
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.5.1.40, 1.5.1.42",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:food.nice",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Cân nhắc dị ứng thức ăn khi có phản ứng tức thì sau ăn, hoặc trẻ nhỏ bệnh vừa đến nặng không kiểm soát dù điều trị tối ưu. Phần lớn trẻ mức nhẹ không cần xét nghiệm dị ứng.",
+   "doc": "nice-cg57",
+   "locator": "Khuyến cáo 1.4.1.2, 1.4.1.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:infant.nhitw",
+   "section": "age_presentation",
+   "text": "Nhũ nhi: thường từ 2–3 tháng, mụn nước tập trung thành đám trên nền đỏ ở má, trán, cằm, đối xứng. Trẻ 2–5 tuổi: dát sẩn đỏ, dày da ở mặt duỗi và nếp gấp hai bên.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 476 · VIÊM DA CƠ ĐỊA › 2. LÂM SÀNG › 2.1. Viêm da cơ địa trẻ < 2 tuổi: diễn biến cấp tính",
+   "page": 476,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:sev.nhitw",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "SCORAD tính theo độ lan rộng, mức độ tổn thương, ngứa và mất ngủ: dưới 25 điểm là nhẹ, 25–50 trung bình, trên 50 nặng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 478 · VIÊM DA CƠ ĐỊA › 3. CHẨN ĐOÁN › 3.3. Chẩn đoán mức độ nặng",
+   "page": 478,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:crit.nhitw",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Có ít nhất 3 tiêu chuẩn chính và 3 tiêu chuẩn phụ. Tiêu chuẩn chính: ngứa; viêm da mạn tính và tái phát; hình thái và vị trí điển hình; tiền sử cá nhân hoặc gia đình có bệnh cơ địa dị ứng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 477, Hanifi và Rajka 1980",
+   "page": 477,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:def.nhitw",
+   "section": "definition",
+   "text": "Viêm da cơ địa là bệnh da thường gặp ở trẻ em, đặc trưng bởi viêm da mạn tính, hay tái phát và ngứa.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 476 · VIÊM DA CƠ ĐỊA › 1. ĐẠI CƯƠNG",
+   "page": 476,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:emol.nhitw",
+   "section": "nonpharm",
+   "dimension": "emollient",
+   "text": "Dưỡng ẩm là điều trị nền, duy trì lâu dài. Bôi ít nhất 2 lần/ngày, có 1 lần sau tắm 5–10 phút; trẻ em 100 g/tuần.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 479 · VIÊM DA CƠ ĐỊA › 4. ĐIỀU TRỊ › 4.2. Điều trị tại chỗ",
+   "page": 479,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:patho.nhitw",
+   "section": "pathogenesis",
+   "text": "Cơ chế phức tạp, có thể liên quan đến bất thường hàng rào bảo vệ da, môi trường và rối loạn đáp ứng miễn dịch.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 476 · VIÊM DA CƠ ĐỊA › 1. ĐẠI CƯƠNG",
+   "page": 476,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:tcs.nhitw",
+   "section": "pharm",
+   "dimension": "topical_steroid",
+   "text": "Corticoid bôi dùng trong đợt cấp, trẻ nhỏ chọn loại nhẹ hoặc trung bình. Bôi 2 lần/ngày, không quá 3 tuần, sau đó giảm dần, không dừng đột ngột.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 479 · VIÊM DA CƠ ĐỊA › 4. ĐIỀU TRỊ › 4.2. Điều trị tại chỗ",
+   "page": 479,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:tci.nhitw",
+   "section": "pharm",
+   "dimension": "calcineurin",
+   "text": "Thuốc ức chế calcineurin bôi cho trẻ trên 2 tuổi; tacrolimus 0,03% cho trẻ 2–15 tuổi. Thường dùng sau đợt cấp, có thể kéo dài vài tháng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 480 · VIÊM DA CƠ ĐỊA › 4. ĐIỀU TRỊ › 4.2. Điều trị tại chỗ",
+   "page": 480,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:sys.nhitw",
+   "section": "pharm",
+   "dimension": "systemic",
+   "text": "Thuốc ức chế miễn dịch khi kém đáp ứng với thuốc bôi hoặc đợt cấp nặng. Hạn chế corticoid toàn thân, đặc biệt ở trẻ nhỏ.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 480 · VIÊM DA CƠ ĐỊA › 4. ĐIỀU TRỊ › 4.3 Điều trị toàn thân",
+   "page": 480,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:prog.nhitw",
+   "section": "prognosis",
+   "text": "95% ổn định sau 2 tuổi; 5% còn lại dai dẳng, mạn tính xen kẽ đợt cấp.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 480 · VIÊM DA CƠ ĐỊA › 5. TIẾN TRIỂN VÀ BIẾN CHỨNG › 5.1. Tiến triển",
+   "page": 480,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:pro.nhitw",
+   "section": "recurrence",
+   "dimension": "maintenance",
+   "text": "Bệnh hay tái phát: dự phòng bằng corticoid bôi 2 lần/tuần, vào 2 ngày cuối tuần, trong thời gian dài.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 479 · VIÊM DA CƠ ĐỊA › 4. ĐIỀU TRỊ › 4.2. Điều trị tại chỗ",
+   "page": 479,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:ref.rch",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Hội chẩn khi có chàm dạng herpes hoặc nhiễm khuẩn da nặng; bệnh vừa hoặc nặng không đáp ứng sau 2 tuần điều trị đúng; bệnh nặng ở trẻ dưới 12 tháng.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Consider consultation with local paediatric team when",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:sev.rch",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Nhẹ: vùng da khô, ngứa ít. Trung bình: da khô, ngứa thường xuyên, đỏ. Nặng: da khô lan rộng, ngứa liên tục, đỏ, có thể dày da, chảy máu, rỉ dịch, nứt.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Assessment › Examination",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:inf.rch",
+   "section": "complications",
+   "dimension": "antibiotic",
+   "text": "Nhiễm khuẩn da thường do tụ cầu vàng và liên cầu sinh mủ. Trẻ có dấu hiệu toàn thân hoặc nhiễm khuẩn nặng có thể cần nhập viện và kháng sinh tĩnh mạch.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Management › Eczematous skin infections",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:epi.rch",
+   "section": "epidemiology",
+   "text": "Gặp ở 30% trẻ em (số liệu của RCH), thường khởi phát trước 12 tháng tuổi.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:emol.rch",
+   "section": "nonpharm",
+   "dimension": "emollient",
+   "text": "Bôi kem dưỡng ẩm đặc, không mùi, khắp người 2 lần mỗi ngày, kể cả sau tắm. Không dùng xà phòng; tránh sản phẩm có thành phần thực phẩm như sữa bò, dầu ô liu.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Management › Optimal everyday skin management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:wet.rch",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Băng ướt trong mỗi đợt bùng phát, 1–4 lần/ngày, ít nhất 3 ngày.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Management › Eczema flare management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:tcs.rch",
+   "section": "pharm",
+   "dimension": "topical_steroid",
+   "text": "Corticoid bôi 1 hoặc 2 lần/ngày cho đến khi da sạch hoàn toàn; không cần bôi “dè sẻn” hay nghỉ thuốc định kỳ trong đợt bùng phát. Có thể bôi lên da trợt và da nhiễm khuẩn.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Management › Eczema flare management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:ah.rch",
+   "section": "pharm",
+   "dimension": "antihistamine",
+   "text": "Kháng histamin không gây buồn ngủ không làm giảm ngứa do chàm; cân nhắc khi có mày đay hoặc viêm mũi dị ứng kèm theo.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Management › Optimal everyday skin management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:test.rch",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Thường không cần xét nghiệm. Khi đợt bùng phát nặng, nhiễm khuẩn da tái diễn hoặc không đáp ứng, có thể lấy phết da tìm vi khuẩn và virus.",
+   "doc": "rch-eczema",
+   "locator": "Eczema › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Khác nhau về thời gian: Bệnh viện Nhi Trung ương không quá 3 tuần rồi giảm dần; RCH dùng đến khi da sạch hoàn toàn, không cần nghỉ thuốc định kỳ; NICE chọn độ mạnh theo mức độ bệnh.",
+   "dim": "topical_steroid"
+  },
+  {
+   "vi": "Các nguồn cùng coi dưỡng ẩm là nền. Lượng khác nhau: Bệnh viện Nhi Trung ương 100 g/tuần, NICE 250–500 g/tuần. NICE không dùng chất dưỡng ẩm pha vào nước tắm.",
+   "dim": "emollient"
+  },
+  {
+   "vi": "Các nguồn cùng hạn chế corticosteroid toàn thân. Thuốc sinh học và ức chế JAK chỉ có trong hướng dẫn Hoa Kỳ 2026, ở đây mới đọc được phần tóm tắt.",
+   "dim": "systemic"
+  },
+  {
+   "vi": "NICE và RCH cùng không dùng thường quy để giảm ngứa.",
+   "dim": "antihistamine"
+  }
+ ],
+ "relations": [
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "di-ung-sua-bo",
+   "kind": "DISEASE",
+   "vi": "Dị ứng đạm sữa bò",
+   "en": "Cow's milk protein allergy",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "calcineurin",
+   "kind": "DRUG_CLASS",
+   "vi": "Thuốc ức chế calcineurin",
+   "en": "Calcineurin inhibitors",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "corticosteroid",
+   "kind": "DRUG_CLASS",
+   "vi": "Corticosteroid",
+   "en": "Corticosteroids",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "herpes-simplex",
+   "kind": "PATHOGEN",
+   "vi": "Virus herpes simplex",
+   "en": "Herpes simplex virus",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "tu-cau-vang",
+   "kind": "PATHOGEN",
+   "vi": "Tụ cầu vàng",
+   "en": "Staphylococcus aureus",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 476,
+   "to": 481
+  },
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 185,
+   "to": 190
+  },
+  {
+   "doc": "qd-byt-3592-2026",
+   "from": 82,
+   "to": 87
+  }
+ ]
+}

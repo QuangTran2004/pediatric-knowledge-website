@@ -1,0 +1,582 @@
+{
+ "slug": "hoi-chung-gitelman",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Gitelman",
+ "name_en": "Gitelman syndrome",
+ "rare": true,
+ "specialties": [
+  "than-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "358",
+  "omim": [
+   "263800"
+  ],
+  "icd10": [
+   "N15.8"
+  ],
+  "mesh": [
+   "D053579"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "2.5",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Childhood"
+ ],
+ "inheritance": [
+  "Autosomal recessive"
+ ],
+ "definition": "A rare syndrome characterized by hypokalemic metabolic alkalosis in combination with significant hypomagnesemia and low urinary calcium excretion.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-gitelman:ab35837",
+   "section": "age_presentation",
+   "text": "Thường biểu hiện ở vị thành niên hoặc người lớn.",
+   "doc": "pmid-29083583",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:ab35834",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Hạ magie máu và giảm calci niệu rất gợi ý, nhưng có thể không có hạ magie và calci niệu thay đổi nhiều.",
+   "doc": "pmid-29083583",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-gitelman:ab35830",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Bệnh ống thận mất muối di truyền lặn: hạ kali máu, kiềm chuyển hóa, giảm calci niệu, hạ magie máu và cường aldosteron tăng renin.",
+   "doc": "pmid-29083583",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001508",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn",
+   "en": "Failure to thrive",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002017",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn và nôn",
+   "en": "Nausea and vomiting",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002514",
+   "kind": "PHENOTYPE",
+   "vi": "Vôi hóa não",
+   "en": "Cerebral calcification",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002019",
+   "kind": "PHENOTYPE",
+   "vi": "Táo bón",
+   "en": "Constipation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000975",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng tiết mồ hôi",
+   "en": "Hyperhidrosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005978",
+   "kind": "PHENOTYPE",
+   "en": "Type II diabetes mellitus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000093",
+   "kind": "PHENOTYPE",
+   "vi": "Protein niệu",
+   "en": "Proteinuria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002900",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ kali máu",
+   "en": "Hypokalemia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000823",
+   "kind": "PHENOTYPE",
+   "vi": "Dậy thì muộn",
+   "en": "Delayed puberty",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001959",
+   "kind": "PHENOTYPE",
+   "vi": "Uống nhiều",
+   "en": "Polydipsia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100651",
+   "kind": "PHENOTYPE",
+   "en": "Type I diabetes mellitus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002901",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ calci máu",
+   "en": "Hypocalcemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001994",
+   "kind": "PHENOTYPE",
+   "en": "Renal Fanconi syndrome",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001952",
+   "kind": "PHENOTYPE",
+   "en": "Glucose intolerance",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002098",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Respiratory distress",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003326",
+   "kind": "PHENOTYPE",
+   "vi": "Đau cơ",
+   "en": "Myalgia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003201",
+   "kind": "PHENOTYPE",
+   "en": "Rhabdomyolysis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000020",
+   "kind": "PHENOTYPE",
+   "vi": "Tiểu không tự chủ",
+   "en": "Urinary incontinence",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003401",
+   "kind": "PHENOTYPE",
+   "vi": "Dị cảm",
+   "en": "Paresthesia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003470",
+   "kind": "PHENOTYPE",
+   "en": "Paralysis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001657",
+   "kind": "PHENOTYPE",
+   "en": "Prolonged QT interval",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000872",
+   "kind": "PHENOTYPE",
+   "en": "Hashimoto thyroiditis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003394",
+   "kind": "PHENOTYPE",
+   "vi": "Co thắt cơ",
+   "en": "Muscle spasm",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001947",
+   "kind": "PHENOTYPE",
+   "en": "Renal tubular acidosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000097",
+   "kind": "PHENOTYPE",
+   "en": "Focal segmental glomerulosclerosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007359",
+   "kind": "PHENOTYPE",
+   "vi": "Cơn động kinh cục bộ",
+   "en": "Focal-onset seizure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001262",
+   "kind": "PHENOTYPE",
+   "en": "Excessive daytime somnolence",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000855",
+   "kind": "PHENOTYPE",
+   "en": "Insulin resistance",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012248",
+   "kind": "PHENOTYPE",
+   "en": "Prolonged PR interval",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002321",
+   "kind": "PHENOTYPE",
+   "vi": "Chóng mặt",
+   "en": "Vertigo",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000360",
+   "kind": "PHENOTYPE",
+   "en": "Tinnitus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002894",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the pancreas",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001962",
+   "kind": "PHENOTYPE",
+   "vi": "Đánh trống ngực",
+   "en": "Palpitations",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100785",
+   "kind": "PHENOTYPE",
+   "en": "Insomnia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030880",
+   "kind": "PHENOTYPE",
+   "en": "Raynaud phenomenon",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001891",
+   "kind": "PHENOTYPE",
+   "en": "Iron deficiency anemia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002619",
+   "kind": "PHENOTYPE",
+   "en": "Varicose veins",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000934",
+   "kind": "PHENOTYPE",
+   "en": "Chondrocalcinosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000622",
+   "kind": "PHENOTYPE",
+   "en": "Blurred vision",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002917",
+   "kind": "PHENOTYPE",
+   "en": "Hypomagnesemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001997",
+   "kind": "PHENOTYPE",
+   "en": "Gout",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001698",
+   "kind": "PHENOTYPE",
+   "en": "Pericardial effusion",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001279",
+   "kind": "PHENOTYPE",
+   "en": "Syncope",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000805",
+   "kind": "PHENOTYPE",
+   "en": "Enuresis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001970",
+   "kind": "PHENOTYPE",
+   "en": "Tubulointerstitial nephritis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009800",
+   "kind": "PHENOTYPE",
+   "en": "Maternal diabetes",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002918",
+   "kind": "PHENOTYPE",
+   "en": "Hypermagnesemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100324",
+   "kind": "PHENOTYPE",
+   "en": "Scleroderma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002897",
+   "kind": "PHENOTYPE",
+   "en": "Parathyroid adenoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005135",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal T-wave",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012364",
+   "kind": "PHENOTYPE",
+   "en": "Decreased urinary potassium",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001953",
+   "kind": "PHENOTYPE",
+   "en": "Diabetic ketoacidosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006789",
+   "kind": "PHENOTYPE",
+   "en": "Mitochondrial encephalopathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000128",
+   "kind": "PHENOTYPE",
+   "en": "Renal potassium wasting",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100647",
+   "kind": "PHENOTYPE",
+   "en": "Graves disease",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025072",
+   "kind": "PHENOTYPE",
+   "en": "Prominent U wave",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200114",
+   "kind": "PHENOTYPE",
+   "en": "Metabolic alkalosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001663",
+   "kind": "PHENOTYPE",
+   "en": "Ventricular fibrillation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000017",
+   "kind": "PHENOTYPE",
+   "en": "Nocturia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030083",
+   "kind": "PHENOTYPE",
+   "en": "Salt craving",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012250",
+   "kind": "PHENOTYPE",
+   "en": "ST segment depression",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002632",
+   "kind": "PHENOTYPE",
+   "en": "Low-to-normal blood pressure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011736",
+   "kind": "PHENOTYPE",
+   "en": "Primary hyperaldosteronism",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-clcnkb",
+   "kind": "GENE",
+   "en": "CLCNKB"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-slc12a3",
+   "kind": "GENE",
+   "en": "SLC12A3"
+  }
+ ]
+}

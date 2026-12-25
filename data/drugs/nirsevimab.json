@@ -1,0 +1,82 @@
+{
+ "slug": "nirsevimab",
+ "name_vi": "Nirsevimab",
+ "name_en": "Nirsevimab",
+ "synonyms_en": [
+  "Beyfortus"
+ ],
+ "class_vi": "Kháng thể đơn dòng kháng RSV",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "label": "spl-2f08fa60-f674-432d-801b-1f9514bd9b39",
+ "doses": [
+  {
+   "key": "nirsevimab:lt5",
+   "indication": "Phòng bệnh đường hô hấp dưới do RSV – mùa RSV đầu tiên",
+   "route": "Tiêm bắp một lần",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 365,
+   "weight_max_kg": 4.99,
+   "age": "Sơ sinh và nhũ nhi, dưới 5 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "mg",
+   "max_note": "Liều cố định theo cân nặng.",
+   "doc": "spl-2f08fa60-f674-432d-801b-1f9514bd9b39",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "Less than 5 kg […] 50 mg by IM injection",
+   "quote_lang": "en"
+  },
+  {
+   "key": "nirsevimab:ge5",
+   "indication": "Phòng bệnh đường hô hấp dưới do RSV – mùa RSV đầu tiên",
+   "route": "Tiêm bắp một lần",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 365,
+   "weight_min_kg": 5,
+   "age": "Sơ sinh và nhũ nhi, từ 5 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 100,
+   "high": 100,
+   "unit": "mg",
+   "max_note": "Liều cố định theo cân nặng.",
+   "doc": "spl-2f08fa60-f674-432d-801b-1f9514bd9b39",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "5 kg and greater […] 100 mg by IM injection",
+   "quote_lang": "en"
+  },
+  {
+   "key": "nirsevimab:s2",
+   "indication": "Mùa RSV thứ hai ở trẻ còn nguy cơ cao bệnh nặng",
+   "route": "Tiêm bắp một lần (hai mũi 100 mg)",
+   "age_min_days": 365,
+   "age_max_days": 730,
+   "age": "Đến 24 tháng tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 200,
+   "high": 200,
+   "unit": "mg",
+   "max_note": "Liều cố định không theo cân nặng.",
+   "doc": "spl-2f08fa60-f674-432d-801b-1f9514bd9b39",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "Up to 24 months of age […] 200 mg administered as two IM injections",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:nirsevimab:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi có tiền sử quá mẫn nặng, gồm phản vệ, với nirsevimab hoặc tá dược.",
+   "warning": true,
+   "doc": "spl-2f08fa60-f674-432d-801b-1f9514bd9b39",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "contraindicated in infants and children with a history of serious hypersensitivity reactions, including anaphylaxis, to nirsevimab-alip or to any of the excipients",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

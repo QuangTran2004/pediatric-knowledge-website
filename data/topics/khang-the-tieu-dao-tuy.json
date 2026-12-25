@@ -1,0 +1,51 @@
+{
+ "slug": "khang-the-tieu-dao-tuy",
+ "kind": "BIOMARKER",
+ "name_vi": "Tự kháng thể kháng tiểu đảo tụy",
+ "name_en": "Islet autoantibodies",
+ "lay_vi": [
+  "IA2",
+  "ZnT8",
+  "kháng thể GAD"
+ ],
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "di-ung-mien-dich"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "khang-the-tieu-dao-tuy:gp2",
+   "section": "differential",
+   "text": "Kháng thể âm tính: nghĩ đến thể đái tháo đường khác, nhất là khi khởi phát dưới 6 tháng tuổi.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.2. Chẩn đoán ĐTĐ típ 1 và chẩn đoán phân biệt",
+   "page": 10,
+   "quote": "Chẩn đoán các thể ĐTĐ khác nên được đặt ra khi trẻ có kết quả âm tính với các kháng thể liên quan đến bệnh và: + Tiền sử gia đình có đột biến gen trội của ĐTĐ (MODY); + ĐTĐ khởi phát dưới 12 tháng, đặc biệt là dưới 6 tháng tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khang-the-tieu-dao-tuy:gp1",
+   "section": "labs",
+   "text": "Tự kháng thể liên quan đến đái tháo đường típ 1 gồm kháng GAD65, IA2, kháng insulin (IAA) và ZnT8; có một hoặc nhiều kháng thể này giúp xác định đái tháo đường típ 1.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.2. Chẩn đoán ĐTĐ típ 1 và chẩn đoán phân biệt",
+   "page": 10,
+   "quote": "các tự kháng thể liên quan đến ĐTĐ típ 1 như tự kháng thể kháng glutamic acid decarboxylase 65 (GAD65), tyrosine phosphatase-like insulinoma antigen 2 (IA2), kháng thể kháng insulin (IAA), tự kháng thể chống chất vận chuyển kẽm tế bào beta đặc hiệu 8 (ZnT8). Sự hiện diện của một hoặc nhiều các kháng thể trên giúp chẩn đoán xác định ĐTĐ típ 1",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "dai-thao-duong-typ-1",
+   "kind": "DISEASE",
+   "vi": "Đái tháo đường týp 1",
+   "en": "Type 1 diabetes mellitus",
+   "curated": true
+  }
+ ]
+}

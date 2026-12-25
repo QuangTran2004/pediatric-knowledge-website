@@ -1,0 +1,77 @@
+{
+ "slug": "enoxaparin",
+ "name_vi": "Enoxaparin",
+ "name_en": "Enoxaparin",
+ "class_vi": "Heparin trọng lượng phân tử thấp",
+ "group": "Huyết học",
+ "group_order": 10,
+ "high_alert": true,
+ "high_alert_basis": "Nguy cơ chảy máu; tụ máu ngoài màng cứng khi gây tê tủy sống hoặc chọc dò.",
+ "label": "spl-21b095d1-5ade-43e9-9114-30fbfb2331c9",
+ "doses": [
+  {
+   "key": "enoxaparin:vncov1",
+   "indication": "COVID-19 ở trẻ em, chống đông",
+   "route": "Tiêm dưới da",
+   "age_min_days": 0,
+   "age_max_days": 60,
+   "age": "Dưới 2 tháng tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.75,
+   "high": 1.5,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 67 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 67,
+   "quote": "Enoxaparin < 2 tháng: 0.75 - 1.5 mg/kg/lần x 2 lần/ngày TDD",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "enoxaparin:vncov2",
+   "indication": "COVID-19 ở trẻ em, chống đông",
+   "route": "Tiêm dưới da",
+   "age_min_days": 61,
+   "age_max_days": 6939,
+   "age": "Trên 2 tháng tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.5,
+   "high": 1,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 67 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 67,
+   "quote": "> 2 tháng: 0.5 - 1 mg/kg/lần x 2 lần/ngày TDD",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:enoxaparin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA: an toàn và hiệu quả ở trẻ em chưa được xác lập, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-21b095d1-5ade-43e9-9114-30fbfb2331c9",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Safety and effectiveness of enoxaparin sodium in pediatric patients have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:enoxaparin:prec1",
+   "section": "drug_precaution",
+   "text": "Có thể tụ máu ngoài màng cứng hoặc tủy sống khi gây tê trục thần kinh hoặc chọc dò tủy sống.",
+   "warning": true,
+   "doc": "spl-21b095d1-5ade-43e9-9114-30fbfb2331c9",
+   "locator": "WARNING: SPINAL/EPIDURAL HEMATOMAS",
+   "quote": "Epidural or spinal hematomas may occur in patients who are anticoagulated with low molecular weight heparins (LMWH) or heparinoids and are receiving neuraxial anesthesia or undergoing spinal puncture.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "labetalol",
+ "name_vi": "Labetalol",
+ "name_en": "Labetalol",
+ "class_vi": "Chẹn alpha và beta",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "label": "spl-99a715a0-4579-410c-b102-7ef6fab8db55",
+ "doses": [
+  {
+   "key": "labetalol:nhitw",
+   "indication": "Tăng huyết áp cấp cứu, liều đầu",
+   "route": "Tiêm tĩnh mạch trong 2 phút",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.2,
+   "high": 0.2,
+   "unit": "mg/kg",
+   "max_single": 20,
+   "max_unit": "mg",
+   "max_note": "Mỗi lần tối đa 20 mg. Không đáp ứng sau 5–10 phút thì tăng liều theo lưu đồ của văn bản.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 80 · TĂNG HUYẾT ÁP TRẺ EM › 3. ĐIỀU TRỊ TĂNG HUYẾT ÁP Ở TRẺ EM › 3.2. Điều trị cụ thể",
+   "page": 80
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:labetalol:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA: an toàn và hiệu quả ở trẻ em chưa được xác lập, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-99a715a0-4579-410c-b102-7ef6fab8db55",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Safety and effectiveness in pediatric patients have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

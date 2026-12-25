@@ -1,0 +1,53 @@
+// Runs on the built site in dist/ (or DIST_DIR): the search a reader gets, without a server, a key or a network.
+import assert from "node:assert/strict";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
+import { test } from "node:test";
+import { gzipSync } from "node:zlib";
+import { createEngine } from "../site/client/engine.js";
+
+const DIST = path.resolve(process.env.DIST_DIR ?? "dist"), DATA = path.resolve(process.env.DATA_DIR ?? "data"), html = (p) => readFileSync(path.join(DIST, p, p.endsWith(".html") ? "" : "index.html"), "utf8").toString();
+let bytes = 0; const engine = createEngine(async (p) => { const s = readFileSync(path.join(DIST, p), "utf8"); bytes += gzipSync(s).length; return JSON.parse(s); });
+const find = (q, o) => engine.search(q, { size: 20, ...o }), urls = async (q, n = 3, o) => (await find(q, o)).items.slice(0, n).map((i) => i.u), title = (i) => i.t ?? i.doc.title_vi ?? i.doc.title;
+const first = async (q, u) => assert.equal((await urls(q, 1))[0], u, q), among = async (q, u, n = 5, o) => { const l = await urls(q, n, o); assert.ok(l.some((x) => x.startsWith(u)), `${q}: ${l.join(" | ")}`); };
+
+test("tên bệnh, có dấu và không dấu", async () => { for (const q of ["viêm phổi", "viem phoi", "VIÊM PHỔI", "viêm  phổi "]) await first(q, "/benh/viem-phoi/"); await first("tay chân miệng", "/benh/tay-chan-mieng/"); await first("sot xuat huyet dengue", "/benh/sot-xuat-huyet-dengue/"); });
+test("sởi và sỏi không lẫn nhau", async () => { await first("sởi", "/benh/benh-soi/"); const r = await find("sỏi thận"); assert.ok(r.items.slice(0, 8).every((i) => !/sởi/i.test(title(i))), "không có bệnh sởi khi tìm sỏi thận"); await first("sỏi thận", "/benh/soi-tiet-nieu/"); });
+test("cặp trái nghĩa hoặc gần giống không đổi chỗ cho nhau", async () => {
+  for (const [q, u] of [["hạ đường huyết sơ sinh", "/benh/ha-duong-huyet/"], ["tăng đường huyết sơ sinh", "/benh/tang-duong-huyet-so-sinh/"], ["hạ natri máu", "/benh/ha-natri-mau/"], ["ha natri mau", "/benh/ha-natri-mau/"], ["tăng kali máu", "/benh/tang-kali-mau/"], ["suy giáp bẩm sinh", "/benh/suy-giap-bam-sinh/"], ["cường giáp", "/benh/cuong-giap/"]]) await among(q, u, 1);
+});
+test("tiếng Anh, tên khác và chữ viết tắt", async () => { await among("pneumonia", "/benh/viem-phoi/", 1); await first("Kawasaki disease", "/benh/benh-kawasaki/"); await among("CAP", "/benh/viem-phoi/", 1); await among("ITP", "/benh/giam-tieu-cau-mien-dich/", 1); await among("hand foot and mouth disease", "/benh/tay-chan-mieng/", 1); });
+test("thuốc theo tên Việt, tên quốc tế và tên khác", async () => { await first("paracetamol", "/thuoc/paracetamol/"); await among("acetaminophen", "/thuoc/paracetamol/", 1); await among("liều paracetamol", "/thuoc/paracetamol/#lieu", 1); await among("ceftriaxone chống chỉ định", "/thuoc/ceftriaxon/", 3); });
+test("câu hỏi có ý định đi tới đúng mục", async () => { await first("viêm phổi điều trị", "/benh/viem-phoi/#pharm"); await first("sốt xuất huyết dấu hiệu cảnh báo", "/benh/sot-xuat-huyet-dengue/#warning"); await first("bệnh kawasaki tiêu chuẩn chẩn đoán", "/benh/benh-kawasaki/#criteria"); });
+test("triệu chứng, dấu hiệu và giá trị xét nghiệm", async () => { await among("co giật", "/chu-de/co-giat/", 2); await among("ferritin", "/xet-nghiem/#ferritin", 2); await among("nhịp thở", "/xet-nghiem/#nhip-tho", 2); });
+test("bệnh hiếm theo tên, gen và mã", async () => { await among("Marfan", "/benh/hoi-chung-marfan/", 1); const r = await find("FBN1"); assert.ok(r.counts["benh-hiem"] >= 5); await among("geleophysic dysplasia", "/benh-hiem/orpha-2623/", 1); });
+test("hướng dẫn theo tên và số quyết định", async () => { await among("hướng dẫn tay chân miệng", "/huong-dan/qd-byt-292-2024/", 5); await among("3312/QĐ-BYT", "/huong-dan/qd-byt-3312-2015/", 5); });
+test("PMID và DOI mở đúng một tài liệu", async () => { for (const q of ["31232459", "PMID 31232459", "10.1002/14651858.CD013106.pub2"]) { const r = await find(q); assert.equal(r.total, 1, q); assert.equal(r.items[0].doc.pmid, "31232459"); } assert.equal((await find("PMID 999999999")).total, 0); });
+test("gõ sai chính tả vẫn ra kết quả và nói rõ đã sửa gì", async () => { const r = await find("kawsaki"); assert.deepEqual(r.corrected, [["kawsaki", "kawasaki"]]); assert.equal(r.items[0].u, "/benh/benh-kawasaki/"); });
+test("bộ lọc: loại, chuyên khoa, nguồn, năm, chủ đề", async () => {
+  const all = await find("viêm phổi"), drugs = await find("viêm phổi", { cat: "thuoc" }); assert.ok(drugs.total > 0 && drugs.total < all.total && drugs.items.every((i) => i.cat === "thuoc")); assert.equal(drugs.total, all.counts.thuoc);
+  const y = await find("asthma", { cat: "nghien-cuu", from: 2024, to: 2025 }); assert.ok(y.total > 0 && y.items.every((i) => i.doc.year >= 2024 && i.doc.year <= 2025)); const moh = await find("hen", { source: "bo-y-te" }); assert.ok(moh.total > 0 && moh.items.every((i) => /huong-dan\/|tai-lieu/.test(i.u)));
+  const t = await find("corticosteroid", { topic: "benh-kawasaki" }); assert.ok(t.total > 0 && t.total < (await find("corticosteroid")).total); const s = await find("sốc", { specialty: "cap-cuu-nhi" }); assert.ok(s.total > 0 && s.total < (await find("sốc")).total);
+});
+test("sắp xếp theo ngày", async () => { const r = await find("bronchiolitis", { cat: "nghien-cuu", sort: "moi" }), d = r.items.map((i) => (i.doc.published ?? `${i.doc.year}-01`).slice(0, 7)); assert.deepEqual(d, d.toSorted().reverse()); });
+test("duyệt không cần từ khóa", async () => { const r = await engine.browse({ cat: "huong-dan", source: "rch", size: 5 }); assert.ok(r.total > 100 && r.items.every((i) => i.doc.id.startsWith("rch-"))); });
+test("từ vô nghĩa không ra kết quả", async () => { assert.equal((await find("zxqwvbn")).total, 0); assert.equal((await find("")).total, 0); });
+test("gợi ý khi đang gõ", async () => { assert.equal((await engine.suggest("parac"))[0].t, "Paracetamol"); assert.ok((await engine.suggest("viem tieu ph")).some((x) => x.t === "Viêm tiểu phế quản")); assert.ok(!/sởi/i.test((await engine.suggest("sỏi"))[0].t)); });
+test("mỗi trang kết quả không quá bốn mục của cùng một chủ đề", async () => { const n = new Map(); for (const i of (await find("viêm phổi điều trị")).items) { const k = i.u.split("#")[0]; n.set(k, (n.get(k) ?? 0) + 1); } assert.ok(Math.max(...n.values()) <= 4); });
+test("tải ít dữ liệu và trả lời nhanh", async () => {
+  bytes = 0; const e = createEngine(async (p) => { const s = readFileSync(path.join(DIST, p), "utf8"); bytes += gzipSync(s).length; return JSON.parse(s); }); await e.ready(); assert.ok(bytes < 400_000, `lần đầu ${bytes}`);
+  let worst = 0, slow = 0; for (const q of ["viêm phổi", "sốt cao co giật ở trẻ nhỏ", "nephrotic syndrome steroid resistant", "liều gentamicin sơ sinh", "đau bụng cấp"]) { bytes = 0; const t = performance.now(); await e.search(q, { size: 20 }); slow = Math.max(slow, performance.now() - t); worst = Math.max(worst, bytes); } assert.ok(worst < 900_000, `một lần tìm ${worst}`); assert.ok(slow < 1500, `chậm nhất ${slow} ms`);
+});
+test("trang bệnh, thuốc và văn bản giữ nguồn và con số", () => {
+  const p = html("/thuoc/paracetamol/"); for (const s of ["10–15 mg/kg/lần", "3848/QĐ-BYT", "Liều tối đa:", "Chưa có bác sĩ duyệt"]) assert.ok(p.includes(s), s); const b = html("/benh/viem-phoi/"); for (const s of ["So sánh hướng dẫn", "3312/QĐ-BYT", "Mở nguồn gốc"]) assert.ok(b.includes(s), s); assert.ok(html("/huong-dan/qd-byt-2323-2025/").includes("Mục lục"));
+});
+test("mọi con số liều trên trang giống dữ liệu", () => {
+  const fmt = (n) => new Intl.NumberFormat("vi-VN", { maximumFractionDigits: 3 }).format(n).replaceAll(".", "\u00a0"), T = { PER_DOSE: "lần", FIXED_PER_DOSE: "lần", FIXED_PER_DAY: "ngày", PER_DAY: "ngày", PER_MINUTE: "phút", PER_HOUR: "giờ" }; let n = 0;
+  for (const f of readdirSync(path.join(DATA, "drugs"))) { const d = JSON.parse(readFileSync(path.join(DATA, "drugs", f), "utf8")), p = html(`/thuoc/${d.slug}/`); for (const x of d.doses ?? []) { const s = `<strong>${x.low === x.high ? fmt(x.low) : `${fmt(x.low)}–${fmt(x.high)}`} ${x.unit}/${T[x.basis]}</strong>`; assert.ok(p.includes(s), `${x.key}: ${s}`); n++; } } assert.ok(n > 1000);
+});
+test("không đăng nhập, không máy chủ, không khóa, không gọi ra ngoài", () => {
+  for (const f of ["/", "/tim-kiem/", "/tai-lieu/", "/gioi-thieu/", "/404.html"]) { const t = html(f); assert.ok(!/type="password"|\/dang-nhap|\/api\//.test(t), f); assert.match(t, /connect-src 'self'/); }
+  for (const f of readdirSync(path.join(DIST, "assets")).filter((f) => f.endsWith(".js"))) { const t = readFileSync(path.join(DIST, "assets", f), "utf8"); assert.ok(!/api\.anthropic|openai|x-api-key|Authorization/i.test(t), f); }
+});
+test("dòng chân trang có trên mọi loại trang", () => { for (const f of ["/", "/tim-kiem/", "/benh/viem-phoi/", "/thuoc/paracetamol/", "/tai-lieu/", "/hinh-anh/", "/cong-cu/tang-truong/", "/404.html"]) assert.ok(html(f).includes(">Dành tặng em yêu ĐTL 🖤</p>"), f); });
+test("có đủ 40 chuyên khoa", () => { assert.equal(readdirSync(path.join(DIST, "chuyen-khoa")).filter((d) => existsSync(path.join(DIST, "chuyen-khoa", d, "index.html"))).length, 40); });

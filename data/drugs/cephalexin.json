@@ -1,0 +1,110 @@
+{
+ "slug": "cephalexin",
+ "name_vi": "Cephalexin",
+ "name_en": "Cephalexin",
+ "synonyms_en": [
+  "cefalexin"
+ ],
+ "class_vi": "Cephalosporin thế hệ 1",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-8a09bccd-1864-4dc3-9c31-6187d8e0fc99",
+ "doses": [
+  {
+   "key": "cephalexin:usual",
+   "indication": "Nhiễm khuẩn thông thường",
+   "route": "Uống",
+   "age_min_days": 366,
+   "age_max_days": 5478,
+   "age": "Trẻ em trên 1 tuổi",
+   "basis": "PER_DAY",
+   "low": 25,
+   "high": 50,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa cho trẻ em.",
+   "duration": "7–14 ngày",
+   "doc": "spl-8a09bccd-1864-4dc3-9c31-6187d8e0fc99",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Pediatric Patients (Over 1 Year of Age)",
+   "quote": "The recommended total daily dose of oral cephalexin for pediatric patients is 25 to 50 mg/kg given in equally divided doses for 7 to 14 days.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "cephalexin:severe",
+   "indication": "Nhiễm khuẩn nặng",
+   "route": "Uống",
+   "age_min_days": 366,
+   "age_max_days": 5478,
+   "age": "Trẻ em trên 1 tuổi",
+   "basis": "PER_DAY",
+   "low": 50,
+   "high": 100,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa cho trẻ em.",
+   "doc": "spl-8a09bccd-1864-4dc3-9c31-6187d8e0fc99",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Pediatric Patients (Over 1 Year of Age)",
+   "quote": "In severe infections, a total daily dose of 50 to 100 mg/kg may be administered in equally divided doses.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "cephalexin:aom",
+   "indication": "Viêm tai giữa",
+   "route": "Uống",
+   "age_min_days": 366,
+   "age_max_days": 5478,
+   "age": "Trẻ em trên 1 tuổi",
+   "basis": "PER_DAY",
+   "low": 75,
+   "high": 100,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa cho trẻ em.",
+   "doc": "spl-8a09bccd-1864-4dc3-9c31-6187d8e0fc99",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Pediatric Patients (Over 1 Year of Age)",
+   "quote": "For the treatment of otitis media, the recommended daily dose is 75 to 100 mg/kg given in equally divided doses.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "cephalexin:vnda",
+   "indication": "Chốc, tổn thương nhiều hoặc lan tỏa",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 25,
+   "high": 25,
+   "unit": "mg/kg",
+   "per_day_min": 4,
+   "per_day_max": 4,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 11 · BỆNH CHỐC › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.2. Điều trị toàn thân",
+   "page": 11,
+   "quote": "Kháng sinh | Liều lượng: Người lớn | Liều lượng: Trẻ em […] Kháng sinh: Cephalexin | Liều lượng: Uống 250mg/lần x 4 lần/ ngày | Liều lượng: Uống 25 mg/kg/ngày chia 4 lần",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:cephalexin:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với cephalexin hoặc cephalosporin khác.",
+   "warning": true,
+   "doc": "spl-8a09bccd-1864-4dc3-9c31-6187d8e0fc99",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "contraindicated in patients with known hypersensitivity to cephalexin or other members of the cephalosporin class of antibacterial drugs",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  }
+ ]
+}

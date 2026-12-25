@@ -1,0 +1,355 @@
+{
+ "slug": "hoi-chung-peutz-jeghers",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Peutz-Jeghers",
+ "name_en": "Peutz-Jeghers syndrome",
+ "synonyms_en": [
+  "Hamartomatous intestinal polyposis"
+ ],
+ "abbreviations": [
+  "PJS"
+ ],
+ "rare": true,
+ "specialties": [
+  "tieu-hoa-nhi",
+  "di-truyen-hoc-gen"
+ ],
+ "codes": {
+  "orpha": "2869",
+  "omim": [
+   "175200"
+  ],
+  "icd10": [
+   "Q85.8"
+  ],
+  "mesh": [
+   "D010580"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.2",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:20301443"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.4",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.65",
+   "where": "URUGUAY",
+   "sources": [
+    "PMID:24260271"
+   ]
+  }
+ ],
+ "onset": [
+  "Adolescent",
+  "Childhood",
+  "Adult"
+ ],
+ "inheritance": [
+  "Autosomal dominant"
+ ],
+ "definition": "A genetic intestinal polyposis syndrome characterized by development of characteristic hamartomatous polyps throughout the gastrointestinal (GI) tract, and by mucocutaneous pigmentation. This disorder carries a considerably increased risk of GI and extra-GI malignancies.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-peutz-jeghers:ab14431",
+   "section": "clinical",
+   "text": "Polyp thường gặp nhất ở ruột non, cũng có thể ở dạ dày, đại tràng và ngoài ruột.",
+   "doc": "pmid-20301443",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-peutz-jeghers:ab144310",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán dựa vào dấu hiệu lâm sàng.",
+   "doc": "pmid-20301443",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-peutz-jeghers:ab14430",
+   "section": "definition",
+   "text": "Đa polyp ống tiêu hóa, sắc tố da – niêm mạc và nguy cơ ung thư.",
+   "doc": "pmid-20301443",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-peutz-jeghers:ab144335",
+   "section": "genetics",
+   "text": "Di truyền trội trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301443",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-peutz-jeghers:ab144312",
+   "section": "procedure",
+   "dimension": "preferred_treatment",
+   "text": "Nội soi định kỳ và cắt polyp làm giảm mổ cấp cứu và mất ruột do lồng ruột.",
+   "doc": "pmid-20301443",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002086",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the respiratory system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005264",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the gallbladder",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002035",
+   "kind": "PHENOTYPE",
+   "en": "Rectal prolapse",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100582",
+   "kind": "PHENOTYPE",
+   "en": "Nasal polyposis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011024",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the gastrointestinal tract",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002239",
+   "kind": "PHENOTYPE",
+   "vi": "Xuất huyết tiêu hóa",
+   "en": "Gastrointestinal hemorrhage",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005562",
+   "kind": "PHENOTYPE",
+   "en": "Multiple renal cysts",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005584",
+   "kind": "PHENOTYPE",
+   "en": "Renal cell carcinoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002664",
+   "kind": "PHENOTYPE",
+   "vi": "Khối u",
+   "en": "Neoplasm",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006725",
+   "kind": "PHENOTYPE",
+   "en": "Pancreatic adenocarcinoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012126",
+   "kind": "PHENOTYPE",
+   "en": "Stomach cancer",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100669",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pigmentation of the oral mucosa",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012733",
+   "kind": "PHENOTYPE",
+   "en": "Macule",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100526",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the lung",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003002",
+   "kind": "PHENOTYPE",
+   "en": "Breast carcinoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100743",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the rectum",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000069",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the ureter",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000366",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the nose",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100574",
+   "kind": "PHENOTYPE",
+   "en": "Biliary tract neoplasm",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002672",
+   "kind": "PHENOTYPE",
+   "en": "Gastrointestinal carcinoma",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100833",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the small intestine",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100273",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the colon",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001003",
+   "kind": "PHENOTYPE",
+   "en": "Multiple lentigines",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005214",
+   "kind": "PHENOTYPE",
+   "en": "Intestinal obstruction",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005244",
+   "kind": "PHENOTYPE",
+   "en": "Gastrointestinal infarctions",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008675",
+   "kind": "PHENOTYPE",
+   "en": "Enlarged polycystic ovaries",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012720",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the nose",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100644",
+   "kind": "PHENOTYPE",
+   "en": "Melanonychia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030079",
+   "kind": "PHENOTYPE",
+   "en": "Cervix cancer",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100751",
+   "kind": "PHENOTYPE",
+   "en": "Esophageal neoplasm",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-stk11",
+   "kind": "GENE",
+   "en": "STK11"
+  }
+ ]
+}

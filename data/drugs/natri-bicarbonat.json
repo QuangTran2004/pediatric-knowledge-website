@@ -1,0 +1,63 @@
+{
+ "slug": "natri-bicarbonat",
+ "name_vi": "Natri bicarbonat",
+ "name_en": "Sodium bicarbonate",
+ "synonyms_en": [
+  "natri hydrocarbonat"
+ ],
+ "class_vi": "Kiềm hóa",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "label": "spl-b50c858a-00c8-4cb2-ad73-8797f19e656d",
+ "doses": [
+  {
+   "key": "natri-bicarbonat:u2",
+   "indication": "Toan chuyển hóa đáng kể",
+   "route": "Truyền tĩnh mạch trong 4–8 giờ",
+   "age_min_days": 0,
+   "age_max_days": 730,
+   "age": "Dưới 2 tuổi, gồm cả sơ sinh",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 2,
+   "unit": "mEq/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-b50c858a-00c8-4cb2-ad73-8797f19e656d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "Recommended Dosage in Pediatric Patients Less Than 2 Years of Age, including Neonates […] Administer 1 mEq/kg to 2 mEq/kg of sodium bicarbonate injection over a four- to eight-hour period.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "natri-bicarbonat:o2",
+   "indication": "Toan chuyển hóa đáng kể",
+   "route": "Truyền tĩnh mạch trong 4–8 giờ",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "age": "Từ 2 tuổi",
+   "basis": "PER_DOSE",
+   "low": 2,
+   "high": 5,
+   "unit": "mEq/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Tùy mức toan và lâm sàng; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-b50c858a-00c8-4cb2-ad73-8797f19e656d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "Recommended Dosage in Adults and Pediatric Patients 2 Years of Age and Older […] Administer 2 mEq/kg to 5 mEq/kg of sodium bicarbonate injection over a four- to eight-hour period, depending upon the severity of metabolic acidosis as assessed by serum bicarbonate concentration, total CO2, blood pH and the clinical condition of the patient.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:natri-bicarbonat:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi đang mất clorid do nôn, hút dịch dạ dày liên tục hoặc dùng lợi tiểu gây kiềm hạ clo.",
+   "warning": true,
+   "doc": "spl-b50c858a-00c8-4cb2-ad73-8797f19e656d",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Sodium bicarbonate injection is contraindicated in patients who are losing chloride by vomiting or from continuous gastrointestinal suction and in patients receiving diuretics known to produce a hypochloremic alkalosis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

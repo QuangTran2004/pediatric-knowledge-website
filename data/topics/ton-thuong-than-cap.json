@@ -1,0 +1,411 @@
+{
+ "slug": "ton-thuong-than-cap",
+ "kind": "DISEASE",
+ "name_vi": "Tổn thương thận cấp",
+ "name_en": "Acute kidney injury",
+ "synonyms_vi": [
+  "suy thận cấp"
+ ],
+ "synonyms_en": [
+  "acute renal failure"
+ ],
+ "abbreviations": [
+  "AKI"
+ ],
+ "specialties": [
+  "than-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ton-thuong-than-cap:comp.byt",
+   "section": "complications",
+   "text": "Suy tim, phù phổi cấp do quá tải và cao huyết áp; rối loạn nhịp do tăng kali; toan chuyển hóa; co giật, hôn mê; xuất huyết tiêu hóa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 437 · SUY THẬN CẤP › 1. ĐẠI CƯƠNG › 1.2. Biến chứng suy thận cấp",
+   "page": 437,
+   "quote": "Quá tải dịch và cao huyết áp gây suy tim, phù phổi cấp. […] Rối loạn nhịp tim do tăng kali máu. […] Toan chuyển hóa. […] Não: Co giật, hôn mê do rối loạn điện giải, urê huyết cao. […] Xuất huyết tiêu hóa.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Theo AKIN, trong 48 giờ: creatinin tăng trên 0,3 mg/dL (26,4 µmol/L), hoặc tăng trên 50% so với giá trị nền, hoặc tiểu dưới 0,5 mL/kg/giờ trong 6 giờ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 439 · SUY THẬN CẤP › 2. CHẨN ĐOÁN › 2.2. Chẩn đoán suy thận cấp",
+   "page": 439,
+   "quote": "Giảm đột ngột chức năng thận (trong 48 giờ), được xác định bởi tăng tuyệt đối Creatinin huyết thanh (SCr) > 0,3 mg/ dl (hoặc 26,4 µmol /l) […] Mức độ tăng SCr trên 50% (1,5 giá trị nền) Hoặc […] Giảm bài niệu < 0,5 ml/kg/giờ trong 6giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:def.byt",
+   "section": "definition",
+   "text": "Suy cấp tính chức năng thận gây ứ đọng nitrogen và nước, rối loạn điện giải, toan kiềm và đông máu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 437 · SUY THẬN CẤP › 1. ĐẠI CƯƠNG",
+   "page": 437,
+   "quote": "Tình trạng suy cấp tính chức năng thận gây ứ đọng nitrogen và nước gây rối loạn điện giải, toan kiềm, rối loạn đông máu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:etio.byt",
+   "section": "etiology",
+   "text": "Trước thận (sốc, mất nước), tại thận (hoại tử ống thận cấp, viêm cầu thận, hội chứng tán huyết urê huyết cao, ong đốt), sau thận (tắc nghẽn). Ở trẻ em hay gặp nhất là trước thận hoặc sau viêm cầu thận cấp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 437 · SUY THẬN CẤP › 1. ĐẠI CƯƠNG › 1.1. Nguyên nhân",
+   "page": 437,
+   "quote": "Trước thận: Giảm tưới máu thận như sốc, mất nước […] Tại thận: Tổn thương nhu mô thận như hoại tử ống thận cấp, viêm cầu thận, hội chứng tán huyết urê huyết cao, ong đốt. […] Sau thận: Tắc nghẽn đường niệu. […] thường gặp là trước thận do mất nước, sốc nhiễm trùng, hoặc sau viêm cầu thận cấp.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:fena.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Phân biệt thiếu dịch với hoại tử ống thận cấp: natri niệu dưới 20 so với trên 45 mEq/L; tỉ trọng nước tiểu trên 1,020 so với dưới 1,015; FeNa dưới 1% so với trên 1%.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 438 · SUY THẬN CẤP › 2. CHẨN ĐOÁN › 2.1. Công việc chẩn đoán",
+   "page": 438,
+   "quote": "Natri nước tiểu (mEq/L) | < 20 | > 45 […] Tỉ trọng nước tiểu | > 1,020 | < 1,015 […] FeNa (%) | < 1 | > 1",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:mon.byt",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Hằng ngày: dấu quá tải, cân nặng, dịch vào – ra, điện giải, urê, creatinin.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 441 · SUY THẬN CẤP › 4. THEO DÕI",
+   "page": 441,
+   "quote": "Dấu hiệu sinh tồn, dấu hiệu quá tải, hội chứng urê huyết cao, cân nặng mỗi ngày. […] Ion đồ, urê, creatinine mỗi ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:vol.byt",
+   "section": "nonpharm",
+   "dimension": "fluid",
+   "text": "Có dấu mất nước hoặc không quá tải: xem như trước thận, truyền dung dịch muối đẳng trương hoặc Ringer lactat 20 mL/kg trong 1 giờ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
+   "page": 440,
+   "quote": "Bệnh nhân có dấu hiệu mất nước hoặc không có bằng chứng quá tải có thể xem như suy thận trước thận và bắt đầu điều trị với Normal saline hoặc Lactate Ringer chảy nhanh 20 mL/kg trong 1 giờ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:restr.byt",
+   "section": "nonpharm",
+   "dimension": "fluid",
+   "text": "Tại thận, không quá tải: 300–400 mL/m² da/24 giờ cộng lượng nước tiểu và nước mất khác; đánh giá lại mỗi 12 giờ. Đang quá tải: tạm không cho thêm dịch.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
+   "page": 440,
+   "quote": "Đang có dấu hiệu quá tải: tạm thời không cho thêm dịch. […] Lượng dịch 300 - 400 mL/m2 da/24 giờ hoặc 1/5 lượng dịch cơ bản cộng thêm lượng nước tiểu và nước mất khác (ói, tiêu chảy…) […] mỗi 12 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:furo.byt",
+   "section": "pharm",
+   "dimension": "diuretic",
+   "text": "Hết thiếu dịch mà chưa tiểu: có thể thử furosemid 2 mg/kg tĩnh mạch; không đáp ứng thì liều hai 4–10 mg/kg, tốc độ dưới 4 mg/phút để giảm độc tai. Vẫn không tiểu thì không được tiếp tục. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
+   "page": 440,
+   "quote": "có thể cho Furosemide TMC 2 mg/kg. Nếu không đáp ứng lặp lại Furosemide liều thứ hai 4-10 mg/kg, dùng qua bơm tiêm tốc độ < 4 mg/phút để giảm nguy cơ độc tai. Sau đó nếu vẫn không tiểu thì xem như suy thận cấp tại thận và không được tiếp tục Furosemide.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:dopa.byt",
+   "section": "pharm",
+   "dimension": "vasoactive",
+   "text": "Chưa có bằng chứng dopamin có lợi trong xử trí suy thận cấp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 442 · SUY THẬN CẤP › 4. THEO DÕI",
+   "page": 442,
+   "quote": "Hiện tại chưa có bằng chứng cho thấy Dopamine có lợi trong xử trí suy thận cấp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:bic.byt",
+   "section": "pharm",
+   "dimension": "bicarbonate",
+   "text": "Chỉ bù bicarbonat khi toan máu nặng, pH dưới 7,2, và không có dấu quá tải.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
+   "page": 440,
+   "quote": "Toan máu: chỉ bù bicarbonate khi toan máu nặng có pH <7,2 và không có dấu hiệu quá tải.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:rrt.byt",
+   "section": "procedure",
+   "dimension": "dialysis",
+   "text": "Chỉ định lọc máu: quá tải (suy tim, phù phổi cấp, cao huyết áp); kali trên 7 mEq/L không đáp ứng nội khoa; toan máu không cải thiện với bicarbonat; hội chứng urê huyết cao.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 441 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.3. Chỉ định lọc thận hay thẩm phân phúc mạc",
+   "page": 441,
+   "quote": "Quá tải (suy tim, phù phổi cấp, cao huyết áp). […] Tăng kali máu nặng > 7 mEq/L và không đáp ứng điều trị nội khoa. […] Toan hóa máu không cải thiện với Bicarbonate. […] Hội chứng urê huyết cao: Rối loạn tri giác, ói, xuất huyết tiêu hóa",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:sign.byt",
+   "section": "signs",
+   "text": "Tìm dấu quá tải (khó thở, ran phổi, nhịp gallop, gan to, tĩnh mạch cổ nổi), dấu mất nước (khát, mắt trũng, dấu véo da mất chậm), phù, báng bụng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 438 · SUY THẬN CẤP › 2. CHẨN ĐOÁN › 2.1. Công việc chẩn đoán",
+   "page": 438,
+   "quote": "Dấu hiệu quá tải: khó thở, ran phổi, nhịp Gallop, gan to, tĩnh mạch cổ nổi. […] Dấu hiệu mất nước: khát, mắt trũng, dấu véo da mất chậm. […] Phù, báng bụng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:gap.adqi",
+   "section": "gaps",
+   "text": "Đồng thuận quốc tế nêu 12 tuyên bố và 29 hướng nghiên cứu: còn thiếu dữ liệu lớn về tổn thương thận cấp ở trẻ em.",
+   "doc": "pmid-36178697",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:crit.nice",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Một trong các tiêu chuẩn: creatinin tăng từ 26 µmol/L trong 48 giờ; tăng từ 50% trong 7 ngày; ở trẻ em, tiểu dưới 0,5 mL/kg/giờ quá 8 giờ, hoặc eGFR giảm từ 25% trong 7 ngày.",
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.3.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:fu.nice",
+   "section": "followup",
+   "text": "Sau hồi phục, cân nhắc chuyển chuyên khoa thận nhi nếu còn tăng huyết áp, giảm chức năng thận hoặc protein niệu từ 1+ ở mẫu nước tiểu sáng sớm.",
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.5.17",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:us.nice",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Không siêu âm thường quy khi đã rõ nguyên nhân. Không rõ nguyên nhân hoặc có nguy cơ tắc nghẽn: siêu âm trong 24 giờ; nghi thận ứ mủ: trong 6 giờ.",
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.4.4–1.4.6",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:furo.nice",
+   "section": "pharm",
+   "dimension": "diuretic",
+   "text": "Không dùng lợi tiểu quai thường quy để điều trị tổn thương thận cấp. Chỉ cân nhắc khi quá tải dịch hoặc phù, trong lúc chờ điều trị thay thế thận hoặc khi thận đang hồi phục.",
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.5.3, 1.5.4",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:dopa.nice",
+   "section": "pharm",
+   "dimension": "vasoactive",
+   "text": "Không dùng dopamin liều thấp để điều trị tổn thương thận cấp.",
+   "warning": true,
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.5.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:prev.nice",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Trẻ có nguy cơ: đo urê, creatinin, điện giải và theo dõi sát.",
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.2.6",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:rrt.nice",
+   "section": "procedure",
+   "dimension": "dialysis",
+   "text": "Chuyển ngay để điều trị thay thế thận khi tăng kali, toan chuyển hóa, biến chứng urê huyết cao, quá tải dịch hoặc phù phổi không đáp ứng nội khoa. Quyết định theo toàn trạng, không theo một con số urê, creatinin hay kali đơn lẻ.",
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.5.8, 1.5.9",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:risk.nice",
+   "section": "risk",
+   "text": "Đo creatinin ở trẻ bệnh cấp có: bệnh thận mạn, suy tim, bệnh gan, tiểu dưới 0,5 mL/kg/giờ, giảm thể tích, nhiễm khuẩn huyết, tiêu chảy nặng (nhất là có máu), bệnh máu ác tính, hoặc dùng thuốc hại thận trong tuần qua.",
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.1.2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:drug.nice",
+   "section": "warning",
+   "text": "Cân nhắc tạm ngừng thuốc ức chế men chuyển và chẹn thụ thể angiotensin khi tiêu chảy, nôn hoặc nhiễm khuẩn huyết.",
+   "warning": true,
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.2.14",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:neph.nice",
+   "section": "workup",
+   "dimension": "referral",
+   "text": "Không rõ nguyên nhân mà que thử có máu và protein, không do nhiễm khuẩn tiết niệu hay đặt ống thông: nghĩ đến viêm thận cấp và chuyển chuyên khoa thận.",
+   "warning": true,
+   "doc": "nice-ng148",
+   "locator": "Khuyến cáo 1.4.3",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Khác nhau: bản 2015 cho thử furosemid khi hết thiếu dịch mà chưa tiểu. NICE không dùng lợi tiểu quai thường quy, chỉ cân nhắc khi quá tải dịch hoặc phù.",
+   "dim": "diuretic"
+  },
+  {
+   "vi": "Ngưỡng creatinin gần như nhau. NICE dùng mốc thiểu niệu quá 8 giờ ở trẻ em, bản 2015 dùng 6 giờ, và NICE thêm tiêu chuẩn eGFR.",
+   "dim": "diagnostic_criteria"
+  },
+  {
+   "vi": "Thống nhất: dopamin không có vai trò điều trị.",
+   "dim": "vasoactive"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "tieu-chay-cap",
+   "kind": "DISEASE",
+   "vi": "Tiêu chảy cấp",
+   "en": "Acute gastroenteritis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "phu",
+   "kind": "SIGN",
+   "vi": "Phù",
+   "en": "Edema",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "mat-nuoc",
+   "kind": "SIGN",
+   "vi": "Mất nước",
+   "en": "Dehydration",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "hoi-chung-tan-mau-ure",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng tan máu – urê huyết",
+   "en": "Hemolytic uremic syndrome",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "suy-tim",
+   "kind": "DISEASE",
+   "vi": "Suy tim",
+   "en": "Heart failure",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "phu-phoi-cap",
+   "kind": "COMPLICATION",
+   "vi": "Phù phổi cấp",
+   "en": "Pulmonary edema",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "tang-huyet-ap",
+   "kind": "DISEASE",
+   "vi": "Tăng huyết áp trẻ em",
+   "en": "Hypertension in children",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "furosemid",
+   "kind": "DRUG",
+   "vi": "Furosemid",
+   "en": "Furosemide",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "truyen-dich",
+   "kind": "TREATMENT",
+   "vi": "Truyền dịch tĩnh mạch",
+   "en": "Intravenous fluid therapy",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 437,
+   "to": 443
+  }
+ ]
+}

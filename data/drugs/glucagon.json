@@ -1,0 +1,83 @@
+{
+ "slug": "glucagon",
+ "name_vi": "Glucagon",
+ "name_en": "Glucagon",
+ "class_vi": "Hormon tăng glucose huyết",
+ "group": "Nội tiết",
+ "group_order": 7,
+ "label": "spl-e4be1c0e-0fe6-45a0-9229-5cde98434b84",
+ "doses": [
+  {
+   "key": "glucagon:o25",
+   "indication": "Hạ glucose huyết nặng, hôn mê hoặc không nuốt được",
+   "route": "Tiêm dưới da, tiêm bắp",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "weight_min_kg": 25.01,
+   "age": "Trẻ trên 25 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mg",
+   "max_note": "Liều cố định theo cân nặng. Nhãn FDA: nếu không đáp ứng sau 15 phút có thể thêm một liều.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 44 · PHẦN 10: HẠ GLUCOSE HUYẾT TRONG ĐÁI THÁO ĐƯỜNG Ở TRẺ EM VÀ THANH THIẾU NIÊN › 4. Xử trí và dự phòng",
+   "page": 44,
+   "quote": "> 25kg: tiêm dưới da/tiêm bắp 1mg",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "glucagon:u25",
+   "indication": "Hạ glucose huyết nặng, hôn mê hoặc không nuốt được",
+   "route": "Tiêm dưới da, tiêm bắp",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "weight_max_kg": 24.99,
+   "age": "Trẻ dưới 25 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 0.5,
+   "high": 0.5,
+   "unit": "mg",
+   "max_note": "Liều cố định theo cân nặng. Nhãn FDA: nếu không đáp ứng sau 15 phút có thể thêm một liều.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 44 · PHẦN 10: HẠ GLUCOSE HUYẾT TRONG ĐÁI THÁO ĐƯỜNG Ở TRẺ EM VÀ THANH THIẾU NIÊN › 4. Xử trí và dự phòng",
+   "page": 44,
+   "quote": "< 25kg: tiêm dưới da/tiêm bắp 0,5mg",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:glucagon:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi có u tủy thượng thận, u tiết insulin, quá mẫn với glucagon.",
+   "warning": true,
+   "doc": "spl-e4be1c0e-0fe6-45a0-9229-5cde98434b84",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Pheochromocytoma […] Insulinoma […] because of the risk of hypoglycemia […] Known hypersensitivity to glucagon",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:glucagon:rep",
+   "section": "drug_dosing_note",
+   "text": "Nếu không đáp ứng sau 15 phút, có thể dùng thêm một liều bằng bộ thuốc mới trong khi chờ cấp cứu.",
+   "doc": "spl-e4be1c0e-0fe6-45a0-9229-5cde98434b84",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosage in Adults and Pediatric Patients for Using the Glucagon Emergency Kit for Low Blood Sugar to Treat Severe Hypoglycemia",
+   "quote": "If there has been no response after 15 minutes, an additional 1 mg dose (1 mL) of Glucagon for Injection may be administered using a new kit while waiting for emergency assistance.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ngo-doc-cap",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc cấp",
+   "en": "Acute poisoning",
+   "curated": true
+  }
+ ]
+}

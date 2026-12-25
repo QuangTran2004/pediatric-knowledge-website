@@ -1,0 +1,97 @@
+{
+ "slug": "rubella",
+ "kind": "DISEASE",
+ "name_vi": "Rubella",
+ "name_en": "Rubella",
+ "synonyms_vi": [
+  "sởi Đức"
+ ],
+ "synonyms_en": [
+  "German measles",
+  "three-day measles"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "so-sinh",
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "rubella:vnka_46",
+   "section": "complications",
+   "text": "Nhiễm trong ba tháng đầu hoặc ba tháng giữa thai kỳ có thể gây hạn chế tăng trưởng, điếc và dị tật bẩm sinh cho thai.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 445",
+   "page": 445,
+   "quote": "Nhiễm rubella trong ba tháng đầu hoặc thứ hai có thể gây hạn chế tăng trưởng, điếc và các dị tật bẩm sinh khác",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rubella:vnka_54_55",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Mọi trẻ em đều phải tiêm vắc xin sởi – quai bị – rubella; phụ nữ cần xét nghiệm rubella trước khi có thai.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 446",
+   "page": 446,
+   "quote": "Tất cả các trẻ em đều phải được tiêm ngừa vắc xin sởi – quai bị - rubella […] Tất cả phụ nữ cần xét nghiệm kiểm tra rubella trước khi có thai",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rubella:ab44662",
+   "section": "clinical",
+   "text": "Thường nhẹ, tự khỏi: sốt nhẹ, mệt, hạch to, đau khớp, ban dát sẩn đỏ toàn thân thoáng qua.",
+   "doc": "pmid-32644466",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rubella:ab44663",
+   "section": "clinical",
+   "text": "Khoảng 25–50% trường hợp nhiễm không có triệu chứng.",
+   "doc": "pmid-32644466",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rubella:ab44665",
+   "section": "complications",
+   "text": "Nhiễm trong ba tháng đầu thai kỳ có thể gây sẩy thai, thai chết hoặc dị tật bẩm sinh nặng.",
+   "warning": true,
+   "doc": "pmid-32644466",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "con-ong-dong-mach",
+   "kind": "DISEASE",
+   "vi": "Còn ống động mạch",
+   "en": "Patent ductus arteriosus",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 443,
+   "to": 446
+  }
+ ]
+}

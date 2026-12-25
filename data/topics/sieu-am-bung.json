@@ -1,0 +1,49 @@
+{
+ "slug": "sieu-am-bung",
+ "kind": "IMAGING",
+ "name_vi": "Siêu âm bụng",
+ "name_en": "Abdominal ultrasound",
+ "synonyms_en": [
+  "abdominal ultrasonography"
+ ],
+ "specialties": [
+  "chan-doan-hinh-anh-nhi",
+  "ngoai-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "sieu-am-bung:gp1",
+   "section": "imaging",
+   "text": "Viêm ruột hoại tử: X-quang và siêu âm bụng phát hiện khí trong thành ruột, khí tự do trong ổ bụng và khí tĩnh mạch cửa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 418 · BÀI 44 VIÊM RUỘT HOẠI TỬ SƠ SINH › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định: › 3.1.2. Cận lâm sàng",
+   "page": 418,
+   "quote": "X quang và siêu âm bụng phát hiện các dấu hiệu khí trong thành ruột, khí tự do trong ổ bụng và khí tĩnh mạch cửa",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sieu-am-bung:gp2",
+   "section": "imaging",
+   "text": "Tắc ruột sơ sinh: siêu âm bụng tìm dị tật kèm theo, nhất là đường tiết niệu và gan mật.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 407 · BÀI 43 CẤP CỨU DỊ TẬT BẨM SINH ĐƯỜNG TIÊU HÓA › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.2. Cận lâm sàng",
+   "page": 407,
+   "quote": "Siêu âm bụng phát hiện các dị tật kèm theo, đặc biệt những dị tật ở đường tiết niệu và gan mật",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_IMAGING",
+   "reverse": true,
+   "slug": "long-ruot",
+   "kind": "DISEASE",
+   "vi": "Lồng ruột",
+   "en": "Intussusception",
+   "curated": true
+  }
+ ]
+}

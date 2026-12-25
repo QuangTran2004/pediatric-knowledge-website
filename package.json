@@ -1,0 +1,16 @@
+{
+  "name": "pediatric-knowledge-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Trang tra cứu Nhi khoa tĩnh: tìm kiếm chạy trong trình duyệt, không cần máy chủ",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node site/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": { "minisearch": "^7.2.0" },
+  "devDependencies": { "esbuild": "^0.28.0" }
+}

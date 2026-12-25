@@ -1,0 +1,48 @@
+{
+ "slug": "kho-tho",
+ "kind": "SYMPTOM",
+ "name_vi": "Khó thở",
+ "name_en": "Dyspnoea",
+ "synonyms_en": [
+  "dyspnea",
+  "shortness of breath"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "tim-mach-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "kho-tho:gp1",
+   "section": "signs",
+   "text": "Tràn dịch màng tim lượng nhiều: khó thở thường xuyên, tăng lên khi nằm, có thể kèm đau ngực, ho hoặc nói khàn.",
+   "doc": "qd-byt-1514-2020",
+   "locator": "tr. 37 · TRÀN DỊCH ĐA MÀNG DO UNG THƯ › 3. TRÀN DỊCH MÀNG NGOÀI TIM › 3.1. Chẩn đoán xác định › 3.1.1. Lâm sàng",
+   "page": 37,
+   "quote": "Trường hợp tràn dịch số lượng nhiều: bệnh nhân bồn chồn, khó thở thường xuyên và khó thở tăng lên khi nằm, đau ngực trái hoặc thượng vị, có thể kèm theo ho hoặc nói khàn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "tim-bam-sinh",
+   "kind": "DISEASE",
+   "vi": "Bệnh tim bẩm sinh",
+   "en": "Congenital heart disease",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-co-tim",
+   "kind": "DISEASE",
+   "vi": "Viêm cơ tim",
+   "en": "Myocarditis",
+   "curated": true
+  }
+ ]
+}

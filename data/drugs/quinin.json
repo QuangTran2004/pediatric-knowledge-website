@@ -1,0 +1,49 @@
+{
+ "slug": "quinin",
+ "name_vi": "Quinin",
+ "name_en": "Quinine",
+ "class_vi": "Thuốc trị sốt rét",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "high_alert": true,
+ "high_alert_basis": "Có thể gây hạ đường huyết; truyền nhanh gây trụy tim mạch.",
+ "doses": [
+  {
+   "key": "quinin:uong",
+   "indication": "Sốt rét chưa biến chứng, phối hợp clindamycin hoặc doxycyclin",
+   "route": "Uống, quinin sulfat",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 30,
+   "high": 30,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "7 ngày",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 18 · PHU LUC I: THUỐC DIEU TRI VA LIEU DUNG",
+   "page": 18,
+   "quote": "Liều tinh theo cân nặng: 30 mg/kg/24 giờ (chia đều 3 lần/24 giò) điều trị 7 ngày",
+   "quote_lang": "vi",
+   "scanned": true
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:quinin:gl",
+   "section": "drug_precaution",
+   "text": "Đề phòng hạ đường huyết và trụy tim mạch do truyền nhanh.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 10 · II. DIEU TRI › 2.2. Điều trị sốt rét thể thông thường ở nhóm bệnh nhân đặc biệt › 2.2.1. Phụ nữ có thai",
+   "page": 10,
+   "quote": "Quinin có liên quan đến việc tăng nguy cơ hạ đường huyết vào cuối thai kỳ nên phác đồ quinin sulfat 7 ngày (xem Bảng 6) + clindamycin 7 ngày (xem Bảng 7) chỉ nên sử dụng nếu không có thuốc thay thế hiệu quả",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

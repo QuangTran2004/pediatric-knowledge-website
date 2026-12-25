@@ -1,0 +1,400 @@
+{
+ "slug": "bach-cau-cap-lympho",
+ "kind": "DISEASE",
+ "name_vi": "Bạch cầu cấp dòng lympho",
+ "name_en": "Acute lymphoblastic leukemia",
+ "synonyms_vi": [
+  "ung thư máu",
+  "bạch cầu cấp lympho",
+  "lơ xê mi lympho cấp",
+  "lơ xê mi cấp dòng lympho"
+ ],
+ "lay_vi": [
+  "lơ xê mi",
+  "bạch cầu cấp",
+  "bệnh máu trắng"
+ ],
+ "synonyms_en": [
+  "acute lymphocytic leukemia"
+ ],
+ "abbreviations": [
+  "ALL"
+ ],
+ "specialties": [
+  "ung-thu-nhi",
+  "huyet-hoc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "bach-cau-cap-lympho:type.byt",
+   "section": "classification",
+   "text": "Dòng lympho B chiếm 85%, dòng T chiếm 15%.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 175",
+   "page": 175,
+   "quote": "Dòng lympho B (85%): […] Dòng Lympho T (15%):",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:riskA.byt",
+   "section": "classification",
+   "dimension": "risk_group",
+   "text": "Nguy cơ chuẩn (nhóm A): dòng B, 1–10 tuổi, bạch cầu từ 50 G/L trở xuống, không thâm nhiễm thần kinh trung ương, không có t(9;22), t(4;11), và các điều kiện khác trong văn bản.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 176",
+   "page": 176,
+   "quote": "Lơ xê mi lympho B cấp, 1-10 tuổi số lượng bạch cầu ≤ 50G/L và có đủ các yếu tố sau: […] Không có thâm nhiễm hệ thần kinh trung ương; […] Không có t(9;22), t(4;11)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:riskB.byt",
+   "section": "classification",
+   "dimension": "risk_group",
+   "text": "Nguy cơ cao (nhóm B) khi có từ một yếu tố: trên 10 tuổi, thâm nhiễm thần kinh trung ương, bạch cầu trên 50 G/L, t(9;22) hoặc t(4;11).",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 177",
+   "page": 177,
+   "quote": "Lơ xê mi lympho B cấp de novo và có từ một trong những tiêu chuẩn sau: […] Tuổi > 10; […] Có thâm nhiễm hệ thần kinh trung ương; […] Bạch cầu > 50G/L; […] Có t(9;22), t(4;11)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Xác định khi nguyên bào lympho chiếm trên 20% tế bào có nhân trong tủy, mang dấu ấn miễn dịch đặc trưng dòng lympho.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 175",
+   "page": 175,
+   "quote": "Chẩn đoán xác định khi nguyên bào lympho chiếm trên 20% tế bào có nhân trong tuỷ, mang dấu ấn miễn dịch đặc trưng dòng lympho.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:rem.byt",
+   "section": "criteria",
+   "dimension": "remission",
+   "text": "Lui bệnh hoàn toàn: hết biểu hiện thâm nhiễm, blast dưới 5% trong tủy, bạch cầu đoạn trên 1 G/L, tiểu cầu trên 100 G/L, không tái phát trong 4 tuần.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 193",
+   "page": 193,
+   "quote": "Tỷ lệ blast < 5% tổng số tế bào có nhân trong tủy; […] Số lượng tuyệt đối bạch cầu đoạn máu ngoại vi > 1 G/l; […] Số lượng tiểu cầu > 100 G/l; […] Không tái phát trong vòng 4 tuần.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:def.byt",
+   "section": "definition",
+   "text": "Tăng sinh ác tính các tế bào dòng lympho của hệ tạo máu. Chiếm khoảng 75% bệnh máu ác tính và 25–30% ung thư ở trẻ em, thường gặp ở 2–5 tuổi.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 174",
+   "page": 174,
+   "quote": "là bệnh lý tăng sinh ác tính các tế bào dòng lympho của hệ thống tạo máu. Bệnh chiếm tỉ lệ khoảng 75% bệnh máu ác tính và khoảng 25-30% ung thư ở trẻ em. […] Bệnh thường gặp ở nhóm từ 2-5 tuổi.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:gene.byt",
+   "section": "genetics",
+   "text": "Chuyển đoạn t(12;21) gặp ở 22% thể Pre-B; t(9;22) ở 3% trẻ em; tái sắp xếp gen MLL ở 80% trẻ nhũ nhi.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 175",
+   "page": 175,
+   "quote": "t(12;21), 22% của Pre-B ALL; […] t(9;22), 3% ALL trẻ em; […] Tái sắp xếp gen MLL tại vị trí 11q23 ảnh hưởng 80% của trẻ nhũ nhi, 3% của ALL trẻ lớn;",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:cbc.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Bạch cầu có thể tăng, bình thường hoặc giảm; huyết sắc tố và tiểu cầu thường giảm. Bạch cầu bình thường không loại trừ bệnh.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 174",
+   "page": 174,
+   "quote": "Số lượng tăng, bình thường hoặc giảm, có thể có bạch cầu non ra máu ngoại vi (nguyên bào lympho); […] Huyết sắc tố: Thường giảm, mức độ từ nhẹ đến nặng. […] Tiểu cầu: Thường giảm hoặc có thể bình thường.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:mrd.byt",
+   "section": "monitoring",
+   "dimension": "mrd",
+   "text": "Đánh giá: huyết đồ ngày 8 (nhạy corticoid), tủy đồ ngày 21 (nhạy hóa trị), tủy đồ và MRD ngày 35–42 (lui bệnh).",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 194",
+   "page": 194,
+   "quote": "Huyết đồ ngày 8: Xác định tình trạng nhạy cảm corticoid. […] Tủy đồ ngày 21: Xác định tình trạng nhạy cảm hóa trị liệu. […] Tủy đồ + MRD vào ngày 35-42: Xác định tình trạng lui bệnh và đánh giá MRD lần 1.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:tx.byt",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Đa hóa trị liệu theo nhóm nguy cơ, thường theo FRALLE 2000: cảm ứng, tấn công, củng cố, tăng cường, trung gian, duy trì; kết hợp tiêm tủy sống và xạ trị. Phải tuân thủ chính xác và chặt chẽ.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 175–178",
+   "page": 175,
+   "quote": "Các phác đồ điều trị được căn cứ vào các nhóm nguy cơ. […] kết hợp tiêm tuỷ sống và xạ trị. […] Phác đồ điều trị thường được sử dụng là phác đồ FRALLE 2000 […] bắt buộc phải tuân thủ chính xác và chặt chẽ […] Giai đoạn cảm ứng; […] Điều trị tấn công; […] Điều trị củng cố; […] Điều trị duy trì.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:tki.byt",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Có nhiễm sắc thể Philadelphia hoặc gen BCR-ABL1: có thể phối hợp hóa chất với thuốc ức chế tyrosine kinase như imatinib từ khi bắt đầu điều trị.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 178",
+   "page": 178,
+   "quote": "có nhiễm sắc thể Philadelphia (Ph+) hoặc có gen BCR-ABL1 có thể điều trị bằng phác đồ hóa chất kết hợp với thuốc ức chế Tyrosine kinase thế hệ 1 hoặc các thuốc thế hệ tiếp theo như Imatinib […] từ khi bắt đầu điều trị",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:dur.byt",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Riêng giai đoạn duy trì kéo dài 24 tháng ở nhóm nguy cơ chuẩn có MRD âm tính.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 184, 192",
+   "page": 184,
+   "quote": "Thời gian điều trị duy trì kéo dài trong 24 tháng (nam và nữ)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:durT.byt",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Lơ xê mi dòng T: giai đoạn duy trì kéo dài 18 tháng.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 192",
+   "page": 192,
+   "quote": "Thời gian điều trị duy trì kéo dài trong 18 tháng (nam lẫn nữ)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:rel.byt",
+   "section": "recurrence",
+   "dimension": "remission",
+   "text": "Tái phát tủy: thiếu máu, xuất huyết, sốt, hạch to trở lại, blast trong tủy từ 25%. Có thể tái phát ở thần kinh trung ương, tinh hoàn, thận.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 193–194",
+   "page": 193,
+   "quote": "bệnh nhi có biểu hiện thiếu máu, xuất huyết dưới da, sốt, hạch to trở lại..., xuất hiện tế bào blast trong máu ngoại vi, tuỷ xương có ≥ 25% tế bào blast. […] Tái phát ngoài tủy khác: Có hiện diện của nguyên bào lympho ở thận hay tinh hoàn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:sign.byt",
+   "section": "signs",
+   "text": "Hạch to, gan to, lách to. Thâm nhiễm thần kinh: đau đầu, nôn, li bì, cứng gáy, phù gai thị, liệt thần kinh sọ. Tinh hoàn to ít gặp.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 174",
+   "page": 174,
+   "quote": "Hạch to, hạch to khu trú hoặc toàn thân; […] Lách to; […] Gan to; […] Thần kinh trung ương: Đau đầu, nôn và buồn nôn, li bì hoặc kích thích, cứng gáy, phù gai thị, liệt thần kinh sọ; […] Hệ sinh dục-tiết niệu: Ít gặp, tinh hoàn to, đau;",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:sym.byt",
+   "section": "symptoms",
+   "text": "Mệt mỏi, sút cân, chán ăn; sốt thất thường, kém đáp ứng kháng sinh; thiếu máu, xuất huyết, nhiễm trùng. Đau xương có thể biểu hiện sớm bằng đi khập khiễng, không chịu đi.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 174",
+   "page": 174,
+   "quote": "Mệt mỏi, gầy sút cân, chán ăn; […] Sốt: Thường gặp sốt thất thường, kém đáp ứng với điều trị kháng sinh; […] Hội chứng thiếu máu từ nhẹ đến nặng; […] Hội chứng xuất huyết; […] Đau xương: Biểu hiện sớm như đi khập khiễng, không chịu đi bộ, đau khớp, đau các xương dài;",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:work.byt",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Trước điều trị: tủy đồ, dấu ấn miễn dịch, di truyền và sinh học phân tử; chức năng gan, thận, acid uric, LDH; đông máu; virus; điện tâm đồ, siêu âm tim; X-quang phổi; dịch não tủy; HLA.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 194",
+   "page": 194,
+   "quote": "Huyết tủy đồ: Hình thái và hóa học tế bào. […] Dấu ấn miễn dịch. […] Di truyền và sinh học phân tử. […] Sinh hóa máu: Chức năng gan, thận, acid uric, LDH. […] Đông máu cơ bản: […] Điện tâm đồ và siêu âm tim. […] X-quang tim phổi; […] Xét nghiệm dịch não tủy. […] Xét nghiệm HLA:",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:res.nccn",
+   "section": "gaps",
+   "dimension": "resource",
+   "text": "NCCN có bản điều chỉnh phác đồ cho nơi không đủ nguồn lực như các trung tâm lớn ở Hoa Kỳ; bản này viết cho châu Phi hạ Sahara.",
+   "doc": "pmid-43050780",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:mrd.int",
+   "section": "monitoring",
+   "dimension": "mrd",
+   "text": "Đồng thuận quốc tế: tủy xương là mẫu chuẩn để đo MRD; khi MRD và hình thái học không khớp thì ưu tiên MRD.",
+   "doc": "pmid-43008231",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:rkonc1",
+   "section": "complications",
+   "text": "Bạch cầu tăng rất cao có thể gây tử vong hoặc biến chứng nặng do ứ trệ bạch cầu, tăng độ quánh máu.",
+   "warning": true,
+   "doc": "rch-oncological-emergencies-hyperleukocytosis",
+   "locator": "Oncological emergencies: Hyperleukocytosis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:rkonc3",
+   "section": "nonpharm",
+   "dimension": "transfusion",
+   "text": "Tăng bạch cầu rất cao: giữ tiểu cầu trên 50 × 10⁹/L, có thể phải truyền nhiều lần trong ngày.",
+   "doc": "rch-oncological-emergencies-hyperleukocytosis",
+   "locator": "Oncological emergencies: Hyperleukocytosis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:rkonc2",
+   "section": "warning",
+   "dimension": "transfusion",
+   "text": "Tăng bạch cầu rất cao: tránh truyền hồng cầu trừ khi chuyên khoa ung thư chỉ định.",
+   "warning": true,
+   "doc": "rch-oncological-emergencies-hyperleukocytosis",
+   "locator": "Oncological emergencies: Hyperleukocytosis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:risk2.rev",
+   "section": "classification",
+   "dimension": "risk_group",
+   "text": "Yếu tố tiên lượng xấu trên lâm sàng: nhũ nhi hoặc từ 10 tuổi, bạch cầu từ 50 × 10⁹/L, thâm nhiễm thần kinh trung ương, dòng T. Đáp ứng sớm đo bằng bệnh tồn dư tối thiểu (MRD) cũng rất quan trọng.",
+   "doc": "pmid-33054110",
+   "locator": "Introduction › Risk assignment for treatment",
+   "quote": "Age (infant or ≥10 years), white blood cell (WBC) count at diagnosis (≥50x10^9/L), central nervous system (CNS) involvement, T-cell immunophenotype […] Early response to chemotherapy in terms of MRD is another important prognostic factor.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:dur.rev",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Toàn bộ điều trị kéo dài 2–2,5 năm.",
+   "doc": "pmid-33054110",
+   "locator": "Introduction › Treatment",
+   "quote": "Treatment of ALL comprises three phases: remission induction, consolidation (or intensification), and maintenance (or continuation), and lasts for 2-2.5 years.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:prog.rev",
+   "section": "prognosis",
+   "text": "Sống còn toàn bộ sau 5 năm vượt 90% trong các nghiên cứu hiện đại ở trẻ em.",
+   "doc": "pmid-33054110",
+   "locator": "Introduction",
+   "quote": "Contemporary childhood ALL studies have shown improved 5-year overall survival (OS) rates exceeding 90%",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:risk.rev",
+   "section": "risk",
+   "text": "Hội chứng Down và thất điều giãn mạch làm tăng nguy cơ mắc bệnh.",
+   "doc": "pmid-33054110",
+   "locator": "Introduction › Heritable susceptibility to acute lymphoblastic leukemia",
+   "quote": "Constitutional syndromes such as Down syndrome and ataxia-telangiectasia are associated with increased risk",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Các mốc tuổi 10 và bạch cầu 50 G/L giống nhau giữa phác đồ Việt Nam 2022 và tổng quan quốc tế.",
+   "dim": "risk_group"
+  },
+  {
+   "vi": "Hai con số đo hai việc khác nhau: tổng quan nói về toàn bộ điều trị, Bộ Y tế nói riêng giai đoạn duy trì.",
+   "dim": "duration"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "slug": "hach-to",
+   "kind": "SIGN",
+   "vi": "Hạch to",
+   "en": "Lymphadenopathy",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "xuat-huyet",
+   "kind": "SIGN",
+   "vi": "Xuất huyết",
+   "en": "Bleeding",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sot",
+   "kind": "SYMPTOM",
+   "vi": "Sốt",
+   "en": "Fever",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "dau-xuong",
+   "kind": "SYMPTOM",
+   "vi": "Đau xương",
+   "en": "Bone pain",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "slug": "tuy-do",
+   "kind": "LAB",
+   "vi": "Tủy đồ",
+   "en": "Bone marrow examination",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "hoi-chung-down",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng Down",
+   "en": "Down syndrome",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "giam-tieu-cau-mien-dich",
+   "kind": "DISEASE",
+   "vi": "Giảm tiểu cầu miễn dịch",
+   "en": "Immune thrombocytopenia",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 586,
+   "to": 594
+  },
+  {
+   "doc": "qd-byt-1832-2022",
+   "from": 174,
+   "to": 201
+  }
+ ]
+}

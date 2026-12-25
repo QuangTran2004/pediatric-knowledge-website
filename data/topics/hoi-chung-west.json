@@ -1,0 +1,101 @@
+{
+ "slug": "hoi-chung-west",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng West",
+ "name_en": "West syndrome",
+ "synonyms_vi": [
+  "co thắt nhũ nhi",
+  "co thắt trẻ thơ"
+ ],
+ "synonyms_en": [
+  "infantile spasms",
+  "infantile epileptic spasms syndrome",
+  "Intellectual disability-hysarrhytmia syndrome",
+  "West"
+ ],
+ "abbreviations": [
+  "IESS"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "3451",
+  "mesh": [
+   "D013036"
+  ]
+ },
+ "claims": [
+  {
+   "key": "hoi-chung-west:vnlc_37",
+   "section": "age_presentation",
+   "text": "Động kinh cơn co thắt gấp ở trẻ 5–6 tháng tuổi, có 3 thể co giật.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 461",
+   "page": 461,
+   "quote": "Hội chứng West: động kinh cơn co thắt gấp ở trẻ em tử 5-6 tháng tuổi, có 3 thể co giật",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-west:vnlc_38",
+   "section": "signs",
+   "text": "Cơn co thắt gấp: cơ co cứng ở mặt, cổ, chi, thân, mỗi lần giật 10–20 nhịp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 461",
+   "page": 461,
+   "quote": "Cơn co thắt gấp, cơ co cứng ở mặt, cổ chi thân, mỗi lần giật có 10-20 nhịp co thắt gấp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-west:rkinf1",
+   "section": "clinical",
+   "text": "Cơn co cơ đột ngột, ngắn, hai bên, đối xứng ở cổ, thân và chi, xảy ra thành chuỗi.",
+   "doc": "rch-infantile-spasms",
+   "locator": "Infantile spasms › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-west:rkinf3",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Điều trị đầu tay thường là prednisolon liều cao.",
+   "doc": "rch-infantile-spasms",
+   "locator": "Infantile spasms › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-west:rkinf2",
+   "section": "treatment_goals",
+   "text": "Chẩn đoán và điều trị sớm là quyết định để giảm ảnh hưởng đến phát triển.",
+   "warning": true,
+   "doc": "rch-infantile-spasms",
+   "locator": "Infantile spasms › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-west:rkinf4",
+   "section": "warning",
+   "dimension": "corticosteroid",
+   "text": "Prednisolon liều cao có thể che lấp dấu hiệu nhiễm khuẩn huyết và tăng nguy cơ cơn suy thượng thận.",
+   "warning": true,
+   "doc": "rch-infantile-spasms",
+   "locator": "Infantile spasms › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  }
+ ]
+}

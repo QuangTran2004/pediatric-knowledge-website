@@ -1,0 +1,67 @@
+{
+ "slug": "chieu-den",
+ "kind": "TREATMENT",
+ "name_vi": "Chiếu đèn điều trị vàng da",
+ "name_en": "Phototherapy",
+ "synonyms_vi": [
+  "chiếu đèn",
+  "liệu pháp ánh sáng"
+ ],
+ "specialties": [
+  "so-sinh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "chieu-den:gp2",
+   "section": "followup",
+   "text": "Vàng da phải chiếu đèn tăng cường: đánh giá lại 12–18 giờ sau khi ngừng chiếu, gồm khám và xét nghiệm bilirubin.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 568 · BÀI 61 QUY TRÌNH KỸ THUẬT CHIẾU ĐÈN ĐIỀU TRỊ VÀNG DA Ở TRẺ SƠ SINH › 7. THEO DÕI VÀ XỬ TRÍ TAI BIẾN › 7.2. Theo dõi",
+   "page": 568,
+   "quote": "Trường hợp vàng da cần chiếu đèn tăng cường, sau khi ngừng chiếu đèn cần đánh giá lại trẻ sau 12 – 18 giờ ngừng chiếu đèn (khám lâm sàng và xét nghiệm bilirubin)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chieu-den:gp1",
+   "section": "monitoring",
+   "text": "Trong khi chiếu đèn, đánh giá lại mỗi 6–12 giờ để xem xét tiếp tục hay ngưng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 244 · BÀI 24 VÀNG DA SƠ SINH PHẦN A- VÀNG DA TĂNG BILIRUBIN GIÁN TIẾP › 6. THEO DÕI VÀ XỬ TRÍ BIẾN CHỨNG › 6.1. Trẻ vàng da nặng",
+   "page": 244,
+   "quote": "Đánh giá lại mỗi 6-12 giờ tiếp theo để xem xét tiếp tục chiếu đèn hay ngưng đèn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chieu-den:gp3",
+   "section": "signs",
+   "text": "Sau khi đã chiếu đèn, ước lượng vàng da bằng mắt theo vùng Kramer không chính xác.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 236 · BÀI 24 VÀNG DA SƠ SINH PHẦN A- VÀNG DA TĂNG BILIRUBIN GIÁN TIẾP › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.1. Triệu chứng lâm sàng",
+   "page": 236,
+   "quote": "quan sát bằng mắt thường theo thang điểm Kramer không chính xác khi vàng da nhiều hơn vùng 2, trẻ đẻ non, thiếu máu, đa hồng cầu hoặc đã chiếu đèn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 566,
+   "to": 569
+  }
+ ]
+}

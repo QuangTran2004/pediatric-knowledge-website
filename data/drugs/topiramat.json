@@ -1,0 +1,75 @@
+{
+ "slug": "topiramat",
+ "name_vi": "Topiramat",
+ "name_en": "Topiramate",
+ "synonyms_en": [
+  "topamax"
+ ],
+ "class_vi": "Thuốc chống động kinh",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-32b48ea0-a215-43b8-83b4-a5435a686d68",
+ "doses": [
+  {
+   "key": "topiramat:byt",
+   "indication": "Động kinh cục bộ (Bộ Y tế 2015)",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 0.5,
+   "high": 6,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa và số lần chia.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 463 · ĐỘNG KINH Ở TRẺ EM › 6. ĐIỀU TRỊ ĐỘNG KINH › 6.2. Quyết định phẫu thuật khi",
+   "page": 463,
+   "quote": "Topiramate (Topamax) 0,5 – 6mg/kg/ngày.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "topiramat:adj",
+   "indication": "Điều trị phối hợp: cơn cục bộ, co cứng – co giật toàn thể, hội chứng Lennox-Gastaut",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 6208,
+   "age": "2–16 tuổi",
+   "basis": "PER_DAY",
+   "low": 5,
+   "high": 9,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Khởi đầu 25 mg/ngày hoặc ít hơn, tăng dần mỗi 1–2 tuần; đoạn trích không nêu trần theo mg.",
+   "doc": "spl-32b48ea0-a215-43b8-83b4-a5435a686d68",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosing in Adjunctive Therapy Epilepsy",
+   "quote": "is approximately 5 to 9 mg/kg/day in two divided doses. Titration should begin at 25 mg/day (or less, based on a range of 1 to 3 mg/kg/day) nightly for the first week. The dosage should then be increased at 1- or 2-week intervals",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:topiramat:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi có tiền sử quá mẫn với topiramat.",
+   "warning": true,
+   "doc": "spl-32b48ea0-a215-43b8-83b4-a5435a686d68",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "contraindicated in patients with a history of hypersensitivity reaction to topiramate",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:topiramat:sweat",
+   "section": "drug_precaution",
+   "text": "Có thể gây giảm tiết mồ hôi và tăng thân nhiệt, đôi khi phải nhập viện.",
+   "warning": true,
+   "doc": "spl-32b48ea0-a215-43b8-83b4-a5435a686d68",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.3 Oligohidrosis and Hyperthermia",
+   "quote": "Oligohidrosis (decreased sweating), infrequently resulting in hospitalization, has been reported in association with topiramate use. Decreased sweating and an elevation in body temperature above normal characterized these cases.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

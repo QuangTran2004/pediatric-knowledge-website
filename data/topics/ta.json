@@ -1,0 +1,417 @@
+{
+ "slug": "ta",
+ "kind": "DISEASE",
+ "name_vi": "Tả",
+ "name_en": "Cholera",
+ "synonyms_vi": [
+  "bệnh tả",
+  "dịch tả"
+ ],
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "tieu-hoa-nhi"
+ ],
+ "codes": {
+  "orpha": "173",
+  "icd10": [
+   "A00.1",
+   "A00.0",
+   "A00.9"
+  ],
+  "mesh": [
+   "D002771"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "SPAIN",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "DENMARK",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "CZECH REPUBLIC",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "NORWAY",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "UNITED STATES",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "BELGIUM",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "AUSTRIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "FRANCE",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "SWEDEN",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "GERMANY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "UNITED KINGDOM",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Cholera is an infectious disease, caused by intestinal infection with Vibrio cholerae, characterized by massive watery diarrhea and severe dehydration that can lead to shock and death if left untreated.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "ta:ab23551",
+   "section": "clinical",
+   "text": "Tiêu chảy cấp, toàn nước, lượng nhiều, có thể mất nước và giảm thể tích rất nhanh.",
+   "warning": true,
+   "doc": "pmid-30252355",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:ab23553",
+   "section": "prognosis",
+   "dimension": "fluid",
+   "text": "Tử vong có thể trên 50% nếu không điều trị đúng, nhưng dưới 1% khi bù nước nhanh và dùng kháng sinh.",
+   "warning": true,
+   "doc": "pmid-30252355",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:ab23555",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ: nghèo, vệ sinh kém, nước và thức ăn nhiễm khuẩn.",
+   "doc": "pmid-30252355",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002615",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ huyết áp",
+   "en": "Hypotension",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002900",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ kali máu",
+   "en": "Hypokalemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002901",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ calci máu",
+   "en": "Hypocalcemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001944",
+   "kind": "PHENOTYPE",
+   "vi": "Mất nước",
+   "en": "Dehydration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002902",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ natri máu",
+   "en": "Hyponatremia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001943",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ đường huyết",
+   "en": "Hypoglycemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001649",
+   "kind": "PHENOTYPE",
+   "vi": "Mạch nhanh",
+   "en": "Tachycardia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001919",
+   "kind": "PHENOTYPE",
+   "en": "Acute kidney injury",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000737",
+   "kind": "PHENOTYPE",
+   "vi": "Kích thích",
+   "en": "Irritability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001254",
+   "kind": "PHENOTYPE",
+   "vi": "Li bì",
+   "en": "Lethargy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001297",
+   "kind": "PHENOTYPE",
+   "vi": "Đột quỵ",
+   "en": "Stroke",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031274",
+   "kind": "PHENOTYPE",
+   "en": "Hypovolemic shock",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003394",
+   "kind": "PHENOTYPE",
+   "vi": "Co thắt cơ",
+   "en": "Muscle spasm",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003128",
+   "kind": "PHENOTYPE",
+   "vi": "Toan lactic",
+   "en": "Lactic acidosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000490",
+   "kind": "PHENOTYPE",
+   "vi": "Mắt sâu",
+   "en": "Deeply set eye",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001622",
+   "kind": "PHENOTYPE",
+   "vi": "Đẻ non",
+   "en": "Premature birth",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007185",
+   "kind": "PHENOTYPE",
+   "en": "Loss of consciousness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002789",
+   "kind": "PHENOTYPE",
+   "en": "Tachypnea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011951",
+   "kind": "PHENOTYPE",
+   "en": "Aspiration pneumonia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005268",
+   "kind": "PHENOTYPE",
+   "en": "Spontaneous abortion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001941",
+   "kind": "PHENOTYPE",
+   "en": "Acidosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032448",
+   "kind": "PHENOTYPE",
+   "en": "Achlorhydria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002883",
+   "kind": "PHENOTYPE",
+   "en": "Hyperventilation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007517",
+   "kind": "PHENOTYPE",
+   "en": "Palmoplantar cutis laxa",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003111",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal blood ion concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032155",
+   "kind": "PHENOTYPE",
+   "en": "Abdominal cramps",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011037",
+   "kind": "PHENOTYPE",
+   "en": "Decreased urine output",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011036",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of renal excretion",
+   "frequency": "Frequent (79-30%)"
+  }
+ ]
+}

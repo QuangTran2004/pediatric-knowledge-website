@@ -1,0 +1,201 @@
+{
+ "slug": "di-dang-duong-tho-va-phoi-bam-sinh",
+ "kind": "DISEASE",
+ "name_vi": "Dị dạng đường thở và phổi bẩm sinh",
+ "name_en": "Congenital pulmonary airway malformation",
+ "synonyms_en": [
+  "Congenital cystic disease of the lung",
+  "Congenital cystic adenomatoid malformation of the lung",
+  "Congenital cystic adenomatous malformation of the lung"
+ ],
+ "abbreviations": [
+  "CCAM",
+  "CPAM"
+ ],
+ "rare": true,
+ "specialties": [
+  "ho-hap-nhi",
+  "so-sinh",
+  "ngoai-nhi"
+ ],
+ "codes": {
+  "orpha": "2444",
+  "icd10": [
+   "Q33.0"
+  ],
+  "mesh": [
+   "D015615"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.0",
+   "where": "HUNGARY",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "18.1",
+   "where": "UNITED KINGDOM",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "8.2",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.4",
+   "where": "ITALY",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.9",
+   "where": "BELGIUM",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "12.3",
+   "where": "SWITZERLAND",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "5.9",
+   "where": "GERMANY",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "3.2",
+   "where": "UKRAINE",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "3.8",
+   "where": "SPAIN",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.7",
+   "where": "POLAND",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "4.9",
+   "where": "NORWAY",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "17.7",
+   "where": "FRANCE",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "7.2",
+   "where": "IRELAND",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "17.1",
+   "where": "NETHERLANDS",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Neonatal",
+  "Adult",
+  "Antenatal",
+  "Adolescent"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare respiratory malformation characterized by a hamartomatous mass of non-functioning lung tissue of variable extent and with variable degrees of cystic or adenomatoid change. Clinical presentation, prognosis, and presence of associated abnormalities depend on the subtype of the lesion. Based on histopathological findings, five subtypes (types 0 to 4) can be differentiated.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "di-dang-duong-tho-va-phoi-bam-sinh:ab91286",
+   "section": "clinical",
+   "text": "Biểu hiện rất khác nhau: từ không triệu chứng đến suy hô hấp sơ sinh nặng.",
+   "warning": true,
+   "doc": "pmid-31869128",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-dang-duong-tho-va-phoi-bam-sinh:ab91281",
+   "section": "epidemiology",
+   "text": "Hiếm, nhưng là dị dạng phổi bẩm sinh thường gặp nhất.",
+   "doc": "pmid-31869128",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002093",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp mạn",
+   "en": "Respiratory insufficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002086",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the respiratory system",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001561",
+   "kind": "PHENOTYPE",
+   "vi": "Đa ối",
+   "en": "Polyhydramnios",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002103",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the pleura",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001622",
+   "kind": "PHENOTYPE",
+   "vi": "Đẻ non",
+   "en": "Premature birth",
+   "frequency": "Occasional (29-5%)"
+  }
+ ]
+}

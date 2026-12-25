@@ -1,0 +1,42 @@
+{
+ "slug": "tiotropium",
+ "name_vi": "Tiotropium",
+ "name_en": "Tiotropium",
+ "class_vi": "Kháng muscarinic tác dụng dài",
+ "group": "Hô hấp, dị ứng",
+ "group_order": 3,
+ "label": "spl-7b656b14-fcaa-2741-f6f0-e0be48971c02",
+ "doses": [
+  {
+   "key": "tiotropium:asthma",
+   "indication": "Hen, điều trị duy trì",
+   "route": "Hít (Respimat 1,25 mcg/nhát)",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "age": "Từ 6 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 2.5,
+   "high": 2.5,
+   "unit": "mcg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "2 nhát mỗi ngày một lần; liều cố định.",
+   "doc": "spl-7b656b14-fcaa-2741-f6f0-e0be48971c02",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Asthma",
+   "quote": "The recommended dosage for patients with asthma is 2 inhalations of SPIRIVA RESPIMAT 1.25 mcg per actuation once-daily; total dose equals 2.5 mcg of SPIRIVA RESPIMAT.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:tiotropium:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả trong hen đã được xác lập từ 6 đến 17 tuổi.",
+   "doc": "spl-7b656b14-fcaa-2741-f6f0-e0be48971c02",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and efficacy of SPIRIVA RESPIMAT 2.5 mcg have been established in pediatric patients aged 6 to 17 years with asthma in 6 clinical trials up to 1 year in duration.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

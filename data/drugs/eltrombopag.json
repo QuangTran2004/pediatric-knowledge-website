@@ -1,0 +1,93 @@
+{
+ "slug": "eltrombopag",
+ "name_vi": "Eltrombopag",
+ "name_en": "Eltrombopag",
+ "synonyms_en": [
+  "Promacta",
+  "Revolade"
+ ],
+ "class_vi": "Thuốc chủ vận thụ thể thrombopoietin",
+ "group": "Huyết học",
+ "group_order": 10,
+ "label": "spl-7714a0ed-34bb-46e6-a0a5-b363908b22c2",
+ "doses": [
+  {
+   "key": "eltrombopag:byt",
+   "indication": "Giảm tiểu cầu miễn dịch mạn tính kháng trị, liều khởi đầu (Bộ Y tế 2022)",
+   "route": "Uống",
+   "age_min_days": 366,
+   "age_max_days": 6939,
+   "age": "Trên 1 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 25,
+   "high": 25,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Đoạn về trẻ em không nêu liều tối đa; nhãn Hoa Kỳ ghi không quá 75 mg/ngày.",
+   "duration": "Chỉnh liều theo tiểu cầu",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 67 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.4. Điều trị GTCMDNP trong một số trường hợp khác › 4.4.2. Điều trị GTCMDNP ở trẻ em: › 4.4.2.2. Điều trị “hàng thứ hai”:",
+   "page": 67,
+   "quote": "Điều trị giảm tiểu cầu nguyên phát mạn tính ở bệnh nhân trên 1 tuổi kháng trị với các điều trị khác (Corticoid, IVIG). […] Liều khởi đầu: 25mg, một lần mỗi ngày.",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:eltrombopag:food",
+   "section": "drug_interaction",
+   "text": "Uống ít nhất 2 giờ trước hoặc 4 giờ sau thuốc kháng acid, calci và sản phẩm từ sữa.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 67 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.4. Điều trị GTCMDNP trong một số trường hợp khác › 4.4.2. Điều trị GTCMDNP ở trẻ em: › 4.4.2.2. Điều trị “hàng thứ hai”:",
+   "page": 67,
+   "quote": "Uống ít nhất 2 giờ trước hoặc 4 giờ sau khi dùng các sản phẩm khác như thuốc kháng acid, các thuốc có thành phần Canxi và sản phẩm từ sữa.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:eltrombopag:asian",
+   "section": "drug_dosing_note",
+   "text": "Nhãn Hoa Kỳ: từ 6 tuổi khởi đầu 50 mg/ngày, nhưng người gốc Đông Á hoặc Đông Nam Á khởi đầu 25 mg, và 12,5 mg nếu kèm suy gan. Trẻ 1–5 tuổi: 25 mg.",
+   "warning": true,
+   "doc": "spl-7714a0ed-34bb-46e6-a0a5-b363908b22c2",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Persistent or Chronic Immune Thrombocytopenia",
+   "quote": "Adult and Pediatric Patients 6 Years and Older with ITP: Initiate PROMACTA at a dose of 50 mg orally once daily […] For patients of East-/Southeast-Asian ancestry with ITP, initiate PROMACTA at a reduced dose of 25 mg orally once daily […] consider initiating PROMACTA at a reduced dose of 12.5 mg orally once daily […] Pediatric Patients with ITP Aged 1 to 5 Years: Initiate PROMACTA at a dose of 25 mg orally once daily",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:eltrombopag:max",
+   "section": "drug_dosing_note",
+   "text": "Không vượt quá 75 mg/ngày; mục tiêu là tiểu cầu từ 50 × 10⁹/L.",
+   "doc": "spl-7714a0ed-34bb-46e6-a0a5-b363908b22c2",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Persistent or Chronic Immune Thrombocytopenia",
+   "quote": "achieve and maintain a platelet count greater than or equal to 50 x 10^9/L as necessary to reduce the risk for bleeding. Do not exceed a dose of 75 mg daily.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:eltrombopag:liv",
+   "section": "drug_precaution",
+   "text": "Có thể gây độc gan nặng, đe dọa tính mạng: theo dõi chức năng gan.",
+   "warning": true,
+   "doc": "spl-7714a0ed-34bb-46e6-a0a5-b363908b22c2",
+   "locator": "WARNING: RISK FOR HEPATIC DECOMPENSATION IN PATIENTS WITH CHRONIC HEPATITIS C and RISK OF HEPATOTOXICITY",
+   "quote": "PROMACTA may increase the risk of severe and potentially life-threatening hepatotoxicity. Monitor hepatic function and discontinue dosing as recommended",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "giam-tieu-cau-mien-dich",
+   "kind": "DISEASE",
+   "vi": "Giảm tiểu cầu miễn dịch",
+   "en": "Immune thrombocytopenia",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "slug": "deferoxamin",
+ "name_vi": "Deferoxamin",
+ "name_en": "Deferoxamine",
+ "synonyms_en": [
+  "Desferal",
+  "deferrioxamin",
+  "desferrioxamine"
+ ],
+ "class_vi": "Thuốc thải sắt đường tiêm",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "label": "spl-a7174843-5965-49fc-b842-f7eff7b48bbc",
+ "doses": [
+  {
+   "key": "deferoxamin:chronic",
+   "indication": "Quá tải sắt mạn do truyền máu",
+   "route": "Truyền dưới da hoặc tĩnh mạch 8–12 giờ/ngày, 5–6 ngày/tuần",
+   "age_min_days": 1095,
+   "age_max_days": 6570,
+   "age": "Từ 3 tuổi",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 40,
+   "unit": "mg/kg",
+   "max_daily_per_kg": 40,
+   "max_note": "Nhãn Hoa Kỳ: tối đa 40 mg/kg/ngày cho tới khi trẻ ngừng tăng trưởng.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 27 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 27,
+   "quote": "Trẻ em 20 - 40 mg/kg/ngày […] Tiêm dưới da hoặc truyền tĩnh mạch liên tục 8 - 12 giờ/ngày, 5-6 ngày/tuần.",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:deferoxamin:age",
+   "section": "drug_precaution",
+   "text": "Không nên dùng cho trẻ dưới 3 tuổi, khi đang nhiễm trùng, viêm gan cấp hoặc suy gan.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 27 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 27,
+   "quote": "Không nên dùng cho trẻ dưới 3 tuổi (do có nguy cơ làm chậm phát triển hệ xương), người bệnh đang có biểu hiện nhiễm trùng, người bệnh đang bị viêm gan cấp hoặc suy gan",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferoxamin:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định ở người bệnh thận nặng.",
+   "warning": true,
+   "doc": "spl-a7174843-5965-49fc-b842-f7eff7b48bbc",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.3 Renal Toxicity",
+   "quote": "Desferal is contraindicated in patients with severe renal disease",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferoxamin:max",
+   "section": "drug_dosing_note",
+   "text": "Liều tối đa khuyến cáo 40 mg/kg/ngày cho tới khi ngừng tăng trưởng.",
+   "doc": "spl-a7174843-5965-49fc-b842-f7eff7b48bbc",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Treatment of Chronic Iron Overload for Adults and Pediatric Patients",
+   "quote": "The maximum recommended daily dose is 40 mg/kg/day until growth (body weight and linear growth) has ceased.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferoxamin:grow",
+   "section": "drug_monitoring",
+   "text": "Liều cao kèm ferritin thấp có thể làm chậm tăng trưởng: theo dõi cân nặng và chiều cao mỗi 3 tháng.",
+   "warning": true,
+   "doc": "spl-a7174843-5965-49fc-b842-f7eff7b48bbc",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.5 Growth Suppression",
+   "quote": "High doses of Desferal and concomitant low ferritin levels have also been associated with growth suppression in pediatric patients. […] Monitor growth (weight and height) in pediatric patients treated with Desferal every 3 months.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferoxamin:acute",
+   "section": "drug_overdose",
+   "text": "Ngộ độc sắt cấp dùng phác đồ khác. Khi trụy mạch chỉ truyền tĩnh mạch chậm, tốc độ không quá 15 mg/kg/giờ. Trang này chưa đưa phác đồ ngộ độc sắt vào máy tính liều.",
+   "warning": true,
+   "doc": "spl-a7174843-5965-49fc-b842-f7eff7b48bbc",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage for Treatment of Acute Iron Intoxication for Adults and Pediatric Patients",
+   "quote": "Administer Desferal intravenously to patients in a state of cardiovascular collapse and then only by slow infusion. […] at an infusion rate of up to 15 mg/kg/hr",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ngo-doc-cap",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc cấp",
+   "en": "Acute poisoning",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  }
+ ]
+}

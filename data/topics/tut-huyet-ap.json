@@ -1,0 +1,59 @@
+{
+ "slug": "tut-huyet-ap",
+ "kind": "SIGN",
+ "name_vi": "Tụt huyết áp",
+ "name_en": "Hypotension",
+ "synonyms_vi": [
+  "hạ huyết áp"
+ ],
+ "specialties": [
+  "hoi-suc-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tut-huyet-ap:gp2",
+   "section": "warning",
+   "text": "Sốt xuất huyết Dengue: huyết áp tâm thu dưới 70 mmHg ở trẻ trên 1 tuổi hoặc hiệu áp từ 10 mmHg trở xuống phải xử trí rất khẩn trương.",
+   "warning": true,
+   "doc": "qd-byt-3848-2026",
+   "locator": "tr. 23 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ SỐT XUẤT HUYẾT DENGUE › 3. ĐIỀU TRỊ › 3.4. Điều trị sốc sốt xuất huyết Dengue nặng › 3.4.1. Điều trị sốc sốt xuất huyết Dengue nặng trẻ em",
+   "page": 23,
+   "quote": "Trường hợp người bệnh vào viện trong tình trạng sốc nặng (mạch quay không bắt được, huyết áp không đo được (HA=0)) hoặc tụt huyết áp nặng (HA tâm thu < 70 mmHg ở trẻ > 1 tuổi) hoặc hiệu áp ≤ 10 mmHg thì phải xử trí rất khẩn trương",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tut-huyet-ap:gp1",
+   "section": "criteria",
+   "text": "Hạ huyết áp ở trẻ em theo huyết áp tâm thu: dưới 1 tuổi dưới 70 mmHg; 1–10 tuổi dưới 70 + 2 × tuổi; trên 10 tuổi dưới 90 mmHg.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 16 · III. ĐẶC ĐIỂM LÂM SÀNG BỆNH NHI MẮC COVID-19 › 3.5. Biến chứng nặng của bệnh › 3.5.3. Nhiễm trùng huyết và sốc nhiễm trùng",
+   "page": 16,
+   "quote": "khi huyết áp tâm thu < 5 bách phân vị hoặc > 2SD dưới ngưỡng b nh thường theo lứa tuổi, hoặc (trẻ < 1 tuổi: < 70 mmHg; trẻ từ 1-10 tuổi: < 70 + 2 x tuổi; trẻ > 10 tuổi: < 90 mmHg)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "soc-nhiem-khuan",
+   "kind": "DISEASE",
+   "vi": "Sốc nhiễm khuẩn",
+   "en": "Septic shock",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "phan-ve",
+   "kind": "DISEASE",
+   "vi": "Phản vệ",
+   "en": "Anaphylaxis",
+   "curated": true
+  }
+ ]
+}

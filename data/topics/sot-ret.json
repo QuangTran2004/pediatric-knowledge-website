@@ -1,0 +1,704 @@
+{
+ "slug": "sot-ret",
+ "kind": "DISEASE",
+ "name_vi": "Sốt rét",
+ "name_en": "Malaria",
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {
+  "orpha": "673",
+  "omim": [
+   "611162"
+  ],
+  "icd10": [
+   "B50.8",
+   "B50.0",
+   "B50.9",
+   "B51.9",
+   "B51.8",
+   "B53.0",
+   "B51.0",
+   "B53.1",
+   "B54",
+   "B53.8",
+   "B52.9",
+   "B52.8",
+   "B52.0"
+  ],
+  "mesh": [
+   "D008288"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "6-9 / 10 000",
+   "value": "73.0",
+   "where": "Worldwide",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.1",
+   "where": "BELGIUM",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.18",
+   "where": "LATVIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.52",
+   "where": "CYPRUS",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "12.0",
+   "where": "FRANCE",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.16",
+   "where": "ROMANIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.84",
+   "where": "LUXEMBOURG",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.16",
+   "where": "BULGARIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.62",
+   "where": "NORWAY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.7",
+   "where": "IRELAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.08",
+   "where": "POLAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.54",
+   "where": "MALTA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.2",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.5",
+   "where": "SPAIN",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.28",
+   "where": "SLOVENIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.75",
+   "where": "ICELAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.68",
+   "where": "GREECE",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.06",
+   "where": "SLOVAKIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.1",
+   "where": "CROATIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.38",
+   "where": "UNITED KINGDOM",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.62",
+   "where": "DENMARK",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.8",
+   "where": "AUSTRIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.44",
+   "where": "PORTUGAL",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.22",
+   "where": "LITHUANIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.14",
+   "where": "HUNGARY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.84",
+   "where": "NETHERLANDS",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.2",
+   "where": "ESTONIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.74",
+   "where": "FINLAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.32",
+   "where": "CZECH REPUBLIC",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.88",
+   "where": "SWEDEN",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A life-threatening parasitic disease caused by Plasmodium (P. ) parasites that are transmitted by Anophles mosquito bites to humans and is typically clinically characterized by attacks of fever, headache, chills and vomiting.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "sot-ret:vnr1_82",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Sốt rét ác tính phải chuyển về đơn vị hồi sức cấp cứu.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 8",
+   "page": 8,
+   "quote": "Các trường hợp sốt rét ác tính phải chuyển về don vị hồi sức cấp cứu của bệnh viện từ tuyên huyện trở lên, theo dõi chặt chẽ và hồi sức tích cực",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_35",
+   "section": "age_presentation",
+   "text": "Trẻ em hay có sốt liên tục hoặc dao động thay vì cơn điển hình.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 6",
+   "page": 6,
+   "quote": "Cơn sốt rét không điển hình như: sốt không thành cơn, ớn lạnh, gai rét (hay gap ở người sống lâu trong vùng sốt rét lưu hành), sốt liên tục hoặc dao động (hay gap ở trẻ em, người bệnh bị sốt rét lần đâu)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_65",
+   "section": "age_presentation",
+   "text": "Sốt rét ác tính ở trẻ em: thiếu máu nặng, hôn mê, co giật, hạ đường huyết, suy hô hấp, toan chuyển hóa.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 8",
+   "page": 8,
+   "quote": "The em: thiếu máu nặng, hôn mê, co giật, hạ đường huyết, suy hô hấp, toan chuyên hóa",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_34",
+   "section": "clinical",
+   "text": "Cơn điển hình có 3 giai đoạn: rét run, sốt, vã mồ hôi, có tính chu kỳ.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 6",
+   "page": 6,
+   "quote": "Cơn sốt rét điển hình có 3 giai đoạn: rét run - sốt - vã mồ hôi, có tính chu kỳ",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_61",
+   "section": "labs",
+   "dimension": "severity",
+   "text": "Dấu hiệu ác tính: đường huyết dưới 2,2 mmol/L (dưới 40 mg/dL).",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 7",
+   "page": 7,
+   "quote": "Hạ đường huyết: đường huyết < 2,2 mmol/L (< 40 mg/dL)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_129",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Sốt rét ác tính: xét nghiệm mật độ ký sinh trùng hằng ngày.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 11",
+   "page": 11,
+   "quote": "Làm xét nghiệm lam máu đánh giá mật độ ký sinh trùng sốt rét hàng ngày",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_87_95_97",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "P. falciparum: ưu tiên pyronaridin – artesunat uống 3 ngày và primaquin liều duy nhất; artemether – lumefantrin nằm trong nhóm thuốc thay thế.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 9",
+   "page": 9,
+   "quote": "Sot rét do P. falciparum đơn thuần hoặc phối hợp P. falciparum với P. malariae hoặc P. knowlesi: Pyronaridin tetraphosphat - artesunat (Pyramax) uống 3 ngày (xem Bang 2 hoặc 3) va primaquin liêu duy nhất (xem Bảng 4) […] b) Điều trị thay thé Trong trường hợp không có pyronaridin tetraphosphat - artesunat bệnh nhân nhiễm sốt rét có thé được điều trị băng một trong các thuốc sốt rét sau theo thứ tự ưu tiên […] Artemether - lumefantrin (xem Bảng 10)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_230_231",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Diệt thể ngủ bằng primaquin: 0,5 mg/kg/ngày trong 7 ngày khi không thiếu G6PD; 0,25 mg/kg/ngày trong 14 ngày khi không có xét nghiệm. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 17",
+   "page": 17,
+   "quote": "Không thiếu G6PD: liều primaquin: 0,5 mg/kg/ngay x 7 ngày […] b) Nếu không có xét nghiệm G6PD: liều pimaquin 0,25mg/kg/ngày x 14 ngày Cần tư vấn cho người bệnh biết cách nhận biết các triệu chứng và dấu hiệu của tan máu cấp khi dùng primaquin (sối, nước tiểu màu đỏ sâm hoặc đen, vàng da, vàng mắt, đau lưng, chóng mặt, khó thở... ) nếu có bat kỳ triệu chứng nào cân dừng uông ngay primaquin va đến cơ sở y tế có khả năng truyền máu",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_79",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Nhiễm P. falciparum: không dùng một thuốc sốt rét đơn thuần, phải phối hợp thuốc.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 8",
+   "page": 8,
+   "quote": "Các trường hợp sốt rét do P. falciparum không được dùng một thuốc sốt rét đơn thuân, phải điều trị thuốc sốt rét phôi hợp hoặc phối hợp các thuốc khác nhau dé tăng hiệu lực điều trị và hạn chế kháng thuốc",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_92_93",
+   "section": "pharm",
+   "dimension": "contraindication",
+   "text": "Primaquin nên uống ngay từ ngày đầu tiên. Không dùng cho trẻ dưới 6 tháng tuổi.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 9",
+   "page": 9,
+   "quote": "Primaquin nên duoc uống ngay từ ngày dau tiên […] Không dùng primaquin cho trẻ em dưới 6 tháng tuổi, phụ nữ có thai, phụ nit cho con bú (con dưới 6 tháng tuôi)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_94",
+   "section": "pharm",
+   "dimension": "contraindication",
+   "text": "Tafenoquin không dùng cho trẻ dưới 2 tuổi hoặc có cân nặng dưới 5 kg.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 9",
+   "page": 9,
+   "quote": "1 afenoquine không dùng cho trẻ em dưới 2 tuổi hoặc có cân nặng dưới 5 kg, người thiêu/bán thiểu G6PD, phụ nữ có thai, phụ nữ cho con bú",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_135_137",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Sốt rét ác tính, artesunat tiêm: trên 20 kg dùng 2,4 mg/kg/lần; trẻ dưới 20 kg dùng 3 mg/kg/lần. Mũi thứ hai vào giờ thứ 12. Văn bản không nêu liều tối đa. Phụ lục I của cùng văn bản chỉ ghi 2,4 mg/kg, không tách trẻ dưới 20 kg.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 11",
+   "page": 11,
+   "quote": "Trẻ em > 20 kg và người lớn: Liều giờ đầu 2,4 mg/kg, tiêm nhắc lại 2,4 mg/kg vào giờ thứ 12 (ngày đầu) […] Trẻ em < 20kg liều sử dụng artesunat tiêm là 3mg/kg/lần, quy trình điều trị như trẻ > 20kg",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_49",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Dấu hiệu ác tính: suy sụp, không có khả năng tự ngồi, đứng, đi lại.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 7",
+   "page": 7,
+   "quote": "Suy sup: yếu toàn thân khiến người bệnh không có khả năng tự ngồi, đứng và đi lại mà không có sự hỗ trợ",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_51",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Dấu hiệu ác tính: co giật trên 2 cơn trong 24 giờ.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 7",
+   "page": 7,
+   "quote": "Co giật nhiều lần: trên 2 cơn /24 giờ",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_55",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Sốc mất bù ở trẻ em: huyết áp tâm thu dưới 70 mmHg.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 7",
+   "page": 7,
+   "quote": "Sốc mat bù được định nghĩa là huyết áp tâm thu < 70 mmHg ở trẻ em hoặc < 80 mmHg ở người lớn, kèm theo bằng chứng của suy giảm tưới mau (máu ngoại vi hoặc thời gian đổ đầy mao mạch kéo đài)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_21",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Mọi trường hợp nghi ngờ đều phải xét nghiệm tìm ký sinh trùng.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 5",
+   "page": 5,
+   "quote": "Tat cả các trường hợp nghỉ ngờ sốt rét đều phải làm xét nghiệm đề phát hiện lệ ` ^ ký sinh trùng sốt rét",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vnr1_22",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Soi lam lần đầu âm tính mà vẫn nghi ngờ: xét nghiệm lại sau 8–24 giờ, tốt nhất khi đang lên cơn sốt.",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 5",
+   "page": 5,
+   "quote": "Nếu lần đầu xét nghiệm soi lam âm tính, mà vẫn còn nghĩ ngờ người đó bị sôt rét, thì phải xét nghiệm lại lam mau sau 8 - 24 giờ tốt nhất vào thời điểm người bệnh đang lên cơn sốt",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vc13",
+   "section": "clinical",
+   "text": "Giai đoạn rét run kéo dài 1–2 giờ: da tái nhợt, môi tím, chi lạnh, mạch nhanh.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 253",
+   "page": 253,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:vc1",
+   "section": "etiology",
+   "text": "Bệnh truyền nhiễm do ký sinh trùng Plasmodium, lây theo đường máu.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 253",
+   "page": 253,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:rkmal2",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Sốt rét không biến chứng: artemether-lumefantrin là lựa chọn, với mọi loài ký sinh trùng.",
+   "doc": "rch-malaria",
+   "locator": "Malaria › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:rkmal3",
+   "section": "pharm",
+   "dimension": "alternative_treatment",
+   "text": "Nhiễm Plasmodium vivax, P. ovale hoặc chưa rõ loài: phải dùng thêm primaquin để phòng tái phát.",
+   "doc": "rch-malaria",
+   "locator": "Malaria › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:rkmal01",
+   "section": "warning",
+   "text": "Sốt rét nặng là cấp cứu. Trẻ sốt đã đến vùng lưu hành trong 12 tháng qua phải nghĩ đến sốt rét, kể cả khi đã uống thuốc phòng hoặc đã thấy nguyên nhân sốt khác.",
+   "warning": true,
+   "doc": "rch-malaria",
+   "locator": "Malaria › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:rkmal4",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Phải sàng lọc thiếu G6PD trước khi dùng primaquin.",
+   "warning": true,
+   "doc": "rch-malaria",
+   "locator": "Malaria › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Bệnh viện Nhi Hoàng gia Melbourne buộc sàng lọc thiếu G6PD trước khi dùng primaquin; Bộ Y tế 2023 có liều riêng khi không làm được xét nghiệm này, kèm theo dõi dấu hiệu tan máu.",
+   "dim": "contraindication"
+  },
+  {
+   "vi": "Thuốc ưu tiên khác nhau: Bộ Y tế 2023 chọn pyronaridin – artesunat, artemether – lumefantrin là thuốc thay thế; Bệnh viện Nhi Hoàng gia Melbourne chọn artemether – lumefantrin cho sốt rét không biến chứng.",
+   "dim": "preferred_treatment"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002017",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn và nôn",
+   "en": "Nausea and vomiting",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100543",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giảm nhận thức",
+   "en": "Cognitive impairment",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004372",
+   "kind": "PHENOTYPE",
+   "en": "Reduced consciousness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000488",
+   "kind": "PHENOTYPE",
+   "en": "Retinopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002098",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Respiratory distress",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003326",
+   "kind": "PHENOTYPE",
+   "vi": "Đau cơ",
+   "en": "Myalgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001919",
+   "kind": "PHENOTYPE",
+   "en": "Acute kidney injury",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002141",
+   "kind": "PHENOTYPE",
+   "en": "Gait imbalance",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001871",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of blood and blood-forming tissues",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002011",
+   "kind": "PHENOTYPE",
+   "en": "Morphological central nervous system abnormality",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011227",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng CRP",
+   "en": "Elevated circulating C-reactive protein concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002904",
+   "kind": "PHENOTYPE",
+   "en": "Hyperbilirubinemia",
+   "frequency": "Frequent (79-30%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 517,
+   "to": 523
+  },
+  {
+   "doc": "qd-byt-5642-2015",
+   "from": 33,
+   "to": 37
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 253,
+   "to": 258
+  }
+ ]
+}

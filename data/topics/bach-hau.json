@@ -1,0 +1,205 @@
+{
+ "slug": "bach-hau",
+ "kind": "DISEASE",
+ "name_vi": "Bạch hầu",
+ "name_en": "Diphtheria",
+ "synonyms_vi": [
+  "bệnh bạch hầu"
+ ],
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "du-phong-tiem-chung"
+ ],
+ "codes": {
+  "orpha": "1679",
+  "icd10": [
+   "A36.2",
+   "A36.3",
+   "A36.1",
+   "A36.9",
+   "A36.0",
+   "A36.8"
+  ],
+  "mesh": [
+   "D004165"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare bacterial infectious disease characterized by an affliction of the upper respiratory tract mediated by the toxin of Corynebacterium diphtheriae. Symptoms include formation of an inflammatory pseudomembrane, fever, sore throat, headaches, coughing, dysphagia, dyspnea, and prominently swollen cervical lymph nodes. The disease may lead to respiratory failure and severe toxin-mediated damage of internal organs, including the heart and kidneys. A cutaneous form of diphtheria is more common in tropical climates and usually follows an indolent course.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "bach-hau:incub.byt",
+   "section": "clinical",
+   "text": "Ủ bệnh thường 2–5 ngày.",
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 1 · I. ĐẶC ĐIỂM CHUNG",
+   "page": 1,
+   "quote": "Thời kỳ ủ bệnh thường từ 2 đến 5 ngày",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:fatal.byt",
+   "section": "complications",
+   "text": "Có thể viêm cơ tim, nhiễm độc thần kinh dẫn đến tử vong; tỷ lệ tử vong khoảng 5–10%.",
+   "warning": true,
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 1 · I. ĐẶC ĐIỂM CHUNG",
+   "page": 1,
+   "quote": "Bệnh nhân cũng có thể bị viêm cơ tim, nhiễm độc thần kinh dẫn đến tử vong do ngoại độc tố của vi khuẩn. Tỷ lệ tử vong khoảng 5-10%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:case.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Ca nghi ngờ: sốt, đau họng, ho, chảy nước mũi kèm giả mạc ở amidan, thành sau họng hoặc mũi, trắng ngà hoặc xám, dai, dính chặt, bóc ra thì chảy máu.",
+   "warning": true,
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 2 · II. NỘI DUNG › 1. Các định nghĩa sử dụng trong giám sát › 1.1. Ca bệnh nghi ngờ (ca bệnh lâm sàng)",
+   "page": 2,
+   "quote": "Sốt, đau họng, ho, chảy nước mũi và kèm theo giả mạc ở amydal hoặc thành sau họng hoặc mũi với đặc điểm màu trắng ngà hoặc xám, bóng, dai, dính chặt, nếu bóc ra sẽ bị chảy máu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:sample.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Lấy mẫu xét nghiệm trước khi dùng kháng sinh.",
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 7 · IV. CÁC BIỆN PHÁP CHỐNG DỊCH › 1. Đối với bệnh nhân",
+   "page": 7,
+   "quote": "Tiến hành lấy mẫu xét nghiệm để chẩn đoán xác định trước khi bệnh nhân được sử dụng kháng sinh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:contact.byt",
+   "section": "prevention",
+   "dimension": "isolation",
+   "text": "Người tiếp xúc gần: cách ly tại nhà, theo dõi 14 ngày kể từ lần tiếp xúc cuối.",
+   "warning": true,
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 7 · IV. CÁC BIỆN PHÁP CHỐNG DỊCH › 2. Đối với người tiếp xúc gần",
+   "page": 7,
+   "quote": "Tổ chức cách ly tại nhà và theo dõi tình trạng sức khỏe người tiếp xúc gần trong vòng 14 ngày kể từ khi tiếp xúc lần cuối với ca bệnh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:pep.byt",
+   "section": "prevention",
+   "dimension": "post_exposure",
+   "text": "Kháng sinh dự phòng cho mọi người tiếp xúc gần càng sớm càng tốt: benzathin penicilin tiêm bắp 1 liều, trẻ ≤ 5 tuổi 600 000 đơn vị, trẻ > 5 tuổi 1 200 000 đơn vị; hoặc azithromycin 7 ngày; hoặc erythromycin 7 ngày.",
+   "warning": true,
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 7 · IV. CÁC BIỆN PHÁP CHỐNG DỊCH › 3. Sử dụng kháng sinh dự phòng trong ổ dịch",
+   "page": 7,
+   "quote": "Tổ chức dùng kháng sinh dự phòng cho tất cả người tiếp xúc gần và những người có liên quan dịch tễ trong ổ dịch càng sớm càng tốt […] Tiêm bắp 1 liều duy nhất Benzathine penicillin: Trẻ ≤ 5 tuổi 600.000 đơn vị; trẻ > 5 tuổi 1.200.000 đơn vị […] Azithromycin trong 7 ngày […] Erythromycin trong 7 ngày",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:vax.byt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Tiêm chủng: 3 mũi cơ bản lúc 2, 3, 4 tháng tuổi; nhắc lại lúc 18–24 tháng, 4–7 tuổi và 9–15 tuổi.",
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 5 · III. CÁC BIỆN PHÁP PHÒNG BỆNH › 1. Biện pháp phòng bệnh đặc hiệu › 1.1. Đối với trẻ em dưới 1 tuổi bắt đầu được tiêm chủng",
+   "page": 5,
+   "quote": "Mũi thứ 1 tiêm lúc 2 tháng tuổi […] Mũi thứ 2 lúc 3 tháng tuổi […] Mũi thứ 3 lúc 4 tháng tuổi […] tiêm lúc 18 đến 24 tháng tuổi […] lúc 4 đến 7 tuổi […] lúc 9 đến 15 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:treat.byt",
+   "section": "treatment_goals",
+   "dimension": "preferred_treatment",
+   "text": "Cách ly ngay và điều trị đặc hiệu ngay, kể cả khi chưa có kết quả xét nghiệm.",
+   "warning": true,
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 7 · IV. CÁC BIỆN PHÁP CHỐNG DỊCH › 1. Đối với bệnh nhân",
+   "page": 7,
+   "quote": "Tiến hành điều trị đặc hiệu ngay kể cả khi chưa có kết quả xét nghiệm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:ab974612",
+   "section": "clinical",
+   "dimension": "diagnostic_criteria",
+   "text": "Từ mang trùng không triệu chứng đến bệnh ở da và hô hấp; dấu hiệu kinh điển của thể hô hấp là giả mạc dính ở họng.",
+   "warning": true,
+   "doc": "pmid-32809746",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:ab97460",
+   "section": "etiology",
+   "text": "Do Corynebacterium diphtheriae tiết ngoại độc tố mạnh; phòng được bằng vắc xin.",
+   "doc": "pmid-32809746",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:ab974657",
+   "section": "pathogenesis",
+   "dimension": "isolation",
+   "text": "Lây chủ yếu qua giọt bắn; không điều trị có thể lây trong khoảng 2–6 tuần.",
+   "doc": "pmid-32809746",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:ab97468",
+   "section": "risk",
+   "text": "Nguy cơ cao nhất: chưa tiêm đủ, miễn dịch giảm hoặc tiếp xúc gần người bệnh, người mang trùng.",
+   "doc": "pmid-32809746",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-thanh-khi-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm thanh khí phế quản cấp",
+   "en": "Croup",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 259,
+   "to": 264
+  },
+  {
+   "doc": "qd-byt-3593-2020",
+   "from": 1,
+   "to": 9
+  }
+ ]
+}

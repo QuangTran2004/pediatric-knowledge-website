@@ -1,0 +1,41 @@
+{
+ "slug": "granisetron",
+ "name_vi": "Granisetron",
+ "name_en": "Granisetron",
+ "class_vi": "Đối kháng 5-HT3",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "label": "spl-8d88adba-7f5e-4e97-84b3-6ca8ec98c023",
+ "doses": [
+  {
+   "key": "granisetron:cinv",
+   "indication": "Phòng nôn do hóa trị",
+   "route": "Tiêm tĩnh mạch trong 30 phút trước hóa trị",
+   "age_min_days": 731,
+   "age_max_days": 5843,
+   "age": "2–16 tuổi",
+   "basis": "PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mcg/kg",
+   "max_note": "Chỉ dùng ngày có hóa trị; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-8d88adba-7f5e-4e97-84b3-6ca8ec98c023",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Prevention of Chemotherapy-Induced Nausea and Vomiting",
+   "quote": "The recommended dosage for granisetron hydrochloride injection is 10 mcg/kg administered intravenously within 30 minutes before initiation of chemotherapy, and only on the day(s) chemotherapy is given. […] The recommended dose in pediatric patients 2 to 16 years of age is 10 mcg/kg [see Clinical Studies (14)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:granisetron:prec0",
+   "section": "drug_precaution",
+   "text": "Chưa nghiên cứu dưới 2 tuổi.",
+   "warning": true,
+   "doc": "spl-8d88adba-7f5e-4e97-84b3-6ca8ec98c023",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Prevention of Chemotherapy-Induced Nausea and Vomiting",
+   "quote": "Pediatric patients under 2 years of age have not been studied.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

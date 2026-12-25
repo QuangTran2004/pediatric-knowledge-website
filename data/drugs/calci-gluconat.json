@@ -1,0 +1,78 @@
+{
+ "slug": "calci-gluconat",
+ "name_vi": "Calci gluconat",
+ "name_en": "Calcium gluconate",
+ "class_vi": "Bù calci",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "high_alert": true,
+ "high_alert_basis": "Tính theo mg calci gluconat, không phải mg calci nguyên tố. Truyền chậm.",
+ "label": "spl-e6d531ec-fcdc-49f6-b0c4-878d3952827f",
+ "doses": [
+  {
+   "key": "calci-gluconat:neo",
+   "indication": "Hạ calci máu cấp có triệu chứng",
+   "route": "Truyền tĩnh mạch chậm",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 30,
+   "age": "Sơ sinh đến 1 tháng",
+   "basis": "PER_DOSE",
+   "low": 100,
+   "high": 200,
+   "unit": "mg/kg",
+   "max_note": "Tốc độ không quá 100 mg/phút ở trẻ em.",
+   "doc": "spl-e6d531ec-fcdc-49f6-b0c4-878d3952827f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "Neonate (less than 1 month to 1 month) | 100 mg/kg to 200 mg/kg | 100 mg/kg to 200 mg/kg every 6 hours | Initiate at 17 mg/kg/hour to 33 mg/kg/hour […] For bolus administration, DO NOT exceed an infusion rate of: •200 mg/minute in adult patients •100 mg/minute in pediatric patients For continuous infusions, adjust rate as needed based on serum calcium levels",
+   "quote_lang": "en"
+  },
+  {
+   "key": "calci-gluconat:ch",
+   "indication": "Hạ calci máu cấp có triệu chứng",
+   "route": "Truyền tĩnh mạch chậm",
+   "age_min_days": 31,
+   "age_max_days": 6209,
+   "age": "Trên 1 tháng đến dưới 17 tuổi",
+   "basis": "PER_DOSE",
+   "low": 29,
+   "high": 60,
+   "unit": "mg/kg",
+   "max_note": "Tốc độ không quá 100 mg/phút ở trẻ em.",
+   "doc": "spl-e6d531ec-fcdc-49f6-b0c4-878d3952827f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "Pediatric (greater than 1 month to less than 17 years) | 29 mg/kg to 60 mg/kg | 29 mg/kg to 60 mg/kg every 6 hours | Initiate at 8 mg/kg/hour to 13 mg/kg/hour […] For bolus administration, DO NOT exceed an infusion rate of: •200 mg/minute in adult patients •100 mg/minute in pediatric patients For continuous infusions, adjust rate as needed based on serum calcium levels",
+   "quote_lang": "en"
+  },
+  {
+   "key": "calci-gluconat:inf",
+   "indication": "Hạ calci máu, truyền liên tục",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 31,
+   "age_max_days": 6209,
+   "age": "Trên 1 tháng đến dưới 17 tuổi",
+   "basis": "PER_HOUR",
+   "low": 8,
+   "high": 13,
+   "unit": "mg/kg",
+   "max_note": "Tốc độ khởi đầu, chỉnh theo calci máu.",
+   "doc": "spl-e6d531ec-fcdc-49f6-b0c4-878d3952827f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "Pediatric (greater than 1 month to less than 17 years) | 29 mg/kg to 60 mg/kg | 29 mg/kg to 60 mg/kg every 6 hours | Initiate at 8 mg/kg/hour to 13 mg/kg/hour",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:calci-gluconat:moni0",
+   "section": "drug_monitoring",
+   "text": "Đo calci máu mỗi 4–6 giờ khi truyền ngắt quãng, mỗi 1–4 giờ khi truyền liên tục.",
+   "warning": true,
+   "doc": "spl-e6d531ec-fcdc-49f6-b0c4-878d3952827f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Serum Calcium Monitoring",
+   "quote": "Measure serum calcium every 4 to 6 hours during intermittent infusions with Calcium Gluconate in Sodium Chloride Injection and measure serum calcium every 1 to 4 hours during continuous infusion.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

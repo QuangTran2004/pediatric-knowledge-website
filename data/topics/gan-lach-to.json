@@ -1,0 +1,40 @@
+{
+ "slug": "gan-lach-to",
+ "kind": "SIGN",
+ "name_vi": "Gan lách to",
+ "name_en": "Hepatosplenomegaly",
+ "synonyms_vi": [
+  "gan to",
+  "lách to"
+ ],
+ "synonyms_en": [
+  "splenomegaly"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "gan-mat-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "gan-lach-to:ab365714",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Lách to: chẩn đoán lâm sàng hoặc bằng siêu âm, cắt lớp vi tính, cộng hưởng từ.",
+   "doc": "pmid-28613657",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  }
+ ]
+}

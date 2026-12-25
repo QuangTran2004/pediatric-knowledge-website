@@ -1,0 +1,514 @@
+{
+ "slug": "nhiem-toan-ceton",
+ "kind": "DISEASE",
+ "name_vi": "Nhiễm toan ceton do đái tháo đường",
+ "name_en": "Diabetic ketoacidosis",
+ "synonyms_vi": [
+  "toan ceton",
+  "nhiễm toan ceton"
+ ],
+ "abbreviations": [
+  "DKA"
+ ],
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "cap-cuu-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "nhiem-toan-ceton:icu.byt",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Nên điều trị tại hồi sức cấp cứu khi DKA nặng hoặc có nguy cơ tổn thương não: dưới 5 tuổi, pH dưới 7,1, pCO₂ dưới 21 mmHg, urê máu trên 20 mg/dL.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 16 · PHẦN 5: CHẨN ĐOÁN VÀ ĐIỀU TRỊ NHIỄM TOAN CETON DO ĐÁI THÁO ĐƯỜNG VÀ TÌNH TRẠNG TĂNG GLUCOSE HUYẾT TĂNG ÁP LỰC THẨM THẤU › 1. Toan ceton do đái tháo đường › 1.2. Đánh giá cấp cứu",
+   "page": 16,
+   "quote": "Với trẻ bị DKA nặng (triệu chứng kéo dài, suy tuần hoàn, rối loạn ý thức) hoặc có nguy cơ tổn thương não (< 5 tuổi, pH < 7,1, pCO2 < 21 mmHg, ure máu > 20 mg/dL): nên điều trị tại khoa hồi sức cấp cứu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:sev.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Nhẹ: pH dưới 7,3 hoặc HCO₃ dưới 18 mmol/L. Trung bình: pH dưới 7,2 hoặc HCO₃ dưới 10 mmol/L. Nặng: pH dưới 7,1 hoặc HCO₃ dưới 5 mmol/L.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 632 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 1. CHẨN ĐOÁN",
+   "page": 15,
+   "quote": "Nhẹ: pH < 7,3 hoặc HCO3 < 18 mmol/L […] Trung bình: pH <7,2 hoặc HCO3 <10 mmol/L […] Nặng: pH <7,1 hoặc HCO3 < 5 mmol/L",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:oedema.byt",
+   "section": "complications",
+   "text": "Tổn thương não gặp ở 0,5–0,9% trẻ DKA, tử vong 21–24%. Yếu tố dự báo: pCO₂ thấp, urê cao, toan nặng khi vào viện, điều trị bằng bicarbonat.",
+   "warning": true,
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 634 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 4. PHÙ NÃO",
+   "page": 20,
+   "quote": "Tỉ lệ: 0,5 – 0,9%. Tỉ lệ tử vong: 21- 24% […] Yếu tố dự báo: pCO2 thấp, Ure cao, nhiễm toan nặng khi nhập viện, điều trị nhiễm toan bằng Bicarbonat.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Tiêu chuẩn: glucose huyết tương trên 11 mmol/L; pH dưới 7,3 hoặc bicarbonat dưới 18 mmol/L; beta-hydroxybutyrat từ 3 mmol/L hoặc ceton niệu từ 2+.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 632 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 1. CHẨN ĐOÁN",
+   "page": 15,
+   "quote": "Glucose huyết tương cao >11 mmol/L (~ 200mg/dL) […] pH < 7,3 hoặc bicarbonate <18 mmol/L […] Ceton máu cao (beta-hydroxybutyrate ≥ 3 mmol/L) hoặc ceton niệu ở mức trung bình hoặc nhiều (từ 2+)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:def.byt",
+   "section": "definition",
+   "text": "Nhiễm toan ceton do đái tháo đường (DKA) xảy ra do thiếu insulin hoàn toàn hoặc một phần, kèm tăng các hormon điều hòa đối kháng. Có thể gặp ngay lần đầu nhập viện, hoặc ở trẻ đang điều trị nhưng bỏ tiêm insulin hay bị ốm nặng.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 632 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG",
+   "page": 15,
+   "quote": "xảy ra do thiếu insulin hoàn toàn hoặc một phần kèm theo sự tăng nồng độ của các hormon điều hòa đối kháng […] DKA có thể xuất hiện trong lần đầu nhập viện nhưng cũng có thể xuất hiện ở trẻ ĐTĐ đang điều trị nhưng bỏ tiêm Insulin hay khi bị ốm nặng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:labs.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Glucose, beta-hydroxybutyrat, khí máu, điện giải đồ, urê, creatinin; thêm công thức máu, calci, phosphat, magie, HbA1c, CRP, tự kháng thể kháng tụy nếu vào viện lần đầu, áp lực thẩm thấu máu.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 632 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 2. ĐÁNH GIÁ › 2.2. Các xét nghiệm",
+   "page": 15,
+   "quote": "glucose, beta-hydroxybutyrat (ceton máu), khí máu, điện giải đồ, ure, creatinine. […] Công thức máu, albumin, calci, phosphat, magie, HbA1c, CRP và các kháng thể kháng tụy (nếu bệnh nhi vào lần đầu), áp lực thẩm thấu máu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:mon.byt",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Mỗi giờ: dấu hiệu sinh tồn, điểm Glasgow và dấu hiệu tổn thương não, liều insulin, glucose mao mạch. Mỗi 2–4 giờ: điện giải đồ, glucose, urê, calci, magie, phospho, khí máu.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 636 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 5. CÁC CHỈ SỐ CẦN GIÁM SÁT",
+   "page": 20,
+   "quote": "Theo dõi hàng giờ các chỉ tiêu sau: […] Chỉ số sinh tồn […] Đánh giá tri giác bằng thang điểm Glasgow, dấu hiệu/triệu chứng tổn thương não […] Glucose huyết mao mạch […] Mỗi 2-4 giờ cần theo dõi các chỉ tiêu sau: Điện giải đồ, glucose, ure, calci, magie, phospho, khí máu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:bolus.byt",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Giảm thể tích nhưng chưa sốc: NaCl 0,9% 10–20 ml/kg trong 20–30 phút. Có sốc: 20 ml/kg ngay, đánh giá lại sau mỗi lần; thận trọng khi cần trên 2 lần.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 16 · PHẦN 5: CHẨN ĐOÁN VÀ ĐIỀU TRỊ NHIỄM TOAN CETON DO ĐÁI THÁO ĐƯỜNG VÀ TÌNH TRẠNG TĂNG GLUCOSE HUYẾT TĂNG ÁP LỰC THẨM THẤU › 1. Toan ceton do đái tháo đường › 1.3. Điều trị › 1.3.1. Bù dịch",
+   "page": 16,
+   "quote": "Nếu trẻ có giảm thể tích tuần hoàn nhưng chưa sốc: bolus 10 – 20 ml/kg NaCl 0,9% trong vòng 20 - 30ph […] Nếu trẻ có sốc: bolus ngay 20 ml/kg NaCl 0,9% và đánh giá lại tuần hoàn sau mỗi lần bolus […] Thận trọng với trẻ DKA cần bolus > 2 lần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:deficit.byt",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Bù lượng dịch thiếu cộng nhu cầu duy trì trong 24–48 giờ, bằng NaCl 0,45–0,9% hoặc Ringer lactat.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 16 · PHẦN 5: CHẨN ĐOÁN VÀ ĐIỀU TRỊ NHIỄM TOAN CETON DO ĐÁI THÁO ĐƯỜNG VÀ TÌNH TRẠNG TĂNG GLUCOSE HUYẾT TĂNG ÁP LỰC THẨM THẤU › 1. Toan ceton do đái tháo đường › 1.3. Điều trị › 1.3.1. Bù dịch",
+   "page": 16,
+   "quote": "Bù dịch bằng NaCl 0,45% - 0,9% hoặc Ringerlactat […] Tổng lượng dịch cần bù = lượng dịch mất + dịch nhu cầu. Tổng lượng dịch này sẽ bù trong 24- 48 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:ins.byt",
+   "section": "pharm",
+   "dimension": "insulin",
+   "text": "Bắt đầu insulin 1 giờ sau khi bù dịch: 0,05–0,1 UI/kg/giờ; pH trên 7,15 dùng 0,05; dưới 3 tuổi và DKA nhẹ dùng 0,03 UI/kg/giờ. Giữ đến khi pH trên 7,3. Tuyệt đối không bolus insulin.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 634 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 3. XỬ TRÍ › 3.3. Insulin",
+   "page": 18,
+   "quote": "Bắt đầu truyền insulin 1 giờ sau bắt đầu bù dịch đường tĩnh mạch […] Từ 0,05 – 0,1 UI/kg/giờ, loại insulin tác dụng ngắn (regular insulin) […] Với trường hợp pH > 7,15: liều 0,05 UI/kg/giờ […] Với trẻ nhỏ < 3 tuổi + DKA nhẹ: dùng liều thấp 0,03 UI/kg/giờ […] (khi hết nhiễm toan pH >7,3) […] Tuyệt đối không bolus insulin",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:insc.byt",
+   "section": "pharm",
+   "dimension": "alternative_treatment",
+   "text": "DKA nhẹ hoặc trung bình, tưới máu bình thường: có thể dùng insulin tác dụng nhanh tiêm dưới da, khởi đầu 0,15 UI/kg mỗi 2 giờ; giảm còn 0,1 UI/kg mỗi 2 giờ nếu glucose giảm trên 5 mmol/L/giờ. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 19 · PHẦN 5: CHẨN ĐOÁN VÀ ĐIỀU TRỊ NHIỄM TOAN CETON DO ĐÁI THÁO ĐƯỜNG VÀ TÌNH TRẠNG TĂNG GLUCOSE HUYẾT TĂNG ÁP LỰC THẨM THẤU › 1. Toan ceton do đái tháo đường › 1.3. Điều trị › 1.3.3. Truyền insulin",
+   "page": 19,
+   "quote": "Với DKA nhẹ / trung bình có thể điều trị như sau: […] Liều khởi đầu: 0,15 UI/kg mỗi 2 giờ […] Nếu glucose huyết tương giảm nhanh > 5mmol/L/giờ […] dùng liều insulin 0,1 UI/kg mỗi 2 giờ […] chỉ thực hiện khi tưới máu bình thường",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:glu.byt",
+   "section": "pharm",
+   "text": "Thêm glucose vào dịch truyền khi glucose huyết còn 14–17 mmol/L hoặc giảm nhanh trên 5 mmol/L/giờ; nồng độ glucose trong dịch có thể lên tới 10–12,5%.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 633 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 3. XỬ TRÍ › 3.1. Dịch truyền",
+   "page": 18,
+   "quote": "Khi glucose huyết tương giảm còn 14 - 17 mmol/L […] hoặc glucose huyết tương giảm nhanh trên 5 mmol/L/giờ […] cần pha thêm glucose vào dịch truyền. […] Nồng độ glucose trong dịch truyền có thể lên tới 10 - 12,5%.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:k.byt",
+   "section": "pharm",
+   "dimension": "potassium",
+   "text": "Kali máu 3,5–5,5 mmol/L: dịch chứa kali 40 mmol/L. Trên 5,5: tạm dùng dịch không kali, xét nghiệm lại mỗi giờ. Có giảm kali: bù kali trước, tạm hoãn insulin đến khi kali trên 3,5; tốc độ bù không quá 0,5 mmol/kg/giờ.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 634 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 3. XỬ TRÍ › 3.4. Kali",
+   "page": 17,
+   "quote": "tạm hoãn Insulin cho đến khi Kali máu > 3,5 mmol/L, tốc độ bù Kali không quá 0,5 mmol/kg/giờ. […] Nếu kali máu cao > 5,5 mmol/L: dùng dịch truyền không có Kali và xét nghiệm Kali 1 giờ/1 lần […] Với trường hợp Kali máu từ 3,5 – 5,5 mmol/L thì dùng dịch chứa 40 mmol/L Kali",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:bic.byt",
+   "section": "pharm",
+   "dimension": "bicarbonate",
+   "text": "Bù kiềm không có lợi ích lâm sàng, có thể gây toan dịch não tủy. Chỉ dùng khi tăng kali nguy hiểm tính mạng, hoặc toan nặng (pH dưới 6,9) kèm giảm co bóp cơ tim.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 634 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 3. XỬ TRÍ › 3.2. Bicarbonate",
+   "page": 19,
+   "quote": "Bù kiềm: không có lợi ích trên lâm sàng, thậm chí có thể gây toan dịch não tủy. […] Kali cao nguy hiểm tính mạng […] Toan nặng (pH < 6,9) kèm theo có bằng chứng của giảm sức co bóp cơ tim.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:sc.byt",
+   "section": "pharm",
+   "text": "Chuyển insulin dưới da khi hết nhiễm toan (pH trên 7,3), thường trước bữa ăn chính. Insulin tác dụng ngắn tiêm trước khi dừng truyền 30 phút; insulin tác dụng nhanh tiêm ngay trước khi dừng truyền.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 634 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 3. XỬ TRÍ › 3.3. Insulin",
+   "page": 19,
+   "quote": "chuyển Insulin tiêm dưới da khi DKA hồi phục: hết nhiễm toan (pH > 7,3) […] thường trước bữa ăn chính […] tiêm dưới da trước khi dừng truyền […] Insulin 30 phút. […] tiêm dưới da ngay trước khi dừng truyền Insulin.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:oedematx.byt",
+   "section": "procedure",
+   "dimension": "cerebral_oedema",
+   "text": "Điều trị ngay khi nghi ngờ tổn thương não, không đợi chụp não: manitol 0,5–1 g/kg tĩnh mạch trong 10–15 phút, có thể lặp lại sau 30 phút; hoặc NaCl 3% 2,5–5 ml/kg trong 10–15 phút. Đoạn này không nêu liều tối đa.",
+   "warning": true,
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 635 · TOAN XETON DO ĐÁI THÁO ĐƯỜNG › 4. PHÙ NÃO › 4.2. Chẩn đoán phù não › 4.2.3. Tiêu chuẩn phụ",
+   "page": 21,
+   "quote": "Điều trị ngay khi nghi ngờ […] Manitol 0,5–1g/kg tiêm tĩnh mạch trong 10–15 phút, hiệu quả sau 15 phút, kéo dài 120 phút, có thể lặp lại sau 30 phút. […] NaCl 3% 2,5–5 ml/kg trong 10–15 phút […] Không trì hoãn điều trị để đợi chụp não",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:dehy.byt",
+   "section": "signs",
+   "dimension": "hydration",
+   "text": "Ước tính mất nước: nhẹ 5% (không triệu chứng); trung bình 7% (mao mạch đổ đầy chậm, nếp véo da mất chậm, mắt trũng); nặng 10% (mạch yếu, hạ huyết áp, chi lạnh, vô niệu).",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 15 · PHẦN 5: CHẨN ĐOÁN VÀ ĐIỀU TRỊ NHIỄM TOAN CETON DO ĐÁI THÁO ĐƯỜNG VÀ TÌNH TRẠNG TĂNG GLUCOSE HUYẾT TĂNG ÁP LỰC THẨM THẤU › 1. Toan ceton do đái tháo đường › 1.2. Đánh giá cấp cứu",
+   "page": 15,
+   "quote": "Mất nước nặng (10%): các triệu chứng giống như sốc: mạch yếu, hạ huyết áp, chi lạnh, thời gian đổ đầy mao mạch kéo dài, vô niệu. […] Mất nước trung bình (7%): thời gian đổ đầy mao mạch kéo dài, nếp véo da mất chậm […] mắt trũng. […] Mất nước nhẹ (5%): Không có triệu chứng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:new.ispad",
+   "section": "latest",
+   "dimension": "changes",
+   "text": "Bản cập nhật của ISPAD mở rộng lựa chọn điều trị DKA theo đặc điểm sinh hóa ban đầu (DKA nhẹ, DKA tăng thẩm thấu), và khuyến cáo dùng insulin nền sớm trong khi còn truyền insulin tĩnh mạch. Hệ thống mới đọc tóm tắt, chưa có toàn văn.",
+   "doc": "pmid-43131056",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:sev.nice",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Nhẹ: pH dưới 7,3 hoặc bicarbonat dưới 15 mmol/L. Vừa: pH dưới 7,2 hoặc bicarbonat dưới 10 mmol/L. Nặng: pH dưới 7,1 hoặc bicarbonat dưới 5 mmol/L.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.9",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:crit.nice",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán khi có đủ: đường huyết tương trên 11 mmol/L; toan (pH dưới 7,3 hoặc bicarbonat dưới 15 mmol/L); ceton máu trên 3 mmol/L hoặc ceton niệu từ ++.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.8",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:mon.nice",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Theo dõi ít nhất hằng giờ: đường huyết, dấu hiệu sinh tồn, cân bằng dịch, tri giác; mỗi 30 phút với tri giác và nhịp tim ở trẻ dưới 2 tuổi hoặc DKA nặng.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.46–1.4.47",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:bolus.nice",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Mất nước nhưng không sốc: bolus 10 ml/kg natri clorid 0,9% trong 30 phút, trừ lượng này vào tổng dịch thiếu. Có sốc: bolus 10 ml/kg càng sớm càng tốt, không trừ vào dịch thiếu.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.23–1.4.24",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:deficit.nice",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Ước tính dịch thiếu: 5% nếu DKA nhẹ – vừa (pH từ 7,1), 10% nếu nặng (pH dưới 7,1); bù đều trong 48 giờ cùng nhu cầu duy trì theo Holliday–Segar, tính tối đa cân nặng 75 kg.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.26",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:ins.nice",
+   "section": "pharm",
+   "dimension": "insulin",
+   "text": "Bắt đầu insulin truyền tĩnh mạch 1–2 giờ sau khi bắt đầu truyền dịch, liều 0,05–0,1 đơn vị/kg/giờ. Không tiêm bolus insulin tĩnh mạch.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.36–1.4.37",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:k.nice",
+   "section": "pharm",
+   "dimension": "potassium",
+   "text": "Pha 40 mmol/L kali clorid trong mọi dịch truyền (trừ bolus ban đầu), trừ khi vô niệu hoặc kali máu trên giới hạn bình thường; không trì hoãn vì hạ kali có thể xảy ra khi bắt đầu insulin.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.29",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:bic.nice",
+   "section": "pharm",
+   "dimension": "bicarbonate",
+   "text": "Không dùng natri bicarbonat tĩnh mạch, trừ khi giảm co bóp cơ tim do tăng kali đe dọa tính mạng hoặc toan nặng và đã hội chẩn bác sĩ hồi sức nhi.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.34",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:sc.nice",
+   "section": "pharm",
+   "text": "Bắt đầu insulin dưới da ít nhất 30 phút trước khi ngừng insulin tĩnh mạch.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.44",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:oedematx.nice",
+   "section": "procedure",
+   "dimension": "cerebral_oedema",
+   "text": "Điều trị phù não bằng thuốc sẵn có nhanh nhất: manitol 20% 0,5–1 g/kg trong 10–15 phút, hoặc natri clorid ưu trương (2,7% hoặc 3%) 2,5–5 ml/kg trong 10–15 phút. Khuyến cáo không nêu liều tối đa.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.57",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:suspect.nice",
+   "section": "warning",
+   "dimension": "referral",
+   "text": "Trẻ chưa biết đái tháo đường có đường huyết trên 11 mmol/L và triệu chứng gợi ý DKA: chuyển ngay đến bệnh viện có khoa nhi cấp cứu. Trẻ đang dùng insulin có thể bị DKA với đường huyết bình thường.",
+   "warning": true,
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.2–1.4.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:oedemasign.nice",
+   "section": "warning",
+   "text": "Đánh giá phù não ngay khi có một trong các dấu hiệu sớm: đau đầu, kích thích, nhịp tim giảm bất thường, tăng huyết áp.",
+   "warning": true,
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.4.54",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:icu.rch",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Theo dõi tại hồi sức khi: dưới 2 tuổi, hôn mê, tổn thương tim mạch, co giật, dấu hiệu phù não, toan nặng (pH dưới 7,1 hoặc HCO₃ dưới 5).",
+   "doc": "rch-dka",
+   "locator": "Diabetic ketoacidosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:rkdia1",
+   "section": "complications",
+   "dimension": "cerebral_oedema",
+   "text": "Tổn thương não là biến chứng đe dọa tính mạng quan trọng nhất.",
+   "warning": true,
+   "doc": "rch-dka",
+   "locator": "Diabetic ketoacidosis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:crit.rch",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Đủ cả ba: glucose huyết thanh trên 11 mmol/L; pH máu tĩnh mạch dưới 7,3 hoặc bicarbonat dưới 18 mmol/L; ceton máu từ 3 mmol/L hoặc ceton niệu từ 2+.",
+   "doc": "rch-dka",
+   "locator": "Diabetic ketoacidosis › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:rkdia3",
+   "section": "pathophysiology",
+   "dimension": "potassium",
+   "text": "Tổng lượng kali cơ thể luôn thiếu, dù kali máu ban đầu là bao nhiêu.",
+   "doc": "rch-dka",
+   "locator": "Diabetic ketoacidosis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:oedematx.rch",
+   "section": "procedure",
+   "dimension": "cerebral_oedema",
+   "text": "Khi tổn thương não rõ trên lâm sàng, điều trị ngay, không chờ hình ảnh học: manitol 20% 0,5 g/kg tĩnh mạch trong 20 phút hoặc natri clorid 3% 3 ml/kg trong 15 phút. Trang không nêu liều tối đa.",
+   "doc": "rch-dka",
+   "locator": "Diabetic ketoacidosis › Management › 3. Monitor for complications of DKA and its treatment › Cerebral injury",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:risk.rch",
+   "section": "risk",
+   "text": "Yếu tố khởi phát: thiếu insulin ở trẻ đã biết đái tháo đường (bỏ liều, hỏng bơm insulin), biểu hiện lần đầu của đái tháo đường týp 1, bệnh cấp tính ở trẻ đã mắc bệnh.",
+   "doc": "rch-dka",
+   "locator": "Diabetic ketoacidosis › Background › Precipitants for DKA",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Tuổi cần theo dõi tại hồi sức khác nhau: dưới 5 tuổi (Bộ Y tế 2024) và dưới 2 tuổi (RCH). Cả hai cùng lấy mốc pH dưới 7,1.",
+   "dim": "admission"
+  },
+  {
+   "vi": "Bộ Y tế ban hành hướng dẫn riêng năm 2024 (1760/QĐ-BYT); bài toan ceton trong tài liệu 3312/QĐ-BYT năm 2015 không còn được dùng để trả lời.",
+   "dim": "population"
+  },
+  {
+   "vi": "Ngưỡng bicarbonat khác nhau: dưới 18 mmol/L (Bộ Y tế 2024, RCH) và dưới 15 mmol/L (NICE). Tài liệu Bộ Y tế 2015 trước đây dùng 15.",
+   "dim": "diagnostic_criteria"
+  },
+  {
+   "vi": "Bolus khi sốc: 20 ml/kg (Bộ Y tế 2024) và 10 ml/kg (NICE). Thời gian bù dịch thiếu: 24–48 giờ (Bộ Y tế 2024) và 48 giờ (NICE).",
+   "dim": "fluid"
+  },
+  {
+   "vi": "Cùng khoảng 0,05–0,1 đơn vị/kg/giờ. Bộ Y tế 2024 bắt đầu 1 giờ sau bù dịch và có mức 0,03 cho trẻ nhỏ bị nhẹ; NICE bắt đầu sau 1–2 giờ.",
+   "dim": "insulin"
+  },
+  {
+   "vi": "NaCl 3%: 2,5–5 ml/kg trong 10–15 phút (Bộ Y tế 2024 và NICE), 3 ml/kg trong 15 phút (RCH). Cả ba đều dặn không chờ chụp não.",
+   "dim": "cerebral_oedema"
+  },
+  {
+   "vi": "ISPAD 2026 là bản mới nhất nhưng hệ thống chỉ có tóm tắt; bản 2022 đã bị thay thế nên không dùng để trả lời.",
+   "dim": "changes"
+  }
+ ],
+ "relations": [
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "dai-thao-duong-typ-1",
+   "kind": "DISEASE",
+   "vi": "Đái tháo đường týp 1",
+   "en": "Type 1 diabetes mellitus",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "mat-nuoc",
+   "kind": "SIGN",
+   "vi": "Mất nước",
+   "en": "Dehydration",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "non",
+   "kind": "SYMPTOM",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "slug": "nhiem-toan-chuyen-hoa",
+   "kind": "LAB",
+   "vi": "Toan chuyển hóa",
+   "en": "Metabolic acidosis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "phu-nao",
+   "kind": "COMPLICATION",
+   "vi": "Phù não",
+   "en": "Cerebral edema",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "ha-kali-mau",
+   "kind": "LAB",
+   "vi": "Hạ kali máu",
+   "en": "Hypokalemia",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "huyet-khoi",
+   "kind": "COMPLICATION",
+   "vi": "Huyết khối – tắc mạch",
+   "en": "Thromboembolism",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "insulin",
+   "kind": "DRUG",
+   "vi": "Insulin",
+   "en": "Insulin",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "truyen-dich",
+   "kind": "TREATMENT",
+   "vi": "Truyền dịch tĩnh mạch",
+   "en": "Intravenous fluid therapy",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "dai-thao-duong-typ-1",
+   "kind": "DISEASE",
+   "vi": "Đái tháo đường týp 1",
+   "en": "Type 1 diabetes mellitus",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 632,
+   "to": 637
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "slug": "mis-c",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng viêm đa hệ thống ở trẻ em",
+ "name_en": "Multisystem inflammatory syndrome in children",
+ "synonyms_en": [
+  "pediatric multisystem inflammatory disease",
+  "paediatric inflammatory multisystem syndrome"
+ ],
+ "abbreviations": [
+  "MIS-C",
+  "PIMS-TS"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "tim-mach-nhi",
+  "thap-khop-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "mis-c:vnc1_13",
+   "section": "epidemiology",
+   "text": "Gặp ở 1–2% trẻ nhiễm SARS-CoV-2, thường sau 2–6 tuần; có thể gây tử vong.",
+   "warning": true,
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 10",
+   "page": 10,
+   "quote": "Hội chứng viêm đa hệ thống (MIS-C) ở trẻ em mắc COVID-19 hiếm gặp với tỷ lệ từ 1 - 2% trẻ nhiễm vi rút SARS-CoV-2, bệnh thường gặp sau 2 - 6 tuần nhiễm vi rút, đây là biến chứng nặng có thể gây tử vong và có xu hướng gia tăng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:vnc3_149",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Điện tim, siêu âm tim có thể nhắc lại mỗi 48 giờ trong giai đoạn cấp.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 50",
+   "page": 50,
+   "quote": "Điện tim, siêu âm tim (đánh giá chức năng tim, mạch vành) có thể nhắc lại sau mỗi 48h trong giai đoạn cấp tùy thuộc vào dấu hiệu lâm sàng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:vnc3_95",
+   "section": "pharm",
+   "dimension": "immunoglobulin",
+   "text": "IVIG 2 g/kg (tối đa 100 g), dùng 1 lần hoặc chia 2 lần.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 47",
+   "page": 47,
+   "quote": "Immunoglobulin (IVIG) liều 2g/kg (tối đa không quá 100g) có thể dùng 1 lần hoặc chia 2 lần, truyền tĩnh mạch với tốc độ khởi đầu là 0,01 - 0,02 mL/kg/phút trong 30 phút đầu tiên",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:vnc3_99",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Methylprednisolon 1–2 mg/kg/ngày trong 1–3 ngày. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 47",
+   "page": 47,
+   "quote": "Methylprednisolon liều từ 1 - 2 mg/kg/ngày hoặc các corticoid khác với liều tương đương x 1 - 3 ngày",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:vnc3_101",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Không cải thiện sau IVIG và methylprednisolon: methylprednisolon 10–30 mg/kg/ngày (tối đa 1 g) trong 3 ngày.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 47",
+   "page": 47,
+   "quote": "Methylprednisolon liều từ 10 - 30 mg/kg/ngày (tối đa 1 g) x 3 ngày rồi chuyển về liều thấp uống prednisolon liều 1 - 2 mg/kg/ngày (tối đa 60 mg/ngày), theo dõi đáp ứng lâm sàng và CRP giảm dần liều trong vòng 2 - 3 tuần (xem cách giảm liều ở mục 8.4.4)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:vnc3_116",
+   "section": "pharm",
+   "text": "Aspirin 3–5 mg/kg/ngày; ngừng nếu tiểu cầu dưới 80 G/L. Đoạn này không nêu liều tối đa.",
+   "warning": true,
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 48",
+   "page": 48,
+   "quote": "d) chống ngưng tập tiểu cầu Aspirin liều 3 - 5 mg/kg/ngày, ngừng nếu tiểu cầu < 80 G/L",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:vnc3_153",
+   "section": "prevention",
+   "text": "Không tiêm chủng trong vòng 90 ngày kể từ khi được chẩn đoán.",
+   "warning": true,
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 50",
+   "page": 50,
+   "quote": "Không tiêm chủng vắc xin trong vòng 90 ngày kể từ khi được chẩn đoán bệnh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:ab79760",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Sốt, viêm và rối loạn chức năng đa cơ quan, xuất hiện muộn sau nhiễm SARS-CoV-2.",
+   "warning": true,
+   "doc": "pmid-33277976",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-2959-2023",
+   "from": 45,
+   "to": 50
+  }
+ ]
+}

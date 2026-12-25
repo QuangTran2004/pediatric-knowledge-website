@@ -1,0 +1,482 @@
+{
+ "slug": "bai-liet",
+ "kind": "DISEASE",
+ "name_vi": "Bại liệt",
+ "name_en": "Poliomyelitis",
+ "synonyms_vi": [
+  "viêm tủy xám"
+ ],
+ "synonyms_en": [
+  "polio",
+  "infantile paralysis"
+ ],
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "than-kinh-nhi",
+  "du-phong-tiem-chung"
+ ],
+ "codes": {
+  "orpha": "2912",
+  "icd10": [
+   "A80.0",
+   "A80.2",
+   "A80.3",
+   "A80.1",
+   "A80.4",
+   "A80.9"
+  ],
+  "mesh": [
+   "D011051"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Childhood"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare viral infection caused by any of three serotypes of wild human poliovirus (types 1, 2 and 3), which are part of the family of enteroviruses; and three serotypes of Sabin vaccine-derived polioviruses (types 1, 2 and 3) that have accumulated genetic changes and regained the ability to cause polio paralysis. wild type 2 and type 3 polioviruses have been certified eradicated, wild type&nbsp;1 poliovirus continues to circulate in Pakistan and Afghanistan, and vaccine-derived polio viruses mainly circulate in sub-Saharan Africa.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "bai-liet:ab22950",
+   "section": "definition",
+   "text": "Bệnh virus rất dễ lây, có thể để lại tàn tật vĩnh viễn.",
+   "warning": true,
+   "doc": "pmid-30252295",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:ab22951",
+   "section": "epidemiology",
+   "text": "Tiêm chủng toàn cầu đã giảm mạnh số ca, đưa bệnh đến gần mức thanh toán.",
+   "doc": "pmid-30252295",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-liet:ab22952",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Vắc xin uống vẫn quan trọng ở nhiều nơi vì rẻ và dễ dùng, nhưng có nguy cơ hiếm gặp gây liệt.",
+   "doc": "pmid-30252295",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002383",
+   "kind": "PHENOTYPE",
+   "en": "Infectious encephalitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002615",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ huyết áp",
+   "en": "Hypotension",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002015",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuốt",
+   "en": "Dysphagia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001618",
+   "kind": "PHENOTYPE",
+   "en": "Dysphonia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006824",
+   "kind": "PHENOTYPE",
+   "vi": "Liệt dây thần kinh sọ",
+   "en": "Cranial nerve paralysis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002385",
+   "kind": "PHENOTYPE",
+   "en": "Paraparesis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003202",
+   "kind": "PHENOTYPE",
+   "vi": "Teo cơ",
+   "en": "Skeletal muscle atrophy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003326",
+   "kind": "PHENOTYPE",
+   "vi": "Đau cơ",
+   "en": "Myalgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002540",
+   "kind": "PHENOTYPE",
+   "vi": "Không đi được",
+   "en": "Inability to walk",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001284",
+   "kind": "PHENOTYPE",
+   "vi": "Mất phản xạ gân xương",
+   "en": "Areflexia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002878",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp",
+   "en": "Respiratory failure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007340",
+   "kind": "PHENOTYPE",
+   "en": "Lower limb muscle weakness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003546",
+   "kind": "PHENOTYPE",
+   "en": "Exercise intolerance",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030196",
+   "kind": "PHENOTYPE",
+   "en": "Fatigable weakness of respiratory muscles",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002721",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giảm miễn dịch",
+   "en": "Immunodeficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000737",
+   "kind": "PHENOTYPE",
+   "vi": "Kích thích",
+   "en": "Irritability",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004887",
+   "kind": "PHENOTYPE",
+   "en": "Respiratory failure requiring assisted ventilation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031469",
+   "kind": "PHENOTYPE",
+   "en": "Low self esteem",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001348",
+   "kind": "PHENOTYPE",
+   "en": "Brisk reflexes",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003484",
+   "kind": "PHENOTYPE",
+   "en": "Upper limb muscle weakness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002380",
+   "kind": "PHENOTYPE",
+   "en": "Fasciculations",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000713",
+   "kind": "PHENOTYPE",
+   "en": "Agitation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010547",
+   "kind": "PHENOTYPE",
+   "en": "Muscle flaccidity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012486",
+   "kind": "PHENOTYPE",
+   "en": "Myelitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002590",
+   "kind": "PHENOTYPE",
+   "en": "Paralytic ileus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003401",
+   "kind": "PHENOTYPE",
+   "vi": "Dị cảm",
+   "en": "Paresthesia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025258",
+   "kind": "PHENOTYPE",
+   "en": "Stiff neck",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025439",
+   "kind": "PHENOTYPE",
+   "en": "Pharyngitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002039",
+   "kind": "PHENOTYPE",
+   "vi": "Chán ăn",
+   "en": "Anorexia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001283",
+   "kind": "PHENOTYPE",
+   "en": "Bulbar palsy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002018",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn",
+   "en": "Nausea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001287",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm màng não",
+   "en": "Meningitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002487",
+   "kind": "PHENOTYPE",
+   "en": "Hyperkinetic movements",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002483",
+   "kind": "PHENOTYPE",
+   "en": "Bulbar signs",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002374",
+   "kind": "PHENOTYPE",
+   "en": "Diminished movement",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031274",
+   "kind": "PHENOTYPE",
+   "en": "Hypovolemic shock",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030813",
+   "kind": "PHENOTYPE",
+   "en": "Absent tonsils",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011805",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal skeletal muscle morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003470",
+   "kind": "PHENOTYPE",
+   "en": "Paralysis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001259",
+   "kind": "PHENOTYPE",
+   "vi": "Hôn mê",
+   "en": "Coma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004302",
+   "kind": "PHENOTYPE",
+   "en": "Functional motor deficit",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040131",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal motor nerve conduction velocity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012531",
+   "kind": "PHENOTYPE",
+   "en": "Pain",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009004",
+   "kind": "PHENOTYPE",
+   "en": "Hypoplasia of the musculature",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031058",
+   "kind": "PHENOTYPE",
+   "en": "Impairment of activities of daily living",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001289",
+   "kind": "PHENOTYPE",
+   "vi": "Lú lẫn",
+   "en": "Confusion",
+   "frequency": "Very rare (<4-1%)"
+  }
+ ]
+}

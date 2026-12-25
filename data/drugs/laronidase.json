@@ -1,0 +1,53 @@
+{
+ "slug": "laronidase",
+ "name_vi": "Laronidase",
+ "name_en": "Laronidase",
+ "class_vi": "Enzym thay thế",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo phản vệ.",
+ "label": "spl-a80ac249-cae4-41f3-88bb-344088b20e60",
+ "doses": [
+  {
+   "key": "laronidase:std",
+   "indication": "Mucopolysaccharidosis typ I",
+   "route": "Truyền tĩnh mạch mỗi tuần",
+   "age_min_days": 183,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.58,
+   "high": 0.58,
+   "unit": "mg/kg",
+   "max_note": "Nhãn dùng liều cố định theo cân nặng thực.",
+   "doc": "spl-a80ac249-cae4-41f3-88bb-344088b20e60",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "The recommended dosage of ALDURAZYME is 0.58 mg/kg (actual body weight) administered once weekly as an intravenous infusion.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:laronidase:prec1",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập ở trẻ em mắc thể Hurler và Hurler-Scheie.",
+   "doc": "spl-a80ac249-cae4-41f3-88bb-344088b20e60",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of ALDURAZYME have been established for the treatment of pediatric patients with Hurler and Hurler-Scheie forms of Mucopolysaccharidosis I (MPS I) and the treatment of pediatric patients with the Scheie form of MPS I who have moderate to severe symptoms.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:laronidase:prep0",
+   "section": "drug_preparation",
+   "text": "Bắt đầu 10 mcg/kg/giờ, tăng mỗi 15 phút trong giờ đầu nếu dung nạp, tối đa 200 mcg/kg/giờ.",
+   "warning": true,
+   "doc": "spl-a80ac249-cae4-41f3-88bb-344088b20e60",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "The initial infusion rate of ALDURAZYME is 10 mcg/kg/hr and may be increased every 15 minutes during the first hour, as tolerated, to a maximum infusion rate of 200 mcg/kg/hr.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

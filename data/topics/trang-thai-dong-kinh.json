@@ -1,0 +1,90 @@
+{
+ "slug": "trang-thai-dong-kinh",
+ "kind": "DISEASE",
+ "name_vi": "Trạng thái động kinh",
+ "name_en": "Status epilepticus",
+ "abbreviations": [
+  "SE"
+ ],
+ "specialties": [
+  "than-kinh-nhi",
+  "cap-cuu-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "trang-thai-dong-kinh:vn0",
+   "section": "definition",
+   "text": "Co giật là một cấp cứu thần kinh thường gặp nhất ở trẻ em.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 171",
+   "page": 171,
+   "quote": "Co giật là một cấp cứu thần kinh thường gặp nhất ở trẻ em",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trang-thai-dong-kinh:vn28",
+   "section": "nonpharm",
+   "dimension": "respiratory_support",
+   "text": "Hỗ trợ hô hấp: thông đường thở và cung cấp oxy.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 172",
+   "page": 172,
+   "quote": "Hỗ trợ hô hấp: thông đường thở và cung cấp oxy",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trang-thai-dong-kinh:rksei23",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Dùng thuốc cắt cơn khi cơn kéo dài từ 5 phút hoặc không rõ thời gian; tính cả liều benzodiazepin đã cho trước khi đến viện.",
+   "warning": true,
+   "doc": "rch-seizures-acute-management",
+   "locator": "Seizures - acute management › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trang-thai-dong-kinh:rksei1",
+   "section": "prognosis",
+   "text": "Đa số cơn giật tự hết trong vòng 5 phút và không cần thuốc.",
+   "doc": "rch-seizures-acute-management",
+   "locator": "Seizures - acute management › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "co-giat",
+   "kind": "SIGN",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 171,
+   "to": 175
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 18,
+   "to": 23
+  }
+ ]
+}

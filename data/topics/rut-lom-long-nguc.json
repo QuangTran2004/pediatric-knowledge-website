@@ -1,0 +1,83 @@
+{
+ "slug": "rut-lom-long-nguc",
+ "kind": "SIGN",
+ "name_vi": "Rút lõm lồng ngực",
+ "name_en": "Chest indrawing",
+ "synonyms_vi": [
+  "co kéo cơ hô hấp",
+  "rút lõm cơ liên sườn"
+ ],
+ "synonyms_en": [
+  "chest recession",
+  "chest retractions"
+ ],
+ "specialties": [
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "rut-lom-long-nguc:gp2",
+   "section": "warning",
+   "text": "Suy dinh dưỡng cấp tính: viêm phổi có rút lõm lồng ngực được xếp vào dấu hiệu bệnh nặng.",
+   "warning": true,
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 17 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.1. Tiêu chuẩn tiếp nhận điều trị nội trú",
+   "page": 17,
+   "quote": "Có dấu hiệu nguy hiểm hoặc bệnh nặng (nôn, lơ mơ/không tỉnh táo, co giật, thở rít, viêm phổi rút lõm lồng ngực",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rut-lom-long-nguc:gp1",
+   "section": "warning",
+   "text": "Rút lõm lồng ngực rất nặng, thở rên là dấu hiệu suy hô hấp nặng, thuộc tiêu chuẩn viêm phổi nặng.",
+   "warning": true,
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 4 · HƯỚNG DAN XỬ TRÍ VIEM PHOI CỘNG ĐÔNG Ở TRE EM",
+   "page": 4,
+   "quote": "Chẩn đoán viêm phổi nặng khi trẻ có dấu hiệu của viêm phổi kèm theo ít nhất một trong các dấu hiệu sau : - Dấu hiệu toàn thân nặng : + Bỏ bú hoặc không uống được. + Rối loạn tri giác: lơ mơ hoặc hôn mê. + Co giật. - Dấu hiệu suy hô hấp nặng (thở rên, rút lõm lồng ngực rat nặng)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-thanh-khi-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm thanh khí phế quản cấp",
+   "en": "Croup",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  }
+ ]
+}

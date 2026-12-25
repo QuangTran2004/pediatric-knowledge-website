@@ -1,0 +1,75 @@
+{
+ "slug": "xuat-huyet",
+ "kind": "SIGN",
+ "name_vi": "Xuất huyết",
+ "name_en": "Bleeding",
+ "synonyms_en": [
+  "hemorrhage"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "xuat-huyet:gp1",
+   "section": "signs",
+   "text": "Bệnh von Willebrand: chảy máu mũi, răng miệng, xuất huyết tiêu hóa, dưới da, rong kinh hoặc chảy máu sau can thiệp; đôi khi chảy máu cơ, khớp.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 98 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.1. Triệu chứng lâm sàng",
+   "page": 98,
+   "quote": "Chảy máu mũi, chảy máu răng miệng, xuất huyết tiêu hóa, rong kinh; xuất huyết dưới da hoặc chảy máu sau can thiệp, chấn thương, phẫu thuật; tuy nhiên cũng có khi bị chảy máu cơ, khớp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet:gp2",
+   "section": "signs",
+   "text": "Bạch cầu cấp: xuất huyết tự nhiên, hay gặp ở da và niêm mạc, có thể ở các tạng.",
+   "doc": "qd-byt-1514-2020",
+   "locator": "tr. 451 · LƠ XÊ MI CẤP › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định › 2.1.1. Lâm sàng",
+   "page": 451,
+   "quote": "Hội chứng xuất huyết: xuất huyết tự nhiên, hay gặp ở da và niêm mạc (chấm, nốt, đám, mảng xuất huyết, chảy máu mũi, chảy máu chân răng…) có thể ở các tạng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "bach-cau-cap-lympho",
+   "kind": "DISEASE",
+   "vi": "Bạch cầu cấp dòng lympho",
+   "en": "Acute lymphoblastic leukemia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "giam-tieu-cau-mien-dich",
+   "kind": "DISEASE",
+   "vi": "Giảm tiểu cầu miễn dịch",
+   "en": "Immune thrombocytopenia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "hemophilia",
+   "kind": "DISEASE",
+   "vi": "Hemophilia",
+   "en": "Hemophilia",
+   "curated": true
+  }
+ ]
+}

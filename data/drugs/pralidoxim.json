@@ -1,0 +1,62 @@
+{
+ "slug": "pralidoxim",
+ "name_vi": "Pralidoxim",
+ "name_en": "Pralidoxime",
+ "synonyms_en": [
+  "2-pam"
+ ],
+ "class_vi": "Tái hoạt hóa cholinesterase",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "label": "spl-2741d8fd-51c2-46be-880b-99f2b20a6137",
+ "doses": [
+  {
+   "key": "pralidoxim:load",
+   "indication": "Ngộ độc phospho hữu cơ, liều nạp",
+   "route": "Truyền tĩnh mạch 15–30 phút",
+   "age_min_days": 30,
+   "age_max_days": 6209,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 20,
+   "high": 50,
+   "unit": "mg/kg",
+   "max_single": 2000,
+   "max_unit": "mg",
+   "max_note": "Không quá 2 000 mg mỗi liều.",
+   "doc": "spl-2741d8fd-51c2-46be-880b-99f2b20a6137",
+   "locator": "DOSAGE AND ADMINISTRATION › PEDIATRIC DOSING (FOR PATIENTS 16 YEARS AND UNDER) › PEDIATRIC INTRAVENOUS DOSING: › Loading Dose Following By Continuous Infusion:",
+   "quote": "Administer a loading dose of 20-50 mg/kg (not to exceed 2000 mg/dose) over 15-30 minutes followed by a continuous infusion of 10-20 mg/kg/hour.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "pralidoxim:inf",
+   "indication": "Ngộ độc phospho hữu cơ, sau liều nạp",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 30,
+   "age_max_days": 6209,
+   "age": "Trẻ em",
+   "basis": "PER_HOUR",
+   "low": 10,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần cho tốc độ truyền.",
+   "doc": "spl-2741d8fd-51c2-46be-880b-99f2b20a6137",
+   "locator": "DOSAGE AND ADMINISTRATION › PEDIATRIC DOSING (FOR PATIENTS 16 YEARS AND UNDER) › PEDIATRIC INTRAVENOUS DOSING: › Loading Dose Following By Continuous Infusion:",
+   "quote": "Administer a loading dose of 20-50 mg/kg (not to exceed 2000 mg/dose) over 15-30 minutes followed by a continuous infusion of 10-20 mg/kg/hour.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:pralidoxim:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Chưa có thử nghiệm đối chứng tốt chứng minh hiệu quả ở trẻ em.",
+   "doc": "spl-2741d8fd-51c2-46be-880b-99f2b20a6137",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "There are no adequate and well-controlled clinical trials that establish the effectiveness of pralidoxime chloride in pediatric patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

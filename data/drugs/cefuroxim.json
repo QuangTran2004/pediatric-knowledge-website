@@ -1,0 +1,61 @@
+{
+ "slug": "cefuroxim",
+ "name_vi": "Cefuroxim",
+ "name_en": "Cefuroxime",
+ "class_vi": "Cephalosporin thế hệ 2",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-07170ee3-1a24-424f-a2a2-00bc92e98f85",
+ "doses": [
+  {
+   "key": "cefuroxim:std",
+   "indication": "Đa số nhiễm khuẩn nhạy cảm",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 91,
+   "age_max_days": 6574,
+   "age": "Từ 3 tháng tuổi",
+   "basis": "PER_DAY",
+   "low": 50,
+   "high": 100,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 4,
+   "max_note": "Không vượt liều tối đa của người lớn.",
+   "doc": "spl-07170ee3-1a24-424f-a2a2-00bc92e98f85",
+   "locator": "DOSAGE AND ADMINISTRATION › Pediatric Patients Above 3 Months of Age:",
+   "quote": "Administration of 50 to 100 mg/kg/day in equally divided doses every 6 to 8 hours has been successful for most infections susceptible to cefuroxime. […] The higher dosage of 100 mg/kg/day (not to exceed the maximum adult dosage) should be used for the more severe or serious infections.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "cefuroxim:bone",
+   "indication": "Nhiễm khuẩn xương khớp",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 91,
+   "age_max_days": 6574,
+   "age": "Từ 3 tháng tuổi",
+   "basis": "PER_DAY",
+   "low": 150,
+   "high": 150,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Không vượt liều tối đa của người lớn.",
+   "doc": "spl-07170ee3-1a24-424f-a2a2-00bc92e98f85",
+   "locator": "DOSAGE AND ADMINISTRATION › Pediatric Patients Above 3 Months of Age:",
+   "quote": "In bone and joint infections, 150 mg/kg/day (not to exceed the maximum adult dosage) is recommended in equally divided doses every 8 hours.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:cefuroxim:prec0",
+   "section": "drug_precaution",
+   "text": "Chưa xác lập an toàn và hiệu quả ở trẻ dưới 3 tháng tuổi.",
+   "doc": "spl-07170ee3-1a24-424f-a2a2-00bc92e98f85",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Safety and effectiveness in pediatric patients below 3 months of age have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

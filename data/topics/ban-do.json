@@ -1,0 +1,50 @@
+{
+ "slug": "ban-do",
+ "kind": "SIGN",
+ "name_vi": "Ban đỏ đa dạng",
+ "name_en": "Polymorphous rash",
+ "synonyms_vi": [
+  "phát ban"
+ ],
+ "synonyms_en": [
+  "rash",
+  "exanthem"
+ ],
+ "specialties": [
+  "da-lieu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ban-do:gp1",
+   "section": "differential",
+   "text": "Ban đỏ nhiễm độc và mụn sữa là hình thái da bình thường ở trẻ sơ sinh, thường mất trong vòng vài tuần và không cần điều trị.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 72 · KHÁM VÀ PHÂN LOẠI TRẺ SƠ SINH › 2. NỘI DUNG CHÍNH › 2.3. Khám lâm sàng › 2.3.1. Khám da",
+   "page": 72,
+   "quote": "Các hình thái da bình thường ở trẻ sơ sinh: khô da, mụn sữa, nang nhỏ chứa bã nhờn màu trắng hoặc vàng, ban đỏ nhiễm độc, mụn mủ thoáng qua, mụn nước do bú ở tay…Các hình thái da này thường biến mất trong vòng vài tuần và không cần điều trị",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "benh-kawasaki",
+   "kind": "DISEASE",
+   "vi": "Bệnh Kawasaki",
+   "en": "Kawasaki disease",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  }
+ ]
+}

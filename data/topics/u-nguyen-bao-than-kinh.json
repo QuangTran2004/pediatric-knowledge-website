@@ -1,0 +1,533 @@
+{
+ "slug": "u-nguyen-bao-than-kinh",
+ "kind": "DISEASE",
+ "name_vi": "U nguyên bào thần kinh",
+ "name_en": "Neuroblastoma",
+ "abbreviations": [
+  "NBL"
+ ],
+ "rare": true,
+ "specialties": [
+  "ung-thu-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "635",
+  "omim": [
+   "616792",
+   "613016",
+   "613017",
+   "256700",
+   "613014",
+   "613015",
+   "613013"
+  ],
+  "icd10": [
+   "C74.9"
+  ],
+  "mesh": [
+   "D009447"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.26",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:22796286"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "11.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "14.0",
+   "where": "GERMANY",
+   "sources": [
+    "PMID:11932471"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "5.8",
+   "where": "Europe",
+   "sources": [
+    "PMID:16919772"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.5",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:21108439"
+   ]
+  }
+ ],
+ "onset": [
+  "Neonatal",
+  "Antenatal",
+  "Adolescent",
+  "Infancy",
+  "Childhood"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare embryonal tumor of neuroepithelial tissue arising from neural crest cells, typically presenting in infancy or early childhood. Its symptoms depend on tumor stage and location along the sympathetic nervous system, ranging from localized masses to metastatic disease involving the bone, bone marrow, liver, lymph nodes, lung, central nervous system, or skin. Unlike more benign peripheral neuroblastic tumors (intermixed ganglioneuroblastoma and ganglioneuroma), neuroblastoma is characterized by its potential for aggressive invasion and metastases.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "u-nguyen-bao-than-kinh:vnge_18",
+   "section": "clinical",
+   "text": "U ở ổ bụng chiếm 2/3 các trường hợp tuyến thượng thận: bụng to kèm sốt kéo dài, xanh xao, tiêu chảy.",
+   "doc": "qd-byt-1514-2020",
+   "locator": "tr. 549",
+   "page": 549,
+   "quote": "Khối u tại ổ bụng chiếm 2/3 các trường hợp ở tuyến thượng thận, bụng to kèm sốt kéo dài, xanh xao, tiêu chảy",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:vnge_5",
+   "section": "genetics",
+   "text": "Xác định khuếch đại gen N-myc là cần thiết cho việc chọn phác đồ và tiên lượng.",
+   "doc": "qd-byt-1514-2020",
+   "locator": "tr. 549",
+   "page": 549,
+   "quote": "Xét nghiệm di truyền: xác định tổn thương nhiễm sắc thể hoặc sự khuyếch đại của gen tham gia sinh ung thư, đặc biệt là gen N-myc là cần thiết và quan trọng cho quyết định phác đồ điều trị, cũng như tiên lượng bệnh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:vnge_41",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Chất chỉ điểm: LDH huyết thanh, VMA và HVA nước tiểu tăng cao trong một số trường hợp.",
+   "doc": "qd-byt-1514-2020",
+   "locator": "tr. 550",
+   "page": 550,
+   "quote": "Xét nghiệm chất chỉ điểm khối u (tumor marker): LDH huyết thanh, VMA (Vanillylmandelic acid) nước tiểu, HVA (Homovanillic acid) nước tiểu tăng cao trong một số trường hợp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:vnge_86_87",
+   "section": "prognosis",
+   "text": "Giai đoạn 4S, đặc biệt ở trẻ dưới 1 tuổi: tỷ lệ tự thoái lui cao, sống thêm 2 năm trên 90%.",
+   "doc": "qd-byt-1514-2020",
+   "locator": "tr. 553",
+   "page": 553,
+   "quote": "Giai đoạn 4S (theo INSS) đặc biệt trẻ <1 tuổi […] Có tỷ lệ bệnh tự thoái lui cao, thời gian sống thêm 2 năm >90%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:vnge_82",
+   "section": "prognosis",
+   "text": "Giai đoạn di căn: trẻ dưới 1 tuổi sống thêm 5 năm khoảng 50–80%; trẻ trên 1 tuổi chỉ còn 10–40%.",
+   "doc": "qd-byt-1514-2020",
+   "locator": "tr. 552",
+   "page": 552,
+   "quote": "Tiên lượng ở giai đoạn di căn tùy thuộc vào tuổi của trẻ lúc chẩn đoán: trẻ dưới 1 tuổi, tỷ lệ sống thêm sau 5 năm khoảng 50-80%, trong khi trẻ >1 tuổi tỷ lệ sống thêm 5 năm chỉ còn 10-40%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:vnge_21_22",
+   "section": "signs",
+   "text": "Dấu hiệu gợi ý: lồi mắt, xuất huyết quanh hốc mắt; rung giật mắt kèm co giật chi.",
+   "warning": true,
+   "doc": "qd-byt-1514-2020",
+   "locator": "tr. 550",
+   "page": 550,
+   "quote": "Dấu hiệu lồi mắt, xuất huyết quanh hốc mắt (hội chứng Hutchinson) […] Hội chứng cận u: rung giật mắt - co giật chi - thái dương",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:vn6",
+   "section": "clinical",
+   "text": "U di căn (50%) vào hạch, tủy xương, xương, gan, da; biểu hiện sốt, mệt mỏi, sụt cân, đau xương, thiếu máu, xuất huyết, nhiễm trùng, lồi mắt kèm xuất huyết quanh hốc mắt.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 602",
+   "page": 602,
+   "quote": "U NBTK di căn (50%) vào các hạch lympho, tủy xương, xương, gan, da…với các biểu hiện toàn thân như số,t mệt mỏi, sụt cân, đau xương, thiếu máu, xuất huyết, nhiễm trùng, lồi mắt kèm theo xuất huyết quanh hốc mắt, u phần mềm vùng đầu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:vn0",
+   "section": "epidemiology",
+   "text": "U nguyên bào thần kinh là khối u ác tính ngoài sọ não hay gặp nhất ở trẻ em, chiếm hơn 7% các loại ung thư ở trẻ dưới 15 tuổi và khoảng 15% số trẻ tử vong do ung thư.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 602",
+   "page": 602,
+   "quote": "U nguyên bào thần kinh (u NBTK, Neuroblastoma) là khối u ác tính ngoài sọ não hay gặp nhất ở trẻ em , chiếm hơn 7% tổng số các loại ung thư ở trẻ dưới 15 tuổi với tỷ lệ tử vong cao vào khoảng 15% tổng số trẻ tử vong do bệnh ung thư",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:vn55",
+   "section": "treatment_goals",
+   "dimension": "preferred_treatment",
+   "text": "Nguyên tắc điều trị: hóa trị liệu, phẫu thuật, xạ trị, điều trị bệnh tồn dư tối thiểu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 606",
+   "page": 606,
+   "quote": "Nguyên tắc điều trị: hóa trị liệu, phẫu thuật, xạ trị, điều trị bệnh tồn dư tối thiểu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:ab63556",
+   "section": "classification",
+   "dimension": "risk_group",
+   "text": "Phân nhóm nguy cơ theo tuổi, giai đoạn, mô bệnh học, bộ nhiễm sắc thể và đặc điểm phân tử.",
+   "doc": "pmid-28846355",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:ab63554",
+   "section": "clinical",
+   "text": "Từ khối u phát hiện tình cờ đến dấu hiệu di căn như lồi mắt, bầm tím quanh mắt, giảm tế bào máu.",
+   "warning": true,
+   "doc": "pmid-28846355",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:ab635501",
+   "section": "epidemiology",
+   "text": "U đặc ngoài sọ thường gặp nhất ở trẻ em; tuổi trung vị khi chẩn đoán là 17 tháng, khoảng 90% trước 10 tuổi.",
+   "doc": "pmid-28846355",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:ab63555",
+   "section": "prognosis",
+   "text": "Có thể tự thoái lui ở nhũ nhi, nhưng rất ác tính và di căn ở trẻ lớn.",
+   "doc": "pmid-28846355",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001251",
+   "kind": "PHENOTYPE",
+   "vi": "Thất điều",
+   "en": "Ataxia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001336",
+   "kind": "PHENOTYPE",
+   "vi": "Giật cơ",
+   "en": "Myoclonus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002028",
+   "kind": "PHENOTYPE",
+   "en": "Chronic diarrhea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002098",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Respiratory distress",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002716",
+   "kind": "PHENOTYPE",
+   "vi": "Hạch to",
+   "en": "Lymphadenopathy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025435",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating lactate dehydrogenase concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000737",
+   "kind": "PHENOTYPE",
+   "vi": "Kích thích",
+   "en": "Irritability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003270",
+   "kind": "PHENOTYPE",
+   "vi": "Chướng bụng",
+   "en": "Abdominal distention",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001824",
+   "kind": "PHENOTYPE",
+   "vi": "Sụt cân",
+   "en": "Weight loss",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002176",
+   "kind": "PHENOTYPE",
+   "en": "Spinal cord compression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001482",
+   "kind": "PHENOTYPE",
+   "vi": "Nốt dưới da",
+   "en": "Subcutaneous nodule",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011976",
+   "kind": "PHENOTYPE",
+   "en": "Elevated urinary catecholamines",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003334",
+   "kind": "PHENOTYPE",
+   "en": "Elevated circulating catecholamine level",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000520",
+   "kind": "PHENOTYPE",
+   "vi": "Lồi mắt",
+   "en": "Proptosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002756",
+   "kind": "PHENOTYPE",
+   "en": "Pathologic fracture",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002653",
+   "kind": "PHENOTYPE",
+   "vi": "Đau xương",
+   "en": "Bone pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001892",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu bất thường",
+   "en": "Abnormal bleeding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001928",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of coagulation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003281",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating ferritin concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003006",
+   "kind": "PHENOTYPE",
+   "en": "Neuroblastoma",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004375",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the nervous system",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031500",
+   "kind": "PHENOTYPE",
+   "en": "Abdominal mass",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031955",
+   "kind": "PHENOTYPE",
+   "en": "Antalgic gait",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025553",
+   "kind": "PHENOTYPE",
+   "en": "Periorbital ecchymosis with tarsal plate sparing",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002277",
+   "kind": "PHENOTYPE",
+   "en": "Horner syndrome",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011977",
+   "kind": "PHENOTYPE",
+   "en": "Elevated urinary homovanillic acid",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010543",
+   "kind": "PHENOTYPE",
+   "en": "Opsoclonus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011978",
+   "kind": "PHENOTYPE",
+   "en": "Elevated urinary vanillylmandelic acid",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001017",
+   "kind": "PHENOTYPE",
+   "en": "Anemic pallor",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-mycn",
+   "kind": "GENE",
+   "en": "MYCN"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-alk",
+   "kind": "GENE",
+   "en": "ALK"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-lmo1",
+   "kind": "GENE",
+   "en": "LMO1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-hace1",
+   "kind": "GENE",
+   "en": "HACE1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-lin28b",
+   "kind": "GENE",
+   "en": "LIN28B"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-phox2b",
+   "kind": "GENE",
+   "en": "PHOX2B"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 602,
+   "to": 611
+  },
+  {
+   "doc": "qd-byt-1514-2020",
+   "from": 549,
+   "to": 562
+  }
+ ]
+}

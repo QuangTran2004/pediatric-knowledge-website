@@ -1,0 +1,103 @@
+{
+ "slug": "salbutamol",
+ "name_vi": "Salbutamol",
+ "name_en": "Albuterol (salbutamol)",
+ "synonyms_en": [
+  "Albuterol",
+  "SABA",
+  "Ventolin"
+ ],
+ "class_vi": "Chủ vận beta-2 tác dụng ngắn",
+ "group": "Hô hấp, dị ứng",
+ "group_order": 3,
+ "conflict": "NICE NG9 và CPS khuyến cáo không dùng salbutamol trong viêm tiểu phế quản. Xem mục So sánh hướng dẫn của bệnh này.",
+ "label": "spl-627eb6f7-0f0f-dcc1-e063-6294a90a72fe",
+ "doses": [
+  {
+   "key": "salbutamol:neb",
+   "indication": "Co thắt phế quản hay thở rít trong viêm tiểu phế quản (tài liệu Bộ Y tế 2015)",
+   "route": "Khí dung",
+   "age_min_days": 28,
+   "age_max_days": 730,
+   "age": "Trẻ dưới 2 tuổi",
+   "basis": "PER_DOSE",
+   "low": 150,
+   "high": 150,
+   "unit": "µg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 277 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 5. XỬ TRÍ › 5.2. Điều trị các thể thông thường: (Không có suy hô hấp)",
+   "page": 277,
+   "quote": "Khí dung ẩm thuốc giãn phế quản tác dụng nhanh như salbutamol (150µg/lần/kg) khi có co thắt phế quản hay thở rít.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "salbutamol:hen5t",
+   "indication": "Cơn hen nặng ở trẻ dưới 5 tuổi, liều tấn công",
+   "route": "Truyền tĩnh mạch trong 20 phút",
+   "age_min_days": 29,
+   "age_max_days": 1826,
+   "age": "Dưới 5 tuổi",
+   "basis": "PER_DOSE",
+   "low": 15,
+   "high": 15,
+   "unit": "µg/kg",
+   "max_note": "Văn bản không nêu mức tối đa; cần kiểm tra khí máu và kali máu mỗi 6 giờ.",
+   "doc": "qd-byt-4888-2016",
+   "locator": "tr. 14 · ĐIỀU TRỊ NGOẠI TRÚ",
+   "page": 14,
+   "quote": "Salbutamol: liều tấn công 15 µg/kg truyền tĩnh mạch trong 20 phút, sau đó duy trì 1 µg/kg/phút […] Cần kiểm tra khí máu và kali máu mỗi 6 giờ Đánh giá các yếu tố nguy cơ diễn biến nặng",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "salbutamol:hen5d",
+   "indication": "Cơn hen nặng ở trẻ dưới 5 tuổi, duy trì",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 29,
+   "age_max_days": 1826,
+   "age": "Dưới 5 tuổi",
+   "basis": "PER_MINUTE",
+   "low": 1,
+   "high": 1,
+   "unit": "µg/kg",
+   "max_note": "Văn bản không nêu mức tối đa; cần kiểm tra khí máu và kali máu mỗi 6 giờ.",
+   "doc": "qd-byt-4888-2016",
+   "locator": "tr. 14 · ĐIỀU TRỊ NGOẠI TRÚ",
+   "page": 14,
+   "quote": "Salbutamol: liều tấn công 15 µg/kg truyền tĩnh mạch trong 20 phút, sau đó duy trì 1 µg/kg/phút […] Cần kiểm tra khí máu và kali máu mỗi 6 giờ Đánh giá các yếu tố nguy cơ diễn biến nặng",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:salbutamol:nice",
+   "section": "drug_precaution",
+   "text": "NICE khuyến cáo không dùng salbutamol để điều trị viêm tiểu phế quản.",
+   "warning": true,
+   "doc": "nice-ng9",
+   "locator": "Bronchiolitis in children: diagnosis and management › Recommendations › 1.4 Management of bronchiolitis › 1.4.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:salbutamol:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi có tiền sử quá mẫn với thành phần của thuốc.",
+   "doc": "spl-627eb6f7-0f0f-dcc1-e063-6294a90a72fe",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "contraindicated in patients with a history of hypersensitivity to any of its components",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  }
+ ]
+}

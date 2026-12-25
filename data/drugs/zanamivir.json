@@ -1,0 +1,90 @@
+{
+ "slug": "zanamivir",
+ "name_vi": "Zanamivir",
+ "name_en": "Zanamivir",
+ "synonyms_en": [
+  "Relenza"
+ ],
+ "class_vi": "Thuốc kháng virus cúm dạng hít",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "label": "spl-d7c3bcc3-0c0d-4068-fd80-88cf54a376ef",
+ "doses": [
+  {
+   "key": "zanamivir:vn",
+   "indication": "Điều trị cúm",
+   "route": "Hít",
+   "age_min_days": 2557,
+   "age_max_days": 6570,
+   "age": "Từ 7 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Liều cố định.",
+   "duration": "5 ngày",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 9 · III. ĐIỀU TRỊ › 2. Điều trị cụ thể › 2.1. Sử dụng thuốc kháng vi rút cúm mùa",
+   "page": 9,
+   "quote": "Trẻ từ 7 tuổi | Liều dùng: 10mg, 2 lần/ngày | Thời gian: 5 ngày",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "zanamivir:proph",
+   "indication": "Dự phòng cúm trong gia đình",
+   "route": "Hít",
+   "age_min_days": 1826,
+   "age_max_days": 6570,
+   "age": "Từ 5 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định.",
+   "duration": "10 ngày",
+   "doc": "spl-d7c3bcc3-0c0d-4068-fd80-88cf54a376ef",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Prophylaxis of Influenza",
+   "quote": "prophylaxis of influenza in adults and pediatric patients aged 5 years and older in a household setting is 10 mg once daily for 10 days",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:zanamivir:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi có tiền sử dị ứng với thành phần của thuốc, kể cả protein sữa.",
+   "warning": true,
+   "doc": "spl-d7c3bcc3-0c0d-4068-fd80-88cf54a376ef",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "RELENZA is contraindicated in patients with history of allergic reaction to any ingredient of RELENZA, including milk proteins",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:zanamivir:asthma",
+   "section": "drug_precaution",
+   "text": "Không khuyến cáo cho người có bệnh đường thở như hen vì nguy cơ co thắt phế quản nặng.",
+   "warning": true,
+   "doc": "spl-d7c3bcc3-0c0d-4068-fd80-88cf54a376ef",
+   "locator": "1 INDICATIONS AND USAGE › 1.3 Important Limitations of Use",
+   "quote": "RELENZA is not recommended for treatment or prophylaxis of influenza in individuals with underlying airways disease (such as asthma or chronic obstructive pulmonary disease) due to risk of serious bronchospasm",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  }
+ ]
+}

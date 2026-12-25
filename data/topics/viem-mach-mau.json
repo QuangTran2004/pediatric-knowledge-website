@@ -1,0 +1,43 @@
+{
+ "slug": "viem-mach-mau",
+ "kind": "MECHANISM",
+ "name_vi": "Viêm mạch hệ thống",
+ "name_en": "Systemic vasculitis",
+ "specialties": [
+  "thap-khop-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-mach-mau:gp2",
+   "section": "definition",
+   "text": "Viêm mạch liên quan đến ANCA là viêm mạch hoại tử, ít hoặc không có lắng đọng miễn dịch, chủ yếu ở mạch nhỏ.",
+   "doc": "qd-byt-2388-2024",
+   "locator": "tr. 166 · VIÊM CẦU THẬN DO VIÊM MẠCH LIÊN QUAN ĐẾN ANCA › 1. ĐẠI CƯƠNG",
+   "page": 166,
+   "quote": "Viêm mạch liên quan đến ANCA (kháng thể kháng bào tương bạch cầu) là viêm mạch hoại tử, có ít hoặc không có lắng đọng miễn dịch, chủ yếu ảnh hưởng đến các mạch nhỏ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mach-mau:gp1",
+   "section": "epidemiology",
+   "text": "Viêm mạch IgA (Henoch-Schönlein) là viêm mạch hệ thống thường gặp nhất ở trẻ em.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 56 · VIÊM THẬN TRONG VIÊM MAO MẠCH DỊ ỨNG › 1. ĐẠI CƯƠNG",
+   "page": 56,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_MECHANISM",
+   "reverse": true,
+   "slug": "benh-kawasaki",
+   "kind": "DISEASE",
+   "vi": "Bệnh Kawasaki",
+   "en": "Kawasaki disease",
+   "curated": true
+  }
+ ]
+}

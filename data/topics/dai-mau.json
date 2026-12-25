@@ -1,0 +1,100 @@
+{
+ "slug": "dai-mau",
+ "kind": "SIGN",
+ "name_vi": "Đái máu",
+ "name_en": "Haematuria",
+ "synonyms_vi": [
+  "tiểu máu",
+  "đái ra máu"
+ ],
+ "synonyms_en": [
+  "hematuria"
+ ],
+ "specialties": [
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dai-mau:vn2",
+   "section": "classification",
+   "text": "Có hai loại: đái máu đại thể (thấy bằng mắt thường) và đái máu vi thể.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 412",
+   "page": 412,
+   "quote": "Đái máu chia làm hai loại đái máu đại thể và đái máu vi thể",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-mau:vn1",
+   "section": "criteria",
+   "text": "Trên 3 hồng cầu trong mẫu quay ly tâm 10 ml nước tiểu tươi lấy giữa dòng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 412",
+   "page": 412,
+   "quote": "Có >3 hồng cầu trong mẫu quay ly tâm 10 ml nước tiểu tươi lấy giữa dòng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-mau:vn39",
+   "section": "workup",
+   "text": "Do cầu thận: trên 30% hồng cầu biến dạng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 413",
+   "page": 413,
+   "quote": "Đái máu do nguyên nhân cầu thận > 30% hồng cầu biến dạng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-mau:vn40",
+   "section": "workup",
+   "text": "Không do cầu thận: trên 90–95% hồng cầu giữ nguyên hình dáng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 413",
+   "page": 413,
+   "quote": "Đái máu do nguyên nhân không phải cầu thận > 90 – 95% hồng cầu không thay đổi hình dáng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-mau:rkhae0",
+   "section": "followup",
+   "dimension": "monitoring",
+   "text": "Đa số trẻ đái máu vi thể đơn độc, không triệu chứng, chưa cần xét nghiệm ngay nhưng phải thử lại nước tiểu.",
+   "doc": "rch-haematuria",
+   "locator": "Haematuria › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-mau:rkhae1",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Đái máu kèm đau, phù, tăng huyết áp hoặc protein niệu thì cần thăm dò.",
+   "warning": true,
+   "doc": "rch-haematuria",
+   "locator": "Haematuria › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 412,
+   "to": 416
+  }
+ ]
+}

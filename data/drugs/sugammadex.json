@@ -1,0 +1,57 @@
+{
+ "slug": "sugammadex",
+ "name_vi": "Sugammadex",
+ "name_en": "Sugammadex",
+ "class_vi": "Giải giãn cơ steroid",
+ "group": "Gây mê, an thần, giãn cơ",
+ "group_order": 14,
+ "label": "spl-5171d883-fe8f-482c-97ab-40b00975b64a",
+ "doses": [
+  {
+   "key": "sugammadex:t2",
+   "indication": "Giải giãn cơ do rocuronium, vecuronium khi đã có đáp ứng thứ hai (T2)",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "age": "Từ sơ sinh",
+   "basis": "PER_DOSE",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_note": "Một liều; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-5171d883-fe8f-482c-97ab-40b00975b64a",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosing",
+   "quote": "A dose of 2 mg/kg BRIDION is recommended if spontaneous recovery has reached the reappearance of the second twitch (T2) in response to TOF stimulation following rocuronium- or vecuronium-induced neuromuscular blockade [see Warnings and Precautions (5.8)].",
+   "quote_lang": "en"
+  },
+  {
+   "key": "sugammadex:ptc",
+   "indication": "Giải giãn cơ sâu do rocuronium, vecuronium (đếm sau co cứng 1–2)",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "age": "Từ sơ sinh",
+   "basis": "PER_DOSE",
+   "low": 4,
+   "high": 4,
+   "unit": "mg/kg",
+   "max_note": "Một liều; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-5171d883-fe8f-482c-97ab-40b00975b64a",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosing",
+   "quote": "A dose of 4 mg/kg BRIDION is recommended if spontaneous recovery of the twitch response has reached 1 to 2 post-tetanic counts (PTC) and there are no twitch responses to train-of-four (TOF) stimulation following rocuronium- or vecuronium-induced neuromuscular blockade [see Warnings and Precautions (5.8)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:sugammadex:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ sơ sinh trở lên.",
+   "doc": "spl-5171d883-fe8f-482c-97ab-40b00975b64a",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of BRIDION for reversal of neuromuscular blockade induced by rocuronium bromide or vecuronium bromide have been established in pediatric patients from birth and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

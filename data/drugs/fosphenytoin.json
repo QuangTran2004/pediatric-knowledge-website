@@ -1,0 +1,43 @@
+{
+ "slug": "fosphenytoin",
+ "name_vi": "Fosphenytoin",
+ "name_en": "Fosphenytoin",
+ "class_vi": "Tiền chất phenytoin",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Liều tính theo đương lượng phenytoin natri (PE). Truyền nhanh gây tụt huyết áp nặng và loạn nhịp.",
+ "label": "spl-de5a6711-4abb-4c3d-a18b-266b094ace11",
+ "doses": [
+  {
+   "key": "fosphenytoin:se",
+   "indication": "Trạng thái động kinh, liều nạp",
+   "route": "Tĩnh mạch",
+   "age_min_days": 0,
+   "age_max_days": 6208,
+   "age": "Từ sơ sinh đến dưới 17 tuổi",
+   "basis": "PER_DOSE",
+   "low": 15,
+   "high": 20,
+   "unit": "mg PE/kg",
+   "max_note": "Tốc độ không quá 2 mg PE/kg/phút hoặc 150 mg PE/phút, lấy mức chậm hơn.",
+   "doc": "spl-de5a6711-4abb-4c3d-a18b-266b094ace11",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Status Epilepticus",
+   "quote": "Adult and Pediatric Status Epilepticus Dosing: […] Population: Pediatric (Birth to less than 17 years of age) | Dosage: 15 mg PE/kg to 20 mg PE/kg | Infusion rate: 2 mg PE/kg/min, or 150 mg PE/min, whichever is slower",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:fosphenytoin:prep0",
+   "section": "drug_preparation",
+   "text": "Nói chung không tiêm bắp cho trẻ em.",
+   "warning": true,
+   "doc": "spl-de5a6711-4abb-4c3d-a18b-266b094ace11",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Status Epilepticus",
+   "quote": "Intramuscular administration of CEREBYX should ordinarily not be used in pediatric patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

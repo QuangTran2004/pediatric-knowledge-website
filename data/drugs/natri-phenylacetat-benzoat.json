@@ -1,0 +1,57 @@
+{
+ "slug": "natri-phenylacetat-benzoat",
+ "name_vi": "Natri phenylacetat/natri benzoat",
+ "name_en": "Phenylacetate benzoate",
+ "synonyms_en": [
+  "sodium phenylacetate and sodium benzoate"
+ ],
+ "class_vi": "Thải amoniac",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-d564f2b1-9fc7-4201-8066-d745ac3a671f",
+ "doses": [
+  {
+   "key": "natri-phenylacetat-benzoat:ka",
+   "indication": "Tăng amoni máu cấp do rối loạn chu trình urê, liều nạp trong 90–120 phút",
+   "route": "Truyền tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 6573,
+   "weight_max_kg": 20,
+   "age": "Đến 20 kg, kể cả sơ sinh",
+   "basis": "PER_DOSE",
+   "low": 2.5,
+   "high": 2.5,
+   "unit": "ml/kg",
+   "max_note": "Phải pha loãng; dùng cùng arginin theo thể thiếu enzym. Liều nhắc lại xem nhãn.",
+   "doc": "spl-d564f2b1-9fc7-4201-8066-d745ac3a671f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dose",
+   "quote": "Patient Population: Patients 0 to 20 kg: […] Patient Population: Loading: over 90 to 120 minutes | Components of Infusion Solution AMMONUL must be diluted with sterile 10% Dextrose Injection at ≥ 25 mL/Kg before administration. / AMMONUL: 2.5 mL/kg | Components of Infusion Solution AMMONUL must be diluted with sterile 10% Dextrose Injection at ≥ 25 mL/Kg before administration. / Arginine HCl Injection, 10%: 2 mL/kg | Dosage Provided / Sodium Phenylacetate: 250 mg/kg | Dosage Provided / Sodium Benzoate: 250 mg/kg | Dosage Provided / Arginine HCl: 200 mg/kg",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:natri-phenylacetat-benzoat:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Tăng amoniac máu cấp do rối loạn chu trình urê: liều tấn công truyền 90–120 phút, rồi cùng liều đó truyền trong 24 giờ; liều tính theo cân nặng ở trẻ nhỏ, theo diện tích da ở trẻ lớn.",
+   "warning": true,
+   "doc": "spl-d564f2b1-9fc7-4201-8066-d745ac3a671f",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "AMMONUL is indicated as adjunctive therapy in pediatric and adult patients for the treatment of acute hyperammonemia and associated encephalopathy in patients with deficiencies in enzymes of the urea cycle. […] The dilution and dosage of AMMONUL are determined by weight for neonates, infants and young children, and by body surface area for larger patients, including older children, adolescents, and adults (Table 1). […] AMMONUL should be administered as a loading dose infusion over 90 to 120 minutes, followed by the same dose repeated as a maintenance infusion administered over 24 hours.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:natri-phenylacetat-benzoat:prep1",
+   "section": "drug_preparation",
+   "text": "Phải pha loãng với glucose 10% từ 25 mL/kg trở lên trước khi dùng.",
+   "warning": true,
+   "doc": "spl-d564f2b1-9fc7-4201-8066-d745ac3a671f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dose",
+   "quote": "Patient Population: Loading: over 90 to 120 minutes | Components of Infusion Solution AMMONUL must be diluted with sterile 10% Dextrose Injection at ≥ 25 mL/Kg before administration. / AMMONUL: 2.5 mL/kg | Components of Infusion Solution AMMONUL must be diluted with sterile 10% Dextrose Injection at ≥ 25 mL/Kg before administration. / Arginine HCl Injection, 10%: 2 mL/kg | Dosage Provided / Sodium Phenylacetate: 250 mg/kg | Dosage Provided / Sodium Benzoate: 250 mg/kg | Dosage Provided / Arginine HCl: 200 mg/kg",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

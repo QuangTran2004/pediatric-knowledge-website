@@ -1,0 +1,61 @@
+{
+ "slug": "tan-mau",
+ "kind": "MECHANISM",
+ "name_vi": "Tan máu",
+ "name_en": "Hemolysis",
+ "synonyms_vi": [
+  "tán huyết"
+ ],
+ "synonyms_en": [
+  "haemolysis"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "so-sinh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tan-mau:gp1",
+   "section": "etiology",
+   "text": "Trẻ thiếu men G6PD có thể tan máu do thuốc mẹ dùng trong thai kỳ: sulfonamid, nitrofurantoin, thuốc kháng sốt rét.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 236 · BÀI 24 VÀNG DA SƠ SINH PHẦN A- VÀNG DA TĂNG BILIRUBIN GIÁN TIẾP › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.1. Triệu chứng lâm sàng",
+   "page": 236,
+   "quote": "Các thuốc dùng trong thai kỳ có thể ảnh hưởng đến liên kết albumin - bilirubin, làm cho bilirubin có khả năng gây độc ở mức thấp (Sulfonamides) hoặc gây tan máu ở trẻ thiếu men G6PD (Sulfonamides, Nitrofurantoin, thuốc kháng sốt rét)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tan-mau:gp2",
+   "section": "pharm",
+   "text": "Vàng da do tan máu miễn dịch đáp ứng kém với chiếu đèn: có thể xem xét globulin miễn dịch tĩnh mạch.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 243 · BÀI 24 VÀNG DA SƠ SINH PHẦN A- VÀNG DA TĂNG BILIRUBIN GIÁN TIẾP › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 243,
+   "quote": "Chỉ định IVIG có thể xem xét nếu trẻ bị vàng da do tan máu miễn dịch và đáp ứng kém với chiếu đèn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_MECHANISM",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  },
+  {
+   "type": "HAS_MECHANISM",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  }
+ ]
+}

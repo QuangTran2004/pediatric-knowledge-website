@@ -1,0 +1,80 @@
+{
+ "slug": "tim-tai",
+ "kind": "SIGN",
+ "name_vi": "Tím tái",
+ "name_en": "Cyanosis",
+ "synonyms_vi": [
+  "tím"
+ ],
+ "specialties": [
+  "tim-mach-nhi",
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tim-tai:ab45931",
+   "section": "pathophysiology",
+   "text": "Xuất hiện khi hemoglobin khử tăng từ 5,0 g/dl trở lên.",
+   "doc": "pmid-32644593",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-tai:ab459313",
+   "section": "warning",
+   "text": "Phải tìm nguyên nhân và xử trí ngay để tránh biến chứng.",
+   "warning": true,
+   "doc": "pmid-32644593",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "ngo-doc-cap",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc cấp",
+   "en": "Acute poisoning",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "ho-ga",
+   "kind": "DISEASE",
+   "vi": "Ho gà",
+   "en": "Pertussis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "tim-bam-sinh",
+   "kind": "DISEASE",
+   "vi": "Bệnh tim bẩm sinh",
+   "en": "Congenital heart disease",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "tu-chung-fallot",
+   "kind": "DISEASE",
+   "vi": "Tứ chứng Fallot",
+   "en": "Tetralogy of Fallot",
+   "curated": true
+  }
+ ]
+}

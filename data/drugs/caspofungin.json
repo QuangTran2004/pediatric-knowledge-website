@@ -1,0 +1,75 @@
+{
+ "slug": "caspofungin",
+ "name_vi": "Caspofungin",
+ "name_en": "Caspofungin",
+ "class_vi": "Kháng nấm echinocandin",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "conflict": "Hai văn bản quốc gia khác nhau về liều duy trì: hướng dẫn nhiễm nấm xâm lấn (3429/QĐ-BYT năm 2021) cho phép tăng đến 70 mg/m², không quá 70 mg/ngày; phụ lục COVID-19 trẻ em (2959/QĐ-BYT năm 2023) giới hạn 50 mg/liều.",
+ "label": "spl-e76d8d83-3691-451c-a32c-d91448c54d16",
+ "doses": [
+  {
+   "key": "caspofungin:bytn",
+   "indication": "Nhiễm nấm xâm lấn, ngày đầu",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 365,
+   "age_max_days": 6574,
+   "age": "12 tháng – 17 tuổi",
+   "basis": "PER_DAY",
+   "low": 70,
+   "high": 70,
+   "unit": "mg/m2",
+   "max_daily": 70,
+   "max_unit": "mg",
+   "max_note": "Không vượt quá 70 mg.",
+   "duration": "1 ngày",
+   "doc": "qd-byt-3429-2021",
+   "locator": "tr. 73 · CHƯƠNG 5. CÁC BIỆN PHÁP KHÁC DỰ PHÒNG NHIỄM NẤM XÂM › 5.3. Tuân thủ các quy tắc về vệ sinh bàn tay và mang găng",
+   "page": 73,
+   "quote": "TT: 3 | Tên hoạt chất: Caspofungin | Đường dùng: Truyền TM | Liều thông thường: Trẻ em (12 tháng - 17 tuổi): Liều nạp: 70 mg/m2/ngày đầu (không vượt quá 70 mg) Liều duy trì: 50 mg/m2/ngày. Có thể tăng liều lên 70 mg/m2 (không vượt quá 70 mg/ngày) | Liều dùng cho bệnh nhân suy thận: Suy thận, lọc máu: Không cần chỉnh liều | Liều dùng cho bệnh nhân suy gan: Trẻ em: chưa có dữ liệu lâm sàng",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "caspofungin:bytd",
+   "indication": "Nhiễm nấm xâm lấn, duy trì",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 365,
+   "age_max_days": 6574,
+   "age": "12 tháng – 17 tuổi",
+   "basis": "PER_DAY",
+   "low": 50,
+   "high": 50,
+   "unit": "mg/m2",
+   "max_daily": 70,
+   "max_unit": "mg",
+   "max_note": "Có thể tăng lên 70 mg/m²; không vượt quá 70 mg/ngày.",
+   "doc": "qd-byt-3429-2021",
+   "locator": "tr. 73 · CHƯƠNG 5. CÁC BIỆN PHÁP KHÁC DỰ PHÒNG NHIỄM NẤM XÂM › 5.3. Tuân thủ các quy tắc về vệ sinh bàn tay và mang găng",
+   "page": 73,
+   "quote": "TT: 3 | Tên hoạt chất: Caspofungin | Đường dùng: Truyền TM | Liều thông thường: Trẻ em (12 tháng - 17 tuổi): Liều nạp: 70 mg/m2/ngày đầu (không vượt quá 70 mg) Liều duy trì: 50 mg/m2/ngày. Có thể tăng liều lên 70 mg/m2 (không vượt quá 70 mg/ngày) | Liều dùng cho bệnh nhân suy thận: Suy thận, lọc máu: Không cần chỉnh liều | Liều dùng cho bệnh nhân suy gan: Trẻ em: chưa có dữ liệu lâm sàng",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:caspofungin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Trẻ 3 tháng – 17 tuổi tính theo diện tích da: ngày đầu 70 mg/m², sau đó 50 mg/m² mỗi ngày một lần.",
+   "doc": "spl-e76d8d83-3691-451c-a32c-d91448c54d16",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosing in Pediatric Patients [3 months to 17 years of age]",
+   "quote": "For all indications, administer a single 70 mg/m^2 loading dose on Day 1, followed by 50 mg/m^2 once daily thereafter. […] Dosing in pediatric patients (3 months to 17 years of age) should be based on the patient's body surface area (BSA) as calculated by the Mosteller Formula [see References (15)]:",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:caspofungin:dosi1",
+   "section": "drug_dosing_note",
+   "text": "Có thể tăng lên 70 mg/m² mỗi ngày nếu dung nạp tốt mà chưa đáp ứng, không quá 70 mg.",
+   "doc": "spl-e76d8d83-3691-451c-a32c-d91448c54d16",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosing in Pediatric Patients [3 months to 17 years of age]",
+   "quote": "If the 50 mg/m^2 daily dose is well tolerated but does not provide an adequate clinical response, the daily dose can be increased to 70 mg/m^2 daily (not to exceed 70 mg).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

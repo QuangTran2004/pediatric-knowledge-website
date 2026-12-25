@@ -1,0 +1,362 @@
+{
+ "slug": "hoi-chung-alport",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Alport",
+ "name_en": "Alport syndrome",
+ "synonyms_en": [
+  "hereditary nephritis",
+  "Alport deafness-nephropathy",
+  "Alport hearing loss-nephropathy",
+  "Alport"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-nhi",
+  "di-truyen-hoc-gen",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "63",
+  "omim": [
+   "104200",
+   "301050",
+   "203780"
+  ],
+  "icd10": [
+   "Q87.8"
+  ],
+  "mesh": [
+   "D009394"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.9",
+   "where": "FINLAND",
+   "sources": [
+    "PMID:8955456"
+   ]
+  }
+ ],
+ "onset": [
+  "Adolescent",
+  "Childhood",
+  "Elderly",
+  "Adult"
+ ],
+ "inheritance": [
+  "Autosomal recessive",
+  "Autosomal dominant",
+  "X-linked dominant"
+ ],
+ "definition": "A rare renal disease characterized by glomerular nephropathy with hematuria progressing to end-stage renal disease (ESRD), frequently associated with sensorineural deafness, and occasionally with ocular anomalies.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-alport:ab13865",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán phân tử khi có biến thể gây bệnh ở gen COL4A3, COL4A4 hoặc COL4A5.",
+   "doc": "pmid-20301386",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alport:ab13860",
+   "section": "definition",
+   "text": "Đặc trưng bởi bệnh thận, nghe kém tiếp nhận và tổn thương mắt.",
+   "doc": "pmid-20301386",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alport:ab13861516",
+   "section": "genetics",
+   "text": "Thể liên quan COL4A5 di truyền liên kết X; thể liên quan COL4A3, COL4A4 di truyền trội hoặc lặn trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301386",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alport:ab138610",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Khám thận, xét nghiệm nước tiểu, chức năng thận và huyết áp mỗi 6–12 tháng; đo thính lực định kỳ.",
+   "doc": "pmid-20301386",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alport:ab13867",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Thuốc ức chế men chuyển hoặc chẹn thụ thể angiotensin để làm chậm suy thận giai đoạn cuối; điều trị tăng huyết áp; ghép thận khi suy thận giai đoạn cuối.",
+   "doc": "pmid-20301386",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alport:ab13861",
+   "section": "prognosis",
+   "text": "Không điều trị, bệnh tiến triển từ đái máu vi thể đến protein niệu, suy thận và bệnh thận giai đoạn cuối ở đa số nam mắc thể liên kết X và đa số người mắc thể lặn.",
+   "warning": true,
+   "doc": "pmid-20301386",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002015",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuốt",
+   "en": "Dysphagia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000093",
+   "kind": "PHENOTYPE",
+   "vi": "Protein niệu",
+   "en": "Proteinuria",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000083",
+   "kind": "PHENOTYPE",
+   "vi": "Suy thận",
+   "en": "Renal insufficiency",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000608",
+   "kind": "PHENOTYPE",
+   "en": "Macular degeneration",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002094",
+   "kind": "PHENOTYPE",
+   "vi": "Khó thở",
+   "en": "Dyspnea",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010307",
+   "kind": "PHENOTYPE",
+   "vi": "Thở rít",
+   "en": "Stridor",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000545",
+   "kind": "PHENOTYPE",
+   "vi": "Cận thị",
+   "en": "Myopia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007663",
+   "kind": "PHENOTYPE",
+   "en": "Reduced visual acuity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000097",
+   "kind": "PHENOTYPE",
+   "en": "Focal segmental glomerulosclerosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007787",
+   "kind": "PHENOTYPE",
+   "en": "Posterior subcapsular cataract",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000790",
+   "kind": "PHENOTYPE",
+   "vi": "Tiểu máu",
+   "en": "Hematuria",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001131",
+   "kind": "PHENOTYPE",
+   "en": "Corneal dystrophy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003774",
+   "kind": "PHENOTYPE",
+   "en": "Stage 5 chronic kidney disease",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012735",
+   "kind": "PHENOTYPE",
+   "vi": "Ho",
+   "en": "Cough",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000969",
+   "kind": "PHENOTYPE",
+   "vi": "Phù",
+   "en": "Edema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200020",
+   "kind": "PHENOTYPE",
+   "en": "Corneal erosion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000495",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent corneal erosions",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004722",
+   "kind": "PHENOTYPE",
+   "en": "Thickening of the glomerular basement membrane",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006756",
+   "kind": "PHENOTYPE",
+   "en": "Diffuse leiomyomatosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002907",
+   "kind": "PHENOTYPE",
+   "en": "Microscopic hematuria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011501",
+   "kind": "PHENOTYPE",
+   "en": "Anterior lenticonus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030034",
+   "kind": "PHENOTYPE",
+   "en": "Glomerular basement membrane lamellation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025005",
+   "kind": "PHENOTYPE",
+   "en": "Thickening of glomerular capillary wall",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0410019",
+   "kind": "PHENOTYPE",
+   "en": "Epigastric pain",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032583",
+   "kind": "PHENOTYPE",
+   "en": "Renal glomerular foam cells",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008619",
+   "kind": "PHENOTYPE",
+   "en": "Bilateral sensorineural hearing impairment",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011488",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal corneal endothelium morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012577",
+   "kind": "PHENOTYPE",
+   "en": "Thin glomerular basement membrane",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012574",
+   "kind": "PHENOTYPE",
+   "en": "Mesangial hypercellularity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005576",
+   "kind": "PHENOTYPE",
+   "en": "Tubulointerstitial fibrosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012045",
+   "kind": "PHENOTYPE",
+   "en": "Retinal flecks",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002837",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent bronchitis",
+   "frequency": "Very rare (<4-1%)"
+  }
+ ]
+}

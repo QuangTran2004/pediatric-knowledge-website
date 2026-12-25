@@ -1,0 +1,53 @@
+{
+ "slug": "e-coli",
+ "kind": "PATHOGEN",
+ "name_vi": "Escherichia coli",
+ "name_en": "Escherichia coli",
+ "abbreviations": [
+  "E. coli"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "e-coli:ab19681",
+   "section": "clinical",
+   "text": "Từ viêm dạ dày ruột nhẹ tự khỏi đến suy thận và sốc nhiễm khuẩn.",
+   "warning": true,
+   "doc": "pmid-33231968",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "e-coli:ab19680",
+   "section": "definition",
+   "text": "Trực khuẩn Gram âm, bình thường cư trú ở ruột.",
+   "doc": "pmid-33231968",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "nhiem-khuan-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết sơ sinh",
+   "en": "Neonatal sepsis",
+   "curated": true
+  }
+ ]
+}

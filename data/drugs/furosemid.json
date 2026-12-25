@@ -1,0 +1,112 @@
+{
+ "slug": "furosemid",
+ "name_vi": "Furosemid",
+ "name_en": "Furosemide",
+ "synonyms_en": [
+  "Lasix"
+ ],
+ "class_vi": "Lợi tiểu quai",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "label": "spl-7ecaa5af-d186-4380-b105-e7e528f75cc7",
+ "doses": [
+  {
+   "key": "furosemid:init",
+   "indication": "Phù",
+   "route": "Tiêm tĩnh mạch hoặc tiêm bắp chậm",
+   "age_min_days": 28,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mg/kg",
+   "max_single_per_kg": 6,
+   "max_note": "Không khuyến cáo liều trên 6 mg/kg. Tăng 1 mg/kg không sớm hơn 2 giờ sau liều trước.",
+   "doc": "spl-7ecaa5af-d186-4380-b105-e7e528f75cc7",
+   "locator": "DOSAGE AND ADMINISTRATION › Geriatric Patients:",
+   "quote": "The usual initial dose of Furosemide Injection (intravenously or intramuscularly) in pediatric patients is 1 mg/kg body weight and should be given slowly under close medical supervision. […] Doses greater than 6 mg/kg body weight are not recommended.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "furosemid:suytim",
+   "indication": "Suy tim cấp (Bộ Y tế 2015)",
+   "route": "Tiêm tĩnh mạch chậm",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu liều tối đa. Không dùng khi suy tim do chèn ép tim.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294 · SUY TIM Ứ HUYẾT › 4. ĐIỀU TRỊ › 4.2. Điều trị cấp cứu",
+   "page": 294,
+   "quote": "Lợi tiểu: Furosemide 1-2 mg/kg/TMC, ngoại trừ nguyên nhân chèn ép tim do tràn dịch màng ngoài tim.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "furosemid:aki",
+   "indication": "Suy thận cấp đã bù đủ dịch mà chưa tiểu, liều thử đầu tiên (Bộ Y tế 2015)",
+   "route": "Tiêm tĩnh mạch chậm",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu liều tối đa. NICE không khuyến cáo lợi tiểu quai thường quy trong tổn thương thận cấp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 440 · SUY THẬN CẤP › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu",
+   "page": 440,
+   "quote": "có thể cho Furosemide TMC 2 mg/kg.",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:furosemid:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi vô niệu hoặc quá mẫn với furosemid.",
+   "warning": true,
+   "doc": "spl-7ecaa5af-d186-4380-b105-e7e528f75cc7",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "contraindicated in patients with anuria and in patients with a history of hypersensitivity to furosemide",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:furosemid:pre",
+   "section": "drug_neonatal",
+   "text": "Trẻ đẻ non: liều tối đa không nên quá 1 mg/kg/ngày.",
+   "warning": true,
+   "doc": "spl-7ecaa5af-d186-4380-b105-e7e528f75cc7",
+   "locator": "DOSAGE AND ADMINISTRATION › Geriatric Patients:",
+   "quote": "the maximum dose for premature infants should not exceed 1 mg/kg/day",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "tim-bam-sinh",
+   "kind": "DISEASE",
+   "vi": "Bệnh tim bẩm sinh",
+   "en": "Congenital heart disease",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  }
+ ]
+}

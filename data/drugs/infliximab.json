@@ -1,0 +1,81 @@
+{
+ "slug": "infliximab",
+ "name_vi": "Infliximab",
+ "name_en": "Infliximab",
+ "class_vi": "Kháng TNF",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "high_alert": true,
+ "high_alert_basis": "Nguy cơ nhiễm trùng nặng, lao, và ung thư hạch.",
+ "label": "spl-dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+ "doses": [
+  {
+   "key": "infliximab:cd",
+   "indication": "Bệnh Crohn vừa đến nặng",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "age": "Từ 6 tuổi",
+   "basis": "PER_DOSE",
+   "low": 5,
+   "high": 5,
+   "unit": "mg/kg",
+   "max_note": "Tuần 0, 2 và 6, sau đó mỗi 8 tuần; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosage in Pediatric Crohn's Disease",
+   "quote": "The recommended dosage of RENFLEXIS for pediatric patients 6 years and older with moderately to severely active CD is 5 mg/kg given as an intravenous induction regimen at 0, 2 and 6 weeks followed by a maintenance regimen of 5 mg/kg every 8 weeks.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "infliximab:uc",
+   "indication": "Viêm loét đại tràng vừa đến nặng",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "age": "Từ 6 tuổi",
+   "basis": "PER_DOSE",
+   "low": 5,
+   "high": 5,
+   "unit": "mg/kg",
+   "max_note": "Tuần 0, 2 và 6, sau đó mỗi 8 tuần; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Dosage in Pediatric Ulcerative Colitis",
+   "quote": "The recommended dosage of RENFLEXIS for pediatric patients 6 years and older with moderately to severely active UC is 5 mg/kg given as an intravenous induction regimen at 0, 2 and 6 weeks followed by a maintenance regimen of 5 mg/kg every 8 weeks.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "infliximab:vnmis",
+   "indication": "Hội chứng viêm đa hệ thống sau COVID-19 (MIS-C)",
+   "route": "Tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 5,
+   "high": 10,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "Một liều duy nhất",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 68 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 68,
+   "quote": "Infliximab liều 5 - 10 mg/kg TM cho 1 liều duy nhất",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:infliximab:prec0",
+   "section": "drug_precaution",
+   "text": "Tăng nguy cơ nhiễm trùng nặng có thể phải nhập viện hoặc tử vong.",
+   "warning": true,
+   "doc": "spl-dbf738c4-3fac-4422-a9d8-51d9c83a8789",
+   "locator": "WARNING: SERIOUS INFECTIONS and MALIGNANCY",
+   "quote": "Patients treated with infliximab products are at increased risk for developing serious infections that may lead to hospitalization or death [see Warnings and Precautions (5.1) and Adverse Reactions (6.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

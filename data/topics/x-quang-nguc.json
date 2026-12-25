@@ -1,0 +1,92 @@
+{
+ "slug": "x-quang-nguc",
+ "kind": "IMAGING",
+ "name_vi": "X-quang ngực",
+ "name_en": "Chest radiography",
+ "synonyms_vi": [
+  "x-quang phổi"
+ ],
+ "synonyms_en": [
+  "chest x-ray"
+ ],
+ "specialties": [
+  "chan-doan-hinh-anh-nhi",
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "x-quang-nguc:gp1",
+   "section": "imaging",
+   "text": "Hình ảnh bất thường nghi lao trên X-quang ngực của trẻ được chia hai nhóm: độ đặc hiệu cao và độ đặc hiệu không cao.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 30 · SƠ ĐỒ 2: SỬ DỤNG XÉT NGHIỆM SHPT LÀ XÉT NGHIỆM BAN ĐẦU CHẨN ĐOÁN LAO NHANH › 1 ũ › 3.4. Các lưu ý trong chẩn đoán bệnh lao › 3.4.1. Lưu ý chẩn đoán bệnh lao ở trẻ em",
+   "page": 30,
+   "quote": "Hình ảnh bất thường nghi lao trên Xquang ngực: những hình ảnh bất thường nghi lao trên Xquang ngực của trẻ được chia thành hai nhóm bao gồm: những hình ảnh có độ đặc hiệu cao và những hình ảnh có độ đặc hiệu không cao",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "x-quang-nguc:gp2",
+   "section": "imaging",
+   "text": "Nhiều nốt nhỏ cỡ hạt kê trên X-quang ngực thường thấy ở lao kê.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 174 · SHPT SHPT SH (+ P ) T SH (- P ) T SH (+ P ) T SHPT (-) LF- ( L +) A M LA L M F- (-) › 4. Hình ảnh gợi ý lao ngoài phổi:",
+   "page": 174,
+   "quote": "Hình Xquang ngực cho thấy nhiều nốt nhỏ cỡ hạt kê thường thấy ở bệnh lao kê",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "x-quang-nguc:gp3",
+   "section": "imaging",
+   "text": "Dị vật đường thở: X-quang phổi có hình ảnh ứ khí khu trú một bên; soi phế quản gắp được dị vật.",
+   "doc": "qd-byt-4888-2016",
+   "locator": "tr. 7 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ HEN TRẺ EM DƯỚI 5 TUỔI › 2. CHẨN ĐOÁN › 2.5. Chẩn đoán phân biệt",
+   "page": 7,
+   "quote": "Xảy ra đột ngột, trẻ ho, thở rít, khó thở, tiền sử có hội chứng xâm nhập, X-quang phổi có hình ảnh ứ khí khu trú một bên phổi, soi phế quản gắp được dị vật",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "x-quang-nguc:gp4",
+   "section": "workup",
+   "text": "Cơn hen điều trị ngoại trú không cần chụp X-quang phổi thường quy; chỉ chụp khi không đáp ứng với điều trị chuẩn hoặc nghi có biến chứng.",
+   "doc": "qd-byt-4888-2016",
+   "locator": "tr. 14 · ĐIỀU TRỊ NGOẠI TRÚ",
+   "page": 14,
+   "quote": "X-quang phổi: chỉ cần thiết khi cơn hen không đáp ứng với điều trị chuẩn, bệnh nhân có đau ngực, tràn khí dưới da",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_IMAGING",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "HAS_IMAGING",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  },
+  {
+   "type": "HAS_IMAGING",
+   "reverse": true,
+   "slug": "lao",
+   "kind": "DISEASE",
+   "vi": "Bệnh lao trẻ em",
+   "en": "Tuberculosis",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "slug": "ha-natri-mau",
+ "kind": "DISEASE",
+ "name_vi": "Hạ natri máu",
+ "name_en": "Hyponatremia",
+ "specialties": [
+  "hoi-suc-nhi",
+  "cap-cuu-nhi",
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ha-natri-mau:vn29_87",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Sơ sinh: natri bình thường 135–145 mmol/L; giảm khi dưới 130, giảm nặng dưới 120.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 310",
+   "page": 310,
+   "quote": "Giá trị điện giải trong huyết thanh (mmol/L): Natri | Giảm nặng: < 120 | Giảm: < 130 | Bình thường: 135 - 145 | Tăng: > 150 | Tăng nặng: > 160",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:vn29_126",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Sơ sinh, natri dưới 120 mmol/L hoặc có triệu chứng thần kinh, co giật: natri clorid 3% 6–10 mL/kg trong 3–6 giờ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 312",
+   "page": 312,
+   "quote": "Hạ natri máu nặng < 120 mmol/L hoặc có triệu chứng thần kinh, co giật: truyền natri clorid ưu trương 3% với liều 6-10 mL/kg trong 3-6 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:vn23",
+   "section": "clinical",
+   "text": "Hạ natri máu nhẹ hoặc vừa thường không có triệu chứng lâm sàng hoặc chỉ có triệu chứng của bệnh chính.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 119",
+   "page": 119,
+   "quote": "Nếu hạ Natri máu nhẹ hoặc vừa thường không có triệu chứng lâm sàng hoặc có triệu chứng ảu bệnh chính",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:vn24",
+   "section": "clinical",
+   "text": "Nếu hạ Natri máu nặng (<120 mEq/L): biểu hiện các triệu chứng thần kinh như đau đầu, buồn nôn, nôn, mệt mỏi kích thích, li bì, co giật, hôn mê.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 119",
+   "page": 119,
+   "quote": "Nếu hạ Natri máu nặng (<120 mEq/L): biểu hiện các triệu chứng thần kinh như đau đầu, buồn nôn, nôn, mệt mỏi kích thích, li bì, co giật, hôn mê",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:vn31",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Theo dõi điện giải đồ mỗi 4 giờ cho đến ổn định hoặc bù đường uống.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 119",
+   "page": 119,
+   "quote": "Theo dõi điện giải đồ mỗi 4 giờ cho đến ổn định hoặc bù đường uống",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:rkhyp1",
+   "section": "warning",
+   "dimension": "fluid",
+   "text": "Trẻ không co giật: tốc độ tăng natri không quá 8 mmol/L trong 24 giờ.",
+   "warning": true,
+   "doc": "rch-hyponatraemia",
+   "locator": "Hyponatraemia › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:rkhyp2",
+   "section": "warning",
+   "text": "Co giật do hạ natri là cấp cứu và có thể không đáp ứng thuốc chống co giật; không được chậm nâng natri.",
+   "warning": true,
+   "doc": "rch-hyponatraemia",
+   "locator": "Hyponatraemia › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:rkhyp0",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Tình trạng thể tích dịch là mấu chốt để tìm nguyên nhân và chọn điều trị.",
+   "doc": "rch-hyponatraemia",
+   "locator": "Hyponatraemia › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 118,
+   "to": 126
+  },
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 143,
+   "to": 149
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 305,
+   "to": 315
+  }
+ ]
+}

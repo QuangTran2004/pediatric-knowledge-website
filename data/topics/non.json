@@ -1,0 +1,113 @@
+{
+ "slug": "non",
+ "kind": "SYMPTOM",
+ "name_vi": "Nôn",
+ "name_en": "Vomiting",
+ "synonyms_vi": [
+  "ói",
+  "nôn trớ"
+ ],
+ "specialties": [
+  "tieu-hoa-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "non:gp2",
+   "section": "signs",
+   "text": "Hẹp phì đại môn vị: nôn vọt sau 2–4 tuần tuổi, khoảng 10–20 phút sau cữ bú; trẻ háu bú, bú xong lại nôn.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 409 · BÀI 43 CẤP CỨU DỊ TẬT BẨM SINH ĐƯỜNG TIÊU HÓA › 3. CHẨN ĐOÁN › 3.2. Phân loại thể bệnh › 3.2.2. Hẹp phì đại môn vị",
+   "page": 409,
+   "quote": "Nôn thường xuất hiện sau 2-4 tuần tuổi, nôn ói nhiều, nôn vọt, khoảng 10-20 phút sau cữ bú, lúc đầu nôn sữa mới, sau nôn sữa cũ hoặc dịch nâu đen, trẻ háu bú, bú xong lại nôn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "non:gp1",
+   "section": "warning",
+   "text": "Tắc ruột phân su: trẻ nôn dịch mật và chướng bụng vài giờ sau khi sinh và sau lần bú đầu.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 411 · BÀI 43 CẤP CỨU DỊ TẬT BẨM SINH ĐƯỜNG TIÊU HÓA › 3. CHẨN ĐOÁN › 3.2. Phân loại thể bệnh › 3.2.5. Tắc ruột phân su",
+   "page": 411,
+   "quote": "Trẻ nôn dịch mật và chướng bụng vài giờ sau khi sinh và sau lần bú đầu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "nhiem-toan-ceton",
+   "kind": "DISEASE",
+   "vi": "Nhiễm toan ceton do đái tháo đường",
+   "en": "Diabetic ketoacidosis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "long-ruot",
+   "kind": "DISEASE",
+   "vi": "Lồng ruột",
+   "en": "Intussusception",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "ngo-doc-cap",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc cấp",
+   "en": "Acute poisoning",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "ngo-doc-paracetamol",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc paracetamol",
+   "en": "Acetaminophen poisoning",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ]
+}

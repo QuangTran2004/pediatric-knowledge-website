@@ -1,0 +1,106 @@
+{
+ "slug": "ethosuximid",
+ "name_vi": "Ethosuximid",
+ "name_en": "Ethosuximide",
+ "synonyms_en": [
+  "zarontin"
+ ],
+ "class_vi": "Thuốc chống động kinh",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-7bf3e616-45e8-4469-a75d-4d824ce951ea",
+ "doses": [
+  {
+   "key": "ethosuximid:a3",
+   "indication": "Cơn vắng ý thức, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 1096,
+   "age_max_days": 2191,
+   "age": "3 đến dưới 6 tuổi",
+   "basis": "FIXED_PER_DAY",
+   "low": 250,
+   "high": 250,
+   "unit": "mg",
+   "max_daily": 1500,
+   "max_unit": "mg",
+   "max_note": "Tổng liều ngày. Trên 1,5 g/ngày chỉ dùng khi có bác sĩ giám sát chặt chẽ nhất.",
+   "doc": "spl-7bf3e616-45e8-4469-a75d-4d824ce951ea",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "The initial dose for patients 3 to 6 years of age is one teaspoonful (250 mg) per day […] Dosages exceeding 1.5 g daily, in divided doses, should be administered only under the strictest supervision of the physician.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "ethosuximid:a6",
+   "indication": "Cơn vắng ý thức, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 2192,
+   "age_max_days": 6939,
+   "age": "Từ 6 tuổi",
+   "basis": "FIXED_PER_DAY",
+   "low": 500,
+   "high": 500,
+   "unit": "mg",
+   "max_daily": 1500,
+   "max_unit": "mg",
+   "max_note": "Tổng liều ngày. Trên 1,5 g/ngày chỉ dùng khi có bác sĩ giám sát chặt chẽ nhất.",
+   "doc": "spl-7bf3e616-45e8-4469-a75d-4d824ce951ea",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "for patients 6 years of age and older, 2 teaspoonfuls (500 mg) per day. […] Dosages exceeding 1.5 g daily, in divided doses, should be administered only under the strictest supervision of the physician.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "ethosuximid:opt",
+   "indication": "Cơn vắng ý thức, liều tối ưu cho phần lớn trẻ",
+   "route": "Uống",
+   "age_min_days": 1096,
+   "age_max_days": 6939,
+   "age": "Từ 3 tuổi",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_daily": 1500,
+   "max_unit": "mg",
+   "max_note": "Trên 1,5 g/ngày chỉ dùng khi có bác sĩ giám sát chặt chẽ nhất.",
+   "doc": "spl-7bf3e616-45e8-4469-a75d-4d824ce951ea",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Dosages exceeding 1.5 g daily, in divided doses, should be administered only under the strictest supervision of the physician. The optimal dose for most pediatric patients is 20 mg/kg/day.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ethosuximid:ci",
+   "section": "drug_contraindication",
+   "text": "Không dùng khi có tiền sử quá mẫn với succinimid.",
+   "warning": true,
+   "doc": "spl-7bf3e616-45e8-4469-a75d-4d824ce951ea",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Ethosuximide should not be used in patients with a history of hypersensitivity to succinimides.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ethosuximid:blood",
+   "section": "drug_monitoring",
+   "text": "Đã có báo cáo rối loạn tạo máu, có ca tử vong: cần kiểm tra công thức máu định kỳ.",
+   "warning": true,
+   "doc": "spl-7bf3e616-45e8-4469-a75d-4d824ce951ea",
+   "locator": "WARNINGS › Blood Dyscrasias:",
+   "quote": "Blood dyscrasias, including some with fatal outcome, have been reported to be associated with the use of ethosuximide; therefore, periodic blood counts should be performed.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  }
+ ]
+}

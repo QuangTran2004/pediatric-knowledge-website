@@ -1,0 +1,461 @@
+{
+ "slug": "viem-nao-tuy-rai-rac-cap",
+ "kind": "DISEASE",
+ "name_vi": "Viêm não tủy rải rác cấp",
+ "name_en": "Acute disseminated encephalomyelitis",
+ "synonyms_en": [
+  "Acute disseminated encephalitis",
+  "Acute demyelinating encephalomyelitis"
+ ],
+ "abbreviations": [
+  "ADEM"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi"
+ ],
+ "codes": {
+  "orpha": "83597",
+  "icd10": [
+   "G04.0"
+  ],
+  "mesh": [
+   "D004673"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.6",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A demyelinating disorder of the central nervous system.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "viem-nao-tuy-rai-rac-cap:ab36844",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Tiêu chuẩn quốc tế đòi hỏi có bệnh não và dấu hiệu thần kinh trung ương nhiều ổ.",
+   "warning": true,
+   "doc": "pmid-28613684",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao-tuy-rai-rac-cap:ab36840",
+   "section": "definition",
+   "text": "Bệnh tự miễn viêm cấp nhiều ổ của thần kinh trung ương, thường sau nhiễm trùng.",
+   "doc": "pmid-28613684",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao-tuy-rai-rac-cap:ab36841",
+   "section": "epidemiology",
+   "text": "Chủ yếu gặp ở trẻ em.",
+   "doc": "pmid-28613684",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007256",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pyramidal sign",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001251",
+   "kind": "PHENOTYPE",
+   "vi": "Thất điều",
+   "en": "Ataxia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002167",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of speech or vocalization",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000708",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi bất thường",
+   "en": "Atypical behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006824",
+   "kind": "PHENOTYPE",
+   "vi": "Liệt dây thần kinh sọ",
+   "en": "Cranial nerve paralysis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000737",
+   "kind": "PHENOTYPE",
+   "vi": "Kích thích",
+   "en": "Irritability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002922",
+   "kind": "PHENOTYPE",
+   "en": "Increased CSF protein concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004887",
+   "kind": "PHENOTYPE",
+   "en": "Respiratory failure requiring assisted ventilation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012486",
+   "kind": "PHENOTYPE",
+   "en": "Myelitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002018",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn",
+   "en": "Nausea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001259",
+   "kind": "PHENOTYPE",
+   "vi": "Hôn mê",
+   "en": "Coma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001289",
+   "kind": "PHENOTYPE",
+   "vi": "Lú lẫn",
+   "en": "Confusion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000572",
+   "kind": "PHENOTYPE",
+   "vi": "Mất thị lực",
+   "en": "Visual loss",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001298",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh não",
+   "en": "Encephalopathy",
+   "frequency": "Always present (100%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001269",
+   "kind": "PHENOTYPE",
+   "en": "Hemiparesis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100786",
+   "kind": "PHENOTYPE",
+   "en": "Hypersomnia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000718",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi hung hăng",
+   "en": "Aggressive behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001268",
+   "kind": "PHENOTYPE",
+   "vi": "Sa sút tâm thần",
+   "en": "Mental deterioration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004305",
+   "kind": "PHENOTYPE",
+   "en": "Involuntary movements",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011151",
+   "kind": "PHENOTYPE",
+   "en": "Obtundation status",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003474",
+   "kind": "PHENOTYPE",
+   "en": "Somatic sensory dysfunction",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001317",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal cerebellum morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031179",
+   "kind": "PHENOTYPE",
+   "en": "Nuchal rigidity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002181",
+   "kind": "PHENOTYPE",
+   "en": "Cerebral edema",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012747",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal brainstem MRI signal intensity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006597",
+   "kind": "PHENOTYPE",
+   "en": "Diaphragmatic paralysis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006562",
+   "kind": "PHENOTYPE",
+   "en": "Viral hepatitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007204",
+   "kind": "PHENOTYPE",
+   "en": "Diffuse white matter abnormalities",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002518",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal periventricular white matter morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007305",
+   "kind": "PHENOTYPE",
+   "en": "CNS demyelination",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002143",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the spinal cord",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032492",
+   "kind": "PHENOTYPE",
+   "en": "Anti-myelin oligodendrocyte glycoprotein antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011193",
+   "kind": "PHENOTYPE",
+   "en": "EEG with focal spikes",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012696",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal thalamic MRI signal intensity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100653",
+   "kind": "PHENOTYPE",
+   "en": "Optic neuritis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007103",
+   "kind": "PHENOTYPE",
+   "en": "Hypointensity of cerebral white matter on MRI",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002134",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal basal ganglia morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010845",
+   "kind": "PHENOTYPE",
+   "en": "EEG with generalized slow activity",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200149",
+   "kind": "PHENOTYPE",
+   "en": "CSF lymphocytic pleiocytosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025373",
+   "kind": "PHENOTYPE",
+   "en": "Interictal EEG abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010843",
+   "kind": "PHENOTYPE",
+   "en": "EEG with focal slow activity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031693",
+   "kind": "PHENOTYPE",
+   "en": "Severe Epstein Barr virus infection",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030857",
+   "kind": "PHENOTYPE",
+   "en": "Eye movement-induced pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0020088",
+   "kind": "PHENOTYPE",
+   "en": "Post-vaccination measles",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031696",
+   "kind": "PHENOTYPE",
+   "en": "Disseminated viral infection",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0020089",
+   "kind": "PHENOTYPE",
+   "en": "Post-vaccination rubella",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031695",
+   "kind": "PHENOTYPE",
+   "en": "Severe parainfluenza infection",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012302",
+   "kind": "PHENOTYPE",
+   "en": "Herpes simplex encephalitis",
+   "frequency": "Very rare (<4-1%)"
+  }
+ ]
+}

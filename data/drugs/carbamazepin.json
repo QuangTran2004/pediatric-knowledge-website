@@ -1,0 +1,99 @@
+{
+ "slug": "carbamazepin",
+ "name_vi": "Carbamazepin",
+ "name_en": "Carbamazepine",
+ "synonyms_en": [
+  "tegretol"
+ ],
+ "class_vi": "Thuốc chống động kinh",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo hội chứng Stevens-Johnson và hoại tử thượng bì nhiễm độc ở người mang HLA-B*1502, allele gặp gần như chỉ ở người gốc Á.",
+ "label": "spl-8d409411-aa9f-4f3a-a52c-fbcb0c3ec053",
+ "doses": [
+  {
+   "key": "carbamazepin:byt",
+   "indication": "Động kinh cục bộ",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 5,
+   "high": 30,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa và số lần chia.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 463 · ĐỘNG KINH Ở TRẺ EM › 6. ĐIỀU TRỊ ĐỘNG KINH › 6.2. Quyết định phẫu thuật khi",
+   "page": 463,
+   "quote": "Carbamazepine (Tegretol) 5-30mg/kg/ngày",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "carbamazepin:u6",
+   "indication": "Động kinh, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 2191,
+   "age": "Dưới 6 tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 20,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 4,
+   "max_daily_per_kg": 35,
+   "max_note": "Thường đáp ứng ở liều dưới 35 mg/kg/ngày; chưa có khuyến cáo về an toàn trên mức này.",
+   "doc": "spl-8d409411-aa9f-4f3a-a52c-fbcb0c3ec053",
+   "locator": "DOSAGE AND ADMINISTRATION (SEE TABLE BELOW)",
+   "quote": "Children under 6 years of age-Initial: 10 to 20 mg/kg/day twice a day or three times a day as tablets, or four times a day as suspension. […] No recommendation regarding the safety of carbamazepine for use at doses above 35 mg/kg/24 hours can be made.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "carbamazepin:a6",
+   "indication": "Động kinh, liều khởi đầu",
+   "route": "Uống (viên)",
+   "age_min_days": 2192,
+   "age_max_days": 4383,
+   "age": "6–12 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 100,
+   "high": 100,
+   "unit": "mg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily": 1000,
+   "max_unit": "mg",
+   "max_note": "Tăng dần mỗi tuần tối đa 100 mg/ngày; thường không quá 1000 mg/ngày.",
+   "doc": "spl-8d409411-aa9f-4f3a-a52c-fbcb0c3ec053",
+   "locator": "DOSAGE AND ADMINISTRATION (SEE TABLE BELOW)",
+   "quote": "Children 6 to 12 years of age-Initial: Either 100 mg twice a day for tablets or XR tablets […] Increase at weekly intervals by adding up to 100 mg/day […] Dosage generally should not exceed 1000 mg daily.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:carbamazepin:ci",
+   "section": "drug_contraindication",
+   "text": "Không dùng khi có tiền sử suy tủy xương, quá mẫn với thuốc hoặc với thuốc chống trầm cảm ba vòng.",
+   "warning": true,
+   "doc": "spl-8d409411-aa9f-4f3a-a52c-fbcb0c3ec053",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Tegretol should not be used in patients with a history of previous bone marrow depression, hypersensitivity to the drug, or known sensitivity to any of the tricyclic compounds",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:carbamazepin:hla",
+   "section": "drug_precaution",
+   "text": "Người có tổ tiên thuộc nhóm có nguy cơ di truyền cần xét nghiệm HLA-B*1502 trước khi bắt đầu thuốc. Allele này gặp gần như chỉ ở người có tổ tiên từ nhiều vùng của châu Á.",
+   "warning": true,
+   "doc": "spl-8d409411-aa9f-4f3a-a52c-fbcb0c3ec053",
+   "locator": "WARNINGS",
+   "quote": "HLA-B*1502 IS FOUND ALMOST EXCLUSIVELY IN PATIENTS WITH ANCESTRY ACROSS BROAD AREAS OF ASIA. PATIENTS WITH ANCESTRY IN GENETICALLY AT-RISK POPULATIONS SHOULD BE SCREENED FOR THE PRESENCE OF HLA-B*1502 PRIOR TO INITIATING TREATMENT WITH TEGRETOL.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

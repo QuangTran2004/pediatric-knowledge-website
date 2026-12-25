@@ -1,0 +1,354 @@
+{
+ "slug": "soc-tim",
+ "kind": "DISEASE",
+ "name_vi": "Sốc tim",
+ "name_en": "Cardiogenic shock",
+ "rare": true,
+ "specialties": [
+  "cap-cuu-nhi",
+  "hoi-suc-nhi",
+  "tim-mach-nhi"
+ ],
+ "codes": {
+  "orpha": "97292",
+  "icd10": [
+   "R57.0"
+  ],
+  "mesh": [
+   "D012770"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "40.0",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Adolescent",
+  "Childhood",
+  "Elderly",
+  "Adult"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare, cardiac condition characterized by severely decreased cardiac output, hypoperfusion and end-organ dysfunction, in the presence of adequate intravascular volume. The clinical presentation is variable and may range from subtle hemodynamic alterations to overt cardiovascular collapse. Commonly reported features include dyspnea, crackles, elevated jugular venous pressure, altered mental state, abnormal pulse pressure, oliguria, cold extremities, and increased serum lactate levels.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "soc-tim:vn4",
+   "section": "clinical",
+   "text": "Nhịp tim nhanh là dấu hiệu sớm, thường gặp trong sốc nhưng không đặc hiệu.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 93",
+   "page": 93,
+   "quote": "Nhịp tim nhanh là dấu hiệu sớm , thường gặp trong sốc tuy nhiên không đặc hiệu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:vn19",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Lâm sàng có tình trạng sốc và suy tim cấp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 94",
+   "page": 94,
+   "quote": "Lâm sàng có tình trạng sốc và suy tim cấp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:vn21",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Siêu âm tim có chức năng co bóp cơ tim (EF giảm).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 94",
+   "page": 94,
+   "quote": "Siêu âm tim có chức năng co bóp cơ tim (EF giảm)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:vn37",
+   "section": "nonpharm",
+   "dimension": "oxygen",
+   "text": "Kiểm soát đường thở, cung cấp oxy lưu lượng cao, hoặc thông khí hỗ trợ. duy trì bão hòa oxy máu động mạch ≥ 95%.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 95",
+   "page": 95,
+   "quote": "Kiểm soát đường thở, cung cấp oxy lưu lượng cao, hoặc thông khí hỗ trợ. duy trì bão hòa oxy máu động mạch ≥ 95%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:vn35",
+   "section": "treatment_goals",
+   "dimension": "preferred_treatment",
+   "text": "Hỗ trợ tối đa hoạt động của cơ tim: điều chỉnh rối loạn nhịp tim, tối ưu hóa tiền gánh, cải thiện chức năng co bóp cơ tim, giảm hậu gánh.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 95",
+   "page": 95,
+   "quote": "Hỗ trợ tối đa hoạt động của cơ tim: điều chỉnh rối loạn nhịp tim, tối ưu hóa tiền gánh, cải thiện chức năng co bóp cơ tim, giảm hậu gánh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:ab91480",
+   "section": "definition",
+   "text": "Bệnh tim nguyên phát gây giảm tưới máu mô, có bằng chứng lâm sàng và sinh hóa.",
+   "warning": true,
+   "doc": "pmid-29489148",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:ab91485",
+   "section": "prognosis",
+   "text": "Bệnh tật và tử vong vẫn cao dù có tiến bộ trong hỗ trợ tuần hoàn cơ học.",
+   "warning": true,
+   "doc": "pmid-29489148",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002615",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ huyết áp",
+   "en": "Hypotension",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004372",
+   "kind": "PHENOTYPE",
+   "en": "Reduced consciousness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001942",
+   "kind": "PHENOTYPE",
+   "vi": "Toan chuyển hóa",
+   "en": "Metabolic acidosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012764",
+   "kind": "PHENOTYPE",
+   "en": "Orthopnea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001635",
+   "kind": "PHENOTYPE",
+   "vi": "Suy tim ứ huyết",
+   "en": "Congestive heart failure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001658",
+   "kind": "PHENOTYPE",
+   "en": "Myocardial infarction",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002094",
+   "kind": "PHENOTYPE",
+   "vi": "Khó thở",
+   "en": "Dyspnea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001653",
+   "kind": "PHENOTYPE",
+   "vi": "Hở van hai lá",
+   "en": "Mitral regurgitation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001259",
+   "kind": "PHENOTYPE",
+   "vi": "Hôn mê",
+   "en": "Coma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001289",
+   "kind": "PHENOTYPE",
+   "vi": "Lú lẫn",
+   "en": "Confusion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003115",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal EKG",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002151",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating lactate concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011675",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn nhịp tim",
+   "en": "Arrhythmia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002321",
+   "kind": "PHENOTYPE",
+   "vi": "Chóng mặt",
+   "en": "Vertigo",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100520",
+   "kind": "PHENOTYPE",
+   "en": "Oliguria",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005162",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal left ventricular function",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012418",
+   "kind": "PHENOTYPE",
+   "en": "Hypoxemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003259",
+   "kind": "PHENOTYPE",
+   "en": "Elevated circulating creatinine concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000969",
+   "kind": "PHENOTYPE",
+   "vi": "Phù",
+   "en": "Edema",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006670",
+   "kind": "PHENOTYPE",
+   "en": "Impaired myocardial contractility",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000961",
+   "kind": "PHENOTYPE",
+   "vi": "Tím tái",
+   "en": "Cyanosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001695",
+   "kind": "PHENOTYPE",
+   "en": "Cardiac arrest",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001708",
+   "kind": "PHENOTYPE",
+   "en": "Right ventricular failure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030830",
+   "kind": "PHENOTYPE",
+   "en": "Crackles",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030848",
+   "kind": "PHENOTYPE",
+   "en": "Elevated jugular venous pressure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012251",
+   "kind": "PHENOTYPE",
+   "en": "ST segment elevation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009805",
+   "kind": "PHENOTYPE",
+   "en": "Low-output congestive heart failure",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030851",
+   "kind": "PHENOTYPE",
+   "en": "Low pulse pressure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030876",
+   "kind": "PHENOTYPE",
+   "en": "Increased pulmonary capillary wedge pressure",
+   "frequency": "Frequent (79-30%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 93,
+   "to": 96
+  }
+ ]
+}

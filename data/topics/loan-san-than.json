@@ -1,0 +1,268 @@
+{
+ "slug": "loan-san-than",
+ "kind": "DISEASE",
+ "name_vi": "Loạn sản thận",
+ "name_en": "Renal dysplasia",
+ "synonyms_en": [
+  "Kidney dysplasia"
+ ],
+ "abbreviations": [
+  "CAKUT"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-nhi",
+  "tiet-nieu-nhi"
+ ],
+ "codes": {
+  "orpha": "93108",
+  "icd10": [
+   "Q61.4"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "43.5",
+   "where": "Europe",
+   "sources": [
+    "PMID:21381187"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages",
+  "Antenatal"
+ ],
+ "inheritance": [
+  "Not applicable",
+  "Autosomal dominant"
+ ],
+ "definition": "A rare renal malformation in which the kidney(s) are present but their development is abnormal, leading to malformation of histologic architecture of the kidney and presence of embryological tissue such as mesenchymal collarettes or other forms of undifferentiated and metaplastic tissues. Renal dysplasia can be unilateral or bilateral, segmental, and of variable severity.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "loan-san-than:ab684110",
+   "section": "complications",
+   "text": "Thận loạn sản đa nang: nguy cơ tăng huyết áp 3,2% (27/838).",
+   "doc": "pmid-30396841",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-than:ab684111",
+   "section": "complications",
+   "text": "Thận loạn sản đa nang: nguy cơ ác tính 0,07% (2/2820).",
+   "doc": "pmid-30396841",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000083",
+   "kind": "PHENOTYPE",
+   "vi": "Suy thận",
+   "en": "Renal insufficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012622",
+   "kind": "PHENOTYPE",
+   "en": "Chronic kidney disease",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000020",
+   "kind": "PHENOTYPE",
+   "vi": "Tiểu không tự chủ",
+   "en": "Urinary incontinence",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001562",
+   "kind": "PHENOTYPE",
+   "vi": "Thiểu ối",
+   "en": "Oligohydramnios",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008678",
+   "kind": "PHENOTYPE",
+   "en": "Renal hypoplasia/aplasia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000091",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal renal tubule morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000105",
+   "kind": "PHENOTYPE",
+   "en": "Enlarged kidney",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000010",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent urinary tract infections",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000076",
+   "kind": "PHENOTYPE",
+   "vi": "Trào ngược bàng quang niệu quản",
+   "en": "Vesicoureteral reflux",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000126",
+   "kind": "PHENOTYPE",
+   "vi": "Thận ứ nước",
+   "en": "Hydronephrosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030157",
+   "kind": "PHENOTYPE",
+   "en": "Flank pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000003",
+   "kind": "PHENOTYPE",
+   "en": "Multicystic kidney dysplasia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000072",
+   "kind": "PHENOTYPE",
+   "en": "Hydroureter",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004722",
+   "kind": "PHENOTYPE",
+   "en": "Thickening of the glomerular basement membrane",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031500",
+   "kind": "PHENOTYPE",
+   "en": "Abdominal mass",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000070",
+   "kind": "PHENOTYPE",
+   "en": "Ureterocele",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010957",
+   "kind": "PHENOTYPE",
+   "en": "Congenital posterior urethral valve",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012300",
+   "kind": "PHENOTYPE",
+   "en": "Ureteral agenesis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012330",
+   "kind": "PHENOTYPE",
+   "en": "Pyelonephritis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000009",
+   "kind": "PHENOTYPE",
+   "en": "Functional abnormality of the bladder",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005999",
+   "kind": "PHENOTYPE",
+   "en": "Ureteral atresia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031501",
+   "kind": "PHENOTYPE",
+   "en": "Pelvic mass",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012575",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal nephron morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001586",
+   "kind": "PHENOTYPE",
+   "en": "Vesicovaginal fistula",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012596",
+   "kind": "PHENOTYPE",
+   "en": "Moderate proteinuria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011130",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal renal calyx morphology",
+   "frequency": "Frequent (79-30%)"
+  }
+ ]
+}

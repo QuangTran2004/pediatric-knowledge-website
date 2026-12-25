@@ -1,0 +1,599 @@
+{
+ "slug": "tay-chan-mieng",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh tay chân miệng",
+ "name_en": "Hand, foot and mouth disease",
+ "synonyms_vi": [
+  "tay chân miệng",
+  "tay - chân - miệng"
+ ],
+ "synonyms_en": [
+  "enterovirus 71 infection",
+  "hand foot and mouth disease"
+ ],
+ "abbreviations": [
+  "TCM",
+  "HFMD"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tay-chan-mieng:vnt1_133",
+   "section": "admission",
+   "text": "Độ 1: khám và điều trị ngoại trú.",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 12",
+   "page": 12,
+   "quote": "Khám và điều trị ngoại trú bệnh tay chân miệng độ 1",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_134",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Chuyển tuyến khi từ độ 2a, hoặc độ 1 ở trẻ dưới 12 tháng hoặc có bệnh phối hợp.",
+   "warning": true,
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 12",
+   "page": 12,
+   "quote": "Chuyên tuyến đối với bệnh tay chân miệng độ 2a trở lên hoặc độ 1 với trẻ dưới 12 tháng hoặc có bệnh phối hợp kèm theo",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_23",
+   "section": "clinical",
+   "text": "Ủ bệnh 3–7 ngày.",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 7",
+   "page": 7,
+   "quote": "Giai đoạn ủ bệnh: 3 - 7 ngày",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_33",
+   "section": "clinical",
+   "text": "Thể tối cấp: diễn tiến rất nhanh, có thể tử vong trong 24–48 giờ.",
+   "warning": true,
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 8",
+   "page": 8,
+   "quote": "Thể tối cấp: bệnh diễn tiến rất nhanh CÓ Các biến chứng nặng như suy | tuần hoàn, suy hô hấp, hôn mê dẫn đến tử vong trong vòng 24 - 48 giờ. }",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_19",
+   "section": "etiology",
+   "text": "Các trường hợp biến chứng nặng thường do EV71.",
+   "warning": true,
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 7",
+   "page": 7,
+   "quote": "Các trường hợp biến chứng nặng thường do EV71",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_177_178_179",
+   "section": "pharm",
+   "dimension": "antipyretic",
+   "text": "Sốt cao không đáp ứng paracetamol: có thể phối hợp ibuprofen 5–10 mg/kg/lần, mỗi 6–8 giờ. Tổng liều tối đa ibuprofen 40 mg/kg/ngày, paracetamol 60 mg/kg/ngày. Không dùng aspirin.",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 14",
+   "page": 14,
+   "quote": "Trường hợp trẻ sốt cao không đáp ứng tốt với Paracetamol có thé phối . hợp Ibuprofen 5 - 10 mg/kg/lần mỗi 6 - 8 giờ nếu cần (dùng xen ké với các lần - sử dụng Paracetamol) […] Tổng liều tối đa của Ibuprofen là 40 mg/kg/ngay, Paracetamol là 60 mg/kg/ngày […] Không dùng thuốc Aspirin",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_200",
+   "section": "pharm",
+   "dimension": "contraindication",
+   "text": "Biến chứng thần kinh nặng nhóm 1: không chỉ định immunoglobulin.",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 15",
+   "page": 15,
+   "quote": "Nhóm 1: không chỉ định Immunoglobulin",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_201",
+   "section": "pharm",
+   "dimension": "immunoglobulin",
+   "text": "Triệu chứng không giảm sau 6 giờ dùng phenobarbital: xem xét chỉ định immunoglobulin.",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 15",
+   "page": 15,
+   "quote": "Lưu ý: nếu triệu chứng không giảm sau 6 giờ điều trị bằng phenobarbital. : \" thì cần xem xét chỉ định Immunoglobulin",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_196_197",
+   "section": "pharm",
+   "dimension": "immunoglobulin",
+   "text": "Nhóm 2 (biến chứng thần kinh nặng): immunoglobulin 1 g/kg/ngày truyền tĩnh mạch chậm trong 6–12 giờ, chỉ 1 liều duy nhất. Văn bản không nêu liều tối đa theo gam.",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 15",
+   "page": 15,
+   "quote": "Immunoglobulin: dùng 1 liều duy nhất […] Nhóm 2: Immunoglobulin 1g/kg/ngày truyền tĩnh mạch chậm trong 6 - 12 giờ. ` (Phụ lục:2: Cân nặng hiệu chỉnh sử dụng bù dịch, thở máy, liều lượng 5 thuốc Immunoglobulin",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_157",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Không dùng chung đồ dùng cá nhân; rửa tay trước và sau khi chăm sóc trẻ; vệ sinh môi trường.",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 13",
+   "page": 13,
+   "quote": "Tránh lây lan bệnh cho các thành viên khác trong gia đình, không dùng chung đồ dùng cá nhân, rửa tay trước và sau chăm sóc trẻ, vệ sinh môi trường",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_31",
+   "section": "risk",
+   "dimension": "risk_group",
+   "text": "Trẻ sốt cao hoặc nôn nhiều dễ có nguy cơ biến chứng.",
+   "warning": true,
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 8",
+   "page": 8,
+   "quote": "Trẻ sốt cao hoặc nôn nhiều dễ có nguy cơ biến chứng",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_72",
+   "section": "signs",
+   "text": "Giật mình chới với: từng cơn ngắn 1–2 giây, chủ yếu ở tay và chân, dễ xuất hiện khi bắt đầu giấc ngủ hay khi nằm ngửa.",
+   "warning": true,
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 10",
+   "page": 10,
+   "quote": "Giật mình chới với: từng cơn ngắn 1 - 2 giây, chủ yếu ở tay và chân, dễ xuất hiện khi bắt đầu giấc ngủ hay khi cho trẻ nằm ngửa",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_128",
+   "section": "treatment_goals",
+   "text": "Chưa có thuốc điều trị đặc hiệu, chỉ điều trị hỗ trợ.",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 12",
+   "page": 12,
+   "quote": "Hiện nay chưa có thuốc điều trị đặc hiệu, chỉ điều trị hỗ trợ",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_30",
+   "section": "warning",
+   "text": "Giật mình chới với là dấu hiệu quan trọng báo hiệu biến chứng thần kinh.",
+   "warning": true,
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 8",
+   "page": 8,
+   "quote": "Giật mình chới với là dấu hiệu quan trọng báo hiệu biến chứng thần - kinh",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:vnt1_117_118_120",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Dấu hiệu suy hô hấp, tuần hoàn nặng: ngưng thở, rối loạn nhịp thở; tím tái hoặc SpO₂ dưới 92%; sốc.",
+   "warning": true,
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 12",
+   "page": 12,
+   "quote": "Ngưng thở, rối loạn nhịp thở […] Tím tái hoặc SpO› < 92% […] Sốc khi trẻ có 1 trong 3 tiêu chuẩn sau",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:epi.cn",
+   "section": "epidemiology",
+   "text": "Chủ yếu gặp ở trẻ dưới 5 tuổi.",
+   "doc": "pmid-30280313",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:risk.cn",
+   "section": "risk",
+   "text": "Trung Quốc: đặc biệt lưu ý trẻ dưới 3 tuổi nhiễm EV-A71 và bệnh dưới 3 ngày. Dấu hiệu báo trước diễn tiến nặng: sốt cao kéo dài, tổn thương thần kinh, nhịp thở xấu đi, rối loạn tuần hoàn, tăng bạch cầu, đường huyết và lactat.",
+   "doc": "pmid-30280313",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:g1.nhitw",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Độ 1: chỉ loét miệng và/hoặc tổn thương da.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 227 · BỆNH TAY - CHÂN - MIỆNG › 2. CHẨN ĐOÁN › 2.6. Phân độ lâm sàng",
+   "page": 227,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:clin.nhitw",
+   "section": "clinical",
+   "text": "Khởi phát 1–2 ngày: sốt nhẹ, mệt, đau họng, biếng ăn. Toàn phát 3–10 ngày: loét miệng 2–3 mm gây đau, bỏ ăn, bỏ bú; phỏng nước ở lòng bàn tay, bàn chân, gối, mông. Biến chứng thần kinh, tim mạch, hô hấp thường xuất hiện sớm từ ngày 2 đến ngày 5.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 225 · BỆNH TAY - CHÂN - MIỆNG › 2. CHẨN ĐOÁN › 2.1. Lâm sàng › 2.1.1. Triệu chứng lâm sàng",
+   "page": 225,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:atyp.nhitw",
+   "section": "clinical",
+   "text": "Thể không điển hình: phát ban không rõ, chỉ có loét miệng, hoặc chỉ có triệu chứng thần kinh, tim mạch, hô hấp mà không phát ban.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 226 · BỆNH TAY - CHÂN - MIỆNG › 2. CHẨN ĐOÁN › 2.1. Lâm sàng › 2.1.2. Các thể lâm sàng",
+   "page": 226,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:comp.nhitw",
+   "section": "complications",
+   "text": "Biến chứng: viêm não – màng não, viêm cơ tim, phù phổi cấp, có thể tử vong nếu không phát hiện sớm.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 225 · BỆNH TAY - CHÂN - MIỆNG › 1. ĐẠI CƯƠNG",
+   "page": 225,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:dx.nhitw",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Ca lâm sàng: phỏng nước điển hình ở miệng, lòng bàn tay, lòng bàn chân, gối, mông, kèm sốt hoặc không, cùng yếu tố dịch tễ. Xác định: RT-PCR hoặc phân lập có virus gây bệnh.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 226 · BỆNH TAY - CHÂN - MIỆNG › 2. CHẨN ĐOÁN › 2.3. Chẩn đoán",
+   "page": 226,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:def.nhitw",
+   "section": "definition",
+   "text": "Bệnh truyền nhiễm lây từ người sang người, dễ thành dịch, do virus đường ruột; hay gặp nhất là Coxsackievirus A16 và Enterovirus 71. Tổn thương chính là phỏng nước ở niêm mạc miệng, lòng bàn tay, lòng bàn chân, mông, gối.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 225 · BỆNH TAY - CHÂN - MIỆNG › 1. ĐẠI CƯƠNG",
+   "page": 225,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:disc.nhitw",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Xuất viện khi đủ 4 điều kiện: không sốt ít nhất 24 giờ không dùng hạ sốt; không còn dấu hiệu từ độ 2a trong 48 giờ; theo dõi và tái khám ngay được nếu chưa đến ngày thứ 8; di chứng đã ổn định.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 230 · BỆNH TAY - CHÂN - MIỆNG › 3. ĐIỀU TRỊ › 3.3. Tiêu chuẩn xuất viện",
+   "page": 230,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:spread.nhitw",
+   "section": "etiology",
+   "text": "Lây chủ yếu theo đường tiêu hóa; nguồn lây từ nước bọt, phỏng nước và phân của trẻ bệnh. Biến chứng nặng thường do EV71.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 225 · BỆNH TAY - CHÂN - MIỆNG › 1. ĐẠI CƯƠNG",
+   "page": 225,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:labs.nhitw",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Bạch cầu trên 16.000/mm³ hay đường huyết trên 160 mg% (8,9 mmol/L) thường liên quan đến biến chứng. Troponin I và siêu âm tim khi nhịp tim từ 150 lần/phút, nghi viêm cơ tim hoặc sốc.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 226 · BỆNH TAY - CHÂN - MIỆNG › 2. CHẨN ĐOÁN › 2.2. Cận lâm sàng › 2.2.1. Các xét nghiệm cơ bản",
+   "page": 226,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:g1tx.nhitw",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Độ 1: điều trị ngoại trú; dinh dưỡng đầy đủ, hạ sốt bằng paracetamol hoặc ibuprofen, vệ sinh răng miệng, nghỉ ngơi. Tái khám mỗi 1–2 ngày trong 8–10 ngày đầu; còn sốt thì mỗi ngày cho đến khi hết sốt ít nhất 48 giờ.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 228 · BỆNH TAY - CHÂN - MIỆNG › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể:",
+   "page": 228,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:ivig.nhitw",
+   "section": "pharm",
+   "dimension": "immunoglobulin",
+   "text": "Phác đồ Bệnh viện Nhi Trung ương, mức nặng điều trị tại hồi sức: immunoglobulin 1 g/kg/ngày truyền chậm trong 6–8 giờ, 2 ngày liên tục. Đoạn này không nêu liều tối đa.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 229 · BỆNH TAY - CHÂN - MIỆNG › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể: › 3.2.2. Độ 2: Điều trị nội trú tại bệnh viện › 3.2.3.3. Độ 3: Điều trị tại đơn vị hồi sức tích cực",
+   "page": 229,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:seiz.nhitw",
+   "section": "pharm",
+   "dimension": "anticonvulsant",
+   "text": "Co giật: midazolam 0,15 mg/kg/lần hoặc diazepam 0,2–0,3 mg/kg tĩnh mạch chậm, lặp lại sau 10 phút nếu còn co giật, tối đa 3 lần.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 229 · BỆNH TAY - CHÂN - MIỆNG › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể: › 3.2.2. Độ 2: Điều trị nội trú tại bệnh viện › 3.2.3.3. Độ 3: Điều trị tại đơn vị hồi sức tích cực",
+   "page": 229,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:prev.nhitw",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Phòng ngừa chuẩn và phòng bệnh lây qua đường tiêu hóa, chú ý tiếp xúc trực tiếp với nguồn lây. Tại thời điểm của phác đồ, chưa có vắc xin đặc hiệu.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 230 · BỆNH TAY - CHÂN - MIỆNG › 4. PHÕNG BỆNH",
+   "page": 230,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:goal.nhitw",
+   "section": "treatment_goals",
+   "text": "Chưa có thuốc điều trị đặc hiệu, chỉ điều trị hỗ trợ; theo dõi sát, phát hiện sớm, phân độ đúng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 228 · BỆNH TAY - CHÂN - MIỆNG › 3. ĐIỀU TRỊ › 3.1. Nguyên tắc điều trị",
+   "page": 228,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:g2b.nhitw",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Độ 2b: giật mình ghi nhận lúc khám hoặc từ 2 lần/30 phút; hoặc sốt từ 39,5 °C không đáp ứng hạ sốt, mạch trên 150 lần/phút khi nằm yên không sốt, run chi, đi loạng choạng, rung giật nhãn cầu, yếu hoặc liệt chi, nuốt sặc, thay đổi giọng nói.",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 227 · BỆNH TAY - CHÂN - MIỆNG › 2. CHẨN ĐOÁN › 2.6. Phân độ lâm sàng › 2.6.2. Độ 2: › 2.6.2.2. Độ 2b: có dấu hiệu thuộc nhóm 1 hoặc nhóm 2 :",
+   "page": 227,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:g3.nhitw",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Dấu hiệu nguy kịch: mạch trên 170 lần/phút khi nằm yên không sốt (mạch chậm là dấu hiệu rất nặng); vã mồ hôi, lạnh toàn thân; huyết áp tăng; thở bất thường; rối loạn tri giác. Nặng nhất: sốc, phù phổi cấp, tím tái SpO₂ dưới 92%, ngưng thở.",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 227 · BỆNH TAY - CHÂN - MIỆNG › 2. CHẨN ĐOÁN › 2.6. Phân độ lâm sàng › 2.6.3. Độ 3: có các dấu hiệu sau",
+   "page": 227,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:mon.kcb",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Độ 2a: theo dõi mạch, nhịp thở, nhiệt độ, tri giác, SpO₂ mỗi 6–12 giờ; mọi trẻ mạch nhanh phải đo huyết áp.",
+   "doc": "kcb-tcm-2026",
+   "locator": "Bài giảng, trang 24",
+   "page": 24,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:asp.kcb",
+   "section": "pharm",
+   "dimension": "antipyretic",
+   "text": "Sốt cao không đáp ứng tốt với paracetamol: có thể phối hợp ibuprofen 5–10 mg/kg/lần mỗi 6–8 giờ. Không dùng aspirin. Đoạn này không nêu liều tối đa.",
+   "warning": true,
+   "doc": "kcb-tcm-2026",
+   "locator": "Bài giảng, trang 24",
+   "page": 24,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:pheno.kcb",
+   "section": "pharm",
+   "dimension": "sedation",
+   "text": "Độ 2a: phenobarbital uống 5–7 mg/kg/ngày chia 2 lần. Độ 2b: 10–20 mg/kg truyền tĩnh mạch trong 30 phút, lặp lại sau 8–12 giờ khi cần. Đoạn này không nêu liều tối đa.",
+   "doc": "kcb-tcm-2026",
+   "locator": "Bài giảng, trang 24 và 28",
+   "page": 24,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:ivig.kcb",
+   "section": "pharm",
+   "dimension": "immunoglobulin",
+   "text": "Phác đồ cập nhật, độ 2b nhóm 2: immunoglobulin 1 g/kg truyền chậm trong 6–12 giờ, chỉ 1 liều; liều 2 sau 24 giờ chỉ khi diễn tiến nặng hơn; dùng cân nặng hiệu chỉnh ở trẻ dư cân. Nhóm 1: không chỉ định ngay, xem xét nếu không giảm sau 6 giờ dùng phenobarbital. Đoạn này không nêu liều tối đa.",
+   "doc": "kcb-tcm-2026",
+   "locator": "Bài giảng, trang 28",
+   "page": 28,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:mil.kcb",
+   "section": "pharm",
+   "dimension": "vasoactive",
+   "text": "Milrinon 0,4–0,75 µg/kg/phút trong 24–72 giờ khi huyết áp cao: trên 110 mmHg (dưới 12 tháng), trên 115 mmHg (12 đến dưới 24 tháng), trên 120 mmHg (từ 24 tháng). Dobutamin khi suy tim, không tăng huyết áp.",
+   "doc": "kcb-tcm-2026",
+   "locator": "Bài giảng, trang 40",
+   "page": 40,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:risk.kcb",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ diễn tiến nặng: li bì, sốt trên 3 ngày, còn giật mình trong 24–72 giờ trước, nôn nhiều, đường huyết trên 160 mg%, bạch cầu trên 16.000/mm³, tiểu cầu trên 400.000/mm³.",
+   "doc": "kcb-tcm-2026",
+   "locator": "Bài giảng, trang 25",
+   "page": 25,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:back.kcb",
+   "section": "warning",
+   "dimension": "referral",
+   "text": "Đưa trẻ tái khám ngay khi có ít nhất 1 dấu hiệu: sốt kéo dài trên 48 giờ hoặc sốt cao; nôn nhiều; lừ đừ hoặc kích thích; bú, ăn quá ít; giật mình; thở nhanh, khó thở; da nổi bông; hôn mê, co giật; hoặc cha mẹ lo lắng.",
+   "warning": true,
+   "doc": "kcb-tcm-2026",
+   "locator": "Bài giảng, trang 22",
+   "page": 22,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:inc.rev",
+   "section": "clinical",
+   "text": "Thời gian ủ bệnh phần lớn 2–10 ngày, trung bình 3–5 ngày.",
+   "doc": "pmid-36829162",
+   "locator": "Epidemiological characteristics › Epidemic process and influencing factors › Clinical features",
+   "quote": "The incubation period of HFMD is mostly 2–10 days, with an average of 3–5 days.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Hướng dẫn quốc gia hiện hành là Quyết định 292/QĐ-BYT năm 2024, thay Quyết định 1003/QĐ-BYT năm 2012. Bản quyết định đọc được là bản quét, chữ do máy nhận dạng; nên xem trang gốc khi cần số liệu.",
+   "dim": "population"
+  },
+  {
+   "vi": "Quyết định 292/QĐ-BYT năm 2024 chỉ dùng 1 liều immunoglobulin, truyền trong 6–12 giờ; liều 2 chỉ khi diễn tiến nặng hơn. Phác đồ Bệnh viện Nhi Trung ương 2020 dùng 2 ngày liên tục ở độ 3.",
+   "dim": "immunoglobulin"
+  },
+  {
+   "vi": "Ngưỡng huyết áp để dùng milrinon trong quyết định 2024 (110, 115, 120 mmHg) cao hơn ngưỡng tăng huyết áp của phác đồ 2020 (100, 110, 115 mmHg).",
+   "dim": "vasoactive"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "enterovirus-a71",
+   "kind": "PATHOGEN",
+   "vi": "Enterovirus A71",
+   "en": "Enterovirus A71",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "coxsackievirus-a16",
+   "kind": "PATHOGEN",
+   "vi": "Coxsackievirus A16",
+   "en": "Coxsackievirus A16",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "phong-nuoc-tay-chan",
+   "kind": "SIGN",
+   "vi": "Phỏng nước ở tay chân",
+   "en": "Vesicular rash of hands and feet",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "loet-mieng",
+   "kind": "SIGN",
+   "vi": "Loét miệng",
+   "en": "Oral ulcer",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "giat-minh-choi-voi",
+   "kind": "SIGN",
+   "vi": "Giật mình chới với",
+   "en": "Myoclonic jerk",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-co-tim",
+   "kind": "DISEASE",
+   "vi": "Viêm cơ tim",
+   "en": "Myocarditis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "phu-phoi-cap",
+   "kind": "COMPLICATION",
+   "vi": "Phù phổi cấp",
+   "en": "Pulmonary edema",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "phenobarbital",
+   "kind": "DRUG",
+   "vi": "Phenobarbital",
+   "en": "Phenobarbital",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "ivig",
+   "kind": "DRUG",
+   "vi": "Globulin miễn dịch truyền tĩnh mạch",
+   "en": "Intravenous immunoglobulin",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "thuy-dau",
+   "kind": "DISEASE",
+   "vi": "Thủy đậu",
+   "en": "Chickenpox",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 473,
+   "to": 481
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 225,
+   "to": 230
+  }
+ ]
+}

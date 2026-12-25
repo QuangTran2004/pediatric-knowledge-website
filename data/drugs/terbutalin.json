@@ -1,0 +1,42 @@
+{
+ "slug": "terbutalin",
+ "name_vi": "Terbutalin",
+ "name_en": "Terbutaline",
+ "class_vi": "Đồng vận beta-2",
+ "group": "Hô hấp, dị ứng",
+ "group_order": 3,
+ "label": "spl-cec31032-f366-4524-9e01-63146e473b2b",
+ "doses": [
+  {
+   "key": "terbutalin:sc",
+   "indication": "Co thắt phế quản cấp",
+   "route": "Tiêm dưới da",
+   "age_min_days": 4383,
+   "age_max_days": 6573,
+   "age": "Từ 12 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 0.25,
+   "high": 0.25,
+   "unit": "mg",
+   "max_note": "Tổng liều trong 4 giờ không quá 0,5 mg.",
+   "duration": "Có thể lặp lại một lần sau 15–30 phút",
+   "doc": "spl-cec31032-f366-4524-9e01-63146e473b2b",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "The usual subcutaneous dose of Terbutaline Sulfate Injection, USP is 0.25 mg injected into the lateral deltoid area. If significant clinical improvement does not occur within 15 to 30 minutes, a second dose of 0.25 mg may be administered. […] The total dose within 4 hours should not exceed 0.5 mg.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:terbutalin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Dạng tiêm: không khuyến cáo dưới 12 tuổi vì thiếu dữ liệu về an toàn và hiệu quả.",
+   "warning": true,
+   "doc": "spl-cec31032-f366-4524-9e01-63146e473b2b",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Terbutaline is not recommended for patients under the age of 12 years because of insufficient clinical data to establish safety and effectiveness.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

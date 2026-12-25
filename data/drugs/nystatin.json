@@ -1,0 +1,49 @@
+{
+ "slug": "nystatin",
+ "name_vi": "Nystatin",
+ "name_en": "Nystatin",
+ "class_vi": "Kháng nấm polyen",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "label": "spl-d59098da-1395-49fb-9fd6-947bbbeed56f",
+ "doses": [
+  {
+   "key": "nystatin:inf",
+   "indication": "Nấm Candida miệng",
+   "route": "Uống, chia hai bên miệng",
+   "age_min_days": 30,
+   "age_max_days": 365,
+   "age": "Nhũ nhi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 200000,
+   "high": 200000,
+   "unit": "đơn vị",
+   "per_day_min": 4,
+   "per_day_max": 4,
+   "max_note": "Liều cố định 2 ml.",
+   "doc": "spl-d59098da-1395-49fb-9fd6-947bbbeed56f",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "INFANTS: 2 mL (200,000 units) four times daily (in infants and young children, use dropper to place one-half of dose in each side of mouth and avoid feeding for 5 to 10 minutes).",
+   "quote_lang": "en"
+  },
+  {
+   "key": "nystatin:child",
+   "indication": "Nấm Candida miệng",
+   "route": "Uống, chia hai bên miệng",
+   "age_min_days": 366,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "FIXED_PER_DOSE",
+   "low": 400000,
+   "high": 600000,
+   "unit": "đơn vị",
+   "per_day_min": 4,
+   "per_day_max": 4,
+   "max_note": "Liều cố định 4–6 ml.",
+   "doc": "spl-d59098da-1395-49fb-9fd6-947bbbeed56f",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "CHILDREN AND ADULTS: 4 to 6 mL (400,000 to 600,000 units) four times daily (one-half of dose in each side of mouth).",
+   "quote_lang": "en"
+  }
+ ]
+}

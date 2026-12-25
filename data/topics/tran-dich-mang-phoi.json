@@ -1,0 +1,118 @@
+{
+ "slug": "tran-dich-mang-phoi",
+ "kind": "COMPLICATION",
+ "name_vi": "Tràn dịch màng phổi",
+ "name_en": "Pleural effusion",
+ "synonyms_vi": [
+  "tràn mủ màng phổi"
+ ],
+ "synonyms_en": [
+  "empyema",
+  "parapneumonic effusion"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "ngoai-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tran-dich-mang-phoi:vn0",
+   "section": "definition",
+   "text": "Viêm mủ màng phổi (VMMP) là hiện tượng viêm và ứ mủ trong khoang màng phổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 283",
+   "page": 283,
+   "quote": "Viêm mủ màng phổi (VMMP) là hiện tượng viêm và ứ mủ trong khoang màng phổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-phoi:vn16",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Dùng kháng sinh liều cao, phối hợp, dùng kháng sinh theo KSĐ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 283",
+   "page": 283,
+   "quote": "Dùng kháng sinh liều cao, phối hợp, dùng kháng sinh theo KSĐ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-phoi:vnta_135_136",
+   "section": "followup",
+   "dimension": "duration",
+   "text": "Tổng thời gian kháng sinh 3 tuần; không cải thiện dù dẫn lưu và kháng sinh phù hợp thì kiểm tra HIV và lao.",
+   "warning": true,
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 9",
+   "page": 9,
+   "quote": "Tổng thời gian điều trị là 3 tuần […] Bệnh không cải thiện dù đã được dẫn lưu và kháng sinh phù hợp: kiểm tra HIV và lao",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-phoi:vnta_128_130",
+   "section": "procedure",
+   "text": "Nên dẫn lưu hết dịch, trừ khi lượng ít; xét nghiệm protein, Rivalta, tế bào, nhuộm Gram, nuôi cấy, tìm lao nếu nghi ngờ.",
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 9",
+   "page": 9,
+   "quote": "b) Diéu tri Choc hút và dẫn lưu dịch: tràn dich màng phổi nên được dẫn lưu hết dich, trừ trường hợp lượng dịch ít […] Dịch màng phổi cần xét nghiệm protein, phản ứng Rivalta, tế bào, nhuộm Gram, nuôi cấy và tìm vi khuẩn lao nếu nghỉ ngờ",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-phoi:vnta_127",
+   "section": "workup",
+   "dimension": "diagnostic_criteria",
+   "text": "Trẻ viêm phổi vẫn sốt dai dẳng dù kháng sinh phù hợp, có hội chứng 3 giảm; X-quang có tràn dịch, chọc hút có dịch.",
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 9",
+   "page": 9,
+   "quote": "a) Chân đoán Trẻ vẫn sốt dai dang mặc dù đã dùng kháng sinh phù hợp; khám phát hiện hội chứng 3 giảm bên tràn dịch (giảm thông khí, gõ đục, rung thanh giảm) hoặc tiếng cọ màng phổi; X-quang phổi có hình ảnh tràn dịch; chọc hút màng phổi có dịch. |",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-phoi:rkpar1",
+   "section": "procedure",
+   "dimension": "preferred_treatment",
+   "text": "Tràn dịch đơn thuần có thể hết với kháng sinh; tràn dịch phức tạp, đã tổ chức hóa thường phải dẫn lưu.",
+   "doc": "rch-parapneumonic-effusion",
+   "locator": "Parapneumonic effusion › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-phoi:rkpar0",
+   "section": "warning",
+   "text": "Nghĩ đến tràn dịch màng phổi khi trẻ viêm phổi trông nặng, hoặc còn sốt sau 48 giờ kháng sinh thích hợp.",
+   "warning": true,
+   "doc": "rch-parapneumonic-effusion",
+   "locator": "Parapneumonic effusion › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 283,
+   "to": 285
+  }
+ ]
+}

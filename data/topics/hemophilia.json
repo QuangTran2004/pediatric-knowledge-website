@@ -1,0 +1,395 @@
+{
+ "slug": "hemophilia",
+ "kind": "DISEASE",
+ "name_vi": "Hemophilia",
+ "name_en": "Hemophilia",
+ "synonyms_vi": [
+  "máu khó đông",
+  "bệnh ưa chảy máu"
+ ],
+ "synonyms_en": [
+  "haemophilia",
+  "factor IX deficiency",
+  "factor VIII deficiency"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "benh-hiem"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "hemophilia:sev.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Theo nồng độ yếu tố: nặng dưới 1%; trung bình 1–5%; nhẹ trên 5% đến dưới 40%.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 3–4, bản quét",
+   "page": 3,
+   "quote": "Mức độ nặng: dưới 1 %; […] Mức độ trung bình: từ 1 % đến 5 %; […] Mức độ nhẹ: từ trên 5 % đến dưới 40 %.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:clin.byt",
+   "section": "clinical",
+   "text": "Thể nặng thường biểu hiện từ tuổi tập đi. Chảy máu khớp, cơ, dưới da, niêm mạc lâu cầm, tự phát hoặc sau chấn thương, tái phát nhiều lần, đặc biệt ở khớp và cơ.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 3, bản quét",
+   "page": 3,
+   "quote": "thông thường ở độ tuổi tập đi đối với người bệnh mức độ nặng, muộn hơn với người bệnh mức độ trung bình và nhẹ; […] xuất hiện tự phát hoặc sau chấn thương, tái phát nhiều lần, đặc biệt là ở khớp, cơ;",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:lab.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "APTT kéo dài, yếu tố VIII hoặc IX giảm dưới 40%; tiểu cầu, PT, TT, fibrinogen và yếu tố von Willebrand bình thường.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 3, bản quét",
+   "page": 3,
+   "quote": "APTT) kéo dài; […] Định lượng yếu tố IX: giảm dưới 40% (bệnh Hemophilia B); […] Các xét nghiệm: số lượng tiểu cầu, thời gian prothrombin (prothrombin time — PT), thời gian thrombin (thrombin time — TT), fibrinogen, định lượng yếu tố von Willebrand bình thường. […] Căn cứ vào nồng độ hoạt tính yếu tố VIII hoặc yếu tố IX cơ sở của người bệnh […] Mức độ nhẹ: từ trên 5 % đến dưới 40 %.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:def.byt",
+   "section": "definition",
+   "text": "Bệnh chảy máu di truyền liên quan nhiễm sắc thể X, do giảm hoặc bất thường yếu tố VIII (hemophilia A) hoặc yếu tố IX (hemophilia B).",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 2, bản quét",
+   "page": 2,
+   "quote": "gây ra do giảm hoặc bất thường chức năng yếu tố VIII (Hemophilia A) hoặc yếu tố IX (Hemophilia B).",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:fu.byt",
+   "section": "followup",
+   "dimension": "monitoring",
+   "text": "Tập phục hồi chức năng sau mỗi đợt chảy máu và đánh giá cơ xương khớp ít nhất mỗi 6 tháng; khám răng ít nhất 2 lần/năm.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 21, bản quét",
+   "page": 21,
+   "quote": "hướng dẫn người bệnh tập phục hồi chức năng sau mỗi đợt chảy máu và định kì ít nhất 6 tháng/lần. […] kiểm tra định kì sức khoẻ răng miệng ít nhất 2 lần/năm;",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:prenatal.byt",
+   "section": "genetics",
+   "dimension": "genetic_testing",
+   "text": "Chẩn đoán trước sinh: xét nghiệm ADN thai bằng sinh thiết gai rau ở tuần 9–14 hoặc chọc ối ở tuần 16–20.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 8, bản quét",
+   "page": 8,
+   "quote": "bằng sinh thiết gai rau ở tuần thai thứ 9 đến tuần thứ 14, hoặc chọc hút tế bào nước ối ở tuần thai thứ 16 đến tuần thứ 20.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:inh.byt",
+   "section": "monitoring",
+   "dimension": "inhibitor",
+   "text": "Xét nghiệm chất ức chế mỗi 6 tháng, trước phẫu thuật, và bất cứ khi nào đáp ứng kém với điều trị.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 6–7, bản quét",
+   "page": 6,
+   "quote": "Định kỳ mỗi 6 tháng, đặc biệt là với những người bệnh mới được […] Trước phẫu thuật hoặc can thiệp […] nếu thấy lâm sàng đáp ứng kém với điều trị",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:freq.byt",
+   "section": "pharm",
+   "dimension": "factor",
+   "text": "Chảy máu nặng ở vị trí nguy hiểm: bù yếu tố VIII thông thường mỗi 8–12 giờ. Nồng độ cần đạt theo vị trí chảy máu và công thức tính liều: xem Bảng một của văn bản gốc.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 10, bản quét",
+   "page": 10,
+   "quote": "với yếu tố VIII thông thường, thời gian bán hủy từ 8 - 12 giờ, vì vậy, trường hợp chảy máu nặng, ở vị trí nguy hiểm thì cần bỗ sung mỗi 8 -12 giờ.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:prodose.byt",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Liều dự phòng thông thường ở hemophilia A: 10–20 IU/kg/lần, 2–3 lần/tuần. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 14, bản quét",
+   "page": 14,
+   "quote": "Hemophilia A: từ 10 — 20 IU/kg/lần x 2 — 3 lần/tuần;",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:emi.byt",
+   "section": "pharm",
+   "dimension": "factor_prophylaxis",
+   "text": "Hemophilia A không có chất ức chế: yếu tố VIII hoặc emicizumab. Emicizumab tiêm dưới da: nạp 3 mg/kg mỗi tuần trong 4 tuần; từ tuần 5 duy trì 1,5 mg/kg/tuần, 3 mg/kg mỗi 2 tuần hoặc 6 mg/kg mỗi 4 tuần. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 13–14, bản quét",
+   "page": 13,
+   "quote": "Hemophilia A không có chất ức chế: sử dụng yếu tố VIII hoặc Emicizumab. […] Liều nạp: 3 mg/kg/lần/tuần, sử dụng trong 4 tuần. […] bắt đầu từ tuần thứ 5: […] 1,5 mg/kg/tuần (dùng hàng tuần), hoặc […] 3 mg/kg/mỗi 2 tuần, hoặc […] 6mg/kg/mỗi 4 tuần.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:txa.byt",
+   "section": "pharm",
+   "dimension": "adjunct",
+   "text": "Acid tranexamic khi chảy máu, đặc biệt ở niêm mạc: 10 mg/kg × 2–3 lần/ngày tĩnh mạch, hoặc 15–25 mg/kg × 3–4 lần/ngày uống, trong 5–10 ngày. Chống chỉ định khi đái máu, phẫu thuật lồng ngực. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 11–12, bản quét",
+   "page": 11,
+   "quote": "khi có chảy máu, đặc biệt là chảy máu niêm mạc; […] Chống chỉ định: đái máu, phẫu thuật lồng ngực; […] 10mg/kg x 2 — 3 lần/ngày tiêm tĩnh mạch hoặc 15 —- 25 mg/kg cân nặng x 3 — 4 lần/ngày uống; dùng trong 5 — 10 ngày.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:ddavp.byt",
+   "section": "pharm",
+   "dimension": "adjunct",
+   "text": "Desmopressin chỉ cho hemophilia A nhẹ và trung bình, cần làm test trước; hạn chế dịch và theo dõi natri máu. Chống chỉ định cho trẻ dưới 2 tuổi.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 12, bản quét",
+   "page": 12,
+   "quote": "Chỉ định cho hemophilia A mức độ nhẹ và trung bình, cần làm test đánh giá hiệu quả trước khi dùng thuốc. […] Cần hạn chế dịch truyền và nước uống, theo dõi Natri máu do có thể gây hạ Natri. […] Chống chỉ định cho trẻ đưới 2 tuổi.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:pro.byt",
+   "section": "prevention",
+   "dimension": "factor_prophylaxis",
+   "text": "Dự phòng định kỳ cho thể nặng và thể trung bình có kiểu hình nặng, bắt đầu sau lần chảy máu khớp lớn thứ nhất và trước 3 tuổi.",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 13, bản quét",
+   "page": 13,
+   "quote": "cho những người bệnh mức độ nặng và mức độ trung bình có kiểu hình nặng […] Bắt đầu sớm sau khi có chảy máu khớp lớn […] lần thứ nhất và trước lần chảy máu khớp lớn lần thứ hai và trước 03 tuổi.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:early.byt",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Bù yếu tố đông máu càng sớm càng tốt, tốt nhất trong 2 giờ kể từ khi chảy máu. Nghi ngờ chảy máu là điều trị ngay.",
+   "warning": true,
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 9, bản quét",
+   "page": 9,
+   "quote": "càng sớm càng tốt, tốt nhất trong vòng 2 giờ kể từ khi có chảy máu. Nếu nghỉ ngờ chảy máu cần điều trị ngay.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:im.byt",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Không dùng thuốc ảnh hưởng chức năng tiểu cầu; hạn chế tối đa tiêm bắp.",
+   "warning": true,
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 9, bản quét",
+   "page": 9,
+   "quote": "Không dùng thuốc ảnh hưởng đến chức năng tiểu cầu, hạn chế tối đa việc tiêm bắp.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:vnu409_1",
+   "section": "etiology",
+   "text": "Di truyền: thiếu yếu tố VIII (hemophilia A) hoặc yếu tố IX (hemophilia B).",
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 409",
+   "page": 409,
+   "quote": "Hemophilia là bệnh ưa chảy máu di truyền do tổn thương gen tổng hợp yếu tố VIII (đối với hemophilia A) hoặc yếu tố IX (đối với hemophilia B)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:vnu409_64",
+   "section": "genetics",
+   "text": "Mỗi lần sinh, người mẹ mang gen truyền gen bệnh cho 50% con gái và 50% con trai.",
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 412",
+   "page": 412,
+   "quote": "Trong mỗi lần sinh, người mang gen có nguy cơ truyền gen bệnh cho 50% con gái và 50% con trai",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:pro.isth",
+   "section": "prevention",
+   "dimension": "factor_prophylaxis",
+   "text": "Khuyến cáo mạnh: dự phòng tốt hơn điều trị theo đợt ở hemophilia A và B nặng hoặc trung bình nặng.",
+   "strength": "STRONG",
+   "doc": "pmid-39043543",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:refer.rch",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Chuyển tuyến khi nghi xuất huyết nội sọ, chảy máu vùng cổ họng, cẳng tay hoặc bắp chân có nguy cơ chèn ép khoang, vùng háng, đau bụng chưa rõ nguyên nhân, đái máu kéo dài.",
+   "doc": "rch-haemophilia",
+   "locator": "Haemophilia › Consider transfer when",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:sev.rch",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Cùng các mốc: nặng dưới 1%, trung bình 1–5%, nhẹ trên 5–40%. Thể nặng hay chảy máu khớp và cơ tự phát hoặc sau va chạm nhẹ.",
+   "doc": "rch-haemophilia",
+   "locator": "Haemophilia › Assessment › Assessment of severity",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:inh.rch",
+   "section": "complications",
+   "dimension": "inhibitor",
+   "text": "Vẫn chảy máu sau khi đã bù đủ yếu tố: nghĩ đến chất ức chế và dùng chế phẩm bắc cầu.",
+   "warning": true,
+   "doc": "rch-haemophilia",
+   "locator": "Haemophilia › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:epi.rch",
+   "section": "epidemiology",
+   "text": "Gặp ở khoảng 1/6 000–1/10 000 nam và dưới 1/300 000 nữ.",
+   "doc": "rch-haemophilia",
+   "locator": "Haemophilia › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:emilab.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Emicizumab làm sai lệch xét nghiệm đông máu chuẩn; không dùng các xét nghiệm này để theo dõi APTT, yếu tố VIII hay chất ức chế yếu tố VIII.",
+   "warning": true,
+   "doc": "rch-haemophilia",
+   "locator": "Haemophilia › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:price.rch",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Chảy máu khớp, cơ: PRICE gồm bảo vệ, nghỉ ngơi, chườm lạnh, băng ép nhẹ, nâng cao.",
+   "doc": "rch-haemophilia",
+   "locator": "Haemophilia › Management › Treatment › General measures: joint and muscle bleeds",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:early.rch",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Không để thăm khám hay xét nghiệm làm chậm việc bù yếu tố. Chảy máu lớn hoặc nghi ngờ ở đầu, cổ, ngực, đường tiêu hóa, bụng, chậu: bù ngay, trước khi khám xong.",
+   "warning": true,
+   "doc": "rch-haemophilia",
+   "locator": "Haemophilia › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:im.rch",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Không tiêm bắp. Không dùng aspirin hay thuốc kháng viêm không steroid như ibuprofen. Chỉ chọc động mạch, chọc dò tủy sống sau khi đã bù yếu tố.",
+   "warning": true,
+   "doc": "rch-haemophilia",
+   "locator": "Haemophilia › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Việt Nam 2024 ghi hạn chế tối đa tiêm bắp; RCH ghi không tiêm bắp. Cả hai tránh thuốc ảnh hưởng tiểu cầu.",
+   "dim": "contraindication"
+  },
+  {
+   "vi": "Thống nhất: dự phòng định kỳ cho thể nặng. Quyết định 2024 của Bộ Y tế nêu mốc bắt đầu là trước 3 tuổi.",
+   "dim": "factor_prophylaxis"
+  },
+  {
+   "vi": "Hai nguồn dùng cùng các mốc nồng độ yếu tố.",
+   "dim": "severity"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "slug": "yeu-to-dong-mau",
+   "kind": "BIOMARKER",
+   "vi": "Yếu tố đông máu VIII và IX",
+   "en": "Coagulation factors VIII and IX",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "xuat-huyet",
+   "kind": "SIGN",
+   "vi": "Xuất huyết",
+   "en": "Bleeding",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "benh-von-willebrand",
+   "kind": "DISEASE",
+   "vi": "Bệnh von Willebrand",
+   "en": "Von Willebrand disease",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "yeu-to-viii",
+   "kind": "DRUG",
+   "vi": "Yếu tố VIII cô đặc",
+   "en": "Factor VIII concentrate",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "emicizumab",
+   "kind": "DRUG",
+   "vi": "Emicizumab",
+   "en": "Emicizumab",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "acid-tranexamic",
+   "kind": "DRUG",
+   "vi": "Acid tranexamic",
+   "en": "Tranexamic acid",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-359-2023",
+   "from": 409,
+   "to": 418
+  }
+ ]
+}

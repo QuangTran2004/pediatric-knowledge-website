@@ -1,0 +1,306 @@
+{
+ "slug": "ngo-doc-paracetamol",
+ "kind": "DISEASE",
+ "name_vi": "Ngộ độc paracetamol",
+ "name_en": "Acetaminophen poisoning",
+ "synonyms_vi": [
+  "quá liều paracetamol"
+ ],
+ "synonyms_en": [
+  "paracetamol overdose",
+  "acetaminophen overdose"
+ ],
+ "specialties": [
+  "doc-chat-hoc-nhi",
+  "cap-cuu-nhi",
+  "gan-mat-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ngo-doc-paracetamol:early.byt",
+   "section": "clinical",
+   "text": "Trước 24 giờ thường không có triệu chứng, có thể chỉ buồn nôn, nôn.",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 27 · NGỘ ĐỘC PARACETAMOL › 3. CHẨN ĐOÁN › 3.2. Triệu chứng: chia 4 giai đoạn",
+   "page": 27,
+   "quote": "Giai đoạn 1 (trước 24 giờ): bệnh nhân thường không có triệu chứng, có […] thể gặp buồn nôn, nôn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:stage.byt",
+   "section": "clinical",
+   "text": "Giai đoạn 2 (1–3 ngày): đau hạ sườn phải, men gan tăng, đỉnh ở 48–72 giờ. Giai đoạn 3 (3–4 ngày): ca nặng tiến triển suy gan tối cấp. Giai đoạn 4 (ngày 5 đến 2 tuần): phục hồi.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 28 · NGỘ ĐỘC PARACETAMOL › 3. CHẨN ĐOÁN › 3.2. Triệu chứng: chia 4 giai đoạn",
+   "page": 28,
+   "quote": "Giai đoạn 2 (1-3 ngày): khó chịu hoặc đau hạ sườn phải là triệu chứng thường gặp. AST, ALT tăng nhanh và đạt nồng độ đỉnh từ 48-72 giờ […] Giai đoạn 3 (từ 3-4 ngày): với những ca nặng có thể tiến triển thành suy gan tối cấp […] Giai đoạn 4 (từ ngày 5-2 tuần): giai đoạn phục hồi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:comp.byt",
+   "section": "complications",
+   "text": "Suy gan tối cấp với vàng da, bệnh não gan, rối loạn đông máu, suy đa tạng và tử vong.",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 28 · NGỘ ĐỘC PARACETAMOL › 3. CHẨN ĐOÁN › 3.2. Triệu chứng: chia 4 giai đoạn",
+   "page": 28,
+   "quote": "suy gan tối cấp biểu hiện vàng da, bệnh não gan, rối loạn đông máu, tăng amylase máu, suy đa tạng và tử vong",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:tox.byt",
+   "section": "criteria",
+   "dimension": "treatment_indication",
+   "text": "Liều gây ngộ độc là trên 150 mg/kg cân nặng.",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 27 · NGỘ ĐỘC PARACETAMOL › 3. CHẨN ĐOÁN",
+   "page": 27,
+   "quote": "Liều paracetamol gây ngộ độc là > 150mg/kg cân nặng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:def.byt",
+   "section": "definition",
+   "text": "Paracetamol hấp thu phần lớn trong 2 giờ, đạt nồng độ đỉnh 4 giờ sau uống; 90% chuyển hóa ở gan. Tỷ lệ ngộ độc có xu hướng tăng vì thuốc bán không cần đơn.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 27 · NGỘ ĐỘC PARACETAMOL › 1. ĐẠI CƯƠNG",
+   "page": 27,
+   "quote": "Paracetamol là một thuốc giảm đau, hạ sốt được sử dụng rộng rãi không cần đơn do vậy tỉ lệ ngộ độc paracetamol xu hướng tăng nhanh. Khi dùng quá liều, phần lớn thuốc được hấp thu trong vòng 2 giờ, nồng độ đỉnh đạt được sau uống là 4 giờ. 90% paracetamol được chuyển hoá ở gan",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:lev.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Đến từ 1–8 giờ sau uống: định lượng paracetamol lúc 2 giờ với trẻ uống dạng dung dịch, lúc 4 giờ với dạng viên. Dạng giải phóng chậm: định lượng lần 2 sau 4 giờ.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 29 · NGỘ ĐỘC PARACETAMOL › 4. ĐIỀU TRỊ › 4.3. N- acetylcystein (NAC) › 4.3.1. Trường hợp ngộ độc cấp",
+   "page": 29,
+   "quote": "Nếu bệnh nhân đến viện từ 1-8 giờ sau uống: Định lượng paractamol: […] Ở thời điểm 2 giờ, hoặc ngay khi bệnh nhân vào viện, với trẻ em uống dạng dung dịch. […] Ở thời điểm 4 giờ, hoặc ngay khi bệnh nhân vào viện, với người lớn uống dạng viên và cho mọi lứa tuổi. […] Nếu uống dạng giải phóng chậm thì cần phải định lượng paracetamol máu lần 2 sau mẫu lần thứ nhất 4 giờ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:time.byt",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Không định lượng được trong vòng 8 giờ thì truyền acetylcystein ngay. Đến sau 8 giờ: dùng ngay rồi mới xét nghiệm.",
+   "warning": true,
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 30 · NGỘ ĐỘC PARACETAMOL › 4. ĐIỀU TRỊ › 4.3. N- acetylcystein (NAC) › 4.3.1. Trường hợp ngộ độc cấp",
+   "page": 30,
+   "quote": "Nếu không định lượng được paracetamol trong vòng 8 giờ thì nên truyền NAC ngay. […] Ngay lập tức dùng NAC, sau đó: định lượng paracetamol máu, ALT, AST",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:chron.byt",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Ngộ độc mạn: truyền acetylcystein ngay, sau đó định lượng. Ngừng nếu paracetamol máu dưới 20 mg/L và ALT bình thường.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 30 · NGỘ ĐỘC PARACETAMOL › 4. ĐIỀU TRỊ › 4.3. N- acetylcystein (NAC) › 4.3.1. Trường hợp ngộ độc cấp",
+   "page": 30,
+   "quote": "Trường hợp ngộ độc mạn Ngay lập tức truyền NAC, sau đó định lượng paracetamol máu và ALT. Nếu nồng độ paracetamol máu < 120 umol/l (<20mg/l) và ALT bình thường thì không cần dùng NAC.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:dose.byt",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Truyền tĩnh mạch cho trẻ từ 20 kg trở xuống: 150 mg/kg trong 15–60 phút, rồi 50 mg/kg trong 4 giờ, 50 mg/kg trong 8 giờ và 50 mg/kg trong 8 giờ. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 31",
+   "page": 31,
+   "quote": "Với trẻ ≤ 20 kg: […] Liều khởi đầu 150 mg/kg pha với glucose 5% 3 ml/kg truyền trong vòng 15-60 phút Liều tiếp theo: 50 mg/kg pha với glucose 5% 7 ml/kg truyền trong vòng 4 giờ Liều tiếp theo: 50 mg/kg pha với glucose 5% 7 ml/kg truyền trong vòng 8 giờ Liều tiếp theo: 50 mg/kg pha với glucose 5% 7 ml/kg truyền trong vòng 8 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:ch.byt",
+   "section": "pharm",
+   "dimension": "charcoal",
+   "text": "Than hoạt đơn liều 1–2 g/kg ở trẻ em; không cần chờ than hoạt ra khỏi dạ dày mới cho acetylcystein. Đoạn này không nêu liều tối đa cho trẻ em.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 29 · NGỘ ĐỘC PARACETAMOL › 4. ĐIỀU TRỊ › 4.2. Loại bỏ chất độc",
+   "page": 29,
+   "quote": "Than hoạt đơn liều: 1-2g/kg ở trẻ em; 50-100g ở người lớn […] không cần phải đợi than hoạt ra khỏi dạ dày mới cho NAC.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:risk.byt",
+   "section": "risk",
+   "text": "Có thể ngộ độc ngay ở liều điều trị khi suy dinh dưỡng, đang điều trị động kinh, dùng thuốc chống lao hoặc có bệnh gan.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 27 · NGỘ ĐỘC PARACETAMOL › 2. NGUYÊN NHÂN",
+   "page": 27,
+   "quote": "khi dùng quá liều hoặc với liều điều trị cũng có thể gây ngộ độc ở những bệnh nhân bị suy dinh dưỡng, nghiện rượu, điều trị động kinh, dùng thuốc chống lao, bệnh nhân bị bệnh gan.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:ref.rch",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Cần đánh giá: mọi trẻ có triệu chứng, mọi trường hợp cố ý tự gây độc, trẻ uống lượng không rõ, và trẻ có mức phát triển không phù hợp với uống nhầm.",
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Children requiring assessment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:tox.rch",
+   "section": "criteria",
+   "dimension": "treatment_indication",
+   "text": "Uống lặp lại quá liều điều trị: đo nồng độ paracetamol và ALT khi tổng liều trên 200 mg/kg hoặc trên 10 g trong 24 giờ, hoặc trên 300 mg/kg hay trên 12 g trong 48 giờ (lấy mức thấp hơn).",
+   "warning": true,
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Children requiring assessment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:lev.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Trẻ khỏe dưới 6 tuổi nghi uống trên 200 mg/kg dạng lỏng: đo lúc 2–4 giờ. Dưới 150 mg/L thì không cần acetylcystein; từ 150 mg/L thì đo lại lúc 4 giờ, vẫn từ 150 mg/L thì bắt đầu.",
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Single dose, immediate release paracetamol ingestion › Acute management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:rkpar2",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Kiểm tra đơn vị kết quả khớp với đơn vị của toán đồ (mg/L hoặc µmol/L).",
+   "warning": true,
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:time.rch",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Thời điểm bắt đầu acetylcystein có ý nghĩa quyết định để bảo vệ gan; chậm quá 8 giờ sau uống làm tăng nguy cơ tổn thương gan.",
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:chron.rch",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Uống lặp lại quá liều: không dùng toán đồ. Bắt đầu acetylcystein khi ALT trên 50 U/L hoặc paracetamol máu trên 20 mg/L.",
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Repeated supra-therapeutic paracetamol ingestion",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:dose.rch",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Phác đồ hai bước, tổng 300 mg/kg: 200 mg/kg trong 4 giờ, rồi 100 mg/kg trong 16 giờ. Tính theo cân nặng thực, tối đa tính cho 110 kg.",
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Acetylcysteine infusion instructions › Dose",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:ch.rch",
+   "section": "pharm",
+   "dimension": "charcoal",
+   "text": "Than hoạt có thể dùng đến 2 giờ sau uống nếu liều trên 200 mg/kg hoặc trên 10 g; thường không cần ở trẻ dưới 6 tuổi.",
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Single dose, immediate release paracetamol ingestion › Acute management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:prog.rch",
+   "section": "prognosis",
+   "text": "Suy gan hoặc tử vong hiếm gặp ở người được điều trị.",
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:rkpar0",
+   "section": "warning",
+   "text": "Mọi vị thành niên cố ý uống thuốc: nghi ngộ độc paracetamol và tìm chất uống kèm.",
+   "warning": true,
+   "doc": "rch-paracetamol",
+   "locator": "Paracetamol poisoning › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Ngưỡng khác nhau: Bộ Y tế 2015 coi trên 150 mg/kg là liều gây độc; RCH đánh giá khi trên 200 mg/kg trong 24 giờ.",
+   "dim": "treatment_indication"
+  },
+  {
+   "vi": "Tổng liều đều 300 mg/kg nhưng chia khác nhau: bản 2015 bắt đầu bằng liều nhanh 150 mg/kg trong 15–60 phút; RCH dùng hai bước, bắt đầu 200 mg/kg trong 4 giờ.",
+   "dim": "dosing"
+  },
+  {
+   "vi": "Thống nhất mốc 8 giờ: phải bắt đầu acetylcystein trước hoặc ngay tại thời điểm này.",
+   "dim": "antidote"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "suy-gan-cap",
+   "kind": "DISEASE",
+   "vi": "Suy gan cấp",
+   "en": "Acute liver failure",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "non",
+   "kind": "SYMPTOM",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "vang-da",
+   "kind": "SIGN",
+   "vi": "Vàng da",
+   "en": "Jaundice",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "acetylcystein",
+   "kind": "DRUG",
+   "vi": "Acetylcystein",
+   "en": "Acetylcysteine",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "than-hoat",
+   "kind": "DRUG",
+   "vi": "Than hoạt",
+   "en": "Activated charcoal",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3610-2015",
+   "from": 27,
+   "to": 37
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "slug": "vang-da-nhan",
+ "kind": "COMPLICATION",
+ "name_vi": "Bệnh não do bilirubin và vàng da nhân",
+ "name_en": "Kernicterus",
+ "synonyms_vi": [
+  "vàng da nhân",
+  "bệnh não cấp do tăng bilirubin"
+ ],
+ "synonyms_en": [
+  "bilirubin encephalopathy",
+  "acute bilirubin encephalopathy"
+ ],
+ "specialties": [
+  "so-sinh",
+  "than-kinh-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "vang-da-nhan:vn24_90",
+   "section": "clinical",
+   "text": "Giai đoạn trung gian (3–7 ngày): li bì, bú kém, tăng trương lực cơ duỗi khi kích thích, khóc khó dỗ, sốt.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 239",
+   "page": 239,
+   "quote": "Trung gian (3-7 ngày): li bì, bú kém, tăng trương lực cơ duỗi khi kích thích, quấy khóc khó dỗ, sốt",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-nhan:vn24_95",
+   "section": "longterm",
+   "text": "Từ năm thứ 3: bất thường ngoại tháp, tổn thương thị giác, thính giác, giảm nhận thức, bất thường răng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 239",
+   "page": 239,
+   "quote": "Năm thứ 3: Đầy đủ các hội chứng như bất thường ngoại tháp, tổn thương thị giác, thính giác, giảm nhận thức, bất thường răng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-nhan:vn24_89",
+   "section": "warning",
+   "text": "Giai đoạn sớm (1–2 ngày): ngủ nhiều, bú giảm, giảm nhẹ trương lực cơ, khóc thét.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 239",
+   "page": 239,
+   "quote": "Sớm (1-2 ngày): ngủ nhiều, bú giảm, giảm nhẹ trương lực cơ, khóc thét",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-nhan:ab45460",
+   "section": "definition",
+   "text": "Tổn thương thần kinh do bilirubin, thường gặp nhất ở nhũ nhi.",
+   "warning": true,
+   "doc": "pmid-32644546",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-nhan:ab45463",
+   "section": "pathophysiology",
+   "text": "Bilirubin gián tiếp tan trong mỡ nên qua được hàng rào máu não; bilirubin trực tiếp thì không.",
+   "doc": "pmid-32644546",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 235,
+   "to": 251
+  }
+ ]
+}

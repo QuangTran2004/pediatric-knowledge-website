@@ -1,0 +1,48 @@
+{
+ "slug": "calci-folinat",
+ "name_vi": "Calci folinat (leucovorin)",
+ "name_en": "Leucovorin",
+ "synonyms_en": [
+  "folinic acid",
+  "calcium folinate"
+ ],
+ "class_vi": "Dẫn xuất acid folinic",
+ "group": "Ung thư",
+ "group_order": 15,
+ "label": "spl-d5d4f0fd-7520-43a9-9acc-f7e117e1f6ee",
+ "doses": [
+  {
+   "key": "calci-folinat:byt",
+   "indication": "Ngộ độc methanol",
+   "route": "Tĩnh mạch",
+   "age_min_days": 0,
+   "age_max_days": 6939,
+   "age": "Mọi lứa tuổi",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 2,
+   "unit": "mg/kg",
+   "per_day_min": 4,
+   "per_day_max": 6,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 188 · NGỘ ĐỘC RƯỢU METHANOL › 4. ĐIỀU TRỊ › 4.2. Điều trị cụ thể › 4.2.4. Thuốc hỗ trợ",
+   "page": 188,
+   "quote": "Axit folic hoặc leucovorin, thúc đẩy quá trình giải độc của cơ thể (chuyển hóa acid formic và format), 1-2mg/kg/lần, dùng 4-6 giờ/lần, ở bệnh nhân lọc máu dùng thêm 1 liều trước và 1 liều khi kết thúc lọc máu",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:calci-folinat:cont0",
+   "section": "drug_contraindication",
+   "text": "Không dùng để điều trị thiếu máu hồng cầu to do thiếu vitamin B12.",
+   "warning": true,
+   "doc": "spl-d5d4f0fd-7520-43a9-9acc-f7e117e1f6ee",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Leucovorin is improper therapy for pernicious anemia and other megaloblastic anemias secondary to the lack of vitamin B12.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

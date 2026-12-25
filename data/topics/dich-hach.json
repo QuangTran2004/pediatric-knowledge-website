@@ -1,0 +1,556 @@
+{
+ "slug": "dich-hach",
+ "kind": "DISEASE",
+ "name_vi": "Dịch hạch",
+ "name_en": "Plague",
+ "synonyms_en": [
+  "Y. pestis infection",
+  "Yersinia pestis infection"
+ ],
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {
+  "orpha": "707",
+  "icd10": [
+   "A20.8",
+   "A20.9",
+   "A20.0",
+   "A20.1",
+   "A20.3",
+   "A20.2",
+   "A20.7"
+  ],
+  "mesh": [
+   "D010930"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.2",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare zoonotic disease characterized by life-threatening, highly contagious and rapidly progressing infection caused by the Gram-negative bacterium Yersinia pestis, affecting rodents, and transmitted to human accidentally. It manifests differently depending on the route of infection. Bubonic plague results from the bite of an infected rodent flea. Pneumonic plague, less frequent but more dangerous, may arise through inhalation of infectious droplets or spread of bubonic plague to the lungs. Septicemic plague occurs from dissemination into the bloodstream, either as a primary infection or as a complication of bubonic or pneumonic forms, leading to disseminated intravascular coagulation, necrosis, and multi-organ failure.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "dich-hach:vn42",
+   "section": "admission",
+   "dimension": "isolation",
+   "text": "Người bệnh phải được cách ly hoàn toàn và điều trị như một bệnh “tối nguy hiểm”.",
+   "warning": true,
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 70",
+   "page": 70,
+   "quote": "Người bệnh phải được cách ly hoàn toàn và điều trị như một bệnh “tối nguy hiểm”",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:vn37",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Yếu tố về dịch tễ học và lâm sàng: trong vùng dịch tễ, trước tất cả các trường hợp viêm hạch mủ cần phải nghĩ tới chẩn đoán viêm hạch do vi khuẩn dịch hạch.",
+   "warning": true,
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 70",
+   "page": 70,
+   "quote": "Yếu tố về dịch tễ học và lâm sàng: trong vùng dịch tễ, trước tất cả các trường hợp viêm hạch mủ cần phải nghĩ tới chẩn đoán viêm hạch do vi khuẩn dịch hạch",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:vn38",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán xác định chắc chắn khi có bằng chứng từ xét nghiệm vi khuẩn học (nhuộm soi, nuôi cấy, PCR).",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 70",
+   "page": 70,
+   "quote": "Chẩn đoán xác định chắc chắn khi có bằng chứng từ xét nghiệm vi khuẩn học (nhuộm soi, nuôi cấy, PCR)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:vn0",
+   "section": "definition",
+   "text": "Dịch hạch là bệnh nhiễm trùng nhiễm độc do vi khuẩn Yersinia pestis (Pasteurella pestis) gây nên.",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 69",
+   "page": 69,
+   "quote": "Dịch hạch là bệnh nhiễm trùng nhiễm độc do vi khuẩn Yersinia pestis (Pasteurella pestis) gây nên",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:vn45",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Kháng sinh thay thế hiện nay là gentamycin, fluoroquinolones, doxycyclin.",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 71",
+   "page": 71,
+   "quote": "Kháng sinh thay thế hiện nay là gentamycin, fluoroquinolones, doxycyclin",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:vn55",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Quản lý môi trường, kiểm soát chuột, sử dụng các chất diệt côn trùng để diệt bọ chét của các loài gặm nhấm.",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 72",
+   "page": 72,
+   "quote": "Quản lý môi trường, kiểm soát chuột, sử dụng các chất diệt côn trùng để diệt bọ chét của các loài gặm nhấm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-hach:ab10451",
+   "section": "classification",
+   "text": "Ba thể chính: thể hạch, thể nhiễm khuẩn huyết và thể phổi, đều do trực khuẩn Gram âm Yersinia pestis.",
+   "doc": "pmid-31751045",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002615",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ huyết áp",
+   "en": "Hypotension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000365",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thính lực",
+   "en": "Hearing impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001369",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm khớp",
+   "en": "Arthritis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001744",
+   "kind": "PHENOTYPE",
+   "vi": "Lách to",
+   "en": "Splenomegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004372",
+   "kind": "PHENOTYPE",
+   "en": "Reduced consciousness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009811",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the elbow",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002098",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Respiratory distress",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001649",
+   "kind": "PHENOTYPE",
+   "vi": "Mạch nhanh",
+   "en": "Tachycardia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100749",
+   "kind": "PHENOTYPE",
+   "vi": "Đau ngực",
+   "en": "Chest pain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001350",
+   "kind": "PHENOTYPE",
+   "en": "Slurred speech",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025439",
+   "kind": "PHENOTYPE",
+   "en": "Pharyngitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002039",
+   "kind": "PHENOTYPE",
+   "vi": "Chán ăn",
+   "en": "Anorexia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001287",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm màng não",
+   "en": "Meningitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001259",
+   "kind": "PHENOTYPE",
+   "vi": "Hôn mê",
+   "en": "Coma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000958",
+   "kind": "PHENOTYPE",
+   "vi": "Da khô",
+   "en": "Dry skin",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000739",
+   "kind": "PHENOTYPE",
+   "vi": "Lo âu",
+   "en": "Anxiety",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002037",
+   "kind": "PHENOTYPE",
+   "en": "Inflammation of the large intestine",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002105",
+   "kind": "PHENOTYPE",
+   "en": "Hemoptysis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011675",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn nhịp tim",
+   "en": "Arrhythmia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011355",
+   "kind": "PHENOTYPE",
+   "en": "Localized skin lesion",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002248",
+   "kind": "PHENOTYPE",
+   "en": "Hematemesis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200042",
+   "kind": "PHENOTYPE",
+   "vi": "Loét da",
+   "en": "Skin ulcer",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100584",
+   "kind": "PHENOTYPE",
+   "en": "Endocarditis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000969",
+   "kind": "PHENOTYPE",
+   "vi": "Phù",
+   "en": "Edema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000988",
+   "kind": "PHENOTYPE",
+   "vi": "Phát ban",
+   "en": "Skin rash",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100806",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031258",
+   "kind": "PHENOTYPE",
+   "en": "Delirium",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100533",
+   "kind": "PHENOTYPE",
+   "en": "Inflammatory abnormality of the eye",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002317",
+   "kind": "PHENOTYPE",
+   "vi": "Đi không vững",
+   "en": "Unsteady gait",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001892",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu bất thường",
+   "en": "Abnormal bleeding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030953",
+   "kind": "PHENOTYPE",
+   "vi": "Sung huyết kết mạc",
+   "en": "Conjunctival hyperemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008066",
+   "kind": "PHENOTYPE",
+   "vi": "Bọng nước da",
+   "en": "Abnormal blistering of the skin",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000206",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm lưỡi",
+   "en": "Glossitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011949",
+   "kind": "PHENOTYPE",
+   "en": "Acute infectious pneumonia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004387",
+   "kind": "PHENOTYPE",
+   "en": "Enterocolitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012219",
+   "kind": "PHENOTYPE",
+   "en": "Erythema nodosum",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025143",
+   "kind": "PHENOTYPE",
+   "en": "Chills",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011499",
+   "kind": "PHENOTYPE",
+   "en": "Mydriasis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025085",
+   "kind": "PHENOTYPE",
+   "en": "Bloody diarrhea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031864",
+   "kind": "PHENOTYPE",
+   "en": "Bacteremia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040181",
+   "kind": "PHENOTYPE",
+   "en": "Chapped lip",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002840",
+   "kind": "PHENOTYPE",
+   "en": "Lymphadenitis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0020084",
+   "kind": "PHENOTYPE",
+   "en": "Carbuncle",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025043",
+   "kind": "PHENOTYPE",
+   "en": "Enlarged mesenteric lymph node",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032564",
+   "kind": "PHENOTYPE",
+   "en": "Ileitis",
+   "frequency": "Occasional (29-5%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-5642-2015",
+   "from": 69,
+   "to": 72
+  }
+ ]
+}

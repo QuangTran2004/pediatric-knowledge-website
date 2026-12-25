@@ -1,0 +1,110 @@
+{
+ "slug": "herpes-simplex",
+ "kind": "PATHOGEN",
+ "name_vi": "Virus herpes simplex",
+ "name_en": "Herpes simplex virus",
+ "synonyms_vi": [
+  "virus herpes"
+ ],
+ "abbreviations": [
+  "HSV"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "herpes-simplex:vn46_266",
+   "section": "clinical",
+   "text": "Đa số trẻ nhiễm chu sinh không có triệu chứng ngay sau sinh.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 450",
+   "page": 450,
+   "quote": "Đa số trẻ nhiễm HSV trong giai đoạn chu sinh không có triệu chứng ngay sau sinh, mặc dù nhiều trẻ bị sinh non",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "herpes-simplex:vne6_28",
+   "section": "complications",
+   "text": "Biến chứng: viêm màng não, eczema herpeticum.",
+   "warning": true,
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 105",
+   "page": 105,
+   "quote": "Biến chứng: viêm màng não, eczema herpeticum",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "herpes-simplex:ab96741",
+   "section": "clinical",
+   "text": "Trẻ sơ sinh thường có biểu hiện không đặc hiệu nên chẩn đoán kịp thời rất quan trọng.",
+   "warning": true,
+   "doc": "pmid-29939674",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "herpes-simplex:ab967456",
+   "section": "clinical",
+   "text": "Khoảng hai phần ba trẻ sơ sinh có thể lan tỏa hoặc thần kinh trung ương có tổn thương da, nhưng triệu chứng khác có thể đến trước; không có tổn thương da thì khó chẩn đoán.",
+   "warning": true,
+   "doc": "pmid-29939674",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "herpes-simplex:ab96740",
+   "section": "prognosis",
+   "text": "Nhiễm herpes simplex ở trẻ sơ sinh ít gặp nhưng rất nặng, tỷ lệ bệnh tật và tử vong đáng kể.",
+   "warning": true,
+   "doc": "pmid-29939674",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "viem-da-co-dia",
+   "kind": "DISEASE",
+   "vi": "Viêm da cơ địa",
+   "en": "Atopic dermatitis",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "thuy-dau",
+   "kind": "DISEASE",
+   "vi": "Thủy đậu",
+   "en": "Chickenpox",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 104,
+   "to": 107
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 435,
+   "to": 453
+  }
+ ]
+}

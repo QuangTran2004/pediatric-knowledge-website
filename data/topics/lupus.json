@@ -1,0 +1,788 @@
+{
+ "slug": "lupus",
+ "kind": "DISEASE",
+ "name_vi": "Lupus ban đỏ hệ thống",
+ "name_en": "Systemic lupus erythematosus",
+ "synonyms_vi": [
+  "lupus"
+ ],
+ "synonyms_en": [
+  "Disseminated lupus erythematosus",
+  "childhood-onset systemic lupus erythematosus"
+ ],
+ "abbreviations": [
+  "SLE",
+  "LBĐHT"
+ ],
+ "rare": true,
+ "specialties": [
+  "thap-khop-nhi",
+  "than-nhi"
+ ],
+ "codes": {
+  "orpha": "536",
+  "omim": [
+   "301080",
+   "614420"
+  ],
+  "icd10": [
+   "M32.1",
+   "M32.0",
+   "M32.8",
+   "M32.9"
+  ],
+  "mesh": [
+   "D008180"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "47.0",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:25172239",
+    "PMID:28968809"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "6-9 / 10 000",
+   "value": "64.2",
+   "where": "MARTINIQUE",
+   "sources": [
+    "PMID:28968809",
+    "PMID:11859691"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "28.0",
+   "where": "FINLAND",
+   "sources": [
+    "PMID:28968809",
+    "PMID:4001877"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "53.6",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:15333286",
+    "PMID:28968809"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "14.7",
+   "where": "NEW ZEALAND",
+   "sources": [
+    "PMID:28968809",
+    "PMID:6929995"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "5.14",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:36241363"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "43.7",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:36241363"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "37.0",
+   "where": "TAIWAN, PROVINCE OF CHINA",
+   "sources": [
+    "PMID:22899470",
+    "PMID:28968809"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "20.6",
+   "where": "KOREA, REPUBLIC OF",
+   "sources": [
+    "PMID:28968809",
+    "PMID:24322455"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "6-9 / 10 000",
+   "value": "81.84",
+   "where": "POLAND",
+   "sources": [
+    "PMID:36241363"
+   ]
+  }
+ ],
+ "onset": [
+  "Adult",
+  "Adolescent",
+  "Infancy",
+  "Childhood"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "claims": [
+  {
+   "key": "lupus:vnd12_13",
+   "section": "complications",
+   "text": "Tổn thương thận gặp ở khoảng 30%, là một trong những biến chứng nguy hiểm nhất.",
+   "warning": true,
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 108",
+   "page": 108,
+   "quote": "Thận: tổn thương thận gặp ở khoảng 30% trường hợp, là một trong những biến chứng nguy hiểm nhất đe dọa tính mạng bệnh nhân",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:vnd12_19",
+   "section": "complications",
+   "text": "Con của mẹ lupus có thể bị block tim, nhất là khi mẹ dương tính với kháng thể SSA hoặc SSB.",
+   "warning": true,
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 108",
+   "page": 108,
+   "quote": "Block tim trẻ sơ sinh có thể gặp ở mẹ SLE, đặc biệt khi có dương tính với kháng thể kháng SSA hoặc SSB",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:vnd12_30",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Không có tiêu chuẩn vàng để chẩn đoán; dùng các bộ tiêu chuẩn phân loại.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 109",
+   "page": 109,
+   "quote": "SLE là bệnh lý phức tạp, tổn thương nhiều hệ thống cơ quan, không có tiêu chuẩn vàng để chẩn đoán",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:vnd12_45_46",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "SLICC 2012: từ 4 tiêu chuẩn, có ít nhất 1 lâm sàng và 1 miễn dịch; hoặc viêm thận lupus trên mô bệnh học kèm kháng thể phù hợp.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 111",
+   "page": 111,
+   "quote": "Năm 2012, Hiệp hội Lâm sàng Quốc tế về SLE (Systemic Lupus International Collaborating Clinics - SLICC) đã đề xuất bộ tiêu chuẩn phân loại SLE mới gồm 11 tiêu chuẩn lâm sàng và 6 tiêu chuẩn miễn dịch […] Phân loại SLE nếu có ≥ 4 tiêu chuẩn trong đó có ít nhất 1 tiêu chuẩn lâm sàng và ít nhất 1 tiêu chuẩn miễn dịch, hoặc viêm thận có bằng chứng trên mô bệnh học phù hợp với SLE cùng sự có mặt của ANA hoặc kháng thể kháng dsDNA (Bảng 2)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:vnd12_14",
+   "section": "gaps",
+   "text": "Tổn thương thận thường không có triệu chứng hoặc được phát hiện tình cờ qua nước tiểu, huyết áp.",
+   "warning": true,
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 108",
+   "page": 108,
+   "quote": "Tổn thương thận thường khởi phát trong những năm đầu của bệnh, thường không có triệu chứng hoặc tình cờ phát hiện qua xét nghiệm nước tiểu hoặc đo huyết áp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:vn0",
+   "section": "definition",
+   "text": "Lupus ban đỏ hệ thống là bệnh tự miễn mạn tính gây tổn thương đa cơ quan, đặc trưng bởi viêm hệ thống và sự có mặt của kháng thể tự miễn trong máu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 430",
+   "page": 430,
+   "quote": "Lupus ban đỏ hệ thống là bệnh tự miễn mạn tính gây tổn thương đa cơ quan, đặc trưng bởi viêm hệ thống và sự có mặt của kháng thể tự miễn trong máu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:vn74",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Nghỉ ngơi, dùng màn chắn nắng, giáo dục và tư vấn tình trạng bệnh, chủng ngừa, điều trị nhiễm trùng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 432",
+   "page": 432,
+   "quote": "Nghỉ ngơi, dùng màn chắn nắng, giáo dục và tư vấn tình trạng bệnh, chủng ngừa, điều trị nhiễm trùng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:ab299201",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Bệnh tự miễn gây viêm mạn và tổn thương nhiều cơ quan; chẩn đoán bằng lâm sàng và tự kháng thể.",
+   "doc": "pmid-29762992",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:ab29924",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Tổn thương thận là biểu hiện thường gặp và nặng: phải theo dõi chức năng thận.",
+   "warning": true,
+   "doc": "pmid-29762992",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002072",
+   "kind": "PHENOTYPE",
+   "vi": "Múa giật",
+   "en": "Chorea",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001369",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm khớp",
+   "en": "Arthritis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000093",
+   "kind": "PHENOTYPE",
+   "vi": "Protein niệu",
+   "en": "Proteinuria",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000488",
+   "kind": "PHENOTYPE",
+   "en": "Retinopathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002716",
+   "kind": "PHENOTYPE",
+   "vi": "Hạch to",
+   "en": "Lymphadenopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001878",
+   "kind": "PHENOTYPE",
+   "en": "Hemolytic anemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001882",
+   "kind": "PHENOTYPE",
+   "en": "Leukopenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001824",
+   "kind": "PHENOTYPE",
+   "vi": "Sụt cân",
+   "en": "Weight loss",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002039",
+   "kind": "PHENOTYPE",
+   "vi": "Chán ăn",
+   "en": "Anorexia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001596",
+   "kind": "PHENOTYPE",
+   "vi": "Rụng tóc",
+   "en": "Alopecia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000790",
+   "kind": "PHENOTYPE",
+   "vi": "Tiểu máu",
+   "en": "Hematuria",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100825",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm môi",
+   "en": "Cheilitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033040",
+   "kind": "PHENOTYPE",
+   "en": "Anti-Sm antibody positivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030880",
+   "kind": "PHENOTYPE",
+   "en": "Raynaud phenomenon",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-5000038",
+   "kind": "PHENOTYPE",
+   "en": "Anti-titin antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034093",
+   "kind": "PHENOTYPE",
+   "en": "Anti-Ro52/TRIM21 antibody positivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0045073",
+   "kind": "PHENOTYPE",
+   "en": "Serositis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034077",
+   "kind": "PHENOTYPE",
+   "en": "Anti-complement component C1q antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003493",
+   "kind": "PHENOTYPE",
+   "en": "Antinuclear antibody positivity",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0020151",
+   "kind": "PHENOTYPE",
+   "en": "Anti-dsDNA antibody positivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012085",
+   "kind": "PHENOTYPE",
+   "en": "Pyuria",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034076",
+   "kind": "PHENOTYPE",
+   "en": "Anti-ribosome Po antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033726",
+   "kind": "PHENOTYPE",
+   "en": "Lupus nephritis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033556",
+   "kind": "PHENOTYPE",
+   "en": "Anti-nucleoporin 62 antibody positivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100669",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pigmentation of the oral mucosa",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000155",
+   "kind": "PHENOTYPE",
+   "en": "Oral ulcer",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033834",
+   "kind": "PHENOTYPE",
+   "en": "Malaise",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032235",
+   "kind": "PHENOTYPE",
+   "en": "Anti-La/SS-B antibody positivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033028",
+   "kind": "PHENOTYPE",
+   "en": "Anti-U1 ribonucleoprotein antibody positivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003453",
+   "kind": "PHENOTYPE",
+   "en": "Antineutrophil antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100755",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of salivation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034096",
+   "kind": "PHENOTYPE",
+   "en": "Anti-phosphatidic acid antibody positivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000992",
+   "kind": "PHENOTYPE",
+   "en": "Cutaneous photosensitivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005764",
+   "kind": "PHENOTYPE",
+   "en": "Polyarticular arthritis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007417",
+   "kind": "PHENOTYPE",
+   "en": "Discoid lupus rash",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005421",
+   "kind": "PHENOTYPE",
+   "en": "Decreased circulating complement C3 concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0045042",
+   "kind": "PHENOTYPE",
+   "en": "Decreased circulating complement C4 concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025300",
+   "kind": "PHENOTYPE",
+   "en": "Malar rash",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-mecp2",
+   "kind": "GENE",
+   "en": "MECP2"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-tnfsf4",
+   "kind": "GENE",
+   "en": "TNFSF4"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-fcgr3b",
+   "kind": "GENE",
+   "en": "FCGR3B"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-il10",
+   "kind": "GENE",
+   "en": "IL10"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-kiaa0319l",
+   "kind": "GENE",
+   "en": "KIAA0319L"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-bank1",
+   "kind": "GENE",
+   "en": "BANK1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-c4a",
+   "kind": "GENE",
+   "en": "C4A"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-fcgr2b",
+   "kind": "GENE",
+   "en": "FCGR2B"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-trex1",
+   "kind": "GENE",
+   "en": "TREX1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-cr2",
+   "kind": "GENE",
+   "en": "CR2"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-stat4",
+   "kind": "GENE",
+   "en": "STAT4"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-jazf1",
+   "kind": "GENE",
+   "en": "JAZF1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ptpn22",
+   "kind": "GENE",
+   "en": "PTPN22"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-pxk",
+   "kind": "GENE",
+   "en": "PXK"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-dnase1",
+   "kind": "GENE",
+   "en": "DNASE1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-irak1",
+   "kind": "GENE",
+   "en": "IRAK1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ighg1",
+   "kind": "GENE",
+   "en": "IGHG1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-spp1",
+   "kind": "GENE",
+   "en": "SPP1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-pdcd1",
+   "kind": "GENE",
+   "en": "PDCD1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-irf5",
+   "kind": "GENE",
+   "en": "IRF5"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-c4b",
+   "kind": "GENE",
+   "en": "C4B"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-tnip1",
+   "kind": "GENE",
+   "en": "TNIP1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ube2l3",
+   "kind": "GENE",
+   "en": "UBE2L3"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ctla4",
+   "kind": "GENE",
+   "en": "CTLA4"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-tnfaip3",
+   "kind": "GENE",
+   "en": "TNFAIP3"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-blk",
+   "kind": "GENE",
+   "en": "BLK"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-hla-drb1",
+   "kind": "GENE",
+   "en": "HLA-DRB1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-itgam",
+   "kind": "GENE",
+   "en": "ITGAM"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ets1",
+   "kind": "GENE",
+   "en": "ETS1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-tlr7",
+   "kind": "GENE",
+   "en": "TLR7"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 430,
+   "to": 436
+  },
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 118,
+   "to": 129
+  },
+  {
+   "doc": "qd-byt-3592-2026",
+   "from": 108,
+   "to": 124
+  }
+ ]
+}

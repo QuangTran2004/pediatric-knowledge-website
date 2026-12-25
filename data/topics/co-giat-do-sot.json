@@ -1,0 +1,406 @@
+{
+ "slug": "co-giat-do-sot",
+ "kind": "DISEASE",
+ "name_vi": "Co giật do sốt",
+ "name_en": "Febrile seizures",
+ "synonyms_vi": [
+  "sốt co giật",
+  "sốt cao co giật"
+ ],
+ "synonyms_en": [
+  "febrile seizure",
+  "febrile convulsions"
+ ],
+ "abbreviations": [
+  "FS"
+ ],
+ "specialties": [
+  "than-kinh-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "co-giat-do-sot:simple.byt",
+   "section": "classification",
+   "dimension": "diagnostic_criteria",
+   "text": "Đơn thuần: trẻ không có bất thường thần kinh, cơn toàn thể, dưới 15 phút. Phức tạp khi có một trong các biểu hiện: cơn cục bộ; kéo dài trên 15 phút; không hồi phục hoàn toàn trong 1 giờ; tái phát trong cùng đợt sốt.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 455 · CO GIẬT DO SỐT › 2. CHẨN ĐOÁN VÀ PHÂN LOẠI › 2.2. Phân loại co giật do sốt",
+   "page": 455,
+   "quote": "Xảy ra ở trẻ không có bất thường hệ thần kinh. […] Cơn co giật toàn thể, thời gian dưới 15 phút […] Co giật cục bộ hoặc khởi phát cục bộ […] Thời gian có giật kéo dài trên 15 phút […] Không phục hồi hoàn toàn chức năng hệ thần kinh trong vòng 1 giờ […] Tái phát các cơn co giật trong đợt sốt",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:se.byt",
+   "section": "classification",
+   "text": "Trạng thái động kinh do sốt: cơn co giật kéo dài trên 30 phút.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 455 · CO GIẬT DO SỐT › 2. CHẨN ĐOÁN VÀ PHÂN LOẠI › 2.2. Phân loại co giật do sốt",
+   "page": 455,
+   "quote": "Trạng thái động kinh do sốt […] Là những cơn co giật kéo dài trên 30 phút.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:conflict.byt",
+   "section": "controversies",
+   "text": "Mâu thuẫn giữa các nguồn: tài liệu của Bộ Y tế ghi có thể đặt vật mềm hay đè lưỡi giữa 2 hàm răng, còn RCH (tờ hướng dẫn cho cha mẹ) dặn không đưa bất cứ thứ gì vào miệng trẻ.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 4. ĐIỀU TRỊ › 4.1. Điều trị trong đợt sốt",
+   "page": 457,
+   "quote": "Trong một số trường hợp có thể đặt vật mềm hay đè lưỡi giữa 2 hàm răng để trẻ không cắn vào lưỡi.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:def.byt",
+   "section": "definition",
+   "text": "Co giật xảy ra ở trẻ 6–60 tháng tuổi trong quá trình mắc một bệnh cấp tính có sốt, không do nhiễm trùng thần kinh, không có tiền sử co giật không sốt và không có dấu hiệu bất thường hệ thần kinh.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 455 · CO GIẬT DO SỐT › 1. ĐẠI CƯƠNG",
+   "page": 455,
+   "quote": "Co giật thường xảy ra ở trẻ từ 6 tháng đến 60 tháng tuổi, các cơn co giật xuất hiện trong quá trình mắc một bệnh cấp tính có sốt, nhưng không phải do nhiễm trùng thần kinh hoặc có các cơn co giật không do sốt trước đó và các dấu hiệu bất thường hệ thần kinh.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:ddx.byt",
+   "section": "differential",
+   "text": "Phân biệt với viêm màng não nhiễm khuẩn, viêm não, hội chứng lỵ, ngộ độc thuốc, rối loạn điện giải, hạ đường máu, chấn thương đầu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 456 · CO GIẬT DO SỐT › 2. CHẨN ĐOÁN VÀ PHÂN LOẠI › 2.2. Phân loại co giật do sốt",
+   "page": 456,
+   "quote": "viêm màng não nhiễm khuẩn, viêm não, hội chứng lỵ, sử dụng một số thuốc (thuốc chống trầm cảm 3 vòng, amphetamine, cocaine), rối loạn điện giải, hạ đường máu hay chấn thương đầu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:acute.byt",
+   "section": "pharm",
+   "dimension": "anticonvulsant",
+   "text": "Cơn kéo dài: diazepam 0,5 mg/kg đường hậu môn hoặc 0,2–0,3 mg/kg tiêm tĩnh mạch chậm; hoặc midazolam 0,1 mg/kg tĩnh mạch chậm. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 4. ĐIỀU TRỊ › 4.1. Điều trị trong đợt sốt",
+   "page": 457,
+   "quote": "Trong trường hợp cơn co giật kéo dài có thể thụt Diazepam 0,5mg/kg theo đường hậu môn hoặc 0,2-0,3mg/kg đường tiêm tĩnh mạch chậm. Hoặc sử dụng Midazolam 0,1mg/kg theo đường tiêm tĩnh mạch chậm.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:fever.byt",
+   "section": "pharm",
+   "dimension": "antipyretic",
+   "text": "Sốt trên 38 °C: paracetamol 15 mg/kg/lần, nhắc lại sau 4–6 giờ nếu còn sốt, không quá 60 mg/kg/24 giờ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 4. ĐIỀU TRỊ › 4.1. Điều trị trong đợt sốt",
+   "page": 457,
+   "quote": "Khi sốt trên 38 […] hạ sốt bằng Paracetamol 15 mg/kg/1 lần, uống hoặc đặt hậu môn, nhắc lại sau 4-6 giờ (nếu vẫn sốt), nhưng không được quá 60 mg/kg/24 h",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:prev.byt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Thuốc kháng động kinh dài hạn thường không được chỉ định; chỉ cân nhắc ở số ít trẻ tái phát thường xuyên hoặc nguy cơ co giật cao.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 4. ĐIỀU TRỊ › 4.2. Điều trị dự phòng ngoài đợt sốt",
+   "page": 457,
+   "quote": "Thuốc kháng động kinh, an thần kinh dùng dài hạn thường không được chỉ định. Một số ít trẻ bị tái phát các cơn co giật thường xuyên hoặc có các yếu tố nguy cơ co giật cao có thể cân nhắc sử dụng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:epil.byt",
+   "section": "prognosis",
+   "text": "Nguy cơ động kinh sau này: khoảng 1% nếu không có yếu tố nguy cơ, 2% nếu có 1 yếu tố, 10% nếu có hơn 1 yếu tố. Yếu tố nguy cơ: gia đình có động kinh, chậm phát triển thần kinh, co giật kéo dài hoặc cục bộ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 5. TIÊN LƯỢNG VÀ TIẾN TRIỂN",
+   "page": 457,
+   "quote": "Nguy cơ mắc động kinh tăng lên nếu gia đình có tiền sử động kinh, chậm phát triển thần kinh, co giật kéo dài hoặc giật cục bộ. […] nếu không có yếu tố nguy cơ khoảng 1%, nếu có 1 yếu tố nguy cơ khoảng 2%, nếu hơn 1 yếu tố nguy cơ khoảng 10%.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:rec.byt",
+   "section": "recurrence",
+   "text": "Nguy cơ tái phát phụ thuộc tuổi khởi phát: 50% ở trẻ 1 tuổi, 30% ở trẻ 2 tuổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 5. TIÊN LƯỢNG VÀ TIẾN TRIỂN",
+   "page": 457,
+   "quote": "cơn giật xuất hiện ở trẻ càng nhỏ nguy cơ tái phát co giật do sốt càng cao (1 tuổi là 50 %; 2 tuổi là 30%)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:when.byt",
+   "section": "warning",
+   "dimension": "referral",
+   "text": "Đưa trẻ tới cơ sở y tế hoặc gọi cấp cứu khi cơn giật quá 10 phút, hoặc sau cơn 30 phút trẻ chưa trở lại bình thường.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 6. TƯ VẤN CHO GIA ĐÌNH",
+   "page": 457,
+   "quote": "Phải đưa trẻ tới cơ sở y tế (hoặc gọi bộ phận cấp cứu) khi cơn giật kéo dài quá 10 phút hoặc sau cơn giật 30 phút trẻ không trở lại bình thường.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:eeg.byt",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Điện não đồ ít có giá trị ở co giật do sốt đơn thuần; có thể chỉ định khi trạng thái động kinh do sốt hoặc co giật do sốt phức hợp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 456 · CO GIẬT DO SỐT › 3. THĂM KHÁM LÂM SÀNG › 3.2. Cận lâm sàng",
+   "page": 456,
+   "quote": "Điện não đồ ít có giá trị ở bệnh nhi bị co giật do sốt đơn thuần. Một số trường hợp khác có chỉ định ghi điện não đồ như: trạng thái động kinh do sốt cao hay co giật do sốt phức hợp.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:lp.byt",
+   "section": "workup",
+   "dimension": "lumbar_puncture",
+   "text": "Chọc dò tủy sống ở trẻ dưới 6 tháng tuổi hoặc nghi nhiễm trùng thần kinh.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 456 · CO GIẬT DO SỐT › 3. THĂM KHÁM LÂM SÀNG › 3.2. Cận lâm sàng",
+   "page": 456,
+   "quote": "Chọc dò tủy sống: với những trẻ dưới 6 tháng tuổi hoặc nghi ngờ có nhiễm trùng thần kinh.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:simple.aap",
+   "section": "classification",
+   "dimension": "diagnostic_criteria",
+   "text": "Đơn thuần: cơn toàn thể ngắn dưới 15 phút, chỉ một lần trong 24 giờ, ở trẻ sốt không có nhiễm khuẩn nội sọ, rối loạn chuyển hóa hay tiền sử co giật không sốt.",
+   "doc": "pmid-18519501",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:epi.aap",
+   "section": "epidemiology",
+   "text": "Là rối loạn co giật thường gặp nhất ở trẻ em, 2–5% trẻ 6–60 tháng tuổi.",
+   "doc": "pmid-18519501",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:simple.rch",
+   "section": "classification",
+   "dimension": "diagnostic_criteria",
+   "text": "Đơn thuần: cơn co cứng – co giật toàn thể, dưới 15 phút, hồi phục hoàn toàn dưới 1 giờ, không tái phát trong cùng đợt bệnh.",
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Assessment › Classification of febrile seizures",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:disc.rch",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Ra viện khi thần kinh trở lại bình thường sau cơn đơn thuần, bệnh gây sốt đã được đánh giá và xử trí; gia đình được hướng dẫn sơ cứu co giật.",
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Management › Consider discharge when",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:gen.rch",
+   "section": "genetics",
+   "text": "Nguy cơ nền khoảng 1/30, tăng lên 1/5 khi có một anh chị em mắc, 1/3 khi cả bố mẹ và một con trước đều từng mắc.",
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Background › Genetics and febrile seizures",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:inv.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Cơn đơn thuần không cần xét nghiệm nào ngoài những gì cần để tìm nguyên nhân sốt; xét nghiệm máu và chụp não thêm có giá trị thấp.",
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:aid.rch",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Sơ cứu khi trẻ co giật: không giữ chặt trẻ, không đưa bất cứ thứ gì vào miệng trẻ (kể cả ngón tay), không cho vào bồn nước để hạ sốt.",
+   "warning": true,
+   "doc": "rch-febrile-factsheet",
+   "locator": "Febrile seizures › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:acute.rch",
+   "section": "pharm",
+   "dimension": "anticonvulsant",
+   "text": "Cắt cơn khi co giật còn tiếp diễn sau 5 phút.",
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:fever.rch",
+   "section": "pharm",
+   "dimension": "antipyretic",
+   "text": "Thuốc hạ sốt không phòng được co giật do sốt.",
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:prev.rch",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Không khuyến cáo điều trị liên tục bằng thuốc kháng động kinh một cách thường quy.",
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:rkfeb2",
+   "section": "prevention",
+   "dimension": "antipyretic",
+   "text": "Thuốc hạ sốt không phòng được co giật do sốt.",
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:red.rch",
+   "section": "warning",
+   "text": "Dấu hiệu gợi ý nhiễm khuẩn thần kinh trung ương: co giật do sốt phức tạp; hội chứng màng não (thóp phồng, cứng gáy, sợ ánh sáng); rối loạn ý thức sau cơn trên 1 giờ.",
+   "warning": true,
+   "doc": "rch-febrile-seizure",
+   "locator": "Febrile seizure › Assessment › Examination",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Các nguồn cùng lấy mốc 15 phút. Mốc tái phát khác nhau: AAP tính trong 24 giờ; Bộ Y tế 2015 và RCH tính trong cùng một đợt sốt hoặc đợt bệnh.",
+   "dim": "diagnostic_criteria"
+  },
+  {
+   "vi": "Về sơ cứu, RCH và NHS (Anh) đều dặn không đưa vật gì vào miệng trẻ; bản 2015 còn cho phép đặt vật mềm hoặc đè lưỡi. Xem mục Vấn đề còn tranh luận.",
+   "dim": "supportive"
+  },
+  {
+   "vi": "Bản 2015 nêu mốc 10 phút để đưa trẻ đi cấp cứu; RCH xử trí cắt cơn từ 5 phút.",
+   "dim": "referral"
+  },
+  {
+   "vi": "Bản 2015 đưa hạ sốt vào phần xử trí; RCH nói rõ thuốc hạ sốt không phòng được cơn giật.",
+   "dim": "antipyretic"
+  },
+  {
+   "vi": "Bản 2015 chọc dò tủy sống ở mọi trẻ dưới 6 tháng; trang RCH không nêu mốc tuổi mà liệt kê các dấu hiệu gợi ý nhiễm khuẩn thần kinh.",
+   "dim": "lumbar_puncture"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "co-giat",
+   "kind": "SIGN",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "co-giat",
+   "kind": "SIGN",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sot",
+   "kind": "SYMPTOM",
+   "vi": "Sốt",
+   "en": "Fever",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "diazepam",
+   "kind": "DRUG",
+   "vi": "Diazepam",
+   "en": "Diazepam",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "paracetamol",
+   "kind": "DRUG",
+   "vi": "Paracetamol",
+   "en": "Acetaminophen (paracetamol)",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 455,
+   "to": 458
+  }
+ ]
+}

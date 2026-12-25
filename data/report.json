@@ -1,0 +1,796 @@
+{
+ "claims": {
+  "PUBLIC": 2762,
+  "RESTRICTED": 2299,
+  "EXCLUDE": 0
+ },
+ "doses": {
+  "PUBLIC": 1032,
+  "RESTRICTED": 21,
+  "EXCLUDE": 0
+ },
+ "reference_values": {
+  "PUBLIC": 84,
+  "RESTRICTED": 143,
+  "EXCLUDE": 0
+ },
+ "images": {
+  "PUBLIC": 3587,
+  "RESTRICTED": 663,
+  "EXCLUDE": 136
+ },
+ "documents": {
+  "PUBLIC": 4453,
+  "RESTRICTED": 37175,
+  "EXCLUDE": 213
+ },
+ "passages": {
+  "published": 22996,
+  "scan": 1397,
+  "glyph": 60,
+  "replaced": 533
+ },
+ "reasons": {
+  "Hình có ghi chú bản quyền riêng hoặc chưa rõ quyền": 136,
+  "Văn bản đã bị rút.": 213
+ },
+ "counts": {
+  "topics": 780,
+  "diseases": 617,
+  "topic_kinds": {
+   "DISEASE": 558,
+   "TREATMENT": 25,
+   "PROCEDURE": 17,
+   "TERM": 8,
+   "LAB": 16,
+   "SIGN": 31,
+   "SYNDROME": 59,
+   "BIOMARKER": 6,
+   "DRUG_CLASS": 5,
+   "COMPLICATION": 11,
+   "IMAGING": 6,
+   "PATHOGEN": 13,
+   "SYMPTOM": 11,
+   "PROGNOSTIC": 4,
+   "MECHANISM": 6,
+   "ANATOMY": 2,
+   "VACCINE": 2
+  },
+  "statements": 5061,
+  "drugs": 371,
+  "doses": 1053,
+  "drugs_with_doses": 339,
+  "reference_values": 227,
+  "rare_diseases": 8083,
+  "signs": 8772,
+  "documents": 41628,
+  "guideline_texts": 39,
+  "images": 4250,
+  "images_hosted": 3587,
+  "specialties": 40,
+  "calculators": 12
+ },
+ "documents_without_date": 807,
+ "specialties": [
+  {
+   "slug": "nhi-khoa-tong-quat",
+   "name_vi": "Nhi khoa tổng quát",
+   "topics": 18,
+   "topics_with_statements": 18,
+   "statements": {
+    "PUBLIC": 53,
+    "RESTRICTED": 47,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 169,
+    "RESTRICTED": 1676,
+    "EXCLUDE": 5
+   },
+   "documents_without_date": 23,
+   "images": 80
+  },
+  {
+   "slug": "so-sinh",
+   "name_vi": "Sơ sinh",
+   "topics": 87,
+   "topics_with_statements": 87,
+   "statements": {
+    "PUBLIC": 369,
+    "RESTRICTED": 256,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 596,
+    "RESTRICTED": 5713,
+    "EXCLUDE": 17
+   },
+   "documents_without_date": 42,
+   "images": 328
+  },
+  {
+   "slug": "cap-cuu-nhi",
+   "name_vi": "Cấp cứu Nhi",
+   "topics": 89,
+   "topics_with_statements": 89,
+   "statements": {
+    "PUBLIC": 309,
+    "RESTRICTED": 349,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 590,
+    "RESTRICTED": 5897,
+    "EXCLUDE": 30
+   },
+   "documents_without_date": 110,
+   "images": 326
+  },
+  {
+   "slug": "hoi-suc-nhi",
+   "name_vi": "Hồi sức tích cực Nhi",
+   "topics": 55,
+   "topics_with_statements": 55,
+   "statements": {
+    "PUBLIC": 229,
+    "RESTRICTED": 187,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 383,
+    "RESTRICTED": 4341,
+    "EXCLUDE": 13
+   },
+   "documents_without_date": 41,
+   "images": 227
+  },
+  {
+   "slug": "truyen-nhiem-nhi",
+   "name_vi": "Truyền nhiễm Nhi",
+   "topics": 146,
+   "topics_with_statements": 146,
+   "statements": {
+    "PUBLIC": 644,
+    "RESTRICTED": 515,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 951,
+    "RESTRICTED": 8166,
+    "EXCLUDE": 28
+   },
+   "documents_without_date": 103,
+   "images": 722
+  },
+  {
+   "slug": "ho-hap-nhi",
+   "name_vi": "Hô hấp Nhi",
+   "topics": 60,
+   "topics_with_statements": 60,
+   "statements": {
+    "PUBLIC": 261,
+    "RESTRICTED": 206,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 356,
+    "RESTRICTED": 3848,
+    "EXCLUDE": 21
+   },
+   "documents_without_date": 32,
+   "images": 272
+  },
+  {
+   "slug": "tim-mach-nhi",
+   "name_vi": "Tim mạch Nhi",
+   "topics": 48,
+   "topics_with_statements": 48,
+   "statements": {
+    "PUBLIC": 113,
+    "RESTRICTED": 148,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 347,
+    "RESTRICTED": 2946,
+    "EXCLUDE": 14
+   },
+   "documents_without_date": 34,
+   "images": 246
+  },
+  {
+   "slug": "tieu-hoa-nhi",
+   "name_vi": "Tiêu hóa Nhi",
+   "topics": 54,
+   "topics_with_statements": 54,
+   "statements": {
+    "PUBLIC": 142,
+    "RESTRICTED": 124,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 405,
+    "RESTRICTED": 3508,
+    "EXCLUDE": 17
+   },
+   "documents_without_date": 35,
+   "images": 194
+  },
+  {
+   "slug": "gan-mat-nhi",
+   "name_vi": "Gan mật Nhi",
+   "topics": 36,
+   "topics_with_statements": 36,
+   "statements": {
+    "PUBLIC": 79,
+    "RESTRICTED": 144,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 254,
+    "RESTRICTED": 2023,
+    "EXCLUDE": 5
+   },
+   "documents_without_date": 23,
+   "images": 138
+  },
+  {
+   "slug": "than-nhi",
+   "name_vi": "Thận Nhi",
+   "topics": 58,
+   "topics_with_statements": 58,
+   "statements": {
+    "PUBLIC": 144,
+    "RESTRICTED": 178,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 345,
+    "RESTRICTED": 3521,
+    "EXCLUDE": 10
+   },
+   "documents_without_date": 32,
+   "images": 264
+  },
+  {
+   "slug": "noi-tiet-nhi",
+   "name_vi": "Nội tiết Nhi",
+   "topics": 34,
+   "topics_with_statements": 34,
+   "statements": {
+    "PUBLIC": 100,
+    "RESTRICTED": 102,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 268,
+    "RESTRICTED": 2352,
+    "EXCLUDE": 9
+   },
+   "documents_without_date": 25,
+   "images": 158
+  },
+  {
+   "slug": "dai-thao-duong-chuyen-hoa",
+   "name_vi": "Đái tháo đường và rối loạn chuyển hóa",
+   "topics": 41,
+   "topics_with_statements": 41,
+   "statements": {
+    "PUBLIC": 84,
+    "RESTRICTED": 178,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 282,
+    "RESTRICTED": 2254,
+    "EXCLUDE": 5
+   },
+   "documents_without_date": 20,
+   "images": 157
+  },
+  {
+   "slug": "huyet-hoc-nhi",
+   "name_vi": "Huyết học Nhi",
+   "topics": 50,
+   "topics_with_statements": 50,
+   "statements": {
+    "PUBLIC": 189,
+    "RESTRICTED": 125,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 323,
+    "RESTRICTED": 2929,
+    "EXCLUDE": 16
+   },
+   "documents_without_date": 30,
+   "images": 238
+  },
+  {
+   "slug": "ung-thu-nhi",
+   "name_vi": "Ung thư Nhi",
+   "topics": 31,
+   "topics_with_statements": 31,
+   "statements": {
+    "PUBLIC": 137,
+    "RESTRICTED": 81,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 224,
+    "RESTRICTED": 2029,
+    "EXCLUDE": 4
+   },
+   "documents_without_date": 20,
+   "images": 183
+  },
+  {
+   "slug": "di-ung-mien-dich",
+   "name_vi": "Dị ứng và miễn dịch Nhi",
+   "topics": 29,
+   "topics_with_statements": 29,
+   "statements": {
+    "PUBLIC": 139,
+    "RESTRICTED": 131,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 223,
+    "RESTRICTED": 1800,
+    "EXCLUDE": 5
+   },
+   "documents_without_date": 25,
+   "images": 102
+  },
+  {
+   "slug": "thap-khop-nhi",
+   "name_vi": "Thấp khớp Nhi",
+   "topics": 25,
+   "topics_with_statements": 25,
+   "statements": {
+    "PUBLIC": 76,
+    "RESTRICTED": 55,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 158,
+    "RESTRICTED": 1305,
+    "EXCLUDE": 1
+   },
+   "documents_without_date": 19,
+   "images": 121
+  },
+  {
+   "slug": "than-kinh-nhi",
+   "name_vi": "Thần kinh Nhi",
+   "topics": 78,
+   "topics_with_statements": 78,
+   "statements": {
+    "PUBLIC": 229,
+    "RESTRICTED": 245,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 539,
+    "RESTRICTED": 5117,
+    "EXCLUDE": 19
+   },
+   "documents_without_date": 43,
+   "images": 331
+  },
+  {
+   "slug": "ngoai-than-kinh-nhi",
+   "name_vi": "Ngoại thần kinh Nhi",
+   "topics": 14,
+   "topics_with_statements": 14,
+   "statements": {
+    "PUBLIC": 25,
+    "RESTRICTED": 30,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 125,
+    "RESTRICTED": 1103,
+    "EXCLUDE": 6
+   },
+   "documents_without_date": 9,
+   "images": 86
+  },
+  {
+   "slug": "y-hoc-phat-trien",
+   "name_vi": "Y học phát triển Nhi",
+   "topics": 15,
+   "topics_with_statements": 15,
+   "statements": {
+    "PUBLIC": 65,
+    "RESTRICTED": 36,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 159,
+    "RESTRICTED": 1786,
+    "EXCLUDE": 6
+   },
+   "documents_without_date": 10,
+   "images": 66
+  },
+  {
+   "slug": "hanh-vi-suc-khoe-tam-than",
+   "name_vi": "Hành vi và sức khỏe tâm thần Nhi",
+   "topics": 22,
+   "topics_with_statements": 22,
+   "statements": {
+    "PUBLIC": 61,
+    "RESTRICTED": 51,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 164,
+    "RESTRICTED": 1783,
+    "EXCLUDE": 4
+   },
+   "documents_without_date": 11,
+   "images": 28
+  },
+  {
+   "slug": "di-truyen-hoc-gen",
+   "name_vi": "Di truyền và y học hệ gen Nhi",
+   "topics": 52,
+   "topics_with_statements": 52,
+   "statements": {
+    "PUBLIC": 79,
+    "RESTRICTED": 233,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 436,
+    "RESTRICTED": 3496,
+    "EXCLUDE": 8
+   },
+   "documents_without_date": 28,
+   "images": 296
+  },
+  {
+   "slug": "benh-hiem",
+   "name_vi": "Bệnh hiếm và bệnh mồ côi",
+   "topics": 86,
+   "topics_with_statements": 86,
+   "statements": {
+    "PUBLIC": 114,
+    "RESTRICTED": 365,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 655,
+    "RESTRICTED": 4393,
+    "EXCLUDE": 7
+   },
+   "documents_without_date": 47,
+   "images": 501
+  },
+  {
+   "slug": "dinh-duong-nhi",
+   "name_vi": "Dinh dưỡng Nhi",
+   "topics": 32,
+   "topics_with_statements": 32,
+   "statements": {
+    "PUBLIC": 86,
+    "RESTRICTED": 62,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 209,
+    "RESTRICTED": 2322,
+    "EXCLUDE": 6
+   },
+   "documents_without_date": 11,
+   "images": 98
+  },
+  {
+   "slug": "tang-truong-phat-trien",
+   "name_vi": "Tăng trưởng và phát triển",
+   "topics": 12,
+   "topics_with_statements": 12,
+   "statements": {
+    "PUBLIC": 30,
+    "RESTRICTED": 25,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 82,
+    "RESTRICTED": 964,
+    "EXCLUDE": 5
+   },
+   "documents_without_date": 5,
+   "images": 33
+  },
+  {
+   "slug": "da-lieu-nhi",
+   "name_vi": "Da liễu Nhi",
+   "topics": 37,
+   "topics_with_statements": 37,
+   "statements": {
+    "PUBLIC": 112,
+    "RESTRICTED": 153,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 247,
+    "RESTRICTED": 2041,
+    "EXCLUDE": 11
+   },
+   "documents_without_date": 28,
+   "images": 175
+  },
+  {
+   "slug": "nhan-khoa-nhi",
+   "name_vi": "Nhãn khoa Nhi",
+   "topics": 16,
+   "topics_with_statements": 16,
+   "statements": {
+    "PUBLIC": 38,
+    "RESTRICTED": 44,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 126,
+    "RESTRICTED": 1000,
+    "EXCLUDE": 6
+   },
+   "documents_without_date": 10,
+   "images": 83
+  },
+  {
+   "slug": "tai-mui-hong-nhi",
+   "name_vi": "Tai Mũi Họng Nhi",
+   "topics": 33,
+   "topics_with_statements": 33,
+   "statements": {
+    "PUBLIC": 95,
+    "RESTRICTED": 91,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 209,
+    "RESTRICTED": 2092,
+    "EXCLUDE": 12
+   },
+   "documents_without_date": 30,
+   "images": 86
+  },
+  {
+   "slug": "rang-ham-mat-nhi",
+   "name_vi": "Răng Hàm Mặt Nhi",
+   "topics": 11,
+   "topics_with_statements": 11,
+   "statements": {
+    "PUBLIC": 20,
+    "RESTRICTED": 23,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 82,
+    "RESTRICTED": 719,
+    "EXCLUDE": 4
+   },
+   "documents_without_date": 4,
+   "images": 34
+  },
+  {
+   "slug": "ngoai-nhi",
+   "name_vi": "Ngoại Nhi",
+   "topics": 41,
+   "topics_with_statements": 41,
+   "statements": {
+    "PUBLIC": 74,
+    "RESTRICTED": 136,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 320,
+    "RESTRICTED": 2942,
+    "EXCLUDE": 14
+   },
+   "documents_without_date": 36,
+   "images": 254
+  },
+  {
+   "slug": "chinh-hinh-nhi",
+   "name_vi": "Chấn thương chỉnh hình Nhi",
+   "topics": 25,
+   "topics_with_statements": 25,
+   "statements": {
+    "PUBLIC": 67,
+    "RESTRICTED": 64,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 185,
+    "RESTRICTED": 1387,
+    "EXCLUDE": 4
+   },
+   "documents_without_date": 27,
+   "images": 160
+  },
+  {
+   "slug": "tiet-nieu-nhi",
+   "name_vi": "Tiết niệu Nhi",
+   "topics": 16,
+   "topics_with_statements": 16,
+   "statements": {
+    "PUBLIC": 22,
+    "RESTRICTED": 54,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 125,
+    "RESTRICTED": 1114,
+    "EXCLUDE": 3
+   },
+   "documents_without_date": 19,
+   "images": 77
+  },
+  {
+   "slug": "chan-thuong-bong",
+   "name_vi": "Chấn thương và bỏng Nhi",
+   "topics": 12,
+   "topics_with_statements": 12,
+   "statements": {
+    "PUBLIC": 14,
+    "RESTRICTED": 36,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 84,
+    "RESTRICTED": 1037,
+    "EXCLUDE": 5
+   },
+   "documents_without_date": 17,
+   "images": 14
+  },
+  {
+   "slug": "phuc-hoi-chuc-nang-nhi",
+   "name_vi": "Phục hồi chức năng Nhi",
+   "topics": 9,
+   "topics_with_statements": 9,
+   "statements": {
+    "PUBLIC": 20,
+    "RESTRICTED": 15,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 58,
+    "RESTRICTED": 543,
+    "EXCLUDE": 2
+   },
+   "documents_without_date": 8,
+   "images": 48
+  },
+  {
+   "slug": "cham-soc-giam-nhe-nhi",
+   "name_vi": "Chăm sóc giảm nhẹ Nhi",
+   "topics": 4,
+   "topics_with_statements": 4,
+   "statements": {
+    "PUBLIC": 6,
+    "RESTRICTED": 6,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 27,
+    "RESTRICTED": 336,
+    "EXCLUDE": 0
+   },
+   "documents_without_date": 1,
+   "images": 3
+  },
+  {
+   "slug": "y-hoc-vi-thanh-nien",
+   "name_vi": "Y học vị thành niên",
+   "topics": 17,
+   "topics_with_statements": 17,
+   "statements": {
+    "PUBLIC": 11,
+    "RESTRICTED": 45,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 121,
+    "RESTRICTED": 1355,
+    "EXCLUDE": 5
+   },
+   "documents_without_date": 15,
+   "images": 66
+  },
+  {
+   "slug": "du-phong-tiem-chung",
+   "name_vi": "Nhi khoa dự phòng và tiêm chủng",
+   "topics": 18,
+   "topics_with_statements": 18,
+   "statements": {
+    "PUBLIC": 86,
+    "RESTRICTED": 59,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 128,
+    "RESTRICTED": 1985,
+    "EXCLUDE": 9
+   },
+   "documents_without_date": 8,
+   "images": 133
+  },
+  {
+   "slug": "doc-chat-hoc-nhi",
+   "name_vi": "Độc chất học Nhi",
+   "topics": 38,
+   "topics_with_statements": 38,
+   "statements": {
+    "PUBLIC": 116,
+    "RESTRICTED": 88,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 145,
+    "RESTRICTED": 1283,
+    "EXCLUDE": 7
+   },
+   "documents_without_date": 37,
+   "images": 61
+  },
+  {
+   "slug": "duoc-lam-sang-nhi",
+   "name_vi": "Dược lâm sàng Nhi",
+   "topics": 15,
+   "topics_with_statements": 15,
+   "statements": {
+    "PUBLIC": 23,
+    "RESTRICTED": 20,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 78,
+    "RESTRICTED": 1352,
+    "EXCLUDE": 2
+   },
+   "documents_without_date": 7,
+   "images": 36
+  },
+  {
+   "slug": "chan-doan-hinh-anh-nhi",
+   "name_vi": "Chẩn đoán hình ảnh Nhi",
+   "topics": 8,
+   "topics_with_statements": 8,
+   "statements": {
+    "PUBLIC": 15,
+    "RESTRICTED": 4,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 39,
+    "RESTRICTED": 822,
+    "EXCLUDE": 1
+   },
+   "documents_without_date": 0,
+   "images": 38
+  },
+  {
+   "slug": "xet-nghiem-giai-phau-benh",
+   "name_vi": "Xét nghiệm và giải phẫu bệnh Nhi",
+   "topics": 15,
+   "topics_with_statements": 15,
+   "statements": {
+    "PUBLIC": 17,
+    "RESTRICTED": 11,
+    "EXCLUDE": 0
+   },
+   "documents": {
+    "PUBLIC": 24,
+    "RESTRICTED": 795,
+    "EXCLUDE": 0
+   },
+   "documents_without_date": 1,
+   "images": 6
+  }
+ ]
+}

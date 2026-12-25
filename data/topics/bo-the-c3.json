@@ -1,0 +1,49 @@
+{
+ "slug": "bo-the-c3",
+ "kind": "BIOMARKER",
+ "name_vi": "Bổ thể C3",
+ "name_en": "Complement C3",
+ "synonyms_vi": [
+  "C3 huyết thanh"
+ ],
+ "specialties": [
+  "than-nhi",
+  "di-ung-mien-dich"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "bo-the-c3:gp1",
+   "section": "differential",
+   "text": "Bệnh thận IgA: C3 máu bình thường, đái máu thường xuất hiện dưới 5 ngày sau viêm họng.",
+   "doc": "qd-byt-2388-2024",
+   "locator": "tr. 164 · VIÊM CẦU THẬN THỨ PHÁT SAU NHIỄM TRÙNG › 4. CHẨN ĐOÁN › 4.2. Chẩn đoán phân biệt",
+   "page": 164,
+   "quote": "Bệnh thận IgA: triệu chứng xuất hiện sau đợt viêm họng sớm hơn (thường dưới 5 ngày), tiền sử có nhiều đợt đái máu đại thể, C3 máu bình thường",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bo-the-c3:gp2",
+   "section": "labs",
+   "text": "Viêm cầu thận cấp sau nhiễm trùng: nồng độ bổ thể có thể giảm, hiệu giá kháng thể kháng liên cầu có thể tăng.",
+   "doc": "qd-byt-2388-2024",
+   "locator": "tr. 164 · VIÊM CẦU THẬN THỨ PHÁT SAU NHIỄM TRÙNG › 3. LÂM SÀNG VÀ CẬN LÂM SÀNG › 3.2. Cận lâm sàng",
+   "page": 164,
+   "quote": "Xét nghiệm miễn dịch: có thể giảm nồng độ bổ thể, tăng hiệu giá kháng thể kháng liên cầu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "do-bao-hoa-oxy",
+ "kind": "LAB",
+ "name_vi": "Độ bão hòa oxy máu",
+ "name_en": "Oxygen saturation",
+ "synonyms_vi": [
+  "SpO2"
+ ],
+ "synonyms_en": [
+  "SpO2",
+  "pulse oximetry"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "do-bao-hoa-oxy:gp1",
+   "section": "treatment_goals",
+   "text": "Trẻ sơ sinh đang thở oxy: duy trì SpO₂ 90–95% ở trẻ non tháng, 92–96% ở trẻ đủ tháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 154 · BÀI 14 SUY HÔ HẤP SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.1. Nguyên tắc chăm sóc và điều trị › 4.1.4. Các phương pháp hỗ trợ hô hấp",
+   "page": 154,
+   "quote": "Duy trì SpO2 90-95% đối với trẻ non tháng và SpO2 92-96% đối với trẻ đủ tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "do-bao-hoa-oxy:gp3",
+   "section": "monitoring",
+   "text": "Cơn hen cấp ở trẻ nhỏ: đo độ bão hòa oxy để đánh giá mức độ và theo dõi diễn biến nặng.",
+   "doc": "qd-byt-4888-2016",
+   "locator": "tr. 14 · ĐIỀU TRỊ NGOẠI TRÚ",
+   "page": 14,
+   "quote": "Đo độ bão hòa oxy: cần thiết để theo dõi, đánh giá mức độ cơn hen cấp và diễn biến nặng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "do-bao-hoa-oxy:gp2",
+   "section": "warning",
+   "text": "SpO₂ dưới 90% là một dấu hiệu của viêm phổi nặng ở trẻ em.",
+   "warning": true,
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 4 · HƯỚNG DAN XỬ TRÍ VIEM PHOI CỘNG ĐÔNG Ở TRE EM",
+   "page": 4,
+   "quote": "Chẩn đoán viêm phổi nặng khi trẻ có dấu hiệu của viêm phổi kèm theo ít nhất một trong các dấu hiệu sau : - Dấu hiệu toàn thân nặng : + Bỏ bú hoặc không uống được. + Rối loạn tri giác: lơ mơ hoặc hôn mê. + Co giật. - Dấu hiệu suy hô hấp nặng (thở rên, rút lõm lồng ngực rat nặng). - Tím tái hoặc SpO, < 90%",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "tim-bam-sinh",
+   "kind": "DISEASE",
+   "vi": "Bệnh tim bẩm sinh",
+   "en": "Congenital heart disease",
+   "curated": true
+  }
+ ]
+}

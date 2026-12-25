@@ -1,0 +1,131 @@
+{
+ "slug": "levetiracetam",
+ "name_vi": "Levetiracetam",
+ "name_en": "Levetiracetam",
+ "synonyms_en": [
+  "Keppra"
+ ],
+ "class_vi": "Thuốc chống động kinh",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-483a42b9-c8f3-4f8b-98be-fcac5ab23c7c",
+ "doses": [
+  {
+   "key": "levetiracetam:m1",
+   "indication": "Cơn khởi phát cục bộ – liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 182,
+   "age": "1 đến dưới 6 tháng",
+   "basis": "PER_DAY",
+   "low": 14,
+   "high": 14,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily_per_kg": 42,
+   "max_note": "Tăng dần mỗi 2 tuần đến liều khuyến cáo 42 mg/kg/ngày.",
+   "doc": "spl-483a42b9-c8f3-4f8b-98be-fcac5ab23c7c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosing for Partial-Onset Seizures",
+   "quote": "Initiate treatment with a daily dose of 14 mg/kg in 2 divided doses (7 mg/kg twice daily). Increase the daily dose every 2 weeks by increments of 14 mg/kg to the recommended daily dose of 42 mg/kg (21 mg/kg twice daily).",
+   "quote_lang": "en"
+  },
+  {
+   "key": "levetiracetam:m6",
+   "indication": "Cơn khởi phát cục bộ – liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 183,
+   "age_max_days": 1460,
+   "age": "6 tháng đến dưới 4 tuổi",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 20,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily_per_kg": 50,
+   "max_note": "Tăng sau 2 tuần đến liều khuyến cáo 50 mg/kg/ngày.",
+   "doc": "spl-483a42b9-c8f3-4f8b-98be-fcac5ab23c7c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosing for Partial-Onset Seizures",
+   "quote": "Initiate treatment with a daily dose of 20 mg/kg in 2 divided doses (10 mg/kg twice daily). Increase the daily dose in 2 weeks by an increment of 20 mg/kg to the recommended daily dose of 50 mg/kg (25 mg/kg twice daily).",
+   "quote_lang": "en"
+  },
+  {
+   "key": "levetiracetam:y4",
+   "indication": "Cơn khởi phát cục bộ – liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 1461,
+   "age_max_days": 5843,
+   "age": "4 đến dưới 16 tuổi",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 20,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily": 3000,
+   "max_unit": "mg",
+   "max_daily_per_kg": 60,
+   "max_note": "Tăng mỗi 2 tuần đến liều khuyến cáo 60 mg/kg/ngày; liều hằng ngày cao nhất 3000 mg.",
+   "doc": "spl-483a42b9-c8f3-4f8b-98be-fcac5ab23c7c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosing for Partial-Onset Seizures",
+   "quote": "Initiate treatment with a daily dose of 20 mg/kg in 2 divided doses (10 mg/kg twice daily). Increase the daily dose every 2 weeks by increments of 20 mg/kg to the recommended daily dose of 60 mg/kg (30 mg/kg twice daily). […] The maximum daily dose was 3000 mg/day.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "levetiracetam:vnneom",
+   "indication": "Co giật sơ sinh, liều duy trì",
+   "route": "Tiêm tĩnh mạch chậm hoặc uống",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_DAY",
+   "low": 40,
+   "high": 60,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 387 · BÀI 40 CO GIẬT Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 387,
+   "quote": "Levetiracetam 40 mg/kg, sau đó 20 mg/kg tiêm tĩnh mạch chậm nếu cần, duy trì 40- 60 mg/kg/ngày tiêm tĩnh mạch chậm hoặc đường uống chia 3 lần/ngày",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:levetiracetam:moa",
+   "section": "drug_mechanism",
+   "text": "Cơ chế chính xác chưa rõ; vị trí gắn là protein túi synap SV2A.",
+   "doc": "spl-483a42b9-c8f3-4f8b-98be-fcac5ab23c7c",
+   "locator": "12 CLINICAL PHARMACOLOGY › 12.1 Mechanism of Action",
+   "quote": "The precise mechanism(s) by which levetiracetam exerts its antiepileptic effect is unknown. […] this binding site is the synaptic vesicle protein SV2A",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:levetiracetam:ren",
+   "section": "drug_renal",
+   "text": "Phải cá thể hóa liều theo chức năng thận.",
+   "warning": true,
+   "doc": "spl-483a42b9-c8f3-4f8b-98be-fcac5ab23c7c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Dosage Adjustments in Adult Patients with Renal Impairment",
+   "quote": "dosing must be individualized according to the patient’s renal function status",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  }
+ ]
+}

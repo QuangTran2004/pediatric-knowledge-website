@@ -1,0 +1,84 @@
+{
+ "slug": "spironolacton",
+ "name_vi": "Spironolacton",
+ "name_en": "Spironolactone",
+ "class_vi": "Lợi tiểu giữ kali, kháng aldosteron",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "label": "spl-5a203ae4-0ed1-0099-e063-6294a90abc85",
+ "doses": [
+  {
+   "key": "spironolacton:bytst",
+   "indication": "Suy tim",
+   "route": "Uống, cách nhau 12 giờ",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 300 · VIÊM MỦ MÀNG NGOÀI TIM › 2. NGUYÊN NHÂN › 3.2. Cận lâm sàng › 4.1.2. Các thuốc khác › 4.1.2.1. Lợi tiểu (khi có dấu hiệu suy tim hoặc ép tim)",
+   "page": 300,
+   "quote": "Spironolactone: 2mg/kg/24 giờ, uống chia 2 lần, cách nhau 12 giờ",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "spironolacton:bytth",
+   "indication": "Phù không thuyên giảm trong hội chứng thận hư, phối hợp furosemid",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 1,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 429 · HỘI CHỨNG THẬN HƯ TIÊN PHÁT Ở TRẺ EM › 4. ĐIỀU TRỊ › 4.2 . Điều trị hỗ trợ",
+   "page": 429,
+   "quote": "Chỉ định dùng lợi tiểu kéo dài trên bệnh nhân phù không thuyên giảm: Kết hợp Furosemide 1-2 mg/kg/ OM hoặc chia 2 lần và Spironolactone 1- 2mg/kg/24 giờ hoặc Bumetanide 25-50 µg/kg (tối đa 3 mg) hàng ngày có thể tăng 8-12h",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:spironolacton:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA: an toàn và hiệu quả ở trẻ em chưa được xác lập, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-5a203ae4-0ed1-0099-e063-6294a90abc85",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Safety and effectiveness in pediatric patients have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:spironolacton:inte2",
+   "section": "drug_interaction",
+   "text": "Dùng cùng kali hoặc thuốc làm tăng kali có thể gây tăng kali máu nặng.",
+   "warning": true,
+   "doc": "spl-5a203ae4-0ed1-0099-e063-6294a90abc85",
+   "locator": "7 DRUG INTERACTIONS › 7.1 Drugs and Supplements Increasing Serum Potassium",
+   "quote": "Concomitant administration of spironolactone oral suspension with potassium supplementation or drugs that can increase potassium may lead to severe hyperkalemia.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:spironolacton:prec1",
+   "section": "drug_precaution",
+   "text": "Không khuyến cáo dùng để điều trị tăng huyết áp ở trẻ em do tác dụng kháng androgen, giống progesteron và estrogen.",
+   "warning": true,
+   "doc": "spl-5a203ae4-0ed1-0099-e063-6294a90abc85",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Spironolactone oral suspension is not recommended for the treatment of hypertension in pediatric patients because of the potential risks associated with the antiandrogenic, progestogenic, and estrogenic properties of spironolactone in pediatric patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

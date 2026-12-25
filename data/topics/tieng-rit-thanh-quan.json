@@ -1,0 +1,56 @@
+{
+ "slug": "tieng-rit-thanh-quan",
+ "kind": "SIGN",
+ "name_vi": "Tiếng rít thanh quản",
+ "name_en": "Stridor",
+ "synonyms_vi": [
+  "thở rít",
+  "thở rít thanh quản"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "cap-cuu-nhi",
+  "tai-mui-hong-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tieng-rit-thanh-quan:ab225101",
+   "section": "definition",
+   "text": "Âm thở bất thường, cao, do đường thở hẹp; báo hiệu tắc đường thở trên đáng kể, rõ nhất thì hít vào.",
+   "warning": true,
+   "doc": "pmid-30252251",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieng-rit-thanh-quan:ab22514",
+   "section": "etiology",
+   "text": "Nguyên nhân: dị tật bẩm sinh, tắc nghẽn đe dọa tính mạng hoặc nhiễm trùng cấp.",
+   "warning": true,
+   "doc": "pmid-30252251",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-thanh-khi-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm thanh khí phế quản cấp",
+   "en": "Croup",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "phan-ve",
+   "kind": "DISEASE",
+   "vi": "Phản vệ",
+   "en": "Anaphylaxis",
+   "curated": true
+  }
+ ]
+}

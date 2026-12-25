@@ -1,0 +1,47 @@
+{
+ "slug": "hba1c",
+ "kind": "BIOMARKER",
+ "name_vi": "HbA1c",
+ "name_en": "Glycated hemoglobin",
+ "synonyms_en": [
+  "hemoglobin A1c"
+ ],
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "xet-nghiem-giai-phau-benh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "hba1c:gp1",
+   "section": "labs",
+   "text": "HbA1c dưới 6,5% chưa loại trừ được đái tháo đường ở trẻ em.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.1. Tiêu chuẩn chẩn đoán ĐTĐ dựa vào 1 trong 4 tiêu chí sau đây:",
+   "page": 10,
+   "quote": "Vai trò của HbA1C trong chẩn đoán ĐTĐ típ 1 ở trẻ em không rõ ràng, nếu HbA1C < 6,5% cũng chưa loại trừ được ĐTĐ ở trẻ em.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hba1c:gp2",
+   "section": "labs",
+   "text": "HbA1c không phù hợp để chẩn đoán đái tháo đường ở trẻ dưới 6 tháng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 111 · EIF2S3, EIF2AK3, FOXP3, GATA4, GATA6, GCK, GLIS3, HNF1B, IER3IP1, IL2RA, INSR, LPL, LRBA, NEUROD1, NEUROG3, NKX2‐2, PDX1, PTF1A, RFX6, SLC2A2, SLC19A2, STAT3, WFS1 › 3. CHẨN ĐOÁN › 3.2. Cận lâm sàng",
+   "page": 111,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "dai-thao-duong-typ-1",
+   "kind": "DISEASE",
+   "vi": "Đái tháo đường týp 1",
+   "en": "Type 1 diabetes mellitus",
+   "curated": true
+  }
+ ]
+}

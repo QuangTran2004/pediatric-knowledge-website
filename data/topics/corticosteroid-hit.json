@@ -1,0 +1,35 @@
+{
+ "slug": "corticosteroid-hit",
+ "kind": "DRUG_CLASS",
+ "name_vi": "Corticosteroid dạng hít",
+ "name_en": "Inhaled corticosteroid",
+ "abbreviations": [
+  "ICS"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "duoc-lam-sang-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "corticosteroid-hit:ab18582",
+   "section": "treatment_goals",
+   "text": "Dùng đều đặn làm giảm triệu chứng hen, giảm tăng đáp ứng phế quản, giảm nguy cơ cơn nặng và cải thiện chất lượng sống.",
+   "doc": "pmid-29261858",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  }
+ ]
+}

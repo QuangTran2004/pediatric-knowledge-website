@@ -1,0 +1,51 @@
+{
+ "slug": "escitalopram",
+ "name_vi": "Escitalopram",
+ "name_en": "Escitalopram",
+ "class_vi": "Ức chế tái thu hồi serotonin",
+ "group": "Tâm thần",
+ "group_order": 17,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo tăng ý nghĩ và hành vi tự sát ở trẻ em và người trẻ.",
+ "label": "spl-ba60c357-8e61-4a3d-b1dc-25602dbbfc2a",
+ "doses": [
+  {
+   "key": "escitalopram:mdd",
+   "indication": "Trầm cảm nặng",
+   "route": "Uống",
+   "age_min_days": 4383,
+   "age_max_days": 6574,
+   "age": "Từ 12 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định khuyến cáo; mức tăng xem nhãn.",
+   "doc": "spl-ba60c357-8e61-4a3d-b1dc-25602dbbfc2a",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Major Depressive Disorder",
+   "quote": "Pediatric Patients 12 years of age and older The recommended dosage of escitalopram oral solution in pediatric patients 12 years of age and older is 10 mg once daily.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "escitalopram:gad",
+   "indication": "Rối loạn lo âu lan tỏa, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 2557,
+   "age_max_days": 6574,
+   "age": "Từ 7 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều khởi đầu cố định; mức tăng xem nhãn.",
+   "doc": "spl-ba60c357-8e61-4a3d-b1dc-25602dbbfc2a",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Generalized Anxiety Disorder",
+   "quote": "The recommended starting dosage of escitalopram oral solution for pediatric patients ages 7 years of age and older is 10 mg once daily.",
+   "quote_lang": "en"
+  }
+ ]
+}

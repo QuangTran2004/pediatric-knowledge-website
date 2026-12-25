@@ -1,0 +1,511 @@
+{
+ "sections": [
+  {
+   "key": "definition",
+   "vi": "Định nghĩa",
+   "group": "overview"
+  },
+  {
+   "key": "history",
+   "vi": "Lịch sử",
+   "group": "overview"
+  },
+  {
+   "key": "classification",
+   "vi": "Phân loại",
+   "group": "overview"
+  },
+  {
+   "key": "epidemiology",
+   "vi": "Dịch tễ học",
+   "group": "overview"
+  },
+  {
+   "key": "etiology",
+   "vi": "Nguyên nhân",
+   "group": "overview"
+  },
+  {
+   "key": "risk",
+   "vi": "Yếu tố nguy cơ",
+   "group": "overview"
+  },
+  {
+   "key": "anatomy",
+   "vi": "Giải phẫu liên quan",
+   "group": "mechanism"
+  },
+  {
+   "key": "physiology",
+   "vi": "Sinh lý bình thường",
+   "group": "mechanism"
+  },
+  {
+   "key": "development",
+   "vi": "Sinh lý phát triển",
+   "group": "mechanism"
+  },
+  {
+   "key": "pathogenesis",
+   "vi": "Bệnh sinh",
+   "group": "mechanism"
+  },
+  {
+   "key": "pathophysiology",
+   "vi": "Sinh lý bệnh",
+   "group": "mechanism"
+  },
+  {
+   "key": "molecular",
+   "vi": "Cơ chế phân tử và tế bào",
+   "group": "mechanism"
+  },
+  {
+   "key": "genetics",
+   "vi": "Cơ sở di truyền",
+   "group": "mechanism"
+  },
+  {
+   "key": "clinical",
+   "vi": "Biểu hiện lâm sàng",
+   "group": "clinical"
+  },
+  {
+   "key": "symptoms",
+   "vi": "Triệu chứng cơ năng",
+   "group": "clinical"
+  },
+  {
+   "key": "signs",
+   "vi": "Dấu hiệu thực thể",
+   "group": "clinical"
+  },
+  {
+   "key": "age_presentation",
+   "vi": "Biểu hiện theo lứa tuổi",
+   "group": "clinical"
+  },
+  {
+   "key": "warning",
+   "vi": "Dấu hiệu cảnh báo",
+   "group": "clinical"
+  },
+  {
+   "key": "criteria",
+   "vi": "Tiêu chuẩn chẩn đoán",
+   "group": "diagnosis"
+  },
+  {
+   "key": "differential",
+   "vi": "Chẩn đoán phân biệt",
+   "group": "diagnosis"
+  },
+  {
+   "key": "labs",
+   "vi": "Xét nghiệm",
+   "group": "diagnosis"
+  },
+  {
+   "key": "imaging",
+   "vi": "Chẩn đoán hình ảnh",
+   "group": "diagnosis"
+  },
+  {
+   "key": "histology",
+   "vi": "Mô bệnh học",
+   "group": "diagnosis"
+  },
+  {
+   "key": "workup",
+   "vi": "Quy trình chẩn đoán",
+   "group": "diagnosis"
+  },
+  {
+   "key": "admission",
+   "vi": "Chỉ định nhập viện, chuyển tuyến",
+   "group": "treatment"
+  },
+  {
+   "key": "treatment_goals",
+   "vi": "Mục tiêu và nguyên tắc điều trị",
+   "group": "treatment"
+  },
+  {
+   "key": "nonpharm",
+   "vi": "Điều trị không dùng thuốc",
+   "group": "treatment"
+  },
+  {
+   "key": "pharm",
+   "vi": "Điều trị bằng thuốc",
+   "group": "treatment"
+  },
+  {
+   "key": "procedure",
+   "vi": "Can thiệp và phẫu thuật",
+   "group": "treatment"
+  },
+  {
+   "key": "monitoring",
+   "vi": "Theo dõi",
+   "group": "treatment"
+  },
+  {
+   "key": "discharge",
+   "vi": "Tiêu chuẩn ra viện",
+   "group": "treatment"
+  },
+  {
+   "key": "complications",
+   "vi": "Biến chứng",
+   "group": "outcome"
+  },
+  {
+   "key": "prognosis",
+   "vi": "Tiên lượng",
+   "group": "outcome"
+  },
+  {
+   "key": "recurrence",
+   "vi": "Tái phát",
+   "group": "outcome"
+  },
+  {
+   "key": "prevention",
+   "vi": "Phòng bệnh",
+   "group": "outcome"
+  },
+  {
+   "key": "followup",
+   "vi": "Tái khám",
+   "group": "outcome"
+  },
+  {
+   "key": "longterm",
+   "vi": "Kết cục lâu dài",
+   "group": "outcome"
+  },
+  {
+   "key": "controversies",
+   "vi": "Vấn đề còn tranh luận",
+   "group": "research"
+  },
+  {
+   "key": "gaps",
+   "vi": "Khoảng trống nghiên cứu",
+   "group": "research"
+  },
+  {
+   "key": "latest",
+   "vi": "Tiến bộ gần đây",
+   "group": "research"
+  }
+ ],
+ "groups": {
+  "overview": "Kiến thức nền tảng",
+  "mechanism": "Cơ chế bệnh",
+  "clinical": "Lâm sàng",
+  "diagnosis": "Chẩn đoán",
+  "treatment": "Điều trị",
+  "outcome": "Diễn biến và phòng bệnh",
+  "research": "Vấn đề nghiên cứu"
+ },
+ "dimensions": {
+  "population": "Đối tượng áp dụng",
+  "diagnostic_criteria": "Tiêu chuẩn chẩn đoán",
+  "investigations": "Cận lâm sàng",
+  "severity": "Phân độ nặng",
+  "admission": "Chỉ định nhập viện, chuyển tuyến",
+  "referral": "Tiêu chuẩn chuyển tuyến",
+  "remission": "Định nghĩa đáp ứng, lui bệnh",
+  "steroid_resistance": "Kháng steroid",
+  "biopsy": "Sinh thiết thận",
+  "genetic_testing": "Xét nghiệm di truyền",
+  "treatment_indication": "Chỉ định điều trị",
+  "preferred_treatment": "Điều trị ưu tiên",
+  "alternative_treatment": "Điều trị thay thế",
+  "dosing": "Liều dùng",
+  "oxygen": "Oxy liệu pháp",
+  "respiratory_support": "Hỗ trợ hô hấp",
+  "hydration": "Bù dịch, nuôi dưỡng",
+  "fluid": "Dịch truyền",
+  "bronchodilator": "Thuốc giãn phế quản",
+  "corticosteroid": "Corticosteroid",
+  "antibiotic": "Kháng sinh",
+  "hypertonic_saline": "Khí dung muối ưu trương",
+  "montelukast": "Montelukast",
+  "physiotherapy": "Vật lý trị liệu hô hấp",
+  "zinc": "Kẽm",
+  "edema": "Xử trí phù",
+  "supportive": "Điều trị hỗ trợ",
+  "monitoring": "Theo dõi",
+  "discharge": "Tiêu chuẩn ra viện",
+  "prevention": "Phòng bệnh",
+  "duration": "Thời gian điều trị",
+  "adrenaline": "Khí dung adrenalin",
+  "insulin": "Insulin",
+  "potassium": "Kali",
+  "bicarbonate": "Bù kiềm",
+  "cerebral_oedema": "Xử trí phù não",
+  "anticonvulsant": "Thuốc cắt cơn giật",
+  "phototherapy": "Chiếu đèn",
+  "exchange": "Thay máu",
+  "micronutrient": "Vi chất dinh dưỡng",
+  "imaging": "Chẩn đoán hình ảnh",
+  "lumbar_puncture": "Chọc dò tủy sống",
+  "antibiotic_timing": "Thời điểm dùng kháng sinh",
+  "vasoactive": "Thuốc vận mạch",
+  "im_adrenaline": "Adrenalin tiêm bắp",
+  "iv_adrenaline": "Adrenalin tĩnh mạch",
+  "adjunct": "Kháng histamin, corticosteroid",
+  "maintenance": "Điều trị duy trì",
+  "magnesium": "Magnesi sulfat",
+  "immunoglobulin": "Globulin miễn dịch",
+  "sedation": "Phenobarbital",
+  "iron": "Bổ sung sắt",
+  "transfusion": "Truyền máu",
+  "glycaemic_target": "Mục tiêu đường huyết",
+  "hypoglycaemia": "Xử trí hạ đường huyết",
+  "stopping": "Ngừng thuốc",
+  "antipyretic": "Hạ sốt",
+  "antiviral": "Thuốc kháng virus",
+  "isolation": "Cách ly",
+  "post_exposure": "Dự phòng sau phơi nhiễm",
+  "surfactant": "Surfactant",
+  "antenatal_steroid": "Corticosteroid trước sinh",
+  "caffeine": "Cafein",
+  "iron_overload": "Đánh giá quá tải sắt",
+  "chelation": "Thải sắt",
+  "transplant": "Ghép tế bào gốc",
+  "splenectomy": "Cắt lách",
+  "immunosuppression": "Thuốc ức chế miễn dịch",
+  "emollient": "Dưỡng ẩm",
+  "topical_steroid": "Corticosteroid bôi",
+  "calcineurin": "Thuốc ức chế calcineurin bôi",
+  "antihistamine": "Kháng histamin",
+  "systemic": "Điều trị toàn thân",
+  "contraindication": "Chống chỉ định",
+  "skin_decontamination": "Rửa da, mắt",
+  "emesis": "Gây nôn",
+  "gastric_lavage": "Rửa dạ dày",
+  "charcoal": "Than hoạt",
+  "antidote": "Thuốc giải độc",
+  "diuretic": "Thuốc lợi tiểu",
+  "dialysis": "Lọc máu, thay thế thận",
+  "closure": "Phẫu thuật, thông tim can thiệp",
+  "screening": "Sàng lọc",
+  "factor": "Bù yếu tố đông máu",
+  "factor_prophylaxis": "Dự phòng chảy máu",
+  "inhibitor": "Chất ức chế",
+  "emergency": "Chảy máu nguy kịch",
+  "risk_group": "Phân nhóm nguy cơ",
+  "mrd": "Bệnh tồn dư tối thiểu",
+  "resource": "Nơi nguồn lực hạn chế",
+  "surgery": "Phẫu thuật",
+  "nonoperative": "Điều trị không mổ",
+  "changes": "Thay đổi quan trọng"
+ },
+ "predicates": {
+  "HAS_MECHANISM": [
+   "Cơ chế",
+   "Là cơ chế của"
+  ],
+  "HAS_SIGN": [
+   "Dấu hiệu",
+   "Gặp trong"
+  ],
+  "HAS_SYMPTOM": [
+   "Triệu chứng",
+   "Gặp trong"
+  ],
+  "HAS_PHENOTYPE": [
+   "Kiểu hình (HPO)",
+   "Kiểu hình của"
+  ],
+  "HAS_LAB": [
+   "Xét nghiệm",
+   "Dùng trong"
+  ],
+  "HAS_IMAGING": [
+   "Hình ảnh",
+   "Dùng trong"
+  ],
+  "HAS_BIOMARKER": [
+   "Dấu ấn sinh học",
+   "Dấu ấn của"
+  ],
+  "CAUSED_BY": [
+   "Tác nhân gây bệnh",
+   "Gây ra"
+  ],
+  "CAUSED_BY_GENE": [
+   "Gen liên quan",
+   "Liên quan đến bệnh"
+  ],
+  "RISK_FACTOR": [
+   "Yếu tố nguy cơ",
+   "Là yếu tố nguy cơ của"
+  ],
+  "COMPLICATED_BY": [
+   "Biến chứng",
+   "Là biến chứng của"
+  ],
+  "TREATED_WITH": [
+   "Điều trị",
+   "Dùng điều trị"
+  ],
+  "DIFFERENTIAL": [
+   "Chẩn đoán phân biệt",
+   "Cần phân biệt trong"
+  ],
+  "SUBTYPE_OF": [
+   "Thuộc nhóm",
+   "Bao gồm"
+  ],
+  "PREVENTED_BY": [
+   "Phòng bằng",
+   "Dùng phòng"
+  ],
+  "AFFECTS": [
+   "Cơ quan, cấu trúc bị ảnh hưởng",
+   "Bị ảnh hưởng trong"
+  ],
+  "ASSOCIATED_WITH": [
+   "Liên quan",
+   "Liên quan"
+  ],
+  "PROGNOSTIC_FACTOR": [
+   "Yếu tố tiên lượng",
+   "Là yếu tố tiên lượng của"
+  ]
+ },
+ "drug_sections": {
+  "drug_mechanism": "Cơ chế tác dụng",
+  "drug_contraindication": "Chống chỉ định",
+  "drug_precaution": "Thận trọng",
+  "drug_neonatal": "Lưu ý ở trẻ sơ sinh",
+  "drug_renal": "Suy thận",
+  "drug_hepatic": "Suy gan",
+  "drug_interaction": "Tương tác thuốc",
+  "drug_monitoring": "Theo dõi",
+  "drug_adverse": "Tác dụng không mong muốn",
+  "drug_overdose": "Quá liều",
+  "drug_dosing_note": "Lưu ý về liều",
+  "drug_preparation": "Pha và truyền"
+ },
+ "source_class": {
+  "MOH_NATIONAL": "Hướng dẫn quốc gia của Bộ Y tế",
+  "NATIONAL_CONSENSUS": "Đồng thuận chuyên môn trong nước",
+  "HOSPITAL_PROTOCOL": "Phác đồ bệnh viện",
+  "UNIVERSITY_TEACHING": "Tài liệu giảng dạy đại học",
+  "INTL_GUIDELINE": "Hướng dẫn quốc tế",
+  "PUBLICATION": "Công bố khoa học",
+  "EXPERT_OPINION": "Ý kiến chuyên gia",
+  "DRUG_LABEL": "Nhãn thuốc",
+  "TEXTBOOK": "Sách chuyên khảo",
+  "DATASET": "Bộ dữ liệu",
+  "TRIAL_REGISTRY": "Đăng ký thử nghiệm"
+ },
+ "doc_type": {
+  "GUIDELINE": "Hướng dẫn thực hành",
+  "CONSENSUS": "Đồng thuận",
+  "SYSTEMATIC_REVIEW": "Tổng quan hệ thống",
+  "META_ANALYSIS": "Phân tích gộp",
+  "NETWORK_META_ANALYSIS": "Phân tích gộp mạng lưới",
+  "RCT": "Thử nghiệm ngẫu nhiên có đối chứng (RCT)",
+  "NON_RANDOMIZED": "Can thiệp không ngẫu nhiên",
+  "COHORT": "Nghiên cứu thuần tập",
+  "CASE_CONTROL": "Nghiên cứu bệnh chứng",
+  "CROSS_SECTIONAL": "Nghiên cứu cắt ngang",
+  "DIAGNOSTIC_ACCURACY": "Độ chính xác chẩn đoán",
+  "PROGNOSTIC": "Nghiên cứu tiên lượng",
+  "CASE_SERIES": "Loạt ca bệnh",
+  "CASE_REPORT": "Báo cáo ca bệnh",
+  "MECHANISTIC": "Nghiên cứu cơ chế",
+  "REVIEW": "Tổng quan tường thuật",
+  "OBSERVATIONAL": "Nghiên cứu quan sát",
+  "OTHER_ARTICLE": "Bài báo khác",
+  "TEXTBOOK": "Sách chuyên khảo",
+  "DRUG_LABEL": "Nhãn thuốc",
+  "DATASET": "Bộ dữ liệu",
+  "TRIAL": "Thử nghiệm đăng ký"
+ },
+ "validity": {
+  "CURRENT": "Còn hiệu lực",
+  "PARTLY_SUPERSEDED": "Một phần đã bị thay thế",
+  "SUPERSEDED": "Đã bị thay thế",
+  "WITHDRAWN": "Đã bị rút",
+  "UNKNOWN": "Chưa xác định hiệu lực",
+  "NOT_APPLICABLE": ""
+ },
+ "certainty": {
+  "HIGH": "Cao",
+  "MODERATE": "Trung bình",
+  "LOW": "Thấp",
+  "VERY_LOW": "Rất thấp"
+ },
+ "strength": {
+  "STRONG": "Mạnh",
+  "MODERATE": "Vừa",
+  "WEAK": "Yếu",
+  "CONDITIONAL": "Có điều kiện"
+ },
+ "kind": {
+  "DISEASE": "Bệnh",
+  "SYNDROME": "Hội chứng",
+  "SYMPTOM": "Triệu chứng",
+  "SIGN": "Dấu hiệu",
+  "PHENOTYPE": "Kiểu hình",
+  "LAB": "Xét nghiệm",
+  "IMAGING": "Chẩn đoán hình ảnh",
+  "CRITERIA": "Tiêu chuẩn",
+  "MECHANISM": "Cơ chế",
+  "ANATOMY": "Giải phẫu",
+  "GENE": "Gen",
+  "BIOMARKER": "Dấu ấn sinh học",
+  "TREATMENT": "Điều trị",
+  "DRUG": "Thuốc",
+  "DRUG_CLASS": "Nhóm thuốc",
+  "COMPLICATION": "Biến chứng",
+  "PROGNOSTIC": "Tiên lượng",
+  "PATHOGEN": "Tác nhân",
+  "VACCINE": "Vắc xin",
+  "PROCEDURE": "Thủ thuật",
+  "TERM": "Thuật ngữ"
+ },
+ "image_kind": {
+  "CLINICAL": "Ảnh lâm sàng thật",
+  "RADIOLOGY": "Ảnh chẩn đoán hình ảnh",
+  "PATHOLOGY": "Ảnh giải phẫu bệnh, vi sinh",
+  "CHART": "Biểu đồ",
+  "ILLUSTRATION": "Hình minh họa khoa học",
+  "DIAGRAM": "Sơ đồ giảng dạy",
+  "AI_ILLUSTRATION": "Hình minh họa do AI tạo",
+  "FIGURE": "Hình chưa phân loại"
+ },
+ "country": {
+  "VN": "Việt Nam",
+  "US": "Hoa Kỳ",
+  "GB": "Anh",
+  "AU": "Úc",
+  "CA": "Canada",
+  "INT": "Quốc tế",
+  "EU": "Châu Âu",
+  "FR": "Pháp",
+  "CH": "Thụy Sĩ",
+  "NZ": "New Zealand",
+  "JP": "Nhật Bản",
+  "DE": "Đức",
+  "IT": "Ý",
+  "ES": "Tây Ban Nha",
+  "NL": "Hà Lan",
+  "CN": "Trung Quốc",
+  "IN": "Ấn Độ",
+  "CL": "Chile"
+ },
+ "value_kind": {
+  "REFERENCE_INTERVAL": "Khoảng tham chiếu",
+  "DIAGNOSTIC_THRESHOLD": "Ngưỡng chẩn đoán",
+  "TREATMENT_TARGET": "Mục tiêu điều trị"
+ }
+}

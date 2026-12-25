@@ -1,0 +1,332 @@
+{
+ "slug": "hong-cau-hinh-cau-di-truyen",
+ "kind": "DISEASE",
+ "name_vi": "Hồng cầu hình cầu di truyền",
+ "name_en": "Hereditary spherocytosis",
+ "synonyms_en": [
+  "Minkowski-Chauffard disease"
+ ],
+ "rare": true,
+ "specialties": [
+  "huyet-hoc-nhi"
+ ],
+ "codes": {
+  "orpha": "822",
+  "omim": [
+   "182900",
+   "270970",
+   "616649",
+   "612690",
+   "612653"
+  ],
+  "icd10": [
+   "D58.0"
+  ],
+  "mesh": [
+   "D013103"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "20.0",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:14476391"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "",
+   "where": "Europe",
+   "sources": [
+    "PMID:1554800"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "50.0",
+   "where": "GERMANY",
+   "sources": [
+    "PMID:1554800"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Autosomal recessive",
+  "Autosomal dominant"
+ ],
+ "definition": "Hereditary spherocytosis is a congenital hemolytic anemia with a wide clinical spectrum (from symptom-free carriers to severe hemolysis) characterized by anemia, variable jaundice, splenomegaly and cholelithiasis.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hong-cau-hinh-cau-di-truyen:ab44601",
+   "section": "age_presentation",
+   "text": "Thể do gen EPB42: vàng da có thể xuất hiện ngay trong 24 giờ đầu, hoặc trẻ lớn hơn thiếu máu do cơn tan máu hay cơn bất sản, thường kèm nhiễm virus.",
+   "warning": true,
+   "doc": "pmid-24624460",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hong-cau-hinh-cau-di-truyen:ab44605",
+   "section": "nonpharm",
+   "dimension": "preferred_treatment",
+   "text": "Thể bệnh được mô tả trong nguồn: điều trị tăng bilirubin khi cần, bổ sung acid folic, truyền hồng cầu khi có cơn tan máu hoặc bất sản, tiêm chủng đầy đủ, thải sắt khi cần (câu trích không nêu liều).",
+   "doc": "pmid-24624460",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hong-cau-hinh-cau-di-truyen:ab446014",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Không bổ sung sắt trừ khi xét nghiệm xác nhận thiếu sắt.",
+   "warning": true,
+   "doc": "pmid-24624460",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001251",
+   "kind": "PHENOTYPE",
+   "vi": "Thất điều",
+   "en": "Ataxia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001744",
+   "kind": "PHENOTYPE",
+   "vi": "Lách to",
+   "en": "Splenomegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001510",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tăng trưởng",
+   "en": "Growth delay",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003326",
+   "kind": "PHENOTYPE",
+   "vi": "Đau cơ",
+   "en": "Myalgia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003270",
+   "kind": "PHENOTYPE",
+   "vi": "Chướng bụng",
+   "en": "Abdominal distention",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001923",
+   "kind": "PHENOTYPE",
+   "en": "Reticulocytosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000952",
+   "kind": "PHENOTYPE",
+   "vi": "Vàng da",
+   "en": "Jaundice",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001081",
+   "kind": "PHENOTYPE",
+   "en": "Cholelithiasis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000980",
+   "kind": "PHENOTYPE",
+   "vi": "Da xanh",
+   "en": "Pallor",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200042",
+   "kind": "PHENOTYPE",
+   "vi": "Loét da",
+   "en": "Skin ulcer",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001997",
+   "kind": "PHENOTYPE",
+   "en": "Gout",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002904",
+   "kind": "PHENOTYPE",
+   "en": "Hyperbilirubinemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011900",
+   "kind": "PHENOTYPE",
+   "en": "Hypofibrinogenemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040186",
+   "kind": "PHENOTYPE",
+   "en": "Maculopapular exanthema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025143",
+   "kind": "PHENOTYPE",
+   "en": "Chills",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005525",
+   "kind": "PHENOTYPE",
+   "en": "Spontaneous hemolytic crises",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001723",
+   "kind": "PHENOTYPE",
+   "en": "Restrictive cardiomyopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001978",
+   "kind": "PHENOTYPE",
+   "en": "Extramedullary hematopoiesis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100724",
+   "kind": "PHENOTYPE",
+   "en": "Hypercoagulability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004444",
+   "kind": "PHENOTYPE",
+   "en": "Spherocytosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005502",
+   "kind": "PHENOTYPE",
+   "en": "Increased red cell osmotic fragility",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025548",
+   "kind": "PHENOTYPE",
+   "en": "Increased mean corpuscular hemoglobin concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-ank1",
+   "kind": "GENE",
+   "en": "ANK1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-epb42",
+   "kind": "GENE",
+   "en": "EPB42"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-slc4a1",
+   "kind": "GENE",
+   "en": "SLC4A1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-sptb",
+   "kind": "GENE",
+   "en": "SPTB"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-spta1",
+   "kind": "GENE",
+   "en": "SPTA1"
+  }
+ ]
+}

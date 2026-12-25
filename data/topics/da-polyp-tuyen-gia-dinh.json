@@ -1,0 +1,512 @@
+{
+ "slug": "da-polyp-tuyen-gia-dinh",
+ "kind": "DISEASE",
+ "name_vi": "Đa polyp tuyến gia đình",
+ "name_en": "Familial adenomatous polyposis",
+ "synonyms_en": [
+  "Familial polyposis coli",
+  "Colorectal adenomatous polyposis"
+ ],
+ "abbreviations": [
+  "FAP"
+ ],
+ "rare": true,
+ "specialties": [
+  "tieu-hoa-nhi",
+  "ung-thu-nhi",
+  "di-truyen-hoc-gen"
+ ],
+ "codes": {
+  "orpha": "733",
+  "omim": [
+   "617100",
+   "175100",
+   "616415",
+   "608456"
+  ],
+  "icd10": [
+   "D12.6"
+  ],
+  "mesh": [
+   "D011125"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "19.0",
+   "where": "DENMARK",
+   "sources": [
+    "PMID:12692062"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "2.63",
+   "where": "FINLAND",
+   "sources": [
+    "PMID:1314763"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.2",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:10636071"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "5.3",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:20082463"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "4.65",
+   "where": "DENMARK",
+   "sources": [
+    "PMID:12692062"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "11.6",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:20082463"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "2.8",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:2556632"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "Worldwide",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "15.8",
+   "where": "FINLAND",
+   "sources": [
+    "PMID:1314763"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "8.6",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:10636071"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "6.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.24",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:2556632"
+   ]
+  }
+ ],
+ "onset": [
+  "Adult"
+ ],
+ "inheritance": [
+  "Autosomal dominant",
+  "Autosomal recessive"
+ ],
+ "definition": "A rare intestinal polyposis syndrome characterized by the development of up to hundreds to thousands of adenomas in the large bowel. It is a multi-system disorder with important extracolonic manifestations.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "da-polyp-tuyen-gia-dinh:ab58213",
+   "section": "clinical",
+   "text": "Không điều trị thì có hàng trăm đến hàng nghìn polyp khắp đại trực tràng, thường từ đầu tuổi thiếu niên.",
+   "doc": "pmid-30855821",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:ab58214",
+   "section": "complications",
+   "text": "Nguy cơ ung thư đại trực tràng suốt đời gần 100%, thường trước tuổi 40.",
+   "warning": true,
+   "doc": "pmid-30855821",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:ab582101",
+   "section": "genetics",
+   "text": "Di truyền trội trên nhiễm sắc thể thường, do đột biến dòng mầm gen APC.",
+   "doc": "pmid-30855821",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-polyp-tuyen-gia-dinh:ab58215",
+   "section": "procedure",
+   "dimension": "surgery",
+   "text": "Khuyến cáo cắt đại tràng để giảm đáng kể nguy cơ ung thư.",
+   "doc": "pmid-30855821",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000821",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giáp",
+   "en": "Hypothyroidism",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002019",
+   "kind": "PHENOTYPE",
+   "vi": "Táo bón",
+   "en": "Constipation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000164",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the dentition",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100646",
+   "kind": "PHENOTYPE",
+   "en": "Thyroiditis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030692",
+   "kind": "PHENOTYPE",
+   "en": "Brain neoplasm",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003003",
+   "kind": "PHENOTYPE",
+   "en": "Colon cancer",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030153",
+   "kind": "PHENOTYPE",
+   "en": "Cholangiocarcinoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002884",
+   "kind": "PHENOTYPE",
+   "en": "Hepatoblastoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007378",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the gastrointestinal tract",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009592",
+   "kind": "PHENOTYPE",
+   "en": "Astrocytoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100575",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the gallbladder",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200040",
+   "kind": "PHENOTYPE",
+   "en": "Epidermoid cyst",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006771",
+   "kind": "PHENOTYPE",
+   "en": "Duodenal adenocarcinoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006725",
+   "kind": "PHENOTYPE",
+   "en": "Pancreatic adenocarcinoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200063",
+   "kind": "PHENOTYPE",
+   "en": "Colorectal polyposis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004783",
+   "kind": "PHENOTYPE",
+   "en": "Duodenal polyposis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011355",
+   "kind": "PHENOTYPE",
+   "en": "Localized skin lesion",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030434",
+   "kind": "PHENOTYPE",
+   "en": "Pilomatrixoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010615",
+   "kind": "PHENOTYPE",
+   "en": "Angiofibromas",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005227",
+   "kind": "PHENOTYPE",
+   "en": "Adenomatous colonic polyposis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010614",
+   "kind": "PHENOTYPE",
+   "en": "Fibroma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100246",
+   "kind": "PHENOTYPE",
+   "en": "Osteoma",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011068",
+   "kind": "PHENOTYPE",
+   "en": "Odontoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000853",
+   "kind": "PHENOTYPE",
+   "en": "Goiter",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001733",
+   "kind": "PHENOTYPE",
+   "en": "Pancreatitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100245",
+   "kind": "PHENOTYPE",
+   "en": "Desmoid tumors",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012032",
+   "kind": "PHENOTYPE",
+   "en": "Lipoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100631",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the adrenal gland",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005230",
+   "kind": "PHENOTYPE",
+   "en": "Biliary tract obstruction",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000706",
+   "kind": "PHENOTYPE",
+   "en": "Unerupted tooth",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025388",
+   "kind": "PHENOTYPE",
+   "en": "Thyroid nodule",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012126",
+   "kind": "PHENOTYPE",
+   "en": "Stomach cancer",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031459",
+   "kind": "PHENOTYPE",
+   "en": "Soft tissue neoplasm",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002885",
+   "kind": "PHENOTYPE",
+   "en": "Medulloblastoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002895",
+   "kind": "PHENOTYPE",
+   "en": "Papillary thyroid carcinoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004394",
+   "kind": "PHENOTYPE",
+   "en": "Multiple gastric polyps",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000820",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the thyroid gland",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008256",
+   "kind": "PHENOTYPE",
+   "en": "Adrenocortical adenoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002888",
+   "kind": "PHENOTYPE",
+   "en": "Ependymoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040274",
+   "kind": "PHENOTYPE",
+   "en": "Adenocarcinoma of the small intestine",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011069",
+   "kind": "PHENOTYPE",
+   "en": "Supernumerary tooth",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002893",
+   "kind": "PHENOTYPE",
+   "en": "Pituitary adenoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100717",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the cementum",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007649",
+   "kind": "PHENOTYPE",
+   "en": "Congenital hypertrophy of retinal pigment epithelium",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-apc",
+   "kind": "GENE",
+   "en": "APC"
+  }
+ ]
+}

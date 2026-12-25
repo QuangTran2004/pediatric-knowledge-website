@@ -1,0 +1,52 @@
+{
+ "slug": "thay-mau",
+ "kind": "TREATMENT",
+ "name_vi": "Thay máu",
+ "name_en": "Exchange transfusion",
+ "synonyms_vi": [
+  "truyền thay máu"
+ ],
+ "specialties": [
+  "so-sinh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "thay-mau:ab53266",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Theo dõi sát hạ thân nhiệt, quá tải dịch, hạ đường huyết và hạ calci máu.",
+   "warning": true,
+   "doc": "pmid-33085326",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thay-mau:ab53264",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Dùng để giảm hemoglobin S trong bệnh hồng cầu hình liềm và điều trị tăng bilirubin gián tiếp hoặc đa hồng cầu ở sơ sinh.",
+   "doc": "pmid-33085326",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 570,
+   "to": 577
+  }
+ ]
+}

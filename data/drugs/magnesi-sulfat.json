@@ -1,0 +1,111 @@
+{
+ "slug": "magnesi-sulfat",
+ "name_vi": "Magnesi sulfat",
+ "name_en": "Magnesium sulfate",
+ "synonyms_en": [
+  "MgSO4",
+  "magnesium",
+  "magie sulfat",
+  "magnesium sulphate"
+ ],
+ "class_vi": "Chất điện giải, giãn cơ trơn phế quản",
+ "group": "Hô hấp, dị ứng",
+ "group_order": 3,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo liệt hô hấp và block tim khi nồng độ magnesi máu cao. Kiểm tra kỹ nồng độ dung dịch và đơn vị (mg, mmol, ml).",
+ "label": "spl-d4b5863a-efb9-4551-a9ad-2b06e8666d87",
+ "doses": [
+  {
+   "key": "magnesi-sulfat:byt",
+   "indication": "Cơn hen cấp đáp ứng kém với điều trị ban đầu",
+   "route": "Truyền tĩnh mạch trên 20 phút",
+   "age_min_days": 730,
+   "age_max_days": 6939,
+   "age": "Trẻ trên 2 tuổi",
+   "basis": "PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "mg/kg",
+   "max_single": 2000,
+   "max_unit": "mg",
+   "max_note": "Tối đa 2 g; khoảng liều trong nguồn 25–75 mg/kg.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 697 · XỬ TRÍ CƠN HEN PHẾ QUẢN CẤP Ở TRẺ EM",
+   "page": 697,
+   "quote": "50mg/kg (25-75mg/kg) truyền tĩnh mạch trên 20 phút (liều tối đa 2g). […] thường chỉ định dùng MgSO ở trẻ trên 2 tuổi.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "magnesi-sulfat:hen5",
+   "indication": "Cơn hen nặng ở trẻ dưới 5 tuổi",
+   "route": "Truyền tĩnh mạch trong 20 phút",
+   "age_min_days": 366,
+   "age_max_days": 1826,
+   "age": "Trên 1 đến dưới 5 tuổi",
+   "basis": "PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-4888-2016",
+   "locator": "tr. 14 · ĐIỀU TRỊ NGOẠI TRÚ",
+   "page": 14,
+   "quote": "Magnesium sulfate (> 1 tuổi) liều trung bình 50mg/kg truyền tĩnh mạch trong 20 phút",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:magnesi-sulfat:rch",
+   "section": "drug_dosing_note",
+   "text": "RCH, quy đổi với dung dịch chưa pha loãng 500 mg/ml: 50 mg/kg = 0,2 mmol/kg = 0,1 ml/kg, tối đa 8 mmol. Phải pha loãng và kiểm tra nồng độ trước khi dùng.",
+   "warning": true,
+   "doc": "rch-asthma",
+   "locator": "Acute asthma › Management › Treatment › Management of life-threatening asthma flowchart",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:magnesi-sulfat:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định đường tiêm khi có block tim hoặc tổn thương cơ tim.",
+   "warning": true,
+   "doc": "spl-d4b5863a-efb9-4551-a9ad-2b06e8666d87",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Parenteral administration of the drug is contraindicated in patients with heart block or myocardial damage.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:magnesi-sulfat:tox",
+   "section": "drug_overdose",
+   "text": "Ngộ độc: mất phản xạ gân xương, nguy cơ liệt hô hấp. Theo dõi phản xạ gối và nhịp thở.",
+   "warning": true,
+   "doc": "spl-d4b5863a-efb9-4551-a9ad-2b06e8666d87",
+   "locator": "PRECAUTIONS",
+   "quote": "Clinical indications of a safe dosage regimen include the presence of the patellar reflex (knee jerk) and absence of respiratory depression",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:magnesi-sulfat:dil",
+   "section": "drug_preparation",
+   "text": "Truyền tĩnh mạch phải pha loãng còn 20% trở xuống.",
+   "doc": "spl-d4b5863a-efb9-4551-a9ad-2b06e8666d87",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Solutions for intravenous infusion must be diluted to a concentration of 20% or less prior to administration.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "slug": "clarithromycin",
+ "name_vi": "Clarithromycin",
+ "name_en": "Clarithromycin",
+ "class_vi": "Macrolid",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-22457862-0f88-4be8-b507-1c8f264269f2",
+ "doses": [
+  {
+   "key": "clarithromycin:byt",
+   "indication": "Viêm phổi không điển hình hoặc dị ứng beta-lactam",
+   "route": "Uống",
+   "age_min_days": 61,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 15,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Đoạn trích không nêu liều tối đa.",
+   "duration": "7–10 ngày",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 264 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 1.2. Trẻ trên 5 tuổi:",
+   "page": 264,
+   "quote": "Clarithromycin 15 mg/kg/24 giờ, uống, chia 2 lần. […] Thời gian điều trị 7 → 10 ngày.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "clarithromycin:hoga",
+   "indication": "Ho gà",
+   "route": "Uống",
+   "age_min_days": 31,
+   "age_max_days": 6939,
+   "age": "Từ 1 tháng tuổi",
+   "basis": "PER_DAY",
+   "low": 15,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily": 1000,
+   "max_unit": "mg",
+   "max_note": "Tối đa 1 g/ngày.",
+   "duration": "7 ngày",
+   "doc": "nhitw-2020",
+   "locator": "tr. 273 · BỆNH HO GÀ › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.1. Điều trị đặc hiệu › 3.2.1.1. Thuốc ưu tiên: Có thể sử dụng một trong các thuốc sau:",
+   "page": 273
+  },
+  {
+   "key": "clarithromycin:myco",
+   "indication": "Nhiễm mycobacteria (điều trị và dự phòng)",
+   "route": "Uống",
+   "age_min_days": 183,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 7.5,
+   "high": 7.5,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_single": 500,
+   "max_unit": "mg",
+   "max_note": "Tối đa 500 mg mỗi 12 giờ.",
+   "doc": "spl-22457862-0f88-4be8-b507-1c8f264269f2",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Dosage Regimens for Mycobacterial Infections",
+   "quote": "the recommended dose is 7.5 mg/kg every 12 hours up to 500 mg every 12 hours.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:clarithromycin:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với clarithromycin, erythromycin hoặc macrolid khác; không dùng cùng cisaprid và pimozid.",
+   "warning": true,
+   "doc": "spl-22457862-0f88-4be8-b507-1c8f264269f2",
+   "locator": "4 CONTRAINDICATIONS › 4.1 Hypersensitivity",
+   "quote": "contraindicated in patients with a known hypersensitivity to clarithromycin, erythromycin, or any of the macrolide antibacterial drugs […] Concomitant administration of clarithromycin with cisapride and pimozide is contraindicated",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ho-ga",
+   "kind": "DISEASE",
+   "vi": "Ho gà",
+   "en": "Pertussis",
+   "curated": true
+  }
+ ]
+}

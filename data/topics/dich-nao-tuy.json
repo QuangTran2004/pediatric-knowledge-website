@@ -1,0 +1,88 @@
+{
+ "slug": "dich-nao-tuy",
+ "kind": "LAB",
+ "name_vi": "Xét nghiệm dịch não tủy",
+ "name_en": "Cerebrospinal fluid analysis",
+ "synonyms_vi": [
+  "dịch não tuỷ",
+  "chọc dò tủy sống"
+ ],
+ "synonyms_en": [
+  "lumbar puncture"
+ ],
+ "abbreviations": [
+  "CSF",
+  "DNT"
+ ],
+ "specialties": [
+  "than-kinh-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dich-nao-tuy:gp1",
+   "section": "labs",
+   "text": "Bạch cầu bình thường trong dịch não tủy: trẻ đủ tháng 0–21 tế bào/mm³, trẻ non tháng 0–30 tế bào/mm³.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 496 · BÀI 51 VIÊM MÀNG NÃO TRẺ SƠ SINH › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.2. Cận lâm sàng",
+   "page": 496,
+   "quote": "Bình thường tế bào bạch cầu trong DNT ở trẻ đủ tháng: 0-21 tế bào/mm3, trẻ non tháng 0-30 tế bào/mm3",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-nao-tuy:gp2",
+   "section": "labs",
+   "text": "Viêm màng não sơ sinh: protein dịch não tủy tăng trên 150 mg/dl ở trẻ sinh non, trên 100 mg/dl ở trẻ đủ tháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 496 · BÀI 51 VIÊM MÀNG NÃO TRẺ SƠ SINH › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.2. Cận lâm sàng",
+   "page": 496,
+   "quote": "Tăng protein trong DNT >150 mg/dL ở trẻ sinh non, >100 mg/dL ở trẻ đủ tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-nao-tuy:gp3",
+   "section": "labs",
+   "text": "Glucose dịch não tủy giảm: dưới 30 mg/dl ở trẻ đủ tháng, dưới 20 mg/dl ở trẻ non tháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 496 · BÀI 51 VIÊM MÀNG NÃO TRẺ SƠ SINH › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.2. Cận lâm sàng",
+   "page": 496,
+   "quote": "Glucose DNT giảm <30 mg/dL ở sơ sinh đủ tháng, <20 mg/dL ở trẻ sơ sinh non tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dich-nao-tuy:gp4",
+   "section": "workup",
+   "text": "Nhiễm khuẩn sơ sinh muộn: chọc dò tủy sống khi nghi ngờ nhiều về nhiễm khuẩn hoặc có dấu hiệu gợi ý viêm màng não.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 490 · B. NHIỄM KHUẨN HUYẾT SƠ SINH KHỞI PHÁT MUỘN › 3. CHẨN ĐOÁN › 3.1. Triệu chứng lâm sàng › 3.1.3. Cận lâm sàng",
+   "page": 490,
+   "quote": "Chọc dò tủy sống nếu nghi ngờ lâm sàng cao về nhiễm khuẩn, hoặc có các triệu chứng hoặc dấu hiệu lâm sàng gợi ý viêm màng não",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ]
+}

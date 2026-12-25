@@ -1,0 +1,45 @@
+{
+ "slug": "diazoxid",
+ "name_vi": "Diazoxid",
+ "name_en": "Diazoxide",
+ "class_vi": "Ức chế tiết insulin",
+ "group": "Nội tiết",
+ "group_order": 7,
+ "label": "spl-b16c7832-2fd9-49af-b923-1dc0d91fd6e2",
+ "doses": [
+  {
+   "key": "diazoxid:vnneo",
+   "indication": "Hạ đường máu do cường insulin",
+   "route": "Uống",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_DAY",
+   "low": 5,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 3,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 259 · BÀI 25 A. HẠ ĐƯỜNG MÁU SƠ SINH › 4. ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 259,
+   "quote": "Liều dùng: 5-15 mg/kg/ngày chia làm 2-3 lần uống, liều khởi đầu là 5 mg/kg/ngày, uống mỗi 8 giờ",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:diazoxid:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Phải bảo đảm đo liều thật chính xác ở nhũ nhi và trẻ nhỏ; nhãn có mức khởi đầu và tối đa khác nhau theo lứa tuổi.",
+   "warning": true,
+   "doc": "spl-b16c7832-2fd9-49af-b923-1dc0d91fd6e2",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Take special care to ensure the accuracy of the dosage in infants and young children.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

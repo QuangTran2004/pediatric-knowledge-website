@@ -1,0 +1,61 @@
+{
+ "slug": "tho-nhanh",
+ "kind": "SIGN",
+ "name_vi": "Thở nhanh",
+ "name_en": "Tachypnea",
+ "synonyms_en": [
+  "tachypnoea"
+ ],
+ "specialties": [
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tho-nhanh:ab21062",
+   "section": "definition",
+   "text": "Nhịp thở lúc nghỉ của trẻ em và trẻ sơ sinh cao hơn người lớn.",
+   "doc": "pmid-31082106",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  }
+ ]
+}

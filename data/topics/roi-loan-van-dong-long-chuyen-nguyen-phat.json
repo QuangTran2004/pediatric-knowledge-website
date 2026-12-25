@@ -1,0 +1,784 @@
+{
+ "slug": "roi-loan-van-dong-long-chuyen-nguyen-phat",
+ "kind": "DISEASE",
+ "name_vi": "Rối loạn vận động lông chuyển nguyên phát",
+ "name_en": "Primary ciliary dyskinesia",
+ "abbreviations": [
+  "PCD"
+ ],
+ "rare": true,
+ "specialties": [
+  "ho-hap-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "244",
+  "omim": [
+   "215520",
+   "620642",
+   "617577",
+   "618254",
+   "618695",
+   "610852",
+   "612518",
+   "615294",
+   "608644",
+   "616481",
+   "611884",
+   "615504",
+   "613808",
+   "618300",
+   "612650",
+   "620570",
+   "615444",
+   "614679",
+   "614874",
+   "615500",
+   "618801",
+   "242680",
+   "608646",
+   "615872",
+   "618449",
+   "615451",
+   "616726",
+   "612444",
+   "615505",
+   "608647",
+   "618063",
+   "612274",
+   "613807",
+   "617091",
+   "620197",
+   "615481",
+   "614017",
+   "619436",
+   "618781",
+   "612649",
+   "242670",
+   "300991",
+   "616037",
+   "215518",
+   "244400",
+   "620438",
+   "620356",
+   "606763",
+   "617092",
+   "618699",
+   "613193",
+   "620032",
+   "614935",
+   "615482",
+   "615067"
+  ],
+  "icd10": [
+   "Q34.8"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "5.0",
+   "where": "Europe",
+   "sources": [
+    "PMID:23871404"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "44.0",
+   "where": "PAKISTAN",
+   "sources": [
+    "PMID:19720631"
+   ]
+  }
+ ],
+ "onset": [
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Autosomal dominant",
+  "X-linked recessive",
+  "Autosomal recessive"
+ ],
+ "definition": "A rare, genetically heterogeneous, primarily respiratory disorder characterized by chronic upper and lower respiratory tract disease. Approximately half of the patients have an organ laterality defect (situs inversus totalis or situs ambiguus/heterotaxy).",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "roi-loan-van-dong-long-chuyen-nguyen-phat:ab75590",
+   "section": "epidemiology",
+   "text": "Bệnh di truyền hiếm, khoảng 1 trên 20 000 người.",
+   "doc": "pmid-38537559",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-van-dong-long-chuyen-nguyen-phat:ab75591",
+   "section": "genetics",
+   "text": "Khoảng 50 gen đã biết gây bệnh.",
+   "doc": "pmid-38537559",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000238",
+   "kind": "PHENOTYPE",
+   "vi": "Não úng thủy",
+   "en": "Hydrocephalus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000365",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thính lực",
+   "en": "Hearing impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000389",
+   "kind": "PHENOTYPE",
+   "en": "Chronic otitis media",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm nói",
+   "en": "Delayed speech and language development",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100750",
+   "kind": "PHENOTYPE",
+   "en": "Atelectasis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002878",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp",
+   "en": "Respiratory failure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011947",
+   "kind": "PHENOTYPE",
+   "en": "Respiratory tract infection",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030680",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal cardiovascular system morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000405",
+   "kind": "PHENOTYPE",
+   "vi": "Điếc dẫn truyền",
+   "en": "Conductive hearing impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008222",
+   "kind": "PHENOTYPE",
+   "en": "Female infertility",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000403",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent otitis media",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002110",
+   "kind": "PHENOTYPE",
+   "vi": "Giãn phế quản",
+   "en": "Bronchiectasis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006536",
+   "kind": "PHENOTYPE",
+   "en": "Airway obstruction",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003251",
+   "kind": "PHENOTYPE",
+   "en": "Male infertility",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100582",
+   "kind": "PHENOTYPE",
+   "en": "Nasal polyposis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002643",
+   "kind": "PHENOTYPE",
+   "en": "Neonatal respiratory distress",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002119",
+   "kind": "PHENOTYPE",
+   "vi": "Giãn não thất",
+   "en": "Ventriculomegaly",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002566",
+   "kind": "PHENOTYPE",
+   "en": "Intestinal malrotation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001627",
+   "kind": "PHENOTYPE",
+   "vi": "Bất thường cấu trúc tim",
+   "en": "Abnormal heart morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000119",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the genitourinary system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000510",
+   "kind": "PHENOTYPE",
+   "en": "Rod-cone dystrophy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000924",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the skeletal system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002011",
+   "kind": "PHENOTYPE",
+   "en": "Morphological central nervous system abnormality",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001742",
+   "kind": "PHENOTYPE",
+   "en": "Nasal congestion",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001696",
+   "kind": "PHENOTYPE",
+   "en": "Situs inversus totalis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001746",
+   "kind": "PHENOTYPE",
+   "en": "Asplenia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030828",
+   "kind": "PHENOTYPE",
+   "vi": "Khò khè",
+   "en": "Wheezing",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001669",
+   "kind": "PHENOTYPE",
+   "en": "Transposition of the great arteries",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011109",
+   "kind": "PHENOTYPE",
+   "en": "Chronic sinusitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005425",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent sinopulmonary infections",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001217",
+   "kind": "PHENOTYPE",
+   "en": "Clubbing",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025177",
+   "kind": "PHENOTYPE",
+   "en": "Peribronchovascular interstitial thickening",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031456",
+   "kind": "PHENOTYPE",
+   "en": "Ectopic pregnancy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011274",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent mycobacterial infections",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011539",
+   "kind": "PHENOTYPE",
+   "en": "Atrial situs ambiguous",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005301",
+   "kind": "PHENOTYPE",
+   "en": "Persistent left superior vena cava",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025576",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal inferior vena cava morphology",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001719",
+   "kind": "PHENOTYPE",
+   "en": "Double outlet right ventricle",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001748",
+   "kind": "PHENOTYPE",
+   "en": "Polysplenia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012206",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal sperm motility",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032016",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal sputum",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002257",
+   "kind": "PHENOTYPE",
+   "en": "Chronic rhinitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011617",
+   "kind": "PHENOTYPE",
+   "en": "Pulmonary situs ambiguus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032543",
+   "kind": "PHENOTYPE",
+   "en": "Lithoptysis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031245",
+   "kind": "PHENOTYPE",
+   "en": "Productive cough",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011535",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal atrial arrangement",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010772",
+   "kind": "PHENOTYPE",
+   "en": "Anomalous pulmonary venous return",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-rpgr",
+   "kind": "GENE",
+   "en": "RPGR"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-ofd1",
+   "kind": "GENE",
+   "en": "OFD1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnaaf3",
+   "kind": "GENE",
+   "en": "DNAAF3"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnaaf19",
+   "kind": "GENE",
+   "en": "DNAAF19"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-ccno",
+   "kind": "GENE",
+   "en": "CCNO"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-foxj1",
+   "kind": "GENE",
+   "en": "FOXJ1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-gas2l2",
+   "kind": "GENE",
+   "en": "GAS2L2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-rsph9",
+   "kind": "GENE",
+   "en": "RSPH9"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-drc2",
+   "kind": "GENE",
+   "en": "DRC2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-hydin",
+   "kind": "GENE",
+   "en": "HYDIN"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-mcidas",
+   "kind": "GENE",
+   "en": "MCIDAS"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-odad2",
+   "kind": "GENE",
+   "en": "ODAD2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnah5",
+   "kind": "GENE",
+   "en": "DNAH5"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-rsph3",
+   "kind": "GENE",
+   "en": "RSPH3"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnaaf1",
+   "kind": "GENE",
+   "en": "DNAAF1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-cfap298",
+   "kind": "GENE",
+   "en": "CFAP298"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-daw1",
+   "kind": "GENE",
+   "en": "DAW1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-lrrc56",
+   "kind": "GENE",
+   "en": "LRRC56"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-brwd1",
+   "kind": "GENE",
+   "en": "BRWD1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-rsph4a",
+   "kind": "GENE",
+   "en": "RSPH4A"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-cfap221",
+   "kind": "GENE",
+   "en": "CFAP221"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnajb13",
+   "kind": "GENE",
+   "en": "DNAJB13"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-zmynd10",
+   "kind": "GENE",
+   "en": "ZMYND10"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-ttc12",
+   "kind": "GENE",
+   "en": "TTC12"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnaaf6",
+   "kind": "GENE",
+   "en": "DNAAF6"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-nme8",
+   "kind": "GENE",
+   "en": "NME8"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnah9",
+   "kind": "GENE",
+   "en": "DNAH9"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-clxn",
+   "kind": "GENE",
+   "en": "CLXN"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnaaf4",
+   "kind": "GENE",
+   "en": "DNAAF4"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-rsph1",
+   "kind": "GENE",
+   "en": "RSPH1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnaaf2",
+   "kind": "GENE",
+   "en": "DNAAF2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnah7",
+   "kind": "GENE",
+   "en": "DNAH7"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-drc1",
+   "kind": "GENE",
+   "en": "DRC1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnal1",
+   "kind": "GENE",
+   "en": "DNAL1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-stk36",
+   "kind": "GENE",
+   "en": "STK36"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-odad4",
+   "kind": "GENE",
+   "en": "ODAD4"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-spag1",
+   "kind": "GENE",
+   "en": "SPAG1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-cfap74",
+   "kind": "GENE",
+   "en": "CFAP74"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-odad3",
+   "kind": "GENE",
+   "en": "ODAD3"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-drc4",
+   "kind": "GENE",
+   "en": "DRC4"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-nek10",
+   "kind": "GENE",
+   "en": "NEK10"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-cfap300",
+   "kind": "GENE",
+   "en": "CFAP300"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-spef2",
+   "kind": "GENE",
+   "en": "SPEF2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnai1",
+   "kind": "GENE",
+   "en": "DNAI1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnaaf5",
+   "kind": "GENE",
+   "en": "DNAAF5"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-nme5",
+   "kind": "GENE",
+   "en": "NME5"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnah1",
+   "kind": "GENE",
+   "en": "DNAH1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-odad1",
+   "kind": "GENE",
+   "en": "ODAD1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnaaf11",
+   "kind": "GENE",
+   "en": "DNAAF11"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-ccdc40",
+   "kind": "GENE",
+   "en": "CCDC40"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnah11",
+   "kind": "GENE",
+   "en": "DNAH11"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnai2",
+   "kind": "GENE",
+   "en": "DNAI2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-ccdc39",
+   "kind": "GENE",
+   "en": "CCDC39"
+  }
+ ]
+}

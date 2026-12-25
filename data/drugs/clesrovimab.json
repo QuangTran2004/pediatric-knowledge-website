@@ -1,0 +1,43 @@
+{
+ "slug": "clesrovimab",
+ "name_vi": "Clesrovimab",
+ "name_en": "Clesrovimab",
+ "class_vi": "Kháng thể đơn dòng kháng RSV",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "label": "spl-c9004a92-40e8-4cdb-b22d-d07929f8fc3b",
+ "doses": [
+  {
+   "key": "clesrovimab:rsv",
+   "indication": "Dự phòng bệnh do RSV, mùa RSV đầu tiên",
+   "route": "Tiêm bắp",
+   "age_min_days": 0,
+   "age_max_days": 365,
+   "age": "Sơ sinh và nhũ nhi trong mùa RSV đầu tiên",
+   "basis": "FIXED_PER_DOSE",
+   "low": 105,
+   "high": 105,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Một liều duy nhất, không phụ thuộc cân nặng.",
+   "doc": "spl-c9004a92-40e8-4cdb-b22d-d07929f8fc3b",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "The recommended dose for neonates and infants born during or entering their first RSV season is 105 mg administered as a single intramuscular (IM) injection.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:clesrovimab:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi từng phản ứng quá mẫn nặng, kể cả phản vệ, với thành phần thuốc.",
+   "warning": true,
+   "doc": "spl-c9004a92-40e8-4cdb-b22d-d07929f8fc3b",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "ENFLONSIA is contraindicated in infants with a history of serious hypersensitivity reactions, including anaphylaxis, to any component of ENFLONSIA [see Warnings and Precautions (5.1) and Description (11)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

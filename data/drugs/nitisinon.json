@@ -1,0 +1,46 @@
+{
+ "slug": "nitisinon",
+ "name_vi": "Nitisinon",
+ "name_en": "Nitisinone",
+ "synonyms_en": [
+  "ntbc"
+ ],
+ "class_vi": "Ức chế 4-HPPD",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-00307f42-748d-4227-8c6f-ed5f0a89ae0a",
+ "doses": [
+  {
+   "key": "nitisinon:ini",
+   "indication": "Tyrosin máu typ 1, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.5,
+   "high": 0.75,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily_per_kg": 2,
+   "max_note": "Bắt đầu 0,5 mg/kg; tăng 0,75 mg/kg nếu còn succinylaceton sau 4 tuần; tổng tối đa 2 mg/kg mỗi ngày.",
+   "doc": "spl-00307f42-748d-4227-8c6f-ed5f0a89ae0a",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage",
+   "quote": "The recommended starting dosage of ORFADIN is 0.5 mg/kg administered orally twice daily. […] If succinylacetone is still detectable in blood or urine 4 weeks after the start of nitisinone treatment, increase the nitisinone dosage to 0.75 mg/kg twice daily. […] A maximum total daily dosage of 2 mg/kg may be needed based on the evaluation of all biochemical parameters.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:nitisinon:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Phải kèm chế độ ăn hạn chế tyrosin và phenylalanin.",
+   "doc": "spl-00307f42-748d-4227-8c6f-ed5f0a89ae0a",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "ORFADIN ®is indicated for the treatment of adult and pediatric patients with hereditary tyrosinemia type 1 (HT-1) in combination with dietary restriction of tyrosine and phenylalanine.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

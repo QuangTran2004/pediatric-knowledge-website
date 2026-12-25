@@ -1,0 +1,51 @@
+{
+ "slug": "aztreonam",
+ "name_vi": "Aztreonam",
+ "name_en": "Aztreonam",
+ "class_vi": "Monobactam",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-9a105eaf-ee77-4016-beeb-d425a5565db2",
+ "doses": [
+  {
+   "key": "aztreonam:mild",
+   "indication": "Nhiễm khuẩn nhẹ đến vừa",
+   "route": "Tĩnh mạch",
+   "age_min_days": 274,
+   "age_max_days": 6205,
+   "age": "9 tháng đến 16 tuổi",
+   "basis": "PER_DOSE",
+   "low": 30,
+   "high": 30,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_daily_per_kg": 120,
+   "max_note": "Tối đa 120 mg/kg/ngày.",
+   "doc": "spl-9a105eaf-ee77-4016-beeb-d425a5565db2",
+   "locator": "DOSAGE AND ADMINISTRATION › Dosage in Adult Patients",
+   "quote": "Type of Infection | Dose | Frequency (hours) […] * Maximum recommended dose is 120 mg/kg/day. […] Mild to moderate infections | 30 mg/kg | 8",
+   "quote_lang": "en"
+  },
+  {
+   "key": "aztreonam:sev",
+   "indication": "Nhiễm khuẩn vừa đến nặng",
+   "route": "Tĩnh mạch",
+   "age_min_days": 274,
+   "age_max_days": 6205,
+   "age": "9 tháng đến 16 tuổi",
+   "basis": "PER_DOSE",
+   "low": 30,
+   "high": 30,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 4,
+   "max_daily_per_kg": 120,
+   "max_note": "Tối đa 120 mg/kg/ngày.",
+   "doc": "spl-9a105eaf-ee77-4016-beeb-d425a5565db2",
+   "locator": "DOSAGE AND ADMINISTRATION › Dosage in Adult Patients",
+   "quote": "Type of Infection | Dose | Frequency (hours) […] * Maximum recommended dose is 120 mg/kg/day. […] Moderate to severe infections | 30 mg/kg | 6 or 8",
+   "quote_lang": "en"
+  }
+ ]
+}

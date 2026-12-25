@@ -1,0 +1,45 @@
+{
+ "slug": "sotalol",
+ "name_vi": "Sotalol",
+ "name_en": "Sotalol",
+ "class_vi": "Chống loạn nhịp nhóm III",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo loạn nhịp do thuốc: bắt đầu ở nơi có hồi sức tim và theo dõi điện tim liên tục.",
+ "label": "spl-1f33f900-0777-4a92-a7f7-00cf3d57d95c",
+ "doses": [
+  {
+   "key": "sotalol:init",
+   "indication": "Loạn nhịp, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "age": "Từ khoảng 2 tuổi, chức năng thận bình thường",
+   "basis": "PER_DOSE",
+   "low": 1.2,
+   "high": 1.2,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Tương đương 160 mg/ngày ở người lớn; câu trích không nêu liều tối đa cho trẻ em.",
+   "doc": "spl-1f33f900-0777-4a92-a7f7-00cf3d57d95c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Pediatric Dose for Ventricular Arrhythmias or AFIB/AFL",
+   "quote": "For Children Aged About 2 Years and Older […] For initiation of treatment, 1.2 mg/kg three times a day (3.6 mg/kg total daily dose) is approximately equivalent to the initial 160 mg total daily dose for adults.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:sotalol:prec0",
+   "section": "drug_precaution",
+   "text": "Nhãn ghi an toàn và hiệu quả ở trẻ em chưa được xác lập.",
+   "warning": true,
+   "doc": "spl-1f33f900-0777-4a92-a7f7-00cf3d57d95c",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of sotalol in children have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

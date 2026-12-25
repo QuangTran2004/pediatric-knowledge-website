@@ -1,0 +1,80 @@
+{
+ "slug": "ganciclovir",
+ "name_vi": "Ganciclovir",
+ "name_en": "Ganciclovir",
+ "class_vi": "Kháng virus CMV",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "high_alert": true,
+ "high_alert_basis": "Độc với tủy xương.",
+ "label": "spl-b47f5d1c-36b8-49b6-a410-3b3f4661dde7",
+ "doses": [
+  {
+   "key": "ganciclovir:neo",
+   "indication": "Nhiễm virus sơ sinh (nguồn không ghi chỉ định trong bảng)",
+   "route": "Truyền tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_DAY",
+   "low": 12,
+   "high": 12,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Bảng liều của Bộ Y tế không nêu mức tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 668 · BIỂU ĐỒ NGƯỠNG ĐIỀU TRỊ CHO TRẺ BỊ VÀNG DA SƠ SINH › 14. Bảng liều lượng kháng sinh theo tuổi thai, ngày tuổi và cân nặng",
+   "page": 668,
+   "quote": "NHÓM KHÁNG VIRUS: Ganciclovir | NHÓM KHÁNG VIRUS: TTM | NHÓM KHÁNG VIRUS: 12 mg/kg/ngày chia mỗi 12 giờ",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "ganciclovir:vncmv",
+   "indication": "Nhiễm CMV bẩm sinh",
+   "route": "Truyền tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_DOSE",
+   "low": 6,
+   "high": 6,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "6 tuần, sau đó chuyển valganciclovir uống",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 448 · D. CYTOMEGALOVIRUS (CMV) › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 448,
+   "quote": "Ganciclovir: 6mg/kg/truyền TM mỗi 12 giờ x 6 tuần sau đó chuyển sang uống valganciclovir cho đủ 6 tháng",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ganciclovir:adve1",
+   "section": "drug_adverse",
+   "text": "Giảm bạch cầu hạt, thiếu máu, giảm tiểu cầu và giảm ba dòng.",
+   "warning": true,
+   "doc": "spl-b47f5d1c-36b8-49b6-a410-3b3f4661dde7",
+   "locator": "WARNING: HEMATOLOGIC TOXICITY, IMPAIRMENT OF FERTILITY, FETAL TOXICITY, MUTAGENESIS AND CARCINOGENESIS",
+   "quote": "• Hematologic Toxicity: Granulocytopenia, anemia, thrombocytopenia, and pancytopenia have been reported in patients treated with Ganciclovir for Injection [see Warnings and Precautions (5.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ganciclovir:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA: an toàn và hiệu quả ở trẻ em chưa được xác lập, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-b47f5d1c-36b8-49b6-a410-3b3f4661dde7",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Safety and efficacy of Ganciclovir have not been established in pediatric patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

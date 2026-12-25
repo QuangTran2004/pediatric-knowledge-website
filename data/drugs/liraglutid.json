@@ -1,0 +1,44 @@
+{
+ "slug": "liraglutid",
+ "name_vi": "Liraglutid",
+ "name_en": "Liraglutide",
+ "class_vi": "Đồng vận thụ thể GLP-1",
+ "group": "Nội tiết",
+ "group_order": 7,
+ "label": "spl-3946d389-0926-4f77-a708-0acb8153b143",
+ "doses": [
+  {
+   "key": "liraglutid:ob",
+   "indication": "Béo phì, liều duy trì",
+   "route": "Tiêm dưới da",
+   "age_min_days": 4383,
+   "age_max_days": 6574,
+   "weight_min_kg": 60,
+   "weight_max_kg": 200,
+   "age": "Từ 12 tuổi, trên 60 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 3,
+   "high": 3,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Không dung nạp thì giảm còn 2,4 mg; tăng liều dần đến 8 tuần.",
+   "doc": "spl-3946d389-0926-4f77-a708-0acb8153b143",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Important Administration Instructions",
+   "quote": "Inject SAXENDA subcutaneously once daily at any time of day […] •For pediatric patients, the recommended maintenance dosage of SAXENDA is 3 mg daily. […] Pediatric patients who do not tolerate 3 mg daily may have their maintenance dose reduced to 2.4 mg daily. […] Dosage escalation for pediatric patients may take up to 8 weeks.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:liraglutid:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ 12 tuổi, cân nặng trên 60 kg.",
+   "doc": "spl-3946d389-0926-4f77-a708-0acb8153b143",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of SAXENDA as an adjunct to a reduced-calorie diet and increased physical activity for chronic weight management have been established in pediatric patients aged 12 years and older with body weight above 60 kg and an initial BMI corresponding to 30 kg/m^2 or greater for adults (obese) by international cut-offs.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

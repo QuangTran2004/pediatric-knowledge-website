@@ -1,0 +1,43 @@
+{
+ "slug": "tafenoquin",
+ "name_vi": "Tafenoquin",
+ "name_en": "Tafenoquine",
+ "class_vi": "Kháng sốt rét 8-aminoquinolin",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "label": "spl-5cf989d5-36f5-4561-a30b-9fcb9deb6b6a",
+ "doses": [
+  {
+   "key": "tafenoquin:a16",
+   "indication": "Phòng tái phát sốt rét P. vivax, dùng cùng cloroquin",
+   "route": "Uống",
+   "age_min_days": 5844,
+   "age_max_days": 6574,
+   "age": "Từ 16 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 300,
+   "high": 300,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Một liều duy nhất.",
+   "doc": "spl-5cf989d5-36f5-4561-a30b-9fcb9deb6b6a",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "KRINTAFEL is indicated for the radical cure (prevention of relapse) of Plasmodium vivax malaria in patients aged 16 years and older who are receiving chloroquine therapy for acute P. vivax infection [see Dosage and Administration (2.2)]. […] The recommended dose of KRINTAFEL in patients aged 16 years and older is a single dose of 300 mg administered as two 150-mg tablets taken together.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:tafenoquin:prec0",
+   "section": "drug_precaution",
+   "text": "Nhãn chỉ xác lập an toàn và hiệu quả từ 16 tuổi.",
+   "warning": true,
+   "doc": "spl-5cf989d5-36f5-4561-a30b-9fcb9deb6b6a",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of KRINTAFEL have been established in pediatric patients aged 16 years and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

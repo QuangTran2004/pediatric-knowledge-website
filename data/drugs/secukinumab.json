@@ -1,0 +1,49 @@
+{
+ "slug": "secukinumab",
+ "name_vi": "Secukinumab",
+ "name_en": "Secukinumab",
+ "class_vi": "Kháng IL-17A",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "label": "spl-77c4b13e-7df3-42d4-81db-3d0cddb7f67a",
+ "doses": [
+  {
+   "key": "secukinumab:w0",
+   "indication": "Vảy nến mảng vừa đến nặng",
+   "route": "Tiêm dưới da tuần 0, 1, 2, 3, 4 rồi mỗi 4 tuần",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "weight_min_kg": 0,
+   "weight_max_kg": 50,
+   "age": "Từ 6 tuổi, dưới 50 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 75,
+   "high": 75,
+   "unit": "mg",
+   "max_note": "Liều cố định theo cân nặng.",
+   "doc": "spl-77c4b13e-7df3-42d4-81db-3d0cddb7f67a",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage in Moderate to Severe Plaque Psoriasis",
+   "quote": "The recommended weight-based dosage in pediatric patients 6 years of age and older with moderate to severe PsO is administered by subcutaneous injection at Weeks 0, 1, 2, 3, and 4 and every 4 weeks thereafter. […] For patients less than 50 kg, the recommended dose is 75 mg.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "secukinumab:w50",
+   "indication": "Vảy nến mảng vừa đến nặng",
+   "route": "Tiêm dưới da tuần 0, 1, 2, 3, 4 rồi mỗi 4 tuần",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "weight_min_kg": 50,
+   "weight_max_kg": 150,
+   "age": "Từ 6 tuổi, từ 50 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 150,
+   "high": 150,
+   "unit": "mg",
+   "max_note": "Liều cố định theo cân nặng.",
+   "doc": "spl-77c4b13e-7df3-42d4-81db-3d0cddb7f67a",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage in Moderate to Severe Plaque Psoriasis",
+   "quote": "The recommended weight-based dosage in pediatric patients 6 years of age and older with moderate to severe PsO is administered by subcutaneous injection at Weeks 0, 1, 2, 3, and 4 and every 4 weeks thereafter. […] For patients 50 kg or greater, the recommended dose is 150 mg.",
+   "quote_lang": "en"
+  }
+ ]
+}

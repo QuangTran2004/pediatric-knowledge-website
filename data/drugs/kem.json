@@ -1,0 +1,63 @@
+{
+ "slug": "kem",
+ "name_vi": "Kẽm nguyên tố",
+ "name_en": "Zinc supplement",
+ "synonyms_en": [
+  "kẽm",
+  "zinc"
+ ],
+ "class_vi": "Vi chất",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "doses": [
+  {
+   "key": "kem:lt6",
+   "indication": "Bổ sung trong tiêu chảy cấp",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 182,
+   "age": "1 đến dưới 6 tháng",
+   "basis": "FIXED_PER_DAY",
+   "low": 10,
+   "high": 10,
+   "unit": "mg",
+   "max_note": "Liều cố định theo tuổi.",
+   "duration": "10–14 ngày",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 323 · TIÊU CHẢY CẤP › 4. ĐIỀU TRỊ › 4.1. Điều trị cần thiết",
+   "page": 323,
+   "quote": "Trẻ 1- < 6 tháng tuổi: 10mg/ngày x 10 – 14 ngày",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "kem:ge6",
+   "indication": "Bổ sung trong tiêu chảy cấp",
+   "route": "Uống",
+   "age_min_days": 183,
+   "age_max_days": 1826,
+   "age": "Từ 6 tháng",
+   "basis": "FIXED_PER_DAY",
+   "low": 20,
+   "high": 20,
+   "unit": "mg",
+   "max_note": "Liều cố định theo tuổi.",
+   "duration": "10–14 ngày",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 323 · TIÊU CHẢY CẤP › 4. ĐIỀU TRỊ › 4.1. Điều trị cần thiết",
+   "page": 323,
+   "quote": "Trẻ ≥ 6 tháng tuổi: 20mg/ngày x 10 – 14 ngày",
+   "quote_lang": "vi"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "suy-dinh-duong-cap",
+   "kind": "DISEASE",
+   "vi": "Suy dinh dưỡng cấp tính",
+   "en": "Acute malnutrition",
+   "curated": true
+  }
+ ]
+}

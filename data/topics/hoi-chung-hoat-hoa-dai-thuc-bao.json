@@ -1,0 +1,282 @@
+{
+ "slug": "hoi-chung-hoat-hoa-dai-thuc-bao",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng hoạt hóa đại thực bào",
+ "name_en": "Macrophage activation syndrome",
+ "abbreviations": [
+  "MAS"
+ ],
+ "rare": true,
+ "specialties": [
+  "thap-khop-nhi",
+  "hoi-suc-nhi",
+  "huyet-hoc-nhi"
+ ],
+ "codes": {
+  "orpha": "158061",
+  "icd10": [
+   "D76.1"
+  ],
+  "mesh": [
+   "D055501"
+  ]
+ },
+ "onset": [
+  "Adolescent",
+  "Adult",
+  "Childhood"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare hemophagocytic syndrome characterized by excessive activation and proliferation of macrophages and T cells occurring in the context of a variety of diseases, including infections, neoplasms, rheumatic disorders, and leading to sudden onset of persistent fever, lymphadenopathy, and hepatosplenomegaly. Complications include profound depression of one or more blood cell lines with coagulopathy and pancytopenia, and impaired liver and renal function. Bone marrow examination reveals numerous well differentiated macrophages actively phagocytosing hematopoietic elements.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:ab76100",
+   "section": "definition",
+   "text": "Hội chứng tăng viêm toàn thân đe dọa tính mạng, có thể xuất hiện trong hầu hết bối cảnh viêm.",
+   "warning": true,
+   "doc": "pmid-37487610",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:ab76106",
+   "section": "treatment_goals",
+   "dimension": "preferred_treatment",
+   "text": "EULAR/ACR: nhận biết nhanh, tìm yếu tố góp phần, can thiệp sớm cả tình trạng tăng viêm lẫn nguyên nhân, theo dõi sát và phối hợp đa chuyên khoa.",
+   "doc": "pmid-37487610",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hoat-hoa-dai-thuc-bao:ab76101",
+   "section": "warning",
+   "text": "Tiến triển nhanh; nhận biết và xử trí sớm là quyết định để phòng suy cơ quan và tử vong.",
+   "warning": true,
+   "doc": "pmid-37487610",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001744",
+   "kind": "PHENOTYPE",
+   "vi": "Lách to",
+   "en": "Splenomegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002716",
+   "kind": "PHENOTYPE",
+   "vi": "Hạch to",
+   "en": "Lymphadenopathy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031964",
+   "kind": "PHENOTYPE",
+   "en": "Elevated circulating alanine aminotransferase concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025435",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating lactate dehydrogenase concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002155",
+   "kind": "PHENOTYPE",
+   "en": "Hypertriglyceridemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001410",
+   "kind": "PHENOTYPE",
+   "en": "Decreased liver function",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003073",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm albumin máu",
+   "en": "Hypoalbuminemia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012115",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm gan",
+   "en": "Hepatitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002960",
+   "kind": "PHENOTYPE",
+   "vi": "Tự miễn",
+   "en": "Autoimmunity",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001298",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh não",
+   "en": "Encephalopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001875",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm bạch cầu trung tính",
+   "en": "Decreased total neutrophil count",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011227",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng CRP",
+   "en": "Elevated circulating C-reactive protein concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003281",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating ferritin concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012156",
+   "kind": "PHENOTYPE",
+   "en": "Hemophagocytosis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011900",
+   "kind": "PHENOTYPE",
+   "en": "Hypofibrinogenemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030783",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating interleukin 6 concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030356",
+   "kind": "PHENOTYPE",
+   "en": "Increased serum interferon-gamma level",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011118",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of tumor necrosis factor secretion",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002725",
+   "kind": "PHENOTYPE",
+   "en": "Systemic lupus erythematosus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003565",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng tốc độ máu lắng",
+   "en": "Elevated erythrocyte sedimentation rate",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012649",
+   "kind": "PHENOTYPE",
+   "en": "Increased inflammatory response",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040089",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal natural killer cell count",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011117",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal circulating interleukin concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031956",
+   "kind": "PHENOTYPE",
+   "en": "Elevated circulating aspartate aminotransferase concentration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005681",
+   "kind": "PHENOTYPE",
+   "en": "Juvenile rheumatoid arthritis",
+   "frequency": "Frequent (79-30%)"
+  }
+ ]
+}

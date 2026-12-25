@@ -1,0 +1,62 @@
+{
+ "slug": "lien-cau-b",
+ "kind": "PATHOGEN",
+ "name_vi": "Liên cầu nhóm B",
+ "name_en": "Group B Streptococcus",
+ "abbreviations": [
+  "GBS"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "so-sinh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "lien-cau-b:ab40504",
+   "section": "complications",
+   "text": "Nhiễm xâm lấn ở mẹ có thể gây vãng khuẩn huyết, nhiễm khuẩn huyết và tử vong ở trẻ sơ sinh.",
+   "warning": true,
+   "doc": "pmid-29494050",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lien-cau-b:ab40502",
+   "section": "epidemiology",
+   "text": "Cư trú ở đường tiêu hóa và âm đạo của đến một phần ba thai phụ.",
+   "doc": "pmid-29494050",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lien-cau-b:ab40506",
+   "section": "risk",
+   "text": "Mẹ mang vi khuẩn là yếu tố nguy cơ chính của bệnh khởi phát sớm ở trẻ sơ sinh.",
+   "warning": true,
+   "doc": "pmid-29494050",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "nhiem-khuan-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết sơ sinh",
+   "en": "Neonatal sepsis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  }
+ ]
+}

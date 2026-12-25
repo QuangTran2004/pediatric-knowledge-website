@@ -1,0 +1,81 @@
+{
+ "slug": "morphin",
+ "name_vi": "Morphin",
+ "name_en": "Morphine",
+ "class_vi": "Opioid",
+ "group": "Hạ sốt, giảm đau",
+ "group_order": 0,
+ "high_alert": true,
+ "high_alert_basis": "Opioid: nguy cơ ức chế hô hấp, lệ thuộc và lạm dụng.",
+ "label": "spl-be420e8b-bcb0-49b5-bb4d-1df8b9959809",
+ "doses": [
+  {
+   "key": "morphin:vnneo",
+   "indication": "An thần khi điều trị tăng áp phổi tồn tại ở trẻ sơ sinh",
+   "route": "Truyền tĩnh mạch liên tục",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_HOUR",
+   "low": 10,
+   "high": 20,
+   "unit": "mcg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 188 · BÀI 19 TĂNG ÁP PHỔI TỒN TẠI Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 188,
+   "quote": "Liều morphin truyền tĩnh mạch 10 - 20 mcg/kg/giờ",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "morphin:c12a",
+   "indication": "An thần, giảm đau ở trẻ mắc COVID-19 nặng",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.1,
+   "high": 0.1,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 68 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 68,
+   "quote": "Morphin - Liều đơn 0.1 mg/kg TM",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "morphin:c12b",
+   "indication": "An thần, giảm đau ở trẻ mắc COVID-19 nặng",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_HOUR",
+   "low": 10,
+   "high": 40,
+   "unit": "µg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 68 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 68,
+   "quote": "Morphin - Liều đơn 0.1 mg/kg TM […] Duy trì liều 10 - 40 mcg/kg/giờ",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:morphin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA của dạng tiêm: an toàn và hiệu quả chưa được xác lập dưới 18 tuổi, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-be420e8b-bcb0-49b5-bb4d-1df8b9959809",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of Morphine Sulfate Injection in pediatric patients below the age of 18 have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

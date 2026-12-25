@@ -1,0 +1,994 @@
+{
+ "slug": "xo-nang",
+ "kind": "DISEASE",
+ "name_vi": "Xơ nang",
+ "name_en": "Cystic fibrosis",
+ "synonyms_vi": [
+  "bệnh xơ nang"
+ ],
+ "synonyms_en": [
+  "mucoviscidosis"
+ ],
+ "abbreviations": [
+  "CF"
+ ],
+ "rare": true,
+ "specialties": [
+  "ho-hap-nhi",
+  "di-truyen-hoc-gen",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "586",
+  "omim": [
+   "219700"
+  ],
+  "icd10": [
+   "E84.8",
+   "E84.1",
+   "E84",
+   "E84.0"
+  ],
+  "mesh": [
+   "D003550"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "17.41",
+   "where": "DENMARK",
+   "sources": [
+    "PMID:31682332"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "10.2236",
+   "where": "ITALY",
+   "sources": [
+    "PMID:31005549"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "19.3912",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "4.09",
+   "where": "HUNGARY",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "2.26",
+   "where": "BULGARIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.7786",
+   "where": "CHINA",
+   "sources": [
+    "PMID:35313924"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "8.8292",
+   "where": "SLOVAKIA",
+   "sources": [
+    "PMID:28544683"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "4.0",
+   "where": "FINLAND",
+   "sources": [
+    "PMID:16051530",
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "13.7",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "10.0394",
+   "where": "POLAND",
+   "sources": [
+    "PMID:22892530"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "35.0877",
+   "where": "BELGIUM",
+   "sources": [
+    "PMID:30335254"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "7.204",
+   "where": "PORTUGAL",
+   "sources": [
+    "PMID:33072945"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "19.5017",
+   "where": "GERMANY",
+   "sources": [
+    "PMID:25914230"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "1.3",
+   "where": "LITHUANIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "15.38",
+   "where": "SLOVAKIA",
+   "sources": [
+    "PMID:28544683"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "12.6358",
+   "where": "CYPRUS",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "21.15",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:25122143"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "8.7775",
+   "where": "CZECH REPUBLIC",
+   "sources": [
+    "PMID:31241292"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "5.21",
+   "where": "GREECE",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "17.809",
+   "where": "ITALY",
+   "sources": [
+    "PMID:31005549"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.28",
+   "where": "SLOVENIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "5.79",
+   "where": "MALTA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "8.39",
+   "where": "AUSTRIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "28.5714",
+   "where": "AUSTRIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "1.04",
+   "where": "LATVIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "17.4881",
+   "where": "POLAND",
+   "sources": [
+    "PMID:22892530"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "4.31",
+   "where": "LUXEMBOURG",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "36.36",
+   "where": "IRELAND",
+   "sources": [
+    "PMID:32483343"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "41.9991",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "15.29",
+   "where": "CZECH REPUBLIC",
+   "sources": [
+    "PMID:31241292"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "48.6381",
+   "where": "ROMANIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "33.3333",
+   "where": "SLOVENIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "28.5714",
+   "where": "GREECE",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "17.9285",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:18442953",
+    "PMID:12243313"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "20.8733",
+   "where": "IRELAND",
+   "sources": [
+    "PMID:32483343"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "9.9946",
+   "where": "DENMARK",
+   "sources": [
+    "PMID:31682332"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "1.1027",
+   "where": "FINLAND",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "22.2222",
+   "where": "ESTONIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "20.1429",
+   "where": "BELGIUM",
+   "sources": [
+    "PMID:30335254"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "11.5474",
+   "where": "NORWAY",
+   "sources": [
+    "PMID:26795017"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "6.18",
+   "where": "ESTONIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "5.5753",
+   "where": "RUSSIAN FEDERATION",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.35",
+   "where": "CYPRUS",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "9.4749",
+   "where": "SPAIN",
+   "sources": [
+    "PMID:25680858"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "12.549",
+   "where": "PORTUGAL",
+   "sources": [
+    "PMID:33072945"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "10.2922",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:18442953",
+    "PMID:12243313"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "6.629",
+   "where": "NORWAY",
+   "sources": [
+    "PMID:26795017"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "40.0",
+   "where": "BULGARIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "9.7119",
+   "where": "RUSSIAN FEDERATION",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "11.1319",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "16.5048",
+   "where": "SPAIN",
+   "sources": [
+    "PMID:25680858"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "1.06",
+   "where": "ROMANIA",
+   "sources": [
+    "PMID:18442953"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "12.1416",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:25122143"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "11.1954",
+   "where": "GERMANY",
+   "sources": [
+    "PMID:25914230"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "9.5181",
+   "where": "NETHERLANDS",
+   "sources": [
+    "PMID:30146269"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "13.1995",
+   "where": "BRAZIL",
+   "sources": [
+    "PMID:35209917"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "16.58",
+   "where": "NETHERLANDS",
+   "sources": [
+    "PMID:30146269"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Autosomal recessive"
+ ],
+ "definition": "A rare, genetic pulmonary disorder characterized by sweat, thick mucus secretions causing multisystem disease, chronic infections of the lungs, bulky diarrhea and short stature.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "xo-nang:vnv2_24",
+   "section": "pharm",
+   "text": "Men tụy: tối đa 2 500 UI lipase/kg/bữa hoặc dưới 10 000 UI lipase/kg/ngày; liều quá cao liên quan bệnh đại tràng xơ hóa.",
+   "warning": true,
+   "doc": "qd-byt-3558-2024",
+   "locator": "tr. 103",
+   "page": 103,
+   "quote": "Liều quá cao của PERT có liên quan đến bệnh đại tràng xơ hóa, khuyến cáo liều tối đa là 2.500 UI lipase/kg/bữa (hoặc ít hơn 10.000 UI lipase/kg/ngày)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-nang:ab14281",
+   "section": "complications",
+   "text": "Bệnh phổi tắc nghẽn tiến triển kèm giãn phế quản, viêm xoang tái diễn, suy tụy ngoại tiết và suy dinh dưỡng, tắc ruột phân su.",
+   "doc": "pmid-20301428",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-nang:ab14280",
+   "section": "definition",
+   "text": "Bệnh đa cơ quan của biểu mô đường hô hấp, tụy, ruột, gan mật và tuyến mồ hôi.",
+   "doc": "pmid-20301428",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-nang:ab142815",
+   "section": "genetics",
+   "text": "Di truyền lặn trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301428",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-nang:ab142811",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Chuyên gia xơ nang khám thường xuyên; đo chức năng hô hấp thường xuyên sau năm tuổi.",
+   "doc": "pmid-20301428",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-nang:ab14287",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Có thuốc điều biến CFTR cho người mang biến thể đáp ứng (câu trích không nêu liều).",
+   "doc": "pmid-20301428",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-nang:ab142813",
+   "section": "prevention",
+   "dimension": "contraindication",
+   "text": "Tránh khói thuốc và chất hít gồm cả thuốc lá điện tử, tránh nhiễm trùng hô hấp và mất nước.",
+   "doc": "pmid-20301428",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001508",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn",
+   "en": "Failure to thrive",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000938",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm mật độ xương",
+   "en": "Osteopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000365",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thính lực",
+   "en": "Hearing impairment",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002205",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn hô hấp tái diễn",
+   "en": "Recurrent respiratory infections",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002024",
+   "kind": "PHENOTYPE",
+   "vi": "Kém hấp thu",
+   "en": "Malabsorption",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002020",
+   "kind": "PHENOTYPE",
+   "vi": "Trào ngược dạ dày thực quản",
+   "en": "Gastroesophageal reflux",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000787",
+   "kind": "PHENOTYPE",
+   "vi": "Sỏi thận",
+   "en": "Nephrolithiasis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001738",
+   "kind": "PHENOTYPE",
+   "en": "Exocrine pancreatic insufficiency",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000939",
+   "kind": "PHENOTYPE",
+   "vi": "Loãng xương",
+   "en": "Osteoporosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002910",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng men gan",
+   "en": "Elevated circulating hepatic transaminase concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001394",
+   "kind": "PHENOTYPE",
+   "vi": "Xơ gan",
+   "en": "Cirrhosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000246",
+   "kind": "PHENOTYPE",
+   "en": "Sinusitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000739",
+   "kind": "PHENOTYPE",
+   "vi": "Lo âu",
+   "en": "Anxiety",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012236",
+   "kind": "PHENOTYPE",
+   "en": "Elevated sweat chloride",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001392",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the liver",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002099",
+   "kind": "PHENOTYPE",
+   "en": "Asthma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002107",
+   "kind": "PHENOTYPE",
+   "en": "Pneumothorax",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002842",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent Burkholderia cepacia infections",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002110",
+   "kind": "PHENOTYPE",
+   "vi": "Giãn phế quản",
+   "en": "Bronchiectasis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012873",
+   "kind": "PHENOTYPE",
+   "en": "Absent vas deferens",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004401",
+   "kind": "PHENOTYPE",
+   "en": "Meconium ileus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002724",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent Aspergillus infections",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032261",
+   "kind": "PHENOTYPE",
+   "en": "Nontuberculous mycobacterial pulmonary infection",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032342",
+   "kind": "PHENOTYPE",
+   "en": "Reduced forced expiratory volume in one second",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002105",
+   "kind": "PHENOTYPE",
+   "en": "Hemoptysis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002570",
+   "kind": "PHENOTYPE",
+   "en": "Steatorrhea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002035",
+   "kind": "PHENOTYPE",
+   "en": "Rectal prolapse",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0045082",
+   "kind": "PHENOTYPE",
+   "en": "Decreased body mass index",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002726",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent Staphylococcus aureus infections",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006536",
+   "kind": "PHENOTYPE",
+   "en": "Airway obstruction",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005376",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent Haemophilus influenzae infections",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003251",
+   "kind": "PHENOTYPE",
+   "en": "Male infertility",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002783",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent lower respiratory tract infections",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100582",
+   "kind": "PHENOTYPE",
+   "en": "Nasal polyposis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-serpina1",
+   "kind": "GENE",
+   "en": "SERPINA1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-hfe",
+   "kind": "GENE",
+   "en": "HFE"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-slc11a1",
+   "kind": "GENE",
+   "en": "SLC11A1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-hmox1",
+   "kind": "GENE",
+   "en": "HMOX1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-gclc",
+   "kind": "GENE",
+   "en": "GCLC"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-slc26a9",
+   "kind": "GENE",
+   "en": "SLC26A9"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-slc9a3",
+   "kind": "GENE",
+   "en": "SLC9A3"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ednra",
+   "kind": "GENE",
+   "en": "EDNRA"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-gstm3",
+   "kind": "GENE",
+   "en": "GSTM3"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-clca4",
+   "kind": "GENE",
+   "en": "CLCA4"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ceacam3",
+   "kind": "GENE",
+   "en": "CEACAM3"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ceacam6",
+   "kind": "GENE",
+   "en": "CEACAM6"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-stx1a",
+   "kind": "GENE",
+   "en": "STX1A"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-dctn4",
+   "kind": "GENE",
+   "en": "DCTN4"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-slc6a14",
+   "kind": "GENE",
+   "en": "SLC6A14"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-tgfb1",
+   "kind": "GENE",
+   "en": "TGFB1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-kcnn4",
+   "kind": "GENE",
+   "en": "KCNN4"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-mif",
+   "kind": "GENE",
+   "en": "MIF"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-cftr",
+   "kind": "GENE",
+   "en": "CFTR"
+  }
+ ]
+}

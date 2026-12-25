@@ -1,0 +1,110 @@
+{
+ "slug": "viem-tai-giua-cap",
+ "kind": "DISEASE",
+ "name_vi": "Viêm tai giữa cấp",
+ "name_en": "Acute otitis media",
+ "synonyms_vi": [
+  "viêm tai giữa"
+ ],
+ "synonyms_en": [
+  "otitis media"
+ ],
+ "abbreviations": [
+  "AOM",
+  "VTGC"
+ ],
+ "specialties": [
+  "tai-mui-hong-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-tai-giua-cap:vb9",
+   "section": "clinical",
+   "text": "Bệnh nhân thường là em bé đang bị sổ mũi, ngạt mũi, đột nhiên bị đau tai nhiều kèm theo sốt cao 40 0C.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 210",
+   "page": 210,
+   "quote": "Bệnh nhân thường là em bé đang bị sổ mũi, ngạt mũi, đột nhiên bị đau tai nhiều kèm theo sốt cao 40 0C",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-cap:vb0",
+   "section": "definition",
+   "text": "Viêm tai giữa (VTG) cấp tính là tình trạng viêm nhiễm trong khoang tai giữa.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 210",
+   "page": 210,
+   "quote": "Viêm tai giữa (VTG) cấp tính là tình trạng viêm nhiễm trong khoang tai giữa",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-cap:vb89",
+   "section": "prevention",
+   "text": "Tuyệt đối không xì mũi bằng cách bịt cả hai lỗ mũi cùng một lúc, phải bịt một bên và để hở bên kia cho mũi và dịch thoát ra ngoài.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 214",
+   "page": 214,
+   "quote": "− Tuyệt đối không xì mũi bằng cách bịt cả hai lỗ mũi cùng một lúc, phải bịt một bên và để hở bên kia cho mũi và dịch thoát ra ngoài",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-cap:rkacu1",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán cần khởi phát cấp, khám tai bất thường với dấu hiệu viêm tai giữa và dịch trong tai giữa.",
+   "doc": "rch-acute-otitis-media",
+   "locator": "Acute otitis media › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-cap:rkacu2",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Tránh dùng kháng sinh thường quy cho viêm tai giữa cấp.",
+   "doc": "rch-acute-otitis-media",
+   "locator": "Acute otitis media › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-cap:rkacu0",
+   "section": "warning",
+   "text": "Không coi viêm tai giữa là chẩn đoán duy nhất ở trẻ nhỏ sốt, nặng khi chưa loại trừ nguyên nhân nghiêm trọng hơn.",
+   "warning": true,
+   "doc": "rch-acute-otitis-media",
+   "locator": "Acute otitis media › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-5643-2015",
+   "from": 210,
+   "to": 214
+  }
+ ]
+}

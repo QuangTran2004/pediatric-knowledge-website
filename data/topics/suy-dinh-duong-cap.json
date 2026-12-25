@@ -1,0 +1,451 @@
+{
+ "slug": "suy-dinh-duong-cap",
+ "kind": "DISEASE",
+ "name_vi": "Suy dinh dưỡng cấp tính",
+ "name_en": "Acute malnutrition",
+ "synonyms_vi": [
+  "suy dinh dưỡng",
+  "suy dinh dưỡng cấp tính nặng"
+ ],
+ "synonyms_en": [
+  "wasting",
+  "severe acute malnutrition",
+  "moderate acute malnutrition"
+ ],
+ "abbreviations": [
+  "MAM",
+  "SAM",
+  "SDD"
+ ],
+ "specialties": [
+  "dinh-duong-nhi",
+  "nhi-khoa-tong-quat"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "suy-dinh-duong-cap:inpatient",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Điều trị nội trú khi trẻ suy dinh dưỡng cấp tính ở bất kỳ mức độ nào có một trong các biểu hiện: phù dinh dưỡng; dấu hiệu nguy hiểm hoặc bệnh nặng; hạ đường huyết, hạ thân nhiệt, rối loạn nước – điện giải, suy hô hấp, nhiễm khuẩn nặng; mất hoặc giảm rõ cảm giác thèm ăn.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 17 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.1. Tiêu chuẩn tiếp nhận điều trị nội trú",
+   "page": 17,
+   "quote": "Trẻ được tiếp nhận điều trị nội trú khi được chẩn đoán SDDCT (ở bất kỳ mức độ nào) và có ít nhất một trong các biểu hiện sau: […] Có phù dinh dưỡng. […] Có dấu hiệu nguy hiểm hoặc bệnh nặng […] hạ đường huyết, hạ thân nhiệt, rối loạn nước – điện giải, suy hô hấp, nhiễm khuẩn nặng… […] Không còn hoặc giảm rõ rệt cảm giác thèm ăn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:outpatient",
+   "section": "admission",
+   "text": "Điều trị ngoại trú: mức độ nặng không biến chứng, tỉnh táo, còn cảm giác thèm ăn.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 25 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 3. Điều trị ngoại trú",
+   "page": 25,
+   "quote": "Trẻ SDDCT nặng không có biến chứng, tỉnh táo, còn cảm giác thèm ăn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:refeed",
+   "section": "complications",
+   "text": "Hội chứng nuôi ăn lại là rối loạn chuyển hóa và điện giải khi bắt đầu nuôi dưỡng lại ở trẻ suy dinh dưỡng nặng kéo dài: cần nhận diện nguy cơ và tăng dần năng lượng thận trọng.",
+   "warning": true,
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 21 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 21,
+   "quote": "Hội chứng nuôi ăn lại là tình trạng rối loạn chuyển hóa và điện giải có thể xảy ra khi bắt đầu nuôi dưỡng lại ở trẻ SDD nặng kéo dài. Cần nhận diện nguy cơ và tăng dần năng lượng thận trọng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:mam",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Mức độ vừa (MAM): cân nặng theo chiều dài/chiều cao từ -3 SD đến dưới -2 SD, hoặc chu vi vòng cánh tay (MUAC) từ 115 mm đến dưới 125 mm, và không có phù dinh dưỡng.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 12 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 3. Chẩn đoán xác định",
+   "page": 12,
+   "quote": "Suy dinh dưỡng cấp tính vừa (MAM) | Tiêu chuẩn chẩn đoán: - Z-score cân nặng theo chiều dài hoặc chiều cao (Z-score CN/CD hoặc CN/CC) từ -3 SD đến < -2 SD theo chuẩn tăng trưởng WHO; hoặc - Chu vi vòng cánh tay (MUAC) từ 115 mm đến < 125 mm*; - Không có phù dinh dưỡng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:sam",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Mức độ nặng (SAM): cân nặng theo chiều dài/chiều cao dưới -3 SD, hoặc MUAC dưới 115 mm, hoặc có phù dinh dưỡng hai bên.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 12 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 3. Chẩn đoán xác định",
+   "page": 12,
+   "quote": "Suy dinh dưỡng cấp tính nặng (SAM) | Tiêu chuẩn chẩn đoán: - Z-score cân nặng theo chiều dài hoặc chiều cao (Z-score CN/CD hoặc CN/CC) < -3 SD; hoặc - Chu vi vòng cánh tay (MUAC) < 115 mm**; hoặc - Có phù dinh dưỡng hai bên",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:oedema",
+   "section": "criteria",
+   "text": "Trẻ có phù dinh dưỡng hai bên được chẩn đoán mức độ nặng, không phụ thuộc vào cân nặng theo chiều cao hay MUAC.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 12 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 3. Chẩn đoán xác định",
+   "page": 12,
+   "quote": "Nếu trẻ có phù dinh dưỡng hai bên, được chẩn đoán SDDCT nặng mà không phụ thuộc vào CN/CC hoặc MUAC.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:def",
+   "section": "definition",
+   "text": "Suy dinh dưỡng cấp tính là tình trạng cơ thể không được cung cấp đủ năng lượng và protein theo nhu cầu trong thời gian ngắn, do khẩu phần thiếu hụt, do bệnh lý hoặc cả hai. Đặc trưng là giảm cân nhanh (gầy còm) hoặc phù dinh dưỡng.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 8 · I. ĐẠI CƯƠNG › 1. Khái niệm",
+   "page": 8,
+   "quote": "Suy dinh dưỡng cấp tính (SDDCT) là tình trạng bệnh lý xảy ra khi cơ thể không được cung cấp đủ năng lượng và protein theo nhu cầu trong một khoảng thời gian ngắn. Nguyên nhân có thể do khẩu phần ăn thiếu hụt, do bệnh lý hoặc sự kết hợp của cả hai […] Đặc trưng lâm sàng của SDDCT là tình trạng giảm cân nhanh (gầy còm) hoặc xuất hiện phù dinh dưỡng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:ddx",
+   "section": "differential",
+   "text": "Phân biệt với phù do tim, thận, gan, dị ứng và với suy dinh dưỡng mạn tính (thấp còi).",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 12 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 4. Chẩn đoán phân biệt",
+   "page": 12,
+   "quote": "Phân biệt với các nguyên nhân gây phù khác như phù do tim, thận, gan, dị ứng… […] Phân biệt với suy dinh dưỡng mạn tính: thấp còi, tầm vóc thấp.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:discharge",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Ra viện, chuyển ngoại trú khi: lâm sàng ổn định; hết phù hoặc phù giảm rõ; thèm ăn tốt; dung nạp thực phẩm điều trị; tăng cân ổn định (trên 5 g/kg/ngày); bệnh kèm theo đã ổn định; người chăm sóc được tư vấn đầy đủ.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 24 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.4. Tiêu chuẩn ra viện và chuyển tuyến",
+   "page": 24,
+   "quote": "Tình trạng lâm sàng ổn định, tỉnh táo, không còn dấu hiệu nguy hiểm. […] Hết phù dinh dưỡng hoặc phù giảm rõ rệt và không tiến triển. […] Có cảm giác thèm ăn tốt, ăn uống được bằng đường miệng. […] Dung nạp tốt TPDDYH điều trị. […] Có tăng cân vừa hoặc tốt hoặc xu hướng tăng cân ổn định (> 5 g/kg/ngày). […] Các bệnh lý kèm theo đã được điều trị ổn định hoặc có kế hoạch theo dõi tiếp tục. […] Người chăm sóc được tư vấn đầy đủ và có khả năng tuân thủ điều trị ngoại trú.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:burden",
+   "section": "epidemiology",
+   "text": "Trẻ suy dinh dưỡng cấp tính nặng có nguy cơ tử vong cao hơn 5 đến 20 lần so với trẻ có tình trạng dinh dưỡng bình thường.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 8 · I. ĐẠI CƯƠNG › 1. Khái niệm",
+   "page": 8,
+   "quote": "Trẻ bị SDDCT mức độ nặng có nguy cơ tử vong cao hơn từ 5 đến 20 lần so với trẻ có tình trạng dinh dưỡng bình thường.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:etio",
+   "section": "etiology",
+   "text": "Nhóm nguyên nhân: thiếu cung cấp dinh dưỡng; giảm tiêu hóa và hấp thu; rối loạn chuyển hóa hoặc tăng nhu cầu.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 12 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 5. Chẩn đoán nguyên nhân và yếu tố nguy cơ",
+   "page": 12,
+   "quote": "Thiếu cung cấp dinh dưỡng: […] Giảm tiêu hóa và hấp thu: […] Rối loạn chuyển hóa hoặc tăng nhu cầu:",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:labs",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Không trì hoãn điều trị trong khi chờ xét nghiệm. Hạ đường huyết khi glucose máu dưới 3 mmol/L hoặc dưới 54 mg/dL; thiếu máu nặng khi Hb dưới 4 g/dL, hoặc dưới 6 g/dL kèm dấu hiệu suy hô hấp hoặc suy tuần hoàn.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 11 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 2. Cận lâm sàng",
+   "page": 11,
+   "quote": "Không trì hoãn điều trị trong khi chờ kết quả xét nghiệm. […] Thiếu máu nặng khi Hb < 4 g/dL hoặc < 6 g/dL kèm theo các dấu hiệu suy hô hấp hoặc suy tuần hoàn. […] Hạ đường huyết được xác định khi Glucose máu < 3 mmol/l hoặc < 54 mg/dl.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:overload",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Nếu nhịp thở tăng trên 5 lần/phút và mạch tăng trên 25 lần/phút trong 2 lần đo cách nhau 4 giờ: giảm tổng thể tích về 100 ml/kg/ngày và đánh giá lại sau 24 giờ.",
+   "warning": true,
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 23 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.2. Giai đoạn chuyển tiếp chuẩn bị cho nuôi ăn phục hồi dinh dưỡng",
+   "page": 23,
+   "quote": "Nếu nhịp thở tăng > 5/phút và mạch tăng > 25/phút trong 2 lần đo cách nhau 4 giờ, giảm tổng thể tích về 100 ml/kg/ngày. Đánh giá lại sau 24 giờ để điều chỉnh lượng dịch.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:feed",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Giai đoạn chuyển tiếp thường kéo dài 2–5 ngày: tăng dần đến 100–135 kcal/kg/ngày, dung nạp tốt có thể đến 150–185 kcal/kg/ngày và 4–6 g protein/kg/ngày.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 23 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.2. Giai đoạn chuyển tiếp chuẩn bị cho nuôi ăn phục hồi dinh dưỡng",
+   "page": 23,
+   "quote": "Thường kéo dài 2–5 ngày, có thể dài hơn nếu trẻ hồi phục chậm. […] tăng dần để đạt được 100–135 kcal/kg/ngày […] tăng dần lượng ăn nếu trẻ dung nạp tốt, lên đến mức 150- 185 kcal/kg/ngày (trung bình 165 kcal/kg/ngày) và 4-6 g protein/kg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:hypo",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Hạ đường huyết (glucose máu dưới 3 mmol/L), xử trí ngay: trẻ tỉnh cho uống 50 ml glucose 10%; trẻ không tỉnh tiêm tĩnh mạch hoặc bơm qua ống thông dạ dày 5 ml/kg glucose hoặc dextrose 10%.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 19 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 19,
+   "quote": "Xử trí ngay nếu có hạ đường huyết (glucose máu < 3 mmol/l). Nếu trẻ tỉnh, cho uống 50 ml glucose 10% […] Nếu trẻ không tỉnh, tiêm tĩnh mạch hoặc bơm qua ống thông dạ dày 5 ml/kg glucose hoặc dextrose 10%.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:shock",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Bù dịch thận trọng do nguy cơ quá tải và suy tim. Có sốc: truyền tĩnh mạch 15 ml/kg trong 1 giờ (Ringer lactat và glucose 5%, hoặc NaCl 0,45% và glucose 5%); nếu cải thiện và không có phù phổi, truyền tiếp 15 ml/kg trong 1 giờ.",
+   "warning": true,
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 20 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 20,
+   "quote": "Cần bù dịch thận trọng ở trẻ SDDCT do nguy cơ quá tải dịch và suy tim. […] Nếu trẻ có sốc, truyền tĩnh mạch 15 ml/kg trong vòng 1 giờ, sử dụng các dịch truyền Ringer’s lactate và glucose 5%; 0,45% NaCl và glucose 5%. Nếu trẻ cải thiện triệu chứng lâm sàng sau 1 giờ và không có dấu hiệu phù phổi, tiếp tục truyền tĩnh mạch 15 ml/kg trong vòng 1 giờ tiếp theo",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:oral",
+   "section": "pharm",
+   "dimension": "hydration",
+   "text": "Không sốc và uống được: ưu tiên ReSoMal (trừ tả và tiêu chảy xuất tiết nhiều), nếu không có thì dùng Oresol áp lực thẩm thấu thấp; 5 ml/kg mỗi 30 phút trong 2 giờ đầu, sau đó 5–10 ml/kg/giờ xen kẽ nuôi dưỡng trong 4–10 giờ.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 20 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 20,
+   "quote": "ưu tiên ReSoMal ở trẻ SDDCT (trừ tả và tiêu chảy xuất tiết nhiều do nguy cơ hạ natri). Nếu không có dung dịch ReSoMal, sử dụng Oresol áp lực thẩm thấu thấp (245 mOsm/L). Bổ sung 5 ml/kg/30 phút trong 2 giờ đầu. Sau đó, 5–10 ml/kg/giờ xen kẽ với nuôi dưỡng trong 4–10 giờ tiếp theo.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:abx",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Dùng kháng sinh phổ rộng cho tất cả trẻ có chỉ định điều trị nội trú, kể cả khi không có biểu hiện nhiễm khuẩn; 7–10 ngày hoặc hơn tùy tiến triển.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 20 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 20,
+   "quote": "Sử dụng kháng sinh phổ rộng ở tất cả trẻ SDDCT có chỉ định điều trị nội trú do tỉ lệ nhiễm khuẩn nặng cao, kể cả khi không có biểu hiện nhiễm khuẩn. Thời gian 7-10 ngày hoặc hơn tùy tiến triển của bệnh.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:iron",
+   "section": "pharm",
+   "dimension": "micronutrient",
+   "text": "Không bổ sung sắt trong giai đoạn cấp vì có thể làm nhiễm khuẩn nặng hơn; chỉ bắt đầu khi trẻ ổn định, hết phù, thèm ăn và tăng cân, liều 3 mg/kg/ngày. Đoạn này không nêu liều tối đa.",
+   "warning": true,
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 20 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 20,
+   "quote": "không bổ sung sắt trong giai đoạn này vì có thể làm cho tình trạng nhiễm khuẩn xấu đi. […] khi trẻ đã ổn định lâm sàng, hết phù, có cảm giác thèm ăn và bắt đầu tăng cân (thường vào tuần thứ hai), khi đó sắt được bổ sung liều 3 mg/kg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:vita",
+   "section": "pharm",
+   "dimension": "micronutrient",
+   "text": "Vitamin A uống 1 lần vào ngày đầu nếu trẻ không dùng thực phẩm dinh dưỡng y học và chưa được bổ sung theo chiến dịch: 50 000 IU (dưới 6 tháng), 100 000 IU (6 tháng đến dưới 12 tháng), 200 000 IU (từ 12 tháng).",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 21 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 21,
+   "quote": "Nếu trẻ không được sử dụng các TPDDYH và không được bổ sung vitamin A đại trà theo chiến dịch trước đó: bổ sung 1 lần vitamin A uống liều cao (50.000 IU với trẻ dưới 6 tháng, 100.000 IU với trẻ từ 6 tháng đến dưới 12 tháng, 200.000 IU với trẻ từ 12 tháng trở lên) vào ngày đầu tiên.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:risk",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ từ giai đoạn chu sinh: sinh non, nhẹ cân, suy dinh dưỡng thai; yếu tố xã hội: nghèo đói, mất an ninh lương thực, thiếu chăm sóc hoặc kiến thức nuôi dưỡng.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 13 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 5. Chẩn đoán nguyên nhân và yếu tố nguy cơ",
+   "page": 13,
+   "quote": "Yếu tố xã hội - môi trường: Nghèo đói, mất an ninh lương thực của hộ gia đình, thiếu sự chăm sóc hoặc kiến thức nuôi dưỡng của người chăm sóc. […] Các yếu tố nguy cơ từ giai đoạn chu sinh: sinh non, nhẹ cân, suy dinh dưỡng thai.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:signs",
+   "section": "signs",
+   "text": "Gầy còm: mất lớp mỡ dưới da nhất là ở mặt, mông và các chi, mặt hốc hác, cơ nhão. Phù dinh dưỡng: phù trắng mềm ấn lõm hai bên, thường bắt đầu ở mu bàn chân và cẳng chân.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 9 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 1. Lâm sàng",
+   "page": 9,
+   "quote": "Mất lớp mỡ dưới da, nhất là ở mặt, mông và các chi. Mặt hốc hác, mắt trũng, da khô […] Cơ nhão, tay chân nhỏ, xương sườn nổi rõ. […] Phù trắng mềm ấn lõm hai bên, thường bắt đầu ở mu bàn chân và cẳng chân",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:steps",
+   "section": "treatment_goals",
+   "dimension": "preferred_treatment",
+   "text": "Điều trị gồm hai pha (ổn định biến chứng và hồi phục) với 10 bước cơ bản, bắt đầu bằng xử trí hạ đường huyết, hạ thân nhiệt, mất nước, điện giải, nhiễm khuẩn, vi chất, rồi nuôi dưỡng.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 16 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 1. Nguyên tắc điều trị chung và phân tầng điều trị",
+   "page": 16,
+   "quote": "Điều trị SDDCT được chia thành hai pha điều trị: pha ổn định biến chứng và pha hồi phục. […] Hai pha điều trị gồm 10 bước cần thiết cơ bản sau: […] Điều trị/dự phòng hạ đường huyết. […] Điều trị/dự phòng hạ thân nhiệt. […] Điều trị/dự phòng mất nước. […] Điều chỉnh mất cân bằng điện giải. […] Điều trị/dự phòng nhiễm khuẩn. […] Điều chỉnh thiếu hụt các vi chất dinh dưỡng. […] Bắt đầu cho ăn theo hướng dẫn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:danger",
+   "section": "warning",
+   "text": "Dấu hiệu nguy hiểm: không bú/uống được, nôn tất cả, li bì/bất tỉnh, co giật, thở rít, mất nước nặng, thiếu máu nặng.",
+   "warning": true,
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 10 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 1. Lâm sàng",
+   "page": 10,
+   "quote": "Các dấu hiệu nguy hiểm: không bú/uống được, nôn tất cả, li bì/bất tỉnh, co giật, thở rít, mất nước nặng, thiếu máu nặng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:diuretic",
+   "section": "warning",
+   "text": "Không điều trị suy dinh dưỡng bằng thuốc lợi tiểu dù trẻ có phù.",
+   "warning": true,
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 20 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 20,
+   "quote": "Phù trong SDDCT do thiếu ăn có thể do thiếu kali và giữ natri, không điều trị SDD bằng thuốc lợi tiểu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "tieu-chay-cap",
+   "kind": "DISEASE",
+   "vi": "Tiêu chảy cấp",
+   "en": "Acute gastroenteritis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "phu-dinh-duong",
+   "kind": "SIGN",
+   "vi": "Phù dinh dưỡng",
+   "en": "Nutritional oedema",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "slug": "muac",
+   "kind": "SIGN",
+   "vi": "Chu vi vòng cánh tay",
+   "en": "Mid-upper arm circumference",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "ha-duong-huyet",
+   "kind": "DISEASE",
+   "vi": "Hạ đường huyết",
+   "en": "Hypoglycemia",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "ha-than-nhiet",
+   "kind": "COMPLICATION",
+   "vi": "Hạ thân nhiệt",
+   "en": "Hypothermia",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "hoi-chung-nuoi-an-lai",
+   "kind": "COMPLICATION",
+   "vi": "Hội chứng nuôi ăn lại",
+   "en": "Refeeding syndrome",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "tieu-chay-cap",
+   "kind": "DISEASE",
+   "vi": "Tiêu chảy cấp",
+   "en": "Acute gastroenteritis",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "dinh-duong-dieu-tri",
+   "kind": "TREATMENT",
+   "vi": "Thực phẩm dinh dưỡng điều trị",
+   "en": "Therapeutic food",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "oresol",
+   "kind": "TREATMENT",
+   "vi": "Dung dịch bù nước đường uống",
+   "en": "Oral rehydration solution",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "kem",
+   "kind": "DRUG",
+   "vi": "Kẽm nguyên tố",
+   "en": "Zinc supplement",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "de-non",
+   "kind": "PROGNOSTIC",
+   "vi": "Tiền sử đẻ non",
+   "en": "Prematurity",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "lao",
+   "kind": "DISEASE",
+   "vi": "Bệnh lao trẻ em",
+   "en": "Tuberculosis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 370,
+   "to": 376
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 416,
+   "to": 419
+  }
+ ]
+}

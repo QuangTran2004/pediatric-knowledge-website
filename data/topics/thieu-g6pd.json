@@ -1,0 +1,60 @@
+{
+ "slug": "thieu-g6pd",
+ "kind": "DISEASE",
+ "name_vi": "Thiếu men G6PD",
+ "name_en": "Glucosephosphate dehydrogenase deficiency",
+ "synonyms_vi": [
+  "thiếu G6PD"
+ ],
+ "synonyms_en": [
+  "G6PD deficiency"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "so-sinh",
+  "di-truyen-hoc-gen"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "thieu-g6pd:vnl1_49",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Sàng lọc bằng đo hoạt độ G6PD trên thẻ thấm máu khô.",
+   "doc": "qd-byt-2818-2026",
+   "locator": "tr. 12",
+   "page": 12,
+   "quote": "Thiếu G6PD (enzym Glucose 6-Phosphate Dehydrogenase): đo hoạt độ G6PD trong thẻ thấm máu khô để sàng lọc",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-g6pd:ab220801",
+   "section": "pathophysiology",
+   "text": "Enzym G6PD giúp chống tổn thương oxy hóa; hồng cầu đặc biệt dễ tổn thương vì không thay được protein hỏng.",
+   "doc": "pmid-29262208",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-g6pd:ab22083",
+   "section": "risk",
+   "text": "Yếu tố gây tan máu: nhiễm trùng, đậu tằm và một số thuốc.",
+   "warning": true,
+   "doc": "pmid-29262208",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  }
+ ]
+}

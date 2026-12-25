@@ -1,0 +1,51 @@
+{
+ "slug": "itraconazol",
+ "name_vi": "Itraconazol",
+ "name_en": "Itraconazole",
+ "class_vi": "Kháng nấm nhóm triazol",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "conflict": "Hai văn bản quốc gia khác nhau: hướng dẫn da liễu (4416/QĐ-BYT năm 2023) có liều trẻ em 3–5 mg/kg/ngày cho nấm da và nấm tóc; hướng dẫn nhiễm nấm xâm lấn (3429/QĐ-BYT năm 2021) khuyến cáo không sử dụng cho trẻ em.",
+ "doses": [
+  {
+   "key": "itraconazol:vnda",
+   "indication": "Nấm da lan rộng hoặc không đáp ứng thuốc bôi",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 3,
+   "high": 5,
+   "unit": "mg/kg",
+   "max_daily": 200,
+   "max_unit": "mg",
+   "max_note": "Tối đa 200 mg/ngày.",
+   "duration": "1 tuần",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 79 · BỆNH DA DO NẤM SỢI › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.2. Điều trị toàn thân",
+   "page": 79,
+   "quote": "Thuốc: Itraconazol | Liều người lớn: 200mg x 2 lần/ngày x 1 tuần | Liều trẻ em: 3-5mg/kg/ngày x 1 tuần (tối đa 200mg/ngày)",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "itraconazol:vntoc",
+   "indication": "Nấm tóc",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 3,
+   "high": 5,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "4–8 tuần",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 91 · NẤM DA ĐẦU, NẤM RÂU, NẤM TÓC › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.2. Điều trị toàn thân",
+   "page": 91,
+   "quote": "Thuốc: Itraconazol | Liều người lớn: 5mg/kg/ngày x 4-8 tuần (tối đa 400mg) | Liều trẻ em: 3-5mg/kg/ngày x 4-8 tuần",
+   "quote_lang": "vi"
+  }
+ ]
+}

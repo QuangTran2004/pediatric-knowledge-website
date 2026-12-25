@@ -1,0 +1,419 @@
+{
+ "slug": "loan-san-phe-quan-phoi",
+ "kind": "DISEASE",
+ "name_vi": "Loạn sản phế quản phổi",
+ "name_en": "Bronchopulmonary dysplasia",
+ "synonyms_en": [
+  "chronic lung disease of prematurity"
+ ],
+ "abbreviations": [
+  "BPD"
+ ],
+ "rare": true,
+ "specialties": [
+  "so-sinh",
+  "ho-hap-nhi"
+ ],
+ "codes": {
+  "orpha": "70589",
+  "icd10": [
+   "P27.1"
+  ],
+  "mesh": [
+   "D001997"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "13.0",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Neonatal",
+  "Infancy"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Bronchopulmonary dysplasia is a chronic respiratory disease that results from complications related to lung injury during the treatment of infant acute respiratory distress syndrome in low-birth-weight premature infants or from abnormal lung development in older infants. Clinical signs are tachypnea, tachycardia and signs of respiratory distress such as intercostal recession, grunting and nasal flaring.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_25_30_31_32",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Theo NICHD 2001: nhẹ thở khí phòng; vừa cần oxy dưới 30%; nặng cần oxy từ 30% và/hoặc áp lực dương.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 193",
+   "page": 193,
+   "quote": "Chẩn đoán và phân loại mức độ bệnh theo tiêu chuẩn của Viện Quốc gia về sức khỏe trẻ em và phát triển con người Hoa Kỳ (NICHD) năm 2001 […] LSPQP nhẹ | Thở không khí phòng | Thở không khí phòng […] LSPQP vừa | Cần nhu cầu oxy <30% | Cần nhu cầu oxy <30% […] LSPQP nặng | Cần nhu cầu oxy ≥30% và/hoặc áp lực dương (PPV hoặc NCPAP) | Cần nhu cầu oxy ≥30% và/hoặc áp lực dương (PPV hoặc NCPAP)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_0",
+   "section": "definition",
+   "text": "Bệnh phổi mạn ở trẻ sinh non cần thở oxy hoặc hỗ trợ hô hấp kéo dài.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 192",
+   "page": 192,
+   "quote": "Loạn sản phế quản phổi (LSPQP) ở trẻ sinh non là một dạng bệnh phổi mạn tính, phát triển ở trẻ sinh non cần điều trị bằng thở oxy hoặc thở máy áp lực dương kéo dài, đặc trưng bởi sự rối loạn phát triển cấu trúc phế quản, phế nang, mạch máu của phổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_6",
+   "section": "epidemiology",
+   "text": "Khoảng 30% trẻ sinh non nói chung; từ khoảng 50% trở lên ở trẻ dưới 28 tuần.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 192",
+   "page": 192,
+   "quote": "Tần suất bệnh: tỉ lệ mắc bệnh ở trẻ sinh non nói chung khoảng 30%, ở trẻ dưới 28 tuần tỉ lệ mắc từ khoảng 50% trở lên",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_92",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Hydrocortison liều thấp có thể dùng khi phụ thuộc máy thở thông số cao: 0,5 mg/kg x 2 lần/ngày trong 7 ngày, rồi 0,5 mg/kg x 1 lần/ngày trong 3 ngày. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 196",
+   "page": 196,
+   "quote": "Có thể sử dụng hydrocortison liều thấp cho trẻ sinh non phụ thuộc thông số máy thở cao, nguy cơ tiến triển LSPQP với liều 0.5 mg/kg x 2 lần/ngày x 7 ngày, sau đó 0.5 mg/kg x 1 lần/ngày x 3 ngày",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_101",
+   "section": "pharm",
+   "dimension": "contraindication",
+   "text": "Không dùng corticoid khi trẻ đang nhiễm trùng, viêm ruột hoại tử, có nguy cơ thủng ruột hoặc đang dùng ibuprofen.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 196",
+   "page": 196,
+   "quote": "0.010 mg/kg x 2 lần/ngày x 2 ngày Chống chỉ định sử dụng corticoid trong trường hợp trẻ đang có nhiễm trùng, viêm ruột hoại tử hoặc có nguy cơ thủng ruột, trẻ đang sử dụng ibuprofen",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_104",
+   "section": "pharm",
+   "dimension": "diuretic",
+   "text": "Lợi tiểu: đánh giá sau 2–3 ngày, nếu không cải thiện thì ngưng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 196",
+   "page": 196,
+   "quote": "Đánh giá sau 2-3 ngày, nếu không cải thiện, ngưng lợi tiểu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_49",
+   "section": "prevention",
+   "dimension": "antenatal_steroid",
+   "text": "Corticoid trước sinh cho mẹ có nguy cơ đẻ non từ 24 đến 34 tuần.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 194",
+   "page": 194,
+   "quote": "Sử dụng corticoid trước sinh (dexamethasone hoặc betamethasone) cho bà mẹ có nguy cơ đẻ non trong khoảng thời gian từ 24 đến 34 tuần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_56",
+   "section": "prevention",
+   "dimension": "respiratory_support",
+   "text": "Ưu tiên NCPAP sớm tại phòng sinh, áp lực ban đầu 5–8 cmH2O.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 194",
+   "page": 194,
+   "quote": "Ưu tiên hỗ trợ NCPAP sớm tại phòng sinh với áp lực ban đầu 5-8 cmH2O (cẩn thận với nguy cơ hạ huyết áp và tràn khí màng phổi khi sử dụng áp lực CPAP cao)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_12",
+   "section": "risk",
+   "dimension": "risk_group",
+   "text": "Yếu tố sau sinh: viêm tại phổi hoặc toàn thân, viêm ruột hoại tử, thiếu surfactant, thở máy, tràn khí màng phổi.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 192",
+   "page": 192,
+   "quote": "Các yếu tố sau sinh: tình trạng viêm tại phổi hoặc toàn thân, viêm ruột hoại tử, thiếu surfactant, thở máy cơ học, tràn khí màng phổi, tiếp xúc với nồng độ oxy cao, thiếu hụt dinh dưỡng, còn ống động mạch, v.v",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:vn20_77",
+   "section": "treatment_goals",
+   "text": "Mục tiêu: pH từ 7,22; pCO2 ban đầu 35–45 mmHg, sau vài ngày chấp nhận đến 60 mmHg.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 195",
+   "page": 195,
+   "quote": "Mục tiêu: pH ≥7,22; giữ CO2 ban đầu 35-45 mmHg và sau vài ngày chấp nhận pCO2 tới mức 60 mmHg, tránh giảm CO2 dưới 35 mmHg vì tăng nguy cơ chấn thương phổi và giảm tưới máu não; duy trì PaO2 >60 mmg, SpO2 90-94%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:ab86632",
+   "section": "gaps",
+   "text": "Các khuyến cáo có điều kiện, dựa trên bằng chứng chất lượng rất thấp đến thấp.",
+   "doc": "pmid-31558663",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:ab86633",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Hội Hô hấp châu Âu đề nghị đo chức năng hô hấp cho mọi trẻ; chỉ chụp hình phổi có tia xạ cho nhóm chọn lọc như thể nặng hoặc nhập viện nhiều lần.",
+   "doc": "pmid-31558663",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-phe-quan-phoi:ab86635",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Thuốc giãn phế quản chỉ cho nhóm chọn lọc (triệu chứng giống hen, có hồi phục chức năng hô hấp); không dùng corticosteroid hít hoặc toàn thân (câu trích không nêu liều).",
+   "doc": "pmid-31558663",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002360",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn giấc ngủ",
+   "en": "Sleep abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100750",
+   "kind": "PHENOTYPE",
+   "en": "Atelectasis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002098",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Respiratory distress",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003546",
+   "kind": "PHENOTYPE",
+   "en": "Exercise intolerance",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002094",
+   "kind": "PHENOTYPE",
+   "vi": "Khó thở",
+   "en": "Dyspnea",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004887",
+   "kind": "PHENOTYPE",
+   "en": "Respiratory failure requiring assisted ventilation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006536",
+   "kind": "PHENOTYPE",
+   "en": "Airway obstruction",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002097",
+   "kind": "PHENOTYPE",
+   "en": "Emphysema",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030878",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality on pulmonary function testing",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012735",
+   "kind": "PHENOTYPE",
+   "vi": "Ho",
+   "en": "Cough",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002088",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal lung morphology",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001518",
+   "kind": "PHENOTYPE",
+   "vi": "Nhẹ cân so với tuổi thai",
+   "en": "Small for gestational age",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001622",
+   "kind": "PHENOTYPE",
+   "vi": "Đẻ non",
+   "en": "Premature birth",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030828",
+   "kind": "PHENOTYPE",
+   "vi": "Khò khè",
+   "en": "Wheezing",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006597",
+   "kind": "PHENOTYPE",
+   "en": "Diaphragmatic paralysis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002871",
+   "kind": "PHENOTYPE",
+   "en": "Central apnea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001607",
+   "kind": "PHENOTYPE",
+   "en": "Subglottic stenosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002780",
+   "kind": "PHENOTYPE",
+   "en": "Bronchomalacia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004890",
+   "kind": "PHENOTYPE",
+   "en": "Elevated pulmonary artery pressure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006528",
+   "kind": "PHENOTYPE",
+   "en": "Chronic lung disease",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012252",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal respiratory system morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001708",
+   "kind": "PHENOTYPE",
+   "en": "Right ventricular failure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001667",
+   "kind": "PHENOTYPE",
+   "en": "Right ventricular hypertrophy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002786",
+   "kind": "PHENOTYPE",
+   "en": "Tracheobronchomalacia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002795",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal respiratory system physiology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100632",
+   "kind": "PHENOTYPE",
+   "en": "Pulmonary sequestration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012419",
+   "kind": "PHENOTYPE",
+   "en": "Hyperoxemia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 213,
+   "to": 217
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 192,
+   "to": 199
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "suxamethonium",
+ "name_vi": "Suxamethonium (succinylcholin)",
+ "name_en": "Succinylcholine",
+ "synonyms_en": [
+  "succinylcholin"
+ ],
+ "class_vi": "Giãn cơ khử cực",
+ "group": "Gây mê, an thần, giãn cơ",
+ "group_order": 14,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA: đã có ngừng tim, tử vong do tiêu cơ vân và tăng kali máu ở trẻ tưởng khỏe mạnh.",
+ "label": "spl-fb08161e-7711-406d-e7b3-ea4515c07983",
+ "doses": [
+  {
+   "key": "suxamethonium:inf",
+   "indication": "Đặt nội khí quản cấp cứu",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 0,
+   "age_max_days": 1095,
+   "age": "Nhũ nhi và trẻ nhỏ",
+   "basis": "PER_DOSE",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối cho đường tĩnh mạch.",
+   "doc": "spl-fb08161e-7711-406d-e7b3-ea4515c07983",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Dosage Recommendations for Intravenous Use in Pediatric Patients",
+   "quote": "For emergency tracheal intubation or in instances where immediate securing of the airway is necessary, the intravenous dose of QUELICIN is 2 mg/kg for infants and other small pediatric patients; for older pediatric patients and adolescents the intravenous dose is 1 mg/kg [see Warnings and Precautions (5.1), Use in Specific Populations (8.4)].",
+   "quote_lang": "en"
+  },
+  {
+   "key": "suxamethonium:old",
+   "indication": "Đặt nội khí quản cấp cứu",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 1096,
+   "age_max_days": 6574,
+   "age": "Trẻ lớn và vị thành niên",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối cho đường tĩnh mạch.",
+   "doc": "spl-fb08161e-7711-406d-e7b3-ea4515c07983",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Dosage Recommendations for Intravenous Use in Pediatric Patients",
+   "quote": "For emergency tracheal intubation or in instances where immediate securing of the airway is necessary, the intravenous dose of QUELICIN is 2 mg/kg for infants and other small pediatric patients; for older pediatric patients and adolescents the intravenous dose is 1 mg/kg [see Warnings and Precautions (5.1), Use in Specific Populations (8.4)].",
+   "quote_lang": "en"
+  },
+  {
+   "key": "suxamethonium:im",
+   "indication": "Không lấy được đường tĩnh mạch",
+   "route": "Tiêm bắp",
+   "age_min_days": 30,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 3,
+   "high": 4,
+   "unit": "mg/kg",
+   "max_single": 150,
+   "max_unit": "mg",
+   "max_note": "Tổng liều tiêm bắp không quá 150 mg.",
+   "doc": "spl-fb08161e-7711-406d-e7b3-ea4515c07983",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Dosage Recommendations for Intramuscular Use in Adults and Pediatric Patients",
+   "quote": "If a suitable vein is inaccessible, QUELICIN may be administered intramuscularly at a dose of up to 3 mg/kg to 4 mg/kg to infants, older pediatric patients, or adults. […] The total dose administered by the intramuscular route should not exceed 150 mg.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:suxamethonium:adve0",
+   "section": "drug_adverse",
+   "text": "Tiêu cơ vân cấp kèm tăng kali máu, loạn nhịp thất, ngừng tim và tử vong đã xảy ra ở trẻ tưởng khỏe mạnh nhưng có bệnh cơ chưa được phát hiện.",
+   "warning": true,
+   "doc": "spl-fb08161e-7711-406d-e7b3-ea4515c07983",
+   "locator": "WARNING: VENTRICULAR DYSRHYTHMIAS, CARDIAC ARREST, AND DEATH FROM HYPERKALEMIC RHABDOMYOLYSIS IN PEDIATRIC PATIENTS",
+   "quote": "• Acute rhabdomyolysis with hyperkalemia followed by ventricular dysrhythmias, cardiac arrest, and death has occurred after the administration of succinylcholine to apparently healthy pediatric patients who were subsequently found to have undiagnosed skeletal muscle myopathy, most frequently Duchenne muscular dystrophy [see Warnings and Precautions (5.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

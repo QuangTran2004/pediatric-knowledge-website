@@ -1,0 +1,91 @@
+{
+ "slug": "nhiem-toan-chuyen-hoa",
+ "kind": "LAB",
+ "name_vi": "Toan chuyển hóa",
+ "name_en": "Metabolic acidosis",
+ "synonyms_vi": [
+  "nhiễm toan chuyển hóa"
+ ],
+ "synonyms_en": [
+  "acidosis"
+ ],
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "hoi-suc-nhi",
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "nhiem-toan-chuyen-hoa:vn65",
+   "section": "clinical",
+   "text": "Dấu hiệu lâm sàng thường không đặc hiệu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 130",
+   "page": 130,
+   "quote": "Các dấu hiệu lâm sàng của nhiễm toan chuyển hóa thường không đặc hiệu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-chuyen-hoa:vn68",
+   "section": "warning",
+   "text": "Khi nặng: thở nhanh, sâu hoặc nhịp thở Kussmaul; lơ mơ, hôn mê, trụy mạch.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 130",
+   "page": 130,
+   "quote": "Khi nhiễm toan chuyển hóa nặng có các biểu hiện thở nhanh, sâu, vô căn hoặc nhịp thở Kussmaul.Trẻ lơ mơ , hôn mê và truỵ mạch do tình trạng nhiễm toan nặng làm giảm co bóp của cơ tim",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-chuyen-hoa:vn81",
+   "section": "workup",
+   "text": "Tìm nguyên nhân dựa vào khoảng trống anion và phân biệt toan ngoài thận với toan tại thận.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 130",
+   "page": 130,
+   "quote": "Để tìm nguyên nhân nhiễm toan chuyển hóa có thể dựa vào khoảng trống anion (anion gap) của huyết tương và phân biệt nhiễm toạn chuyển hóa ngoài thận và nhiễm toan chuyển hóa tại thận",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-chuyen-hoa:ab63056",
+   "section": "complications",
+   "text": "Toan máu nặng (pH dưới 7,2) gây giãn mạch, giảm co bóp cơ tim và giảm đáp ứng với catecholamin.",
+   "warning": true,
+   "doc": "pmid-28846305",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "nhiem-toan-ceton",
+   "kind": "DISEASE",
+   "vi": "Nhiễm toan ceton do đái tháo đường",
+   "en": "Diabetic ketoacidosis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 127,
+   "to": 137
+  },
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 672,
+   "to": 674
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 316,
+   "to": 324
+  }
+ ]
+}

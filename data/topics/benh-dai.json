@@ -1,0 +1,215 @@
+{
+ "slug": "benh-dai",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh dại",
+ "name_en": "Rabies",
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "du-phong-tiem-chung"
+ ],
+ "codes": {
+  "orpha": "770",
+  "icd10": [
+   "A82.9",
+   "A82.0",
+   "A82.1"
+  ],
+  "mesh": [
+   "D011818"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:22699971"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Rabies is a viral zoonosis leading to a fatal encephalopathy if not treated.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "benh-dai:rkrab01",
+   "section": "prevention",
+   "dimension": "post_exposure",
+   "text": "Bệnh dại phòng được bằng vắc xin. Sau phơi nhiễm: rửa kỹ vết thương bằng xà phòng và tiêm vắc xin, có hoặc không kèm globulin miễn dịch.",
+   "warning": true,
+   "doc": "rch-rabies-and-australian-bat-lyssavirus-post-exposure-prophylax",
+   "locator": "Rabies and Australian bat lyssavirus post exposure prophylaxis › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002017",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn và nôn",
+   "en": "Nausea and vomiting",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004372",
+   "kind": "PHENOTYPE",
+   "en": "Reduced consciousness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007018",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn tăng động giảm chú ý",
+   "en": "Attention deficit hyperactivity disorder",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000739",
+   "kind": "PHENOTYPE",
+   "vi": "Lo âu",
+   "en": "Anxiety",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002076",
+   "kind": "PHENOTYPE",
+   "vi": "Đau nửa đầu",
+   "en": "Migraine",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100785",
+   "kind": "PHENOTYPE",
+   "en": "Insomnia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001645",
+   "kind": "PHENOTYPE",
+   "en": "Sudden cardiac death",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000708",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi bất thường",
+   "en": "Atypical behavior",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000738",
+   "kind": "PHENOTYPE",
+   "en": "Hallucinations",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003401",
+   "kind": "PHENOTYPE",
+   "vi": "Dị cảm",
+   "en": "Paresthesia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002039",
+   "kind": "PHENOTYPE",
+   "vi": "Chán ăn",
+   "en": "Anorexia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003781",
+   "kind": "PHENOTYPE",
+   "en": "Excessive salivation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100776",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm họng tái phát",
+   "en": "Recurrent pharyngitis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100021",
+   "kind": "PHENOTYPE",
+   "en": "Cerebral palsy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001604",
+   "kind": "PHENOTYPE",
+   "en": "Vocal cord paresis",
+   "frequency": "Very frequent (99-80%)"
+  }
+ ]
+}

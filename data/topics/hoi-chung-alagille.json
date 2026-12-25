@@ -1,0 +1,483 @@
+{
+ "slug": "hoi-chung-alagille",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Alagille",
+ "name_en": "Alagille syndrome",
+ "synonyms_en": [
+  "Alagille-Watson syndrome",
+  "Arteriohepatic dysplasia",
+  "Syndromic bile duct paucity"
+ ],
+ "rare": true,
+ "specialties": [
+  "di-truyen-hoc-gen",
+  "gan-mat-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "52",
+  "omim": [
+   "118450",
+   "610205"
+  ],
+  "icd10": [
+   "Q44.7"
+  ],
+  "mesh": [
+   "D016738"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:559475"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.5",
+   "where": "Europe",
+   "sources": [
+    "PMID:23881058"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.4",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:559475"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Autosomal dominant"
+ ],
+ "definition": "A rare developmental disease characterized by the variable association of chronic cholestasis due to paucity of intrahepatic bile ducts, congenital heart disease including pulmonary artery stenosis, butterfly-shaped vertebrae, posterior embryotoxon, characteristic facies, frequent growth retardation, glomerular/tubular kidney disease, and diffuse vascular arterial anomalies.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-alagille:vc5",
+   "section": "clinical",
+   "text": "Ứ mật: vàng da, ngứa, u vàng, suy dinh dưỡng do giảm hấp thu chất béo.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 362",
+   "page": 362,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alagille:vc1",
+   "section": "definition",
+   "text": "Rối loạn ở nhiều cơ quan, gồm gan, tim, xương, mắt, thận và thần kinh trung ương.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 362",
+   "page": 362,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alagille:vc2",
+   "section": "genetics",
+   "text": "Tỷ lệ mắc ước tính 1:30 000 trẻ sinh sống; 98% do đột biến gen JAG1, 2% do gen NOTCH2.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 362",
+   "page": 362,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alagille:ab14501",
+   "section": "clinical",
+   "text": "Dấu hiệu chính: ít đường mật trên sinh thiết gan, ứ mật, tim bẩm sinh (chủ yếu động mạch phổi), đốt sống hình bướm, bất thường mắt và nét mặt đặc trưng.",
+   "doc": "pmid-20301450",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alagille:ab14503",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán khi đủ tiêu chuẩn lâm sàng và/hoặc có biến thể gây bệnh ở gen JAG1 hoặc NOTCH2.",
+   "doc": "pmid-20301450",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alagille:ab14500",
+   "section": "definition",
+   "text": "Rối loạn đa cơ quan, biểu hiện rất khác nhau ngay cả giữa người cùng gia đình.",
+   "doc": "pmid-20301450",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alagille:ab14508",
+   "section": "genetics",
+   "text": "Di truyền trội trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301450",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alagille:ab14506",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Theo dõi chức năng gan; alpha-fetoprotein và siêu âm gan mỗi 6 tháng; mỗi lần khám đánh giá tăng trưởng, huyết áp và gãy xương tái diễn.",
+   "doc": "pmid-20301450",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-alagille:ab14504",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Điều trị đích: thuốc ức chế vận chuyển acid mật ở hồi tràng (maralixibat, odevixibat) để tăng thải acid mật.",
+   "doc": "pmid-20301450",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001508",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn",
+   "en": "Failure to thrive",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002007",
+   "kind": "PHENOTYPE",
+   "vi": "Trán dô",
+   "en": "Frontal bossing",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000280",
+   "kind": "PHENOTYPE",
+   "vi": "Nét mặt thô",
+   "en": "Coarse facial features",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tuổi xương",
+   "en": "Delayed skeletal maturation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000316",
+   "kind": "PHENOTYPE",
+   "vi": "Hai mắt xa nhau",
+   "en": "Hypertelorism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000823",
+   "kind": "PHENOTYPE",
+   "vi": "Dậy thì muộn",
+   "en": "Delayed puberty",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001256",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ nhẹ",
+   "en": "Intellectual disability, mild",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000248",
+   "kind": "PHENOTYPE",
+   "vi": "Đầu ngắn",
+   "en": "Brachycephaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003312",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal form of the vertebral bodies",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012368",
+   "kind": "PHENOTYPE",
+   "vi": "Mặt phẳng",
+   "en": "Flat face",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000486",
+   "kind": "PHENOTYPE",
+   "vi": "Lác",
+   "en": "Strabismus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000028",
+   "kind": "PHENOTYPE",
+   "vi": "Tinh hoàn không xuống bìu",
+   "en": "Cryptorchidism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001511",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển trong tử cung",
+   "en": "Intrauterine growth retardation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001328",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn học tập đặc hiệu",
+   "en": "Specific learning disability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008678",
+   "kind": "PHENOTYPE",
+   "en": "Renal hypoplasia/aplasia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001631",
+   "kind": "PHENOTYPE",
+   "vi": "Thông liên nhĩ",
+   "en": "Atrial septal defect",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000347",
+   "kind": "PHENOTYPE",
+   "vi": "Cằm nhỏ",
+   "en": "Micrognathia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000563",
+   "kind": "PHENOTYPE",
+   "en": "Keratoconus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000100",
+   "kind": "PHENOTYPE",
+   "en": "Nephrotic syndrome",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100585",
+   "kind": "PHENOTYPE",
+   "en": "Telangiectasia of the skin",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001131",
+   "kind": "PHENOTYPE",
+   "en": "Corneal dystrophy",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001396",
+   "kind": "PHENOTYPE",
+   "vi": "Ứ mật",
+   "en": "Cholestasis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000494",
+   "kind": "PHENOTYPE",
+   "vi": "Khe mắt xếch xuống",
+   "en": "Downslanted palpebral fissures",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004209",
+   "kind": "PHENOTYPE",
+   "vi": "Ngón út cong",
+   "en": "Clinodactyly of the 5th finger",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000772",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal rib morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001629",
+   "kind": "PHENOTYPE",
+   "vi": "Thông liên thất",
+   "en": "Ventricular septal defect",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000411",
+   "kind": "PHENOTYPE",
+   "vi": "Tai vểnh",
+   "en": "Protruding ear",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000615",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pupil morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000490",
+   "kind": "PHENOTYPE",
+   "vi": "Mắt sâu",
+   "en": "Deeply set eye",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000322",
+   "kind": "PHENOTYPE",
+   "vi": "Nhân trung ngắn",
+   "en": "Short philtrum",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004969",
+   "kind": "PHENOTYPE",
+   "en": "Peripheral pulmonary artery stenosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003422",
+   "kind": "PHENOTYPE",
+   "en": "Vertebral segmentation defect",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000307",
+   "kind": "PHENOTYPE",
+   "en": "Pointed chin",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003298",
+   "kind": "PHENOTYPE",
+   "en": "Spina bifida occulta",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009882",
+   "kind": "PHENOTYPE",
+   "en": "Short distal phalanx of finger",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000311",
+   "kind": "PHENOTYPE",
+   "vi": "Mặt tròn",
+   "en": "Round face",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000069",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the ureter",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003189",
+   "kind": "PHENOTYPE",
+   "en": "Long nose",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004617",
+   "kind": "PHENOTYPE",
+   "en": "Butterfly vertebral arch",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006571",
+   "kind": "PHENOTYPE",
+   "en": "Reduced number of intrahepatic bile ducts",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003022",
+   "kind": "PHENOTYPE",
+   "en": "Hypoplasia of the ulna",
+   "frequency": "Occasional (29-5%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 362,
+   "to": 365
+  }
+ ]
+}

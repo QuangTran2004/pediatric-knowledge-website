@@ -1,0 +1,57 @@
+{
+ "slug": "dien-nao-do",
+ "kind": "PROCEDURE",
+ "name_vi": "Điện não đồ",
+ "name_en": "Electroencephalography",
+ "abbreviations": [
+  "EEG"
+ ],
+ "specialties": [
+  "than-kinh-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dien-nao-do:gp1",
+   "section": "workup",
+   "text": "Điện não đồ liên tục là tiêu chuẩn vàng để chẩn đoán co giật sơ sinh.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 383 · BÀI 40 CO GIẬT Ở TRẺ SƠ SINH › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.2. Cận lâm sàng",
+   "page": 383,
+   "quote": "Điện não đồ liên tục (cEEG) là tiêu chuẩn vàng để chẩn đoán co giật sơ sinh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dien-nao-do:gp2",
+   "section": "workup",
+   "text": "Cơn tự động hóa ở sơ sinh (chu miệng, nhai, mút) nhìn giống cử động có chủ ý, bắt buộc phải xác định bằng điện não đồ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 382 · BÀI 40 CO GIẬT Ở TRẺ SƠ SINH › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.1. Triệu chứng lâm sàng",
+   "page": 382,
+   "quote": "Cơn tự động hoá (automatisms): hoạt động cử động phối hợp bất thường, điển hình ở miệng (chu miệng, nhai, mút), thường xảy ra khi suy giảm ý thức, nhìn giống chuyển động có chủ ý, bắt buộc phải xác định trên điện não đồ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_IMAGING",
+   "reverse": true,
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ]
+}

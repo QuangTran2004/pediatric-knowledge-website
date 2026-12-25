@@ -1,0 +1,127 @@
+{
+ "slug": "teo-duong-mat",
+ "kind": "DISEASE",
+ "name_vi": "Teo đường mật bẩm sinh",
+ "name_en": "Biliary atresia",
+ "synonyms_vi": [
+  "teo đường mật",
+  "teo mật bẩm sinh"
+ ],
+ "abbreviations": [
+  "BA"
+ ],
+ "specialties": [
+  "gan-mat-nhi",
+  "benh-hiem",
+  "ngoai-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "teo-duong-mat:vn24_230",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Phải được chẩn đoán sớm và hội chẩn ngoại khoa để phẫu thuật trước 2 tháng.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 249",
+   "page": 249,
+   "quote": "Teo đường mật ngoài gan phải được chẩn đoán sớm và hội chẩn ngoại khoa để can thiệp phẫu thuật sớm (trước 2 tháng)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-duong-mat:vn3",
+   "section": "clinical",
+   "text": "Bệnh xuất hiện với triệu chứng vàng da ứ mật tăng dần, phân bạc màu sớm và liên tục, gan lách to.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 399",
+   "page": 399,
+   "quote": "Bệnh xuất hiện với triệu chứng vàng da ứ mật tăng dần, phân bạc màu sớm và liên tục, gan lách to",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-duong-mat:vn17",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Dựa vào các triệu chứng: vàng da ứ mật kéo dài, phân bạc màu liên tục, siêu âm có túi mật bất thường, dấu hiệu TC sign >3mm.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 400",
+   "page": 400,
+   "quote": "Dựa vào các triệu chứng: vàng da ứ mật kéo dài, phân bạc màu liên tục, siêu âm có túi mật bất thường, dấu hiệu TC sign >3mm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-duong-mat:vn0",
+   "section": "definition",
+   "text": "Teo đường mật bẩm sinh là bệnh lý hiếm gặp của gan và đường mật, đặc trưng bởi sự gián đoạn hoặc thiếu hụt của hệ thống đường mật ngoài gan, dẫn đến cản trở dòng chảy của mật.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 399",
+   "page": 399,
+   "quote": "Teo đường mật bẩm sinh là bệnh lý hiếm gặp của gan và đường mật, đặc trưng bởi sự gián đoạn hoặc thiếu hụt của hệ thống đường mật ngoài gan, dẫn đến cản trở dòng chảy của mật",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-duong-mat:vn20",
+   "section": "procedure",
+   "dimension": "preferred_treatment",
+   "text": "Phẫu thuật nối rốn gan và hỗng tràng theo phương pháp Kasai có cải tiến là phương pháp điều trị duy nhất nhằm dẫn lưu một phần dịch mật.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 400",
+   "page": 400,
+   "quote": "Phẫu thuật nối rốn gan và hỗng tràng theo phương pháp Kasai có cải tiến là phương pháp điều trị duy nhất nhằm dẫn lưu một phần dịch mật",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-duong-mat:vn21",
+   "section": "procedure",
+   "dimension": "surgery",
+   "text": "Phẫu thuật càng sớm càng tốt.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 400",
+   "page": 400,
+   "quote": "Bệnh nhân cần được phẫu thuật càng sớm càng tốt",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-duong-mat:rkjau3",
+   "section": "warning",
+   "text": "Phân nhạt màu hoặc bạc màu ở bất kỳ tuổi nào: phải đánh giá khẩn bệnh gan ứ mật, gồm teo đường mật.",
+   "warning": true,
+   "doc": "rch-jaundice",
+   "locator": "Jaundice in early infancy › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 399,
+   "to": 402
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 310,
+   "to": 313
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "alprostadil",
+ "name_vi": "Alprostadil (prostaglandin E1)",
+ "name_en": "Alprostadil",
+ "synonyms_en": [
+  "pge1",
+  "prostaglandin e1"
+ ],
+ "class_vi": "Giữ mở ống động mạch",
+ "group": "Sơ sinh",
+ "group_order": 12,
+ "high_alert": true,
+ "high_alert_basis": "Có thể gây ngừng thở ở trẻ sơ sinh: phải sẵn sàng thông khí.",
+ "label": "spl-35d229e1-6947-435c-bf54-bfa09cca7e53",
+ "doses": [
+  {
+   "key": "alprostadil:pda",
+   "indication": "Tim bẩm sinh phụ thuộc ống động mạch, liều khởi đầu",
+   "route": "Truyền tĩnh mạch liên tục",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 29,
+   "age": "Sơ sinh",
+   "basis": "PER_MINUTE",
+   "low": 0.05,
+   "high": 0.1,
+   "unit": "mcg/kg",
+   "max_note": "Khi có đáp ứng thì giảm đến tốc độ thấp nhất còn hiệu quả; câu trích không nêu mức trần.",
+   "doc": "spl-35d229e1-6947-435c-bf54-bfa09cca7e53",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Begin infusion with 0.05 to 0.1 micrograms alprostadil per kilogram of body weight per minute.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "alprostadil:vnneo",
+   "indication": "Giữ ống động mạch mở khi nghi tim bẩm sinh phụ thuộc ống",
+   "route": "Truyền tĩnh mạch liên tục",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_MINUTE",
+   "low": 0.05,
+   "high": 0.1,
+   "unit": "µg/kg",
+   "max_note": "Đây là liều khởi đầu; văn bản không nêu mức tối đa ở đoạn này.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 230 · BÀI 23 TIM BẨM SINH TRONG GIAI ĐOẠN SƠ SINH › 4. XỬ TRÍ CẤP CỨU TIM BẨM SINH NẶNG SƠ SINH › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.2. Cấp khám bệnh, chữa bệnh cơ bản",
+   "page": 230,
+   "quote": "Nếu nghi ngờ bệnh tim bẩm sinh phụ thuộc ống động mạch: sử dụng PGE1 để duy trì ống động mạch mở, giúp đảm bảo tuần hoàn từ thất phải lên phổi hoặc từ động mạch chủ tới tuần hoàn hệ thống […] Liều khởi đầu thấp 0,05-0,1 µg/kg/phút, theo dõi sát dấu hiệu do tác dụng phụ của PGE1",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:alprostadil:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Điều trị tạm thời, không triệt để: giữ mở ống động mạch cho đến khi phẫu thuật.",
+   "doc": "spl-35d229e1-6947-435c-bf54-bfa09cca7e53",
+   "locator": "INDICATIONS AND USAGE",
+   "quote": "Alprostadil injection, USP is indicated for palliative, not definitive, therapy to temporarily maintain the patency of the ductus arteriosus until corrective or palliative surgery can be performed in neonates who have congenital heart defects and who depend upon the patent ductus for survival.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

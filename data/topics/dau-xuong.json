@@ -1,0 +1,46 @@
+{
+ "slug": "dau-xuong",
+ "kind": "SYMPTOM",
+ "name_vi": "Đau xương",
+ "name_en": "Bone pain",
+ "specialties": [
+  "ung-thu-nhi",
+  "chinh-hinh-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dau-xuong:gp2",
+   "section": "signs",
+   "text": "Đau xương thuộc hội chứng thâm nhiễm của bạch cầu cấp dòng tủy ở trẻ em, cùng gan to, lách to, hạch to, phì đại lợi.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 202 · TÀI LIỆU THAM KHẢO › 3. CHẨN ĐOÁN › 3.1. Triệu chứng lâm sàng",
+   "page": 202,
+   "quote": "Gan to, lách to, hạch to, phì đại lợi, thâm nhiễm da, đau xương",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-xuong:gp1",
+   "section": "signs",
+   "text": "U nguyên bào thần kinh di căn: mệt mỏi, sụt cân, đau xương, thiếu máu, xuất huyết, nhiễm trùng, lồi mắt kèm xuất huyết quanh hốc mắt.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 602 · U NGUYÊN BÀO THẦN KINH › 2. LÂM SÀNG, CẬN LÂM SÀNG › 2.1. Lâm sàng",
+   "page": 602,
+   "quote": "U NBTK di căn (50%) vào các hạch lympho, tủy xương, xương, gan, da…với các biểu hiện toàn thân như số,t mệt mỏi, sụt cân, đau xương, thiếu máu, xuất huyết, nhiễm trùng, lồi mắt kèm theo xuất huyết quanh hốc mắt",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "bach-cau-cap-lympho",
+   "kind": "DISEASE",
+   "vi": "Bạch cầu cấp dòng lympho",
+   "en": "Acute lymphoblastic leukemia",
+   "curated": true
+  }
+ ]
+}

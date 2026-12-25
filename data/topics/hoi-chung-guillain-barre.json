@@ -1,0 +1,114 @@
+{
+ "slug": "hoi-chung-guillain-barre",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Guillain-Barré",
+ "name_en": "Guillain-Barré syndrome",
+ "synonyms_en": [
+  "Guillain-Barré"
+ ],
+ "abbreviations": [
+  "GBS"
+ ],
+ "specialties": [
+  "than-kinh-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "hoi-chung-guillain-barre:vnu127_8",
+   "section": "clinical",
+   "dimension": "diagnostic_criteria",
+   "text": "Liệt cấp diễn tiến nhanh, đến toàn phát không quá 4 tuần.",
+   "warning": true,
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 127",
+   "page": 127,
+   "quote": "Là một liệt cấp diễn ra nhanh thời gian diễn tiến toàn phát không quá 4 tuần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-guillain-barre:vnu127_1",
+   "section": "pathogenesis",
+   "text": "Hệ miễn dịch tấn công dây thần kinh ngoại biên, gây hủy myelin từng đoạn hoặc tổn thương sợi trục.",
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 127",
+   "page": 127,
+   "quote": "Guillain Barre là bệnh viêm đa rễ dây thần kinh, mất Myelin cấp do hệ thống miễn dịch cơ thể tấn công vào các dây thần kinh ngoại biên, gây tổn thương hủy Myelin từng đoạn hoặc sợi trục và thoái hóa Waller của rễ trước - rễ sau",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-guillain-barre:ab52874",
+   "section": "age_presentation",
+   "text": "Thường bắt đầu khoảng 10 ngày sau yếu tố khởi phát, hay là nhiễm trùng, và nặng nhất trong 2 tuần.",
+   "doc": "pmid-30335287",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-guillain-barre:ab52872",
+   "section": "clinical",
+   "text": "Yếu liệt đối xứng từ dưới lên: tê ngọn chi, yếu chi dưới, sau lan lên chi trên và thần kinh sọ.",
+   "warning": true,
+   "doc": "pmid-30335287",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-guillain-barre:ab52870",
+   "section": "definition",
+   "text": "Bệnh viêm cấp qua trung gian miễn dịch của rễ và dây thần kinh ngoại biên, có thể tử vong.",
+   "warning": true,
+   "doc": "pmid-30335287",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-guillain-barre:ab52875",
+   "section": "differential",
+   "text": "Nặng nhất trong 24 giờ hoặc còn tiến triển sau 4 tuần: nghĩ đến chẩn đoán khác.",
+   "warning": true,
+   "doc": "pmid-30335287",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-guillain-barre:ab52877",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Globulin miễn dịch tĩnh mạch và thay huyết tương có hiệu quả ngang nhau (câu trích không nêu liều).",
+   "doc": "pmid-30335287",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "thuy-dau",
+   "kind": "DISEASE",
+   "vi": "Thủy đậu",
+   "en": "Chickenpox",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-359-2023",
+   "from": 127,
+   "to": 142
+  }
+ ]
+}

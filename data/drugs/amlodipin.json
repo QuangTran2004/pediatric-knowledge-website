@@ -1,0 +1,43 @@
+{
+ "slug": "amlodipin",
+ "name_vi": "Amlodipin",
+ "name_en": "Amlodipine",
+ "class_vi": "Chẹn kênh calci",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "label": "spl-df673a4d-acb8-444c-a472-c87ab8cbd366",
+ "doses": [
+  {
+   "key": "amlodipin:htn",
+   "indication": "Tăng huyết áp",
+   "route": "Uống",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "age": "6–17 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 2.5,
+   "high": 5,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Chưa nghiên cứu liều trên 5 mg mỗi ngày ở trẻ em.",
+   "doc": "spl-df673a4d-acb8-444c-a472-c87ab8cbd366",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Children",
+   "quote": "The effective antihypertensive oral dose in pediatric patients ages 6 to 17 years is 2.5 to 5 mg once daily. […] Doses in excess of 5 mg daily have not been studied in pediatric patients [see Clinical Pharmacology ( 12.3), Clinical Studies ( 14.1)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:amlodipin:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi mẫn cảm với amlodipin.",
+   "warning": true,
+   "doc": "spl-df673a4d-acb8-444c-a472-c87ab8cbd366",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "KATERZIA is contraindicated in patients with known sensitivity to amlodipine.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

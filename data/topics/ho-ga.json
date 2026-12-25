@@ -1,0 +1,376 @@
+{
+ "slug": "ho-ga",
+ "kind": "DISEASE",
+ "name_vi": "Ho gà",
+ "name_en": "Pertussis",
+ "synonyms_vi": [
+  "bệnh ho gà"
+ ],
+ "synonyms_en": [
+  "whooping cough"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "ho-hap-nhi",
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ho-ga:vom.chest",
+   "section": "symptoms",
+   "text": "Ở trẻ em, nôn sau ho chỉ có độ nhạy 60,0% và độ đặc hiệu 66,0% cho ho gà.",
+   "doc": "pmid-30321509",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:cat.nhitw",
+   "section": "clinical",
+   "text": "Giai đoạn viêm long 3–14 ngày: ngạt mũi, chảy mũi trong, hắt hơi, ho húng hắng. Ở trẻ dưới 3 tháng, giai đoạn này chỉ vài ngày hoặc không có.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 271 · BỆNH HO GÀ › 2. CHẨN ĐOÁN › 2.1. Triệu chứng lâm sàng › 2.1.1. Thể điển hình",
+   "page": 271,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:mild.nhitw",
+   "section": "clinical",
+   "text": "Trẻ đã tiêm vắc xin có thể chỉ ho nhẹ, ngắn, không điển hình nên khó chẩn đoán.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 272 · BỆNH HO GÀ › 2. CHẨN ĐOÁN › 2.1. Triệu chứng lâm sàng › 2.1.2. Các thể lâm sàng › 2.1.2.1. Thể nhẹ",
+   "page": 272,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:comp.nhitw",
+   "section": "complications",
+   "text": "Cơn ngừng thở, tăng áp động mạch phổi, viêm phổi bội nhiễm, viêm tai giữa, viêm não, xuất huyết não, co giật, hạ natri máu, thoát vị.",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 268 · BỆNH UỐN VÁN › 4. ĐIỀU TRỊ › 4.2. Điều trị cụ thể › 4.2.6. Đảm bảo hô hấp, tuần hoàn",
+   "page": 268,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:crit.nhitw",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Nghi ngờ: có yếu tố dịch tễ và bệnh cảnh ho gà. Xác định: thường dựa vào lâm sàng, kèm xét nghiệm dương tính với vi khuẩn ho gà.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 272 · BỆNH HO GÀ › 2. CHẨN ĐOÁN › 2.3. Chẩn đoán xác định › 2.3.1. Ca bệnh nghi ngờ",
+   "page": 272,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:def.nhitw",
+   "section": "definition",
+   "text": "Ho gà là nhiễm trùng hô hấp cấp do vi khuẩn Bordetella, có khả năng gây dịch, thường gặp ở trẻ nhỏ.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 271 · BỆNH HO GÀ › 1. ĐẠI CƯƠNG",
+   "page": 271,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:wbc.nhitw",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Bạch cầu tăng 15 000–100 000/µL, chủ yếu lympho; có thể hạ natri máu và hạ đường huyết.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 272 · BỆNH HO GÀ › 2. CHẨN ĐOÁN › 2.2. Cận lâm sàng",
+   "page": 272,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:ox.nhitw",
+   "section": "nonpharm",
+   "dimension": "oxygen",
+   "text": "Thở oxy khi thở nhanh, gắng sức, tím tái hoặc SpO₂ dưới 92% khi thở khí trời. Đặt nội khí quản sớm khi suy hô hấp nặng hoặc suy tuần hoàn.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 274 · BỆNH HO GÀ › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.3. Điều trị biến chứng › 3.2.3.1. Điều trị suy hô hấp (Chuyển đến đơn vị chăm sóc tích cực)",
+   "page": 274,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:care.nhitw",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Hạn chế kích thích gây cơn ho như khói thuốc lá, bụi; phòng yên tĩnh; chia nhỏ bữa ăn, ăn qua ống thông nếu ho hoặc nôn nhiều.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 274 · BỆNH HO GÀ › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.3. Điều trị biến chứng › 3.2.3.1. Điều trị suy hô hấp (Chuyển đến đơn vị chăm sóc tích cực)",
+   "page": 274,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:abx.nhitw",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Azithromycin: dưới 6 tháng 10 mg/kg/ngày trong 5 ngày; trên 6 tháng 10 mg/kg (tối đa 500 mg) ngày đầu, sau đó 5 mg/kg (tối đa 250 mg) các ngày 2–5.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 273 · BỆNH HO GÀ › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.1. Điều trị đặc hiệu › 3.2.1.1. Thuốc ưu tiên: Có thể sử dụng một trong các thuốc sau:",
+   "page": 273,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:ery.nhitw",
+   "section": "pharm",
+   "dimension": "alternative_treatment",
+   "text": "Erythromycin 40–50 mg/kg/ngày (tối đa 2 g/ngày), chia 4 lần, 14 ngày; không dùng cho trẻ dưới 1 tháng tuổi.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 273 · BỆNH HO GÀ › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.1. Điều trị đặc hiệu › 3.2.1.1. Thuốc ưu tiên: Có thể sử dụng một trong các thuốc sau:",
+   "page": 273,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:iso.nhitw",
+   "section": "prevention",
+   "dimension": "isolation",
+   "text": "Phòng lây qua đường hô hấp ít nhất 5 ngày sau khi bắt đầu macrolid; nên cách ly trẻ 3–4 tuần.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 275 · BỆNH HO GÀ › 4. PHÒNG BỆNH › 4.1. Phòng bệnh chung: › 4.1.1. Cách ly",
+   "page": 275,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:pep.nhitw",
+   "section": "prevention",
+   "dimension": "post_exposure",
+   "text": "Dự phòng bằng macrolid cho tất cả người tiếp xúc gần, cùng thuốc, liều và thời gian như điều trị.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 275 · BỆNH HO GÀ › 4. PHÒNG BỆNH › 4.1. Phòng bệnh chung: › 4.1.2. Phòng bệnh cho người thân và những người phơi nhiễm khác",
+   "page": 275,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:vac.nhitw",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Tiêm đủ, đúng lịch theo chương trình tiêm chủng mở rộng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 275 · BỆNH HO GÀ › 4. PHÒNG BỆNH › 4.12. Khuyến cáo tiêm phòng vắc xin ho gà",
+   "page": 275,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:exch.nhitw",
+   "section": "procedure",
+   "dimension": "exchange",
+   "text": "Chỉ định thay máu khi bạch cầu trên 100 G/L, hoặc ở mức thấp hơn (trên 70, 50, 30 G/L) kèm suy hô hấp, suy tuần hoàn, tăng áp phổi hoặc bạch cầu tăng nhanh. Chỉ làm ở trung tâm hồi sức nhi lớn.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 274 · BỆNH HO GÀ › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.3. Điều trị biến chứng › 3.2.3.3. Chỉ định thay máu",
+   "page": 274,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:prog.nhitw",
+   "section": "prognosis",
+   "text": "Cơn ho kéo dài khoảng 2–4 tuần rồi giảm dần; ở trẻ dưới 3 tháng có thể ho suốt năm đầu.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 271 · BỆNH HO GÀ › 2. CHẨN ĐOÁN › 2.1. Triệu chứng lâm sàng › 2.1.1. Thể điển hình",
+   "page": 271,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:par.nhitw",
+   "section": "signs",
+   "text": "Giai đoạn ho cơn: ho dài, rũ rượi, mặt đỏ, có tiếng rít cuối cơn, khạc chất nhầy trắng quánh; trẻ có thể ngừng thở, tím tái trong cơn. Có thể loét hãm lưỡi, xuất huyết kết mạc.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 271 · BỆNH HO GÀ › 2. CHẨN ĐOÁN › 2.1. Triệu chứng lâm sàng › 2.1.1. Thể điển hình",
+   "page": 271,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:adm.rch",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Cân nhắc nhập viện mọi trẻ dưới 6 tháng; và khi suy hô hấp, không ăn uống được, viêm phổi, tím hoặc ngừng thở, co giật.",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Management of cases › Admission",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:crit.rch",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán chủ yếu dựa vào lâm sàng; không bắt buộc xác nhận bằng xét nghiệm.",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Assessment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:inf.rch",
+   "section": "epidemiology",
+   "text": "Ủ bệnh 4–21 ngày, thường 7–10 ngày. Hết lây sau 21 ngày từ khi có triệu chứng, 14 ngày từ khi ho cơn, hoặc sau 5 ngày kháng sinh phù hợp, tùy mốc nào đến trước.",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:pcr.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "PCR phết tỵ hầu là xét nghiệm lựa chọn; thường âm tính sau 21 ngày hoặc sau 5–7 ngày kháng sinh hiệu quả. Huyết thanh học không có ích trên lâm sàng.",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Assessment › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:abx.rch",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Azithromycin: dưới 6 tháng 10 mg/kg/ngày trong 5 ngày; từ 6 tháng 10 mg/kg (tối đa 500 mg) ngày đầu, rồi 5 mg/kg (tối đa 250 mg) các ngày 2–5. Lựa chọn khác là clarithromycin 7,5 mg/kg (tối đa 500 mg) hai lần mỗi ngày trong 7 ngày, từ 1 tháng tuổi. Không khuyến cáo erythromycin vì nguy cơ hẹp môn vị ở nhũ nhi.",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Management of cases › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:when.rch",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Kháng sinh làm giảm mức độ nặng và nguy cơ lây nếu dùng trong 14 ngày đầu của ho cơn hoặc 21 ngày từ khi có triệu chứng.",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:iso.rch",
+   "section": "prevention",
+   "dimension": "isolation",
+   "text": "Nghỉ học đến mốc sớm nhất: 21 ngày từ khi có triệu chứng, 14 ngày từ khi ho cơn, hoặc đủ 5 ngày kháng sinh.",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Management of cases › Isolation and school/childcare exclusion",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:pep.rch",
+   "section": "prevention",
+   "dimension": "post_exposure",
+   "text": "Chỉ dự phòng người tiếp xúc nguy cơ cao: trẻ dưới 6 tháng, phụ nữ mang thai tháng cuối, và người có thể lây cho trẻ dưới 6 tháng, trong 14 ngày từ lần tiếp xúc đầu (21 ngày với trẻ dưới 6 tháng).",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Management of contacts › Treatment of contacts",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:rkwho2",
+   "section": "prevention",
+   "dimension": "isolation",
+   "text": "Trẻ không còn lây sau 21 ngày bị bệnh, hoặc sau 5 ngày dùng kháng sinh.",
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:risk.rch",
+   "section": "risk",
+   "text": "Trẻ từ 6 tháng tuổi trở xuống có nguy cơ biến chứng cao nhất (ngừng thở, nhịp chậm, viêm phổi nặng, co giật, bệnh não) và thường lây từ người trong nhà.",
+   "warning": true,
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:rkwho3",
+   "section": "risk",
+   "text": "Trẻ từ 6 tháng tuổi trở xuống có nguy cơ bệnh nặng và biến chứng cao nhất.",
+   "warning": true,
+   "doc": "rch-pertussis",
+   "locator": "Whooping cough (pertussis) › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Khác nhau: Bệnh viện Nhi Trung ương dự phòng cho mọi người tiếp xúc gần; RCH chỉ dự phòng cho người nguy cơ cao, nhằm bảo vệ trẻ dưới 6 tháng.",
+   "dim": "post_exposure"
+  },
+  {
+   "vi": "Azithromycin cùng liều ở hai nguồn. Erythromycin: Bệnh viện Nhi Trung ương vẫn nêu (từ 1 tháng tuổi), RCH không khuyến cáo vì nguy cơ hẹp môn vị.",
+   "dim": "antibiotic"
+  },
+  {
+   "vi": "Bệnh viện Nhi Trung ương khuyên cách ly 3–4 tuần; RCH cho trở lại sau đủ 5 ngày kháng sinh.",
+   "dim": "isolation"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "ho",
+   "kind": "SYMPTOM",
+   "vi": "Ho",
+   "en": "Cough",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tim-tai",
+   "kind": "SIGN",
+   "vi": "Tím tái",
+   "en": "Cyanosis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "ngung-tho",
+   "kind": "SIGN",
+   "vi": "Cơn ngừng thở",
+   "en": "Apnea",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "co-giat",
+   "kind": "SIGN",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "azithromycin",
+   "kind": "DRUG",
+   "vi": "Azithromycin",
+   "en": "Azithromycin",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "clarithromycin",
+   "kind": "DRUG",
+   "vi": "Clarithromycin",
+   "en": "Clarithromycin",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "slug": "tiem-chung",
+   "kind": "VACCINE",
+   "vi": "Tiêm chủng",
+   "en": "Vaccination",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 271,
+   "to": 276
+  }
+ ]
+}

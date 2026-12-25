@@ -1,0 +1,64 @@
+{
+ "slug": "ertapenem",
+ "name_vi": "Ertapenem",
+ "name_en": "Ertapenem",
+ "class_vi": "Carbapenem",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-33f3b99b-fa82-42e0-26bf-f49891ae3d22",
+ "doses": [
+  {
+   "key": "ertapenem:m3",
+   "indication": "Nhiễm khuẩn ổ bụng phức tạp và các chỉ định khác trên nhãn",
+   "route": "Tĩnh mạch hoặc tiêm bắp",
+   "age_min_days": 91,
+   "age_max_days": 4748,
+   "age": "3 tháng đến 12 tuổi",
+   "basis": "PER_DOSE",
+   "low": 15,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily": 1000,
+   "max_unit": "mg",
+   "max_note": "Tối đa 1 g/ngày.",
+   "doc": "spl-33f3b99b-fa82-42e0-26bf-f49891ae3d22",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Treatment Regimen",
+   "quote": "The dose of INVANZ in patients 3 months to 12 years of age is 15 mg/kg twice daily (not to exceed 1 g/day).",
+   "quote_lang": "en"
+  },
+  {
+   "key": "ertapenem:a13",
+   "indication": "Nhiễm khuẩn ổ bụng phức tạp và các chỉ định khác trên nhãn",
+   "route": "Tĩnh mạch hoặc tiêm bắp",
+   "age_min_days": 4749,
+   "age_max_days": 6574,
+   "age": "Từ 13 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "g",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định.",
+   "doc": "spl-33f3b99b-fa82-42e0-26bf-f49891ae3d22",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Treatment Regimen",
+   "quote": "The dose of INVANZ in patients 13 years of age and older is 1 gram (g) given once a day [see Clinical Pharmacology (12.3)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ertapenem:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi từng phản vệ với beta-lactam.",
+   "warning": true,
+   "doc": "spl-33f3b99b-fa82-42e0-26bf-f49891ae3d22",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "INVANZ is contraindicated in patients with known hypersensitivity to any component of this product or to other drugs in the same class or in patients who have demonstrated anaphylactic reactions to beta-lactams.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

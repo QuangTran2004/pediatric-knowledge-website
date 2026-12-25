@@ -1,0 +1,461 @@
+{
+ "slug": "benh-phong",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh phong",
+ "name_en": "Leprosy",
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "da-lieu-nhi"
+ ],
+ "codes": {
+  "orpha": "548",
+  "omim": [
+   "607572",
+   "609888",
+   "610988",
+   "613407",
+   "246300",
+   "613223"
+  ],
+  "icd10": [
+   "A30.3",
+   "A30.9",
+   "A30.2",
+   "A30.5",
+   "A30.8",
+   "A30.1",
+   "A30.4",
+   "A30.0"
+  ],
+  "mesh": [
+   "D007918"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "3.7",
+   "where": "Worldwide",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Multigenic/multifactorial"
+ ],
+ "definition": "A chronic infectious disease affecting primarily the skin and peripheral nervous system.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "benh-phong:vne27_27_29",
+   "section": "complications",
+   "text": "Viêm dây thần kinh ngoại biên rất thường gặp, để lại hậu quả trầm trọng nếu không xử lý kịp thời.",
+   "warning": true,
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 34",
+   "page": 34,
+   "quote": "Viêm dây thần kinh ngoại biên: là biểu hiện rất thường gặp trong bệnh phong […] Các dây thần kinh viêm to và đau và để lại hậu quả trầm trọng nếu không được xử lý kịp thời",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:vne27_92",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Dây thần kinh ngoại vi dày hoặc to kèm mất cảm giác hoặc yếu cơ.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 37",
+   "page": 37,
+   "quote": "Dây thần kinh ngoại vi dày hoặc to kèm theo mất cảm giác và/hoặc yếu các cơ được chi phối bởi dây thần kinh đó",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:vne27_1",
+   "section": "etiology",
+   "text": "Bệnh nhiễm trùng kinh diễn do Mycobacterium leprae.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 33",
+   "page": 33,
+   "quote": "Bệnh phong (Leprosy) là một bệnh nhiễm trùng kinh diễn do trực khuẩn Mycobacterium leprae (M.leprae) gây ra",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:ab47331",
+   "section": "clinical",
+   "text": "Chủ yếu tổn thương da, thần kinh ngoại biên, niêm mạc và mắt.",
+   "doc": "pmid-32644733",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:ab47333",
+   "section": "epidemiology",
+   "text": "Còn lưu hành ở trên 120 quốc gia, ước tính 200 000 ca mới mỗi năm.",
+   "doc": "pmid-32644733",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-phong:ab47330",
+   "section": "etiology",
+   "text": "Nhiễm trùng u hạt mạn tính do Mycobacterium leprae và Mycobacterium lepromatosis.",
+   "doc": "pmid-32644733",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012332",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal autonomic nervous system physiology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000618",
+   "kind": "PHENOTYPE",
+   "vi": "Mù",
+   "en": "Blindness",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003202",
+   "kind": "PHENOTYPE",
+   "vi": "Teo cơ",
+   "en": "Skeletal muscle atrophy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009830",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh thần kinh ngoại biên",
+   "en": "Peripheral neuropathy",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000962",
+   "kind": "PHENOTYPE",
+   "vi": "Dày sừng",
+   "en": "Hyperkeratosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012185",
+   "kind": "PHENOTYPE",
+   "en": "Constrictive median neuropathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003401",
+   "kind": "PHENOTYPE",
+   "vi": "Dị cảm",
+   "en": "Paresthesia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000966",
+   "kind": "PHENOTYPE",
+   "en": "Hypohidrosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001596",
+   "kind": "PHENOTYPE",
+   "vi": "Rụng tóc",
+   "en": "Alopecia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001392",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the liver",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009027",
+   "kind": "PHENOTYPE",
+   "en": "Foot dorsiflexor weakness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003376",
+   "kind": "PHENOTYPE",
+   "en": "Steppage gait",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000501",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng nhãn áp",
+   "en": "Glaucoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000834",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the adrenal glands",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000554",
+   "kind": "PHENOTYPE",
+   "en": "Uveitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001743",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the spleen",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000421",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu cam",
+   "en": "Epistaxis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010829",
+   "kind": "PHENOTYPE",
+   "en": "Impaired temperature sensition",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000771",
+   "kind": "PHENOTYPE",
+   "en": "Gynecomastia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002231",
+   "kind": "PHENOTYPE",
+   "en": "Sparse body hair",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005561",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of bone marrow cell morphology",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012804",
+   "kind": "PHENOTYPE",
+   "en": "Corneal ulceration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011457",
+   "kind": "PHENOTYPE",
+   "en": "Loss of eyelashes",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100583",
+   "kind": "PHENOTYPE",
+   "en": "Corneal perforation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011821",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of facial skeleton",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012155",
+   "kind": "PHENOTYPE",
+   "en": "Decreased corneal sensation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012500",
+   "kind": "PHENOTYPE",
+   "en": "Verrucous papule",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011334",
+   "kind": "PHENOTYPE",
+   "en": "Facial shape deformation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012534",
+   "kind": "PHENOTYPE",
+   "en": "Dysesthesia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200036",
+   "kind": "PHENOTYPE",
+   "en": "Skin nodule",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010835",
+   "kind": "PHENOTYPE",
+   "en": "Dissociated sensory loss",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006121",
+   "kind": "PHENOTYPE",
+   "en": "Acral ulceration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012181",
+   "kind": "PHENOTYPE",
+   "en": "Entrapment neuropathy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001101",
+   "kind": "PHENOTYPE",
+   "en": "Iritis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030351",
+   "kind": "PHENOTYPE",
+   "en": "Urticarial plaque",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001026",
+   "kind": "PHENOTYPE",
+   "en": "Penetrating foot ulcers",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002223",
+   "kind": "PHENOTYPE",
+   "en": "Absent eyebrow",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007460",
+   "kind": "PHENOTYPE",
+   "en": "Autoamputation of digits",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034102",
+   "kind": "PHENOTYPE",
+   "en": "Anti-sphingolipid antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002087",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the upper respiratory tract",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003489",
+   "kind": "PHENOTYPE",
+   "en": "Acute episodes of neuropathic symptoms",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032404",
+   "kind": "PHENOTYPE",
+   "en": "Testicular mass",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030003",
+   "kind": "PHENOTYPE",
+   "en": "Paralytic lagophthalmos",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0020073",
+   "kind": "PHENOTYPE",
+   "en": "Hypopigmented macule",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012645",
+   "kind": "PHENOTYPE",
+   "en": "Enlarged peripheral nerve",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010827",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the seventh cranial nerve",
+   "frequency": "Occasional (29-5%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 33,
+   "to": 64
+  }
+ ]
+}

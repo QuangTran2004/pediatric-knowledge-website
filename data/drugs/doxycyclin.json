@@ -1,0 +1,64 @@
+{
+ "slug": "doxycyclin",
+ "name_vi": "Doxycyclin",
+ "name_en": "Doxycycline",
+ "class_vi": "Tetracyclin",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-3e7cf78f-3b48-4614-9fa4-c6d1e0c05a35",
+ "doses": [
+  {
+   "key": "doxycyclin:sev",
+   "indication": "Nhiễm khuẩn nặng, đe dọa tính mạng (than, sốt phát ban Rocky Mountain)",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 6574,
+   "weight_min_kg": 0,
+   "weight_max_kg": 45,
+   "age": "Dưới 45 kg",
+   "basis": "PER_DOSE",
+   "low": 2.2,
+   "high": 2.2,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Từ 45 kg dùng liều người lớn; câu trích không nêu mg tối đa.",
+   "doc": "spl-3e7cf78f-3b48-4614-9fa4-c6d1e0c05a35",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "For all pediatric patients weighing less than 45 kg with severe or life-threatening infections (e.g., anthrax, Rocky Mountain spotted fever), the recommended dosage is 2.2 mg/kg of body weight administered every 12 hours.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "doxycyclin:mal",
+   "indication": "Dự phòng sốt rét",
+   "route": "Uống",
+   "age_min_days": 2923,
+   "age_max_days": 6574,
+   "age": "Trên 8 tuổi",
+   "basis": "PER_DAY",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Tối đa bằng liều người lớn.",
+   "doc": "spl-3e7cf78f-3b48-4614-9fa4-c6d1e0c05a35",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "For children over 8 years of age, the recommended dose is 2 mg/kg given once daily up to the adult dose.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:doxycyclin:prec0",
+   "section": "drug_precaution",
+   "text": "Từ 8 tuổi trở xuống chỉ dùng khi lợi ích vượt nguy cơ, vì ảnh hưởng đến răng và tăng trưởng.",
+   "warning": true,
+   "doc": "spl-3e7cf78f-3b48-4614-9fa4-c6d1e0c05a35",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Because of the effects of drugs of the tetracycline-class on tooth development and growth, use doxycycline in pediatric patients 8 years of age or less only when the potential benefits are expected to outweigh the risks in severe or life-threatening conditions (e.g., anthrax, Rocky Mountain spotted fever), particularly when there are no alternative therapies.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

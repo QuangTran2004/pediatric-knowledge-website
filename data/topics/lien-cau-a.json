@@ -1,0 +1,54 @@
+{
+ "slug": "lien-cau-a",
+ "kind": "PATHOGEN",
+ "name_vi": "Liên cầu nhóm A",
+ "name_en": "Group A Streptococcus",
+ "synonyms_vi": [
+  "liên cầu tan máu beta nhóm A"
+ ],
+ "synonyms_en": [
+  "Streptococcus pyogenes"
+ ],
+ "abbreviations": [
+  "GAS"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "lien-cau-a:gp2",
+   "section": "differential",
+   "text": "Viêm cầu thận sau nhiễm liên cầu cần phân biệt với bệnh thận IgA, là bệnh có C3 máu bình thường và khởi phát sớm hơn sau viêm họng.",
+   "doc": "qd-byt-2388-2024",
+   "locator": "tr. 164 · VIÊM CẦU THẬN THỨ PHÁT SAU NHIỄM TRÙNG › 4. CHẨN ĐOÁN › 4.2. Chẩn đoán phân biệt",
+   "page": 164,
+   "quote": "Bệnh thận IgA: triệu chứng xuất hiện sau đợt viêm họng sớm hơn (thường dưới 5 ngày), tiền sử có nhiều đợt đái máu đại thể, C3 máu bình thường",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lien-cau-a:gp1",
+   "section": "complications",
+   "text": "Viêm họng do liên cầu tan huyết có thể gây viêm thận, viêm khớp, viêm tim hoặc choáng nhiễm độc.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 158 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ MỘT SỐ BỆNH VỀ TAI MŨI HỌNG › 5. TIẾN TRIỂN VÀ BIẾN CHỨNG",
+   "page": 158,
+   "quote": "Đặc biệt nếu là do liên cầu tan huyết có thể gây viêm thận, viêm khớp, viêm tim, choáng nhiễm độc liên cầu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  }
+ ]
+}

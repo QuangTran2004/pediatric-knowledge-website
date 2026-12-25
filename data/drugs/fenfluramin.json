@@ -1,0 +1,53 @@
+{
+ "slug": "fenfluramin",
+ "name_vi": "Fenfluramin",
+ "name_en": "Fenfluramine",
+ "class_vi": "Tăng giải phóng serotonin",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo bệnh van tim và tăng áp động mạch phổi.",
+ "label": "spl-e88f360e-33ad-4cd6-b2de-5ef885857c5d",
+ "doses": [
+  {
+   "key": "fenfluramin:init",
+   "indication": "Hội chứng Dravet, Lennox-Gastaut, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "age": "Từ 2 tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.1,
+   "high": 0.1,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Tăng dần mỗi tuần; tối đa 26 mg/ngày (17 mg/ngày nếu dùng kèm stiripentol và clobazam).",
+   "doc": "spl-e88f360e-33ad-4cd6-b2de-5ef885857c5d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosing Information",
+   "quote": "The initial starting and maintenance dosage for patients with Dravet syndrome is 0.1 mg/kg twice daily, which can be increased weekly based on efficacy and tolerability. […] Initial Dosage For patients with Dravet syndrome, dosage may be increased based on clinical response to the maximum recommended dosage, as needed. | Without concomitant stiripentol / Weight-based Dosage To calculate the dose volume: Weight (kg) × Weight-based dosage (mg/kg) ÷ 2.2 mg/mL = mL dose to be taken twice daily: 0.1 mg/kg twice daily | Without concomitant stiripentol / Maximum Total Daily Dosage For maximum dosage with concomitant use of strong CYP1A2 or CYP2D6 inhibitors, in patients with severe renal impairment, or in patients with hepatic impairment see Dosage and Administration 2.3, 2.4, 2.5.: 26 mg | With concomitant stiripentol plus clobazam / Weight-based Dosage: 0.1 mg/kg twice daily | With concomitant stiripentol plus clobazam / Maximum Total Daily Dosage: 17 mg",
+   "quote_lang": "en"
+  },
+  {
+   "key": "fenfluramin:lgs",
+   "indication": "Hội chứng Lennox-Gastaut, liều duy trì, không dùng stiripentol",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "age": "Từ 2 tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.35,
+   "high": 0.35,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily": 26,
+   "max_unit": "mg",
+   "max_note": "Tối đa 26 mg/ngày.",
+   "doc": "spl-e88f360e-33ad-4cd6-b2de-5ef885857c5d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosing Information",
+   "quote": "Patients with Lennox-Gastaut syndrome not on concomitant stiripentol who are tolerating FINTEPLA should be titrated to the recommended maintenance dosage of 0.35 mg/kg twice daily (maximum daily dosage of 26 mg).",
+   "quote_lang": "en"
+  }
+ ]
+}

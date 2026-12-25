@@ -1,0 +1,158 @@
+{
+ "slug": "ceftriaxon",
+ "name_vi": "Ceftriaxon",
+ "name_en": "Ceftriaxone",
+ "class_vi": "Cephalosporin thế hệ 3",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+ "doses": [
+  {
+   "key": "ceftriaxon:serious",
+   "indication": "Nhiễm khuẩn nặng khác (không phải viêm màng não)",
+   "route": "Tiêm/truyền tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 50,
+   "high": 75,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily": 2000,
+   "max_unit": "mg",
+   "max_note": "Tổng liều hằng ngày không quá 2 g.",
+   "doc": "spl-36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+   "locator": "DOSAGE AND ADMINISTRATION › Pediatric Patients",
+   "quote": "For the treatment of serious miscellaneous infections other than meningitis, the recommended total daily dose is 50 to 75 mg/kg, given in divided doses every 12 hours. The total daily dose should not exceed 2 grams.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "ceftriaxon:mening",
+   "indication": "Viêm màng não",
+   "route": "Tiêm/truyền tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 100,
+   "high": 100,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 2,
+   "max_daily": 4000,
+   "max_unit": "mg",
+   "max_note": "Không quá 4 g/ngày.",
+   "duration": "7–14 ngày",
+   "doc": "spl-36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+   "locator": "DOSAGE AND ADMINISTRATION › Pediatric Patients",
+   "quote": "a total daily dose of 100 mg/kg/day (not to exceed 4 grams daily) is recommended. The daily dose may be administered once a day (or in equally divided doses every 12 hours). The usual duration of therapy is 7 to 14 days.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "ceftriaxon:byt-vp",
+   "indication": "Viêm phổi",
+   "route": "Tiêm tĩnh mạch chậm",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 80,
+   "high": 80,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Đoạn trích không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 265 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 2.3. Điều trị kháng sinh",
+   "page": 265,
+   "quote": "Dùng Ceftriaxon 80mg/kg/24h tiêm tĩnh mạch chậm 1 lần",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ceftriaxon:neo1",
+   "section": "drug_neonatal",
+   "text": "Chống chỉ định ở trẻ đẻ non đến tuổi sau kinh chót 41 tuần.",
+   "warning": true,
+   "doc": "spl-36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+   "locator": "CONTRAINDICATIONS › Neonates",
+   "quote": "contraindicated in premature neonates up to a postmenstrual age of 41 weeks (gestational age + chronological age)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ceftriaxon:neo2",
+   "section": "drug_neonatal",
+   "text": "Không dùng cho trẻ sơ sinh tăng bilirubin máu: ceftriaxon đẩy bilirubin khỏi albumin, gây nguy cơ bệnh não do bilirubin.",
+   "warning": true,
+   "doc": "spl-36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+   "locator": "CONTRAINDICATIONS › Neonates",
+   "quote": "Hyperbilirubinemic neonates should not be treated with ceftriaxone for injection. Ceftriaxone can displace bilirubin from its binding to serum albumin, leading to a risk of bilirubin encephalopathy in these patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ceftriaxon:neo3",
+   "section": "drug_neonatal",
+   "text": "Chống chỉ định ở trẻ sơ sinh ≤ 28 ngày nếu cần (hoặc dự kiến cần) dịch truyền chứa canxi.",
+   "warning": true,
+   "doc": "spl-36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+   "locator": "CONTRAINDICATIONS › Neonates Requiring Calcium Containing IV Solutions",
+   "quote": "contraindicated in neonates (≤ 28 days) if they require (or are expected to require) treatment with calcium-containing IV solutions",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ceftriaxon:ped",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả ở sơ sinh, nhũ nhi và trẻ em đã được xác lập với các liều nêu trong mục liều dùng.",
+   "doc": "spl-36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Safety and effectiveness of ceftriaxone in neonates, infants and pediatric patients have been established for the dosages described in the DOSAGE AND ADMINISTRATION section.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ceftriaxon:ren",
+   "section": "drug_renal",
+   "text": "Không cần chỉnh liều khi suy giảm chức năng thận hoặc gan.",
+   "doc": "spl-36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+   "locator": "DOSAGE AND ADMINISTRATION › Adults",
+   "quote": "No dosage adjustment is necessary for patients with impairment of renal or hepatic function",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  }
+ ]
+}

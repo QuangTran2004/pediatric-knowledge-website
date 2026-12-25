@@ -1,0 +1,85 @@
+{
+ "slug": "deferipron",
+ "name_vi": "Deferipron",
+ "name_en": "Deferiprone",
+ "synonyms_en": [
+  "Ferriprox"
+ ],
+ "class_vi": "Thuốc thải sắt đường uống",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "high_alert": true,
+ "high_alert_basis": "Có thể gây mất bạch cầu hạt dẫn đến nhiễm trùng nặng và tử vong: phải theo dõi bạch cầu trung tính.",
+ "conflict": "Bộ Y tế (2022) đặt mức tối đa 75 mg/kg/ngày. Nhãn Hoa Kỳ dùng 75 mg/kg/ngày làm liều bắt đầu và cho tối đa 99 mg/kg/ngày. Máy tính liều dùng mức của Bộ Y tế.",
+ "label": "spl-946718ff-df43-1baa-74d1-e5bcfbe8ad86",
+ "doses": [
+  {
+   "key": "deferipron:tid",
+   "indication": "Quá tải sắt, khi deferoxamin không hiệu quả",
+   "route": "Uống",
+   "age_min_days": 2191,
+   "age_max_days": 6570,
+   "age": "Từ 6 tuổi, cân nhắc kỹ khi dưới 10 tuổi",
+   "basis": "PER_DAY",
+   "low": 75,
+   "high": 75,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_daily_per_kg": 75,
+   "max_note": "Bộ Y tế: tối đa 75 mg/kg/ngày.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 27 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 27,
+   "quote": "Liều lượng: Tối đa 75mg/kg/ngày; […] Uống, chia 3 lần/ngày",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:deferipron:age",
+   "section": "drug_precaution",
+   "text": "Không dùng cho phụ nữ có thai và trẻ dưới 6 tuổi; cân nhắc khi dưới 10 tuổi.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 27 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 27,
+   "quote": "Không dùng cho phụ nữ có thai, không dùng cho trẻ dưới 6 tuổi. Nên cân nhắc khi sử dụng cho trẻ dưới 10 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferipron:agr",
+   "section": "drug_adverse",
+   "text": "Có thể gây mất bạch cầu hạt dẫn đến tử vong. Đếm bạch cầu trung tính trước khi bắt đầu và đều đặn khi điều trị.",
+   "warning": true,
+   "doc": "spl-946718ff-df43-1baa-74d1-e5bcfbe8ad86",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.1 Agranulocytosis and Neutropenia",
+   "quote": "Fatal agranulocytosis can occur with FERRIPROX use. […] Measure the absolute neutrophil count (ANC) before starting FERRIPROX therapy and monitor it regularly while on therapy",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferipron:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với deferipron hoặc tá dược.",
+   "warning": true,
+   "doc": "spl-946718ff-df43-1baa-74d1-e5bcfbe8ad86",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "FERRIPROX is contraindicated in patients with known hypersensitivity to deferiprone or to any of the excipients in the formulations.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  }
+ ]
+}

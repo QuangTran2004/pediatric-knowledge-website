@@ -1,0 +1,78 @@
+{
+ "slug": "phe-cau",
+ "kind": "PATHOGEN",
+ "name_vi": "Phế cầu",
+ "name_en": "Streptococcus pneumoniae",
+ "synonyms_en": [
+  "pneumococcus"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "phe-cau:gp3",
+   "section": "prevention",
+   "text": "Trẻ sinh non: liều vắc xin phế cầu đầu tiên khi được 2 tháng kể từ khi sinh.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 119 · BÀI 10 CHĂM SÓC TRẺ ĐẺ NON VÀ THEO DÕI SAU XUẤT VIỆN › 2. CHĂM SÓC TRẺ ĐẺ NON › 2.2. Chăm sóc trong và sau khi sinh › 2.2.2. Chăm sóc sau khi sinh",
+   "page": 119,
+   "quote": "Vắc xin tổ hợp 6 trong 1 hay 5 trong 1, vắc xin phế cầu, vắc xin rota virus: liều đầu tiên khi trẻ được 2 tháng kể từ khi sinh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phe-cau:gp2",
+   "section": "etiology",
+   "text": "Viêm màng não mủ ở trẻ em tại Việt Nam hay gặp do Haemophilus influenzae typ B, phế cầu và não mô cầu.",
+   "doc": "qd-byt-5642-2015",
+   "locator": "tr. 17 · BỆNH VIÊM MÀNG NÃO NHIỄM KHUẨN › 2. NGUYÊN NHÂN",
+   "page": 17,
+   "quote": "Hiện nay tại Việt Nam, căn nguyên hay gặp ở trẻ em là Hemophilus influenza typ B (Hib), phế cầu và não mô cầu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phe-cau:gp1",
+   "section": "etiology",
+   "text": "Phế cầu là một trong các nguyên nhân hay gặp nhất của viêm phổi cộng đồng ở trẻ em, cùng Haemophilus influenzae và virus hợp bào hô hấp.",
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 3 · HƯỚNG DAN XỬ TRÍ VIEM PHOI CỘNG ĐÔNG Ở TRE EM",
+   "page": 3,
+   "quote": "Theo WHO, các nguyên nhân hay gặp nhất gặp là Streptococcus pneumoniae (phế cau), Haemophilus influenzae (HI) va Respiratory Synticyal Virus (RSV)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  }
+ ]
+}

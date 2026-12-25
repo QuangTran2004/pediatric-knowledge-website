@@ -1,0 +1,51 @@
+{
+ "slug": "canakinumab",
+ "name_vi": "Canakinumab",
+ "name_en": "Canakinumab",
+ "class_vi": "Kháng IL-1β",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "label": "spl-7d271f3b-e4f9-4d80-8dcf-28d49123f80e",
+ "doses": [
+  {
+   "key": "canakinumab:caps",
+   "indication": "Hội chứng sốt chu kỳ liên quan cryopyrin",
+   "route": "Tiêm dưới da mỗi 8 tuần",
+   "age_min_days": 1461,
+   "age_max_days": 6574,
+   "weight_min_kg": 15,
+   "weight_max_kg": 40,
+   "age": "15–40 kg",
+   "basis": "PER_DOSE",
+   "low": 2,
+   "high": 3,
+   "unit": "mg/kg",
+   "max_note": "Bắt đầu 2 mg/kg, đáp ứng chưa đủ thì 3 mg/kg.",
+   "doc": "spl-7d271f3b-e4f9-4d80-8dcf-28d49123f80e",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Cryopyrin-Associated Periodic Syndromes (CAPS)",
+   "quote": "For patients with CAPS ≥ 15 kg and ≤ 40 kg: 2 mg/kg subcutaneously, every 8 weeks. […] For pediatric patients with CAPS 15 kg to 40 kg with an inadequate response, the dosage can be increased to 3 mg/kg subcutaneously, every 8 weeks.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "canakinumab:still",
+   "indication": "Bệnh Still, viêm khớp tự phát thể hệ thống",
+   "route": "Tiêm dưới da mỗi 4 tuần",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 7.5,
+   "weight_max_kg": 150,
+   "age": "Từ 7,5 kg",
+   "basis": "PER_DOSE",
+   "low": 4,
+   "high": 4,
+   "unit": "mg/kg",
+   "max_single": 300,
+   "max_unit": "mg",
+   "max_note": "Không quá 300 mg mỗi lần.",
+   "doc": "spl-7d271f3b-e4f9-4d80-8dcf-28d49123f80e",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Recommended Dosage for Still’s Disease, Including Adult-Onset Still’s Disease (AOSD) and Systemic Juvenile Idiopathic Arthritis (SJIA)",
+   "quote": "The recommended weight-based dosage of ILARIS for patients with Still’s Disease (AOSD and SJIA) weighing ≥ 7.5 kg is 4 mg/kg (maximum dose of 300 mg) administered subcutaneously every 4 weeks.",
+   "quote_lang": "en"
+  }
+ ]
+}

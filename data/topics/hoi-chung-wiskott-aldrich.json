@@ -1,0 +1,565 @@
+{
+ "slug": "hoi-chung-wiskott-aldrich",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Wiskott-Aldrich",
+ "name_en": "Wiskott-Aldrich syndrome",
+ "synonyms_en": [
+  "Eczema-thrombocytopenia-immunodeficiency syndrome"
+ ],
+ "abbreviations": [
+  "WAS"
+ ],
+ "rare": true,
+ "specialties": [
+  "di-ung-mien-dich",
+  "huyet-hoc-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "906",
+  "omim": [
+   "301000",
+   "600903"
+  ],
+  "icd10": [
+   "D82.0"
+  ],
+  "mesh": [
+   "D014923"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.2",
+   "where": "SWITZERLAND",
+   "sources": [
+    "PMID:3065352"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.55",
+   "where": "NORWAY",
+   "sources": [
+    "PMID:11202238"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.2",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:7381651"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.03",
+   "where": "KOREA, REPUBLIC OF",
+   "sources": [
+    "PMID:22787376"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.18",
+   "where": "FRANCE",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.1",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.07",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:9314356"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "<1 / 1 000 000",
+   "value": "0.0278",
+   "where": "CHINA",
+   "sources": [
+    "PMID:34103049"
+   ]
+  }
+ ],
+ "onset": [
+  "Neonatal",
+  "Infancy"
+ ],
+ "inheritance": [
+  "Not applicable",
+  "X-linked recessive",
+  "Autosomal recessive",
+  "Autosomal dominant"
+ ],
+ "definition": "A primary immunodeficiency disease characterized by microthrombocytopenia, eczema, infections and an increased risk for autoimmune manifestations and malignancies.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-wiskott-aldrich:ab96600",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Bệnh hiếm liên kết X với bộ ba suy giảm miễn dịch, giảm tiểu cầu và chàm.",
+   "doc": "pmid-30969660",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-wiskott-aldrich:ab96601",
+   "section": "genetics",
+   "text": "Do đột biến gen mã hóa protein WASp của hệ miễn dịch.",
+   "doc": "pmid-30969660",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001645",
+   "kind": "PHENOTYPE",
+   "en": "Sudden cardiac death",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002205",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn hô hấp tái diễn",
+   "en": "Recurrent respiratory infections",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001369",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm khớp",
+   "en": "Arthritis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000389",
+   "kind": "PHENOTYPE",
+   "en": "Chronic otitis media",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000112",
+   "kind": "PHENOTYPE",
+   "en": "Nephropathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002028",
+   "kind": "PHENOTYPE",
+   "en": "Chronic diarrhea",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002633",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm mạch",
+   "en": "Vasculitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002721",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giảm miễn dịch",
+   "en": "Immunodeficiency",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100749",
+   "kind": "PHENOTYPE",
+   "vi": "Đau ngực",
+   "en": "Chest pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001878",
+   "kind": "PHENOTYPE",
+   "en": "Hemolytic anemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002094",
+   "kind": "PHENOTYPE",
+   "vi": "Khó thở",
+   "en": "Dyspnea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009830",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh thần kinh ngoại biên",
+   "en": "Peripheral neuropathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000246",
+   "kind": "PHENOTYPE",
+   "en": "Sinusitis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000388",
+   "kind": "PHENOTYPE",
+   "en": "Otitis media",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001287",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm màng não",
+   "en": "Meningitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002960",
+   "kind": "PHENOTYPE",
+   "vi": "Tự miễn",
+   "en": "Autoimmunity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001328",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn học tập đặc hiệu",
+   "en": "Specific learning disability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002037",
+   "kind": "PHENOTYPE",
+   "en": "Inflammation of the large intestine",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000491",
+   "kind": "PHENOTYPE",
+   "en": "Keratitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000509",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm kết mạc",
+   "en": "Conjunctivitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011675",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn nhịp tim",
+   "en": "Arrhythmia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006510",
+   "kind": "PHENOTYPE",
+   "en": "Chronic pulmonary obstruction",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100820",
+   "kind": "PHENOTYPE",
+   "en": "Glomerulopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002664",
+   "kind": "PHENOTYPE",
+   "vi": "Khối u",
+   "en": "Neoplasm",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001888",
+   "kind": "PHENOTYPE",
+   "en": "Lymphopenia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000498",
+   "kind": "PHENOTYPE",
+   "en": "Blepharitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002248",
+   "kind": "PHENOTYPE",
+   "en": "Hematemesis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002665",
+   "kind": "PHENOTYPE",
+   "en": "Lymphoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200042",
+   "kind": "PHENOTYPE",
+   "vi": "Loét da",
+   "en": "Skin ulcer",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001935",
+   "kind": "PHENOTYPE",
+   "en": "Microcytic anemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000979",
+   "kind": "PHENOTYPE",
+   "vi": "Ban xuất huyết",
+   "en": "Purpura",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000778",
+   "kind": "PHENOTYPE",
+   "en": "Hypoplasia of the thymus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000140",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the menstrual cycle",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000978",
+   "kind": "PHENOTYPE",
+   "vi": "Dễ bầm tím",
+   "en": "Bruising susceptibility",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000421",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu cam",
+   "en": "Epistaxis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001875",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm bạch cầu trung tính",
+   "en": "Decreased total neutrophil count",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100806",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001025",
+   "kind": "PHENOTYPE",
+   "en": "Urticaria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002573",
+   "kind": "PHENOTYPE",
+   "en": "Hematochezia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007420",
+   "kind": "PHENOTYPE",
+   "en": "Spontaneous hematomas",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011875",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal platelet morphology",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005558",
+   "kind": "PHENOTYPE",
+   "en": "Chronic leukemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002170",
+   "kind": "PHENOTYPE",
+   "en": "Intracranial hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002488",
+   "kind": "PHENOTYPE",
+   "en": "Acute leukemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006535",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent intrapulmonary hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100774",
+   "kind": "PHENOTYPE",
+   "en": "Hyperostosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000225",
+   "kind": "PHENOTYPE",
+   "en": "Gingival bleeding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011029",
+   "kind": "PHENOTYPE",
+   "en": "Internal hemorrhage",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003010",
+   "kind": "PHENOTYPE",
+   "en": "Prolonged bleeding time",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011869",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal platelet function",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000967",
+   "kind": "PHENOTYPE",
+   "vi": "Chấm xuất huyết",
+   "en": "Petechiae",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000964",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm da dạng chàm",
+   "en": "Eczematoid dermatitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001879",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of eosinophils",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-was",
+   "kind": "GENE",
+   "en": "WAS"
+  }
+ ]
+}

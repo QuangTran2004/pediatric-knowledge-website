@@ -1,0 +1,59 @@
+{
+ "slug": "viem-phuc-mac",
+ "kind": "COMPLICATION",
+ "name_vi": "Viêm phúc mạc tiên phát",
+ "name_en": "Primary peritonitis",
+ "synonyms_vi": [
+  "viêm phúc mạc"
+ ],
+ "synonyms_en": [
+  "spontaneous bacterial peritonitis"
+ ],
+ "specialties": [
+  "than-nhi",
+  "ngoai-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-phuc-mac:gp1",
+   "section": "pathophysiology",
+   "text": "Viêm phúc mạc sơ sinh làm giảm thể tích lòng mạch dù cân nặng tăng, vì dịch ứ ở mô kẽ, trong lòng ruột và khoang phúc mạc.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 308 · BÀI 29 RỐI LOẠN NƯỚC ĐIỆN GIẢI Ở TRẺ SƠ SINH › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.1. Bệnh sử chu sinh của mẹ - thai nhi và trẻ sơ sinh",
+   "page": 308,
+   "quote": "Viêm phúc mạc sơ sinh làm giảm thể tích lòng mạch mặc dù trọng lượng cơ thể tăng, cân bằng dịch dương, do ứ dịch trong mô kẽ, trong lòng ruột và khoang phúc mạc",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phuc-mac:gp2",
+   "section": "complications",
+   "text": "Trẻ lọc màng bụng: viêm phúc mạc có thể gây xơ hóa, làm mất chức năng siêu lọc của màng bụng và phải chuyển sang chạy thận nhân tạo.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 70 · VIÊM PHÖC MẠC TRÊN BỆNH NHÂN THẨM PHÂN PHÖC MẠC LIÊN TỤC (CAPD) › 1. ĐẠI CƯƠNG",
+   "page": 70,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "long-ruot",
+   "kind": "DISEASE",
+   "vi": "Lồng ruột",
+   "en": "Intussusception",
+   "curated": true
+  }
+ ]
+}

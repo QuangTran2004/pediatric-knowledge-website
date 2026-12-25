@@ -1,0 +1,53 @@
+{
+ "slug": "pantoprazol",
+ "name_vi": "Pantoprazol",
+ "name_en": "Pantoprazole",
+ "class_vi": "Ức chế bơm proton",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "label": "spl-08098cb2-c048-4640-f387-6beec4a38936",
+ "doses": [
+  {
+   "key": "pantoprazol:w15",
+   "indication": "Viêm thực quản trợt do trào ngược",
+   "route": "Uống",
+   "age_min_days": 1826,
+   "age_max_days": 6574,
+   "weight_min_kg": 15,
+   "weight_max_kg": 40,
+   "age": "Từ 5 tuổi, 15 đến dưới 40 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 20,
+   "high": 20,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Dùng đến 8 tuần; liều cố định.",
+   "doc": "spl-08098cb2-c048-4640-f387-6beec4a38936",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosing Schedule",
+   "quote": "Children (5 years and older) […] Indication: ≥ 15 kg to < 40 kg | Dose: 20 mg | Frequency: Once daily for up to 8 weeks",
+   "quote_lang": "en"
+  },
+  {
+   "key": "pantoprazol:w40",
+   "indication": "Viêm thực quản trợt do trào ngược",
+   "route": "Uống",
+   "age_min_days": 1826,
+   "age_max_days": 6574,
+   "weight_min_kg": 40,
+   "weight_max_kg": 150,
+   "age": "Từ 5 tuổi, từ 40 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 40,
+   "high": 40,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Dùng đến 8 tuần; liều cố định.",
+   "doc": "spl-08098cb2-c048-4640-f387-6beec4a38936",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosing Schedule",
+   "quote": "Children (5 years and older) […] Indication: ≥ 15 kg to < 40 kg | Dose: 20 mg | Frequency: Once daily for up to 8 weeks […] Indication: ≥ 40 kg | Dose: 40 mg",
+   "quote_lang": "en"
+  }
+ ]
+}

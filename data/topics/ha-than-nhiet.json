@@ -1,0 +1,43 @@
+{
+ "slug": "ha-than-nhiet",
+ "kind": "COMPLICATION",
+ "name_vi": "Hạ thân nhiệt",
+ "name_en": "Hypothermia",
+ "specialties": [
+  "dinh-duong-nhi",
+  "so-sinh",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ha-than-nhiet:ab482315",
+   "section": "criteria",
+   "dimension": "severity",
+   "text": "Hạ thân nhiệt nặng: nhiệt độ trung tâm dưới 28 °C.",
+   "warning": true,
+   "doc": "pmid-31424823",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-than-nhiet:ab48230",
+   "section": "definition",
+   "text": "Nhiệt độ trung tâm dưới 35 °C.",
+   "doc": "pmid-31424823",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "suy-dinh-duong-cap",
+   "kind": "DISEASE",
+   "vi": "Suy dinh dưỡng cấp tính",
+   "en": "Acute malnutrition",
+   "curated": true
+  }
+ ]
+}

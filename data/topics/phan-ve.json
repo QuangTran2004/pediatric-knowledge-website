@@ -1,0 +1,431 @@
+{
+ "slug": "phan-ve",
+ "kind": "DISEASE",
+ "name_vi": "Phản vệ",
+ "name_en": "Anaphylaxis",
+ "synonyms_vi": [
+  "sốc phản vệ",
+  "choáng phản vệ"
+ ],
+ "synonyms_en": [
+  "anaphylactic shock"
+ ],
+ "specialties": [
+  "di-ung-mien-dich",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "phan-ve:sev1.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Độ I (nhẹ): chỉ có triệu chứng da, tổ chức dưới da và niêm mạc như mày đay, ngứa, phù mạch.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục II",
+   "page": 7,
+   "quote": "Nhẹ (độ I): Chỉ có các triệu chứng da, tổ chức dưới da và niêm mạc như mày đay, ngứa, phù mạch.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:sev2.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Độ II (nặng): có từ 2 biểu hiện ở nhiều cơ quan: mày đay, phù mạch xuất hiện nhanh; khó thở nhanh nông, tức ngực, khàn tiếng; đau bụng, nôn; huyết áp chưa tụt hoặc tăng, tim nhanh.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục II",
+   "page": 7,
+   "quote": "(độ II): có từ 2 biểu hiện ở nhiều cơ quan: […] Mày đay, phù mạch xuất hiện nhanh. […] Khó thở nhanh nông, tức ngực, khàn tiếng, chảy nước mũi. […] áp chưa tụt hoặc tăng, nhịp tim nhanh hoặc loạn nhịp.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Bệnh cảnh thường gặp: triệu chứng da, niêm mạc xuất hiện trong vài giây đến vài giờ, kèm ít nhất 1 trong 2: triệu chứng hô hấp (khó thở, thở rít, ran rít) hoặc tụt huyết áp hay hậu quả của tụt huyết áp.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục I, bệnh cảnh 1",
+   "page": 5,
+   "quote": "Các triệu chứng xuất hiện trong vài giây đến vài giờ ở da […] và có ít nhất 1 trong 2 triệu chứng sau: […] Các triệu chứng hô hấp (khó thở, thở rít, ran rít). […] Tụt huyết áp (HA) hay các hậu quả của tụt HA",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:def.byt",
+   "section": "definition",
+   "text": "Phản vệ là phản ứng dị ứng có thể xuất hiện ngay từ vài giây, vài phút đến vài giờ sau khi tiếp xúc với dị nguyên, có thể nghiêm trọng dẫn đến tử vong nhanh chóng.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Điều 2",
+   "page": 1,
+   "quote": "Phản vệ là một phản ứng dị ứng, có thể xuất hiện ngay lập tức từ vài giây, vài phút đến vài giờ sau khi […] có thể nghiêm trọng dẫn đến tử vong nhanh chóng.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:mon.byt",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Theo dõi tại cơ sở y tế ít nhất 24 giờ sau khi huyết áp ổn định, đề phòng phản vệ pha 2.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục III, mục VI",
+   "page": 11,
+   "quote": "Tất cả các người bệnh phản vệ cần được theo dõi ở cơ sở khám bệnh, chữa bệnh đến ít nhất 24 giờ sau khi huyết áp […] phòng phản vệ pha 2.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:pos.byt",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Ngừng ngay tiếp xúc với thuốc hoặc dị nguyên; cho người bệnh nằm tại chỗ, đầu thấp, nghiêng trái nếu có nôn.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục III, mục III",
+   "page": 8,
+   "quote": "Ngừng ngay tiếp xúc với thuốc hoặc dị nguyên (nếu có). […] Cho người bệnh nằm tại chỗ, đầu thấp, nghiêng trái nếu có nôn.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:im.byt",
+   "section": "pharm",
+   "dimension": "im_adrenaline",
+   "text": "Adrenalin 1 mg/ml tiêm bắp: trẻ sơ sinh hoặc dưới 10 kg 0,2 ml; khoảng 10 kg 0,25 ml; khoảng 20 kg 0,3 ml; trên 30 kg 0,5 ml. Liều tối đa của trẻ em trong bảng là 0,5 ml.",
+   "warning": true,
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục III, mục IV",
+   "page": 9,
+   "quote": "Trẻ sơ sinh hoặc trẻ < 10kg: 0,2ml (tương đương 1/5 ống). […] Trẻ khoảng 10 kg: 0,25ml […] Trẻ khoảng 20 kg: 0,3ml (tương đương 1/3 ống). […] Trẻ > 30kg: 0,5m […] (tương đương 1/2 ống).",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:rep.byt",
+   "section": "pharm",
+   "dimension": "im_adrenaline",
+   "text": "Tiêm nhắc lại adrenalin mỗi 3–5 phút cho đến khi huyết áp và mạch ổn định; theo dõi huyết áp mỗi 3–5 phút.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục III, mục IV",
+   "page": 9,
+   "quote": "Theo dõi huyết áp 3-5 phút/lần. […] 3-5 phút/lần cho đến khi huyết áp và mạch",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:iv.byt",
+   "section": "pharm",
+   "dimension": "iv_adrenaline",
+   "text": "Trẻ em: không áp dụng tiêm tĩnh mạch chậm adrenalin. Khi đã có đường truyền và kém đáp ứng với tiêm bắp: truyền tĩnh mạch liên tục, bắt đầu 0,1 µg/kg/phút, chỉnh liều mỗi 3–5 phút.",
+   "warning": true,
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục III, mục IV",
+   "page": 9,
+   "quote": "Trẻ em: Không áp dụng tiêm tĩnh mạch chậm. […] truyền tĩnh mạch liên tục adrenalin […] 0,1 ug/kg/phút, cứ 3-5 phút điều chỉnh liều adrenalin tùy theo đáp ứng của người bệnh.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:fluid.byt",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Truyền nhanh natri clorid 0,9%: trẻ em 10–20 ml/kg trong 10–20 phút, có thể nhắc lại nếu cần.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục III, mục IV",
+   "page": 9,
+   "quote": "dung dịch natriclorid 0,9% […] 10-20ml/kg trong 10- 20 phút ở trẻ em",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:adj.byt",
+   "section": "pharm",
+   "dimension": "adjunct",
+   "text": "Thuốc thêm sau adrenalin: diphenhydramin trẻ em 10–25 mg tiêm bắp hoặc tĩnh mạch; methylprednisolon tối đa 50 mg ở trẻ em.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục III, mục V",
+   "page": 10,
+   "quote": "Methylprednisolon 1-2mg/kg ở người lớn, tối đa 50mg ở trẻ em […] diphenhydramin tiêm bắp hoặc tĩnh mạch: người lớn 25-50mg và trẻ em 10-25mg.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:card.byt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Không kê thuốc hoặc dị nguyên đã biết rõ gây phản vệ cho người bệnh. Khi xác định được tác nhân, cấp thẻ theo dõi dị ứng. Không phải thử phản ứng cho mọi thuốc, trừ khi bác sĩ chỉ định.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Điều 4",
+   "page": 2,
+   "quote": "Không phải thử phản ứng cho […] cả thuốc trừ trường hợp có chỉ định của bác sĩ […] Không được kê đơn thuốc, chỉ định dùng thuốc hoặc dị nguyên đã biết rõ gây phản vệ cho người bệnh. […] phải cấp cho người bệnh thẻ theo dõi dị ứng",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:susp.byt",
+   "section": "symptoms",
+   "text": "Nghĩ đến phản vệ khi có ít nhất một dấu hiệu: mày đay, phù mạch nhanh; khó thở, tức ngực, thở rít; đau bụng hoặc nôn; tụt huyết áp hoặc ngất; rối loạn ý thức.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục I",
+   "page": 5,
+   "quote": "Nghĩ đến phản vệ khi xuất hiện ít nhất một trong các triệu chứng sau: […] Mày đay, phù mạch nhanh. […] Khó thở, tức ngực, thở rít. […] Rối loạn ý thức.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:when.byt",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Adrenalin là thuốc thiết yếu, quan trọng hàng đầu, phải tiêm bắp ngay khi chẩn đoán phản vệ từ độ II trở lên.",
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục III, mục I",
+   "page": 8,
+   "quote": "Adrenalin là thuốc thiết yếu, quan trọng hàng đầu cứu sống người bệnh bị phản vệ, phải được tiêm bắp ngay khi",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:sev3.byt",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Độ III (nguy kịch): tiếng rít thanh quản, phù thanh quản; thở nhanh, khò khè, tím tái; vật vã, hôn mê, co giật; sốc, mạch nhanh nhỏ, tụt huyết áp. Độ IV: ngừng tuần hoàn. Mức độ có thể nặng lên rất nhanh.",
+   "warning": true,
+   "doc": "tt-byt-51-2017",
+   "locator": "Phụ lục II",
+   "page": 7,
+   "quote": "nặng lên rất nhanh […] Đường thở: tiếng rít thanh quản, phù thanh quản. […] Thở: thở nhanh, khò khè, tím tái, rối loạn nhịp thở. […] Tuần hoàn: sốc, mạch nhanh nhỏ, tụt huyết áp.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:disc.nice",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Trước khi về: cung cấp thông tin về dấu hiệu phản vệ, nguy cơ phản ứng hai pha, cách tránh tác nhân; bảo đảm có 2 bút adrenalin còn hạn và biết cách dùng, trừ khi do thuốc và tránh được thuốc đó; chuyển khám chuyên khoa dị ứng.",
+   "doc": "nice-ng258",
+   "locator": "Khuyến cáo 1.1.14–1.1.15",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:tryp.nice",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Trẻ dưới 16 tuổi: cân nhắc lấy máu đo tryptase nếu nghi do nọc côn trùng, thuốc hoặc vô căn; mẫu đầu càng sớm càng tốt sau khi bắt đầu cấp cứu, mẫu thứ hai tốt nhất trong 1–2 giờ, muộn nhất 4 giờ từ khi khởi phát.",
+   "doc": "nice-ng258",
+   "locator": "Khuyến cáo 1.1.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:mon.nice",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Cân nhắc cho về sau 2 giờ nếu đáp ứng tốt với một liều tiêm bắp dùng trong 30 phút đầu, hết hẳn triệu chứng và đã có 2 bút adrenalin. Ít nhất 6 giờ nếu cần 2 liều hoặc từng có phản ứng hai pha; ít nhất 12 giờ nếu cần trên 2 liều hoặc có hen nặng.",
+   "doc": "nice-ng258",
+   "locator": "Khuyến cáo 1.1.7–1.1.9",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:infant.us",
+   "section": "age_presentation",
+   "text": "Ở nhũ nhi và trẻ nhỏ, triệu chứng có thể khác trẻ lớn và người lớn; tuổi không liên quan đến mức độ nặng.",
+   "doc": "pmid-38108678",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:under.wao",
+   "section": "gaps",
+   "text": "Adrenalin tiêm bắp vẫn là điều trị hàng đầu nhưng còn dùng chưa đủ; thiếu bút tiêm adrenalin là vấn đề lớn ở nhiều nước.",
+   "doc": "pmid-33204386",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:skin.rch",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chỉ có dấu hiệu da (kể cả phù mạch mặt, mày đay lan rộng) thì chưa phải phản vệ; 10–20% trường hợp phản vệ không có dấu hiệu da.",
+   "doc": "rch-anaphylaxis",
+   "locator": "Anaphylaxis › Assessment › Clinical features of anaphylaxis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:def.rch",
+   "section": "definition",
+   "text": "Định nghĩa của Tổ chức Dị ứng Thế giới: phản ứng quá mẫn toàn thân nặng, thường khởi phát nhanh và có thể gây tử vong. Có thể không kèm dấu hiệu da điển hình hay sốc.",
+   "doc": "rch-anaphylaxis",
+   "locator": "Anaphylaxis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:mon.rch",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Theo dõi ít nhất 4 giờ sau liều adrenalin cuối; ở lại qua đêm nếu dùng trên 2 liều adrenalin hoặc truyền adrenalin, có ảnh hưởng tuần hoàn, từng có phản ứng hai pha, hen kiểm soát kém, hoặc ở xa nơi cấp cứu.",
+   "doc": "rch-anaphylaxis",
+   "locator": "Anaphylaxis › Management › Observation and admission",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:pos.rch",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Cho trẻ nằm phẳng hoặc ngồi duỗi chân; không cho đứng hay đi lại ít nhất 1 giờ sau khi hết triệu chứng.",
+   "warning": true,
+   "doc": "rch-anaphylaxis",
+   "locator": "Anaphylaxis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:iv.rch",
+   "section": "pharm",
+   "dimension": "iv_adrenaline",
+   "text": "Phản vệ kháng trị (cần tiếp tục điều trị dù đã 2 liều adrenalin tiêm bắp thích hợp): truyền adrenalin ngoại biên khoảng 0,1 µg/kg/phút, chỉnh theo đáp ứng. Không khuyến cáo tiêm tĩnh mạch nhanh.",
+   "doc": "rch-anaphylaxis",
+   "locator": "Anaphylaxis › Management › Refractory anaphylaxis management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:adj.rch",
+   "section": "pharm",
+   "dimension": "adjunct",
+   "text": "Không dùng kháng histamin, corticosteroid và thuốc kháng leucotrien để điều trị phản vệ.",
+   "doc": "rch-anaphylaxis",
+   "locator": "Anaphylaxis › Management › Other considerations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:resp.rch",
+   "section": "signs",
+   "text": "Ở trẻ em, triệu chứng hô hấp chiếm ưu thế và có thể đã hết trước khi đến viện, nhưng vẫn phải được ghi nhận.",
+   "doc": "rch-anaphylaxis",
+   "locator": "Anaphylaxis › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:when.rch",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Xử trí đầu tiên: loại bỏ dị nguyên nếu được và tiêm bắp adrenalin. Trẻ đã biết hen mà nghi phản vệ: luôn dùng adrenalin trước, sau đó mới dùng thuốc hen.",
+   "doc": "rch-anaphylaxis",
+   "locator": "Anaphylaxis › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Thông tư cho liều theo bậc cân nặng bằng ml của ống 1 mg/ml. Trang RCH dẫn bảng liều dạng ảnh nên hệ thống không trích được số để đặt cạnh.",
+   "dim": "im_adrenaline"
+  },
+  {
+   "vi": "Khác biệt rõ: Thông tư 51 cho phép thêm kháng histamin và corticosteroid sau adrenalin; RCH nêu không dùng để điều trị phản vệ. Không nguồn nào xếp các thuốc này trước adrenalin.",
+   "dim": "adjunct"
+  },
+  {
+   "vi": "Thời gian theo dõi khác nhau: ít nhất 24 giờ (Thông tư 51), ít nhất 4 giờ (RCH), 2, 6 hoặc 12 giờ tùy nguy cơ (NICE 2026). Tại Việt Nam, Thông tư là văn bản quy phạm pháp luật.",
+   "dim": "monitoring"
+  },
+  {
+   "vi": "Thông tư xếp dị ứng chỉ có dấu hiệu da là phản vệ độ I; RCH không coi đó là phản vệ.",
+   "dim": "diagnostic_criteria"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-thanh-khi-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm thanh khí phế quản cấp",
+   "en": "Croup",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "may-day",
+   "kind": "SIGN",
+   "vi": "Mày đay",
+   "en": "Urticaria",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "phu-mach",
+   "kind": "SIGN",
+   "vi": "Phù mạch",
+   "en": "Angioedema",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tut-huyet-ap",
+   "kind": "SIGN",
+   "vi": "Tụt huyết áp",
+   "en": "Hypotension",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tieng-rit-thanh-quan",
+   "kind": "SIGN",
+   "vi": "Tiếng rít thanh quản",
+   "en": "Stridor",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "adrenalin",
+   "kind": "DRUG",
+   "vi": "Adrenalin",
+   "en": "Epinephrine (adrenaline)",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "truyen-dich",
+   "kind": "TREATMENT",
+   "vi": "Truyền dịch tĩnh mạch",
+   "en": "Intravenous fluid therapy",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 103,
+   "to": 109
+  }
+ ]
+}

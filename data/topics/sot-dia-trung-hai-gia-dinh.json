@@ -1,0 +1,531 @@
+{
+ "slug": "sot-dia-trung-hai-gia-dinh",
+ "kind": "DISEASE",
+ "name_vi": "Sốt Địa Trung Hải gia đình",
+ "name_en": "Familial Mediterranean fever",
+ "synonyms_en": [
+  "Periodic disease",
+  "Benign paroxysmal peritonitis",
+  "Benign recurrent polyserositis",
+  "Familial paroxysmal polyserositis"
+ ],
+ "abbreviations": [
+  "FMF"
+ ],
+ "rare": true,
+ "specialties": [
+  "thap-khop-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "342",
+  "omim": [
+   "249100",
+   "134610"
+  ],
+  "icd10": [
+   "E85.0"
+  ],
+  "mesh": [
+   "D010505"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": ">1 / 1000",
+   "value": "175.0",
+   "where": "TURKEY",
+   "sources": [
+    "PMID:9858443",
+    "PMID:15515780",
+    "PMID:15643295"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": ">1 / 1000",
+   "value": "200.0",
+   "where": "ARMENIA",
+   "sources": [
+    "PMID:18403822"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "2.5",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:23194659"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.23",
+   "where": "JAPAN",
+   "sources": [
+    "PMID:23111802"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "14.0",
+   "where": "",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Infancy",
+  "Adolescent",
+  "Childhood",
+  "Adult"
+ ],
+ "inheritance": [
+  "Autosomal dominant",
+  "Autosomal recessive"
+ ],
+ "definition": "Familial Mediterranean fever (FMF) is an autoinflammatory disorder characterized by recurrent short episodes of fever and serositis resulting in pain in the abdomen, chest, joints and muscles.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "sot-dia-trung-hai-gia-dinh:ab14051",
+   "section": "clinical",
+   "text": "Thường gặp nhất: sốt, viêm phúc mạc (đau bụng), viêm hoặc đau khớp.",
+   "doc": "pmid-20301405",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-dia-trung-hai-gia-dinh:ab14056",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán khi có dấu hiệu gợi ý và hai biến thể gây bệnh ở gen MEFV.",
+   "doc": "pmid-20301405",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-dia-trung-hai-gia-dinh:ab14050",
+   "section": "definition",
+   "text": "Hội chứng sốt chu kỳ tự viêm với các đợt viêm thanh mạc tái diễn, tự hết sau một đến ba ngày.",
+   "doc": "pmid-20301405",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-dia-trung-hai-gia-dinh:ab140518",
+   "section": "genetics",
+   "text": "Di truyền lặn trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301405",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-dia-trung-hai-gia-dinh:ab14057",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Điều trị đích là colchicin (câu trích không nêu liều).",
+   "doc": "pmid-20301405",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002017",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn và nôn",
+   "en": "Nausea and vomiting",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002360",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn giấc ngủ",
+   "en": "Sleep abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002019",
+   "kind": "PHENOTYPE",
+   "vi": "Táo bón",
+   "en": "Constipation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001369",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm khớp",
+   "en": "Arthritis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001744",
+   "kind": "PHENOTYPE",
+   "vi": "Lách to",
+   "en": "Splenomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002024",
+   "kind": "PHENOTYPE",
+   "vi": "Kém hấp thu",
+   "en": "Malabsorption",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000093",
+   "kind": "PHENOTYPE",
+   "vi": "Protein niệu",
+   "en": "Proteinuria",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000121",
+   "kind": "PHENOTYPE",
+   "vi": "Vôi hóa thận",
+   "en": "Nephrocalcinosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000112",
+   "kind": "PHENOTYPE",
+   "en": "Nephropathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001541",
+   "kind": "PHENOTYPE",
+   "vi": "Cổ trướng",
+   "en": "Ascites",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002716",
+   "kind": "PHENOTYPE",
+   "vi": "Hạch to",
+   "en": "Lymphadenopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003326",
+   "kind": "PHENOTYPE",
+   "vi": "Đau cơ",
+   "en": "Myalgia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002633",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm mạch",
+   "en": "Vasculitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000737",
+   "kind": "PHENOTYPE",
+   "vi": "Kích thích",
+   "en": "Irritability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001658",
+   "kind": "PHENOTYPE",
+   "en": "Myocardial infarction",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100749",
+   "kind": "PHENOTYPE",
+   "vi": "Đau ngực",
+   "en": "Chest pain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025406",
+   "kind": "PHENOTYPE",
+   "en": "Asthenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002758",
+   "kind": "PHENOTYPE",
+   "en": "Osteoarthritis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001287",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm màng não",
+   "en": "Meningitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000739",
+   "kind": "PHENOTYPE",
+   "vi": "Lo âu",
+   "en": "Anxiety",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010783",
+   "kind": "PHENOTYPE",
+   "vi": "Ban đỏ",
+   "en": "Erythema",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011675",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn nhịp tim",
+   "en": "Arrhythmia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000100",
+   "kind": "PHENOTYPE",
+   "en": "Nephrotic syndrome",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001733",
+   "kind": "PHENOTYPE",
+   "en": "Pancreatitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005764",
+   "kind": "PHENOTYPE",
+   "en": "Polyarticular arthritis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001974",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng bạch cầu",
+   "en": "Increased total leukocyte count",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006554",
+   "kind": "PHENOTYPE",
+   "en": "Acute hepatic failure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001701",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm màng ngoài tim",
+   "en": "Pericarditis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001055",
+   "kind": "PHENOTYPE",
+   "en": "Erysipelas",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000988",
+   "kind": "PHENOTYPE",
+   "vi": "Phát ban",
+   "en": "Skin rash",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005214",
+   "kind": "PHENOTYPE",
+   "en": "Intestinal obstruction",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005244",
+   "kind": "PHENOTYPE",
+   "en": "Gastrointestinal infarctions",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011034",
+   "kind": "PHENOTYPE",
+   "en": "Amyloidosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004396",
+   "kind": "PHENOTYPE",
+   "en": "Poor appetite",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002745",
+   "kind": "PHENOTYPE",
+   "en": "Oral leukoplakia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010741",
+   "kind": "PHENOTYPE",
+   "en": "Pedal edema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002586",
+   "kind": "PHENOTYPE",
+   "en": "Peritonitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033748",
+   "kind": "PHENOTYPE",
+   "en": "Hypoesthesia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003565",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng tốc độ máu lắng",
+   "en": "Elevated erythrocyte sedimentation rate",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100796",
+   "kind": "PHENOTYPE",
+   "en": "Orchitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002102",
+   "kind": "PHENOTYPE",
+   "en": "Pleuritis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003419",
+   "kind": "PHENOTYPE",
+   "en": "Low back pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011899",
+   "kind": "PHENOTYPE",
+   "en": "Hyperfibrinogenemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-mefv",
+   "kind": "GENE",
+   "en": "MEFV"
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "slug": "lao",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh lao trẻ em",
+ "name_en": "Tuberculosis",
+ "synonyms_vi": [
+  "lao"
+ ],
+ "abbreviations": [
+  "TB"
+ ],
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "ho-hap-nhi"
+ ],
+ "codes": {
+  "orpha": "3389",
+  "omim": [
+   "607948"
+  ],
+  "icd10": [
+   "A15",
+   "A16"
+  ],
+  "mesh": [
+   "D014376"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "16.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "47.0",
+   "where": "Latin America",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "6-9 / 10 000",
+   "value": "97.0",
+   "where": "RUSSIAN FEDERATION",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "7.1",
+   "where": "DENMARK",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "18.0",
+   "where": "HUNGARY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "4.0",
+   "where": "AUSTRIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": ">1 / 1000",
+   "value": "139.0",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:21420560"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "7.0",
+   "where": "NETHERLANDS",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": ">1 / 1000",
+   "value": "993.0",
+   "where": "SOUTH AFRICA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "6.0",
+   "where": "CZECH REPUBLIC",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "5.0",
+   "where": "GERMANY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "24.0",
+   "where": "TURKEY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "6-9 / 10 000",
+   "value": "75.0",
+   "where": "CHINA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "6.0",
+   "where": "ISRAEL",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "10.7",
+   "where": "IRELAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "8.0",
+   "where": "BELGIUM",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "42.0",
+   "where": "LATVIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "20.0",
+   "where": "JAPAN",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "49.0",
+   "where": "BOSNIA AND HERZEGOVINA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "59.0",
+   "where": "LITHUANIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "9.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "4.0",
+   "where": "GREECE",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "15.0",
+   "where": "SPAIN",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "6-9 / 10 000",
+   "value": "90.0",
+   "where": "ALGERIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "6.0",
+   "where": "NORWAY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "6.0",
+   "where": "AUSTRALIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "17.0",
+   "where": "CROATIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "24.0",
+   "where": "PORTUGAL",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "25.0",
+   "where": "ESTONIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "23.0",
+   "where": "POLAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "3.0",
+   "where": "ITALY",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "6-9 / 10 000",
+   "value": "89.0",
+   "where": "UKRAINE",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "3.4",
+   "where": "UNITED STATES",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "14.0",
+   "where": "UNITED KINGDOM",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "7.0",
+   "where": "SWEDEN",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": ">1 / 1000",
+   "value": "181.0",
+   "where": "INDIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": ">1 / 1000",
+   "value": "101.0",
+   "where": "ROMANIA",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "4.0",
+   "where": "FRANCE",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "8.0",
+   "where": "FINLAND",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "5.0",
+   "where": "ICELAND",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Tuberculosis (TB) is a contagious-infectious disease caused mainly by Mycobacterium tuberculosis that in most individuals is usually asymptomatic but that in at risk individuals (e.g. with diabetes or with HIV infection) can cause weakness, fever, weight loss, night sweat, and respiratory anomalies such as chronic cough, chest pain, hemoptysis or respiratory insufficiency.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "lao:mild.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Thể nhẹ ở trẻ em: lao hạch trung thất không chèn ép đường thở; lao phổi khu trú trong một thùy, không hang, không kê; tràn dịch màng phổi do lao không phức tạp.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 30 · SƠ ĐỒ 2: SỬ DỤNG XÉT NGHIỆM SHPT LÀ XÉT NGHIỆM BAN ĐẦU CHẨN ĐOÁN LAO NHANH › 1 ũ › 3.4. Các lưu ý trong chẩn đoán bệnh lao › 3.4.1. Lưu ý chẩn đoán bệnh lao ở trẻ em",
+   "page": 30,
+   "quote": "Lao hạch trung thất không chèn ép đường thở; […] Lao phổi có tổn thương nhu mô chỉ […] trong một thùy […] không có hình ảnh hang và không có hình ảnh kê […] Tràn dịch màng phổi do lao không phức tạp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Không có bằng chứng vi khuẩn, chẩn đoán lao phổi khi thuộc một trong các tình huống: triệu chứng nghi lao, X-quang nghi lao và tiếp xúc nguồn lây; triệu chứng nghi lao và X-quang đặc hiệu cao; X-quang đặc hiệu cao và tiếp xúc nguồn lây.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 30",
+   "page": 30,
+   "quote": "Có triệu chứng lâm sàng nghi lao, và Có hình ảnh Xquang ngực nghi lao, và Có tiền sử tiếp xúc nguồn lây lao phổi. […] Có triệu chứng lâm sàng nghi lao, và Có hình ảnh Xquang ngực nghi lao có độ đặc hiệu cao. […] Có hình ảnh Xquang ngực nghi lao có độ đặc hiệu cao, và Có tiền sử tiếp xúc nguồn lây lao phổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:ctneg.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Có triệu chứng và tiếp xúc nguồn lây nhưng X-quang bình thường: chụp cắt lớp vi tính lồng ngực. Có bất thường nghi lao thì điều trị lao; không có thì tìm chẩn đoán khác và khám lại sau 1 tháng.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 31",
+   "page": 31,
+   "quote": "Có tiền sử tiếp xúc nguồn lây lao phổi, và Xquang ngực không thấy bất thường, Cần chỉ định chụp CLVT lồng ngực, kết quả chụp CLVT lồng ngực: […] Có bất thường nghi lao: chẩn đoán và điều trị bệnh lao […] xem xét chẩn đoán khác, theo dõi và hẹn khám lại sau 01 tháng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:try.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "X-quang độ đặc hiệu không cao và không có tiền sử tiếp xúc: điều trị kháng sinh ngoài lao 1–2 tuần rồi đánh giá. Không đáp ứng thì chẩn đoán và điều trị lao.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 31 · SƠ ĐỒ 2: SỬ DỤNG XÉT NGHIỆM SHPT LÀ XÉT NGHIỆM BAN ĐẦU CHẨN ĐOÁN LAO NHANH › 1 ũ › 3.4. Các lưu ý trong chẩn đoán bệnh lao › 3.4.1. Lưu ý chẩn đoán bệnh lao ở trẻ em",
+   "page": 31,
+   "quote": "Xquang ngực có hình ảnh nghi lao có độ đặc hiệu không cao, và […] Không có tiền sử tiếp xúc nguồn lây lao phổi, […] Chỉ định điều trị kháng sinh ngoài lao 01-02 tuần […] Không đáp ứng: chẩn đoán và điều trị bệnh lao",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:ct.byt",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Chụp cắt lớp vi tính khi X-quang ngực không rõ tổn thương hoặc để tìm biến chứng của lao phổi. X-quang không có hình ảnh đặc hiệu cao cũng không loại trừ được lao.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 29 · SƠ ĐỒ 2: SỬ DỤNG XÉT NGHIỆM SHPT LÀ XÉT NGHIỆM BAN ĐẦU CHẨN ĐOÁN LAO NHANH › 1 ũ › 3.4. Các lưu ý trong chẩn đoán bệnh lao › 3.4.1. Lưu ý chẩn đoán bệnh lao ở trẻ em",
+   "page": 29,
+   "quote": "Trẻ nghi lao trên Xquang ngực không rõ tổn thương. […] Tìm biến chứng của lao phổi. […] khi không thấy hình ảnh có độ đặc hiệu cao cũng không thể loại trừ bệnh lao.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:spec.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Ngoài đờm và dịch phế quản, ở trẻ em có thể lấy dịch dạ dày, phân, dịch tỵ hầu. Ưu tiên xét nghiệm sinh học phân tử (GeneXpert, Truenat); nên làm đồng thời nhuộm soi, sinh học phân tử và nuôi cấy trên cùng một mẫu.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 29 · SƠ ĐỒ 2: SỬ DỤNG XÉT NGHIỆM SHPT LÀ XÉT NGHIỆM BAN ĐẦU CHẨN ĐOÁN LAO NHANH › 1 ũ › 3.4. Các lưu ý trong chẩn đoán bệnh lao › 3.4.1. Lưu ý chẩn đoán bệnh lao ở trẻ em",
+   "page": 29,
+   "quote": "ở trẻ em có thể sử dụng các loại bệnh phẩm khác như: dịch dạ dày, phân, dịch tỵ hầu. […] Ưu tiên sử dụng xét nghiệm SHPT phát hiện lao nhanh đối với trẻ em (GeneXpert, Truenat v.v). […] Nên chỉ định đồng thời nhiều kỹ thuật xét nghiệm tìm vi khuẩn lao (nhuộm soi trực tiếp, SHPT, nuôi cấy) trên cùng một mẫu bệnh phẩm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:trace.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Kết quả Xpert Ultra “vết” có giá trị chẩn đoán lao có bằng chứng vi khuẩn ở trẻ em. Lần đầu âm tính mà còn nghi ngờ thì làm lại với mẫu khác.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 29 · SƠ ĐỒ 2: SỬ DỤNG XÉT NGHIỆM SHPT LÀ XÉT NGHIỆM BAN ĐẦU CHẨN ĐOÁN LAO NHANH › 1 ũ › 3.4. Các lưu ý trong chẩn đoán bệnh lao › 3.4.1. Lưu ý chẩn đoán bệnh lao ở trẻ em",
+   "page": 29,
+   "quote": "Xét nghiệm Xpert Ultra kết quả “vết” có giá trị chẩn đoán lao có bằng chứng vi khuẩn ở trẻ em. […] lần đầu làm xét nghiệm SHPT cho kết quả âm tính, cần làm lại xét nghiệm SHPT với các mẫu bệnh phẩm khác.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:adj.byt",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Lao trẻ em phải chỉnh liều thuốc hằng tháng theo cân nặng.",
+   "warning": true,
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 43 · ĐIỀU TRỊ BỆNH LAO › 1. Nguyên tắc điều trị bệnh lao › 1.2. Dùng thuốc đúng liều:",
+   "page": 43,
+   "quote": "Đối với lao trẻ em cần được điều chỉnh liều thuốc hàng tháng theo cân nặng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:reg.byt",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Phác đồ A2 (2HRZE/4RH) cho lao trẻ em nhạy cảm thuốc: 2 tháng isoniazid, rifampicin, pyrazinamid, ethambutol; sau đó 4 tháng rifampicin, isoniazid; dùng hằng ngày.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 44 · ĐIỀU TRỊ BỆNH LAO › 2. Phác đồ điều trị bệnh lao › 2.1. Phác đồ điều trị lao nhạy cảm thuốc › 2.1.2. Các phác đồ điều trị lao nhạy cảm thuốc",
+   "page": 44,
+   "quote": "Phác đồ A2: 2HRZE/4RH (phác đồ 06 tháng – điều trị lao cho trẻ em ) […] kéo dài 02 tháng, với 04 loại thuốc: H, R, Z, E; […] kéo dài 04 tháng với 02 loại thuốc: R, H; dùng hàng ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:short.byt",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Phác đồ 4 tháng cho trẻ từ 3 tháng đến 16 tuổi, chỉ khi thỏa cả ba: tổn thương X-quang nhẹ; Xpert âm tính, vết, rất thấp hoặc thấp, hay AFB âm tính; triệu chứng nhẹ, không cần nhập viện.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 45 · ĐIỀU TRỊ BỆNH LAO › 2. Phác đồ điều trị bệnh lao › 2.1. Phác đồ điều trị lao nhạy cảm thuốc › 2.1.2. Các phác đồ điều trị lao nhạy cảm thuốc",
+   "page": 45,
+   "quote": "phác đồ 4 tháng – điều trị lao cho trẻ em từ 3 tháng đến 16 tuổi) […] thỏa mãn cả ba tiêu chí sau đây: […] Tổn thương trên X-quang mức độ nhẹ: […] Xét nghiệm Xpert MTB/RIF hoặc Ultra âm tính, vết, rất thấp hoặc thấp, hoặc AFB âm tính; […] Dấu hiệu, triệu chứng lâm sàng nhẹ, không cần phải nhập viện điều trị nội trú",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:cns.byt",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Lao hệ thần kinh trung ương, lao xương khớp ở trẻ em: phác đồ B2 12 tháng, gồm 2 tháng HRZE và 10 tháng RH.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 46 · ĐIỀU TRỊ BỆNH LAO › 2. Phác đồ điều trị bệnh lao › 2.1. Phác đồ điều trị lao nhạy cảm thuốc › 2.1.2. Các phác đồ điều trị lao nhạy cảm thuốc",
+   "page": 46,
+   "quote": "Phác đồ B2: 2HRZE/10RH (phác đồ 12 tháng – điều trị lao cho trẻ em) […] Các trường hợp lao hệ thần kinh trung ương, lao xương khớp ở trẻ em",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:mening.byt",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Lao màng não: dùng dexamethason hoặc prednisolon, liều giảm dần trong 6–8 tuần đầu tiên.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 46 · ĐIỀU TRỊ BỆNH LAO › 2. Phác đồ điều trị bệnh lao › 2.1. Phác đồ điều trị lao nhạy cảm thuốc › 2.1.2. Các phác đồ điều trị lao nhạy cảm thuốc",
+   "page": 46,
+   "quote": "Đối với lao màng não sử dụng Corticosteroid (dexamethasone hoặc prednisolone) liều giảm dần trong 6-8 tuần đầu tiên",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:mono.byt",
+   "section": "pharm",
+   "text": "Luôn phối hợp thuốc: ít nhất 3 thuốc trong giai đoạn tấn công và 2 thuốc trong giai đoạn duy trì. Liều thấp dễ tạo chủng kháng thuốc.",
+   "warning": true,
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 43 · ĐIỀU TRỊ BỆNH LAO › 1. Nguyên tắc điều trị bệnh lao › 1.1. Phối hợp các thuốc chống lao:",
+   "page": 43,
+   "quote": "phối hợp ít nhất 03 (ba) loại thuốc chống lao trong giai đoạn tấn công và ít nhất 02 (hai) loại trong giai đoạn duy trì. […] Nếu dùng liều thấp sẽ không hiệu quả và dễ tạo ra các chủng vi khuẩn kháng thuốc",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:tpt.byt",
+   "section": "prevention",
+   "dimension": "post_exposure",
+   "text": "Trẻ dưới 5 tuổi tiếp xúc hộ gia đình với người bệnh lao phổi, HIV âm tính: có thể loại trừ lao hoạt động khi khám lâm sàng không có dấu hiệu nghi lao như ho, sốt, sụt cân hoặc không tăng cân, ra mồ hôi đêm.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 111 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ LAO TIỀM ẨN › 1. Chẩn đoán lao tiềm ẩn › 1.2. Chẩn đoán lao tiềm ẩn: › 1.2.2. Với người tiếp xúc hộ gia đình với người bệnh lao phổi từ đủ 05 tuổi trở lên, có",
+   "page": 111,
+   "quote": "Trẻ tiếp xúc hộ gia đình bệnh nhân lao phổi dưới 05 tuổi, HIV(-) có thể loại trừ được bệnh lao hoạt động nếu khám lâm sàng không phát hiện bất cứ dấu hiệu/ triệu chứng nào nghi lao nào như: ho, sốt, sụt cân hoặc không tăng cân, ra mồ hôi đêm (trộm)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:tpt5.byt",
+   "section": "prevention",
+   "dimension": "post_exposure",
+   "text": "Từ 5 tuổi trở lên, HIV âm tính: chẩn đoán lao tiềm ẩn cần test da hoặc IGRA dương tính, và loại trừ lao hoạt động.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 110–111",
+   "page": 110,
+   "quote": "Một trong các xét nghiệm: test da […] hoặc xét nghiệm máu IGRA (QuantiFeron TB, T- SPOT) dương tính. […] Loại trừ được lao hoạt động qua khám lâm sàng, chụp Xquang ngực, xét nghiệm đờm. […] Người tiếp xúc hộ gia đình từ 05 tuổi trở lên, HIV (-)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:tpt2.byt",
+   "section": "prevention",
+   "dimension": "post_exposure",
+   "text": "Điều trị lao tiềm ẩn ở trẻ dưới 10 tuổi: isoniazid 10 mg/kg/ngày (7–15), tối đa 300 mg/ngày, trong 6 tháng.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 115 · SƠ ĐỒ 8: QUY TRÌNH CHẨN ĐOÁN, ĐIỀU TRỊ LAO TIỀM ẨN › 2. Điều trị lao tiềm ẩn › 2.2. Các phác đồ điều trị lao tiềm ẩn › 2.2.1. Phác đồ 6H",
+   "page": 115,
+   "quote": "Điều trị hằng ngày bằng Izoniazid (H) trong 06 tháng. […] Trẻ dưới 10 tuổi: 10mg/kg/ngày (khoảng dao động: từ 07 đến 15mg/kg/ngày), tối đa 300 mg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:tpt3.byt",
+   "section": "prevention",
+   "dimension": "post_exposure",
+   "text": "Lựa chọn khác cho lao tiềm ẩn: isoniazid phối hợp rifampicin hằng ngày trong 3 tháng, dùng được cho trẻ em.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 117",
+   "page": 117,
+   "quote": "Điều trị hằng ngày bằng isoniazid (H) và rifampicin (R) trong thời gian 3 tháng cho người lớn, vị thành niên và trẻ em.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:risk.byt",
+   "section": "risk",
+   "text": "Nhóm nguy cơ cao: trẻ tiếp xúc trực tiếp với nguồn lây; trẻ suy dinh dưỡng, đặc biệt là suy dinh dưỡng nặng.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 15 · CHẨN ĐOÁN BỆNH LAO › 1. Người nghi mắc bệnh lao › 1.3. Tình trạng bệnh lý hoặc yếu tố làm tăng nguy cơ mắc bệnh lao",
+   "page": 15,
+   "quote": "Người tiếp xúc trực tiếp với nguồn lây, đặc biệt trẻ em. […] Trẻ em suy dinh dưỡng, đặc biệt là suy dinh dưỡng nặng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:sym.byt",
+   "section": "symptoms",
+   "text": "Kém ăn, mệt mỏi, gầy sút cân; ở trẻ em có thể là không tăng cân và khò khè kéo dài, tái diễn, không đáp ứng với thuốc giãn phế quản.",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 22 · CHẨN ĐOÁN BỆNH LAO › 3. Chẩn đoán bệnh lao › 3.2. Chẩn đoán bệnh lao phổi: › 3.2.1. Chẩn đoán lao phổi :",
+   "page": 22,
+   "quote": "kém ăn, mệt mỏi, gầy sút cân. Ở trẻ em cần lưu ý có thể không tăng cân […] Ở trẻ em có thể khò khè kéo dài, tái diễn, không đáp ứng với thuốc",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:short.ats",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Hướng dẫn chung của ATS, CDC, ERS và IDSA cũng khuyến cáo phác đồ rút ngắn 4 tháng cho trẻ mắc lao không nặng.",
+   "doc": "pmid-40693952",
+   "locator": "Abstract",
+   "quote": "a shortened 4-month regimen for children with nonsevere TB",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:epi.who",
+   "section": "epidemiology",
+   "text": "Trẻ em và vị thành niên dưới 15 tuổi chiếm khoảng 11% tổng số người mắc lao trên toàn cầu.",
+   "doc": "pmid-35404556",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:who.latest",
+   "section": "latest",
+   "dimension": "changes",
+   "text": "Bản cập nhật của WHO thêm cách tiếp cận chẩn đoán mới, điều trị ngắn hơn cho lao không nặng, lựa chọn mới cho lao màng não, và dùng bedaquilin, delamanid ở trẻ nhỏ mắc lao kháng thuốc.",
+   "doc": "pmid-35404556",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:bcg.nice",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Nơi có tỷ lệ lao cao nên cân nhắc tiêm BCG cho mọi trẻ sơ sinh ngay sau sinh.",
+   "doc": "nice-ng33",
+   "locator": "Tuberculosis › Recommendations › 1.1 Preventing TB › 1.1.3 BCG vaccination › BCG vaccination in neonates (0 to 4 weeks)",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Thống nhất: Việt Nam 2024 và hướng dẫn ATS/CDC/ERS/IDSA 2025 cùng cho phép 4 tháng với lao không nặng ở trẻ em. Quyết định của Bộ Y tế nêu rõ ba điều kiện phải thỏa cùng lúc.",
+   "dim": "duration"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "slug": "suy-dinh-duong-cap",
+   "kind": "DISEASE",
+   "vi": "Suy dinh dưỡng cấp tính",
+   "en": "Acute malnutrition",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sut-can",
+   "kind": "SYMPTOM",
+   "vi": "Sụt cân",
+   "en": "Weight loss",
+   "curated": true
+  },
+  {
+   "type": "HAS_IMAGING",
+   "slug": "x-quang-nguc",
+   "kind": "IMAGING",
+   "vi": "X-quang ngực",
+   "en": "Chest radiography",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "isoniazid",
+   "kind": "DRUG",
+   "vi": "Isoniazid",
+   "en": "Isoniazid",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "rifampicin",
+   "kind": "DRUG",
+   "vi": "Rifampicin",
+   "en": "Rifampicin",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "pyrazinamid",
+   "kind": "DRUG",
+   "vi": "Pyrazinamid",
+   "en": "Pyrazinamide",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "ethambutol",
+   "kind": "DRUG",
+   "vi": "Ethambutol",
+   "en": "Ethambutol",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "slug": "tiem-chung",
+   "kind": "VACCINE",
+   "vi": "Tiêm chủng",
+   "en": "Vaccination",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 282,
+   "to": 285
+  }
+ ]
+}

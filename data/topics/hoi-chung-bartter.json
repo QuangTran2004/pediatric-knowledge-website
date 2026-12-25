@@ -1,0 +1,121 @@
+{
+ "slug": "hoi-chung-bartter",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Bartter",
+ "name_en": "Bartter syndrome",
+ "synonyms_en": [
+  "Salt-wasting tubulopathy, Henle's loop type",
+  "Salt-losing tubular disorder, Henle's loop type",
+  "Renal tubular normotensive hypokalemic alkalosis with hypercalciuria"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "112",
+  "omim": [
+   "607364",
+   "601198",
+   "613090",
+   "300971",
+   "241200",
+   "601678",
+   "602522"
+  ],
+  "icd10": [
+   "E26.8"
+  ],
+  "mesh": [
+   "D001477"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.12",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:3421146"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.7",
+   "where": "KUWAIT",
+   "sources": [
+    "PMID:10365582"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.1",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Adult",
+  "Neonatal",
+  "Antenatal",
+  "Childhood",
+  "Adolescent",
+  "Infancy"
+ ],
+ "inheritance": [
+  "Autosomal dominant",
+  "X-linked recessive",
+  "Autosomal recessive"
+ ],
+ "definition": "Bartter syndrome is a group of rare renal tubular disease characterized by impaired salt reabsorption in the thick ascending limb of Henle's loop and clinically by the association of hypokalemic alkalosis, hypercalciuria/nephrocalcinosis, increased levels of plasma renin and aldosterone, low blood pressure and vascular resistance to angiotensin II.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-bartter:ab30484",
+   "section": "age_presentation",
+   "text": "Thường biểu hiện ở nhũ nhi, gồm chậm lớn.",
+   "doc": "pmid-28723048",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-bartter:ab30480",
+   "section": "definition",
+   "text": "Rối loạn tái hấp thu muối ở thận, di truyền lặn, gây giảm thể tích dịch ngoại bào với huyết áp thấp hoặc bình thường.",
+   "doc": "pmid-28723048",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-bartter:ab30481",
+   "section": "labs",
+   "dimension": "diagnostic_criteria",
+   "text": "Hạ kali, hạ clo máu và đôi khi hạ magie máu.",
+   "doc": "pmid-28723048",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004322",
+   "kind": "PHENOTYPE",
+   "vi": "Tầm vóc thấp",
+   "en": "Short stature",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001939",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of metabolism/homeostasis",
+   "frequency": "Very frequent (99-80%)"
+  }
+ ]
+}

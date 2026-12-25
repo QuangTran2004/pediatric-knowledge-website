@@ -1,0 +1,89 @@
+{
+ "slug": "vecuronium",
+ "name_vi": "Vecuronium",
+ "name_en": "Vecuronium",
+ "class_vi": "Giãn cơ không khử cực",
+ "group": "Gây mê, an thần, giãn cơ",
+ "group_order": 14,
+ "high_alert": true,
+ "high_alert_basis": "Thuốc giãn cơ: nhãn FDA chỉ cho phép người có kinh nghiệm sử dụng.",
+ "label": "spl-dff452e8-71e7-437e-bed0-3e1bd9441bc6",
+ "doses": [
+  {
+   "key": "vecuronium:int",
+   "indication": "Giãn cơ để đặt nội khí quản",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 3653,
+   "age_max_days": 6209,
+   "age": "10–16 tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.08,
+   "high": 0.1,
+   "unit": "mg/kg",
+   "max_note": "Nhãn nêu khoảng liều, không nêu mức trần tuyệt đối.",
+   "doc": "spl-dff452e8-71e7-437e-bed0-3e1bd9441bc6",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "The recommended initial dose of vecuronium bromide is 0.08 to 0.1 mg/kg (1.4 to 1.75 times the ED90) given as an intravenous bolus injection. […] Use in Pediatrics: Pediatric patients (10 to 16 years of age) have approximately the same dosage requirements (mg/kg) as adults and may be managed the same way.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "vecuronium:c12a",
+   "indication": "Giãn cơ ở trẻ mắc COVID-19 nặng",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.1,
+   "high": 0.1,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 69 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 69,
+   "quote": "Vecuronium - Liều đơn 0.1 mg/kg",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "vecuronium:c12b",
+   "indication": "Giãn cơ ở trẻ mắc COVID-19 nặng",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_MINUTE",
+   "low": 1,
+   "high": 6,
+   "unit": "µg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 69 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 69,
+   "quote": "Vecuronium - Liều đơn 0.1 mg/kg […] Duy trì liều 1 - 6 mcg/kg/phút",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:vecuronium:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Trẻ 1–10 tuổi có thể cần liều đầu hơi cao hơn và bổ sung thường hơn người lớn.",
+   "doc": "spl-dff452e8-71e7-437e-bed0-3e1bd9441bc6",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Younger pediatric patients (1 to 10 years of age) may require a slightly higher initial dose and may also require supplementation slightly more often than adults.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:vecuronium:dosi1",
+   "section": "drug_dosing_note",
+   "text": "Nhũ nhi trên 7 tuần đến dưới 1 tuổi nhạy hơn và hồi phục lâu gấp khoảng 1½ lần.",
+   "warning": true,
+   "doc": "spl-dff452e8-71e7-437e-bed0-3e1bd9441bc6",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Infants under 1 year of age but older than 7 weeks also tested under halothane anesthesia, are moderately more sensitive to vecuronium on a mg/kg basis than adults and take about 1½ times as long to recover.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

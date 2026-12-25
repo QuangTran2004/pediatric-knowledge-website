@@ -1,0 +1,121 @@
+{
+ "slug": "milrinon",
+ "name_vi": "Milrinon",
+ "name_en": "Milrinone",
+ "synonyms_en": [
+  "milrinone lactate"
+ ],
+ "class_vi": "Ức chế phosphodiesterase 3",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "high_alert": true,
+ "high_alert_basis": "Thuốc truyền liên tục theo phút: sai đơn vị phút hoặc giờ là sai 60 lần. Nhãn FDA cảnh báo loạn nhịp thất.",
+ "conflict": "Khoảng liều khác nhau theo bối cảnh: 0,4–0,75 µg/kg/phút khi tăng huyết áp trong tay chân miệng; 0,25–1 µg/kg/phút trong sốc nhiễm khuẩn khi không có dobutamin.",
+ "label": "spl-88f78780-399f-4780-be19-205739db1682",
+ "doses": [
+  {
+   "key": "milrinon:tcm",
+   "indication": "Tay chân miệng độ nặng có huyết áp cao theo ngưỡng tuổi",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_MINUTE",
+   "low": 0.4,
+   "high": 0.75,
+   "unit": "µg/kg",
+   "max_note": "Đoạn trích không nêu mức tối đa ngoài khoảng liều.",
+   "duration": "24–72 giờ",
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 16 · HI. DIEU TRI › 3.3. Độ 3: Tay chân miệng biến chứng rối loạn than kinh thực vật nặng › 3.3.6. Milrinone",
+   "page": 16,
+   "quote": "Milrinone truyền tĩnh mạch 0,4 - 0,75 ug/kg/phút chỉ dùng khi HA cao - và trong 24 - 72 giờ",
+   "quote_lang": "vi",
+   "scanned": true
+  },
+  {
+   "key": "milrinon:shock",
+   "indication": "Sốc nhiễm khuẩn khi không có dobutamin",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_MINUTE",
+   "low": 0.25,
+   "high": 1,
+   "unit": "µg/kg",
+   "max_note": "Đoạn trích không nêu mức tối đa ngoài khoảng liều; giảm liều khi suy thận.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 114 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu sốc nhiễm khuẩn › 3.2.1. Điều trị sốc nhiễm khuẩn",
+   "page": 114,
+   "quote": "có thể dùng milrinone 0,25-1µg/kg/phút.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "milrinon:vnneo",
+   "indication": "Tăng áp phổi tồn tại ở trẻ sơ sinh",
+   "route": "Truyền tĩnh mạch liên tục",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_MINUTE",
+   "low": 0.5,
+   "high": 1,
+   "unit": "mcg/kg",
+   "max_note": "Liều cao có thể gây hạ huyết áp.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 187 · BÀI 19 TĂNG ÁP PHỔI TỒN TẠI Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 187,
+   "quote": "Milrinone truyền tĩnh mạch 0,5-1 mcg/kg/phút nếu có rối loạn chức năng thất, lưu ý liều cao milrinone có thể gây hạ huyết áp",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:milrinon:mix",
+   "section": "drug_interaction",
+   "text": "Không dùng chung bơm tiêm hay đường truyền với furosemid vì gây kết tủa.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 114 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu sốc nhiễm khuẩn › 3.2.1. Điều trị sốc nhiễm khuẩn",
+   "page": 114,
+   "quote": "Không dùng chung ống tiêm hay đường tiêm truyền với furosemide vì gây kết tủa.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:milrinon:ren",
+   "section": "drug_renal",
+   "text": "Giảm liều khi suy thận.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 114 · SỐC NHIỄM KHUẨN › 3. ĐIỀU TRỊ › 3.2. Điều trị ban đầu sốc nhiễm khuẩn › 3.2.1. Điều trị sốc nhiễm khuẩn",
+   "page": 114,
+   "quote": "Tác dụng phụ của milrinone: tụt huyết áp, rối loạn nhịp tim, buồn nôn, nôn, đau bụng, tổn thương gan, giảm tiểu cầu, hạ kali máu. Giảm liều khi suy thận.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:milrinon:arr",
+   "section": "drug_monitoring",
+   "text": "Theo dõi điện tâm đồ liên tục để phát hiện và xử trí ngay loạn nhịp thất.",
+   "warning": true,
+   "doc": "spl-88f78780-399f-4780-be19-205739db1682",
+   "locator": "WARNINGS",
+   "quote": "patients receiving milrinone should be observed closely with the use of continuous electrocardiographic monitoring to allow the prompt detection and management of ventricular arrhythmias.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:milrinon:ped",
+   "section": "drug_precaution",
+   "text": "Nhãn FDA: chưa xác lập an toàn và hiệu quả ở trẻ em. Liều ở đây lấy từ tài liệu Việt Nam.",
+   "doc": "spl-88f78780-399f-4780-be19-205739db1682",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Safety and effectiveness in pediatric patients have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

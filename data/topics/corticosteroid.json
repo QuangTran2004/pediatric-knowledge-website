@@ -1,0 +1,62 @@
+{
+ "slug": "corticosteroid",
+ "kind": "DRUG_CLASS",
+ "name_vi": "Corticosteroid",
+ "name_en": "Corticosteroids",
+ "synonyms_vi": [
+  "steroid",
+  "corticoid"
+ ],
+ "synonyms_en": [
+  "steroids",
+  "glucocorticoids"
+ ],
+ "specialties": [
+  "duoc-lam-sang-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "corticosteroid:gp1",
+   "section": "monitoring",
+   "text": "Người bệnh lupus dùng corticosteroid: theo dõi điện giải đồ, calci, glucose, mỡ, cortisol máu, và phát hiện nhiễm trùng, tăng huyết áp.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 129 · TOÀN TRẠNG* TIÊU HÓA* › 3. ĐIỀU TRỊ › 3.5. Theo dõi điều trị",
+   "page": 129,
+   "quote": "Xét nghiệm và theo dõi các tác dụng không mong muốn của corticosteroid và các thuốc ức chế miễn dịch: điện giải đồ, calci máu, glucose máu, mỡ máu, cortisol máu... phát hiện tình trạng nhiễm trùng, tăng huyết áp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "corticosteroid:gp2",
+   "section": "risk",
+   "text": "Trẻ dùng corticoid kéo dài khi mắc COVID cần theo dõi sát vì dễ diễn biến nặng.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 18 · IV. PHÂN ĐỘ LÂM SÀNG › 4.2. Mức độ nhẹ",
+   "page": 18,
+   "quote": "với trẻ có bệnh nền: béo phì, bệnh phổi mãn, suy thận mãn, gan mật, dùng corticoid kéo dài, suy giảm miễn dịch, tim bẩm sinh…cần theo dõi sát vì dễ diễn biến nặng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-da-co-dia",
+   "kind": "DISEASE",
+   "vi": "Viêm da cơ địa",
+   "en": "Atopic dermatitis",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "slug": "tenofovir-disoproxil",
+ "name_vi": "Tenofovir disoproxil fumarat",
+ "name_en": "Tenofovir",
+ "synonyms_en": [
+  "tenofovir disoproxil fumarate"
+ ],
+ "class_vi": "Ức chế sao chép ngược nucleotid",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo viêm gan B bùng phát nặng khi ngừng thuốc.",
+ "label": "spl-33fd6418-fbdc-42ca-a50d-ce2a476a5418",
+ "doses": [
+  {
+   "key": "tenofovir-disoproxil:k10",
+   "indication": "Nhiễm HIV, viêm gan B",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 10,
+   "weight_max_kg": 150,
+   "age": "Từ 2 tuổi, từ 10 kg",
+   "basis": "PER_DOSE",
+   "low": 8,
+   "high": 8,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_single": 300,
+   "max_unit": "mg",
+   "max_note": "Tối đa 300 mg.",
+   "doc": "spl-33fd6418-fbdc-42ca-a50d-ce2a476a5418",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Oral Powder Dosage in Adults and Pediatric Patients 2 Years and Older Weighing at Least 10 kg",
+   "quote": "The recommended dosage of VIREAD oral powder in adults and pediatric patients 2 years and older weighing at least 10 kg who are unable to swallow a tablet is 8 mg of TDF per kg of body weight (up to a maximum of 300 mg) once daily administered as oral powder (see Table 2).",
+   "quote_lang": "en"
+  },
+  {
+   "key": "tenofovir-disoproxil:byt",
+   "indication": "Viêm gan B mạn, khi có chỉ định điều trị (dạng gói)",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 4382,
+   "age": "Trẻ 2–11 tuổi",
+   "basis": "PER_DAY",
+   "low": 8,
+   "high": 8,
+   "unit": "mg/kg",
+   "max_daily": 300,
+   "max_unit": "mg",
+   "max_note": "Tối đa 300 mg/ngày. Không dùng khi mức lọc cầu thận dưới 50 ml/phút.",
+   "doc": "qd-byt-1740-2026",
+   "locator": "tr. 27 · IV. CHẨN ĐOÁN VÀ ĐIỀU TRỊ VIÊM GAN B MẠN › 4.2. Điều trị › 4.2.6. Điều trị các quần thể đặc biệt",
+   "page": 27,
+   "quote": "Tên thuốc: Tenofovir disoproxil fumarate 300 mg (TDF) | Liều trẻ em: TDF gói: 8mg/kg/ngày (tối đa 300 mg/ngày) cho trẻ ≥ 2 tuổi1 | Tác dụng phụ: Bệnh thận, hội chứng Fanconi, hội chứng loãng xương, nhiễm toan lactic. Không chỉ định cho trẻ có mức lọc cầu thận <50 ml/phút",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:tenofovir-disoproxil:rena0",
+   "section": "drug_renal",
+   "text": "Không có dữ liệu để khuyến cáo liều cho trẻ em suy thận.",
+   "warning": true,
+   "doc": "spl-33fd6418-fbdc-42ca-a50d-ce2a476a5418",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Dosage Adjustment in Patients with Renal Impairment",
+   "quote": "No data are available to make dosage recommendations in pediatric patients with renal impairment.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

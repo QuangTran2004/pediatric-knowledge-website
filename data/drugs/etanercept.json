@@ -1,0 +1,47 @@
+{
+ "slug": "etanercept",
+ "name_vi": "Etanercept",
+ "name_en": "Etanercept",
+ "class_vi": "Kháng TNF",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo nhiễm trùng nặng có thể phải nhập viện hoặc tử vong.",
+ "label": "spl-a002b40c-097d-47a5-957f-7a7b1807af7f",
+ "doses": [
+  {
+   "key": "etanercept:w0",
+   "indication": "Viêm khớp tự phát thiếu niên thể đa khớp; vảy nến mảng",
+   "route": "Tiêm dưới da mỗi tuần",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 0,
+   "weight_max_kg": 63,
+   "age": "Từ 2 tuổi, dưới 63 kg",
+   "basis": "PER_DOSE",
+   "low": 0.8,
+   "high": 0.8,
+   "unit": "mg/kg",
+   "max_single": 50,
+   "max_unit": "mg",
+   "max_note": "Mức cố định 50 mg mỗi tuần từ 63 kg; chưa nghiên cứu liều cao hơn ở trẻ em.",
+   "doc": "spl-a002b40c-097d-47a5-957f-7a7b1807af7f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Recommended Dosage for Pediatric Patients with Polyarticular Juvenile Idiopathic Arthritis, Plaque Psoriasis, and Juvenile Psoriatic Arthritis",
+   "quote": "Body Weight: 63 kg (138 pounds) or more | Recommended Dosage: 50 mg weekly […] Body Weight: Less than 63 kg (138 pounds) | Recommended Dosage: 0.8 mg/kg weekly […] Dosages of Enbrel higher than those described in Table 2 have not been studied in pediatric patients.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:etanercept:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi nhiễm khuẩn huyết.",
+   "warning": true,
+   "doc": "spl-a002b40c-097d-47a5-957f-7a7b1807af7f",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Enbrel is contraindicated in patients with sepsis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

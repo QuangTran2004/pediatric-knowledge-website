@@ -1,0 +1,208 @@
+{
+ "slug": "tiem-chung",
+ "kind": "VACCINE",
+ "name_vi": "Tiêm chủng",
+ "name_en": "Vaccination",
+ "synonyms_vi": [
+  "vắc xin",
+  "tiêm phòng"
+ ],
+ "synonyms_en": [
+  "vaccine",
+  "immunization"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tiem-chung:vns1_11",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Tiền sử phản vệ độ II sau lần tiêm trước: khám sàng lọc và tiêm tại bệnh viện.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5",
+   "page": 5,
+   "quote": "a) Có tiền sử phản ứng phản vệ độ II sau tiêm chủng vắc xin lần trước (có cùng thành phần): chuyển khám sàng lọc và tiêm chủng tại bệnh viện",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:vns1_25",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Trẻ nặng dưới 2000 g: khám sàng lọc và tiêm chủng tại bệnh viện.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 6",
+   "page": 6,
+   "quote": "i) Trẻ có cân nặng dưới 2000g: chuyên khám sàng lọc và tiêm chủng tại bệnh viện",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:vns1_7",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Chống chỉ định khi có tiền sử phản vệ độ III trở lên sau lần tiêm trước (vắc xin cùng thành phần).",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5",
+   "page": 5,
+   "quote": "a) Có tiền sử phản vệ độ III trở lên sau tiêm chủng vắc xin lần trước (có cùng thành phan)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:vns1_8",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Tiền sử lồng ruột: chống chỉ định vắc xin Rota.",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5",
+   "page": 5,
+   "quote": "b) Trường hợp có tiền sử lồng ruột: Chống chỉ định với vắc xin Rota",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:vns1_9",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Suy giảm miễn dịch bẩm sinh: chống chỉ định vắc xin bại liệt uống (OPV).",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5",
+   "page": 5,
+   "quote": "c) Trường hợp mắc suy giảm miễn dịch bẩm sinh: Chống chỉ định với vắc xin OPV",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:vns1_20_21",
+   "section": "warning",
+   "text": "Mới dùng globulin miễn dịch trong vòng 3 tháng: tạm hoãn vắc xin sống giảm độc lực, tiêm khi đủ 3 tháng.",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5",
+   "page": 5,
+   "quote": "g) Trẻ mới dùng các sản phâm globulin miễn dich trong vòng 3 tháng (trừ kháng huyết thanh viêm gan B): tạm hoãn tiêm chủng vac xin sống giảm độc lực […] Tiêm chủng cho trẻ khi đủ 3 tháng tính từ ngày cuối cùng sử dụng sản phẩm",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:vns1_45_46",
+   "section": "warning",
+   "text": "Trẻ sinh non dưới 34 tuần: tạm hoãn vắc xin lao (BCG), tiêm khi đủ 34 tuần tuổi thai hiệu chỉnh.",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 6",
+   "page": 6,
+   "quote": "e) Trẻ sinh non có tuổi thai < 34 tuần tạm hoãn tiêm vac xin phòng lao (BCG) […] Tiêm chủng khi trẻ đủ 34 tuần tuổi (tuổi thai hiệu chỉnh). h cu oy",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:dpt.byt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Vắc xin có thành phần bạch hầu: 3 mũi cơ bản lúc 2, 3, 4 tháng tuổi; nhắc lại lúc 18–24 tháng, 4–7 tuổi và 9–15 tuổi (theo hướng dẫn phòng chống bạch hầu của Bộ Y tế).",
+   "doc": "qd-byt-3593-2020",
+   "locator": "tr. 5 · III. CÁC BIỆN PHÁP PHÒNG BỆNH › 1. Biện pháp phòng bệnh đặc hiệu › 1.1. Đối với trẻ em dưới 1 tuổi bắt đầu được tiêm chủng",
+   "page": 5,
+   "quote": "Mũi thứ 1 tiêm lúc 2 tháng tuổi […] Mũi thứ 2 lúc 3 tháng tuổi […] Mũi thứ 3 lúc 4 tháng tuổi […] tiêm lúc 18 đến 24 tháng tuổi […] lúc 4 đến 7 tuổi […] lúc 9 đến 15 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:reaction.vn",
+   "section": "complications",
+   "text": "Phản ứng thông thường sau tiêm chủng là biểu hiện thường gặp, có thể tự khỏi và không ảnh hưởng lâu dài.",
+   "doc": "hatinh-tt13-2026",
+   "locator": "Chính thức đưa HPV vào danh mục tiêm chủng bắt buộc từ 1/7/2026",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung:list.vn",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Từ 01/7/2026, vắc xin bắt buộc trong Chương trình tiêm chủng mở rộng phòng 13 bệnh: viêm gan B, lao, bạch hầu, ho gà, uốn ván, bại liệt, bệnh do Hib, sởi, rubella, viêm não Nhật Bản, tiêu chảy do Rota, bệnh do phế cầu và bệnh do HPV. Đọc qua bản trích Điều 3 của Thông tư 13/2026/TT-BYT.",
+   "doc": "hatinh-tt13-2026",
+   "locator": "Chính thức đưa HPV vào danh mục tiêm chủng bắt buộc từ 1/7/2026",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "PREVENTED_BY",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "reverse": true,
+   "slug": "ho-ga",
+   "kind": "DISEASE",
+   "vi": "Ho gà",
+   "en": "Pertussis",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "reverse": true,
+   "slug": "lao",
+   "kind": "DISEASE",
+   "vi": "Bệnh lao trẻ em",
+   "en": "Tuberculosis",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "reverse": true,
+   "slug": "thuy-dau",
+   "kind": "DISEASE",
+   "vi": "Thủy đậu",
+   "en": "Chickenpox",
+   "curated": true
+  }
+ ]
+}

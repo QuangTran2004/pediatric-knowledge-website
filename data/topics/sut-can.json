@@ -1,0 +1,57 @@
+{
+ "slug": "sut-can",
+ "kind": "SYMPTOM",
+ "name_vi": "Sụt cân",
+ "name_en": "Weight loss",
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "nhi-khoa-tong-quat"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "sut-can:gp1",
+   "section": "signs",
+   "text": "Sụt cân kèm đái nhiều, uống nhiều là biểu hiện điển hình của đái tháo đường ở trẻ em.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.1. Tiêu chuẩn chẩn đoán ĐTĐ dựa vào 1 trong 4 tiêu chí sau đây:",
+   "page": 10,
+   "quote": "Các triệu chứng điển hình của ĐTĐ ở trẻ em và thanh thiếu niên bao gồm: đái nhiều, uống nhiều, đái đêm, sụt cân, ăn nhiều, mệt mỏi, rối loạn hành vi, mắt mờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sut-can:gp2",
+   "section": "warning",
+   "text": "Trẻ không tăng cân trong 3 tháng thì phải đưa đi khám ở cơ sở y tế để tìm nguyên nhân.",
+   "warning": true,
+   "doc": "qd-byt-2246-2024",
+   "locator": "tr. 35 · PHIẾU SANG LOC NGUY CƠ TỰ KỶ (M-CHAT-R) › 32.2. Danh gid tink trang dink dưỡng của tré › 3.3.1. Cách sử dụng biéu đỗ ting trưởng",
+   "page": 35,
+   "quote": "không tăng cân trong 3 tháng thì phải đưa trẻ đi khám ở cơ sở y tế",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "dai-thao-duong-typ-1",
+   "kind": "DISEASE",
+   "vi": "Đái tháo đường týp 1",
+   "en": "Type 1 diabetes mellitus",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "lao",
+   "kind": "DISEASE",
+   "vi": "Bệnh lao trẻ em",
+   "en": "Tuberculosis",
+   "curated": true
+  }
+ ]
+}

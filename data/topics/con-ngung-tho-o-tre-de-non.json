@@ -1,0 +1,144 @@
+{
+ "slug": "con-ngung-tho-o-tre-de-non",
+ "kind": "DISEASE",
+ "name_vi": "Cơn ngừng thở ở trẻ đẻ non",
+ "name_en": "Apnea of prematurity",
+ "synonyms_vi": [
+  "ngừng thở ở trẻ non tháng"
+ ],
+ "rare": true,
+ "specialties": [
+  "so-sinh",
+  "ho-hap-nhi"
+ ],
+ "codes": {
+  "orpha": "99981",
+  "icd10": [
+   "P28.4"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "8.5",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Infancy",
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A developmental disorder affecting premature infants, likely secondary to an immaturity of respiratory control resulting in idiopathic pauses in breathing often associated with reduced heart rate and arterial blood oxygen levels. It may be exacerbated by concurrent neonatal diseases.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "con-ngung-tho-o-tre-de-non:vn10_101",
+   "section": "monitoring",
+   "text": "Ngừng cafein ít nhất 3–5 ngày trước khi xuất viện.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 116",
+   "page": 116,
+   "quote": "Ngừng caffeine ít nhất 3-5 ngày trước khi xuất viện",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:vn10_94_95",
+   "section": "pharm",
+   "dimension": "caffeine",
+   "text": "Cafein: tấn công 20 mg/kg/ngày; duy trì 5 mg/kg/ngày, có thể tăng tối đa 10 mg/kg/ngày. Văn bản không ghi rõ dạng citrat hay base.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 116",
+   "page": 116,
+   "quote": "Liều tấn công: 20 mg/kg/ngày […] Liều duy trì: 5 mg/kg/ngày, có thể tăng tối đa 10 mg/kg/ngày tùy theo mức độ nặng và tần suất cơn ngừng thở",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:vn10_99",
+   "section": "pharm",
+   "dimension": "stopping",
+   "text": "Ngừng khi đạt 33–34 tuần tuổi hiệu chỉnh và không còn cơn ngừng thở trong ít nhất 3–5 ngày.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 116",
+   "page": 116,
+   "quote": "Trẻ đạt 33 – 34 tuần tuổi hiệu chỉnh và không còn cơn ngừng thở trong ít nhất 3-5 ngày",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:vn10_88",
+   "section": "prevention",
+   "dimension": "caffeine",
+   "text": "Trẻ đến 30 tuần: bắt đầu cafein trong vòng 2 giờ sau sinh để dự phòng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 116",
+   "page": 116,
+   "quote": "Tất cả các trẻ: ≤30 tuần: bắt đầu cho trong vòng 2 giờ sau sinh để dự phòng cơn ngừng thở",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:ab078112",
+   "section": "gaps",
+   "text": "Biến chứng thường gặp của đẻ non; hiệu quả so sánh giữa NIPPV và CPAP trên cơn ngừng thở vẫn chưa rõ.",
+   "doc": "pmid-33450781",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:ab662115",
+   "section": "nonpharm",
+   "text": "Tư thế Kangaroo có thể giúp giảm cơn ngừng thở ở trẻ đẻ non.",
+   "doc": "pmid-31916621",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001531",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn ở trẻ nhũ nhi",
+   "en": "Failure to thrive in infancy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012418",
+   "kind": "PHENOTYPE",
+   "en": "Hypoxemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002104",
+   "kind": "PHENOTYPE",
+   "vi": "Ngừng thở",
+   "en": "Apnea",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000961",
+   "kind": "PHENOTYPE",
+   "vi": "Tím tái",
+   "en": "Cyanosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001662",
+   "kind": "PHENOTYPE",
+   "en": "Bradycardia",
+   "frequency": "Frequent (79-30%)"
+  }
+ ]
+}

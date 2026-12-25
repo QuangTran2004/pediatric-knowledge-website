@@ -1,0 +1,92 @@
+{
+ "slug": "octreotid",
+ "name_vi": "Octreotid",
+ "name_en": "Octreotide",
+ "class_vi": "Tương tự somatostatin",
+ "group": "Nội tiết",
+ "group_order": 7,
+ "label": "spl-9502860d-0261-4d69-a4be-827a5376d356",
+ "doses": [
+  {
+   "key": "octreotid:byt1",
+   "indication": "Xuất huyết do vỡ giãn tĩnh mạch thực quản, liều đầu",
+   "route": "Tiêm tĩnh mạch chậm",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 2,
+   "unit": "µg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 357 · XUẤT HUYẾT TIÊU HÓA › 4. ĐIỀU TRỊ › 4.2. Bệnh nhân có sốc, thiếu máu nặng:",
+   "page": 357,
+   "quote": "Trong trường hợp xuất huyết tiêu hóa do vỡ dãn tĩnh mạch thực quản […] Octreotide: Sandostatine tổng hợp cõ tác dụng làm giảm áp lực tĩnh mạch cửa, co mạch nội tạng nên làm giảm xuất huyết liều 1-2 µg/kg tiêm tĩnh mạch chậm sau đó 1µg/kg/ giờ, 0,25 µg/kg/giờ",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "octreotid:byt2",
+   "indication": "Xuất huyết do vỡ giãn tĩnh mạch thực quản, duy trì",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_HOUR",
+   "low": 1,
+   "high": 1,
+   "unit": "µg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 357 · XUẤT HUYẾT TIÊU HÓA › 4. ĐIỀU TRỊ › 4.2. Bệnh nhân có sốc, thiếu máu nặng:",
+   "page": 357,
+   "quote": "Trong trường hợp xuất huyết tiêu hóa do vỡ dãn tĩnh mạch thực quản […] Octreotide: Sandostatine tổng hợp cõ tác dụng làm giảm áp lực tĩnh mạch cửa, co mạch nội tạng nên làm giảm xuất huyết liều 1-2 µg/kg tiêm tĩnh mạch chậm sau đó 1µg/kg/ giờ, 0,25 µg/kg/giờ",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "octreotid:bytss",
+   "indication": "Hạ đường huyết do tăng insulin ở sơ sinh, khi diazoxid không hiệu quả",
+   "route": "Tiêm dưới da hoặc tĩnh mạch",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Sơ sinh",
+   "basis": "PER_DAY",
+   "low": 2,
+   "high": 40,
+   "unit": "µg/kg",
+   "per_day_min": 3,
+   "per_day_max": 4,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 259 · BÀI 25 A. HẠ ĐƯỜNG MÁU SƠ SINH › 4. ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 259,
+   "quote": "Octreotide […] Liều 2-40 µg/kg/ngày tiêm dưới da hoặc tĩnh mạch, chia 3 – 4 lần/ngày",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:octreotid:adve1",
+   "section": "drug_adverse",
+   "text": "Đã ghi nhận thiếu oxy, viêm ruột hoại tử và tử vong ở trẻ em, nhất là dưới 2 tuổi.",
+   "warning": true,
+   "doc": "spl-9502860d-0261-4d69-a4be-827a5376d356",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "In postmarketing reports, serious adverse events, including hypoxia, necrotizing enterocolitis, and death, have been reported with octreotide acetate injection use in children, most notably in children under 2 years of age.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:octreotid:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA: an toàn và hiệu quả ở trẻ em chưa được chứng minh, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-9502860d-0261-4d69-a4be-827a5376d356",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Safety and efficacy of octreotide acetate injection in the pediatric population have not been demonstrated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

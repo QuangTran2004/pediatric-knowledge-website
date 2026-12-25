@@ -1,0 +1,35 @@
+{
+ "slug": "bach-cau-nieu",
+ "kind": "LAB",
+ "name_vi": "Bạch cầu niệu",
+ "name_en": "Pyuria",
+ "specialties": [
+  "than-nhi",
+  "xet-nghiem-giai-phau-benh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "bach-cau-nieu:gp1",
+   "section": "differential",
+   "text": "Protein niệu cao mà không kèm hồng cầu và bạch cầu niệu gợi ý bệnh cầu thận thay đổi tối thiểu.",
+   "doc": "qd-byt-2388-2024",
+   "locator": "tr. 152 · BỆNH CẦU THẬN THAY ĐỔI TỐI THIỂU › 3. CHẨN ĐOÁN › 3.3. Chẩn đoán xác định",
+   "page": 152,
+   "quote": "Biểu hiện phù điển hình của HCTH không kèm THA hay suy thận; protein niệu cao, chọn lọc nhưng không kèm hồng cầu và bạch cầu niệu gợi ý chẩn đoán",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  }
+ ]
+}

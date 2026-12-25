@@ -1,0 +1,92 @@
+{
+ "slug": "pyrazinamid",
+ "name_vi": "Pyrazinamid",
+ "name_en": "Pyrazinamide",
+ "synonyms_en": [
+  "PZA"
+ ],
+ "class_vi": "Thuốc chống lao",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "conflict": "Lao trẻ em: Bộ Y tế 2024 dùng 30–40 mg/kg/ngày; nhãn Hoa Kỳ ghi 15–30 mg/kg/ngày. Cả hai nêu mức 2 g/ngày cho phác đồ hằng ngày.",
+ "label": "spl-e2dbbdf9-ddfd-4d6d-ad42-6e658969f11e",
+ "doses": [
+  {
+   "key": "pyrazinamid:byt",
+   "indication": "Lao nhạy cảm thuốc, giai đoạn tấn công (Bộ Y tế 2024)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 5844,
+   "weight_max_kg": 29.9,
+   "age": "Trẻ em dưới 30 kg",
+   "basis": "PER_DAY",
+   "low": 30,
+   "high": 40,
+   "unit": "mg/kg",
+   "max_daily": 2000,
+   "max_unit": "mg",
+   "max_note": "Tối đa 2 000 mg/ngày. Liều giữa khoảng là 35 mg/kg.",
+   "duration": "2 tháng",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 181 · SHPT SHPT SH (+ P ) T SH (- P ) T SH (+ P ) T SHPT (-) LF- ( L +) A M LA L M F- (-) › 7. Các dấu hiệu gợi ý lao hoạt động trên cắt lớp vi tính (CLVT) lồng ngực",
+   "page": 181,
+   "quote": "Pyrazinamid 35 (30-40 mg/kg) cho trẻ dưới 30 kg; liều tối đa 2000 mg/ngày)",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "pyrazinamid:fda",
+   "indication": "Lao (nhãn FDA)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 15,
+   "high": 30,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_daily": 2000,
+   "max_unit": "mg",
+   "max_note": "Theo CDC trích trong nhãn, không quá 2 g/ngày khi dùng hằng ngày.",
+   "doc": "spl-e2dbbdf9-ddfd-4d6d-ad42-6e658969f11e",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Pyrazinamide is administered orally, 15 to 30 mg/kg once daily. […] Three grams per day should not be exceeded. The CDC recommendations do not exceed 2 g per day when given as a daily regimen (see table).",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:pyrazinamid:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi tổn thương gan nặng hoặc gút cấp.",
+   "warning": true,
+   "doc": "spl-e2dbbdf9-ddfd-4d6d-ad42-6e658969f11e",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Pyrazinamide is contraindicated in persons: […] with severe hepatic damage. […] with acute gout.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:pyrazinamid:mon",
+   "section": "drug_monitoring",
+   "text": "Xét nghiệm acid uric và chức năng gan trước điều trị. Ngừng hẳn nếu có dấu hiệu tổn thương tế bào gan, hoặc tăng acid uric kèm viêm khớp gút cấp.",
+   "doc": "spl-e2dbbdf9-ddfd-4d6d-ad42-6e658969f11e",
+   "locator": "WARNINGS",
+   "quote": "Patients started on pyrazinamide should have baseline serum uric acid and liver function determinations. […] Pyrazinamide should be discontinued and not be resumed if signs of hepatocellular damage or hyperuricemia accompanied by an acute gouty arthritis appear.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "lao",
+   "kind": "DISEASE",
+   "vi": "Bệnh lao trẻ em",
+   "en": "Tuberculosis",
+   "curated": true
+  }
+ ]
+}

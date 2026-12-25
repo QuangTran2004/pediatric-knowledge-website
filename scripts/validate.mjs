@@ -1,0 +1,78 @@
+// The gate before publication. Any problem ends with an error, and the deployment does not run.
+// Usage: node scripts/validate.mjs [--data dir] [--images dir] [--dist dir] [--skip-dist]
+import { createHash } from "node:crypto";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))), arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return path.resolve(i > 0 ? process.argv[i + 1] : path.join(ROOT, d)); };
+const DATA = arg("data", "data"), IMAGES = arg("images", "images"), DIST = arg("dist", "dist"), DEDICATION = "Dành tặng em yêu ĐTL 🖤", MB = 1024 * 1024, LIMIT = 900 * MB, WISH = 500 * MB;
+const problems = [], warnings = [], count = {}; const bad = (rule, what) => { count[rule] = (count[rule] ?? 0) + 1; if (count[rule] <= 5) problems.push(`${rule}: ${what}`); };
+const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (["node_modules", ".git"].includes(e.name) ? [] : e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
+const read = (f) => JSON.parse(readFileSync(path.join(DATA, f), "utf8")), list = (d) => readdirSync(path.join(DATA, d)).filter((f) => f.endsWith(".json")).map((f) => read(`${d}/${f}`));
+
+// ------------------------------------------------------------ 1. the data set is complete and unchanged since the export
+const manifest = read("manifest.json"), known = new Set(manifest.files.map((f) => f.path));
+for (const f of manifest.files) { const p = path.join(DATA, f.path); if (!existsSync(p)) { bad("tệp thiếu", f.path); continue; } const b = readFileSync(p); if (createHash("sha256").update(b).digest("hex") !== f.sha256) bad("tệp khác bản xuất", f.path); }
+for (const p of walk(DATA).map((p) => path.relative(DATA, p))) if (p !== "manifest.json" && !known.has(p)) bad("tệp lạ trong data", p);
+if (!/^\d{4}-\d{2}-\d{2}$/.test(manifest.generated)) bad("manifest", "thiếu ngày xuất");
+
+// ------------------------------------------------------------ 2. records, identifiers, rights
+const licenses = new Map(read("licenses.json").map((l) => [l.code, l])), docs = list("documents").flat(), doc = new Map(), topics = list("topics"), drugs = list("drugs"), rare = list("rare").flat(), images = read("images.json"), values = read("reference-values.json"), calculators = read("calculators.json"), guides = list("guidelines"), specialties = new Set(read("specialties.json").map((s) => s.slug));
+const unique = (what, xs) => { const seen = new Set(); for (const x of xs) { if (!x || seen.has(x)) bad("mã trùng hoặc trống", `${what} ${x}`); seen.add(x); } return seen; };
+unique("tài liệu", docs.map((d) => d.id)); const slugs = unique("chủ đề", topics.map((t) => t.slug)); unique("thuốc", drugs.map((d) => d.slug)); unique("bệnh hiếm", rare.map((r) => r.slug)); unique("hình", images.map((i) => i.id)); unique("phát biểu", [...topics, ...drugs].flatMap((t) => (t.claims ?? []).map((c) => c.key))); unique("dòng liều", drugs.flatMap((d) => (d.doses ?? []).map((x) => x.key))); unique("giá trị", values.map((v) => v.key));
+const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/; for (const x of [...docs.map((d) => d.id), ...slugs, ...drugs.map((d) => d.slug), ...rare.map((r) => r.slug)]) if (!ID.test(x)) bad("mã không hợp lệ", x);
+const INTERNAL = ["license_basis", "checksum", "storage_path", "passage_id", "version_id", "created_at", "embedding", "reviewed_by", "current_version_id"];
+for (const d of docs) {
+  doc.set(d.id, d); const l = licenses.get(d.license);
+  if (!l) { bad("tài liệu không có quy tắc quyền", `${d.id} (${d.license})`); continue; }
+  if (d.rights !== l.class) bad("sai phân loại quyền", d.id);
+  if (d.abstract && !l.abstract) bad("tóm tắt của nguồn giữ bản quyền", d.id);
+  if (!d.title || !d.type) bad("tài liệu thiếu tên hoặc loại", d.id);
+  if (!/^https?:\/\//.test(d.url ?? "") && !d.pmid && !d.doi) bad("tài liệu không truy được nguồn", d.id);
+  if (d.validity === "WITHDRAWN") bad("văn bản đã bị rút", d.id);
+  if (d.doi && !/^10\.\d{4,9}\//.test(d.doi)) bad("DOI sai dạng", `${d.id} ${d.doi}`); if (d.pmid && !/^\d{1,9}$/.test(d.pmid)) bad("PMID sai dạng", d.id);
+  for (const k of INTERNAL) if (k in d) bad("trường nội bộ", `${d.id}.${k}`);
+}
+const cited = (what, x) => { const d = doc.get(x.doc); if (!d) return bad("trích dẫn không có tài liệu", `${what} → ${x.doc}`); if (["SUPERSEDED", "WITHDRAWN"].includes(d.validity) || d.retracted) bad("trích dẫn văn bản đã bị thay hoặc rút", `${what} → ${x.doc}`); if (x.quote && !licenses.get(d.license)?.quote) bad("đăng câu gốc của nguồn giữ bản quyền", `${what} → ${x.doc}`); if (x.quote && x.quote.length > 1500) bad("câu trích quá dài", what); if (!x.quote && licenses.get(d.license)?.quote && d.license !== "WHO-GROWTH") bad("mất câu gốc", what); };
+for (const t of [...topics, ...drugs]) for (const c of t.claims ?? []) { cited(c.key, c); if (!c.text) bad("phát biểu trống", c.key); if (!c.locator) bad("phát biểu thiếu vị trí trong nguồn", c.key); if (c.status === "REVIEWED" && !c.reviewer) bad("ghi đã duyệt mà không có người duyệt", c.key); }
+for (const t of topics) for (const s of t.specialties ?? []) if (!specialties.has(s)) bad("chuyên khoa không có", `${t.slug} → ${s}`);
+const BASIS = new Set(["PER_DOSE", "PER_DAY", "FIXED_PER_DOSE", "FIXED_PER_DAY", "PER_MINUTE", "PER_HOUR"]);
+for (const d of drugs) for (const x of d.doses ?? []) { cited(x.key, x); if (!BASIS.has(x.basis) || !(x.low > 0) || !(x.high >= x.low) || !x.unit || !x.route || !x.age || !x.max_note) bad("dòng liều thiếu dữ kiện", x.key); }
+for (const v of values) { cited(v.key, v); if (v.low === undefined && v.high === undefined && v.median === undefined && !v.comparator) bad("giá trị tham chiếu trống", v.key); if (v.low !== undefined && v.high !== undefined && v.low > v.high) bad("giá trị tham chiếu ngược", v.key); }
+for (const g of guides) { const d = doc.get(g.id); if (!d || !licenses.get(d.license)?.text) bad("toàn văn của nguồn giữ bản quyền", g.id); for (const p of g.parts) for (const b of p.blocks) if (b.k === "t" && (!b.rows.length || b.rows.some((r) => !Array.isArray(r)))) bad("bảng hỏng", `${g.id} phần ${p.n}`); }
+for (const c of calculators) for (const s of c.sources) if (s.quote && !licenses.get(doc.get(s.doc)?.license)?.quote) bad("đăng câu gốc của nguồn giữ bản quyền", c.slug);
+for (const i of images) { const l = licenses.get(i.license); if (!l) bad("hình không có quy tắc quyền", i.id); if (i.hosted && !l?.figure) bad("đăng hình không được phép", i.id); if (!i.page || !(i.author || i.institution || i.source)) bad("hình thiếu ghi công", i.id); for (const t of i.topics ?? []) if (!slugs.has(t)) bad("hình gắn chủ đề không có", i.id); }
+for (const [k, n] of Object.entries({ topics: topics.length, drugs: drugs.length, documents: docs.length, rare_diseases: rare.length, images: images.length, reference_values: values.length, statements: [...topics, ...drugs].reduce((a, t) => a + (t.claims?.length ?? 0), 0), doses: drugs.reduce((a, d) => a + (d.doses?.length ?? 0), 0) })) if (manifest.counts[k] !== n) bad("số bản ghi lệch manifest", `${k}: ${n} ≠ ${manifest.counts[k]}`);
+
+// ------------------------------------------------------------ 3. nothing secret, nothing of the kind that must stay private
+const SECRET = [[/-----BEGIN [A-Z ]*PRIVATE KEY-----/, "khóa riêng"], [/\bgh[pousr]_[A-Za-z0-9]{30,}\b|\bgithub_pat_[A-Za-z0-9_]{40,}/, "mã GitHub"], [/\bsk-(ant-|proj-)?[A-Za-z0-9_-]{24,}/, "khóa AI"], [/\bAKIA[0-9A-Z]{16}\b/, "khóa AWS"], [/postgres(ql)?:\/\/[^\s"'<]+:[^\s"'<]+@/, "địa chỉ cơ sở dữ liệu"], [/\bxox[abpr]-[A-Za-z0-9-]{10,}/, "mã Slack"], [/\beyJ[A-Za-z0-9_-]{15,}\.eyJ[A-Za-z0-9_-]{15,}\./, "mã phiên"], [/(POSTGRES_PASSWORD|PK_AI_API_KEY|NCBI_API_KEY|SESSION_SECRET)\s*[=:]\s*["']?[A-Za-z0-9]/, "biến bí mật"], [/\/home\/user\/|\/root\//, "đường dẫn máy nội bộ"]];
+const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}/, FORBID = /\.(pdf|docx?|xlsx?|pptx?|epub|rar|zip|7z|tar|gz|gpg|dump|sql|sqlite|db|env|pem|key|log|onnx|bin)$|(^|\/)\.env/i;
+const scan = (files, root) => { for (const p of files) { const rel = path.relative(root, p); if (FORBID.test(rel)) bad("loại tệp không được đăng", rel); if (!/\.(json|html|js|mjs|ts|css|md|ya?ml|txt|svg|xml)$/.test(p)) continue; const t = readFileSync(p, "utf8"); if (rel.endsWith("validate.mjs") || rel === "package-lock.json") continue; for (const [re, name] of SECRET) { const m = t.match(re); if (m) bad(`có dấu hiệu bí mật (${name})`, `${rel}: ${m[0].slice(0, 12)}…`); } if (/^(data|site|topics|drugs|guidelines|documents|images)/.test(rel) || root === DATA) { const m = t.match(EMAIL); if (m) bad("địa chỉ thư điện tử", `${rel}: ${m[0]}`); } } };
+scan(walk(DATA), DATA); if (path.dirname(DATA) === ROOT) scan(walk(ROOT).filter((p) => !p.startsWith(DATA) && !p.startsWith(DIST) && !p.startsWith(IMAGES)), ROOT);
+
+// ------------------------------------------------------------ 4. pictures: exactly the permitted ones
+if (existsSync(IMAGES)) { const may = new Set(images.filter((i) => i.hosted).map((i) => `${i.id}.webp`)), have = new Set(readdirSync(IMAGES)); for (const f of have) if (!may.has(f)) bad("tệp hình không được phép", f); const miss = [...may].filter((f) => !have.has(f)); if (miss.length > may.size * 0.02) bad("thiếu quá nhiều tệp hình", `${miss.length}/${may.size}`); else if (miss.length) warnings.push(`${miss.length} hình chưa tải được`); }
+
+// ------------------------------------------------------------ 5. the built site
+if (!process.argv.includes("--skip-dist")) {
+  const files = walk(DIST), rels = new Set(files.map((f) => `/${path.relative(DIST, f)}`)), base = (JSON.parse(readFileSync(path.join(DIST, "build.json"), "utf8")), (readFileSync(path.join(DIST, "index.html"), "utf8").match(/data-base="([^"]*)"/) ?? [])[1] ?? "");
+  const size = files.reduce((n, f) => n + statSync(f).size, 0); count.bytes = size; if (size > LIMIT) bad("vượt dung lượng", `${(size / MB).toFixed(0)} MB`); else if (size > WISH) warnings.push(`trang nặng ${(size / MB).toFixed(0)} MB, nên dưới 500 MB`);
+  for (const f of files) if (statSync(f).size > 20 * MB) bad("tệp quá lớn", path.relative(DIST, f)); else if (FORBID.test(path.relative(DIST, f))) bad("loại tệp không được đăng", path.relative(DIST, f));
+  const html = files.filter((f) => f.endsWith(".html")), ids = new Map(), links = [];
+  for (const f of html) { const t = readFileSync(f, "utf8"), rel = `/${path.relative(DIST, f)}`; if (!t.includes(`>${DEDICATION}</p>`)) bad("thiếu dòng chân trang", rel); if (!/<title>[^<]{3,}<\/title>/.test(t)) bad("thiếu tên trang", rel); if (/<script(?![^>]*\ssrc=)|\son\w+="|<iframe|style="/.test(t)) bad("mã chèn trong trang", rel); for (const m of t.matchAll(/<(?:script|link rel="stylesheet"|img)[^>]*?(?:src|href)="(https?:[^"]+)"/g)) bad("tải tài nguyên từ nơi khác", `${rel}: ${m[1]}`);
+    ids.set(rel, new Set([...t.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]))); for (const m of t.matchAll(/\s(?:href|src)="([^"]+)"/g)) if (!/^(https?:|mailto:|data:)/.test(m[1])) links.push([rel, m[1].replaceAll("&amp;", "&")]); }
+  const docIds = new Set(docs.map((d) => d.id)), pics = new Set(images.map((i) => i.id)), resolve = (from, href) => { const [p0, frag] = href.split("#"), [p, q] = p0.split("?"); let t = p === "" ? from : p.startsWith(base) ? p.slice(base.length) : null; if (t === null) return `ngoài thư mục gốc: ${href}`; if (t.endsWith("/")) t += "index.html"; t = decodeURIComponent(t); if (!rels.has(t)) return `không có ${href}`; const id = new URLSearchParams(q ?? "").get("id"); if (id && t === "/tai-lieu/index.html" && !docIds.has(id)) return `không có tài liệu ${id}`; if (id && t === "/hinh-anh/index.html" && !pics.has(id)) return `không có hình ${id}`; if (frag && t.endsWith(".html") && !ids.get(t).has(decodeURIComponent(frag))) return `không có mục #${frag} trong ${t}`; return null; };
+  const done = new Set(); for (const [from, href] of links) { const k = href.startsWith("#") ? from + href : href; if (done.has(k)) continue; done.add(k); const e = resolve(from, href); if (e) bad("liên kết hỏng", `${from}: ${e}`); } count.links = done.size;
+  // every entry of the index leads somewhere, and every record is in the index
+  const meta = JSON.parse(readFileSync(path.join(DIST, "search/meta.json"), "utf8")), attrs = JSON.parse(readFileSync(path.join(DIST, "search/attrs.json"), "utf8")); let units = 0; const inIndex = new Set(), entryUrls = new Set();
+  for (let b = 0; b * meta.block < meta.units; b++) for (const u of JSON.parse(readFileSync(path.join(DIST, `search/u/${b}.json`), "utf8"))) { units++; if (u.doc) inIndex.add(u.doc.id); const e = resolve("/index.html", base + u.u); if (e) bad("mục tìm kiếm dẫn tới chỗ trống", e); entryUrls.add(u.u.split("#")[0]); }
+  if (units !== meta.units || ["cat", "src", "prior", "month", "spec", "part"].some((k) => attrs[k].length !== units)) bad("chỉ mục lệch", `${units} ≠ ${meta.units}`); for (const d of docs) if (!inIndex.has(d.id)) bad("tài liệu không có trong chỉ mục", d.id);
+  for (const t of topics) if (![`/benh/${t.slug}/`, `/chu-de/${t.slug}/`].some((u) => entryUrls.has(u))) bad("chủ đề không có trong chỉ mục", t.slug); for (const d of drugs) if (!entryUrls.has(`/thuoc/${d.slug}/`)) bad("thuốc không có trong chỉ mục", d.slug);
+  let postings = 0; for (let s = 0; s < meta.shards.length; s++) for (const e of Object.values(JSON.parse(readFileSync(path.join(DIST, `search/t/${s}.json`), "utf8")))) for (const l of Object.values(e)) { let u = -1; for (let i = 0; i < l.length; i += 2) { if (!(l[i] > 0)) bad("chỉ mục hỏng", `mảnh ${s}`); u += l[i]; } if (u >= units) bad("chỉ mục trỏ ra ngoài", `mảnh ${s}`); postings += l.length / 2; }
+  console.log(`Trang: ${html.length} trang, ${files.length} tệp, ${(size / MB).toFixed(0)} MB; ${done.size} liên kết nội bộ; ${units} mục tìm kiếm, ${postings} vị trí.`);
+}
+console.log(`Dữ liệu ngày ${manifest.generated}: ${docs.length} tài liệu, ${topics.length} chủ đề, ${manifest.counts.statements} phát biểu, ${manifest.counts.doses} dòng liều, ${images.length} hình.`);
+for (const w of warnings) console.log(`Lưu ý: ${w}`);
+if (problems.length) { console.error(`\nKHÔNG ĐƯỢC ĐĂNG. ${Object.entries(count).filter(([k]) => !["bytes", "links"].includes(k)).map(([k, n]) => `${k} (${n})`).join("; ")}\n${problems.map((p) => `  - ${p}`).join("\n")}`); process.exit(1); }
+console.log("Đạt mọi phép kiểm trước khi đăng.");

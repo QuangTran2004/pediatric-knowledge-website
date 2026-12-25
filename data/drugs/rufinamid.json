@@ -1,0 +1,46 @@
+{
+ "slug": "rufinamid",
+ "name_vi": "Rufinamid",
+ "name_en": "Rufinamide",
+ "class_vi": "Chống co giật",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-8ef75997-06f6-441f-8320-a23bc13ca2d9",
+ "doses": [
+  {
+   "key": "rufinamid:ini",
+   "indication": "Hội chứng Lennox-Gastaut, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6208,
+   "age": "1 đến dưới 17 tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 10,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily": 3200,
+   "max_unit": "mg",
+   "max_daily_per_kg": 45,
+   "max_note": "Tăng mỗi hai ngày; tối đa 45 mg/kg mỗi ngày, không quá 3 200 mg.",
+   "doc": "spl-8ef75997-06f6-441f-8320-a23bc13ca2d9",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage Information",
+   "quote": "Pediatric Patients (1 Year to Less than 17 Years): […] The recommended starting daily dose of rufinamide in pediatric patients with Lennox-Gastaut Syndrome is approximately 10 mg/kg administered in two equally divided doses. […] The dose should be increased by approximately 10 mg/kg increments every other day until a maximum daily dose of 45 mg/kg, not to exceed 3200 mg, administered in two equally divided doses, is reached.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:rufinamid:inte0",
+   "section": "drug_interaction",
+   "text": "Đang dùng valproat: bắt đầu dưới 10 mg/kg/ngày.",
+   "warning": true,
+   "doc": "spl-8ef75997-06f6-441f-8320-a23bc13ca2d9",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Dosing in Patients Taking Valproate",
+   "quote": "Patients taking valproate should begin rufinamide at a dose lower than 10 mg/kg per day in pediatric patients or 400 mg per day adults [see Drug Interactions (7.2)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

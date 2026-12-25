@@ -1,0 +1,71 @@
+{
+ "slug": "tieu-cau",
+ "kind": "LAB",
+ "name_vi": "Số lượng tiểu cầu",
+ "name_en": "Platelet count",
+ "synonyms_vi": [
+  "tiểu cầu"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "xet-nghiem-giai-phau-benh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tieu-cau:gp4",
+   "section": "definition",
+   "text": "Giảm tiểu cầu sơ sinh muộn là giảm tiểu cầu sau sinh 72 giờ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 344 · BÀI 34 GIẢM TIỂU CẦU Ở TRẺ SƠ SINH › 1. ĐẠI CƯƠNG",
+   "page": 344,
+   "quote": "Giảm tiểu cầu sơ sinh muộn là giảm tiểu cầu sau sinh 72 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-cau:gp3",
+   "section": "monitoring",
+   "text": "Trẻ sơ sinh có yếu tố nguy cơ: đếm tiểu cầu sau khi sinh và lặp lại sau 24 giờ, kể cả khi lần đầu bình thường.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 347 · BÀI 34 GIẢM TIỂU CẦU Ở TRẺ SƠ SINH › 7. PHÒNG NGỪA",
+   "page": 347,
+   "quote": "Trẻ có yếu tố nguy cơ nên được xét nghiệm số lượng tiểu cầu thường quy sau khi sinh và lặp lại sau 24 giờ ngay cả khi số lượng tiểu cầu ban đầu bình thường",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-cau:gp1",
+   "section": "treatment_goals",
+   "text": "Trẻ sơ sinh ổn định, không xuất huyết: truyền tiểu cầu khi dưới 20–25 G/L.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 346 · BÀI 34 GIẢM TIỂU CẦU Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 346,
+   "quote": "- Chỉ định: + Tiểu cầu dưới 20-25 G/L và lâm sàng trẻ ổn định, không có biểu hiện xuất huyết",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-cau:gp2",
+   "section": "treatment_goals",
+   "text": "Trẻ sơ sinh không ổn định, đang chảy máu nhỏ, chuẩn bị phẫu thuật, thay máu hoặc làm thủ thuật xâm lấn: truyền tiểu cầu khi dưới 50 G/L.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 346 · BÀI 34 GIẢM TIỂU CẦU Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 346,
+   "quote": "- Chỉ định: + Tiểu cầu dưới 20-25 G/L và lâm sàng trẻ ổn định, không có biểu hiện xuất huyết (Ngưỡng này có thể giảm xuống 5-10 G/L đối với trẻ giảm tiểu cầu liên quan đến sốt xuất huyết Dengue hoặc con bà mẹ sốt xuất huyết Dengue) + Tiểu cầu dưới 50 G/L ở những trẻ: • Tình trạng lâm sàng không ổn định, đang chảy máu nhỏ (xuất huyết dưới da, rỉ máu từ vị trí lấy máu hoặc chảy máu lớn trước đó (chảy máu trong não thất) • Có kèm theo rối loạn đông máu, tiểu cầu tiếp tục giảm và nguy cơ giảm dưới 30 G/L • Chuẩn bị phẫu thuật chương trình, thay máu hoặc làm thủ thuật xâm lấn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "giam-tieu-cau-mien-dich",
+   "kind": "DISEASE",
+   "vi": "Giảm tiểu cầu miễn dịch",
+   "en": "Immune thrombocytopenia",
+   "curated": true
+  }
+ ]
+}

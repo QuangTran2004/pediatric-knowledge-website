@@ -1,0 +1,95 @@
+{
+ "slug": "diazepam",
+ "name_vi": "Diazepam",
+ "name_en": "Diazepam",
+ "synonyms_en": [
+  "Valium",
+  "Seduxen"
+ ],
+ "class_vi": "Benzodiazepin",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Tài liệu Bộ Y tế 2015 cảnh báo có thể gây ngừng thở dù tiêm tĩnh mạch hay bơm hậu môn; phải sẵn sàng bóng và mặt nạ giúp thở.",
+ "doses": [
+  {
+   "key": "diazepam:iv",
+   "indication": "Cơn co giật do sốt kéo dài",
+   "route": "Tiêm tĩnh mạch chậm",
+   "age_min_days": 30,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.2,
+   "high": 0.3,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu mức trần tuyệt đối; chuyển hồi sức khi tổng liều 1 mg/kg mà chưa cắt cơn.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 4. ĐIỀU TRỊ › 4.1. Điều trị trong đợt sốt",
+   "page": 457,
+   "quote": "có thể thụt Diazepam 0,5mg/kg theo đường hậu môn hoặc 0,2-0,3mg/kg đường tiêm tĩnh mạch chậm.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "diazepam:pr",
+   "indication": "Cơn co giật do sốt kéo dài",
+   "route": "Thụt hậu môn",
+   "age_min_days": 30,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.5,
+   "high": 0.5,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu mức trần tuyệt đối.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 457 · CO GIẬT DO SỐT › 4. ĐIỀU TRỊ › 4.1. Điều trị trong đợt sốt",
+   "page": 457,
+   "quote": "có thể thụt Diazepam 0,5mg/kg theo đường hậu môn",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:diazepam:apnea",
+   "section": "drug_precaution",
+   "text": "Có thể gây ngừng thở dù tiêm tĩnh mạch hay bơm hậu môn; luôn chuẩn bị bóng và mặt nạ giúp thở.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 174 · 5L ORA",
+   "page": 174,
+   "quote": "có thể gây ngưng thở dù tiêm mạch hay bơm hậu môn vì thế luôn chuẩn bị bóng và mask giúp thở",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "co-giat",
+   "kind": "SIGN",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "co-giat-do-sot",
+   "kind": "DISEASE",
+   "vi": "Co giật do sốt",
+   "en": "Febrile seizures",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ]
+}

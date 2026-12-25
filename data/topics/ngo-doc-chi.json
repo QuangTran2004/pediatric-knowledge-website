@@ -1,0 +1,537 @@
+{
+ "slug": "ngo-doc-chi",
+ "kind": "DISEASE",
+ "name_vi": "Ngộ độc chì",
+ "name_en": "Lead poisoning",
+ "synonyms_en": [
+  "Plumbism",
+  "Saturnism",
+  "Lead intoxication"
+ ],
+ "rare": true,
+ "specialties": [
+  "doc-chat-hoc-nhi"
+ ],
+ "codes": {
+  "orpha": "330015",
+  "icd10": [
+   "T56.0"
+  ],
+  "mesh": [
+   "D007855"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.68",
+   "where": "FRANCE",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "2.3",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Lead poisoning is defined as acute or chronic exposure to lead resulting in lead accumulation (blood lead concentration (BLC) >5 ug/dL) that can affect every organ system in the body and to which children are more susceptible. Clinical manifestations depend on the amount and duration of exposure and include abdominal pain, colic, constipation, lead line on gingival tissue, arthralgia, myalgia, peripheral neuropathy, fatigue, irritability, anemia, chronic nephropathy and hypertension. In children, even low levels of exposure (BLC <5 ug/dL) is reported to lead to irreversible effects such as loss of cognition, shortening of attention span, alteration of behavior, dyslexia, attention deficit disorder, hypertension, renal impairment, immunotoxicity and toxicity to the reproductive organs.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "ngo-doc-chi:vn40",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Chỉ định thuốc gắp chì dựa trên nồng độ chì máu, tuổi và triệu chứng của bệnh nhân.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 202",
+   "page": 202,
+   "quote": "Chỉ định thuốc gắp chì dựa trên nồng độ chì máu, tuổi và triệu chứng của bệnh nhân",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002019",
+   "kind": "PHENOTYPE",
+   "vi": "Táo bón",
+   "en": "Constipation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000708",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi bất thường",
+   "en": "Atypical behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tuổi xương",
+   "en": "Delayed skeletal maturation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100543",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giảm nhận thức",
+   "en": "Cognitive impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000823",
+   "kind": "PHENOTYPE",
+   "vi": "Dậy thì muộn",
+   "en": "Delayed puberty",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000124",
+   "kind": "PHENOTYPE",
+   "en": "Renal tubular dysfunction",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012622",
+   "kind": "PHENOTYPE",
+   "en": "Chronic kidney disease",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003270",
+   "kind": "PHENOTYPE",
+   "vi": "Chướng bụng",
+   "en": "Abdominal distention",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009830",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh thần kinh ngoại biên",
+   "en": "Peripheral neuropathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002039",
+   "kind": "PHENOTYPE",
+   "vi": "Chán ăn",
+   "en": "Anorexia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002018",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn",
+   "en": "Nausea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001259",
+   "kind": "PHENOTYPE",
+   "vi": "Hôn mê",
+   "en": "Coma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031058",
+   "kind": "PHENOTYPE",
+   "en": "Impairment of activities of daily living",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007018",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn tăng động giảm chú ý",
+   "en": "Attention deficit hyperactivity disorder",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001328",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn học tập đặc hiệu",
+   "en": "Specific learning disability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007010",
+   "kind": "PHENOTYPE",
+   "en": "Poor fine motor coordination",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002270",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the autonomic nervous system",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002099",
+   "kind": "PHENOTYPE",
+   "en": "Asthma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003141",
+   "kind": "PHENOTYPE",
+   "en": "Increased LDL cholesterol concentration",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001298",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh não",
+   "en": "Encephalopathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002354",
+   "kind": "PHENOTYPE",
+   "en": "Memory impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002460",
+   "kind": "PHENOTYPE",
+   "en": "Distal muscle weakness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100512",
+   "kind": "PHENOTYPE",
+   "en": "Low levels of vitamin D",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002715",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the immune system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100785",
+   "kind": "PHENOTYPE",
+   "en": "Insomnia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000684",
+   "kind": "PHENOTYPE",
+   "vi": "Mọc răng chậm",
+   "en": "Delayed eruption of teeth",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040306",
+   "kind": "PHENOTYPE",
+   "en": "Decreased male libido",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000140",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the menstrual cycle",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000789",
+   "kind": "PHENOTYPE",
+   "en": "Infertility",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000988",
+   "kind": "PHENOTYPE",
+   "vi": "Phát ban",
+   "en": "Skin rash",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003474",
+   "kind": "PHENOTYPE",
+   "en": "Somatic sensory dysfunction",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001518",
+   "kind": "PHENOTYPE",
+   "vi": "Nhẹ cân so với tuổi thai",
+   "en": "Small for gestational age",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001622",
+   "kind": "PHENOTYPE",
+   "vi": "Đẻ non",
+   "en": "Premature birth",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007178",
+   "kind": "PHENOTYPE",
+   "en": "Motor polyneuropathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003233",
+   "kind": "PHENOTYPE",
+   "en": "Decreased HDL cholesterol concentration",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000798",
+   "kind": "PHENOTYPE",
+   "en": "Oligozoospermia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005268",
+   "kind": "PHENOTYPE",
+   "en": "Spontaneous abortion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012760",
+   "kind": "PHENOTYPE",
+   "en": "Reduced social responsiveness",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001970",
+   "kind": "PHENOTYPE",
+   "en": "Tubulointerstitial nephritis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004437",
+   "kind": "PHENOTYPE",
+   "en": "Cranial hyperostosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002843",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal T cell morphology",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003212",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating IgE concentration",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032155",
+   "kind": "PHENOTYPE",
+   "en": "Abdominal cramps",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012207",
+   "kind": "PHENOTYPE",
+   "en": "Reduced sperm motility",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100602",
+   "kind": "PHENOTYPE",
+   "en": "Preeclampsia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005368",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of humoral immunity",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002795",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal respiratory system physiology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007015",
+   "kind": "PHENOTYPE",
+   "en": "Poor gross motor coordination",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012864",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal sperm morphology",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030018",
+   "kind": "PHENOTYPE",
+   "en": "Decreased female libido",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100511",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of vitamin D metabolism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005560",
+   "kind": "PHENOTYPE",
+   "en": "Imbalanced hemoglobin synthesis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031429",
+   "kind": "PHENOTYPE",
+   "en": "Decreased circulating osteocalcin level",
+   "frequency": "Very rare (<4-1%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 14,
+   "to": 17
+  },
+  {
+   "doc": "qd-byt-3610-2015",
+   "from": 199,
+   "to": 209
+  }
+ ]
+}

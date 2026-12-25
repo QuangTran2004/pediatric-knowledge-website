@@ -1,0 +1,61 @@
+{
+ "slug": "azathioprin",
+ "name_vi": "Azathioprin",
+ "name_en": "Azathioprine",
+ "class_vi": "Ức chế miễn dịch",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "high_alert": true,
+ "high_alert_basis": "Tăng nguy cơ ung thư và nhiễm trùng.",
+ "label": "spl-c49b7cc5-0eed-43b7-b7ad-cbb1b6f0cd2c",
+ "doses": [
+  {
+   "key": "azathioprin:bytlu",
+   "indication": "Viêm thận lupus, duy trì",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 2,
+   "high": 2.5,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 435 · BỆNH LUPUS ĐỎ HỆ THỐNG Ở TRẺ EM › 4. ĐIỀU TRỊ › 4.2. Điều trị tổn thương ngoài thận:",
+   "page": 435,
+   "quote": "Uống azathioprine 2-2,5 mg/kg/ngày hoặc",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "azathioprin:nhitw",
+   "indication": "Viêm gan tự miễn, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 0.5,
+   "high": 0.5,
+   "unit": "mg/kg",
+   "max_daily_per_kg": 2,
+   "max_note": "Tăng dần tới 2 mg/kg/ngày.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 347 · VIÊM GAN TỰ MIỄN Ở TRẺ EM › 4. ĐIỀU TRI ̣ › 4.2. Điều tri c̣ u ̣ thể › 4.2.1. Phác đồ chuẩn",
+   "page": 347
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:azathioprin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA: an toàn và hiệu quả ở trẻ em chưa được xác lập, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-c49b7cc5-0eed-43b7-b7ad-cbb1b6f0cd2c",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Safety and efficacy of azathioprine in pediatric patients have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

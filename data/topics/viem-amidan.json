@@ -1,0 +1,78 @@
+{
+ "slug": "viem-amidan",
+ "kind": "DISEASE",
+ "name_vi": "Viêm họng – amidan cấp",
+ "name_en": "Acute pharyngitis",
+ "synonyms_vi": [
+  "viêm họng",
+  "viêm amidan"
+ ],
+ "synonyms_en": [
+  "tonsillitis",
+  "streptococcal pharyngitis"
+ ],
+ "specialties": [
+  "tai-mui-hong-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-amidan:vb53",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Viêm amidan cấp: chủ yếu điều trị triệu chứng, chỉ dùng kháng sinh khi nghi nhiễm khuẩn hoặc đe dọa biến chứng. Viêm amidan mạn: cân nhắc chỉ định cắt amidan.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 144",
+   "page": 144,
+   "quote": "− Đối với viêm amiđan cấp tính chủ yếu là điều trị triệu chứng, nâng cao thể trạng, chỉ dùng kháng sinh khi nghi ngờ nhiễm khuẩn hoặc đe dọa biến chứng. − Viêm amiđan mạn tính, vấn đề điều trị chủ yếu là cân nhắc chỉ định phẫu thuật cắt amiđan",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-amidan:rksor0",
+   "section": "etiology",
+   "text": "Viêm họng do virus là nguyên nhân đau họng thường gặp nhất ở trẻ em.",
+   "doc": "rch-sore-throat",
+   "locator": "Sore throat › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-amidan:rksor1",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Liên cầu nhóm A là vi khuẩn hay gặp nhất, thường tự khỏi và khó phân biệt với virus; đa số bệnh nhân không cần kháng sinh theo kinh nghiệm.",
+   "doc": "rch-sore-throat",
+   "locator": "Sore throat › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-amidan:rksor2",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Trẻ nguy cơ cao thấp tim bị đau họng thì nên dùng kháng sinh, bất kể các dấu hiệu khác.",
+   "warning": true,
+   "doc": "rch-sore-throat",
+   "locator": "Sore throat › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Cả hai nguồn đều hạn chế kháng sinh: Bộ Y tế 2015 chỉ dùng khi nghi nhiễm khuẩn hoặc đe dọa biến chứng; Bệnh viện Nhi Hoàng gia Melbourne cho rằng đa số không cần.",
+   "dim": "antibiotic"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-5643-2015",
+   "from": 141,
+   "to": 146
+  },
+  {
+   "doc": "qd-byt-5643-2015",
+   "from": 155,
+   "to": 158
+  }
+ ]
+}

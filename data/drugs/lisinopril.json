@@ -1,0 +1,47 @@
+{
+ "slug": "lisinopril",
+ "name_vi": "Lisinopril",
+ "name_en": "Lisinopril",
+ "class_vi": "Ức chế men chuyển",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo độc thai: ngừng thuốc ngay khi biết có thai.",
+ "label": "spl-9f6e4e57-a489-4b36-b093-b93865d3717c",
+ "doses": [
+  {
+   "key": "lisinopril:htn",
+   "indication": "Tăng huyết áp, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "age": "Từ 6 tuổi, GFR trên 30",
+   "basis": "PER_DOSE",
+   "low": 0.07,
+   "high": 0.07,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_single": 5,
+   "max_unit": "mg",
+   "max_note": "Liều đầu tối đa 5 mg; tăng dần tối đa 0,61 mg/kg (40 mg) mỗi ngày.",
+   "doc": "spl-9f6e4e57-a489-4b36-b093-b93865d3717c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Hypertension",
+   "quote": "For pediatric patients with glomerular filtration rate > 30 mL/min/1.73m ^2, the recommended starting dose is 0.07 mg per kg (up to 5 mg total) taken orally once daily. […] Dosage should be adjusted according to blood pressure response up to a maximum of 0.61 mg per kg (up to 40 mg) once daily.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:lisinopril:prec0",
+   "section": "drug_precaution",
+   "text": "Không khuyến cáo dưới 6 tuổi hoặc khi mức lọc cầu thận dưới 30 mL/phút/1,73 m².",
+   "warning": true,
+   "doc": "spl-9f6e4e57-a489-4b36-b093-b93865d3717c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Hypertension",
+   "quote": "QBRELIS is not recommended in pediatric patients less than 6 years of age or in pediatric patients with glomerular filtration rate < 30 mL/min/1.73m ^2 [see Use in Specific Populations ( 8.4) and Clinical Studies ( 14.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

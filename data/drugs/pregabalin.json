@@ -1,0 +1,69 @@
+{
+ "slug": "pregabalin",
+ "name_vi": "Pregabalin",
+ "name_en": "Pregabalin",
+ "class_vi": "Chống động kinh, giảm đau thần kinh",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-d4734e7d-5079-455e-8ff5-8f4539c998a9",
+ "doses": [
+  {
+   "key": "pregabalin:w0",
+   "indication": "Động kinh khởi phát cục bộ, khởi đầu",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 6204,
+   "weight_min_kg": 0,
+   "weight_max_kg": 30,
+   "age": "Từ 1 tháng, dưới 30 kg",
+   "basis": "PER_DAY",
+   "low": 3.5,
+   "high": 3.5,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 3,
+   "max_daily_per_kg": 14,
+   "max_note": "Tối đa 14 mg/kg/ngày; dưới 4 tuổi chia 3 lần.",
+   "doc": "spl-d4734e7d-5079-455e-8ff5-8f4539c998a9",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Adjunctive Therapy for Partial-Onset Seizures in Patients 1 Month of Age and Older",
+   "quote": "Pediatric patients weighing less than 30 kg | 3.5 mg/kg/day | 14 mg/kg/day | 1 month to less than 4 years of age: 3 divided doses 4 years of age and older: 2 or 3 divided doses",
+   "quote_lang": "en"
+  },
+  {
+   "key": "pregabalin:w30",
+   "indication": "Động kinh khởi phát cục bộ, khởi đầu",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 6204,
+   "weight_min_kg": 30,
+   "weight_max_kg": 150,
+   "age": "Từ 1 tháng, từ 30 kg",
+   "basis": "PER_DAY",
+   "low": 2.5,
+   "high": 2.5,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 3,
+   "max_daily": 600,
+   "max_unit": "mg",
+   "max_note": "Tối đa 10 mg/kg/ngày, không quá 600 mg/ngày.",
+   "doc": "spl-d4734e7d-5079-455e-8ff5-8f4539c998a9",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Adjunctive Therapy for Partial-Onset Seizures in Patients 1 Month of Age and Older",
+   "quote": "Pediatric patients weighing 30 kg or more | 2.5 mg/kg/day | 10 mg/kg/day (not to exceed 600 mg/day) | 2 or 3 divided doses",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:pregabalin:rena0",
+   "section": "drug_renal",
+   "text": "Chưa nghiên cứu ở trẻ em suy thận.",
+   "warning": true,
+   "doc": "spl-d4734e7d-5079-455e-8ff5-8f4539c998a9",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.8 Dosing for Adult Patients with Renal Impairment",
+   "quote": "The use of LYRICA in pediatric patients with compromised renal function has not been studied.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

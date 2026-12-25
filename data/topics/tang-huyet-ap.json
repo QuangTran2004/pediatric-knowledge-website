@@ -1,0 +1,107 @@
+{
+ "slug": "tang-huyet-ap",
+ "kind": "DISEASE",
+ "name_vi": "Tăng huyết áp trẻ em",
+ "name_en": "Hypertension in children",
+ "synonyms_vi": [
+  "tăng huyết áp"
+ ],
+ "synonyms_en": [
+  "hypertension",
+  "high blood pressure",
+  "pediatric hypertension"
+ ],
+ "abbreviations": [
+  "THA"
+ ],
+ "specialties": [
+  "tim-mach-nhi",
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tang-huyet-ap:vc1",
+   "section": "risk",
+   "text": "Tăng huyết áp ở trẻ em là yếu tố nguy cơ của tăng huyết áp và bệnh tim mạch khi trưởng thành.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 76",
+   "page": 76,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:vc5",
+   "section": "warning",
+   "text": "Tăng huyết áp cấp cứu: huyết áp trên bách phân vị 95 cộng 30 mmHg kèm tổn thương cơ quan đích.",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 76",
+   "page": 76,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:vc53",
+   "section": "workup",
+   "dimension": "screening",
+   "text": "Phát hiện sớm bằng đo huyết áp định kỳ.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 81",
+   "page": 81,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:rkhyp3",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Kết quả đo máy bất thường nên được xác nhận, tốt nhất bằng đo tay, với băng quấn đúng cỡ.",
+   "doc": "rch-hypertension-in-children-and-adolescents",
+   "locator": "Hypertension in children and adolescents › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:rkhyp2",
+   "section": "prevention",
+   "dimension": "screening",
+   "text": "Đo huyết áp hằng năm cho trẻ khỏe mạnh.",
+   "doc": "rch-hypertension-in-children-and-adolescents",
+   "locator": "Hypertension in children and adolescents › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:rkhyp0",
+   "section": "warning",
+   "text": "Tăng huyết áp nặng phải hội chẩn và xử trí khẩn; kèm bệnh não là cấp cứu.",
+   "warning": true,
+   "doc": "rch-hypertension-in-children-and-adolescents",
+   "locator": "Hypertension in children and adolescents › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 76,
+   "to": 82
+  }
+ ]
+}

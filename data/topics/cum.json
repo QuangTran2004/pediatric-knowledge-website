@@ -1,0 +1,456 @@
+{
+ "slug": "cum",
+ "kind": "DISEASE",
+ "name_vi": "Cúm",
+ "name_en": "Influenza",
+ "synonyms_vi": [
+  "cúm mùa"
+ ],
+ "synonyms_en": [
+  "flu",
+  "seasonal influenza"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "cum:sev.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Cúm nhẹ: chỉ có triệu chứng đường hô hấp trên. Cúm nặng: có suy hô hấp (khó thở, thở nhanh, thở gắng sức hoặc cần hỗ trợ để SpO₂ trên 95%), hoặc rối loạn tri giác, sốc, suy đa cơ quan.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 7 · II. CHẨN ĐOÁN › 2. Cận lâm sàng › 2.3. Phân độ lâm sàng bệnh",
+   "page": 7,
+   "quote": "Cúm nhẹ: Người bệnh chỉ có triệu chứng của đường hô hấp trên, không có bất kỳ biểu hiện nào của cúm nặng. […] Biểu hiện suy hô hấp: Khó thở, thở nhanh, thở gắng sức hoặc cần hỗ trợ hô hấp để đảm bảo mục tiêu SpO2 > 95%. […] Biểu hiện suy các cơ quan khác: rối loạn tri giác, sốc, hoặc suy đa cơ quan khác.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Ca nghi ngờ: triệu chứng viêm đường hô hấp cấp kèm yếu tố dịch tễ. Ca xác định: ca nghi ngờ có test nhanh, RT-PCR hoặc multiplex-PCR dương tính.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 8 · II. CHẨN ĐOÁN › 2. Cận lâm sàng › 2.4. Chẩn đoán › 2.4.1. Ca bệnh nghi ngờ",
+   "page": 8,
+   "quote": "Biểu hiện triệu chứng viêm đường hô hấp cấp, hoặc có biểu hiện suy hô hấp tiến triển nhanh và có yếu tố dịch tễ […] Ca bệnh nghi ngờ có kết quả xét nghiệm phát hiện vi rút cúm dương tính bằng kỹ thuật test nhanh, RT-PCR, Multiplex-PCR.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:def.byt",
+   "section": "definition",
+   "text": "Cúm mùa là nhiễm trùng hô hấp cấp tính do các chủng virus cúm đang lưu hành (A/H1N1, A/H3N2, B), lây chủ yếu qua giọt bắn hoặc tiếp xúc với bề mặt nhiễm virus.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 6 · I. ĐẠI CƯƠNG",
+   "page": 6,
+   "quote": "Cúm mùa (Seasonal Influenza) là một bệnh nhiễm trùng hô hấp cấp tính do những chủng vi rút cúm đang lưu hành (A/H1N1; A/H3N2; B) gây ra. Bệnh lây truyền qua đường hô hấp, chủ yếu qua giọt bắn hô hấp hoặc qua tiếp xúc với các bề mặt bị nhiễm vi rút.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:epi.byt",
+   "section": "epidemiology",
+   "text": "Bệnh xảy ra quanh năm, thường tăng cao vào mùa đông xuân.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 6 · I. ĐẠI CƯƠNG",
+   "page": 6,
+   "quote": "Bệnh xảy ra quanh năm nhưng thường tăng cao vào mùa đông xuân.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:ox.byt",
+   "section": "nonpharm",
+   "dimension": "respiratory_support",
+   "text": "Từ oxy gọng đến mặt nạ túi; không đáp ứng thì oxy dòng cao hoặc thở máy không xâm nhập, rồi thở máy xâm nhập.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 10 · III. ĐIỀU TRỊ › 2. Điều trị cụ thể › 2.3. Các liệu pháp điều trị hỗ trợ người bệnh cúm mùa nặng",
+   "page": 10,
+   "quote": "Liệu pháp oxy: từ oxy gọng đến oxy mask túi tùy theo mức độ giảm oxy máu và đáp ứng […] Thở máy oxy dòng cao (HFNC), thở máy không xâm nhập cho người bệnh không đáp ứng liệu pháp oxy đơn thuần. […] Thở máy xâm nhập: Khi người bệnh không đáp ứng với thở máy oxy dòng cao, thở máy không xâm nhập",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:ind.byt",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Dùng thuốc kháng virus càng sớm càng tốt khi nghi ngờ hoặc khẳng định cúm nặng, và khi cúm nhẹ kèm yếu tố nguy cơ bị cúm nặng.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 8 · III. ĐIỀU TRỊ › 2. Điều trị cụ thể › 2.1. Sử dụng thuốc kháng vi rút cúm mùa",
+   "page": 8,
+   "quote": "Sử dụng thuốc kháng vi rút càng sớm càng tốt trong các trường hợp: […] nghi ngờ hoặc khẳng định nhiễm cúm nặng […] Người bệnh cúm mức nhẹ nhưng có kèm theo yếu tố nguy cơ bị cúm nặng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:drug.byt",
+   "section": "pharm",
+   "dimension": "antiviral",
+   "text": "Oseltamivir là lựa chọn đầu tay. Không có oseltamivir thì có thể dùng baloxavir hoặc zanamivir. Cúm nặng có suy giảm miễn dịch: oseltamivir có thể dùng đến 10 ngày.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 8 · III. ĐIỀU TRỊ › 2. Điều trị cụ thể › 2.1. Sử dụng thuốc kháng vi rút cúm mùa",
+   "page": 8,
+   "quote": "Oseltamivir là lựa chọn đầu tay nên được sử dụng. […] Nếu không có Oseltamivir, có thể sử dụng thuốc kháng vi rút Baloxavir hoặc Zanamivir […] Thuốc Oseltamivir có thể dùng đến 10 ngày ở người bệnh cúm nặng và có suy giảm miễn dịch.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:abx.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Không khuyến cáo kháng sinh cho cúm nhẹ. Có thể dùng theo kinh nghiệm khi cúm nặng hoặc nghi bội nhiễm; nên lấy bệnh phẩm nuôi cấy trước.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 10 · III. ĐIỀU TRỊ › 2. Điều trị cụ thể › 2.1. Sử dụng thuốc kháng vi rút cúm mùa",
+   "page": 10,
+   "quote": "Không khuyến cáo sử dụng kháng sinh cho người bệnh nghi ngờ hoặc khẳng định nhiễm cúm nhẹ. […] Có thể sử dụng kháng sinh theo kinh nghiệm trong trường hợp người bệnh có biểu hiện nghi ngờ hoặc khẳng định nhiễm cúm nặng và/hoặc nghi ngờ bội nhiễm vi khuẩn hoặc nấm. […] Nên lấy các bệnh phẩm phù hợp để nuôi cấy phân lập căn nguyên vi khuẩn trước khi dùng kháng sinh.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:ster.byt",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Không dùng corticosteroid thường quy; nếu vẫn cần thì hội chẩn chuyên khoa và ghi rõ lý do.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 11 · III. ĐIỀU TRỊ › 2. Điều trị cụ thể › 2.3. Các liệu pháp điều trị hỗ trợ người bệnh cúm mùa nặng",
+   "page": 11,
+   "quote": "Không sử dụng các thuốc corticosteroid thường quy cho người bệnh nhiễm cúm. […] Hội chẩn chuyên khoa trong trường hợp vẫn cần dùng thuốc corticoid và ghi rõ lý do chỉ định.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:prev.byt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Tiêm vắc xin cúm mùa theo hướng dẫn của Bộ Y tế; đeo khẩu trang, vệ sinh tay và bề mặt.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 11 · IV. DỰ PHÒNG BỆNH CÚM MÙA. › 1. Tiêm phòng cúm mùa.",
+   "page": 11,
+   "quote": "Thực hiện tiêm vắc xin phòng ngừa bệnh cúm mùa theo hướng dẫn của Bộ Y tế. […] sử dụng khẩu trang, về sinh bàn tay và bề mặt ô nhiễm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:prog.byt",
+   "section": "prognosis",
+   "text": "Phần lớn chỉ sốt 3 đến 5 ngày rồi tự hồi phục, ho có thể kéo dài hơn; một số tiến triển thành cúm nặng.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 6 · II. CHẨN ĐOÁN › 1. Bệnh cảnh lâm sàng:",
+   "page": 6,
+   "quote": "Phần lớn các người bệnh nhiễm cúm mùa chỉ sốt trong 3 đến 5 ngày, ho có thể kéo dài hơn và tự hồi phục. Tuy nhiên một số người bệnh có thể tiến triển thành cúm nặng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:risk.byt",
+   "section": "risk",
+   "text": "Nguy cơ cúm nặng ở trẻ em: dưới 5 tuổi, nhất là dưới 2 tuổi; suy giảm miễn dịch; bệnh nền tim mạch, phổi, thận, gan, tiểu đường.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 8 · II. CHẨN ĐOÁN › 2. Cận lâm sàng › 2.3. Phân độ lâm sàng bệnh",
+   "page": 8,
+   "quote": "Có tình trạng suy giảm miễn dịch. […] Có bệnh nền: Bệnh tim mạch mãn tính, Bệnh phổi mãn tính, Suy thận, Xơ gan, tiểu đường […] Trẻ em < 5 tuổi (nhất là < 2 tuổi).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:sym.byt",
+   "section": "symptoms",
+   "text": "Ủ bệnh thường 1 đến 4 ngày. Khởi phát đột ngột với sốt, ớn lạnh, đau đầu, đau cơ, mệt mỏi, ho khan, đau họng, chảy mũi. Trẻ em có thể buồn nôn, nôn hoặc tiêu chảy.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 6 · II. CHẨN ĐOÁN › 1. Bệnh cảnh lâm sàng:",
+   "page": 6,
+   "quote": "Thời gian ủ bệnh thường từ 1 đến 4 ngày. […] Khởi phát thường đột ngột với sốt, ớn lạnh, đau đầu, đau cơ, mệt mỏi. […] Ho khan, đau họng, nghẹt mũi hoặc chảy nước mũi. […] Ở trẻ em có thể gặp triệu chứng buồn nôn, nôn, hoặc tiêu chảy.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:warn.byt",
+   "section": "warning",
+   "text": "Đau tức ngực, khó thở tăng dần là dấu hiệu viêm phổi; có thể tiến triển nhanh thành suy hô hấp cấp, sốc và suy đa cơ quan.",
+   "warning": true,
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 6 · II. CHẨN ĐOÁN › 1. Bệnh cảnh lâm sàng: › 1.2. Biểu hiện nặng của bệnh",
+   "page": 6,
+   "quote": "Biểu hiện viêm phổi: Đau tức ngực khó thở tăng dần. Có thể có biểu hiện tình trạng suy hô hấp cấp tiến triển nhanh, thậm chí biểu hiện sốc và suy đa cơ quan nếu không được phát hiện và điều trị kịp thời.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:asp.byt",
+   "section": "warning",
+   "dimension": "antipyretic",
+   "text": "Không dùng thuốc hạ sốt có aspirin: ở người bệnh cúm có thể dẫn đến hội chứng Reye, đe dọa tính mạng.",
+   "warning": true,
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 10 · III. ĐIỀU TRỊ › 2. Điều trị cụ thể › 2.1. Sử dụng thuốc kháng vi rút cúm mùa",
+   "page": 10,
+   "quote": "không dùng thuốc hạ sốt giảm đau có chứa Aspirin vì sử dụng Aspririn ở người bệnh cúm có thể dẫn đến hội chứng Reye có nguy cơ đe dọa tính mạng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:test.byt",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Test nhanh để sàng lọc khi có yếu tố nguy cơ hoặc nghi ngờ; RT-PCR hoặc multiplex-PCR để xác định. X-quang hoặc CT ngực khi nghi viêm phổi hoặc suy hô hấp.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 7 · II. CHẨN ĐOÁN › 2. Cận lâm sàng › 2.1. Xét nghiệm vi sinh chẩn đoán cúm mùa",
+   "page": 7,
+   "quote": "Người bệnh có yếu tố nguy cơ hoặc biểu hiện nghi ngờ nhiễm cúm: Sử dụng test nhanh để sàng lọc. […] có thể sử dụng: RT-PCR hoặc Multiplex-PCR. […] X-quang phổi hoặc chụp cắt lớp vi tính lồng ngực: Chỉ định khi có biểu hiện nghi ngờ có viêm phổi hoặc có tình trạng suy hô hấp.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:ind.aap",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Khuyến cáo cho trẻ nghi hoặc đã xác định cúm mà nhập viện, bệnh nặng hoặc đang tiến triển; nên đề nghị cho trẻ ngoại trú có nguy cơ cao. Bắt đầu sớm nhất có thể, bất kể đã bệnh bao lâu. Là một lựa chọn cho mọi trẻ ngoại trú khác.",
+   "doc": "pmid-42572140",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:drug.who",
+   "section": "pharm",
+   "dimension": "antiviral",
+   "text": "WHO khuyến cáo có điều kiện điều trị trong vòng 48 giờ từ khi khởi phát: oseltamivir cho bệnh nặng, baloxavir cho bệnh chưa nặng nhưng có nguy cơ cao tiến triển nặng.",
+   "strength": "CONDITIONAL",
+   "doc": "pmid-41760115",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:abx.who",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "WHO khuyến cáo mạnh không dùng kháng sinh cho cúm chưa nặng.",
+   "strength": "STRONG",
+   "doc": "pmid-41760115",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:ster.who",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "WHO khuyến cáo có điều kiện không dùng corticosteroid cho cúm nặng.",
+   "strength": "CONDITIONAL",
+   "doc": "pmid-41760115",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:prev.aap",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Tiêm vắc xin cúm hằng năm cho mọi trẻ từ 6 tháng tuổi không có chống chỉ định, càng sớm càng tốt trong mùa.",
+   "doc": "pmid-42572140",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:sym.rch",
+   "section": "age_presentation",
+   "text": "Trẻ nhỏ ít có dấu hiệu hô hấp hơn, nhưng dễ co giật do sốt, triệu chứng tiêu hóa và bệnh nặng hơn.",
+   "doc": "rch-influenza",
+   "locator": "Influenza › Assessment › Clinical features of uncomplicated influenza",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:comp.rch",
+   "section": "complications",
+   "text": "Viêm phổi, bội nhiễm vi khuẩn (nhất là tụ cầu vàng và phế cầu), suy hô hấp, bệnh não hoặc viêm não, Guillain-Barré, tiêu cơ vân, viêm cơ tim, hội chứng Reye.",
+   "doc": "rch-influenza",
+   "locator": "Influenza › Assessment › Clinical features of severe influenza, consider treatment (see flowchart)",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:inf.rch",
+   "section": "epidemiology",
+   "text": "Ủ bệnh 1–4 ngày, trung bình 2 ngày. Lây từ 24 giờ trước khi có triệu chứng đến 4–7 ngày của bệnh; có thể kéo dài ở trẻ nhỏ hoặc suy giảm miễn dịch.",
+   "doc": "rch-influenza",
+   "locator": "Influenza › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:ind.rch",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Trẻ nhập viện có yếu tố nguy cơ hoặc dấu hiệu bệnh nặng: bắt đầu oseltamivir theo kinh nghiệm. Hiệu quả nhất trong 48 giờ đầu; có thể còn lợi ích đến 7 ngày.",
+   "doc": "rch-influenza",
+   "locator": "Influenza › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:risk.rch",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ bệnh nặng gồm bệnh mạn tính nặng (thần kinh, hô hấp, tim, huyết học, gan, thận, đái tháo đường), béo phì, trisomy 21, bệnh thần kinh cơ, sinh non dưới 37 tuần, ức chế miễn dịch, dùng aspirin dài ngày.",
+   "doc": "rch-influenza",
+   "locator": "Influenza › Assessment › Risk factors for severe disease, consider treatment (see flowchart)",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:warn.rch",
+   "section": "warning",
+   "text": "PCR cúm dương tính ở trẻ không khỏe không loại trừ nhiễm khuẩn nặng cùng tồn tại hoặc thứ phát.",
+   "warning": true,
+   "doc": "rch-influenza",
+   "locator": "Influenza › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:test.rch",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Trẻ có hội chứng giống cúm mức nhẹ không cần xét nghiệm tìm virus; cân nhắc khi kết quả làm thay đổi điều trị.",
+   "doc": "rch-influenza",
+   "locator": "Influenza › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Các nguồn cùng ưu tiên trẻ bệnh nặng hoặc có nguy cơ. AAP mở rộng hơn: thuốc kháng virus là một lựa chọn cho mọi trẻ ngoại trú mắc cúm.",
+   "dim": "treatment_indication"
+  },
+  {
+   "vi": "Việt Nam chọn oseltamivir trước, baloxavir thay thế khi không có. WHO chọn oseltamivir cho bệnh nặng và baloxavir cho bệnh chưa nặng nhưng nguy cơ cao.",
+   "dim": "antiviral"
+  },
+  {
+   "vi": "Thống nhất: không dùng kháng sinh cho cúm nhẹ.",
+   "dim": "antibiotic"
+  },
+  {
+   "vi": "Thống nhất: không dùng thường quy.",
+   "dim": "corticosteroid"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sot",
+   "kind": "SYMPTOM",
+   "vi": "Sốt",
+   "en": "Fever",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "ho",
+   "kind": "SYMPTOM",
+   "vi": "Ho",
+   "en": "Cough",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "non",
+   "kind": "SYMPTOM",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-co-tim",
+   "kind": "DISEASE",
+   "vi": "Viêm cơ tim",
+   "en": "Myocarditis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "hoi-chung-guillain-barre",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng Guillain-Barré",
+   "en": "Guillain-Barré syndrome",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "oseltamivir",
+   "kind": "DRUG",
+   "vi": "Oseltamivir",
+   "en": "Oseltamivir",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "baloxavir",
+   "kind": "DRUG",
+   "vi": "Baloxavir marboxil",
+   "en": "Baloxavir marboxil",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "zanamivir",
+   "kind": "DRUG",
+   "vi": "Zanamivir",
+   "en": "Zanamivir",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "slug": "tiem-chung",
+   "kind": "VACCINE",
+   "vi": "Tiêm chủng",
+   "en": "Vaccination",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "viem-tai-giua-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm tai giữa cấp",
+   "en": "Acute otitis media",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "co-giat-do-sot",
+   "kind": "DISEASE",
+   "vi": "Co giật do sốt",
+   "en": "Febrile seizures",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 496,
+   "to": 499
+  },
+  {
+   "doc": "qd-byt-5642-2015",
+   "from": 49,
+   "to": 54
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 231,
+   "to": 234
+  }
+ ]
+}

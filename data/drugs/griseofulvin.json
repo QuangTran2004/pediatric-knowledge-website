@@ -1,0 +1,89 @@
+{
+ "slug": "griseofulvin",
+ "name_vi": "Griseofulvin",
+ "name_en": "Griseofulvin",
+ "class_vi": "Kháng nấm da",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "label": "spl-af318d5d-cc39-4a63-a590-b87c50f2694f",
+ "doses": [
+  {
+   "key": "griseofulvin:std",
+   "indication": "Nấm da, tóc, móng",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "age": "Trên 2 tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 10,
+   "unit": "mg/kg",
+   "max_note": "Trẻ trên 50 pound: 250–500 mg mỗi ngày.",
+   "doc": "spl-af318d5d-cc39-4a63-a590-b87c50f2694f",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Pediatric patients (older than 2 years): A dosage of 10 mg/kg daily is usually adequate (pediatric patients from 30 to 50 lbs, 125 mg to 250 mg daily; pediatric patients over 50 lbs, 250 mg to 500 mg daily, in divided doses).",
+   "quote_lang": "en"
+  },
+  {
+   "key": "griseofulvin:vnda",
+   "indication": "Nấm da lan rộng hoặc không đáp ứng thuốc bôi",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 15,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "2–4 tuần",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 79 · BỆNH DA DO NẤM SỢI › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.2. Điều trị toàn thân",
+   "page": 79,
+   "quote": "Thuốc: Griseofulvin | Liều người lớn: 500-1000mg/ngày x 2-4 tuần, hoặc 375-500mg/ngày x 2-4 tuần Kéo dài thời gian sử dụng lên 4-8 tuần trong trường hợp nấm bàn tay, bàn chân | Liều trẻ em: 15-20mg/kg/ngày x 2-4 tuần",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "griseofulvin:vntoc",
+   "indication": "Nấm tóc",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_note": "Có thể cần đến 25 mg/kg/ngày khi nghi kháng thuốc; văn bản không nêu trần theo mg.",
+   "duration": "6–12 tuần",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 90 · NẤM DA ĐẦU, NẤM RÂU, NẤM TÓC › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.2. Điều trị toàn thân",
+   "page": 90,
+   "quote": "Thuốc: Griseofulvin | Liều người lớn: 10-20 mg/kg/ngày x 6-8 tuần. | Liều trẻ em: 10-20mg/kg/ngày x 6-12 tuần […] Có thể cần sử dụng liều lên tới 25 mg/kg/ngày trong thời gian dài hơn khoảng 12 tuần đối với những trường hợp nghi ngờ kháng thuốc",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:griseofulvin:cont1",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi có porphyrin, suy tế bào gan hoặc quá mẫn.",
+   "warning": true,
+   "doc": "spl-af318d5d-cc39-4a63-a590-b87c50f2694f",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Griseofulvin is contraindicated in patients with porphyria or hepatocellular failure, and in individuals with a history of hypersensitivity to griseofulvin.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:griseofulvin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Thời gian điều trị: nấm da đầu 4–6 tuần, nấm thân 2–4 tuần.",
+   "doc": "spl-af318d5d-cc39-4a63-a590-b87c50f2694f",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Representative treatment periods are tinea capitis, 4 to 6 weeks; tinea corporis, 2 to 4 weeks; tinea pedis, 4 to 8 weeks; tinea unguium-depending on rate of growth-fingernails, at least 4 months; toenails, at least 6 months.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

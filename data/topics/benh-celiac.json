@@ -1,0 +1,80 @@
+{
+ "slug": "benh-celiac",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh celiac",
+ "name_en": "Celiac disease",
+ "synonyms_en": [
+  "coeliac disease",
+  "gluten-sensitive enteropathy"
+ ],
+ "specialties": [
+  "tieu-hoa-nhi",
+  "di-ung-mien-dich"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "benh-celiac:ab17201",
+   "section": "clinical",
+   "text": "Biểu hiện tiêu hóa (tiêu chảy, kém hấp thu, đau và chướng bụng, nôn, sụt cân) và/hoặc ngoài tiêu hóa rất đa dạng như thiếu máu thiếu sắt.",
+   "doc": "pmid-20301720",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:ab17204",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán khi huyết thanh học dương tính trong lúc vẫn ăn gluten, kèm mô bệnh học đặc trưng trên sinh thiết ruột non.",
+   "doc": "pmid-20301720",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:ab17200",
+   "section": "definition",
+   "text": "Bệnh tự miễn toàn thân ở người có cơ địa di truyền, do đáp ứng với gluten trong thức ăn.",
+   "doc": "pmid-20301720",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:ab172011",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Theo dõi huyết thanh học đến khi về bình thường; khám và đánh giá tăng trưởng, dinh dưỡng hằng năm hoặc khi cần.",
+   "doc": "pmid-20301720",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-celiac:ab17208",
+   "section": "nonpharm",
+   "dimension": "preferred_treatment",
+   "text": "Chế độ ăn không gluten nghiêm ngặt suốt đời: tránh lúa mì, lúa mạch đen và đại mạch.",
+   "doc": "pmid-20301720",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "thieu-mau-thieu-sat",
+   "kind": "DISEASE",
+   "vi": "Thiếu máu thiếu sắt",
+   "en": "Iron deficiency anemia",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "dai-thao-duong-typ-1",
+   "kind": "DISEASE",
+   "vi": "Đái tháo đường týp 1",
+   "en": "Type 1 diabetes mellitus",
+   "curated": true
+  }
+ ]
+}

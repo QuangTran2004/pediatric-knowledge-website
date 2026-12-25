@@ -1,0 +1,792 @@
+{
+ "slug": "u-xo-than-kinh-typ-1",
+ "kind": "DISEASE",
+ "name_vi": "U xơ thần kinh typ 1",
+ "name_en": "Neurofibromatosis type 1",
+ "synonyms_en": [
+  "Nonmosaic NF1",
+  "Von Recklinghausen disease",
+  "Nonmosaic neurofibromatosis type 1"
+ ],
+ "abbreviations": [
+  "NF1"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi",
+  "benh-hiem",
+  "da-lieu-nhi"
+ ],
+ "codes": {
+  "orpha": "636",
+  "omim": [
+   "162200",
+   "162210",
+   "613675"
+  ],
+  "icd10": [
+   "Q85.0"
+  ],
+  "mesh": [
+   "D009456"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "24.46",
+   "where": "FINLAND",
+   "sources": [
+    "PMID:29215653"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "36.65",
+   "where": "UNITED STATES",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "21.0",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:2511318",
+    "PMID:20082463"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "33.3",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:20301288"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "47.5",
+   "where": "NEW ZEALAND",
+   "sources": [
+    "PMID:2518509"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "21.3",
+   "where": "Europe",
+   "sources": [
+    "PMID:20082463",
+    "PMID:2511318",
+    "PMID:6807042",
+    "PMID:10991696"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "36.9",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:20082463"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "6.7",
+   "where": "CANADA",
+   "sources": [
+    "PMID:1685193"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "20.0",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:6807042"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "50.0",
+   "where": "FINLAND",
+   "sources": [
+    "PMID:25354145"
+   ]
+  }
+ ],
+ "onset": [
+  "Infancy",
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Autosomal dominant"
+ ],
+ "definition": "Neurofibromatosis type 1 (NF1) is a clinically heterogeneous, neurocutaneous genetic disorder characterized by café-au-lait spots, iris Lisch nodules, axillary and inguinal freckling, and multiple neurofibromas.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "u-xo-than-kinh-typ-1:vb0",
+   "section": "definition",
+   "text": "U xơ thần kinh là bệnh di truyền trội trên nhiễm sắc thể, ảnh hưởng đến thần kinh, da và xương.",
+   "doc": "qd-byt-3108-2015",
+   "locator": "tr. 149",
+   "page": 149,
+   "quote": "U xơ thần kinh là bệnh di truyền trội trên nhiễm sắc thể, ảnh hưởng đến thần kinh, da và xương",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-xo-than-kinh-typ-1:ab12880",
+   "section": "clinical",
+   "text": "Nhiều dát cà phê sữa, tàn nhang vùng nếp gấp, nhiều u xơ thần kinh ở da, và khó khăn học tập hoặc hành vi.",
+   "doc": "pmid-20301288",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-xo-than-kinh-typ-1:ab12881",
+   "section": "clinical",
+   "text": "Khoảng một nửa có u xơ thần kinh dạng đám rối, phần lớn ở sâu và không nghi ngờ được trên lâm sàng.",
+   "doc": "pmid-20301288",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-xo-than-kinh-typ-1:ab12884",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán khi có từ hai dấu hiệu lâm sàng đặc trưng, hoặc một dấu hiệu kèm biến thể gây bệnh của gen NF1.",
+   "doc": "pmid-20301288",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-xo-than-kinh-typ-1:ab128820",
+   "section": "genetics",
+   "text": "Di truyền trội trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301288",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-xo-than-kinh-typ-1:ab128816",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Khám hằng năm với bác sĩ hiểu bệnh; trẻ em khám mắt hằng năm, đánh giá phát triển và đo huyết áp đều đặn.",
+   "doc": "pmid-20301288",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-xo-than-kinh-typ-1:ab128815",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Selumetinib hoặc mirdametinib có thể thu nhỏ và giảm triệu chứng u xơ dạng đám rối không mổ được (câu trích không nêu liều).",
+   "doc": "pmid-20301288",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002650",
+   "kind": "PHENOTYPE",
+   "vi": "Vẹo cột sống",
+   "en": "Scoliosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000256",
+   "kind": "PHENOTYPE",
+   "vi": "Đầu to",
+   "en": "Macrocephaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002808",
+   "kind": "PHENOTYPE",
+   "vi": "Gù cột sống",
+   "en": "Kyphosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000826",
+   "kind": "PHENOTYPE",
+   "en": "Precocious puberty",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001251",
+   "kind": "PHENOTYPE",
+   "vi": "Thất điều",
+   "en": "Ataxia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002167",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of speech or vocalization",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000938",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm mật độ xương",
+   "en": "Osteopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000238",
+   "kind": "PHENOTYPE",
+   "vi": "Não úng thủy",
+   "en": "Hydrocephalus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000365",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thính lực",
+   "en": "Hearing impairment",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007957",
+   "kind": "PHENOTYPE",
+   "vi": "Đục giác mạc",
+   "en": "Corneal opacity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002652",
+   "kind": "PHENOTYPE",
+   "vi": "Loạn sản xương",
+   "en": "Skeletal dysplasia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000518",
+   "kind": "PHENOTYPE",
+   "vi": "Đục thủy tinh thể",
+   "en": "Cataract",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001387",
+   "kind": "PHENOTYPE",
+   "vi": "Cứng khớp",
+   "en": "Joint stiffness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000505",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thị lực",
+   "en": "Visual impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004322",
+   "kind": "PHENOTYPE",
+   "vi": "Tầm vóc thấp",
+   "en": "Short stature",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007703",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of retinal pigmentation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000823",
+   "kind": "PHENOTYPE",
+   "vi": "Dậy thì muộn",
+   "en": "Delayed puberty",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001256",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ nhẹ",
+   "en": "Intellectual disability, mild",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000707",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the nervous system",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002086",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the respiratory system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002857",
+   "kind": "PHENOTYPE",
+   "vi": "Chân chữ X",
+   "en": "Genu valgum",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003272",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the hip bone",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000512",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal electroretinogram",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003401",
+   "kind": "PHENOTYPE",
+   "vi": "Dị cảm",
+   "en": "Paresthesia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000028",
+   "kind": "PHENOTYPE",
+   "vi": "Tinh hoàn không xuống bìu",
+   "en": "Cryptorchidism",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007018",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn tăng động giảm chú ý",
+   "en": "Attention deficit hyperactivity disorder",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000995",
+   "kind": "PHENOTYPE",
+   "en": "Melanocytic nevus",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001328",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn học tập đặc hiệu",
+   "en": "Specific learning disability",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000545",
+   "kind": "PHENOTYPE",
+   "vi": "Cận thị",
+   "en": "Myopia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002354",
+   "kind": "PHENOTYPE",
+   "en": "Memory impairment",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001012",
+   "kind": "PHENOTYPE",
+   "en": "Multiple lipomas",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008069",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the skin",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000729",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi tự kỷ",
+   "en": "Autistic behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001482",
+   "kind": "PHENOTYPE",
+   "vi": "Nốt dưới da",
+   "en": "Subcutaneous nodule",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000478",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the eye",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002664",
+   "kind": "PHENOTYPE",
+   "vi": "Khối u",
+   "en": "Neoplasm",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007565",
+   "kind": "PHENOTYPE",
+   "en": "Multiple cafe-au-lait spots",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007378",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the gastrointestinal tract",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009592",
+   "kind": "PHENOTYPE",
+   "en": "Astrocytoma",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000501",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng nhãn áp",
+   "en": "Glaucoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000504",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of vision",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000567",
+   "kind": "PHENOTYPE",
+   "en": "Chorioretinal coloboma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001909",
+   "kind": "PHENOTYPE",
+   "en": "Leukemia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002858",
+   "kind": "PHENOTYPE",
+   "en": "Meningioma",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002666",
+   "kind": "PHENOTYPE",
+   "en": "Pheochromocytoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100570",
+   "kind": "PHENOTYPE",
+   "en": "Carcinoid tumor",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002859",
+   "kind": "PHENOTYPE",
+   "en": "Rhabdomyosarcoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001100",
+   "kind": "PHENOTYPE",
+   "en": "Heterochromia iridis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000520",
+   "kind": "PHENOTYPE",
+   "vi": "Lồi mắt",
+   "en": "Proptosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002757",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent fractures",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000492",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal eyelid morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001053",
+   "kind": "PHENOTYPE",
+   "vi": "Dát giảm sắc tố",
+   "en": "Hypopigmented skin patches",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012733",
+   "kind": "PHENOTYPE",
+   "en": "Macule",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100545",
+   "kind": "PHENOTYPE",
+   "en": "Arterial stenosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002970",
+   "kind": "PHENOTYPE",
+   "en": "Genu varum",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032316",
+   "kind": "PHENOTYPE",
+   "en": "Family history",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009734",
+   "kind": "PHENOTYPE",
+   "en": "Optic nerve glioma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011362",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal hair quantity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009732",
+   "kind": "PHENOTYPE",
+   "en": "Plexiform neurofibroma",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100242",
+   "kind": "PHENOTYPE",
+   "en": "Sarcoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100013",
+   "kind": "PHENOTYPE",
+   "en": "Neoplasm of the breast",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000098",
+   "kind": "PHENOTYPE",
+   "en": "Tall stature",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007440",
+   "kind": "PHENOTYPE",
+   "en": "Generalized hyperpigmentation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000997",
+   "kind": "PHENOTYPE",
+   "en": "Axillary freckling",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100723",
+   "kind": "PHENOTYPE",
+   "en": "Gastrointestinal stroma tumor",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009735",
+   "kind": "PHENOTYPE",
+   "en": "Spinal neurofibromas",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000818",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the endocrine system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030052",
+   "kind": "PHENOTYPE",
+   "en": "Inguinal freckling",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009737",
+   "kind": "PHENOTYPE",
+   "en": "Lisch nodules",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005506",
+   "kind": "PHENOTYPE",
+   "en": "Chronic myelogenous leukemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010935",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the upper urinary tract",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000924",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the skeletal system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000364",
+   "kind": "PHENOTYPE",
+   "en": "Hearing abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010786",
+   "kind": "PHENOTYPE",
+   "en": "Urinary tract neoplasm",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003100",
+   "kind": "PHENOTYPE",
+   "en": "Slender long bone",
+   "frequency": "Frequent (79-30%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 383,
+   "to": 385
+  },
+  {
+   "doc": "qd-byt-3108-2015",
+   "from": 149,
+   "to": 150
+  }
+ ]
+}

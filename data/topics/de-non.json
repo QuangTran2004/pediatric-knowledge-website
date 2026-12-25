@@ -1,0 +1,170 @@
+{
+ "slug": "de-non",
+ "kind": "PROGNOSTIC",
+ "name_vi": "Tiền sử đẻ non",
+ "name_en": "Prematurity",
+ "synonyms_vi": [
+  "đẻ non",
+  "sinh non",
+  "non tháng"
+ ],
+ "synonyms_en": [
+  "preterm",
+  "premature birth"
+ ],
+ "specialties": [
+  "so-sinh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "de-non:vn10_3_4_5_6",
+   "section": "classification",
+   "dimension": "diagnostic_criteria",
+   "text": "Non tháng muộn 34 tuần đến 36 tuần 6 ngày; vừa 32 tuần đến 33 tuần 6 ngày; rất non 28 tuần đến 31 tuần 6 ngày; cực non dưới 28 tuần.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 112",
+   "page": 112,
+   "quote": "Non tháng muộn: từ 34 tuần 0 ngày đến 36 tuần 6 ngày […] Non tháng vừa: từ 32 tuần 0 ngày đến 33 tuần 6 ngày […] Rất non tháng: từ 28 tuần 0 ngày đến 31 tuần 6 ngày […] Cực non tháng: dưới 28 tuần Dựa theo cân nặng lúc sinh, trẻ đẻ non được phân thành các nhóm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "de-non:vn10_50",
+   "section": "nonpharm",
+   "dimension": "respiratory_support",
+   "text": "Dưới 32 tuần: xem xét CPAP ngay trong khi da kề da với mẹ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 115",
+   "page": 115,
+   "quote": "Đối với nhóm trẻ <32 tuần, xem xét hỗ trợ CPAP ngay trong khi da kề da mẹ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "de-non:vn10_75",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Dưới 32 tuần cần hồi sức: có thể dùng túi hoặc tấm đắp ni lông để giữ ấm.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 116",
+   "page": 116,
+   "quote": "Đối với trẻ sinh non dưới 32 tuần cần hồi sức ngay sau đẻ, có thể sử dụng túi ni lông, tấm đắp ni lông để giữ ấm tăng cường cho trẻ khi hồi sức trên giường sưởi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "de-non:vn10_88",
+   "section": "pharm",
+   "dimension": "caffeine",
+   "text": "Cafein cho mọi trẻ đến 30 tuần, bắt đầu trong vòng 2 giờ sau sinh để dự phòng ngừng thở.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 116",
+   "page": 116,
+   "quote": "Tất cả các trẻ: ≤30 tuần: bắt đầu cho trong vòng 2 giờ sau sinh để dự phòng cơn ngừng thở",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "de-non:vn10_105_106",
+   "section": "pharm",
+   "dimension": "iron",
+   "text": "Sắt nguyên tố 2–4 mg/kg/ngày cho trẻ non tháng hoặc nhẹ cân bú sữa mẹ không nhận sắt từ nguồn khác. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 117",
+   "page": 117,
+   "quote": "Bổ sung sắt: Cần bổ sung sắt qua đường ruột cho trẻ đẻ non hoặc nhẹ cân bú sữa mẹ không nhận được sắt từ nguồn khác. (Khuyến cáo mạnh, bằng chứng mức độ trung bình theo WHO-2022) […] Liều 2–4 mg/kg/ngày sắt nguyên tố",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "de-non:vn10_28",
+   "section": "prevention",
+   "dimension": "antenatal_steroid",
+   "text": "Corticoid trước sinh cho sản phụ có nguy cơ đẻ non từ 24 đến 34 tuần.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 114",
+   "page": 114,
+   "quote": "Liệu pháp corticoid trước sinh áp dụng cho những sản phụ có nguy cơ đẻ non với tuổi thai từ 24 đến 34 tuần, khi có đủ các điều kiện sau",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "suy-dinh-duong-cap",
+   "kind": "DISEASE",
+   "vi": "Suy dinh dưỡng cấp tính",
+   "en": "Acute malnutrition",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "nhiem-khuan-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết sơ sinh",
+   "en": "Neonatal sepsis",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "thieu-mau-thieu-sat",
+   "kind": "DISEASE",
+   "vi": "Thiếu máu thiếu sắt",
+   "en": "Iron deficiency anemia",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "con-ong-dong-mach",
+   "kind": "DISEASE",
+   "vi": "Còn ống động mạch",
+   "en": "Patent ductus arteriosus",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 250,
+   "to": 257
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 112,
+   "to": 125
+  }
+ ]
+}

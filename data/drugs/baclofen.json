@@ -1,0 +1,44 @@
+{
+ "slug": "baclofen",
+ "name_vi": "Baclofen",
+ "name_en": "Baclofen",
+ "class_vi": "Giãn cơ tác dụng trung ương",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Không ngừng đột ngột baclofen nội tủy.",
+ "label": "spl-d4bfba33-9f4d-4c43-ae6c-bcf67ef8fe51",
+ "claims": [
+  {
+   "key": "drug:baclofen:dosi1",
+   "section": "drug_dosing_note",
+   "text": "Dạng bơm nội tủy: liều thử khởi đầu cho trẻ em bằng người lớn, 50 mcg. Chỉ định từ 4 tuổi, do chuyên khoa thực hiện.",
+   "doc": "spl-d4bfba33-9f4d-4c43-ae6c-bcf67ef8fe51",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "Baclofen injection is indicated for use in the management of severe spasticity in adult and pediatric patients age 4 years and above. […] The starting screening dose for pediatric patients is the same as in adult patients, i.e., 50 mcg.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:baclofen:dosi2",
+   "section": "drug_dosing_note",
+   "text": "Dạng bơm nội tủy: bệnh nhân dưới 12 tuổi dùng trung bình 274 mcg/ngày, khoảng 24–1 199 mcg/ngày.",
+   "doc": "spl-d4bfba33-9f4d-4c43-ae6c-bcf67ef8fe51",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.6 Maintenance Therapy",
+   "quote": "Average daily dose for patients under 12 years was 274 mcg/day, with a range of 24 mcg/day to 1,199 mcg/day.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:baclofen:prec0",
+   "section": "drug_precaution",
+   "text": "Ngừng đột ngột baclofen nội tủy có thể gây sốt cao, thay đổi ý thức, co cứng dội ngược nặng và cứng cơ.",
+   "warning": true,
+   "doc": "spl-d4bfba33-9f4d-4c43-ae6c-bcf67ef8fe51",
+   "locator": "WARNING: DO NOT DISCONTINUE ABRUPTLY",
+   "quote": "Abrupt discontinuation of intrathecal baclofen, regardless of the cause, has resulted in sequelae that include high fever, altered mental status, exaggerated rebound spasticity, and muscle rigidity, that in rare cases has advanced to rhabdomyolysis, multiple organ-system failure and death.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

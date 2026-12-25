@@ -1,0 +1,56 @@
+{
+ "slug": "levofloxacin",
+ "name_vi": "Levofloxacin",
+ "name_en": "Levofloxacin",
+ "class_vi": "Fluoroquinolon",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "high_alert": true,
+ "high_alert_basis": "Fluoroquinolon: nguy cơ viêm gân, đứt gân, tổn thương thần kinh có thể không hồi phục.",
+ "label": "spl-804ec547-5b89-4fd0-89b3-7445543e563e",
+ "doses": [
+  {
+   "key": "levofloxacin:c12",
+   "indication": "Nhiễm khuẩn ở trẻ mắc COVID-19",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 20,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 69 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 69,
+   "quote": "Levofloxacin 20 mg/kg/ngày, TM chia 2 lần",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:levofloxacin:cont1",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với levofloxacin hoặc quinolon khác.",
+   "doc": "spl-804ec547-5b89-4fd0-89b3-7445543e563e",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Levofloxacin tablets are contraindicated in persons with known hypersensitivity to levofloxacin, or other quinolone antibacterials [see Warnings and Precautions ( 5.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:levofloxacin:prec0",
+   "section": "drug_precaution",
+   "text": "Trẻ em có tỷ lệ biến cố cơ xương khớp cao hơn nhóm chứng.",
+   "warning": true,
+   "doc": "spl-804ec547-5b89-4fd0-89b3-7445543e563e",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage of Levofloxacin Tablets in Adult Patients with Creatinine Clearance ≥ 50 mL/minute",
+   "quote": "An increased incidence of musculoskeletal adverse events compared to controls has been observed in pediatric patients [see Warnings and Precautions ( 5.12), Use in Specific Populations ( 8.4), and Clinical Studies ( 14.9)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

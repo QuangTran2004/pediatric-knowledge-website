@@ -1,0 +1,35 @@
+{
+ "slug": "dai-buot",
+ "kind": "SYMPTOM",
+ "name_vi": "Đái buốt",
+ "name_en": "Dysuria",
+ "synonyms_vi": [
+  "tiểu buốt"
+ ],
+ "specialties": [
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dai-buot:gp1",
+   "section": "signs",
+   "text": "Tiểu buốt, xón tiểu, tiểu nhiều lần ở trẻ nhiễm khuẩn huyết gợi ý ổ nhiễm trùng khởi đầu ở đường tiết niệu.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 248 · NHIỄM TRÙNG HUYẾT › 2. NGUYÊN NHÂN › 2.1. Nhiễm khuẩn cộng đồng thường gặp",
+   "page": 248,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "slug": "hoi-chung-x-de-gay",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng X dễ gãy",
+ "name_en": "Fragile X syndrome",
+ "synonyms_en": [
+  "FraX syndrome",
+  "FRAXA syndrome",
+  "Martin-Bell syndrome"
+ ],
+ "abbreviations": [
+  "FXS"
+ ],
+ "rare": true,
+ "specialties": [
+  "di-truyen-hoc-gen",
+  "y-hoc-phat-trien",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "908",
+  "omim": [
+   "311360",
+   "300624"
+  ],
+  "icd10": [
+   "Q99.2"
+  ],
+  "mesh": [
+   "D005600"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "9.7",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:23765048",
+    "PMID:19804849"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "20.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "32.5",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:18413371"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "16.11",
+   "where": "CANADA",
+   "sources": [
+    "PMID:19863547"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "19.0",
+   "where": "SPAIN",
+   "sources": [
+    "PMID:19460941"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.3",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:22925539"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.4",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Childhood",
+  "Neonatal",
+  "Infancy"
+ ],
+ "inheritance": [
+  "X-linked dominant"
+ ],
+ "definition": "A rare genetic disease associated with mild to severe intellectual deficit that may be associated with behavioral disorders and characteristic physical features including a high forehead, prominent and large ears, hyperextensible finger joints, flat feet with pronation and, in adolescent and adult males, macroorchidism.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-x-de-gay:ab37685",
+   "section": "clinical",
+   "text": "Khoảng một phần ba trẻ có đặc điểm tự kỷ và chậm nói từ sớm.",
+   "doc": "pmid-29083768",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-x-de-gay:ab37681",
+   "section": "epidemiology",
+   "text": "Nguyên nhân di truyền thường gặp nhất của khuyết tật trí tuệ và nguyên nhân đơn gen thường gặp nhất của rối loạn phổ tự kỷ.",
+   "doc": "pmid-29083768",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-x-de-gay:ab37687",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Cân nhắc xét nghiệm ở người khuyết tật trí tuệ, chậm phát triển hoặc tự kỷ chưa rõ nguyên nhân.",
+   "doc": "pmid-29083768",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002650",
+   "kind": "PHENOTYPE",
+   "vi": "Vẹo cột sống",
+   "en": "Scoliosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000256",
+   "kind": "PHENOTYPE",
+   "vi": "Đầu to",
+   "en": "Macrocephaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002167",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of speech or vocalization",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002007",
+   "kind": "PHENOTYPE",
+   "vi": "Trán dô",
+   "en": "Frontal bossing",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002360",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn giấc ngủ",
+   "en": "Sleep abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100716",
+   "kind": "PHENOTYPE",
+   "en": "Self-injurious behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001252",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm trương lực cơ",
+   "en": "Hypotonia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000389",
+   "kind": "PHENOTYPE",
+   "en": "Chronic otitis media",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000400",
+   "kind": "PHENOTYPE",
+   "vi": "Tai to",
+   "en": "Macrotia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000303",
+   "kind": "PHENOTYPE",
+   "vi": "Vẩu hàm dưới",
+   "en": "Mandibular prognathia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001763",
+   "kind": "PHENOTYPE",
+   "vi": "Bàn chân bẹt",
+   "en": "Pes planus",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000053",
+   "kind": "PHENOTYPE",
+   "en": "Macroorchidism",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm nói",
+   "en": "Delayed speech and language development",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002020",
+   "kind": "PHENOTYPE",
+   "vi": "Trào ngược dạ dày thực quản",
+   "en": "Gastroesophageal reflux",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000737",
+   "kind": "PHENOTYPE",
+   "vi": "Kích thích",
+   "en": "Irritability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000246",
+   "kind": "PHENOTYPE",
+   "en": "Sinusitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000388",
+   "kind": "PHENOTYPE",
+   "en": "Otitis media",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001634",
+   "kind": "PHENOTYPE",
+   "en": "Mitral valve prolapse",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000486",
+   "kind": "PHENOTYPE",
+   "vi": "Lác",
+   "en": "Strabismus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007018",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn tăng động giảm chú ý",
+   "en": "Attention deficit hyperactivity disorder",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000717",
+   "kind": "PHENOTYPE",
+   "vi": "Tự kỷ",
+   "en": "Autism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000739",
+   "kind": "PHENOTYPE",
+   "vi": "Lo âu",
+   "en": "Anxiety",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002120",
+   "kind": "PHENOTYPE",
+   "vi": "Teo vỏ não",
+   "en": "Cerebral cortical atrophy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001382",
+   "kind": "PHENOTYPE",
+   "vi": "Khớp quá mềm dẻo",
+   "en": "Joint hypermobility",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004970",
+   "kind": "PHENOTYPE",
+   "en": "Ascending tubular aorta aneurysm",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000275",
+   "kind": "PHENOTYPE",
+   "en": "Narrow face",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002342",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ vừa",
+   "en": "Intellectual disability, moderate",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002003",
+   "kind": "PHENOTYPE",
+   "en": "Large forehead",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000411",
+   "kind": "PHENOTYPE",
+   "vi": "Tai vểnh",
+   "en": "Protruding ear",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002194",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm vận động thô",
+   "en": "Delayed gross motor development",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000276",
+   "kind": "PHENOTYPE",
+   "vi": "Mặt dài",
+   "en": "Long face",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003564",
+   "kind": "PHENOTYPE",
+   "en": "Folate-dependent fragile site at Xq28",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-fmr1",
+   "kind": "GENE",
+   "en": "FMR1"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "slug": "methylphenidat",
+ "name_vi": "Methylphenidat",
+ "name_en": "Methylphenidate",
+ "class_vi": "Kích thích thần kinh trung ương",
+ "group": "Tâm thần",
+ "group_order": 17,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo nguy cơ lạm dụng và nghiện.",
+ "label": "spl-ad3a3865-952e-46cf-8387-1228e2375312",
+ "doses": [
+  {
+   "key": "methylphenidat:ini",
+   "indication": "Rối loạn tăng động giảm chú ý, liều khởi đầu",
+   "route": "Uống trước bữa sáng và trưa",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "age": "Từ 6 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 5,
+   "high": 5,
+   "unit": "mg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Tăng dần mỗi tuần 5–10 mg; mức tối đa xem nhãn.",
+   "doc": "spl-ad3a3865-952e-46cf-8387-1228e2375312",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "Pediatric Patients 6 years of Age and Older […] The recommended starting dosage is 5 mg orally twice daily before breakfast and lunch (preferably 30 to 45 minutes before meals). […] Increase the dosage gradually, in increments of 5 mg to 10 mg weekly.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:methylphenidat:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ 6 tuổi.",
+   "doc": "spl-ad3a3865-952e-46cf-8387-1228e2375312",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of methylphenidate hydrochloride oral solution for the treatment of ADHD have been established in pediatric patients six years of age and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

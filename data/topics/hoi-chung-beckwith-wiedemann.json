@@ -1,0 +1,765 @@
+{
+ "slug": "hoi-chung-beckwith-wiedemann",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Beckwith-Wiedemann",
+ "name_en": "Beckwith-Wiedemann syndrome",
+ "synonyms_en": [
+  "Wiedemann-Beckwith syndrome",
+  "Exomphalos-macroglossia-gigantism syndrome"
+ ],
+ "abbreviations": [
+  "BWS"
+ ],
+ "rare": true,
+ "specialties": [
+  "di-truyen-hoc-gen",
+  "so-sinh",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "116",
+  "omim": [
+   "130650"
+  ],
+  "icd10": [
+   "Q87.3"
+  ],
+  "mesh": [
+   "D001506"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "7.4",
+   "where": "JAMAICA",
+   "sources": [
+    "PMID:5434588"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "3.5",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-5 / 10 000",
+   "value": "10.0",
+   "where": "ITALY",
+   "sources": [
+    "PMID:23918458"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "5.25",
+   "where": "JAPAN",
+   "sources": [
+    "PMID:7424972",
+    "PMID:2092586"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "1.3",
+   "where": "SPAIN",
+   "sources": [
+    "PMID:10199027"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Antenatal",
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Unknown",
+  "Autosomal dominant"
+ ],
+ "definition": "A rare imprinting disorder characterized by pre- and postnatal overgrowth, macroglossia, abdominal wall defects and an elevated tumor risk. The clinical expression is variable, ranging from lateralised overgrowth to a pronounced clinical presentation.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-beckwith-wiedemann:ab15681",
+   "section": "classification",
+   "text": "Là một phổ lâm sàng: người bệnh có thể có nhiều hoặc chỉ một, hai dấu hiệu đặc trưng.",
+   "doc": "pmid-20301568",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-beckwith-wiedemann:ab15680",
+   "section": "clinical",
+   "text": "Rối loạn tăng trưởng với lưỡi to, phì đại nửa người, thoát vị cuống rốn, hạ đường huyết sơ sinh, thai to và nguy cơ u phôi như u Wilms, u nguyên bào gan.",
+   "doc": "pmid-20301568",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-beckwith-wiedemann:ab156813",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán lâm sàng khi có hai dấu hiệu nhóm 1, hoặc một dấu hiệu nhóm 1 và một dấu hiệu nhóm 2.",
+   "doc": "pmid-20301568",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-beckwith-wiedemann:ab156837",
+   "section": "genetics",
+   "text": "Liên quan biểu hiện bất thường của các gen in dấu ở vùng nguy kịch của hội chứng.",
+   "doc": "pmid-20301568",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-beckwith-wiedemann:ab156819",
+   "section": "nonpharm",
+   "dimension": "preferred_treatment",
+   "text": "Hạ đường huyết: cho ăn đường miệng nếu nhẹ hoặc bổ sung glucose.",
+   "doc": "pmid-20301568",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000821",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giáp",
+   "en": "Hypothyroidism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002167",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of speech or vocalization",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010535",
+   "kind": "PHENOTYPE",
+   "en": "Sleep apnea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000023",
+   "kind": "PHENOTYPE",
+   "vi": "Thoát vị bẹn",
+   "en": "Inguinal hernia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000365",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thính lực",
+   "en": "Hearing impairment",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000280",
+   "kind": "PHENOTYPE",
+   "vi": "Nét mặt thô",
+   "en": "Coarse facial features",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001744",
+   "kind": "PHENOTYPE",
+   "vi": "Lách to",
+   "en": "Splenomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000303",
+   "kind": "PHENOTYPE",
+   "vi": "Vẩu hàm dưới",
+   "en": "Mandibular prognathia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000158",
+   "kind": "PHENOTYPE",
+   "vi": "Lưỡi to",
+   "en": "Macroglossia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001537",
+   "kind": "PHENOTYPE",
+   "vi": "Thoát vị rốn",
+   "en": "Umbilical hernia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008872",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuôi ăn ở trẻ nhũ nhi",
+   "en": "Feeding difficulties in infancy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000787",
+   "kind": "PHENOTYPE",
+   "vi": "Sỏi thận",
+   "en": "Nephrolithiasis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001738",
+   "kind": "PHENOTYPE",
+   "en": "Exocrine pancreatic insufficiency",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000121",
+   "kind": "PHENOTYPE",
+   "vi": "Vôi hóa thận",
+   "en": "Nephrocalcinosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000112",
+   "kind": "PHENOTYPE",
+   "en": "Nephropathy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001640",
+   "kind": "PHENOTYPE",
+   "en": "Cardiomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001639",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh cơ tim phì đại",
+   "en": "Hypertrophic cardiomyopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001943",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ đường huyết",
+   "en": "Hypoglycemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001561",
+   "kind": "PHENOTYPE",
+   "vi": "Đa ối",
+   "en": "Polyhydramnios",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030680",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal cardiovascular system morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005487",
+   "kind": "PHENOTYPE",
+   "en": "Prominent metopic ridge",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001540",
+   "kind": "PHENOTYPE",
+   "en": "Diastasis recti",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000269",
+   "kind": "PHENOTYPE",
+   "en": "Prominent occiput",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000028",
+   "kind": "PHENOTYPE",
+   "vi": "Tinh hoàn không xuống bìu",
+   "en": "Cryptorchidism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000995",
+   "kind": "PHENOTYPE",
+   "en": "Melanocytic nevus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000842",
+   "kind": "PHENOTYPE",
+   "en": "Hyperinsulinemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012758",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển thần kinh",
+   "en": "Neurodevelopmental delay",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001513",
+   "kind": "PHENOTYPE",
+   "vi": "Béo phì",
+   "en": "Obesity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000150",
+   "kind": "PHENOTYPE",
+   "en": "Gonadoblastoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000154",
+   "kind": "PHENOTYPE",
+   "vi": "Miệng rộng",
+   "en": "Wide mouth",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000105",
+   "kind": "PHENOTYPE",
+   "en": "Enlarged kidney",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002884",
+   "kind": "PHENOTYPE",
+   "en": "Hepatoblastoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001901",
+   "kind": "PHENOTYPE",
+   "en": "Polycythemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005562",
+   "kind": "PHENOTYPE",
+   "en": "Multiple renal cysts",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002664",
+   "kind": "PHENOTYPE",
+   "vi": "Khối u",
+   "en": "Neoplasm",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000175",
+   "kind": "PHENOTYPE",
+   "vi": "Khe hở vòm miệng",
+   "en": "Cleft palate",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001539",
+   "kind": "PHENOTYPE",
+   "vi": "Thoát vị rốn cuống",
+   "en": "Omphalocele",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000076",
+   "kind": "PHENOTYPE",
+   "vi": "Trào ngược bàng quang niệu quản",
+   "en": "Vesicoureteral reflux",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002194",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm vận động thô",
+   "en": "Delayed gross motor development",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002150",
+   "kind": "PHENOTYPE",
+   "en": "Hypercalciuria",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006744",
+   "kind": "PHENOTYPE",
+   "en": "Adrenocortical carcinoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002859",
+   "kind": "PHENOTYPE",
+   "en": "Rhabdomyosarcoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100243",
+   "kind": "PHENOTYPE",
+   "en": "Leiomyosarcoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000520",
+   "kind": "PHENOTYPE",
+   "vi": "Lồi mắt",
+   "en": "Proptosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000219",
+   "kind": "PHENOTYPE",
+   "vi": "Môi trên mỏng",
+   "en": "Thin upper lip vermilion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100589",
+   "kind": "PHENOTYPE",
+   "en": "Urogenital fistula",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000362",
+   "kind": "PHENOTYPE",
+   "en": "Otosclerosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005616",
+   "kind": "PHENOTYPE",
+   "en": "Accelerated skeletal maturation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001052",
+   "kind": "PHENOTYPE",
+   "en": "Nevus flammeus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001582",
+   "kind": "PHENOTYPE",
+   "en": "Redundant skin",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002308",
+   "kind": "PHENOTYPE",
+   "en": "Chiari malformation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000776",
+   "kind": "PHENOTYPE",
+   "vi": "Thoát vị hoành bẩm sinh",
+   "en": "Congenital diaphragmatic hernia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000309",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal midface morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000260",
+   "kind": "PHENOTYPE",
+   "en": "Wide anterior fontanel",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000239",
+   "kind": "PHENOTYPE",
+   "en": "Large fontanelles",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001998",
+   "kind": "PHENOTYPE",
+   "en": "Neonatal hypoglycemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000098",
+   "kind": "PHENOTYPE",
+   "en": "Tall stature",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011800",
+   "kind": "PHENOTYPE",
+   "vi": "Thiểu sản tầng giữa mặt",
+   "en": "Midface retrusion",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001622",
+   "kind": "PHENOTYPE",
+   "vi": "Đẻ non",
+   "en": "Premature birth",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000363",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of earlobe",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009908",
+   "kind": "PHENOTYPE",
+   "en": "Anterior creases of earlobe",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003271",
+   "kind": "PHENOTYPE",
+   "en": "Visceromegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004464",
+   "kind": "PHENOTYPE",
+   "en": "Postauricular pit",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000329",
+   "kind": "PHENOTYPE",
+   "en": "Facial hemangioma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008676",
+   "kind": "PHENOTYPE",
+   "en": "Congenital megaureter",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100876",
+   "kind": "PHENOTYPE",
+   "en": "Infra-orbital crease",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003006",
+   "kind": "PHENOTYPE",
+   "en": "Neuroblastoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030720",
+   "kind": "PHENOTYPE",
+   "en": "Subchorionic septal cyst",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006254",
+   "kind": "PHENOTYPE",
+   "en": "Elevated alpha-fetoprotein",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008523",
+   "kind": "PHENOTYPE",
+   "en": "Posterior helix pit",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031510",
+   "kind": "PHENOTYPE",
+   "en": "Linear earlobe crease",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030255",
+   "kind": "PHENOTYPE",
+   "en": "Large intestinal polyposis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001139",
+   "kind": "PHENOTYPE",
+   "en": "Choroideremia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001520",
+   "kind": "PHENOTYPE",
+   "en": "Large for gestational age",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006267",
+   "kind": "PHENOTYPE",
+   "en": "Large placenta",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011417",
+   "kind": "PHENOTYPE",
+   "en": "Long umbilical cord",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002667",
+   "kind": "PHENOTYPE",
+   "en": "Nephroblastoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000852",
+   "kind": "PHENOTYPE",
+   "en": "Pseudohypoparathyroidism",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001528",
+   "kind": "PHENOTYPE",
+   "en": "Hemihypertrophy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008186",
+   "kind": "PHENOTYPE",
+   "en": "Adrenocortical cytomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008659",
+   "kind": "PHENOTYPE",
+   "en": "Multiple small medullary renal cysts",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100555",
+   "kind": "PHENOTYPE",
+   "en": "Asymmetric growth",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012090",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pancreas morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000073",
+   "kind": "PHENOTYPE",
+   "en": "Ureteral duplication",
+   "frequency": "Occasional (29-5%)"
+  }
+ ]
+}

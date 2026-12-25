@@ -1,0 +1,43 @@
+{
+ "slug": "xanh-methylen",
+ "name_vi": "Xanh methylen",
+ "name_en": "Methylene blue",
+ "class_vi": "Giải độc methemoglobin",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo hội chứng serotonin nặng khi dùng cùng thuốc tăng serotonin và opioid.",
+ "label": "spl-4f6848e5-35ed-4046-b13c-3032b5ba3232",
+ "doses": [
+  {
+   "key": "xanh-methylen:met",
+   "indication": "Methemoglobin máu mắc phải",
+   "route": "Truyền tĩnh mạch 5–30 phút",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mg/kg",
+   "max_note": "Có thể nhắc lại một liều sau một giờ nếu methemoglobin còn trên 30% hoặc còn triệu chứng.",
+   "doc": "spl-4f6848e5-35ed-4046-b13c-3032b5ba3232",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage and Administration",
+   "quote": "Administer PROVAYBLUE 1 mg/kg intravenously over 5-30 minutes. […] If the methemoglobin level remains greater than 30% or if clinical signs and symptoms persist, a repeat dose of PROVAYBLUE 1 mg/kg may be given one hour after the first dose.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:xanh-methylen:rena0",
+   "section": "drug_renal",
+   "text": "Suy thận vừa hoặc nặng: chỉ một liều duy nhất 1 mg/kg.",
+   "warning": true,
+   "doc": "spl-4f6848e5-35ed-4046-b13c-3032b5ba3232",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Renal Impairment",
+   "quote": "The recommended dosage of PROVAYBLUE in patients with moderate or severe renal impairment (eGFR 15-59 mL/min/1.73 m^2) is a single dose of 1 mg/kg.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

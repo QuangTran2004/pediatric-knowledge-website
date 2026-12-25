@@ -1,0 +1,52 @@
+{
+ "slug": "tuy-do",
+ "kind": "LAB",
+ "name_vi": "Tủy đồ",
+ "name_en": "Bone marrow examination",
+ "synonyms_vi": [
+  "chọc tủy",
+  "huyết tủy đồ"
+ ],
+ "synonyms_en": [
+  "bone marrow aspirate"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "ung-thu-nhi",
+  "xet-nghiem-giai-phau-benh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tuy-do:gp1",
+   "section": "criteria",
+   "text": "Tủy đồ có từ 20% tế bào blast ác tính là tiêu chuẩn chẩn đoán bạch cầu cấp.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 34 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.5. Chẩn đoán phân biệt",
+   "page": 34,
+   "quote": "Xét nghiệm tủy đồ thấy có tế bào blast ác tính (với tỉ lệ ≥ 20%)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "bach-cau-cap-lympho",
+   "kind": "DISEASE",
+   "vi": "Bạch cầu cấp dòng lympho",
+   "en": "Acute lymphoblastic leukemia",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "giam-tieu-cau-mien-dich",
+   "kind": "DISEASE",
+   "vi": "Giảm tiểu cầu miễn dịch",
+   "en": "Immune thrombocytopenia",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "everolimus",
+ "name_vi": "Everolimus",
+ "name_en": "Everolimus",
+ "class_vi": "Ức chế mTOR",
+ "group": "Ung thư",
+ "group_order": 15,
+ "label": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
+ "doses": [
+  {
+   "key": "everolimus:sega",
+   "indication": "U tế bào hình sao khổng lồ dưới màng não thất do xơ cứng củ, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6573,
+   "age": "Từ 1 tuổi",
+   "basis": "PER_DAY",
+   "low": 4.5,
+   "high": 4.5,
+   "unit": "mg/m2",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Chỉnh theo nồng độ đáy của thuốc trong máu.",
+   "doc": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.6 Recommended Dosage for Tuberous Sclerosis Complex (TSC)-Associated Subependymal Giant Cell Astrocytoma (SEGA)",
+   "quote": "The recommended starting dosage of AFINITOR/AFINITOR DISPERZ is 4.5 mg/m^2 orally once daily until disease progression or unacceptable toxicity",
+   "quote_lang": "en"
+  },
+  {
+   "key": "everolimus:tsc",
+   "indication": "Co giật khởi phát cục bộ do xơ cứng củ, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 6573,
+   "age": "Từ 2 tuổi",
+   "basis": "PER_DAY",
+   "low": 5,
+   "high": 5,
+   "unit": "mg/m2",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Chỉnh theo nồng độ đáy của thuốc trong máu.",
+   "doc": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.7 Recommended Dosage for Tuberous Sclerosis Complex (TSC)-Associated Partial-Onset Seizures",
+   "quote": "The recommended starting dosage of AFINITOR DISPERZ is 5 mg/m^2 orally once daily until disease progression or unacceptable toxicity",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:everolimus:dosi0",
+   "section": "drug_dosing_note",
+   "text": "U tế bào khổng lồ dưới màng não thất do xơ cứng củ: khởi đầu 4,5 mg/m² mỗi ngày một lần.",
+   "doc": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.6 Recommended Dosage for Tuberous Sclerosis Complex (TSC)-Associated Subependymal Giant Cell Astrocytoma (SEGA)",
+   "quote": "The recommended starting dosage of AFINITOR/AFINITOR DISPERZ is 4.5 mg/m^2 orally once daily until disease progression or unacceptable toxicity [see Dosage and Administration (2.8)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:everolimus:prec1",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ 1 tuổi cho chỉ định này.",
+   "doc": "spl-2150f73a-179b-4afc-b8ce-67c85cc72f04",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of AFINITOR/AFINITOR DISPERZ have been established in pediatric patients age 1 year and older with TSC-associated SEGA that requires therapeutic intervention but cannot be curatively resected.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "slug": "romiplostim",
+ "name_vi": "Romiplostim",
+ "name_en": "Romiplostim",
+ "class_vi": "Đồng vận thụ thể thrombopoietin",
+ "group": "Huyết học",
+ "group_order": 10,
+ "label": "spl-c45f9a58-37c1-4f76-8e36-97d38c577037",
+ "doses": [
+  {
+   "key": "romiplostim:itp",
+   "indication": "Giảm tiểu cầu miễn dịch từ 6 tháng, liều khởi đầu",
+   "route": "Tiêm dưới da mỗi tuần",
+   "age_min_days": 365,
+   "age_max_days": 6574,
+   "age": "Từ 1 tuổi",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mcg/kg",
+   "max_single_per_kg": 10,
+   "max_note": "Tăng mỗi tuần 1 mcg/kg; không quá 10 mcg/kg mỗi tuần.",
+   "doc": "spl-c45f9a58-37c1-4f76-8e36-97d38c577037",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Patients with Immune Thrombocytopenia (ITP)",
+   "quote": "The initial dose of Nplate is 1 mcg/kg. […] Adjust the weekly dose of Nplate by increments of 1 mcg/kg until the patient achieves a platelet count ≥ 50 × 10^9/L as necessary to reduce the risk for bleeding; do not exceed a maximum weekly dose of 10 mcg/kg.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:romiplostim:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ 1 tuổi khi giảm tiểu cầu miễn dịch kéo dài ít nhất 6 tháng.",
+   "doc": "spl-c45f9a58-37c1-4f76-8e36-97d38c577037",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Safety and effectiveness of Nplate have been established in pediatric patients age 1 year and older with ITP for at least 6 months evaluated in two randomized, placebo-controlled studies.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

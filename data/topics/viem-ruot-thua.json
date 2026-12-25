@@ -1,0 +1,253 @@
+{
+ "slug": "viem-ruot-thua",
+ "kind": "DISEASE",
+ "name_vi": "Viêm ruột thừa",
+ "name_en": "Appendicitis",
+ "abbreviations": [
+  "VRT"
+ ],
+ "specialties": [
+  "ngoai-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-ruot-thua:nom.wses",
+   "section": "controversies",
+   "dimension": "nonoperative",
+   "text": "Điều trị kháng sinh không mổ an toàn và hiệu quả ở một số người bệnh chọn lọc có viêm ruột thừa không biến chứng.",
+   "doc": "pmid-41604201",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:crit.wses",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Thang điểm lâm sàng kết hợp chẩn đoán hình ảnh cải thiện độ chính xác và giảm tỷ lệ cắt ruột thừa không viêm.",
+   "doc": "pmid-41604201",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:abx.wses",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Viêm ruột thừa có biến chứng: kháng sinh sau mổ nên ngắn, 2–3 ngày.",
+   "doc": "pmid-41604201",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:op.wses",
+   "section": "procedure",
+   "dimension": "surgery",
+   "text": "Mổ nội soi là chuẩn. Thể không biến chứng có thể trì hoãn mổ trong 24 giờ mà không tăng nguy cơ.",
+   "doc": "pmid-41604201",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:nom.sages",
+   "section": "controversies",
+   "dimension": "nonoperative",
+   "text": "SAGES nghiêng về phẫu thuật hơn điều trị không mổ, với mức khuyến cáo có điều kiện nên vẫn còn bất định.",
+   "strength": "CONDITIONAL",
+   "doc": "pmid-38740595",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:op.sages",
+   "section": "procedure",
+   "dimension": "surgery",
+   "text": "Hội phẫu thuật nội soi Hoa Kỳ (SAGES) khuyến cáo có điều kiện: phẫu thuật cho cả thể không biến chứng và có biến chứng.",
+   "strength": "CONDITIONAL",
+   "doc": "pmid-38740595",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:ref.rch",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Hội chẩn ngoại khi nghi viêm ruột thừa trên lâm sàng, hoặc trẻ nặng có đau bụng cấp hay viêm phúc mạc.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Consider consultation with local paediatric team when › Consider consultation with surgical team when",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:young.rch",
+   "section": "age_presentation",
+   "text": "Trẻ rất nhỏ dễ thủng sớm và nặng toàn thân; triệu chứng thường không đặc hiệu.",
+   "warning": true,
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:score.rch",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Thang Shera: dưới 3 điểm có thể về nhà nếu toàn trạng tốt; 3–7 điểm cần xét nghiệm thêm và theo dõi; từ 8 điểm hội chẩn ngoại khẩn.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Additional notes › Paediatric appendicitis scores › Shera score",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:comp.rch",
+   "section": "complications",
+   "text": "Thủng, áp xe, viêm phúc mạc, biến chứng sau mổ.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:crit.rch",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Là chẩn đoán lâm sàng; không phải lúc nào cũng cần xét nghiệm. Khi chưa rõ, khám lại nhiều lần và dùng thang điểm.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:ddx.rch",
+   "section": "differential",
+   "text": "Nhiễm khuẩn tiết niệu là chẩn đoán phân biệt thường gặp, vì viêm ruột thừa cũng gây mủ niệu hoặc máu trong nước tiểu. Nghĩ thêm đến viêm phổi và bệnh lý tinh hoàn.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Assessment › History",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:dis.rch",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Trẻ khỏe, có triệu chứng dưới 24 giờ và chẩn đoán chưa rõ: có thể cho về với dặn dò rõ ràng phải quay lại nếu triệu chứng tiến triển.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:epi.rch",
+   "section": "epidemiology",
+   "text": "Thường gặp và hay bị chẩn đoán nhầm nhất trong cấp cứu ngoại khoa; tới một phần ba trường hợp bị thủng.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:us.rch",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Siêu âm giúp khẳng định khi thấy ruột thừa đường kính trên 6 mm, nhưng không loại trừ được khi không thấy ruột thừa. Không để siêu âm làm chậm hội chẩn ngoại.",
+   "warning": true,
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:ct.rch",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Không chụp cắt lớp vi tính bụng thường quy.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:lab.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Tổng phân tích nước tiểu cho mọi trẻ nghi viêm ruột thừa; β-hCG ở trẻ gái vị thành niên. Bạch cầu có thể tăng; CRP có thể bình thường, nhất là giai đoạn sớm.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:pain.rch",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Giảm đau đầy đủ trước khi khám bụng.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Assessment › Examination",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:abx.rch",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Nghi thủng hoặc nhiễm khuẩn huyết: không trì hoãn kháng sinh và bù dịch.",
+   "warning": true,
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:risk.rch",
+   "section": "risk",
+   "text": "Nguy cơ cao hơn khi dưới 5 tuổi, có triệu chứng trên 24 giờ, hoặc chậm phát triển, khuyết tật, khó giao tiếp.",
+   "warning": true,
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Assessment › Factors associated with increased mortality",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:sign.rch",
+   "section": "signs",
+   "text": "Phản ứng thành bụng và đau khi gõ. Trẻ không đi hoặc nhảy được vì đau thì khả năng viêm ruột thừa cao hơn; nhảy lò cò dễ dàng thì ít khả năng hơn. Trẻ lớn: dấu Rovsing, cơ thắt lưng, cơ bịt.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Assessment › History",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:sym.rch",
+   "section": "symptoms",
+   "text": "Đau âm ỉ quanh rốn rồi chuyển xuống hố chậu phải, chán ăn, buồn nôn, nôn, có thể đi lỏng, sốt. Diễn tiến điển hình không phải lúc nào cũng có.",
+   "doc": "rch-appendicitis",
+   "locator": "Appendicitis › Assessment › History",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Khác nhau: hội phẫu thuật cấp cứu thế giới (WSES) coi điều trị kháng sinh không mổ là an toàn ở nhóm chọn lọc; SAGES nghiêng về phẫu thuật, mức khuyến cáo có điều kiện.",
+   "dim": "nonoperative"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "dau-bung",
+   "kind": "SYMPTOM",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sot",
+   "kind": "SYMPTOM",
+   "vi": "Sốt",
+   "en": "Fever",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  }
+ ]
+}

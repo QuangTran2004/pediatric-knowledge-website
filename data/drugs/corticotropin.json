@@ -1,0 +1,46 @@
+{
+ "slug": "corticotropin",
+ "name_vi": "Corticotropin (ACTH)",
+ "name_en": "Corticotropin",
+ "synonyms_en": [
+  "acth"
+ ],
+ "class_vi": "Hormon vỏ thượng thận",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-7b48ddec-e815-45f4-9ca0-5c0daaf56f30",
+ "doses": [
+  {
+   "key": "corticotropin:is",
+   "indication": "Cơn co thắt nhũ nhi",
+   "route": "Tiêm bắp",
+   "age_min_days": 29,
+   "age_max_days": 730,
+   "age": "Dưới 2 tuổi",
+   "basis": "PER_DAY",
+   "low": 150,
+   "high": 150,
+   "unit": "đơn vị/m2",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Nhãn không nêu mức tối đa.",
+   "duration": "2 tuần, rồi giảm dần trong 2 tuần",
+   "doc": "spl-7b48ddec-e815-45f4-9ca0-5c0daaf56f30",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Infantile Spasms in Infants and Children Under 2 Years of Age",
+   "quote": "The recommended regimen is a daily dose of 150 U/m^2 (divided into twice daily intramuscular (IM) injections of 75 U/m^2) administered over a 2-week period. […] Dosing with Acthar Gel should then be gradually tapered over a 2-week period to avoid adrenal insufficiency.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:corticotropin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Cơn co thắt nhũ nhi: chỉ định đơn trị cho trẻ dưới 2 tuổi, tiêm bắp.",
+   "doc": "spl-7b48ddec-e815-45f4-9ca0-5c0daaf56f30",
+   "locator": "1 INDICATIONS AND USAGE › 1.1 Infantile Spasms",
+   "quote": "Acthar Gel is indicated as monotherapy for the treatment of infantile spasms in infants and children under 2 years of age. […] In the treatment of infantile spasms, Acthar Gel must be administered intramuscularly using the Acthar gel vial.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

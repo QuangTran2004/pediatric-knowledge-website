@@ -1,0 +1,622 @@
+{
+ "slug": "phuc-hop-xo-cung-cu",
+ "kind": "DISEASE",
+ "name_vi": "Phức hợp xơ cứng củ",
+ "name_en": "Tuberous sclerosis complex",
+ "synonyms_en": [
+  "Bourneville syndrome"
+ ],
+ "abbreviations": [
+  "TSC"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "805",
+  "omim": [
+   "191100",
+   "613254"
+  ],
+  "icd10": [
+   "Q85.1"
+  ],
+  "mesh": [
+   "D014402"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "4.45",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:18456692",
+    "PMID:16700943"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "5.38",
+   "where": "SWEDEN",
+   "sources": [
+    "PMID:29078087"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "5.62",
+   "where": "GERMANY",
+   "sources": [
+    "PMID:30016967"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "1.58",
+   "where": "TAIWAN, PROVINCE OF CHINA",
+   "sources": [
+    "PMID:34344419"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "Worldwide",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "3.87",
+   "where": "HONG KONG",
+   "sources": [
+    "PMID:32988393"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Autosomal dominant"
+ ],
+ "definition": "A rare neurocutaneous disorder characterized by multisystem hamartomas, most commonly involving the skin, brain, kidneys, lungs, eye, and heart, and associated with neuropsychiatric disorders.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "phuc-hop-xo-cung-cu:ab13992",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán lâm sàng khi có hai tiêu chuẩn chính, hoặc một tiêu chuẩn chính và từ hai tiêu chuẩn phụ.",
+   "doc": "pmid-20301399",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phuc-hop-xo-cung-cu:ab139927",
+   "section": "genetics",
+   "text": "Di truyền trội trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301399",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phuc-hop-xo-cung-cu:ab13994",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Thuốc ức chế mTOR cho u tế bào khổng lồ dưới màng não thất đang lớn, động kinh kháng trị, u cơ mỡ mạch thận trên 4 cm, hoặc trên 3 cm và lớn nhanh.",
+   "doc": "pmid-20301399",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phuc-hop-xo-cung-cu:ab139924",
+   "section": "prevention",
+   "dimension": "contraindication",
+   "text": "Tránh hút thuốc, estrogen và cắt thận.",
+   "doc": "pmid-20301399",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phuc-hop-xo-cung-cu:ab13996",
+   "section": "procedure",
+   "dimension": "surgery",
+   "text": "Phẫu thuật thần kinh khi u dưới màng não thất đang lớn gây triệu chứng đe dọa tính mạng.",
+   "warning": true,
+   "doc": "pmid-20301399",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phuc-hop-xo-cung-cu:ab13991",
+   "section": "prognosis",
+   "text": "Biến chứng thần kinh trung ương là nguyên nhân bệnh tật hàng đầu; bệnh thận là nguyên nhân tử vong hàng đầu.",
+   "warning": true,
+   "doc": "pmid-20301399",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000822",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng huyết áp",
+   "en": "Hypertension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002360",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn giấc ngủ",
+   "en": "Sleep abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100716",
+   "kind": "PHENOTYPE",
+   "en": "Self-injurious behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000708",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi bất thường",
+   "en": "Atypical behavior",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011354",
+   "kind": "PHENOTYPE",
+   "en": "Generalized abnormality of skin",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000083",
+   "kind": "PHENOTYPE",
+   "vi": "Suy thận",
+   "en": "Renal insufficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002098",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Respiratory distress",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012469",
+   "kind": "PHENOTYPE",
+   "en": "Infantile spasms",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002878",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp",
+   "en": "Respiratory failure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011947",
+   "kind": "PHENOTYPE",
+   "en": "Respiratory tract infection",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012622",
+   "kind": "PHENOTYPE",
+   "en": "Chronic kidney disease",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000077",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the kidney",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002465",
+   "kind": "PHENOTYPE",
+   "en": "Poor speech",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007018",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn tăng động giảm chú ý",
+   "en": "Attention deficit hyperactivity disorder",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000717",
+   "kind": "PHENOTYPE",
+   "vi": "Tự kỷ",
+   "en": "Autism",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001328",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn học tập đặc hiệu",
+   "en": "Specific learning disability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012758",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển thần kinh",
+   "en": "Neurodevelopmental delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000739",
+   "kind": "PHENOTYPE",
+   "vi": "Lo âu",
+   "en": "Anxiety",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002105",
+   "kind": "PHENOTYPE",
+   "en": "Hemoptysis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007359",
+   "kind": "PHENOTYPE",
+   "vi": "Cơn động kinh cục bộ",
+   "en": "Focal-onset seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000729",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi tự kỷ",
+   "en": "Autistic behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000718",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi hung hăng",
+   "en": "Aggressive behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002133",
+   "kind": "PHENOTYPE",
+   "en": "Status epilepticus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000752",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng động",
+   "en": "Hyperactivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003774",
+   "kind": "PHENOTYPE",
+   "en": "Stage 5 chronic kidney disease",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000113",
+   "kind": "PHENOTYPE",
+   "en": "Polycystic kidney dysplasia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005584",
+   "kind": "PHENOTYPE",
+   "en": "Renal cell carcinoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030405",
+   "kind": "PHENOTYPE",
+   "en": "Pancreatic endocrine tumor",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200040",
+   "kind": "PHENOTYPE",
+   "en": "Epidermoid cyst",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010615",
+   "kind": "PHENOTYPE",
+   "en": "Angiofibromas",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002893",
+   "kind": "PHENOTYPE",
+   "en": "Pituitary adenoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004942",
+   "kind": "PHENOTYPE",
+   "en": "Aortic aneurysm",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002666",
+   "kind": "PHENOTYPE",
+   "en": "Pheochromocytoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100570",
+   "kind": "PHENOTYPE",
+   "en": "Carcinoid tumor",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008208",
+   "kind": "PHENOTYPE",
+   "en": "Parathyroid hyperplasia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007449",
+   "kind": "PHENOTYPE",
+   "en": "Confetti-like hypopigmented macules",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100710",
+   "kind": "PHENOTYPE",
+   "en": "Impulsivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011029",
+   "kind": "PHENOTYPE",
+   "en": "Internal hemorrhage",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012433",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal social behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009594",
+   "kind": "PHENOTYPE",
+   "en": "Retinal hamartoma",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000107",
+   "kind": "PHENOTYPE",
+   "en": "Renal cyst",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200035",
+   "kind": "PHENOTYPE",
+   "en": "Skin plaque",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010953",
+   "kind": "PHENOTYPE",
+   "en": "Noncommunicating hydrocephalus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009718",
+   "kind": "PHENOTYPE",
+   "en": "Subependymal giant-cell astrocytoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009729",
+   "kind": "PHENOTYPE",
+   "en": "Cardiac rhabdomyoma",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012798",
+   "kind": "PHENOTYPE",
+   "en": "Pulmonary lymphangiomyomatosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009719",
+   "kind": "PHENOTYPE",
+   "en": "Hypomelanotic macule",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002539",
+   "kind": "PHENOTYPE",
+   "en": "Cortical dysplasia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009716",
+   "kind": "PHENOTYPE",
+   "en": "Subependymal nodules",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009717",
+   "kind": "PHENOTYPE",
+   "en": "Cortical tubers",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100804",
+   "kind": "PHENOTYPE",
+   "en": "Ungual fibroma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012778",
+   "kind": "PHENOTYPE",
+   "en": "Retinal astrocytic hamartoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009721",
+   "kind": "PHENOTYPE",
+   "en": "Shagreen patch",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006772",
+   "kind": "PHENOTYPE",
+   "en": "Renal angiomyolipoma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002897",
+   "kind": "PHENOTYPE",
+   "en": "Parathyroid adenoma",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011097",
+   "kind": "PHENOTYPE",
+   "en": "Epileptic spasm",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040030",
+   "kind": "PHENOTYPE",
+   "en": "Chorioretinal hypopigmentation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001407",
+   "kind": "PHENOTYPE",
+   "en": "Hepatic cysts",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008762",
+   "kind": "PHENOTYPE",
+   "en": "Repetitive compulsive behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-ifng",
+   "kind": "GENE",
+   "en": "IFNG"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-tsc1",
+   "kind": "GENE",
+   "en": "TSC1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-tsc2",
+   "kind": "GENE",
+   "en": "TSC2"
+  }
+ ]
+}

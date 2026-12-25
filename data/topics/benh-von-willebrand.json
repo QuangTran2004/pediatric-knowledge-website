@@ -1,0 +1,261 @@
+{
+ "slug": "benh-von-willebrand",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh von Willebrand",
+ "name_en": "Von Willebrand disease",
+ "synonyms_en": [
+  "Hereditary pseudohaemophilia",
+  "Hereditary von Willebrand disease",
+  "von Willebrand"
+ ],
+ "abbreviations": [
+  "VWD"
+ ],
+ "rare": true,
+ "specialties": [
+  "huyet-hoc-nhi"
+ ],
+ "codes": {
+  "orpha": "903",
+  "omim": [
+   "314560",
+   "277480",
+   "193400",
+   "613554"
+  ],
+  "icd10": [
+   "D68.0"
+  ],
+  "mesh": [
+   "D014842"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "10.0",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:19874468",
+    "PMID:10959685"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Autosomal recessive",
+  "Autosomal dominant"
+ ],
+ "definition": "A rare, inherited bleeding disorder characterized by defective platelet adhesion and secondary coagulation defect that manifests as abnormal bleeding of variable severity occurring either spontaneously or in association with an invasive procedure. Three main subtypes are defined based on the type of von Willebrand factor defect: partial (type 1) or total (type 3) deficiency, and qualitative/functional anomalies (type 2).",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "benh-von-willebrand:vn6",
+   "section": "clinical",
+   "text": "Triệu chứng nổi bật là chảy máu niêm mạc: Chảy máu mũi, chảy máu răng miệng, xuất huyết tiêu hóa, rong kinh; xuất huyết dưới da hoặc chảy máu sau can thiệp, chấn thương, phẫu thuật; tuy nhiên cũng có khi bị chảy máu cơ, khớp.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 98",
+   "page": 98,
+   "quote": "Triệu chứng nổi bật là chảy máu niêm mạc: Chảy máu mũi, chảy máu răng miệng, xuất huyết tiêu hóa, rong kinh; xuất huyết dưới da hoặc chảy máu sau can thiệp, chấn thương, phẫu thuật; tuy nhiên cũng có khi bị chảy máu cơ, khớp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-von-willebrand:vn7",
+   "section": "clinical",
+   "text": "Triệu chứng có thể biểu hiện từ nhẹ đến nặng tùy từng thể.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 98",
+   "page": 98,
+   "quote": "Triệu chứng có thể biểu hiện từ nhẹ đến nặng tùy từng thể",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-von-willebrand:rkvon12",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Mọi trẻ bệnh von Willebrand bị chảy máu phải được hội chẩn huyết học; trước bất kỳ thủ thuật nào phải có kế hoạch điều trị.",
+   "doc": "rch-von-willebrand-disease",
+   "locator": "von Willebrand disease › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-von-willebrand:rkvon0",
+   "section": "treatment_goals",
+   "text": "Không để thăm khám và xét nghiệm làm chậm điều trị như bù yếu tố đông máu.",
+   "warning": true,
+   "doc": "rch-von-willebrand-disease",
+   "locator": "von Willebrand disease › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "hemophilia",
+   "kind": "DISEASE",
+   "vi": "Hemophilia",
+   "en": "Hemophilia",
+   "curated": true
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000132",
+   "kind": "PHENOTYPE",
+   "en": "Menorrhagia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005261",
+   "kind": "PHENOTYPE",
+   "en": "Joint hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003645",
+   "kind": "PHENOTYPE",
+   "en": "Prolonged partial thromboplastin time",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001633",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal mitral valve morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000471",
+   "kind": "PHENOTYPE",
+   "en": "Gastrointestinal angiodysplasia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002239",
+   "kind": "PHENOTYPE",
+   "vi": "Xuất huyết tiêu hóa",
+   "en": "Gastrointestinal hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001935",
+   "kind": "PHENOTYPE",
+   "en": "Microcytic anemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001872",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of thrombocytes",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000978",
+   "kind": "PHENOTYPE",
+   "vi": "Dễ bầm tím",
+   "en": "Bruising susceptibility",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000421",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu cam",
+   "en": "Epistaxis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011869",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal platelet function",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000967",
+   "kind": "PHENOTYPE",
+   "vi": "Chấm xuất huyết",
+   "en": "Petechiae",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005293",
+   "kind": "PHENOTYPE",
+   "en": "Venous insufficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001928",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of coagulation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004097",
+   "kind": "PHENOTYPE",
+   "en": "Deviation of finger",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008330",
+   "kind": "PHENOTYPE",
+   "en": "Reduced von Willebrand factor activity",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003125",
+   "kind": "PHENOTYPE",
+   "en": "Reduced factor VIII activity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040242",
+   "kind": "PHENOTYPE",
+   "en": "Muscle hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030129",
+   "kind": "PHENOTYPE",
+   "en": "Impaired ristocetin cofactor assay activity",
+   "frequency": "Frequent (79-30%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-1832-2022",
+   "from": 98,
+   "to": 109
+  }
+ ]
+}

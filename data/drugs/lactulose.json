@@ -1,0 +1,61 @@
+{
+ "slug": "lactulose",
+ "name_vi": "Lactulose",
+ "name_en": "Lactulose",
+ "class_vi": "Nhuận tràng thẩm thấu, giảm amoniac",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "label": "spl-fa3aae7c-6f98-4fbb-85dc-32affe9874d5",
+ "doses": [
+  {
+   "key": "lactulose:byttb",
+   "indication": "Táo bón",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 1,
+   "high": 3,
+   "unit": "ml/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 334 · TÁO BÓN › 5. ĐIỀU TRỊ › 5.2. Điều trị cụ thể",
+   "page": 334,
+   "quote": "Lactulose: 1- 3ml/kg/ngày, chia 2 lần",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "lactulose:nhitw",
+   "indication": "Suy gan cấp, hôn mê gan",
+   "route": "Uống hoặc thụt hậu môn, mỗi 4–6 giờ",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 2,
+   "unit": "ml/kg",
+   "per_day_min": 4,
+   "per_day_max": 6,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 320 · SUY GAN CẤP - HÔN MÊ GAN › 4. ĐIỀU TRỊ › 4.2. Điều trị nội khoa",
+   "page": 320
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:lactulose:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Bệnh não gan: nhũ nhi khởi đầu 2,5–10 ml mỗi ngày chia nhiều lần; trẻ lớn và vị thành niên 40–90 ml mỗi ngày. Dữ liệu ở trẻ em rất ít.",
+   "doc": "spl-fa3aae7c-6f98-4fbb-85dc-32affe9874d5",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Very little information on the use of lactulose in young children and adolescents has been recorded. […] On the basis of information available, the recommended initial daily oral dose in infants is 2.5 to 10 ml in divided doses. […] For older children and adolescents, the total daily dose is 40 to 90 ml.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

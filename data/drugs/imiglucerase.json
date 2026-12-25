@@ -1,0 +1,69 @@
+{
+ "slug": "imiglucerase",
+ "name_vi": "Imiglucerase",
+ "name_en": "Imiglucerase",
+ "class_vi": "Enzym thay thế",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo phản vệ đe dọa tính mạng.",
+ "label": "spl-df60f030-866b-4374-a31f-8ae3f6b45c38",
+ "doses": [
+  {
+   "key": "imiglucerase:lo",
+   "indication": "Bệnh Gaucher typ 1 hoặc 3, mức thấp nhất của khoảng liều",
+   "route": "Truyền tĩnh mạch ba lần mỗi tuần",
+   "age_min_days": 29,
+   "age_max_days": 6573,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 2.5,
+   "high": 2.5,
+   "unit": "đơn vị/kg",
+   "max_note": "Khoảng liều đến 60 đơn vị/kg mỗi 2 tuần, chỉnh theo mức nặng và mục tiêu điều trị.",
+   "doc": "spl-df60f030-866b-4374-a31f-8ae3f6b45c38",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "The recommended dosage of CEREZYME is 2.5 units/kg three times a week to 60 units/kg once every two weeks administered intravenously.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "imiglucerase:hi",
+   "indication": "Bệnh Gaucher typ 1 hoặc 3, mức cao nhất của khoảng liều",
+   "route": "Truyền tĩnh mạch mỗi 2 tuần",
+   "age_min_days": 29,
+   "age_max_days": 6573,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 60,
+   "high": 60,
+   "unit": "đơn vị/kg",
+   "max_note": "Mức cao nhất của khoảng liều.",
+   "doc": "spl-df60f030-866b-4374-a31f-8ae3f6b45c38",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "The recommended dosage of CEREZYME is 2.5 units/kg three times a week to 60 units/kg once every two weeks administered intravenously.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:imiglucerase:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Bệnh Gaucher typ 1 hoặc 3: từ 2,5 đơn vị/kg ba lần mỗi tuần đến 60 đơn vị/kg mỗi hai tuần, truyền tĩnh mạch.",
+   "doc": "spl-df60f030-866b-4374-a31f-8ae3f6b45c38",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "The recommended dosage of CEREZYME is 2.5 units/kg three times a week to 60 units/kg once every two weeks administered intravenously.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:imiglucerase:prep1",
+   "section": "drug_preparation",
+   "text": "Trẻ từ 20 kg trở xuống: truyền trong 2 giờ.",
+   "doc": "spl-df60f030-866b-4374-a31f-8ae3f6b45c38",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "For pediatric patients weighing 20 kg or less, infuse the diluted CEREZYME solution over 2 hours [see Dosage and Administration (2.5)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

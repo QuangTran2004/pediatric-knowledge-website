@@ -1,0 +1,70 @@
+{
+ "slug": "acid-carglumic",
+ "name_vi": "Acid carglumic",
+ "name_en": "Carglumic",
+ "synonyms_en": [
+  "carglumic acid"
+ ],
+ "class_vi": "Hoạt hóa chu trình urê",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-10175e73-5172-4dde-a508-8a88b7afc0a1",
+ "doses": [
+  {
+   "key": "acid-carglumic:ac",
+   "indication": "Tăng amoniac máu cấp do thiếu NAGS",
+   "route": "Uống",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "age": "Trẻ em, gồm sơ sinh",
+   "basis": "PER_DAY",
+   "low": 100,
+   "high": 250,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-10175e73-5172-4dde-a508-8a88b7afc0a1",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Acute or Chronic Hyperammonemia due to NAGS Deficiency",
+   "quote": "The recommended oral daily dosage of CARBAGLU for the acute treatment of hyperammonemia due to NAGS deficiency in adult and pediatric patients is 100 mg/kg to 250 mg/kg (based on actual body weight).",
+   "quote_lang": "en"
+  },
+  {
+   "key": "acid-carglumic:ch",
+   "indication": "Tăng amoniac máu mạn do thiếu NAGS, duy trì",
+   "route": "Uống",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "age": "Trẻ em, gồm sơ sinh",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 100,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-10175e73-5172-4dde-a508-8a88b7afc0a1",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Acute or Chronic Hyperammonemia due to NAGS Deficiency",
+   "quote": "The recommended oral daily dosage of CARBAGLU for the maintenance treatment of chronic hyperammonemia due to NAGS deficiency in adult and pediatric patients is 10 mg/kg to 100 mg/kg (based on actual body weight).",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:acid-carglumic:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Tăng amoniac máu cấp do acid propionic hoặc methylmalonic máu: 150 mg/kg mỗi ngày cho trẻ nhẹ cân; mức cho trẻ nặng hơn xem nhãn.",
+   "doc": "spl-10175e73-5172-4dde-a508-8a88b7afc0a1",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage for Acute Hyperammonemia due to PA or MMA",
+   "quote": "The recommended daily dosage of CARBAGLU for the treatment of acute hyperammonemia due to PA or MMA in adult and pediatric patients is (based on actual body weight): 150 mg/kg orally daily for patients less than or equal to 15 kg 3.3 grams/m^2 orally daily for patients greater than 15 kg",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:acid-carglumic:prec1",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ sơ sinh đến 17 tuổi.",
+   "doc": "spl-10175e73-5172-4dde-a508-8a88b7afc0a1",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of CARBAGLU for the treatment of pediatric patients (birth to 17 years of age) with acute or chronic hyperammonemia due to NAGS deficiency and acute hyperammonemia due to PA or MMA have been established, and the information on these uses are discussed throughout the labeling.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "thuoc-van-mach",
+ "kind": "DRUG_CLASS",
+ "name_vi": "Thuốc vận mạch",
+ "name_en": "Vasoactive agents",
+ "synonyms_en": [
+  "inotrope",
+  "vasopressor"
+ ],
+ "specialties": [
+  "hoi-suc-nhi",
+  "duoc-lam-sang-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "thuoc-van-mach:ab40181",
+   "section": "pathophysiology",
+   "text": "Thuốc co mạch làm tăng sức cản mạch hệ thống, huyết áp trung bình và dòng máu đến cơ quan.",
+   "doc": "pmid-29494018",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thuoc-van-mach:ab40180",
+   "section": "treatment_goals",
+   "text": "Dùng trong sốc, khi tưới máu cơ quan giảm có thể dẫn đến suy đa cơ quan và tử vong.",
+   "warning": true,
+   "doc": "pmid-29494018",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "soc-nhiem-khuan",
+   "kind": "DISEASE",
+   "vi": "Sốc nhiễm khuẩn",
+   "en": "Septic shock",
+   "curated": true
+  }
+ ]
+}

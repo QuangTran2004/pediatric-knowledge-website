@@ -1,0 +1,45 @@
+{
+ "slug": "metoclopramid",
+ "name_vi": "Metoclopramid",
+ "name_en": "Metoclopramide",
+ "class_vi": "Đối kháng dopamin, tăng nhu động",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "high_alert": true,
+ "high_alert_basis": "Có thể gây loạn vận động muộn, phản ứng ngoại tháp.",
+ "label": "spl-cc739885-e10e-4bcb-a781-c726c518f3d1",
+ "doses": [
+  {
+   "key": "metoclopramid:u6",
+   "indication": "Hỗ trợ đặt ống qua môn vị",
+   "route": "Tiêm tĩnh mạch chậm",
+   "age_min_days": 30,
+   "age_max_days": 2190,
+   "age": "Dưới 6 tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.1,
+   "high": 0.1,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều duy nhất; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-cc739885-e10e-4bcb-a781-c726c518f3d1",
+   "locator": "DOSAGE AND ADMINISTRATION › To Facilitate Small Bowel Intubation",
+   "quote": "The recommended single dose is: Pediatric patients above 14 years of age and adults – […] (under 6 years of age) – 0.1 mg/kg metoclopramide base.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:metoclopramid:prec0",
+   "section": "drug_precaution",
+   "text": "Ngoài chỉ định hỗ trợ đặt ống ruột non, an toàn và hiệu quả ở trẻ em chưa được xác lập.",
+   "warning": true,
+   "doc": "spl-cc739885-e10e-4bcb-a781-c726c518f3d1",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Safety and effectiveness in pediatric patients have not been established except as stated to facilitate small bowel intubation (see OVERDOSAGE and DOSAGE AND ADMINISTRATION).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

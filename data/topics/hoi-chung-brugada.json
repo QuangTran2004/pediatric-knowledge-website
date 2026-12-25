@@ -1,0 +1,338 @@
+{
+ "slug": "hoi-chung-brugada",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Brugada",
+ "name_en": "Brugada syndrome",
+ "synonyms_en": [
+  "Ventricular fibrillation, Brugada type"
+ ],
+ "rare": true,
+ "specialties": [
+  "tim-mach-nhi",
+  "di-truyen-hoc-gen"
+ ],
+ "codes": {
+  "orpha": "130",
+  "omim": [
+   "613120",
+   "612838",
+   "611777",
+   "616399",
+   "613123",
+   "611875",
+   "613119",
+   "601144",
+   "611876"
+  ],
+  "icd10": [
+   "I49.8"
+  ],
+  "mesh": [
+   "D053840"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "20.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "6-9 / 10 000",
+   "value": "75.0",
+   "where": "South East Asia",
+   "sources": [
+    "PMID:23916535",
+    "PMID:15898165"
+   ]
+  }
+ ],
+ "onset": [
+  "Adult",
+  "Childhood"
+ ],
+ "inheritance": [
+  "Not applicable",
+  "Autosomal dominant"
+ ],
+ "definition": "A cardiac disorder characterized on electrocardiogram (ECG) by ST segment elevation with a coved aspect on the right precordial leads, and a clinical susceptibility to ventricular tachyarrhythmias and sudden death occurring in the absence of overt myocardial abnormalities.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-brugada:ab16901",
+   "section": "age_presentation",
+   "text": "Chủ yếu biểu hiện ở người lớn, nhưng tuổi chẩn đoán có thể từ nhũ nhi đến cao tuổi.",
+   "doc": "pmid-20301690",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:ab16905",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán lâm sàng: điện tim đặc trưng kèm bệnh sử và/hoặc tiền sử gia đình gợi ý.",
+   "doc": "pmid-20301690",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:ab16900",
+   "section": "definition",
+   "text": "Rối loạn dẫn truyền tim với đoạn ST bất thường ở V1–V3 và nguy cơ cao loạn nhịp thất, có thể gây đột tử.",
+   "warning": true,
+   "doc": "pmid-20301690",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:ab169014",
+   "section": "genetics",
+   "text": "Đa số di truyền trội trên nhiễm sắc thể thường; thể do gen KCNE5 liên kết X.",
+   "doc": "pmid-20301690",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:ab16907",
+   "section": "procedure",
+   "dimension": "preferred_treatment",
+   "text": "Cấy máy khử rung khi đã ngất hoặc ngừng tim; isoproterenol cho cơn bão điện học.",
+   "doc": "pmid-20301690",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:ab169012",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Tránh sốt cao, thuốc chẹn beta, thuốc chống trầm cảm ba vòng, kháng histamin thế hệ một, cocain và thuốc chống loạn nhịp nhóm 1C.",
+   "warning": true,
+   "doc": "pmid-20301690",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001649",
+   "kind": "PHENOTYPE",
+   "vi": "Mạch nhanh",
+   "en": "Tachycardia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011712",
+   "kind": "PHENOTYPE",
+   "en": "Right bundle branch block",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004755",
+   "kind": "PHENOTYPE",
+   "en": "Supraventricular tachycardia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001279",
+   "kind": "PHENOTYPE",
+   "en": "Syncope",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001695",
+   "kind": "PHENOTYPE",
+   "en": "Cardiac arrest",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011705",
+   "kind": "PHENOTYPE",
+   "en": "First degree atrioventricular block",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011704",
+   "kind": "PHENOTYPE",
+   "en": "Sick sinus syndrome",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001663",
+   "kind": "PHENOTYPE",
+   "en": "Ventricular fibrillation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004308",
+   "kind": "PHENOTYPE",
+   "en": "Ventricular arrhythmia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012251",
+   "kind": "PHENOTYPE",
+   "en": "ST segment elevation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011715",
+   "kind": "PHENOTYPE",
+   "en": "Trifascicular block",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004751",
+   "kind": "PHENOTYPE",
+   "en": "Paroxysmal ventricular tachycardia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-abcc9",
+   "kind": "GENE",
+   "en": "ABCC9"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-cacna1c",
+   "kind": "GENE",
+   "en": "CACNA1C"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-kcnj8",
+   "kind": "GENE",
+   "en": "KCNJ8"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-kcne3",
+   "kind": "GENE",
+   "en": "KCNE3"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-scn1b",
+   "kind": "GENE",
+   "en": "SCN1B"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-scnn1a",
+   "kind": "GENE",
+   "en": "SCNN1A"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-trpm4",
+   "kind": "GENE",
+   "en": "TRPM4"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-hcn4",
+   "kind": "GENE",
+   "en": "HCN4"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-sema3a",
+   "kind": "GENE",
+   "en": "SEMA3A"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-pkp2",
+   "kind": "GENE",
+   "en": "PKP2"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-scn10a",
+   "kind": "GENE",
+   "en": "SCN10A"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-cacna2d1",
+   "kind": "GENE",
+   "en": "CACNA2D1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-gpd1l",
+   "kind": "GENE",
+   "en": "GPD1L"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-cacnb2",
+   "kind": "GENE",
+   "en": "CACNB2"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-scn3b",
+   "kind": "GENE",
+   "en": "SCN3B"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-scn2b",
+   "kind": "GENE",
+   "en": "SCN2B"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-slmap",
+   "kind": "GENE",
+   "en": "SLMAP"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-kcne5",
+   "kind": "GENE",
+   "en": "KCNE5"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-rangrf",
+   "kind": "GENE",
+   "en": "RANGRF"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-kcnd3",
+   "kind": "GENE",
+   "en": "KCND3"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-akap9",
+   "kind": "GENE",
+   "en": "AKAP9"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-scn5a",
+   "kind": "GENE",
+   "en": "SCN5A"
+  }
+ ]
+}

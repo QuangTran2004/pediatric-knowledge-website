@@ -1,0 +1,86 @@
+{
+ "slug": "manitol",
+ "name_vi": "Manitol",
+ "name_en": "Mannitol",
+ "synonyms_en": [
+  "manitol 20%"
+ ],
+ "class_vi": "Lợi tiểu thẩm thấu",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "conflict": "Liều khác nhau theo nguồn và bối cảnh: 0,5–1 g/kg trong 10–15 phút khi tổn thương não do nhiễm toan ceton (Bộ Y tế 2024); 0,25–0,5 g/kg trong 15–20 phút khi tăng áp lực nội sọ (Bộ Y tế 2015); 0,25 g/kg trong ít nhất 30 phút (nhãn FDA).",
+ "label": "spl-8ad3145e-00e7-4412-b9a5-06f00f264f30",
+ "doses": [
+  {
+   "key": "manitol:dka",
+   "indication": "Nghi tổn thương não do nhiễm toan ceton",
+   "route": "Tĩnh mạch trong 10–15 phút",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.5,
+   "high": 1,
+   "unit": "g/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa; có thể lặp lại sau 30 phút.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 21 · PHẦN 5: CHẨN ĐOÁN VÀ ĐIỀU TRỊ NHIỄM TOAN CETON DO ĐÁI THÁO ĐƯỜNG VÀ TÌNH TRẠNG TĂNG GLUCOSE HUYẾT TĂNG ÁP LỰC THẨM THẤU › 1. Toan ceton do đái tháo đường › 1.5. Biến chứng › 1.5.1. Tổn thương não liên quan tới DKA",
+   "page": 21,
+   "quote": "Manitol 0,5–1g/kg tiêm tĩnh mạch trong 10–15 phút, hiệu quả sau 15 phút, kéo dài 120 phút, có thể lặp lại sau 30 phút.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "manitol:icp",
+   "indication": "Tăng áp lực nội sọ",
+   "route": "Tĩnh mạch trong 15–20 phút",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.25,
+   "high": 0.5,
+   "unit": "g/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa; nhắc lại sau 4–6 giờ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 161 · TĂNG ÁP LỰC NỘI SỌ › 4. ĐIỀU TRỊ › 4.2. Điều trị cụ thể › 4.2.2. Điều trị khi áp lực nội sọ trên 20 mmHg › 4.2.2.2. Liệu pháp thẩm thấu",
+   "page": 161,
+   "quote": "Liều 0,25g đến 0,5g/kg/lần tiêm tĩnh mạch 15 đến 20 phút, có thể nhắc lại sau 4 đến 6 giờ.",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:manitol:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi vô niệu, giảm thể tích nặng, phù phổi hoặc sung huyết phổi nặng, chảy máu nội sọ đang tiến triển (trừ khi mở sọ), quá mẫn.",
+   "warning": true,
+   "doc": "spl-8ad3145e-00e7-4412-b9a5-06f00f264f30",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Known hypersensitivity to mannitol […] Anuria […] Severe hypovolemia […] Pre-existing severe pulmonary vascular congestion or pulmonary edema […] Active intracranial bleeding except during craniotomy.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:manitol:u2",
+   "section": "drug_neonatal",
+   "text": "Trẻ dưới 2 tuổi, nhất là đẻ non và sơ sinh, dễ rối loạn nước và điện giải hơn.",
+   "warning": true,
+   "doc": "spl-8ad3145e-00e7-4412-b9a5-06f00f264f30",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.4 Fluid and Electrolyte Imbalances, Hyperosmolarity",
+   "quote": "Pediatric patients less than two years of age, particularly preterm and term neonates, may be at higher risk for fluid and electrolyte abnormalities following administration of Mannitol Injection",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ]
+}

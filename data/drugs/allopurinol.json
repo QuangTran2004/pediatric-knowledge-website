@@ -1,0 +1,55 @@
+{
+ "slug": "allopurinol",
+ "name_vi": "Allopurinol",
+ "name_en": "Allopurinol",
+ "class_vi": "Ức chế xanthin oxidase",
+ "group": "Huyết học",
+ "group_order": 10,
+ "label": "spl-fbac3b4f-dc23-4359-ac3f-2b3fdde41af2",
+ "doses": [
+  {
+   "key": "allopurinol:tls",
+   "indication": "Phòng tăng acid uric khi điều trị ung thư",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 10,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 3,
+   "max_daily": 800,
+   "max_unit": "mg",
+   "max_note": "Không quá 800 mg/ngày.",
+   "doc": "spl-fbac3b4f-dc23-4359-ac3f-2b3fdde41af2",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Recommended Dosage for Hyperuricemia Associated with Cancer Therapy",
+   "quote": "Pediatric patients - 100 mg/m^2 orally every 8 hours to 12 hours (10 mg/kg/day, maximum 800 mg/day).",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:allopurinol:moni0",
+   "section": "drug_monitoring",
+   "text": "Bù dịch đủ để nước tiểu ít nhất 100 ml/m²/giờ ở trẻ em.",
+   "doc": "spl-fbac3b4f-dc23-4359-ac3f-2b3fdde41af2",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Recommended Dosage for Hyperuricemia Associated with Cancer Therapy",
+   "quote": "Administer fluids sufficient to yield a daily urinary output of at least 2 liters in adults (at least 100 mL/m^2/hour in pediatric patients) with a neutral or, preferably, slightly alkaline urine.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:allopurinol:rena1",
+   "section": "drug_renal",
+   "text": "Chưa được nghiên cứu ở trẻ suy thận nặng (mức lọc dưới 20 ml/phút) hoặc đang lọc máu.",
+   "warning": true,
+   "doc": "spl-fbac3b4f-dc23-4359-ac3f-2b3fdde41af2",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.6 Recommended Dosage in Patients with Renal Impairment",
+   "quote": "Treatment with allopurinol tablets has not been studied in pediatric patients with severe renal impairment (eGFR < 20 mL/min) or on dialysis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

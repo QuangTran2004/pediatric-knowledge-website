@@ -1,0 +1,237 @@
+{
+ "slug": "tang-ap-luc-noi-so-vo-can",
+ "kind": "DISEASE",
+ "name_vi": "Tăng áp lực nội sọ vô căn",
+ "name_en": "Idiopathic intracranial hypertension",
+ "synonyms_en": [
+  "Benign intracranial hypertension"
+ ],
+ "abbreviations": [
+  "IIH"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi",
+  "nhan-khoa-nhi"
+ ],
+ "codes": {
+  "orpha": "238624",
+  "omim": [
+   "243200"
+  ],
+  "icd10": [
+   "G93.2"
+  ],
+  "mesh": [
+   "D011559"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "14.0",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Adult",
+  "Elderly"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Idiopathic intracranial hypertension is a neurological disorder characterized by isolated increased intracranial pressure manifesting with recurrent and persistent headaches, nausea, vomiting, progressive and transient obstruction of the visual field, papilledema. Visual loss can be irreversible.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:ab56091",
+   "section": "clinical",
+   "text": "Đau đầu, phù gai thị, rối loạn thị giác, nhìn đôi và ù tai theo nhịp mạch.",
+   "warning": true,
+   "doc": "pmid-30725609",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:ab56094",
+   "section": "complications",
+   "text": "Có thể gây mất thị lực vĩnh viễn, nên không còn gọi là \"lành tính\".",
+   "warning": true,
+   "doc": "pmid-30725609",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so-vo-can:ab56090",
+   "section": "definition",
+   "text": "Tăng áp lực nội sọ mà không tìm được nguyên nhân.",
+   "doc": "pmid-30725609",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002360",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn giấc ngủ",
+   "en": "Sleep abnormality",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000651",
+   "kind": "PHENOTYPE",
+   "vi": "Nhìn đôi",
+   "en": "Diplopia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002516",
+   "kind": "PHENOTYPE",
+   "en": "Increased intracranial pressure",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000613",
+   "kind": "PHENOTYPE",
+   "vi": "Sợ ánh sáng",
+   "en": "Photophobia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001254",
+   "kind": "PHENOTYPE",
+   "vi": "Li bì",
+   "en": "Lethargy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002018",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn",
+   "en": "Nausea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001513",
+   "kind": "PHENOTYPE",
+   "vi": "Béo phì",
+   "en": "Obesity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003418",
+   "kind": "PHENOTYPE",
+   "en": "Back pain",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000572",
+   "kind": "PHENOTYPE",
+   "vi": "Mất thị lực",
+   "en": "Visual loss",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002076",
+   "kind": "PHENOTYPE",
+   "vi": "Đau nửa đầu",
+   "en": "Migraine",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002321",
+   "kind": "PHENOTYPE",
+   "vi": "Chóng mặt",
+   "en": "Vertigo",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001085",
+   "kind": "PHENOTYPE",
+   "en": "Papilledema",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100851",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal emotion/affect behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000622",
+   "kind": "PHENOTYPE",
+   "en": "Blurred vision",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011161",
+   "kind": "PHENOTYPE",
+   "en": "Olfactory auras",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012393",
+   "kind": "PHENOTYPE",
+   "en": "Allergy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008629",
+   "kind": "PHENOTYPE",
+   "en": "Pulsatile tinnitus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010822",
+   "kind": "PHENOTYPE",
+   "en": "Scintillating scotoma",
+   "frequency": "Occasional (29-5%)"
+  }
+ ]
+}

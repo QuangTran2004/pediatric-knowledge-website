@@ -1,0 +1,123 @@
+{
+ "slug": "may-day",
+ "kind": "SIGN",
+ "name_vi": "Mày đay",
+ "name_en": "Urticaria",
+ "synonyms_en": [
+  "hives"
+ ],
+ "specialties": [
+  "di-ung-mien-dich",
+  "da-lieu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "may-day:vnd4_52",
+   "section": "classification",
+   "text": "Cấp tính: dưới 6 tuần, thường xuất hiện vài phút đến vài giờ sau tiếp xúc dị nguyên.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 58",
+   "page": 58,
+   "quote": "Mày đay, phù Quincke cấp tính (diễn biến dưới 6 tuần): thường xuất hiện sau khi tiếp xúc với dị nguyên gây bệnh từ vài phút đến vài giờ, kéo dài một vài ngày đến một vài tuần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:vnd4_55",
+   "section": "classification",
+   "text": "Mạn tính: từ 6 tuần, thường kéo dài nhiều tháng, nhiều năm và không rõ căn nguyên.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 59",
+   "page": 59,
+   "quote": "Mày đay, phù Quincke mạn tính (diễn biến ≥ 6 tuần): thường kéo dài trong nhiều tháng, nhiều năm và không rõ căn nguyên",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:vnd4_73",
+   "section": "pharm",
+   "dimension": "antihistamine",
+   "text": "Kháng histamin H1 thế hệ 1 và 2 hiệu quả tương đương, khác nhau về tác dụng phụ.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 60",
+   "page": 60,
+   "quote": "Hiệu quả của các thuốc kháng histamin H1 thế hệ 1 và thế hệ 2 là tương đương nhưng khác nhau về tác dụng phụ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:vnd4_88_89",
+   "section": "pharm",
+   "dimension": "immunosuppression",
+   "text": "Mày đay mạn không đáp ứng kháng histamin H1: phối hợp ciclosporin 2–4 mg/kg/24 giờ. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 61",
+   "page": 61,
+   "quote": "Chỉ định: phối hợp với thuốc kháng histamine H1 trong điều trị các trường hợp mày đay mạn tính không đáp ứng với thuốc kháng histamin H1 […] Liều lượng: 2-4mg/kg/24 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:vne15_83",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Corticosteroid tương đương methylprednisolon 0,5–1 mg/kg/ngày ở trẻ đến 12 tuổi, trong 5 ngày. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 215",
+   "page": 215,
+   "quote": "Corticosteroid: liều tương đương methylprednisolon người lớn: 16- 32mg/ngày, trẻ em ≤ 12 tuổi: 0,5 – 1 mg/kg/ngày trong 5 ngày",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:rkurt0",
+   "section": "etiology",
+   "text": "Nhiều nguyên nhân; phần lớn vô căn hoặc do virus.",
+   "doc": "rch-urticaria",
+   "locator": "Urticaria › Key Points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:rkurt2",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Mày đay cấp điều trị hiệu quả bằng kháng histamin không gây ngủ.",
+   "doc": "rch-urticaria",
+   "locator": "Urticaria › Key Points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "may-day:rkurt1",
+   "section": "warning",
+   "text": "Mày đay kèm triệu chứng cơ quan khác (đường thở, hô hấp, tim mạch, tiêu hóa): nghi phản vệ, cho adrenalin ngay.",
+   "warning": true,
+   "doc": "rch-urticaria",
+   "locator": "Urticaria › Key Points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "phan-ve",
+   "kind": "DISEASE",
+   "vi": "Phản vệ",
+   "en": "Anaphylaxis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 212,
+   "to": 217
+  },
+  {
+   "doc": "qd-byt-3592-2026",
+   "from": 56,
+   "to": 63
+  }
+ ]
+}

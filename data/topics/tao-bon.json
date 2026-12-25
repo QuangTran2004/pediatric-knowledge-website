@@ -1,0 +1,109 @@
+{
+ "slug": "tao-bon",
+ "kind": "DISEASE",
+ "name_vi": "Táo bón chức năng",
+ "name_en": "Functional constipation",
+ "synonyms_vi": [
+  "táo bón"
+ ],
+ "synonyms_en": [
+  "constipation"
+ ],
+ "specialties": [
+  "tieu-hoa-nhi",
+  "nhi-khoa-tong-quat"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tao-bon:vn64",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Có ít nhất 2 trong các triệu chứng sau, trong vòng 1 tháng đối với trẻ <4 tuổi hoặc trong vòng 2 tháng đối với trẻ > 4 tuổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 332",
+   "page": 332,
+   "quote": "Có ít nhất 2 trong các triệu chứng sau, trong vòng 1 tháng đối với trẻ <4 tuổi hoặc trong vòng 2 tháng đối với trẻ > 4 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:vn0",
+   "section": "definition",
+   "text": "Táo bón là tình trạng đi ngoài không thường xuyên, phân to cứng, đau và khó khăn khi đi ngoài kèm theo đi ngoài phân són.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 330",
+   "page": 330,
+   "quote": "1.ĐỊNH NGHĨA Táo bón là tình trạng đi ngoài không thường xuyên, phân to cứng, đau và khó khăn khi đi ngoài kèm theo đi ngoài phân són",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:vn94",
+   "section": "nonpharm",
+   "text": "Tư vấn: Giải thích cho cha mẹ và trẻ biết tình trạng và các can thiệp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 333",
+   "page": 333,
+   "quote": "Tư vấn: Giải thích cho cha mẹ và trẻ biết tình trạng và các can thiệp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:vn91",
+   "section": "treatment_goals",
+   "text": "Khôi phục lại khuôn phân bình thường (phân mềm, không đau khi ngoài, không són phân).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 333",
+   "page": 333,
+   "quote": "Khôi phục lại khuôn phân bình thường (phân mềm, không đau khi ngoài, không són phân)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:rkcon01",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Táo bón chức năng là nguyên nhân thường gặp nhất. Chẩn đoán bằng lâm sàng, không cần thăm trực tràng hay chụp X-quang.",
+   "doc": "rch-constipation",
+   "locator": "Constipation › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:rkcon3",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Thường cần dùng thuốc, chỉnh liều sao cho mỗi ngày đi một lần phân mềm, dễ dàng.",
+   "doc": "rch-constipation",
+   "locator": "Constipation › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:rkcon4",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Thường phải điều trị vài tháng; ngừng sớm dễ tái phát.",
+   "doc": "rch-constipation",
+   "locator": "Constipation › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 330,
+   "to": 334
+  }
+ ]
+}

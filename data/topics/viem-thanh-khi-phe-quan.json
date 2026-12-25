@@ -1,0 +1,408 @@
+{
+ "slug": "viem-thanh-khi-phe-quan",
+ "kind": "DISEASE",
+ "name_vi": "Viêm thanh khí phế quản cấp",
+ "name_en": "Croup",
+ "synonyms_vi": [
+  "viêm thanh quản cấp",
+  "bạch hầu thanh quản giả"
+ ],
+ "synonyms_en": [
+  "laryngotracheitis",
+  "laryngotracheobronchitis"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "cap-cuu-nhi",
+  "tai-mui-hong-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-thanh-khi-phe-quan:admit.byt",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Độ 1 điều trị ngoại trú, độ 2 nhập viện, độ 3 nằm cấp cứu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 271 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 2. XỬ TRÍ KHÓ THỞ THANH QUẢN TRẺ EM",
+   "page": 271,
+   "quote": "Khó thở thanh quản độ 1: Điều trị ngoại trú […] Khó thở thanh quản độ 2: nhập viện […] Khó thở thanh quản độ 3: nằm cấp cứu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:sev.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Độ 1: khàn và rè tiếng khi khóc, nói; tiếng rít nhẹ; toàn thân chưa ảnh hưởng. Độ 2: mất tiếng, ho ông ổng, tiếng rít rõ, co kéo mạnh, trẻ kích thích, vật vã. Độ 3: mất tiếng hoàn toàn, khó thở dữ dội, có thể tím tái, rối loạn nhịp thở.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 269 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 1. CHẨN ĐOÁN XÁC ĐỊNH › 1.2. Chẩn đoán mức độ khó thở thanh quản",
+   "page": 269,
+   "quote": "Độ 1: […] Khàn và rè tiếng khi khóc, nói. […] tiếng rít thanh quản nhẹ […] Tình trạng toàn thân chưa ảnh hưởng. […] Độ 2: […] Mất tiếng, nói không rõ từ […] Tiếng ho ông ổng như chó sủa […] tiếng rít thanh quản rõ […] Co kéo cơ hô hấp mạnh […] Trẻ kích thích, vật vã, hốt hoảng, lo sợ. […] Độ 3: […] Mất tiếng hoàn toàn, khóc hoặc nói không thành tiếng, phào phào. […] Triệu chứng khó thở dữ dội, có biểu hiện của tình trạng thiếu ôxy nặng. Trẻ có thể tím tái, rối loạn nhịp thở.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:vb6",
+   "section": "clinical",
+   "text": "Ở trẻ em có triệu chứng khởi phát là sốt nhẹ, ho, chảy mũi.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 198",
+   "page": 198,
+   "quote": "Ở trẻ em có triệu chứng khởi phát là sốt nhẹ, ho, chảy mũi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:vb7",
+   "section": "clinical",
+   "text": "Sau 1-3 ngày, đột ngột xuất hiện khàn tiếng, khó thở thanh quản.",
+   "warning": true,
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 198",
+   "page": 198,
+   "quote": "Sau 1-3 ngày, đột ngột xuất hiện khàn tiếng, khó thở thanh quản",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán chủ yếu dựa vào lâm sàng với 3 triệu chứng cơ bản: khó thở thì hít vào, khó thở chậm; tiếng rít thanh quản; co kéo cơ hô hấp, nhất là lõm ức và rút lõm lồng ngực.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 269 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 1. CHẨN ĐOÁN XÁC ĐỊNH › 1.1. Chẩn đoán xác định",
+   "page": 269,
+   "quote": "Chủ yếu dựa vào lâm sàng để chẩn đoán khó thở thanh quản. […] Có 3 triệu chứng cơ bản, cổ điển là: […] Khó thở thì hít vào, khó thở chậm. […] Có tiếng rít thanh quản (Cornage) […] Co kéo cơ hô hấp nhất là lõm ức và rút lõm lồng ngực.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:def.byt",
+   "section": "definition",
+   "text": "Khó thở thanh quản được coi là một cấp cứu hô hấp ở trẻ em. Tài liệu của Bộ Y tế trình bày viêm thanh quản cấp trong bài này, cùng các nguyên nhân khác.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 269 · KHÓ THỞ THANH QUẢN Ở TRẺ EM",
+   "page": 269,
+   "quote": "Khó thở thanh quản được coi như một cấp cứu hô hấp ở trẻ em. […] Viêm thanh quản cấp: nguyên nhân có thể là do vi khuẩn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:ddx.byt",
+   "section": "differential",
+   "text": "Phân biệt với dị vật đường thở (thường có hội chứng xâm nhập), bạch hầu thanh quản, viêm thanh quản do sởi, áp xe sau họng, co thắt thanh quản do tétanie, mềm sụn thanh quản, hẹp thanh quản, u nhú thanh quản.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 270 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 1. CHẨN ĐOÁN XÁC ĐỊNH › 1.3. Chẩn đoán nguyên nhân khó thở thanh quản › 1.3.1. Khó thở thanh quản cấp tính:",
+   "page": 270,
+   "quote": "Dị vật đường thở: thường có hội chứng xâm nhập […] Tétanie: thường ở trẻ còi xương có biểu hiện co thắt thanh quản cấp tính. […] Bạch hầu thanh quản: […] Viêm thanh quản do sởi: […] Abcès sau họng: […] Thở rít thanh quản bẩm sinh do mềm sụn thanh quản, dị dạng sụn thanh quản. […] Hẹp thanh quản mạn tính: […] U nhú thanh quản:",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:etio.byt",
+   "section": "etiology",
+   "text": "Viêm thanh quản cấp có thể do virus (hay gặp nhất là virus cúm, sau đó là nhóm myxovirus) hoặc vi khuẩn (H. influenzae, phế cầu, tụ cầu vàng).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 270 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 1. CHẨN ĐOÁN XÁC ĐỊNH › 1.3. Chẩn đoán nguyên nhân khó thở thanh quản › 1.3.1. Khó thở thanh quản cấp tính:",
+   "page": 270,
+   "quote": "Viêm thanh quản cấp: nguyên nhân có thể là do vi khuẩn (H.influenzae, Streptococcus.pneumonial, Staphylococcus.aureus) hoặc virus (hay gặp nhất là virus cúm, sau đó là virus nhóm myxovirus).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:mon.byt",
+   "section": "monitoring",
+   "text": "Đánh giá lại sau 10–15 phút điều trị.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 270 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 2. XỬ TRÍ KHÓ THỞ THANH QUẢN TRẺ EM",
+   "page": 270,
+   "quote": "Đánh giá lại sau 10-15 phút điều trị",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:oxy.byt",
+   "section": "nonpharm",
+   "dimension": "oxygen",
+   "text": "Khó thở thanh quản độ 3: nằm phòng cấp cứu, thở oxy bảo đảm SpO₂ trên 95%.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 271 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 2. XỬ TRÍ KHÓ THỞ THANH QUẢN TRẺ EM",
+   "page": 271,
+   "quote": "Khó thở thanh quản độ 3: nằm cấp cứu, thở ôxy đảm bảo SpO2 > 95%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:t1.byt",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Khó thở thanh quản độ 1: điều trị ngoại trú, dexamethason 0,15 mg/kg liều duy nhất hoặc prednison 2 mg/kg trong 2–3 ngày, tái khám mỗi ngày. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 271 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 2. XỬ TRÍ KHÓ THỞ THANH QUẢN TRẺ EM",
+   "page": 271,
+   "quote": "Khó thở thanh quản độ 1: Điều trị ngoại trú, Dexamethason 0,15mg/ kg/ liều duy nhất hoặc Prednisone 2mg/kg trong 2-3 ngày, cần tái khám mỗi ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:t2.byt",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Khó thở thanh quản độ 2: nhập viện, dexamethason 0,6 mg/kg tiêm bắp hoặc tĩnh mạch một lần, có thể lặp lại sau 6–12 giờ nếu cần, hoặc uống với liều như trên; khí dung budesonid 1–2 mg liều duy nhất nếu chống chỉ định corticoid toàn thân. Đoạn này không nêu liều tối đa của dexamethason.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 271 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 2. XỬ TRÍ KHÓ THỞ THANH QUẢN TRẺ EM",
+   "page": 271,
+   "quote": "Khó thở thanh quản độ 2: nhập viện, Dexamethason 0,6mg/kg tiêm bắp hoặc tĩnh mạch một lần, có thể lặp lại sau 6-12 giờ nếu cần; hoặc cho uống với liều như trên, hoặc khí dung Budenoside 1-2 mg/liều duy nhất nếu có chống chỉ định dùng Corticoide toàn thân",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:adr.byt",
+   "section": "pharm",
+   "dimension": "adrenaline",
+   "text": "Khó thở thanh quản độ 3: khí dung adrenalin 1/1000 2–5 ml hoặc 0,4–0,5 ml/kg (tối đa 5 ml); có thể lặp lại liều 2 sau 30 phút nếu còn khó thở nhiều, sau đó 1–2 giờ nếu cần, tối đa 3 liều; kèm dexamethason 0,6 mg/kg tiêm bắp hoặc tĩnh mạch.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 271 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 2. XỬ TRÍ KHÓ THỞ THANH QUẢN TRẺ EM",
+   "page": 271,
+   "quote": "khí dung Adrenalin 1/1000 2-5ml hoặc 0,4-0,5ml/kg (tối đa 5ml), có thể lặp lại liều 2 sau 30 phút nếu còn khó thở nhiều và sau đó 1-2 giờ nếu cần, tối đa 3 liều; Dexamethason 0,6 mg/kg tiêm bắp hoặc tĩnh mạch 1 lần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:ett.byt",
+   "section": "procedure",
+   "dimension": "respiratory_support",
+   "text": "Đặt nội khí quản khi thất bại với adrenalin và dexamethason, vẫn còn tím tái, lơ mơ kiệt sức, cơn ngừng thở. Không khuyến cáo mở khí quản.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 271 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 2. XỬ TRÍ KHÓ THỞ THANH QUẢN TRẺ EM",
+   "page": 271,
+   "quote": "Chỉ định đặt nội khí quản khi thất bại với Adrenalin và Dexamethason, vẫn còn tím tái, lơ mơ kiệt sức, cơn ngừng thở. […] Không khuyến cáo mở khí quản.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:signs.byt",
+   "section": "signs",
+   "text": "Triệu chứng phụ hay gặp: khàn tiếng hay mất tiếng; đầu gật gù khi thở, ngửa ra sau trong thì hít vào; sụn thanh quản nhô lên khi hít vào; nhăn mặt và nở cánh mũi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 269 · KHÓ THỞ THANH QUẢN Ở TRẺ EM › 1. CHẨN ĐOÁN XÁC ĐỊNH › 1.1. Chẩn đoán xác định",
+   "page": 269,
+   "quote": "Khàn tiếng hay mất tiếng (khi nói, ho, khóc). […] Đầu gật gù khi thở, thường ngửa đầu ra sau trong thì hít vào. […] Quan sát thấy sụn thanh quản nhô lên khi hít vào. […] Nhăn mặt và nở cánh mũi.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:def.rch",
+   "section": "definition",
+   "text": "Viêm thanh khí phế quản cấp (Croup) là viêm đường thở trên, thanh quản và khí quản, thường do virus, hay gặp nhất là virus á cúm.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis) › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:ddx.rch",
+   "section": "differential",
+   "text": "Phân biệt với phản vệ, dị vật đường thở, áp xe sau họng, áp xe quanh amidan, viêm khí quản do vi khuẩn, viêm nắp thanh quản, bỏng hoặc chấn thương đường thở.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis)",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:dc.rch",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Cho về khi hết thở rít lúc nghỉ và đã theo dõi tối thiểu 3 giờ sau khí dung adrenalin (nếu có dùng).",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis) › Management › Treatment › Disposition",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:epi.rch",
+   "section": "epidemiology",
+   "dimension": "population",
+   "text": "Thường gặp từ 6 tháng đến 6 tuổi, hay nặng về đêm.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis) › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:calm.rch",
+   "section": "nonpharm",
+   "text": "Giữ trẻ yên tĩnh, hạn chế thăm khám và thủ thuật không cần thiết vì quấy khóc làm nặng thêm tắc nghẽn; để trẻ ở cùng người chăm sóc và ở tư thế trẻ tự chọn.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis) › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:mod.rch",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Mức độ vừa: dexamethason 0,15 mg/kg uống hoặc prednisolon 1 mg/kg uống. Mức độ nặng: dexamethason 0,6 mg/kg (tối đa 12 mg) uống, tiêm bắp hoặc tĩnh mạch.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis) › Management › Treatment › Medication",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:adr.rch",
+   "section": "pharm",
+   "dimension": "adrenaline",
+   "text": "Mức độ nặng: adrenalin khí dung kèm dexamethason. Đe dọa tính mạng: adrenalin khí dung 5 ml dung dịch 1:1000, chuẩn bị đặt nội khí quản; có thể lặp lại trong khi chờ bác sĩ có kinh nghiệm hỗ trợ đường thở.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis) › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:risk.rch",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ bệnh nặng: tiền sử croup nặng, hẹp đường thở trên có sẵn, giảm trương lực đường thở (ví dụ trisomy 21, bệnh thần kinh cơ), tuổi nhỏ. Bệnh ít gặp dưới 6 tháng, hiếm dưới 3 tháng: cần nghĩ đến chẩn đoán khác.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis) › Assessment › History",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:signs.rch",
+   "section": "signs",
+   "dimension": "diagnostic_criteria",
+   "text": "Ho ông ổng, thở rít, khàn tiếng, gắng sức hô hấp; có thể sốt nhưng không có dấu hiệu nhiễm độc.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis) › Assessment › Examination",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:warn.rch",
+   "section": "warning",
+   "text": "Độ to của tiếng rít không phản ánh mức độ tắc nghẽn: tiếng rít nhỏ trong khi lâm sàng xấu đi có thể báo hiệu sắp tắc đường thở. Giảm oxy máu là dấu hiệu muộn.",
+   "warning": true,
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis)",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:inv.rch",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Chẩn đoán lâm sàng; không chỉ định phết hô hấp, X-quang và xét nghiệm máu ở thể điển hình.",
+   "doc": "rch-croup",
+   "locator": "Croup (Laryngotracheobronchitis)",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Bài của Bộ Y tế nói về khó thở thanh quản do mọi nguyên nhân; trang RCH chỉ nói về viêm thanh khí phế quản do virus. Vì vậy hai bảng phân độ không hoàn toàn tương ứng.",
+   "dim": "population"
+  },
+  {
+   "vi": "Mức nhẹ: liều dexamethason 0,15 mg/kg giống nhau. Mức vừa: bản 2015 dùng 0,6 mg/kg, RCH dùng 0,15 mg/kg đường uống. RCH nêu tối đa 12 mg, đoạn đã đối chiếu của bản 2015 không nêu.",
+   "dim": "corticosteroid"
+  },
+  {
+   "vi": "Cả hai dùng adrenalin 1:1000 khí dung, tối đa 5 ml mỗi lần. Bản 2015 giới hạn 3 liều; RCH cho lặp lại trong khi chờ hỗ trợ đường thở.",
+   "dim": "adrenaline"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "slug": "tieng-rit-thanh-quan",
+   "kind": "SIGN",
+   "vi": "Tiếng rít thanh quản",
+   "en": "Stridor",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "khan-tieng",
+   "kind": "SYMPTOM",
+   "vi": "Khàn tiếng",
+   "en": "Hoarseness",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "rut-lom-long-nguc",
+   "kind": "SIGN",
+   "vi": "Rút lõm lồng ngực",
+   "en": "Chest indrawing",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "ho",
+   "kind": "SYMPTOM",
+   "vi": "Ho",
+   "en": "Cough",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "di-vat-duong-tho",
+   "kind": "DISEASE",
+   "vi": "Dị vật đường thở",
+   "en": "Foreign body aspiration",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "bach-hau",
+   "kind": "DISEASE",
+   "vi": "Bạch hầu",
+   "en": "Diphtheria",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "phan-ve",
+   "kind": "DISEASE",
+   "vi": "Phản vệ",
+   "en": "Anaphylaxis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "dexamethason",
+   "kind": "DRUG",
+   "vi": "Dexamethason",
+   "en": "Dexamethasone",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "adrenalin",
+   "kind": "DRUG",
+   "vi": "Adrenalin",
+   "en": "Epinephrine (adrenaline)",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "lieu-phap-oxy",
+   "kind": "TREATMENT",
+   "vi": "Liệu pháp oxy",
+   "en": "Oxygen therapy",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 269,
+   "to": 271
+  },
+  {
+   "doc": "qd-byt-5643-2015",
+   "from": 198,
+   "to": 202
+  }
+ ]
+}

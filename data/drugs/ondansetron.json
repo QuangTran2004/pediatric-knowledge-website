@@ -1,0 +1,73 @@
+{
+ "slug": "ondansetron",
+ "name_vi": "Ondansetron",
+ "name_en": "Ondansetron",
+ "class_vi": "Đối kháng thụ thể 5-HT3",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "label": "spl-4c74336c-11ec-420a-80e1-d8e4a8f1c46d",
+ "doses": [
+  {
+   "key": "ondansetron:y4",
+   "indication": "Phòng nôn do hóa trị gây nôn mức trung bình",
+   "route": "Uống",
+   "age_min_days": 1461,
+   "age_max_days": 4382,
+   "age": "4–11 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 4,
+   "high": 4,
+   "unit": "mg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Liều cố định; nhãn không nêu liều theo cân nặng cho chỉ định này.",
+   "doc": "spl-4c74336c-11ec-420a-80e1-d8e4a8f1c46d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage",
+   "quote": "4 to 11 years of age: […] 4 mg administered 30 minutes before the start of chemotherapy, with a subsequent 4 mg dose 4 and 8 hours after the first dose.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "ondansetron:y12",
+   "indication": "Phòng nôn do hóa trị gây nôn mức trung bình",
+   "route": "Uống",
+   "age_min_days": 4383,
+   "age_max_days": 6574,
+   "age": "12–17 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 8,
+   "high": 8,
+   "unit": "mg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Liều cố định; suy gan nặng không quá 8 mg/ngày.",
+   "doc": "spl-4c74336c-11ec-420a-80e1-d8e4a8f1c46d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage",
+   "quote": "12 to 17 years of age:8 mg administered 30 minutes before the start of chemotherapy, with a subsequent 8-mg dose 8 hours after the first dose. Then administer 8 mg twice a day (every 12 hours) for 1 to 2 days after completion of chemotherapy.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ondansetron:hep",
+   "section": "drug_hepatic",
+   "text": "Suy gan nặng (Child-Pugh từ 10 điểm): không quá 8 mg/ngày.",
+   "warning": true,
+   "doc": "spl-4c74336c-11ec-420a-80e1-d8e4a8f1c46d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosage in Hepatic Impairment",
+   "quote": "In patients with severe hepatic impairment (Child-Pugh score of 10 or greater), do not exceed a total daily dose of 8 mg",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ondansetron:int",
+   "section": "drug_interaction",
+   "text": "Chống chỉ định dùng cùng apomorphin vì gây tụt huyết áp nặng và mất ý thức.",
+   "warning": true,
+   "doc": "spl-4c74336c-11ec-420a-80e1-d8e4a8f1c46d",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "receiving concomitant apomorphine due to the risk of profound hypotension and loss of consciousness",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

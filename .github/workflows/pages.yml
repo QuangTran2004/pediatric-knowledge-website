@@ -1,0 +1,45 @@
+# Builds the site from data/ and images/, checks it, and only then publishes it on GitHub Pages.
+name: Đăng trang
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: "pages-${{ github.ref }}", cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { contents: read, pages: read }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - id: pages
+        uses: actions/configure-pages@v6
+        continue-on-error: true # Pages not switched on yet: the build and its checks still run, only the deployment waits
+      - name: Kiểm dữ liệu trước khi dựng
+        run: npm run validate -- --skip-dist
+      - name: Dựng trang
+        run: npm run build
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path || format('/{0}', github.event.repository.name) }}
+          SITE_ORIGIN: ${{ steps.pages.outputs.origin || format('https://{0}.github.io', github.repository_owner) }}
+          REPO_URL: https://github.com/${{ github.repository }}
+      - name: Kiểm trang đã dựng
+        run: npm run validate
+      - run: npm test
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
+        with: { path: dist }
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.deployment.outputs.page_url }}" }
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

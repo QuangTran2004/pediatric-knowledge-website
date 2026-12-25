@@ -1,0 +1,275 @@
+{
+ "slug": "phu-thai",
+ "kind": "DISEASE",
+ "name_vi": "Phù thai",
+ "name_en": "Hydrops fetalis",
+ "synonyms_en": [
+  "Fetal hydrops",
+  "Fetal anasarca",
+  "Generalized fetal edema"
+ ],
+ "abbreviations": [
+  "HF"
+ ],
+ "rare": true,
+ "specialties": [
+  "so-sinh"
+ ],
+ "codes": {
+  "orpha": "1041",
+  "omim": [
+   "236750"
+  ],
+  "icd10": [
+   "P56.0",
+   "P83.2",
+   "P56.9"
+  ],
+  "mesh": [
+   "D015160"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": ">1 / 1000",
+   "value": "180.0",
+   "where": "THAILAND",
+   "sources": [
+    "PMID:19459517"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": ">1 / 1000",
+   "value": "134.0",
+   "where": "IRELAND",
+   "sources": [
+    "PMID:16964808"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": ">1 / 1000",
+   "value": "380.0",
+   "where": "TURKEY",
+   "sources": [
+    "PMID:24094760"
+   ]
+  }
+ ],
+ "onset": [
+  "Antenatal"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Hydrops fetalis is a severe and challenging fetal condition usually defined as the excessive accumulation of fetal fluid within the fetal extravascular compartments and body cavities that manifests as edema, pleural and pericardial effusion and ascites. It is the end-stage of a wide variety of disorders. The cause may be immunologic (immune hydrops fetalis, IHF) or non immunologic (non-immune hydrops fetalis, NIHF), depending on the presence or absence of maternal antibodies against fetal red cell antigens (ABO incompatibility or rhesus (Rh) incompatibility).",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "phu-thai:ab536124",
+   "section": "classification",
+   "text": "Chia thể miễn dịch và không miễn dịch; thể không miễn dịch nay chiếm 85–95%.",
+   "doc": "pmid-33085361",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:ab53615",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán bằng siêu âm trước sinh khi thấy từ 2 vùng tích dịch bất thường trở lên.",
+   "doc": "pmid-33085361",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-thai:ab53610",
+   "section": "definition",
+   "text": "Tích dịch bất thường ở các khoang của thai (ổ bụng, màng phổi, màng tim) hoặc phù da toàn thân.",
+   "doc": "pmid-33085361",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002652",
+   "kind": "PHENOTYPE",
+   "vi": "Loạn sản xương",
+   "en": "Skeletal dysplasia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001541",
+   "kind": "PHENOTYPE",
+   "vi": "Cổ trướng",
+   "en": "Ascites",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001790",
+   "kind": "PHENOTYPE",
+   "en": "Nonimmune hydrops fetalis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001561",
+   "kind": "PHENOTYPE",
+   "vi": "Đa ối",
+   "en": "Polyhydramnios",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000077",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the kidney",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030680",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal cardiovascular system morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001004",
+   "kind": "PHENOTYPE",
+   "en": "Lymphedema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011675",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn nhịp tim",
+   "en": "Arrhythmia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011024",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the gastrointestinal tract",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002664",
+   "kind": "PHENOTYPE",
+   "vi": "Khối u",
+   "en": "Neoplasm",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001871",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of blood and blood-forming tissues",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100763",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the lymphatic system",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001627",
+   "kind": "PHENOTYPE",
+   "vi": "Bất thường cấu trúc tim",
+   "en": "Abnormal heart morphology",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000464",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the neck",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000079",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the urinary system",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001518",
+   "kind": "PHENOTYPE",
+   "vi": "Nhẹ cân so với tuổi thai",
+   "en": "Small for gestational age",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032169",
+   "kind": "PHENOTYPE",
+   "en": "Severe infection",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002202",
+   "kind": "PHENOTYPE",
+   "vi": "Tràn dịch màng phổi",
+   "en": "Pleural effusion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001698",
+   "kind": "PHENOTYPE",
+   "en": "Pericardial effusion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005268",
+   "kind": "PHENOTYPE",
+   "en": "Spontaneous abortion",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032548",
+   "kind": "PHENOTYPE",
+   "en": "Increased placental thickness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030005",
+   "kind": "PHENOTYPE",
+   "en": "Capillary leak",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007430",
+   "kind": "PHENOTYPE",
+   "en": "Generalized edema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031110",
+   "kind": "PHENOTYPE",
+   "en": "Twin-to-twin transfusion",
+   "frequency": "Very rare (<4-1%)"
+  }
+ ]
+}

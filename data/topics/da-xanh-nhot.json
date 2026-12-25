@@ -1,0 +1,57 @@
+{
+ "slug": "da-xanh-nhot",
+ "kind": "SIGN",
+ "name_vi": "Da xanh niêm mạc nhợt",
+ "name_en": "Pallor",
+ "specialties": [
+  "huyet-hoc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "da-xanh-nhot:gp1",
+   "section": "warning",
+   "text": "Khi hồi sức sơ sinh: da xanh, mạch nhẹ, tưới máu kém là dấu hiệu cần nghĩ đến sốc giảm thể tích.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 47 · BẢNG KIỂM HỒI SỨC SƠ SINH",
+   "page": 47,
+   "quote": "Kiểm tra trẻ có sốc giảm thể tích không: da xanh, mạch nhẹ, tưới máu kém",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "da-xanh-nhot:gp2",
+   "section": "warning",
+   "text": "Tay chân miệng: da xanh tái, vã mồ hôi, mạch trên 180 lần/phút khi trẻ nằm yên và không sốt là dấu hiệu nặng.",
+   "warning": true,
+   "doc": "qd-byt-292-2024",
+   "locator": "tr. 15 · HI. DIEU TRI › 3.3. Độ 3: Tay chân miệng biến chứng rối loạn than kinh thực vật nặng › 3.3.2. Chỉ định đặt nội khí quản và thở may",
+   "page": 15,
+   "quote": "da xanh tái, vã mồ hôi, mạch nhanh > 180 lần/phút (trẻ nằm yên, không sốt)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "thieu-mau-thieu-sat",
+   "kind": "DISEASE",
+   "vi": "Thiếu máu thiếu sắt",
+   "en": "Iron deficiency anemia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  }
+ ]
+}

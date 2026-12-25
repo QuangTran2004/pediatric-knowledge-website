@@ -1,0 +1,51 @@
+{
+ "slug": "peramivir",
+ "name_vi": "Peramivir",
+ "name_en": "Peramivir",
+ "class_vi": "Ức chế neuraminidase",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "label": "spl-fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
+ "doses": [
+  {
+   "key": "peramivir:m6",
+   "indication": "Cúm không biến chứng, trong 2 ngày đầu",
+   "route": "Truyền tĩnh mạch 15–30 phút",
+   "age_min_days": 183,
+   "age_max_days": 4748,
+   "age": "6 tháng đến 12 tuổi",
+   "basis": "PER_DOSE",
+   "low": 12,
+   "high": 12,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_single": 600,
+   "max_unit": "mg",
+   "max_note": "Một liều duy nhất, tối đa 600 mg.",
+   "doc": "spl-fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage in Acute Uncomplicated Influenza",
+   "quote": "The recommended dosage of RAPIVAB in pediatric patients 6 months to 12 years of age with acute uncomplicated influenza is a single 12 mg/kg dose (up to a maximum dose of 600 mg), administered via intravenous infusion for 15 to 30 minutes.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "peramivir:a13",
+   "indication": "Cúm không biến chứng, trong 2 ngày đầu",
+   "route": "Truyền tĩnh mạch 15–30 phút",
+   "age_min_days": 4749,
+   "age_max_days": 6574,
+   "age": "Từ 13 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 600,
+   "high": 600,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Một liều duy nhất.",
+   "doc": "spl-fe04f6cd-e71c-4bd4-abac-97720bba2a0d",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage in Acute Uncomplicated Influenza",
+   "quote": "The recommended dosage of RAPIVAB in adult and adolescent patients 13 years of age and older with acute uncomplicated influenza is a single 600 mg dose, administered via intravenous infusion for 15 to 30 minutes.",
+   "quote_lang": "en"
+  }
+ ]
+}

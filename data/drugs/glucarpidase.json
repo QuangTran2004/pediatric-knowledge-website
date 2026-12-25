@@ -1,0 +1,42 @@
+{
+ "slug": "glucarpidase",
+ "name_vi": "Glucarpidase",
+ "name_en": "Glucarpidase",
+ "class_vi": "Enzym phân hủy methotrexat",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "label": "spl-acaef5a6-b740-40e3-8ffe-74a75c74745c",
+ "doses": [
+  {
+   "key": "glucarpidase:mtx",
+   "indication": "Chậm thải methotrexat, nồng độ độc",
+   "route": "Tiêm tĩnh mạch trong 5 phút",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "đơn vị/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Một liều duy nhất.",
+   "doc": "spl-acaef5a6-b740-40e3-8ffe-74a75c74745c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "The recommended dosage of VORAXAZE is 50 Units per kilogram (kg) as a single intravenous injection administered over 5 minutes.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:glucarpidase:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập ở trẻ em.",
+   "doc": "spl-acaef5a6-b740-40e3-8ffe-74a75c74745c",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of VORAXAZE have been established in pediatric patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

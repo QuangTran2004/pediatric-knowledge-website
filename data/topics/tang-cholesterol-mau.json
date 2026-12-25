@@ -1,0 +1,44 @@
+{
+ "slug": "tang-cholesterol-mau",
+ "kind": "LAB",
+ "name_vi": "Tăng cholesterol máu",
+ "name_en": "Hypercholesterolemia",
+ "specialties": [
+  "than-nhi",
+  "noi-tiet-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tang-cholesterol-mau:gp2",
+   "section": "labs",
+   "text": "Hội chứng thận hư: cholesterol máu thường tăng trên 6,5 mmol/L.",
+   "doc": "qd-byt-2388-2024",
+   "locator": "tr. 156 · XƠ CẦU THẬN Ổ-CỤC BỘ › 3. LÂM SÀNG VÀ CẬN LÂM SÀNG › 3.2. Cận lâm sàng",
+   "page": 156,
+   "quote": "BN HCTH có albumin máu giảm xuống dưới 30g/l, protein toàn phần giảm xuống dưới 60g/l, rối loạn lipid máu (thường tăng cholesterol > 6,5mmol/L",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-cholesterol-mau:gp1",
+   "section": "labs",
+   "text": "Tăng cholesterol gia đình ở trẻ dưới 16 tuổi: cholesterol toàn phần trên 6,7 mmol/L hoặc LDL-C trên 4 mmol/L trước điều trị.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 84 · APOE, STAP1, LIPA, LDLRAP1 › 3. CHẨN ĐOÁN › 3.3. Chẩn đoán",
+   "page": 84,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  }
+ ]
+}

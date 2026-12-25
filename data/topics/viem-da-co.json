@@ -1,0 +1,469 @@
+{
+ "slug": "viem-da-co",
+ "kind": "DISEASE",
+ "name_vi": "Viêm da cơ",
+ "name_en": "Juvenile dermatomyositis",
+ "synonyms_en": [
+  "Juvenile DM"
+ ],
+ "rare": true,
+ "specialties": [
+  "thap-khop-nhi",
+  "than-kinh-nhi"
+ ],
+ "codes": {
+  "orpha": "93672",
+  "icd10": [
+   "M33.0"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.295",
+   "where": "Worldwide",
+   "sources": [
+    "PMID:7551657",
+    "PMID:12794783"
+   ]
+  }
+ ],
+ "onset": [
+  "Infancy",
+  "Adolescent",
+  "Childhood"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "An early-onset form of dermatomyositis (DM), a systemic, autoimmune inflammatory muscle disorder with vasculopathy, characterized by proximal and symmetrical muscle weakness, evocative skin lesions, and systemic manifestations. Vasculopathy occurs in the skin, muscle (mainly in the perifascicular area), and sometimes in the intestinal tissue.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "viem-da-co:vnd14_2",
+   "section": "age_presentation",
+   "text": "Gặp ở mọi lứa tuổi, hay gặp ở 10–15 tuổi và tuổi trung niên.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 139",
+   "page": 139,
+   "quote": "Ngoài ra, các bệnh lý này còn có thể tổn thương các cơ quan khác như khớp, thực quản, phổi, tim mạch… Bệnh có thể gặp ở mọi lứa tuổi, hay gặp ở lứa tuổi thiếu niên (10-15 tuổi) và tuổi trung niên (45-60 tuổi), nữ giới mắc bệnh nhiều hơn nam giới tỷ lệ nữ/nam là 2-3/1",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co:vnd14_45",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "CK là enzym nhạy và đặc hiệu nhất đối với tổn thương cơ.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 141",
+   "page": 141,
+   "quote": "Trong số này, CK là loại enzyme có độ nhạy và đặc hiệu nhất đối với tổn thương cơ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co:vnd14_50",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "CK có thể tăng trước khi có yếu cơ vài tuần đến vài tháng.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 141",
+   "page": 141,
+   "quote": "Trong đợt tiến triển của bệnh, CK có thể tăng trước khi có dấu hiệu yếu cơ khoảng vài tuần đến vài tháng, mức tăng có thể không tương xứng với mức độ yếu cơ trên lâm sàng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co:vnd14_15",
+   "section": "signs",
+   "dimension": "diagnostic_criteria",
+   "text": "Sẩn Gottron: sẩn hoặc mảng đỏ đến tím ở mặt duỗi các khớp ngón tay, khuỷu, gối.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 139",
+   "page": 139,
+   "quote": "Sẩn Gottron: sẩn hoặc mảng màu đỏ đến tím ở mặt duỗi của các khớp liên đốt ngón tay của bàn tay, bàn chân, khuỷu tay, đầu gối",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co:ab09692",
+   "section": "clinical",
+   "dimension": "diagnostic_criteria",
+   "text": "Thể thiếu niên: viêm mạch đa cơ quan, hay vôi hóa, sẩn Gottron, yếu cơ gốc chi đối xứng và ban tím quanh mắt.",
+   "doc": "pmid-30480969",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co:ab09693",
+   "section": "prognosis",
+   "text": "Khác người lớn, thể thiếu niên không làm tăng nguy cơ ung thư.",
+   "doc": "pmid-30480969",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002015",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuốt",
+   "en": "Dysphagia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001260",
+   "kind": "PHENOTYPE",
+   "vi": "Nói khó",
+   "en": "Dysarthria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002019",
+   "kind": "PHENOTYPE",
+   "vi": "Táo bón",
+   "en": "Constipation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001618",
+   "kind": "PHENOTYPE",
+   "en": "Dysphonia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001252",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm trương lực cơ",
+   "en": "Hypotonia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001369",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm khớp",
+   "en": "Arthritis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001609",
+   "kind": "PHENOTYPE",
+   "en": "Hoarse voice",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003326",
+   "kind": "PHENOTYPE",
+   "vi": "Đau cơ",
+   "en": "Myalgia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003236",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng CK",
+   "en": "Elevated circulating creatine kinase concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002633",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm mạch",
+   "en": "Vasculitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002094",
+   "kind": "PHENOTYPE",
+   "vi": "Khó thở",
+   "en": "Dyspnea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001824",
+   "kind": "PHENOTYPE",
+   "vi": "Sụt cân",
+   "en": "Weight loss",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003457",
+   "kind": "PHENOTYPE",
+   "en": "EMG abnormality",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001376",
+   "kind": "PHENOTYPE",
+   "vi": "Hạn chế vận động khớp",
+   "en": "Limitation of joint mobility",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001638",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh cơ tim",
+   "en": "Cardiomyopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002091",
+   "kind": "PHENOTYPE",
+   "en": "Restrictive ventilatory defect",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000958",
+   "kind": "PHENOTYPE",
+   "vi": "Da khô",
+   "en": "Dry skin",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001596",
+   "kind": "PHENOTYPE",
+   "vi": "Rụng tóc",
+   "en": "Alopecia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002960",
+   "kind": "PHENOTYPE",
+   "vi": "Tự miễn",
+   "en": "Autoimmunity",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003394",
+   "kind": "PHENOTYPE",
+   "vi": "Co thắt cơ",
+   "en": "Muscle spasm",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010783",
+   "kind": "PHENOTYPE",
+   "vi": "Ban đỏ",
+   "en": "Erythema",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011675",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn nhịp tim",
+   "en": "Arrhythmia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011710",
+   "kind": "PHENOTYPE",
+   "en": "Bundle branch block",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100585",
+   "kind": "PHENOTYPE",
+   "en": "Telangiectasia of the skin",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100579",
+   "kind": "PHENOTYPE",
+   "en": "Mucosal telangiectasiae",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001681",
+   "kind": "PHENOTYPE",
+   "en": "Angina pectoris",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002239",
+   "kind": "PHENOTYPE",
+   "vi": "Xuất huyết tiêu hóa",
+   "en": "Gastrointestinal hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200042",
+   "kind": "PHENOTYPE",
+   "vi": "Loét da",
+   "en": "Skin ulcer",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000992",
+   "kind": "PHENOTYPE",
+   "en": "Cutaneous photosensitivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012735",
+   "kind": "PHENOTYPE",
+   "vi": "Ho",
+   "en": "Cough",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000989",
+   "kind": "PHENOTYPE",
+   "vi": "Ngứa",
+   "en": "Pruritus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001701",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm màng ngoài tim",
+   "en": "Pericarditis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000988",
+   "kind": "PHENOTYPE",
+   "vi": "Phát ban",
+   "en": "Skin rash",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011227",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng CRP",
+   "en": "Elevated circulating C-reactive protein concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100614",
+   "kind": "PHENOTYPE",
+   "en": "Myositis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100540",
+   "kind": "PHENOTYPE",
+   "en": "Palpebral edema",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001029",
+   "kind": "PHENOTYPE",
+   "en": "Poikiloderma",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002206",
+   "kind": "PHENOTYPE",
+   "en": "Pulmonary fibrosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003565",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng tốc độ máu lắng",
+   "en": "Elevated erythrocyte sedimentation rate",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003761",
+   "kind": "PHENOTYPE",
+   "en": "Calcinosis",
+   "frequency": "Very frequent (99-80%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 130,
+   "to": 138
+  },
+  {
+   "doc": "qd-byt-3592-2026",
+   "from": 139,
+   "to": 155
+  }
+ ]
+}

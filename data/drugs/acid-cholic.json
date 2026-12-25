@@ -1,0 +1,42 @@
+{
+ "slug": "acid-cholic",
+ "name_vi": "Acid cholic",
+ "name_en": "Cholic acid",
+ "class_vi": "Acid mật",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-5c6e4c9d-b85e-493f-9420-ab2fd0ff3723",
+ "doses": [
+  {
+   "key": "acid-cholic:bas",
+   "indication": "Rối loạn tổng hợp acid mật",
+   "route": "Uống",
+   "age_min_days": 21,
+   "age_max_days": 6574,
+   "age": "Từ 3 tuần tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 2,
+   "max_note": "Kèm tăng triglycerid máu gia đình: 11–17 mg/kg; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-5c6e4c9d-b85e-493f-9420-ab2fd0ff3723",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1. Dosage Regimen for Bile Acid Synthesis Disorders Due to SEDs and PDs Including Zellweger Spectrum Disorders",
+   "quote": "The recommended dosage of CHOLBAM is 10 to 15 mg/kg administered orally once daily or in two divided doses, in pediatric patients and adults. […] The recommended dosage of CHOLBAM in patients with concomitant familial hypertriglyceridemia is 11 to 17 mg/kg orally once daily, or in two divided doses.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:acid-cholic:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ 3 tuần tuổi.",
+   "doc": "spl-5c6e4c9d-b85e-493f-9420-ab2fd0ff3723",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of CHOLBAM have been established in pediatric patients 3 weeks of age and older for the treatment of bile acid synthesis disorders due to SEDs and for adjunctive treatment of patients with PDs including Zellweger spectrum disorders who exhibit manifestations of liver disease, steatorrhea, or complications from decreased fat-soluble vitamin absorption [see Clinical Studies (14)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

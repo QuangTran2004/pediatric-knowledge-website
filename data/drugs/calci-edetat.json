@@ -1,0 +1,56 @@
+{
+ "slug": "calci-edetat",
+ "name_vi": "Calci dinatri edetat",
+ "name_en": "Edetate",
+ "synonyms_en": [
+  "caedta",
+  "edetate calcium disodium"
+ ],
+ "class_vi": "Chelat chì",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "label": "spl-710a2c8c-3620-4f6f-b8fc-fb19ab9e9f22",
+ "doses": [
+  {
+   "key": "calci-edetat:std",
+   "indication": "Ngộ độc chì không triệu chứng, chì máu trên 20 và dưới 70 mcg/dl",
+   "route": "Truyền tĩnh mạch hoặc tiêm bắp",
+   "age_min_days": 29,
+   "age_max_days": 6573,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 1000,
+   "high": 1000,
+   "unit": "mg/m2",
+   "max_note": "Nhãn không nêu mức tối đa. Chì máu trên 70 mcg/dl hoặc có triệu chứng: phối hợp dimercaprol.",
+   "duration": "5 ngày, sau đó nghỉ 2–4 ngày",
+   "doc": "spl-710a2c8c-3620-4f6f-b8fc-fb19ab9e9f22",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "The recommended dose of edetate calcium disodium for asymptomatic adults and pediatric patients whose blood lead level is < 70 mcg/dL but > 20 mcg/dL (World Health Organization recommended upper allowable level) is 1,000 mg/m^2/day whether given via intravenous infusion or intramuscularly […] Therapy of lead poisoning in adults and pediatric patients with edetate calcium disodium is continued over a period of five days.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:calci-edetat:cont1",
+   "section": "drug_contraindication",
+   "text": "Không dùng khi vô niệu, bệnh thận hoạt động hoặc viêm gan.",
+   "warning": true,
+   "doc": "spl-710a2c8c-3620-4f6f-b8fc-fb19ab9e9f22",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Edetate calcium disodium should not be given during periods of anuria, nor to patients with active renal disease or hepatitis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:calci-edetat:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Chì máu từ 20 đến dưới 70 mcg/dl không triệu chứng: 1 000 mg/m² mỗi ngày.",
+   "doc": "spl-710a2c8c-3620-4f6f-b8fc-fb19ab9e9f22",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "The recommended dose of edetate calcium disodium for asymptomatic adults and pediatric patients whose blood lead level is < 70 mcg/dL but > 20 mcg/dL (World Health Organization recommended upper allowable level) is 1,000 mg/m^2/day whether given via intravenous infusion or intramuscularly (see Surface Area Nomogram).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

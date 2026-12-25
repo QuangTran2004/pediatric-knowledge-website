@@ -1,0 +1,70 @@
+{
+ "slug": "mat-nuoc",
+ "kind": "SIGN",
+ "name_vi": "Mất nước",
+ "name_en": "Dehydration",
+ "specialties": [
+  "tieu-hoa-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "mat-nuoc:rkdeh2",
+   "section": "nonpharm",
+   "dimension": "fluid",
+   "text": "Bù nước đường tiêu hóa (uống hoặc qua ống thông), trừ khi mất nước nặng hoặc sốc.",
+   "doc": "rch-dehydration",
+   "locator": "Dehydration › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mat-nuoc:rkdeh1",
+   "section": "warning",
+   "dimension": "fluid",
+   "text": "Huyết động không ổn định, tức là sốc: bù nhanh dịch tĩnh mạch và phải nghĩ đến nhiễm khuẩn huyết.",
+   "warning": true,
+   "doc": "rch-dehydration",
+   "locator": "Dehydration › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mat-nuoc:rkdeh0",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Cân nhiều lần là cách tốt nhất theo dõi thay đổi dịch cấp tính. Dấu hiệu lâm sàng giúp ước lượng mức mất nước nhưng thường không chính xác.",
+   "doc": "rch-dehydration",
+   "locator": "Dehydration › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "tieu-chay-cap",
+   "kind": "DISEASE",
+   "vi": "Tiêu chảy cấp",
+   "en": "Acute gastroenteritis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "nhiem-toan-ceton",
+   "kind": "DISEASE",
+   "vi": "Nhiễm toan ceton do đái tháo đường",
+   "en": "Diabetic ketoacidosis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  }
+ ]
+}

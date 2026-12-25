@@ -1,0 +1,50 @@
+{
+ "slug": "khang-sinh-macrolid",
+ "kind": "DRUG_CLASS",
+ "name_vi": "Kháng sinh macrolid",
+ "name_en": "Macrolides",
+ "synonyms_vi": [
+  "macrolid"
+ ],
+ "synonyms_en": [
+  "macrolide antibiotics"
+ ],
+ "specialties": [
+  "duoc-lam-sang-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "khang-sinh-macrolid:gp2",
+   "section": "pharm",
+   "text": "Viêm phổi: dùng macrolid khi trẻ dị ứng nhóm beta-lactam hoặc nghi vi khuẩn không điển hình.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 1.1. Trẻ dưới 5 tuổi:",
+   "page": 263,
+   "quote": "Nếu trẻ dị ứng với nhóm Beta – lactam hoặc nghi ngờ viêm phổi do vi khuẩn không điển hình thì dùng nhóm Macrolid: (Azithromycin, Clarithromycin hoặc Erythromycin)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khang-sinh-macrolid:gp1",
+   "section": "prevention",
+   "text": "Ho gà: dự phòng sau phơi nhiễm bằng macrolid cho mọi người tiếp xúc gần.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 275 · BỆNH HO GÀ › 4. PHÒNG BỆNH › 4.1. Phòng bệnh chung: › 4.1.2. Phòng bệnh cho người thân và những người phơi nhiễm khác",
+   "page": 275,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  }
+ ]
+}

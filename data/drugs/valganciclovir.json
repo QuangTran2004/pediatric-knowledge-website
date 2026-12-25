@@ -1,0 +1,59 @@
+{
+ "slug": "valganciclovir",
+ "name_vi": "Valganciclovir",
+ "name_en": "Valganciclovir",
+ "class_vi": "Kháng virus CMV",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo độc tủy xương nặng và có khả năng gây ung thư.",
+ "label": "spl-4c517a39-2ded-4c5a-8d56-276853414b31",
+ "doses": [
+  {
+   "key": "valganciclovir:vnneo",
+   "indication": "Nhiễm CMV bẩm sinh",
+   "route": "Uống",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_DOSE",
+   "low": 16,
+   "high": 16,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "6 tháng",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 448 · D. CYTOMEGALOVIRUS (CMV) › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 448,
+   "quote": "Valganciclovir: 16 mg/kg/lần uống mỗi 12 giờ trong 6 tháng",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:valganciclovir:adve1",
+   "section": "drug_adverse",
+   "text": "Giảm bạch cầu, tiểu cầu, thiếu máu nặng và suy tủy xương.",
+   "warning": true,
+   "doc": "spl-4c517a39-2ded-4c5a-8d56-276853414b31",
+   "locator": "WARNING: HEMATOLOGIC TOXICITY, IMPAIRMENT OF FERTILITY, FETAL TOXICITY, MUTAGENESIS AND CARCINOGENESIS",
+   "quote": "Hematologic Toxicity: Severe leukopenia, neutropenia, anemia, thrombocytopenia, pancytopenia, and bone marrow failure including aplastic anemia have been reported in patients treated with VALCYTE [see Warnings and Precautions (5.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:valganciclovir:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Dự phòng CMV sau ghép thận, ghép tim: liều (mg) = 7 × diện tích da × độ thanh thải creatinin, tối đa 900 mg.",
+   "warning": true,
+   "doc": "spl-4c517a39-2ded-4c5a-8d56-276853414b31",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage in Pediatric Patients",
+   "quote": "Pediatric Dose (mg) = 7 × BSA × CrCl (calculated using a modified Schwartz formula). […] If the calculated dose exceeds 900 mg, a maximum dose of 900 mg should be administered.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

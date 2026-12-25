@@ -1,0 +1,63 @@
+{
+ "slug": "propofol",
+ "name_vi": "Propofol",
+ "name_en": "Propofol",
+ "class_vi": "Thuốc mê tĩnh mạch",
+ "group": "Gây mê, an thần, giãn cơ",
+ "group_order": 14,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo tụt huyết áp, ngừng thở và tắc nghẽn đường thở, nhất là khi tiêm nhanh.",
+ "label": "spl-28d7ba00-f824-4e55-139a-03f509c099db",
+ "doses": [
+  {
+   "key": "propofol:ind",
+   "indication": "Khởi mê, ASA I hoặc II",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 1096,
+   "age_max_days": 6209,
+   "age": "3–16 tuổi",
+   "basis": "PER_DOSE",
+   "low": 2.5,
+   "high": 3.5,
+   "unit": "mg/kg",
+   "max_note": "Nhãn nêu khoảng liều, không nêu mức trần tuyệt đối.",
+   "doc": "spl-28d7ba00-f824-4e55-139a-03f509c099db",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Induction of General Anesthesia for Patients Greater than or Equal to 3 Years of Age",
+   "quote": "Most patients aged 3 years through 16 years and classified ASA-PS I or II require 2.5 mg/kg to 3.5 mg/kg of propofol injectable emulsion for induction.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:propofol:cont2",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với propofol hoặc thành phần của thuốc.",
+   "warning": true,
+   "doc": "spl-28d7ba00-f824-4e55-139a-03f509c099db",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Propofol injectable emulsion is contraindicated in patients with a known hypersensitivity to propofol or any of propofol injectable emulsion components.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:propofol:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Trẻ nhỏ có thể cần liều khởi mê cao hơn trẻ lớn.",
+   "doc": "spl-28d7ba00-f824-4e55-139a-03f509c099db",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Induction of General Anesthesia for Patients Greater than or Equal to 3 Years of Age",
+   "quote": "Within this dosage range, younger pediatric patients may require higher induction doses than older pediatric patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:propofol:prec1",
+   "section": "drug_precaution",
+   "text": "Đã xác lập an toàn và hiệu quả cho khởi mê từ 3 tuổi và duy trì mê từ 2 tháng tuổi.",
+   "doc": "spl-28d7ba00-f824-4e55-139a-03f509c099db",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of propofol injectable emulsion have been established for induction of anesthesia in pediatric patients aged 3 years and older and for the maintenance of anesthesia aged 2 months and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "slug": "ethambutol",
+ "name_vi": "Ethambutol",
+ "name_en": "Ethambutol",
+ "synonyms_en": [
+  "EMB"
+ ],
+ "class_vi": "Thuốc chống lao",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "high_alert": true,
+ "high_alert_basis": "Có thể gây viêm thần kinh thị giác và mù không hồi phục. Trẻ nhỏ không tự báo được thay đổi thị lực.",
+ "conflict": "Trái ngược: Bộ Y tế 2024 dùng ethambutol trong giai đoạn tấn công cho lao trẻ em. Nhãn Hoa Kỳ không khuyến cáo dưới 13 tuổi và chống chỉ định ở người không tự báo được thay đổi thị lực, như trẻ nhỏ.",
+ "label": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
+ "doses": [
+  {
+   "key": "ethambutol:byt",
+   "indication": "Lao nhạy cảm thuốc, giai đoạn tấn công (Bộ Y tế 2024)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 5844,
+   "weight_max_kg": 29.9,
+   "age": "Trẻ em dưới 30 kg",
+   "basis": "PER_DAY",
+   "low": 15,
+   "high": 25,
+   "unit": "mg/kg",
+   "max_daily": 1200,
+   "max_unit": "mg",
+   "max_note": "Tối đa 1 200 mg/ngày. Liều giữa khoảng là 20 mg/kg.",
+   "duration": "2 tháng",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 181 · SHPT SHPT SH (+ P ) T SH (- P ) T SH (+ P ) T SHPT (-) LF- ( L +) A M LA L M F- (-) › 7. Các dấu hiệu gợi ý lao hoạt động trên cắt lớp vi tính (CLVT) lồng ngực",
+   "page": 181,
+   "quote": "Ethambutol 20 (15-25 mg/kg) cho trẻ dưới 30 kg; liều tối đa 1200 mg/ngày)",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ethambutol:ci",
+   "section": "drug_contraindication",
+   "text": "Nhãn Hoa Kỳ chống chỉ định khi đã có viêm thần kinh thị giác, trừ khi cân nhắc lâm sàng cho phép, và ở người không nhận biết, báo được thay đổi thị lực như trẻ nhỏ.",
+   "warning": true,
+   "doc": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "It is also contraindicated in patients with known optic neuritis unless clinical judgment determines that it may be used. ETHAMBUTOL HCl is contraindicated in patients who are unable to appreciate and report visual side effects or changes in vision (e.g., young children, unconscious patients).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ethambutol:eye",
+   "section": "drug_monitoring",
+   "text": "Giảm thị lực do viêm thần kinh thị giác, liên quan liều và thời gian; thường hồi phục nếu ngừng sớm nhưng đã có ca mù vĩnh viễn.",
+   "warning": true,
+   "doc": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
+   "locator": "WARNINGS",
+   "quote": "ETHAMBUTOL HCl may produce decreases in visual acuity which appear to be due to optic neuritis. This effect may be related to dose and duration of treatment. This effect is generally reversible when administration of the drug is discontinued promptly. However, irreversible blindness has been reported.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ethambutol:eye2",
+   "section": "drug_monitoring",
+   "text": "Khám mắt hằng tháng khi dùng 25 mg/kg/ngày.",
+   "doc": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
+   "locator": "DOSAGE and ADMINISTRATION",
+   "quote": "During the period when a patient is on a daily dose of 25 mg/kg, monthly eye examinations are advised.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ethambutol:ped",
+   "section": "drug_precaution",
+   "text": "Nhãn Hoa Kỳ không khuyến cáo dùng dưới 13 tuổi vì chưa xác lập điều kiện an toàn.",
+   "warning": true,
+   "doc": "spl-3f6428d6-3745-4337-ad78-ebfff9f49135",
+   "locator": "DOSAGE and ADMINISTRATION",
+   "quote": "ETHAMBUTOL HCl is not recommended for use in pediatric patients under thirteen years of age since safe conditions for use have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "lao",
+   "kind": "DISEASE",
+   "vi": "Bệnh lao trẻ em",
+   "en": "Tuberculosis",
+   "curated": true
+  }
+ ]
+}

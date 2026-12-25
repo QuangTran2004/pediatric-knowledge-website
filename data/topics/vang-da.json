@@ -1,0 +1,68 @@
+{
+ "slug": "vang-da",
+ "kind": "SIGN",
+ "name_vi": "Vàng da",
+ "name_en": "Jaundice",
+ "specialties": [
+  "gan-mat-nhi",
+  "so-sinh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "vang-da:ab252556",
+   "section": "differential",
+   "text": "Vàng da sơ sinh thường là sinh lý, nhẹ, tự hết, nhưng phải phân biệt với vàng da bệnh lý.",
+   "warning": true,
+   "doc": "pmid-30422525",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da:ab25254",
+   "section": "epidemiology",
+   "text": "Khoảng 60% trẻ đủ tháng và 80% trẻ đẻ non vàng da trong tuần đầu.",
+   "doc": "pmid-30422525",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "nhiem-khuan-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết sơ sinh",
+   "en": "Neonatal sepsis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "ngo-doc-paracetamol",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc paracetamol",
+   "en": "Acetaminophen poisoning",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  }
+ ]
+}

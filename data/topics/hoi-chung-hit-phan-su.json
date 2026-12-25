@@ -1,0 +1,272 @@
+{
+ "slug": "hoi-chung-hit-phan-su",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng hít phân su",
+ "name_en": "Meconium aspiration syndrome",
+ "abbreviations": [
+  "MAS"
+ ],
+ "rare": true,
+ "specialties": [
+  "so-sinh",
+  "ho-hap-nhi"
+ ],
+ "codes": {
+  "orpha": "70588",
+  "icd10": [
+   "P24.0"
+  ],
+  "mesh": [
+   "D008471"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "2.44",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Infancy",
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Meconium aspiration syndrome is a pulmonary complication appearing in newborns with a meconium-stained amniotic fluid. Aspirated meconium can interfere with normal breathing by several mechanisms including airway obstruction, chemical irritation, infection and surfactant inactivation and induces more or less severe signs of respiratory distress at birth.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-hit-phan-su:vn7",
+   "section": "clinical",
+   "dimension": "diagnostic_criteria",
+   "text": "Có biểu hiện suy hô hấp ngay sau sinh ở những trẻ có tiền sử nước ối nhuốm phân su.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 196",
+   "page": 196,
+   "quote": "Có biểu hiện suy hô hấp ngay sau sinh ở những trẻ có tiền sử nước ối nhuốm phân su",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hit-phan-su:vn18",
+   "section": "complications",
+   "text": "Có thể có tràn khí màng phổi hoặc tràn khí trung thất.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 196",
+   "page": 196,
+   "quote": "Có thể có tràn khí màng phổi hoặc tràn khí trung thất",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hit-phan-su:vn81",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Quản lý thai nghén tốt, chăm sóc sản khoa, giảm tỷ lệ sinh thai già tháng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 200",
+   "page": 200,
+   "quote": "Quản lý thai nghén tốt, chăm sóc sản khoa, giảm tỷ lệ sinh thai già tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hit-phan-su:ab13573",
+   "section": "clinical",
+   "text": "Từ suy hô hấp nhẹ đến nặng.",
+   "warning": true,
+   "doc": "pmid-32491357",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hit-phan-su:ab13572",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Suy hô hấp ở trẻ sơ sinh có nước ối nhuốm phân su mà không giải thích được bằng nguyên nhân khác.",
+   "doc": "pmid-32491357",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Nguồn quốc tế chỉ chẩn đoán khi suy hô hấp không giải thích được bằng nguyên nhân khác; đoạn trích của Bộ Y tế 2015 không nêu điều kiện này.",
+   "dim": "diagnostic_criteria"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100750",
+   "kind": "PHENOTYPE",
+   "en": "Atelectasis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002098",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Respiratory distress",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010444",
+   "kind": "PHENOTYPE",
+   "en": "Pulmonary insufficiency",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001511",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển trong tử cung",
+   "en": "Intrauterine growth retardation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002107",
+   "kind": "PHENOTYPE",
+   "en": "Pneumothorax",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001298",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh não",
+   "en": "Encephalopathy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002092",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng áp động mạch phổi",
+   "en": "Pulmonary arterial hypertension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012418",
+   "kind": "PHENOTYPE",
+   "en": "Hypoxemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030828",
+   "kind": "PHENOTYPE",
+   "vi": "Khò khè",
+   "en": "Wheezing",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011951",
+   "kind": "PHENOTYPE",
+   "en": "Aspiration pneumonia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025116",
+   "kind": "PHENOTYPE",
+   "en": "Fetal distress",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009800",
+   "kind": "PHENOTYPE",
+   "en": "Maternal diabetes",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001788",
+   "kind": "PHENOTYPE",
+   "en": "Premature rupture of membranes",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012768",
+   "kind": "PHENOTYPE",
+   "en": "Neonatal asphyxia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031983",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pulmonary thoracic imaging finding",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012420",
+   "kind": "PHENOTYPE",
+   "en": "Meconium stained amniotic fluid",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031169",
+   "kind": "PHENOTYPE",
+   "en": "Postterm pregnancy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031860",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal heart rate variability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008071",
+   "kind": "PHENOTYPE",
+   "en": "Maternal hypertension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011410",
+   "kind": "PHENOTYPE",
+   "en": "Caesarian section",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005828",
+   "kind": "PHENOTYPE",
+   "en": "Transient pulmonary infiltrates",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025421",
+   "kind": "PHENOTYPE",
+   "en": "Pneumomediastinum",
+   "frequency": "Occasional (29-5%)"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 196,
+   "to": 200
+  }
+ ]
+}

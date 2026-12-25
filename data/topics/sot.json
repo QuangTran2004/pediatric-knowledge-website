@@ -1,0 +1,150 @@
+{
+ "slug": "sot",
+ "kind": "SYMPTOM",
+ "name_vi": "Sốt",
+ "name_en": "Fever",
+ "synonyms_en": [
+  "pyrexia"
+ ],
+ "specialties": [
+  "nhi-khoa-tong-quat"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "sot:ab60050",
+   "section": "definition",
+   "text": "Thân nhiệt trung tâm tăng trên điểm chuẩn do trung tâm điều nhiệt vùng dưới đồi quy định.",
+   "doc": "pmid-32966005",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot:ab60051",
+   "section": "etiology",
+   "text": "Do nhiễm trùng hoặc nguyên nhân không nhiễm trùng như viêm, ác tính, tự miễn.",
+   "doc": "pmid-32966005",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "benh-kawasaki",
+   "kind": "DISEASE",
+   "vi": "Bệnh Kawasaki",
+   "en": "Kawasaki disease",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "co-giat-do-sot",
+   "kind": "DISEASE",
+   "vi": "Co giật do sốt",
+   "en": "Febrile seizures",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "bach-cau-cap-lympho",
+   "kind": "DISEASE",
+   "vi": "Bạch cầu cấp dòng lympho",
+   "en": "Acute lymphoblastic leukemia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "thuy-dau",
+   "kind": "DISEASE",
+   "vi": "Thủy đậu",
+   "en": "Chickenpox",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-ruot-thua",
+   "kind": "DISEASE",
+   "vi": "Viêm ruột thừa",
+   "en": "Appendicitis",
+   "curated": true
+  }
+ ]
+}

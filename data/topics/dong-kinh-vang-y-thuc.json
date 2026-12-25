@@ -1,0 +1,263 @@
+{
+ "slug": "dong-kinh-vang-y-thuc",
+ "kind": "DISEASE",
+ "name_vi": "Động kinh vắng ý thức",
+ "name_en": "Childhood absence epilepsy",
+ "synonyms_en": [
+  "Pyknolepsy"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi"
+ ],
+ "codes": {
+  "orpha": "64280",
+  "omim": [
+   "611136",
+   "612269",
+   "600131",
+   "607681",
+   "611942"
+  ],
+  "icd10": [
+   "G40.3"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "5.0",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:24668022"
+   ]
+  }
+ ],
+ "onset": [
+  "Childhood",
+  "Adolescent"
+ ],
+ "inheritance": [
+  "Autosomal dominant"
+ ],
+ "definition": "An idiopathic generalized epilepsy characterized by the appearance in an otherwise healthy child of multiple per day typical absence seizures. Epilepsy remits in the majority of children, at later by early adolescence.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "dong-kinh-vang-y-thuc:ab30420",
+   "section": "clinical",
+   "dimension": "diagnostic_criteria",
+   "text": "Cơn ngắn ngừng hoạt động, tương ứng gai – sóng toàn thể 3 Hz trên điện não đồ.",
+   "doc": "pmid-29763042",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dong-kinh-vang-y-thuc:ab30426",
+   "section": "complications",
+   "text": "Đến 60% trẻ có vấn đề thần kinh – tâm lý nặng như giảm chú ý, nên không thể coi là \"lành tính\".",
+   "warning": true,
+   "doc": "pmid-29763042",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dong-kinh-vang-y-thuc:ab30427",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Ảnh hưởng tâm lý xã hội và học tập nên cần điều trị.",
+   "doc": "pmid-29763042",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000020",
+   "kind": "PHENOTYPE",
+   "vi": "Tiểu không tự chủ",
+   "en": "Urinary incontinence",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031469",
+   "kind": "PHENOTYPE",
+   "en": "Low self esteem",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007018",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn tăng động giảm chú ý",
+   "en": "Attention deficit hyperactivity disorder",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001328",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn học tập đặc hiệu",
+   "en": "Specific learning disability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000739",
+   "kind": "PHENOTYPE",
+   "vi": "Lo âu",
+   "en": "Anxiety",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002069",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật toàn thể co cứng co giật",
+   "en": "Bilateral tonic-clonic seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010794",
+   "kind": "PHENOTYPE",
+   "en": "Impaired visuospatial constructive cognition",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000980",
+   "kind": "PHENOTYPE",
+   "vi": "Da xanh",
+   "en": "Pallor",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002373",
+   "kind": "PHENOTYPE",
+   "en": "Febrile seizure (within the age range of 3 months to 6 years)",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010522",
+   "kind": "PHENOTYPE",
+   "en": "Dyslexia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012433",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal social behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0045084",
+   "kind": "PHENOTYPE",
+   "en": "Limb myoclonus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002883",
+   "kind": "PHENOTYPE",
+   "en": "Hyperventilation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006961",
+   "kind": "PHENOTYPE",
+   "en": "Jerky head movements",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011147",
+   "kind": "PHENOTYPE",
+   "en": "Typical absence seizure",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007738",
+   "kind": "PHENOTYPE",
+   "en": "Uncontrolled eye movements",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011150",
+   "kind": "PHENOTYPE",
+   "en": "Myoclonic absence",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010848",
+   "kind": "PHENOTYPE",
+   "en": "EEG with spike-wave complexes (2.5-3.5 Hz)",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030218",
+   "kind": "PHENOTYPE",
+   "en": "Punding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-jrk",
+   "kind": "GENE",
+   "en": "JRK"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-gabra1",
+   "kind": "GENE",
+   "en": "GABRA1"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-gabrb3",
+   "kind": "GENE",
+   "en": "GABRB3"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-gabrg2",
+   "kind": "GENE",
+   "en": "GABRG2"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-cacna1h",
+   "kind": "GENE",
+   "en": "CACNA1H"
+  }
+ ]
+}

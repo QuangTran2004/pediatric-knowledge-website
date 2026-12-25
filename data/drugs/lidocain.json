@@ -1,0 +1,118 @@
+{
+ "slug": "lidocain",
+ "name_vi": "Lidocain",
+ "name_en": "Lidocaine",
+ "synonyms_en": [
+  "lignocain"
+ ],
+ "class_vi": "Thuốc tê amid",
+ "group": "Gây mê, an thần, giãn cơ",
+ "group_order": 14,
+ "high_alert": true,
+ "high_alert_basis": "Nồng độ máu cao gây tác dụng phụ nặng: dùng liều thấp nhất có hiệu quả.",
+ "label": "spl-3b2dd84e-cee8-4e58-d494-395a65a353a0",
+ "doses": [
+  {
+   "key": "lidocain:bytnhip",
+   "indication": "Rung thất, nhịp nhanh thất, khi thay thế amiodaron",
+   "route": "Truyền tĩnh mạch liên tục",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_MINUTE",
+   "low": 20,
+   "high": 50,
+   "unit": "µg/kg",
+   "max_note": "Sau liều đầu 1 mg/kg tĩnh mạch. Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 60 · NGƯNG THỞ NGƯNG TIM › 3. HỒI SỨC NÂNG CAO › 3.7. Thuốc",
+   "page": 60,
+   "quote": "Thuốc thay thế: Lidocain 2% (0,04g / 2ml), liều 1mg/kg TM, duy trì 20- 50 µg/kg/phút qua bơm tiêm tự động",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "lidocain:bytss1",
+   "indication": "Co giật sơ sinh, liều nạp",
+   "route": "Truyền tĩnh mạch trong 10 phút",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Sơ sinh",
+   "basis": "PER_DOSE",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 388 · BÀI 40 CO GIẬT Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 388,
+   "quote": "Lidocain: 2 mg/kg truyền tĩnh mạch trong 10 phút, duy trì 7 mg/kg/giờ truyền tĩnh mạch trong 4 giờ, giảm dần 3,5 mg/kg/giờ trong 12 giờ, sau đó 1,75mg/kg/giờ trong 12 giờ, sau đó ngừng",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "lidocain:bytss2",
+   "indication": "Co giật sơ sinh, 4 giờ đầu sau liều nạp",
+   "route": "Truyền tĩnh mạch liên tục",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Sơ sinh",
+   "basis": "PER_HOUR",
+   "low": 7,
+   "high": 7,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "4 giờ, rồi 3,5 mg/kg/giờ trong 12 giờ, rồi 1,75 mg/kg/giờ trong 12 giờ, sau đó ngừng",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 388 · BÀI 40 CO GIẬT Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 388,
+   "quote": "Lidocain: 2 mg/kg truyền tĩnh mạch trong 10 phút, duy trì 7 mg/kg/giờ truyền tĩnh mạch trong 4 giờ, giảm dần 3,5 mg/kg/giờ trong 12 giờ, sau đó 1,75mg/kg/giờ trong 12 giờ, sau đó ngừng",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:lidocain:cont3",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với thuốc tê nhóm amid.",
+   "warning": true,
+   "doc": "spl-3b2dd84e-cee8-4e58-d494-395a65a353a0",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Lidocaine Hydrochloride Injection is contraindicated in patients with a known hypersensitivity to lidocaine or to any local anesthetics of the amide-type or to other components of Lidocaine Hydrochloride Injection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lidocain:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Liều tối đa một lần không quá 4,5 mg/kg và nói chung tổng liều không quá 300 mg.",
+   "warning": true,
+   "doc": "spl-3b2dd84e-cee8-4e58-d494-395a65a353a0",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.6 Maximum Recommended Dosage",
+   "quote": "The maximum individual dose of lidocaine hydrochloride should not exceed 4.5 mg/kg of body weight, and in general it is recommended that the maximum total dose does not exceed 300 mg.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lidocain:dosi1",
+   "section": "drug_dosing_note",
+   "text": "Liều tối đa cho trẻ em thay đổi theo tuổi và cân nặng.",
+   "doc": "spl-3b2dd84e-cee8-4e58-d494-395a65a353a0",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.6 Maximum Recommended Dosage",
+   "quote": "A maximum dose of Lidocaine Hydrochloride Injection for children varies based on age and weight.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:lidocain:prec2",
+   "section": "drug_precaution",
+   "text": "Phải giảm liều ở trẻ em theo tuổi, cân nặng và thể trạng.",
+   "warning": true,
+   "doc": "spl-3b2dd84e-cee8-4e58-d494-395a65a353a0",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Dosages in children should be reduced, commensurate with age, body weight and physical condition [see Dosage and Administration (2.6)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "tang-bilirubin-gian-tiep",
+ "kind": "LAB",
+ "name_vi": "Tăng bilirubin gián tiếp",
+ "name_en": "Unconjugated hyperbilirubinemia",
+ "synonyms_vi": [
+  "tăng bilirubin tự do"
+ ],
+ "synonyms_en": [
+  "indirect hyperbilirubinemia"
+ ],
+ "specialties": [
+  "so-sinh",
+  "gan-mat-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tang-bilirubin-gian-tiep:gp1",
+   "section": "epidemiology",
+   "text": "Vàng da tăng bilirubin gián tiếp gặp ở khoảng 60–70% trẻ đủ tháng và 80% trẻ non tháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 235 · BÀI 24 VÀNG DA SƠ SINH PHẦN A- VÀNG DA TĂNG BILIRUBIN GIÁN TIẾP › 1. ĐẠI CƯƠNG",
+   "page": 235,
+   "quote": "Tỉ lệ vàng da tăng bilirubin gián tiếp ở trẻ sơ sinh khoảng 60% - 70% ở trẻ đủ tháng và 80% ở trẻ non tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-bilirubin-gian-tiep:gp2",
+   "section": "etiology",
+   "text": "Trẻ đẻ non, nhẹ cân có nguy cơ cao vì chuyển hóa bilirubin chưa hoàn thiện.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 118 · BÀI 10 CHĂM SÓC TRẺ ĐẺ NON VÀ THEO DÕI SAU XUẤT VIỆN › 2. CHĂM SÓC TRẺ ĐẺ NON › 2.2. Chăm sóc trong và sau khi sinh › 2.2.2. Chăm sóc sau khi sinh",
+   "page": 118,
+   "quote": "Trẻ đẻ non, nhẹ cân là nhóm nguy cơ cao vàng da tăng bilirubin gián tiếp do chuyển hóa bilirubin chưa hoàn thiện",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-bilirubin-gian-tiep:gp3",
+   "section": "prognosis",
+   "text": "Tiên lượng tốt nếu trẻ không có yếu tố nguy cơ nặng và được điều trị phù hợp.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 243 · BÀI 24 VÀNG DA SƠ SINH PHẦN A- VÀNG DA TĂNG BILIRUBIN GIÁN TIẾP › 5. TIÊN LƯỢNG VÀ BIẾN CHỨNG",
+   "page": 243,
+   "quote": "Tiên lượng của vàng da tăng bilirubin gián tiếp ở trẻ sơ sinh tốt nếu trẻ không có yếu tố nguy cơ nặng và trẻ được điều trị phù hợp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "vang-da-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Vàng da sơ sinh",
+   "en": "Neonatal jaundice",
+   "curated": true
+  }
+ ]
+}

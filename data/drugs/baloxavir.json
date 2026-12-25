@@ -1,0 +1,120 @@
+{
+ "slug": "baloxavir",
+ "name_vi": "Baloxavir marboxil",
+ "name_en": "Baloxavir marboxil",
+ "synonyms_en": [
+  "Xofluza",
+  "baloxavir"
+ ],
+ "class_vi": "Thuốc kháng virus cúm",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "conflict": "Bảng điều trị của Bộ Y tế (2025) không ghi giới hạn tuổi, còn bảng dự phòng ghi từ 12 tuổi. Nhãn Hoa Kỳ ghi từ 5 tuổi cho cả điều trị và dự phòng.",
+ "label": "spl-e49e1a61-1b7c-4be5-ac84-af6240b511e7",
+ "doses": [
+  {
+   "key": "baloxavir:w20",
+   "indication": "Điều trị hoặc dự phòng sau phơi nhiễm cúm",
+   "route": "Uống",
+   "age_min_days": 1826,
+   "age_max_days": 6570,
+   "weight_max_kg": 19.9,
+   "age": "Từ 5 tuổi, dưới 20 kg",
+   "basis": "PER_DOSE",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_note": "Nhãn không nêu trần riêng cho nhóm cân nặng này.",
+   "duration": "Một liều duy nhất",
+   "doc": "spl-e49e1a61-1b7c-4be5-ac84-af6240b511e7",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "in patients 5 years of age or older is a single weight-based dose […] Patient Body Weight: Less than 20 kg […] 2 mg/kg",
+   "quote_lang": "en"
+  },
+  {
+   "key": "baloxavir:w80",
+   "indication": "Điều trị hoặc dự phòng sau phơi nhiễm cúm",
+   "route": "Uống",
+   "age_min_days": 1826,
+   "age_max_days": 6570,
+   "weight_min_kg": 20,
+   "weight_max_kg": 79.9,
+   "age": "Từ 5 tuổi, 20 đến dưới 80 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 40,
+   "high": 40,
+   "unit": "mg",
+   "max_note": "Liều cố định theo cân nặng.",
+   "duration": "Một liều duy nhất",
+   "doc": "spl-e49e1a61-1b7c-4be5-ac84-af6240b511e7",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "in patients 5 years of age or older is a single weight-based dose […] Patient Body Weight: 20 kg to less than 80 kg […] One 40 mg tablet",
+   "quote_lang": "en"
+  },
+  {
+   "key": "baloxavir:w81",
+   "indication": "Điều trị hoặc dự phòng sau phơi nhiễm cúm",
+   "route": "Uống",
+   "age_min_days": 1826,
+   "age_max_days": 6570,
+   "weight_min_kg": 80,
+   "age": "Từ 5 tuổi, từ 80 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 80,
+   "high": 80,
+   "unit": "mg",
+   "max_note": "Liều cố định theo cân nặng.",
+   "duration": "Một liều duy nhất",
+   "doc": "spl-e49e1a61-1b7c-4be5-ac84-af6240b511e7",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "in patients 5 years of age or older is a single weight-based dose […] Patient Body Weight: At least 80 kg […] One 80 mg tablet",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:baloxavir:role",
+   "section": "drug_dosing_note",
+   "text": "Bộ Y tế: dùng khi không có oseltamivir. Không dùng cho phụ nữ mang thai hoặc đang cho con bú.",
+   "doc": "qd-byt-1840-2025",
+   "locator": "tr. 9 · III. ĐIỀU TRỊ › 2. Điều trị cụ thể › 2.1. Sử dụng thuốc kháng vi rút cúm mùa",
+   "page": 9,
+   "quote": "Nếu không có Oseltamivir, có thể sử dụng thuốc kháng vi rút Baloxavir hoặc Zanamivir […] Không dùng cho phụ nữ mang thai hoặc đang cho con bú",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:baloxavir:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi có tiền sử quá mẫn với baloxavir hoặc thành phần của thuốc.",
+   "warning": true,
+   "doc": "spl-e49e1a61-1b7c-4be5-ac84-af6240b511e7",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "XOFLUZA is contraindicated in patients with a history of hypersensitivity to baloxavir marboxil or any of its ingredients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:baloxavir:int",
+   "section": "drug_interaction",
+   "text": "Tránh uống cùng sữa, đồ uống tăng cường calci, thuốc kháng acid, thuốc nhuận tràng chứa cation đa hóa trị hoặc chế phẩm calci, sắt, magnesi, kẽm.",
+   "warning": true,
+   "doc": "spl-e49e1a61-1b7c-4be5-ac84-af6240b511e7",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage and Administration Overview",
+   "quote": "concomitant use of XOFLUZA with dairy products, calcium-fortified beverages, polyvalent cation-containing laxatives, antacids, or oral supplements (e.g., calcium, iron, magnesium, selenium, or zinc) should be avoided",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  }
+ ]
+}

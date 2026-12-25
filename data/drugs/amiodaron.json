@@ -1,0 +1,43 @@
+{
+ "slug": "amiodaron",
+ "name_vi": "Amiodaron",
+ "name_en": "Amiodarone",
+ "class_vi": "Chống loạn nhịp nhóm III",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "label": "spl-e9108958-b8d7-4fba-87c3-9a32990de551",
+ "doses": [
+  {
+   "key": "amiodaron:byt",
+   "indication": "Nhịp nhanh trên thất, rung thất, nhịp nhanh thất mất mạch",
+   "route": "Tĩnh mạch hoặc tủy xương",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 5,
+   "high": 5,
+   "unit": "mg/kg",
+   "max_daily_per_kg": 15,
+   "max_note": "Tối đa 15 mg/kg/ngày. Tiêm nhanh gây tụt huyết áp: theo dõi huyết áp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 60 · NGƯNG THỞ NGƯNG TIM › 3. HỒI SỨC NÂNG CAO › 3.7. Thuốc",
+   "page": 60,
+   "quote": "Amiodarone Chỉ định: đây là thuốc được lựa chọn trong trường hợp nhịp nhanh trên thất, rung thất, nhịp nhanh thất mất mạch […] Liều 5 mg/kg bơm TM nhanh hay qua tuỷ xương trong 20 - 60 phút […] Có thể nhắc lại liều trên […] Liều tối đa 15 mg/kg/ngày […] Theo dõi huyết áp trong quá trình điều trị vì thuốc gây tụt huyết áp nếu tiêm nhanh",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:amiodaron:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Nhãn FDA: an toàn và hiệu quả ở trẻ em chưa được xác lập, nên không có liều trẻ em từ nguồn này.",
+   "warning": true,
+   "doc": "spl-e9108958-b8d7-4fba-87c3-9a32990de551",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of amiodarone in pediatric patients have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "hematocrit",
+ "kind": "LAB",
+ "name_vi": "Hematocrit",
+ "name_en": "Hematocrit",
+ "synonyms_vi": [
+  "Hct",
+  "dung tích hồng cầu"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "xet-nghiem-giai-phau-benh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "hematocrit:gp1",
+   "section": "labs",
+   "text": "Sốt xuất huyết Dengue: hematocrit tăng cao chứng tỏ có cô đặc máu, phản ánh giảm thể tích tuần hoàn.",
+   "doc": "qd-byt-3848-2026",
+   "locator": "tr. 74 · HƯỚNG DẪN CHĂM SÓC SỐT XUẤT HUYẾT DENGUE › 3. Kế hoạch chăm sóc bệnh nhi sốt xuất huyết Dengue › 3.1. Nguy cơ giảm thể tích tuần hoàn do thiếu dịch hậu quả của tăng tính thấm thành",
+   "page": 74,
+   "quote": "Hct tăng cao chứng tỏ có sự cô đặc máu phản ánh tình trạng giảm thể tích tuần hoàn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hematocrit:gp2",
+   "section": "warning",
+   "text": "Điều dưỡng theo dõi trẻ sốt xuất huyết Dengue báo bác sĩ khi hematocrit từ 40% hoặc tăng dần qua các lần xét nghiệm.",
+   "warning": true,
+   "doc": "qd-byt-3848-2026",
+   "locator": "tr. 78 · HƯỚNG DẪN CHĂM SÓC SỐT XUẤT HUYẾT DENGUE › 4. Kế hoạch chăm sóc sốt xuất huyết Dengue có dấu hiệu cảnh báo › 4.1. Nguy cơ giảm thể tích tuần hoàn do thiếu dịch hậu quả của tăng tính thấm thành",
+   "page": 78,
+   "quote": "Báo bác sĩ khi Hct ≥ 40%, Hct tăng dần qua các lần xét nghiệm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  }
+ ]
+}

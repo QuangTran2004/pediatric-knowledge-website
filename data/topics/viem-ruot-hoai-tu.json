@@ -1,0 +1,505 @@
+{
+ "slug": "viem-ruot-hoai-tu",
+ "kind": "DISEASE",
+ "name_vi": "Viêm ruột hoại tử sơ sinh",
+ "name_en": "Necrotizing enterocolitis",
+ "synonyms_vi": [
+  "viêm ruột hoại tử"
+ ],
+ "abbreviations": [
+  "NEC"
+ ],
+ "rare": true,
+ "specialties": [
+  "so-sinh",
+  "tieu-hoa-nhi",
+  "ngoai-nhi"
+ ],
+ "codes": {
+  "orpha": "391673",
+  "icd10": [
+   "P77"
+  ],
+  "mesh": [
+   "D020345"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "45.0",
+   "where": "Worldwide",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare intestinal disease characterized by potentially life-threatening inflammatory bowel necrosis predominantly affecting preterm neonates. Patients may present with feeding intolerance, lethargy, temperature instability, abdominal distention, blood-stained stools, diarrhea, bilious vomiting, apnea, and signs of sepsis. Radiographic features include pneumatosis intestinalis, portal venous gas, presence of fixed, dilated intestinal loops, bowel wall edema, and (in case of bowel perforation) pneumoperitoneum.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "viem-ruot-hoai-tu:vn44_17_18",
+   "section": "clinical",
+   "dimension": "diagnostic_criteria",
+   "text": "Khởi phát đột ngột, đầu tiên là giảm dung nạp thức ăn; bụng chướng, quai ruột nổi, phù nề hoặc mảng tím thành bụng, phân máu.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 417",
+   "page": 417,
+   "quote": "Trẻ sơ sinh viêm ruột hoại tử thường có biểu hiện đột ngột, khởi đầu là giảm khả năng dung nạp thức ăn […] Các triệu chứng đường tiêu hóa: bụng chướng, quai ruột nổi, phù nề thành bụng, mảng tím thành bụng, tiêu phân máu vi thể và đại thể",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_0",
+   "section": "definition",
+   "text": "Viêm cấp tính của ruột, đặc trưng bởi viêm, hoại tử và thiếu máu cục bộ ruột.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 417",
+   "page": 417,
+   "quote": "Viêm ruột hoại tử (Necrotising enterocolitis = NEC) ở trẻ sơ sinh là bệnh lý viêm cấp tính của đường ruột, đặc trưng bởi tình trạng viêm, hoại tử và thiếu máu cục bộ ruột, có liên quan đến sự xâm nhập của các khuẩn sinh hơi trong thành ruột và hệ thống tĩnh mạch cửa, có thể dẫn đến thủng ruột",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_56_57",
+   "section": "differential",
+   "text": "Thủng ruột tự nhiên: thường liên quan corticoid hoặc indomethacin; X-quang có khí tự do nhưng không có khí thành ruột.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 421",
+   "page": 421,
+   "quote": "Thủng ruột tự nhiên: thường liên quan tới sử dụng corticoid hoặc indomethacin […] X quang có khí tự do ổ bụng nhưng không có khí thành ruột",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_2",
+   "section": "epidemiology",
+   "text": "Khoảng 2–7,5% trẻ dưới 32 tuần; tuổi thai và cân nặng càng thấp nguy cơ càng tăng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 417",
+   "page": 417,
+   "quote": "Ở trẻ đẻ non <32 tuần, tỉ lệ mắc viêm ruột hoại tử khoảng 2–7,5%, tăng rõ khi tuổi thai và cân nặng càng thấp; trẻ <28 tuần hoặc <1000g có nguy cơ cao gấp 5 lần so với nhóm <32 tuần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_26",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Khí trong thành ruột là dấu hiệu đặc trưng, gặp ở giai đoạn II và III.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 418",
+   "page": 418,
+   "quote": "Khí trong thành ruột: được coi là dấu hiệu đặc trưng, gặp ở bệnh nhân viêm ruột hoại tử giai đoạn II và III",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_31",
+   "section": "imaging",
+   "dimension": "contraindication",
+   "text": "Không chụp phim ruột có cản quang khi nghi viêm ruột hoại tử.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 418",
+   "page": 418,
+   "quote": "Chống chỉ định chụp phim đường ruột có cản quang khi nghi ngờ trẻ bị viêm ruột hoại tử 2 1 Hình 1: Phim X quang bụng bình thường (1) và giảm hơi ổ bụng bên phải (2)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_37",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Có thể thiếu máu, giảm bạch cầu trung tính, giảm tiểu cầu.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 419",
+   "page": 419,
+   "quote": "Công thức máu: có thể có tình trạng thiếu máu, giảm bạch cầu trung tính, giảm tiểu cầu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_30",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Chụp lại phim mỗi 6–12 giờ khi nghi ngờ trên lâm sàng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 418",
+   "page": 418,
+   "quote": "Chụp phim mỗi 6-12 giờ/ lần sau khi có nghi ngờ viêm ruột hoại tử trên lâm sàng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_73_74",
+   "section": "nonpharm",
+   "dimension": "preferred_treatment",
+   "text": "Nhịn ăn hoàn toàn; đặt ống thông dạ dày dẫn lưu và hút.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 421",
+   "page": 421,
+   "quote": "Nhịn ăn hoàn toàn […] Đặt ống thông dạ dày dẫn lưu và hút để giảm chướng bụng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_75",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Bồi phụ thể tích tuần hoàn và nuôi dưỡng tĩnh mạch.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 421",
+   "page": 421,
+   "quote": "Bồi phụ thể tích tuần hoàn, nuôi dưỡng tĩnh mạch: đảm bảo đủ nhu cầu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_5_6_7",
+   "section": "risk",
+   "dimension": "risk_group",
+   "text": "Yếu tố nguy cơ: dưới 32 tuần; chậm phát triển trong tử cung, dưới 1 500 g; mất hoặc đảo ngược dòng chảy cuối tâm trương động mạch rốn.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 417",
+   "page": 417,
+   "quote": "Đẻ non dưới 32 tuần […] Chậm phát triển trong tử cung, cân nặng < 1.500g […] Không có hoặc đảo ngược dòng chảy cuối tâm trương trên doppler động mạch rốn trước sinh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_9",
+   "section": "risk",
+   "text": "Ăn sữa công thức là một yếu tố nguy cơ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 417",
+   "page": 417,
+   "quote": "Ăn sữa công thức",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:vn44_19",
+   "section": "warning",
+   "text": "Dấu hiệu toàn thân không đặc hiệu: ngừng thở, thân nhiệt không ổn định, li bì, suy hô hấp.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 418",
+   "page": 418,
+   "quote": "Các triệu chứng toàn thân không đặc hiệu bao gồm ngừng thở, thân nhiệt không ổn định, li bì, suy hô hấp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:ab51080",
+   "section": "definition",
+   "text": "Bệnh ruột nặng, chủ yếu ở trẻ đẻ non.",
+   "warning": true,
+   "doc": "pmid-39925108",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:ab51088",
+   "section": "gaps",
+   "text": "Độ chắc chắn bằng chứng của hướng dẫn phẫu thuật châu Âu phần lớn là thấp hoặc rất thấp.",
+   "doc": "pmid-39925108",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:ab51081",
+   "section": "prognosis",
+   "text": "Tử vong cao, nhất là trẻ dưới 1 500 g khi sinh hoặc phải phẫu thuật.",
+   "warning": true,
+   "doc": "pmid-39925108",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002615",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ huyết áp",
+   "en": "Hypotension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001942",
+   "kind": "PHENOTYPE",
+   "vi": "Toan chuyển hóa",
+   "en": "Metabolic acidosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002902",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ natri máu",
+   "en": "Hyponatremia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001541",
+   "kind": "PHENOTYPE",
+   "vi": "Cổ trướng",
+   "en": "Ascites",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003270",
+   "kind": "PHENOTYPE",
+   "vi": "Chướng bụng",
+   "en": "Abdominal distention",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001254",
+   "kind": "PHENOTYPE",
+   "vi": "Li bì",
+   "en": "Lethargy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002151",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating lactate concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001974",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng bạch cầu",
+   "en": "Increased total leukocyte count",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001627",
+   "kind": "PHENOTYPE",
+   "vi": "Bất thường cấu trúc tim",
+   "en": "Abnormal heart morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002104",
+   "kind": "PHENOTYPE",
+   "vi": "Ngừng thở",
+   "en": "Apnea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000969",
+   "kind": "PHENOTYPE",
+   "vi": "Phù",
+   "en": "Edema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001875",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm bạch cầu trung tính",
+   "en": "Decreased total neutrophil count",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001518",
+   "kind": "PHENOTYPE",
+   "vi": "Nhẹ cân so với tuổi thai",
+   "en": "Small for gestational age",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001622",
+   "kind": "PHENOTYPE",
+   "vi": "Đẻ non",
+   "en": "Premature birth",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031273",
+   "kind": "PHENOTYPE",
+   "en": "Shock",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000961",
+   "kind": "PHENOTYPE",
+   "vi": "Tím tái",
+   "en": "Cyanosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004396",
+   "kind": "PHENOTYPE",
+   "en": "Poor appetite",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002586",
+   "kind": "PHENOTYPE",
+   "en": "Peritonitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040187",
+   "kind": "PHENOTYPE",
+   "en": "Neonatal sepsis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001662",
+   "kind": "PHENOTYPE",
+   "en": "Bradycardia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001543",
+   "kind": "PHENOTYPE",
+   "en": "Gastroschisis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003074",
+   "kind": "PHENOTYPE",
+   "en": "Hyperglycemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001941",
+   "kind": "PHENOTYPE",
+   "en": "Acidosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025085",
+   "kind": "PHENOTYPE",
+   "en": "Bloody diarrhea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005521",
+   "kind": "PHENOTYPE",
+   "en": "Disseminated intravascular coagulation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012537",
+   "kind": "PHENOTYPE",
+   "en": "Food intolerance",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005968",
+   "kind": "PHENOTYPE",
+   "en": "Temperature instability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030144",
+   "kind": "PHENOTYPE",
+   "en": "Hypoactive bowel sounds",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011014",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal glucose homeostasis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032545",
+   "kind": "PHENOTYPE",
+   "en": "Abdominal rigidity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "con-ong-dong-mach",
+   "kind": "DISEASE",
+   "vi": "Còn ống động mạch",
+   "en": "Patent ductus arteriosus",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 207,
+   "to": 212
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 417,
+   "to": 425
+  }
+ ]
+}

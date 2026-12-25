@@ -1,0 +1,125 @@
+{
+ "slug": "emicizumab",
+ "name_vi": "Emicizumab",
+ "name_en": "Emicizumab",
+ "synonyms_en": [
+  "Hemlibra"
+ ],
+ "class_vi": "Kháng thể đặc hiệu kép thay chức năng yếu tố VIII hoạt hóa",
+ "group": "Huyết học",
+ "group_order": 10,
+ "high_alert": true,
+ "high_alert_basis": "Phối hợp với phức hợp prothrombin cô đặc hoạt hóa (aPCC) có thể gây bệnh vi mạch huyết khối và huyết khối. Thuốc cũng làm sai xét nghiệm APTT.",
+ "label": "spl-2483adba-fab6-4d1b-96c5-c195577ed071",
+ "doses": [
+  {
+   "key": "emicizumab:nap",
+   "indication": "Dự phòng chảy máu hemophilia A, liều nạp: mỗi tuần một lần",
+   "route": "Tiêm dưới da",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em và người lớn; văn bản không nêu giới hạn tuổi",
+   "basis": "PER_DOSE",
+   "low": 3,
+   "high": 3,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu liều tối đa.",
+   "duration": "4 tuần đầu",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 14 · _ 2. DIEU TRI › 2.8. Điều trị ngăn ngừa chảy máu › 2.8.3. Liều lượng:",
+   "page": 14,
+   "quote": "Liều nạp: 3 mg/kg/lần/tuần, sử dụng trong 4 tuần.",
+   "quote_lang": "vi",
+   "scanned": true
+  },
+  {
+   "key": "emicizumab:dt1",
+   "indication": "Dự phòng chảy máu hemophilia A, duy trì mỗi tuần một lần",
+   "route": "Tiêm dưới da",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Từ tuần điều trị thứ 5",
+   "basis": "PER_DOSE",
+   "low": 1.5,
+   "high": 1.5,
+   "unit": "mg/kg",
+   "max_note": "Nguồn không nêu liều tối đa.",
+   "duration": "Mỗi tuần",
+   "doc": "spl-2483adba-fab6-4d1b-96c5-c195577ed071",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "The recommended loading dose is 3 mg/kg by subcutaneous injection once weekly for the first 4 weeks, followed by a maintenance dose of: […] 1.5 mg/kg once every week, or",
+   "quote_lang": "en"
+  },
+  {
+   "key": "emicizumab:dt2",
+   "indication": "Dự phòng chảy máu hemophilia A, duy trì mỗi 2 tuần một lần",
+   "route": "Tiêm dưới da",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Từ tuần điều trị thứ 5",
+   "basis": "PER_DOSE",
+   "low": 3,
+   "high": 3,
+   "unit": "mg/kg",
+   "max_note": "Nguồn không nêu liều tối đa.",
+   "duration": "Mỗi 2 tuần",
+   "doc": "spl-2483adba-fab6-4d1b-96c5-c195577ed071",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "The recommended loading dose is 3 mg/kg by subcutaneous injection once weekly for the first 4 weeks, followed by a maintenance dose of: […] 3 mg/kg once every two weeks, or",
+   "quote_lang": "en"
+  },
+  {
+   "key": "emicizumab:dt4",
+   "indication": "Dự phòng chảy máu hemophilia A, duy trì mỗi 4 tuần một lần",
+   "route": "Tiêm dưới da",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Từ tuần điều trị thứ 5",
+   "basis": "PER_DOSE",
+   "low": 6,
+   "high": 6,
+   "unit": "mg/kg",
+   "max_note": "Nguồn không nêu liều tối đa.",
+   "duration": "Mỗi 4 tuần",
+   "doc": "spl-2483adba-fab6-4d1b-96c5-c195577ed071",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage",
+   "quote": "The recommended loading dose is 3 mg/kg by subcutaneous injection once weekly for the first 4 weeks, followed by a maintenance dose of: […] 6 mg/kg once every four weeks.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:emicizumab:tma",
+   "section": "drug_interaction",
+   "text": "Bệnh vi mạch huyết khối và huyết khối đã xảy ra khi dùng aPCC trung bình trên 100 U/kg/24 giờ từ 24 giờ trở lên.",
+   "warning": true,
+   "doc": "spl-2483adba-fab6-4d1b-96c5-c195577ed071",
+   "locator": "WARNING: THROMBOTIC MICROANGIOPATHY AND THROMBOEMBOLISM",
+   "quote": "Cases of thrombotic microangiopathy and thrombotic events were reported when on average a cumulative amount of >100 U/kg/24 hours of activated prothrombin complex concentrate was administered for 24 hours or more to patients receiving HEMLIBRA prophylaxis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:emicizumab:tma2",
+   "section": "drug_interaction",
+   "text": "Nguy cơ tương tác với aPCC có thể kéo dài tới 6 tháng sau liều emicizumab cuối cùng.",
+   "warning": true,
+   "doc": "spl-2483adba-fab6-4d1b-96c5-c195577ed071",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.1 Thrombotic Microangiopathy Associated with HEMLIBRA and aPCC",
+   "quote": "the potential for an interaction with aPCC may persist for up to 6 months after the last dose.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hemophilia",
+   "kind": "DISEASE",
+   "vi": "Hemophilia",
+   "en": "Hemophilia",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "valproat",
+ "name_vi": "Valproat",
+ "name_en": "Valproic acid (sodium valproate)",
+ "synonyms_en": [
+  "Valproic acid",
+  "depakin",
+  "depakine",
+  "valproate",
+  "acid valproic",
+  "sodium valproate"
+ ],
+ "class_vi": "Thuốc chống động kinh",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo độc gan gây tử vong, cao hơn hẳn ở trẻ dưới 2 tuổi. NICE và MHRA có biện pháp an toàn riêng do nguy cơ cho thai.",
+ "label": "spl-7d5cb52e-37dd-4dfa-a6f4-09f9548846c6",
+ "doses": [
+  {
+   "key": "valproat:byt",
+   "indication": "Động kinh toàn thể",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 6939,
+   "age": "Trẻ em; hệ thống không tính cho trẻ dưới 2 tuổi vì cảnh báo độc gan",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 30,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa và số lần chia.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 463 · ĐỘNG KINH Ở TRẺ EM › 6. ĐIỀU TRỊ ĐỘNG KINH › 6.2. Quyết định phẫu thuật khi",
+   "page": 463,
+   "quote": "Valproate (Depakine) 20-30mg/kg/ngày",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "valproat:abs",
+   "indication": "Cơn vắng ý thức, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 730,
+   "age_max_days": 6939,
+   "age": "Trẻ em; hệ thống không tính cho trẻ dưới 2 tuổi vì cảnh báo độc gan",
+   "basis": "PER_DAY",
+   "low": 15,
+   "high": 15,
+   "unit": "mg/kg",
+   "max_daily_per_kg": 60,
+   "max_note": "Tăng mỗi tuần 5–10 mg/kg/ngày, tối đa 60 mg/kg/ngày.",
+   "doc": "spl-7d5cb52e-37dd-4dfa-a6f4-09f9548846c6",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Epilepsy",
+   "quote": "The recommended initial dose is 15 mg/kg/day, increasing at one week intervals by 5 to 10 mg/kg/day until seizures are controlled or side effects preclude further increases. The maximum recommended dosage is 60 mg/kg/day.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "valproat:cps",
+   "indication": "Cơn cục bộ phức tạp, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 3653,
+   "age_max_days": 6939,
+   "age": "Từ 10 tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 15,
+   "unit": "mg/kg",
+   "max_daily_per_kg": 60,
+   "max_note": "Đáp ứng tốt nhất thường đạt ở liều dưới 60 mg/kg/ngày.",
+   "doc": "spl-7d5cb52e-37dd-4dfa-a6f4-09f9548846c6",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Epilepsy",
+   "quote": "Patients should initiate therapy at 10 to 15 mg/kg/day. The dosage should be increased by 5 to 10 mg/kg/week to achieve optimal clinical response. Ordinarily, optimal clinical response is achieved at daily doses below 60 mg/kg/day.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "valproat:se",
+   "indication": "Trạng thái động kinh kháng trị",
+   "route": "Truyền tĩnh mạch trong 15–20 phút",
+   "age_min_days": 730,
+   "age_max_days": 6939,
+   "age": "Trẻ em; hệ thống không tính cho trẻ dưới 2 tuổi vì cảnh báo độc gan",
+   "basis": "PER_DOSE",
+   "low": 40,
+   "high": 40,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 20 · PHÁC ĐỒ ĐIỀU TRỊ CO GIẬT Ở TRẺ EM › 3. ĐIỀU TRỊ › 3.2. Xử trí ban đầu: theo trình tự ABC",
+   "page": 20
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:valproat:girl",
+   "section": "drug_precaution",
+   "text": "Trẻ gái và phụ nữ có khả năng sinh con: chỉ dùng khi lựa chọn khác không hiệu quả và đã trao đổi đầy đủ nguy cơ cho thai.",
+   "warning": true,
+   "doc": "nice-ng217",
+   "locator": "Epilepsies in children, young people and adults › 5 Treating epileptic seizures in children, young people and adults",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:valproat:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi có bệnh gan hoặc rối loạn chức năng gan đáng kể; bệnh ty thể do đột biến POLG và trẻ dưới 2 tuổi nghi rối loạn này.",
+   "warning": true,
+   "doc": "spl-7d5cb52e-37dd-4dfa-a6f4-09f9548846c6",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Valproic acid should not be administered to patients with hepatic disease or significant hepatic dysfunction […] contraindicated in patients known to have mitochondrial disorders caused by mutations in mitochondrial DNA polymerase γ (POLG; e.g., Alpers-Huttenlocher Syndrome) and children under two years of age who are suspected of having a POLG-related disorder",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:valproat:liver",
+   "section": "drug_precaution",
+   "text": "Trẻ dưới 2 tuổi có nguy cơ độc gan gây tử vong tăng cao, nhất là khi dùng nhiều thuốc chống động kinh, có rối loạn chuyển hóa bẩm sinh hoặc bệnh não thực thể.",
+   "warning": true,
+   "doc": "spl-7d5cb52e-37dd-4dfa-a6f4-09f9548846c6",
+   "locator": "WARNING: LIFE THREATENING ADVERSE REACTIONS",
+   "quote": "Children under the age of two years are at a considerably increased risk of developing fatal hepatotoxicity, especially those on multiple anticonvulsants, those with congenital metabolic disorders",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  }
+ ]
+}

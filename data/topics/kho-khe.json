@@ -1,0 +1,54 @@
+{
+ "slug": "kho-khe",
+ "kind": "SIGN",
+ "name_vi": "Khò khè",
+ "name_en": "Wheezing",
+ "synonyms_en": [
+  "wheeze"
+ ],
+ "specialties": [
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "kho-khe:ab55643",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Viêm phế quản khò khè: salbutamol hít có thể giảm triệu chứng, nên dùng qua buồng đệm (câu trích không nêu liều).",
+   "doc": "pmid-26295564",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-khe:ab55644",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Viêm tiểu phế quản ở nhũ nhi: không dùng thường quy adrenalin khí dung hoặc corticosteroid hít, uống.",
+   "warning": true,
+   "doc": "pmid-26295564",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  }
+ ]
+}

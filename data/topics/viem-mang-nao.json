@@ -1,0 +1,795 @@
+{
+ "slug": "viem-mang-nao",
+ "kind": "DISEASE",
+ "name_vi": "Viêm màng não nhiễm khuẩn",
+ "name_en": "Bacterial meningitis",
+ "synonyms_vi": [
+  "viêm màng não",
+  "viêm màng não mủ"
+ ],
+ "synonyms_en": [
+  "meningitis"
+ ],
+ "abbreviations": [
+  "VMN",
+  "VMNM"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "than-kinh-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-mang-nao:vn51_17",
+   "section": "age_presentation",
+   "text": "Thóp phồng ít gặp ở trẻ sơ sinh.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 496",
+   "page": 496,
+   "quote": "Thóp phồng ít gặp ở trẻ sơ sinh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:vn51_9_10",
+   "section": "etiology",
+   "text": "Dưới 7 ngày tuổi: Streptococcus nhóm B, E. coli, Listeria. Từ 7 ngày: thêm vi khuẩn Gram âm đề kháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 495",
+   "page": 495,
+   "quote": "<7 ngày tuổi: thường gặp Streptococcus nhóm B, E. coli, Listeria […] ≥7 ngày tuổi: E. coli, Streptococcus nhóm B, Listeria, nhóm vi khuẩn Gram âm đề kháng kháng sinh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:vn51_34",
+   "section": "gaps",
+   "text": "Vi trùng học dịch não tủy âm tính không loại trừ viêm màng não.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 496",
+   "page": 496,
+   "quote": "Vi trùng học DNT âm tính cũng không loại trừ chẩn đoán viêm màng não",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:vn51_30",
+   "section": "labs",
+   "dimension": "diagnostic_criteria",
+   "text": "Sơ sinh: bạch cầu dịch não tủy trên 21/mm3 thì chẩn đoán viêm màng não.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 496",
+   "page": 496,
+   "quote": "Nếu bạch cầu trong DNT >21 bạch cầu/mm3: chẩn đoán viêm màng não",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:vn51_32",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Protein dịch não tủy tăng: trên 150 mg/dL ở trẻ sinh non, trên 100 mg/dL ở trẻ đủ tháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 496",
+   "page": 496,
+   "quote": "Tăng protein trong DNT >150 mg/dL ở trẻ sinh non, >100 mg/dL ở trẻ đủ tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:vn51_62",
+   "section": "monitoring",
+   "dimension": "duration",
+   "text": "Sơ sinh: chọc lại dịch não tủy sau 48 giờ; nếu cải thiện, dùng kháng sinh đủ 14–21 ngày.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 498",
+   "page": 498,
+   "quote": "Sau 48h chọc lại dịch não tủy: nếu dịch não tủy và các dấu hiệu lâm sàng cải thiện tiếp tục duy trì kháng sinh đủ 14-21 ngày tùy mức độ bệnh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:vn51_61",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Sơ sinh, chưa rõ tác nhân: phối hợp ampicilin, cefotaxim và gentamicin.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 497",
+   "page": 497,
+   "quote": "Khi chưa biết rõ tác nhân: phối hợp kháng sinh Ampicillin + Cefotaxim + Gentamycin",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:vn51_1",
+   "section": "risk",
+   "dimension": "risk_group",
+   "text": "Sơ sinh: khoảng 1/3 trường hợp nhiễm khuẩn huyết có khả năng viêm màng não.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 495",
+   "page": 495,
+   "quote": "Khoảng 1/3 trường hợp sơ sinh nhiễm khuẩn huyết có khả năng viêm màng não",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:neo.byt",
+   "section": "age_presentation",
+   "text": "Trẻ sơ sinh có thể không sốt, thậm chí hạ thân nhiệt, và hội chứng màng não không đầy đủ hoặc kín đáo. Cần nghĩ đến bệnh khi trẻ bỏ bú, nôn trớ, thở rên hoặc có cơn ngừng thở.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 483 · VIÊM MÀNG NÃO MỦ › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định › 2.1.1. Biểu hiện lâm sàng",
+   "page": 483,
+   "quote": "Hội chứng nhiễm trùng thường không rõ rệt, có thể không sốt, thậm chí còn hạ thân nhiệt, hội chứng màng não cũng không đầy đủ hoặc kín đáo. Trẻ thường bỏ bú, nôn trớ, thở rên, thở không đều hoặc có cơn ngừng thở",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:comp.byt",
+   "section": "complications",
+   "text": "Tràn dịch dưới màng cứng, áp xe nội sọ, ứ dịch não thất do dính tắc, bại não, động kinh, điếc hoặc giảm thính lực.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 488 · VIÊM MÀNG NÃO MỦ › 4. THEO DÕI TIẾN TRIỂN VÀ BIẾN CHỨNG",
+   "page": 488,
+   "quote": "Tràn dịch dưới màng cứng, ổ abces nội sọ […] Ứ dịch não thất do dính tắc […] Các biến chứng khác có thể gặp là bại não, động kinh, điếc hay giảm thính lực",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Dịch não tủy đục, hoặc soi hay cấy thấy vi khuẩn. Protein thường trên 1 g/lít, glucose dưới 1/2 đường máu thử cùng lúc; tế bào từ vài trăm tới hàng nghìn, chủ yếu là bạch cầu đa nhân trung tính.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 483 · VIÊM MÀNG NÃO MỦ › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định › 2.1.2. Biểu hiện cận lâm sàng",
+   "page": 483,
+   "quote": "Dịch não tuỷ đục như nước dừa non, nước vo gạo hoặc như mủ. […] Soi hoặc cấy dịch não tuỷ xác định được vi khuẩn gây bệnh. […] nồng độ Protein cao (thường trên 1 gr/ lít), Glucose giảm dưới 1/2 đường máu, thử cùng lúc – có khi chỉ còn vết; tế bào tăng cao – từ vài trăm tới hàng nghìn tế bào/mm3, trong đó bạch cầu đa nhân trung tính chiếm ưu thế.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:def.byt",
+   "section": "definition",
+   "text": "Viêm màng não mủ là nhiễm khuẩn màng não do vi khuẩn có khả năng sinh mủ. Đây là bệnh cấp cứu, gặp nhiều nhất ở trẻ dưới 3 tuổi, tỷ lệ tử vong và di chứng khá cao.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 482 · VIÊM MÀNG NÃO MỦ",
+   "page": 482,
+   "quote": "Viêm màng não mủ (VMNM) là tình trạng nhiễm khuẩn màng não do các tác nhân gây bệnh có khả năng sinh mủ […] nhiều nhất là ở lứa tuổi dưới 3 tuổi, tỷ lệ tử vong và di chứng khá cao.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:ddx.byt",
+   "section": "differential",
+   "text": "Dịch não tủy trong hoặc không rõ đục, protein và tế bào tăng từ vài chục đến hàng trăm: phân biệt với viêm màng não do virus và lao màng não. Dịch vàng: phân biệt với lao màng não hoặc xuất huyết não – màng não cũ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 484 · VIÊM MÀNG NÃO MỦ › 2. CHẨN ĐOÁN › 2.2. Chẩn đoán phân biệt › 2.2.2. Chẩn đoán phân biệt khi đã chọc dò tuỷ sống",
+   "page": 484,
+   "quote": "Nếu dịch não tuỷ trong hoặc không rõ đục, nồng độ Protein tăng, số lượng tế bào tăng từ vài chục đến hàng trăm: Cần chẩn đoán phân biệt với viêm màng não do virus và lao màng não. […] Nếu dịch não tuỷ vàng, ánh vàng: Cần chẩn đoán phân biệt với lao màng não hoặc xuất huyết não-màng não cũ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:dis.byt",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Khỏi hoàn toàn khi hết sốt, lâm sàng bình thường ít nhất 3 ngày và dịch não tủy về ngưỡng bình thường.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 488 · VIÊM MÀNG NÃO MỦ › 4. THEO DÕI TIẾN TRIỂN VÀ BIẾN CHỨNG",
+   "page": 488,
+   "quote": "Tiêu chuẩn khỏi bệnh hoàn toàn: Hết sốt, lâm sàng hoàn toàn bình thường ít nhất 3 ngày; dịch não tuỷ trở về ngưỡng bình thường.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:etio.byt",
+   "section": "etiology",
+   "text": "Hay gặp nhất là phế cầu, H. influenzae và não mô cầu. Ở sơ sinh và trẻ dưới 3 tháng, thường gặp vi khuẩn đường ruột, Listeria và liên cầu nhóm B.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 482 · VIÊM MÀNG NÃO MỦ",
+   "page": 482,
+   "quote": "Phế cầu (Streptococcus pneumoniae) […] H. Influenzae (Haemophilus influenzae) […] Não mô cầu (Neisseria meningitidis) […] Riêng ở giai đoạn sơ sinh và trẻ nhỏ dưới 3 tháng tuổi (cũng như ở người già), căn nguyên gây bệnh thường gặp nhất là các loại vi khuẩn đường ruột (như E. Coli, Proteus, Klebsiella, Listeria, Streptococci nhóm B...)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:mon.byt",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Thường chọc dịch não tủy 3 lần: lúc vào viện, sau 1–3 ngày dùng kháng sinh, và trước khi ra viện.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 488 · VIÊM MÀNG NÃO MỦ › 4. THEO DÕI TIẾN TRIỂN VÀ BIẾN CHỨNG",
+   "page": 488,
+   "quote": "thường tiến hành 3 lần: Lúc vào viện (để chẩn đoán xác định). sau điều trị kháng sinh từ 1-3 ngày (để đánh giá hiệu quả của liệu pháp kháng sinh và cân nhắc việc thây đổi kháng sinh khi cần thiết) và trước khi ra viện",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:time.byt",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Kháng sinh cần được chỉ định đúng, càng sớm càng tốt ngay khi xác định chẩn đoán.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 485 · VIÊM MÀNG NÃO MỦ › 3. ĐIỀU TRỊ › 3.1. Nguyên tắc chung",
+   "page": 485,
+   "quote": "Liệu pháp kháng sinh cần được chỉ định đúng, càng sớm càng tốt ngay khi xác định chẩn đoán.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:abx0.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Trẻ sơ sinh: ceftriaxon 100 mg/kg/24 giờ hoặc cefotaxim 200–300 mg/kg/24 giờ, kết hợp ampicilin 200–300 mg/kg/24 giờ. Hoặc ampicilin 200–300 mg/kg/24 giờ kết hợp gentamicin 5 mg/kg/24 giờ. Bảng không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 485, Bảng 1",
+   "page": 485,
+   "quote": "Lứa tuổi: Trẻ sơ sinh (≤ 1 tháng tuổi) | Loại kháng sinh: 1.Ceftriaxone hoặc Cefotaxime Kết hợp với Ampiciline Hoặc: 2. Ampiciline Kết hợp với Gentamicin | Liều lượng (mg/kg/24h): 100mg 200 – 300mg 200-300 mg 200-300 mg 5mg",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:abx.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Trẻ trên 1 đến 3 tháng, chưa rõ vi khuẩn: ceftriaxon 100 mg/kg/24 giờ hoặc cefotaxim 200–300 mg/kg/24 giờ. Bảng không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 485, Bảng 1",
+   "page": 485,
+   "quote": "Lứa tuổi: Từ >1 - ≤3tháng tuổi | Loại kháng sinh: Ceftriaxone hoặc Cefotaxime | Liều lượng (mg/kg/24h): 100mg 200 – 300mg",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:abx5.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Trẻ trên 5 tuổi: ceftriaxon 100 mg/kg/24 giờ hoặc cefotaxim 200–300 mg/kg/24 giờ, có thể phối hợp vancomycin 60 mg/kg/24 giờ. Bảng không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 485, Bảng 1",
+   "page": 485,
+   "quote": "Lứa tuổi: Trẻ > 5 tuổi | Loại kháng sinh: Ceftriaxone hay Cefotaxim Có thể phối hợp với Vancomycin | Liều lượng (mg/kg/24h): 100mg 200 – 300mg 60mg",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:dexa.byt",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Dexamethason 0,2–0,4 mg/kg/ngày, chia 2 lần tiêm tĩnh mạch chậm trong 3 ngày đầu, cho trường hợp nặng. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 487 · VIÊM MÀNG NÃO MỦ › 3. ĐIỀU TRỊ › 3.3. Điều trị phối hợp",
+   "page": 487,
+   "quote": "Chống viêm bằng Dexamethason liều 0,2-0,4 mg/kg/ngày chia 2 lần tiêm tĩnh mạch chậm trong 3 ngày đầu cho những trường hợp nặng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:seiz.byt",
+   "section": "pharm",
+   "dimension": "anticonvulsant",
+   "text": "Co giật: diazepam 0,1–0,2 mg/kg/lần tiêm tĩnh mạch chậm tới khi ngừng giật; có thể tiêm lại sau mỗi 10 phút, không quá 3 lần.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 487 · VIÊM MÀNG NÃO MỦ › 3. ĐIỀU TRỊ › 3.3. Điều trị phối hợp",
+   "page": 487,
+   "quote": "Cắt cơn giật bằng Seduxen, liều 0,1- 0,2mg /kg/lần pha trong dung dịch NaCl 0,9% tiêm tĩnh mạch chậm cho tới khi ngừng giật. Nếu vẫn còn giật có thể tiêm lại cứ sau mỗi 10 phút nhưng không quá 3 lần.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:dur.byt",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Phế cầu 10–14 ngày; H. influenzae 7–10 ngày; não mô cầu 5–7 ngày; trực khuẩn đường ruột Gram âm tới 3 tuần; Listeria 2–3 tuần.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 486 · VIÊM MÀNG NÃO MỦ › 3. ĐIỀU TRỊ › 3.2. Liệu pháp kháng sinh › 3.2.2. Liệu pháp kháng sinh khi đã xác định được căn nguyên gây VMNM (có",
+   "page": 486,
+   "quote": "Thời gian điều trị thường phải kéo dài từ 10-14 ngày. […] Với H. Influenzae […] Thời gian điều trị thường từ 7-10 ngày. […] Với Não mô cầu (N. Meningitidis) […] Thời gian điều trị thường từ 5 - 7 ngày. […] Với các loại trực khuẩn đường ruột Gr (-) […] Thời gian điều trị thường kéo dài hơn tới 3 tuần. […] Riêng với Listeria […] Thời gian điều trị thường từ 2-3 tuần.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:prev.byt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Tiêm vắc xin Hib cho tất cả trẻ em: 3 liều, lúc 2, 4 và 6 tháng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 488 · VIÊM MÀNG NÃO MỦ › 5. PHÒNG BỆNH › 5.1. Vaccin phòng bệnh",
+   "page": 488,
+   "quote": "Tiêm vaccin Hib cho tất cả các trẻ em (3 liều, lúc 2, 4 và 6 tháng).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:sign.byt",
+   "section": "signs",
+   "text": "Gáy cứng (trẻ nhỏ có thể cổ mềm), dấu hiệu Kernig, Brudzinski dương tính. Trẻ còn thóp thường có thóp phồng hoặc căng, li bì, mắt nhìn vô cảm.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 482 · VIÊM MÀNG NÃO MỦ › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định › 2.1.1. Biểu hiện lâm sàng",
+   "page": 482,
+   "quote": "Gáy cứng (ở trẻ nhỏ có thể gặp dấu hiệu cổ mềm), dấu hiệu Kernig, Brudzinsky, vạch màng não... dương tính. […] Trẻ nhỏ còn thóp thường có dấu hiệu thóp trước phồng hoặc căng, li bì, mắt nhìn vô cảm.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:sym.byt",
+   "section": "symptoms",
+   "text": "Thường sốt cao đột ngột, quấy khóc hoặc li bì, ăn hoặc bú kém. Hội chứng màng não gồm nôn, đau đầu (trẻ nhỏ khóc thét từng cơn), táo bón (trẻ nhỏ thường tiêu chảy), sợ ánh sáng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 482 · VIÊM MÀNG NÃO MỦ › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định › 2.1.1. Biểu hiện lâm sàng",
+   "page": 482,
+   "quote": "Thường sốt cao đột ngột, có thể kèm viêm long đường hô hấp trên, quấy khóc hoặc li bì, mệt mỏi, ăn hoặc bú kém, da xanh tái. […] Nôn tự nhiên và buồn nôn, đau đầu (ở trẻ nhỏ thường quấy khóc hoặc khóc thét từng cơn), táo bón (ở trẻ nhỏ thường gặp tiêu chảy), có thể có biểu hiện sợ ánh sáng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:warn.byt",
+   "section": "warning",
+   "text": "Co giật, liệt khu trú, rối loạn tri giác hoặc hôn mê, ban xuất huyết hoại tử hình sao (gặp trong nhiễm não mô cầu), dấu hiệu sốc nhiễm khuẩn.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 483 · VIÊM MÀNG NÃO MỦ › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định › 2.1.1. Biểu hiện lâm sàng",
+   "page": 483,
+   "quote": "Co giật. […] Liệt khu trú. […] Rối loạn tri giác – hôn mê. […] Ban xuất huyết hoại tử hình sao (Gặp trong nhiễm Não mô cầu). […] Các dấu hiệu của shock nhiễm khuẩn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:lp.byt",
+   "section": "workup",
+   "dimension": "lumbar_puncture",
+   "text": "Chọc dịch não tủy sớm ngay khi nghi ngờ, tại cơ sở từ tuyến huyện trở lên. Chống chỉ định khi tăng áp lực nội sọ nặng có nguy cơ tụt kẹt, sốc nặng, suy hô hấp nặng chưa ổn định, hoặc nhiễm khuẩn tại vị trí chọc.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 483 · VIÊM MÀNG NÃO MỦ › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định › 2.1.2. Biểu hiện cận lâm sàng",
+   "page": 483,
+   "quote": "Cần tiến hành chọc dịch não tuỷ sớm ngay khi khám xét lâm sàng có nghi ngờ VMNM tại cơ sở y tế từ tuyến huyện trở lên […] Chú ý các chống chỉ định như hội chứng tăng áp lực nội sọ nặng có nguy cơ gây tụt kẹt thuỳ hạnh nhân tiểu não, tình trạng shock nặng, suy hô hấp nặng chưa ổn định, viêm tấy hoặc ổ nhiễm khuẩn tại vị trí chọc dò",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:fu.nice",
+   "section": "followup",
+   "text": "Đo thính lực trong vòng 4 tuần kể từ khi trẻ đủ khỏe để đo, tốt nhất là trước khi ra viện.",
+   "doc": "nice-ng240",
+   "locator": "Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management › Recommendations › 1.12 Preparing for hospital discharge › Identifying and managing complications › Audiological assessment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:img.nice",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Không chụp hình ảnh thần kinh thường quy trước khi chọc dò tủy sống.",
+   "doc": "nice-ng240",
+   "locator": "Khuyến cáo 1.4.6",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:fluid.nice",
+   "section": "nonpharm",
+   "dimension": "fluid",
+   "text": "Không hạn chế dịch thường quy xuống dưới nhu cầu duy trì.",
+   "doc": "nice-ng240",
+   "locator": "Khuyến cáo 1.9.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:time.nice",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Dùng kháng sinh tĩnh mạch ngay khi nghi ngờ, trong vòng 1 giờ từ lúc đến bệnh viện, sau khi lấy máu và chọc dò tủy sống.",
+   "warning": true,
+   "doc": "nice-ng240",
+   "locator": "Khuyến cáo 1.6.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:abx.nice",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Khi chưa rõ vi khuẩn: ceftriaxon; cân nhắc cefotaxim nếu chống chỉ định ceftriaxon. Thêm amoxicilin tĩnh mạch khi có nguy cơ nhiễm Listeria.",
+   "doc": "nice-ng240",
+   "locator": "Khuyến cáo 1.6.5, 1.6.6",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:dexa.nice",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Trên 3 tháng tuổi, nghi ngờ nhiều hoặc đã xác định: dùng dexamethason tĩnh mạch. Tiếp tục nếu là phế cầu hoặc H. influenzae type b, ngừng với vi khuẩn khác. Không trì hoãn kháng sinh để chờ dexamethason.",
+   "doc": "nice-ng240",
+   "locator": "Khuyến cáo 1.8.1, 1.8.3, 1.8.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:osm.nice",
+   "section": "pharm",
+   "dimension": "cerebral_oedema",
+   "text": "Không dùng thường quy mannitol hoặc natri clorid ưu trương. Khi có dấu hiệu tăng áp lực nội sọ và lo ngại thoát vị não, cân nhắc dùng tạm thời.",
+   "doc": "nice-ng240",
+   "locator": "Khuyến cáo 1.9.4, 1.9.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:warn.nice",
+   "section": "warning",
+   "text": "Sốt, đau đầu, cứng gáy và thay đổi ý thức hoặc nhận thức là tổ hợp dấu hiệu cờ đỏ của viêm màng não do vi khuẩn. Sốt ít gặp hơn ở nhũ nhi.",
+   "warning": true,
+   "doc": "nice-ng240",
+   "locator": "Bảng 1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:lp.nice",
+   "section": "workup",
+   "dimension": "lumbar_puncture",
+   "text": "Chọc dò trước khi dùng kháng sinh, trừ khi không an toàn hoặc làm chậm đáng kể kháng sinh. Không chọc khi có ban xuất huyết lan rộng hoặc lan nhanh, nhiễm khuẩn tại chỗ chọc, hay dấu hiệu có thể là tăng áp lực nội sọ.",
+   "doc": "nice-ng240",
+   "locator": "Khuyến cáo 1.4.9, 1.4.12",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:etio.nhitw",
+   "section": "etiology",
+   "text": "Dưới 1 tháng: liên cầu nhóm B, E. coli, Listeria, Klebsiella. Từ 1 đến 23 tháng: phế cầu, não mô cầu, liên cầu nhóm B, H. influenzae, E. coli. Trên 2 tuổi: phế cầu, não mô cầu.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 219 · VIÊM MÀNG NÃO NHIỄM KHUẨN › 2. NGUYÊN NHÂN",
+   "page": 219,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:prev.nhitw",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Vắc xin phế cầu bắt đầu từ 2 tháng tuổi. Người tiếp xúc trực tiếp với ca nhiễm não mô cầu đã chẩn đoán chắc chắn cần dự phòng bằng rifampicin, ciprofloxacin hoặc azithromycin, tốt nhất trong vòng 24 giờ.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 223 · VIÊM MÀNG NÃO NHIỄM KHUẨN › 7. PHÒNG BỆNH › 7.1. Vaccin phòng bệnh",
+   "page": 223,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:hear.rch",
+   "section": "complications",
+   "text": "Viêm màng não do phế cầu có nguy cơ mất thính lực cao nhất, khoảng 22% trường hợp; có thể khởi phát ngay từ 48 giờ.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Directed treatment › Complications",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:fu.rch",
+   "section": "followup",
+   "text": "Mọi trẻ viêm não hoặc viêm màng não do vi khuẩn cần đo thính lực chính thức sau ra viện 6–8 tuần, sớm hơn nếu có lo ngại.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Directed treatment › Follow-up",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:img.rch",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "CT sọ não bình thường không loại trừ tăng áp lực nội sọ và không nên quyết định việc chọc dò.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:mon.rch",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Đánh giá lại dấu mất nước, cân nặng, natri máu, toan kiềm và thần kinh mỗi 6–12 giờ trong 48 giờ đầu.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Treatment › Ongoing management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:fluid.rch",
+   "section": "nonpharm",
+   "dimension": "fluid",
+   "text": "Hồi sức sốc bằng từng bolus 10 mL/kg natri clorid 0,9%. Dịch duy trì tối đa 2/3 nhu cầu vì nguy cơ tiết quá mức hormon chống bài niệu.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Treatment › Ongoing management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:time.rch",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Dùng kháng sinh trong vòng 30 phút từ khi quyết định điều trị.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:abx.rch",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Từ 2 tháng tuổi: ceftriaxon 100 mg/kg (tối đa 4 g) tĩnh mạch mỗi ngày hoặc cefotaxim 50 mg/kg (tối đa 2 g) mỗi 6 giờ; thêm vancomycin nếu nhuộm Gram thấy cầu khuẩn Gram dương.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Treatment › Suggested antibiotic regimen",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:neo.rch",
+   "section": "pharm",
+   "text": "Nên tránh ceftriaxon ở trẻ sơ sinh dưới 41 tuần tuổi thai, nhất là khi vàng da hoặc đang truyền dung dịch có calci, kể cả dinh dưỡng tĩnh mạch.",
+   "warning": true,
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Treatment › Suggested antibiotic regimen",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:dexa.rch",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Từ 2 tháng tuổi: dexamethason 0,15 mg/kg (tối đa 10 mg) tĩnh mạch mỗi 6 giờ trong 4 ngày. Không khuyến cáo ở trẻ sơ sinh. Liều đầu ngay trước hoặc cùng liều kháng sinh đầu tiên.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Treatment › Suggested antibiotic regimen",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:dur.rch",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Não mô cầu 7 ngày; phế cầu 10 ngày; H. influenzae type b 10 ngày; Gram âm 21 ngày; liên cầu nhóm B, Listeria 14–21 ngày.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Directed treatment › Suggested antibiotic regimen",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:rkmen1",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Chống chỉ định chọc dò tủy sống hoặc phải chậm trên 30 phút: cho thuốc kháng khuẩn tĩnh mạch theo kinh nghiệm và cân nhắc steroid.",
+   "warning": true,
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:risk.rch",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ: chưa tiêm chủng, suy giảm miễn dịch, phẫu thuật thần kinh hoặc chấn thương sọ xuyên thấu, dẫn lưu não thất – ổ bụng, cấy ốc tai.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Assessment › Risk factors for meningitis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:rklum1",
+   "section": "warning",
+   "dimension": "lumbar_puncture",
+   "text": "Trẻ rất nặng: ưu tiên cho kháng sinh ngay, trước khi chọc dò tủy sống.",
+   "warning": true,
+   "doc": "rch-lumbar-puncture",
+   "locator": "Lumbar puncture › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:lp.rch",
+   "section": "workup",
+   "dimension": "lumbar_puncture",
+   "text": "Không trì hoãn thuốc kháng khuẩn ở trẻ không khỏe nếu chọc dò mất hơn 30 phút.",
+   "doc": "rch-meningitis",
+   "locator": "Meningitis and encephalitis › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "NICE tính 1 giờ từ lúc đến bệnh viện; RCH tính 30 phút từ khi quyết định điều trị; bản 2015 chỉ ghi càng sớm càng tốt.",
+   "dim": "antibiotic_timing"
+  },
+  {
+   "vi": "Khác nhau rõ. Bản 2015 chỉ dùng cho trường hợp nặng, tính theo ngày (mg/kg/ngày). RCH dùng từ 2 tháng tuổi, tính theo lần (mg/kg mỗi 6 giờ). NICE dùng từ trên 3 tháng và ngừng tùy vi khuẩn.",
+   "dim": "corticosteroid"
+  },
+  {
+   "vi": "NICE không hạn chế dịch thường quy; RCH giới hạn dịch duy trì tối đa 2/3 nhu cầu.",
+   "dim": "fluid"
+  },
+  {
+   "vi": "Bản 2015 không nêu liều tối đa; RCH có. Bản 2015 dùng ceftriaxon cả ở trẻ sơ sinh, RCH khuyên tránh ở trẻ dưới 41 tuần tuổi thai.",
+   "dim": "antibiotic"
+  },
+  {
+   "vi": "Thời gian với não mô cầu và H. influenzae của RCH bằng mức cao trong khoảng của bản 2015.",
+   "dim": "duration"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "co-giat-do-sot",
+   "kind": "DISEASE",
+   "vi": "Co giật do sốt",
+   "en": "Febrile seizures",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "nhiem-khuan-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết sơ sinh",
+   "en": "Neonatal sepsis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "phe-cau",
+   "kind": "PATHOGEN",
+   "vi": "Phế cầu",
+   "en": "Streptococcus pneumoniae",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "nao-mo-cau",
+   "kind": "PATHOGEN",
+   "vi": "Não mô cầu",
+   "en": "Neisseria meningitidis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "lien-cau-b",
+   "kind": "PATHOGEN",
+   "vi": "Liên cầu nhóm B",
+   "en": "Group B Streptococcus",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sot",
+   "kind": "SYMPTOM",
+   "vi": "Sốt",
+   "en": "Fever",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "non",
+   "kind": "SYMPTOM",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "cung-gay",
+   "kind": "SIGN",
+   "vi": "Cứng gáy",
+   "en": "Neck stiffness",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "thop-phong",
+   "kind": "SIGN",
+   "vi": "Thóp phồng",
+   "en": "Bulging fontanelle",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "co-giat",
+   "kind": "SIGN",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "slug": "dich-nao-tuy",
+   "kind": "LAB",
+   "vi": "Xét nghiệm dịch não tủy",
+   "en": "Cerebrospinal fluid analysis",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "co-giat-do-sot",
+   "kind": "DISEASE",
+   "vi": "Co giật do sốt",
+   "en": "Febrile seizures",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "nghe-kem",
+   "kind": "DISEASE",
+   "vi": "Nghe kém bẩm sinh",
+   "en": "Congenital hearing loss",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "bai-nao",
+   "kind": "DISEASE",
+   "vi": "Bại não",
+   "en": "Cerebral palsy",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "ceftriaxon",
+   "kind": "DRUG",
+   "vi": "Ceftriaxon",
+   "en": "Ceftriaxone",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "cefotaxim",
+   "kind": "DRUG",
+   "vi": "Cefotaxim",
+   "en": "Cefotaxime",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "dexamethason",
+   "kind": "DRUG",
+   "vi": "Dexamethason",
+   "en": "Dexamethasone",
+   "curated": true
+  },
+  {
+   "type": "PREVENTED_BY",
+   "slug": "tiem-chung",
+   "kind": "VACCINE",
+   "vi": "Tiêm chủng",
+   "en": "Vaccination",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 482,
+   "to": 488
+  },
+  {
+   "doc": "qd-byt-5642-2015",
+   "from": 17,
+   "to": 21
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 219,
+   "to": 224
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 495,
+   "to": 501
+  }
+ ]
+}

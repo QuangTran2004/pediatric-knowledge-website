@@ -1,0 +1,45 @@
+{
+ "slug": "alglucosidase-alfa",
+ "name_vi": "Alglucosidase alfa",
+ "name_en": "Alglucosidase",
+ "synonyms_en": [
+  "alglucosidase alfa"
+ ],
+ "class_vi": "Enzym thay thế",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo phản vệ.",
+ "label": "spl-d6bfbc45-2d34-439e-8aad-59ee2d53d4df",
+ "doses": [
+  {
+   "key": "alglucosidase-alfa:std",
+   "indication": "Bệnh Pompe",
+   "route": "Truyền tĩnh mạch mỗi 2 tuần",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 20,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_note": "Tốc độ ban đầu không quá 1 mg/kg/giờ; nhãn dùng liều cố định theo cân nặng.",
+   "doc": "spl-d6bfbc45-2d34-439e-8aad-59ee2d53d4df",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "The recommended dosage of LUMIZYME is 20 mg/kg body weight administered every 2 weeks as an intravenous infusion. […] The initial infusion rate should be no more than 1 mg/kg/hour [see Dosage and Administration (2.5)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:alglucosidase-alfa:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập ở trẻ em mắc bệnh Pompe.",
+   "doc": "spl-d6bfbc45-2d34-439e-8aad-59ee2d53d4df",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of LUMIZYME has been established in pediatric patients with Pompe disease [see Adverse Reactions (6.2)].The use of LUMIZYME for this pediatric indication is supported by evidence from an adequate and well-controlled trial in 57 treatment-naive pediatric patients with IOPD treated with alglucosidase alfa, aged 0.2 month to 3.5 years at first infusion, (Trials 1, 2, and 3) [see Clinical Studies (14.1)] and 90 adult and pediatric patients with LOPD in a randomized, double-blind, placebo-controlled trial including 2 patients 16 years of age or less [see Clinical Studies (14.2)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

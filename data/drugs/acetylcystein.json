@@ -1,0 +1,156 @@
+{
+ "slug": "acetylcystein",
+ "name_vi": "Acetylcystein",
+ "name_en": "Acetylcysteine",
+ "synonyms_en": [
+  "NAC",
+  "N-acetylcystein",
+  "N-acetylcysteine"
+ ],
+ "class_vi": "Thuốc giải độc paracetamol",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "high_alert": true,
+ "high_alert_basis": "Phác đồ nhiều bước, mỗi bước một liều và một tốc độ khác nhau. Trẻ dưới 40 kg phải giảm thể tích dịch pha.",
+ "conflict": "Tổng liều tĩnh mạch đều là 300 mg/kg nhưng chia khác nhau: nhãn Hoa Kỳ 150, 50 và 100 mg/kg trong 21 giờ; Bộ Y tế (2015), trẻ từ 20 kg trở xuống, 150 rồi ba lần 50 mg/kg; RCH 200 rồi 100 mg/kg trong 20 giờ. Không trộn các phác đồ.",
+ "label": "spl-277963a0-8ab2-4305-a688-28e47e87c584",
+ "doses": [
+  {
+   "key": "acetylcystein:load",
+   "indication": "Ngộ độc paracetamol – túi 1",
+   "route": "Truyền tĩnh mạch trong 1 giờ",
+   "age_min_days": 0,
+   "age_max_days": 6570,
+   "weight_min_kg": 5,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 150,
+   "high": 150,
+   "unit": "mg/kg",
+   "max_single": 15000,
+   "max_unit": "mg",
+   "max_note": "Nhãn giới hạn 15 000 mg cho người từ 100 kg.",
+   "doc": "spl-277963a0-8ab2-4305-a688-28e47e87c584",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Recommended Dosage in Adults and Pediatrics for Acute Acetaminophen Ingestion",
+   "quote": "Body Weight: ≥ 100 kg** | Bag 1 (Loading Dose) 150 mg/kg in 200 mL of diluent […] infused over 1 hour: 15,000 mg",
+   "quote_lang": "en"
+  },
+  {
+   "key": "acetylcystein:second",
+   "indication": "Ngộ độc paracetamol – túi 2, ngay sau túi 1",
+   "route": "Truyền tĩnh mạch trong 4 giờ",
+   "age_min_days": 0,
+   "age_max_days": 6570,
+   "weight_min_kg": 5,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "mg/kg",
+   "max_single": 5000,
+   "max_unit": "mg",
+   "max_note": "Nhãn giới hạn 5 000 mg cho người từ 100 kg.",
+   "doc": "spl-277963a0-8ab2-4305-a688-28e47e87c584",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Recommended Dosage in Adults and Pediatrics for Acute Acetaminophen Ingestion",
+   "quote": "Body Weight: ≥ 100 kg** […] Bag 2 (Second Dose) 50 mg/kg in 500 mL of diluent infused over 4 hours: 5,000 mg",
+   "quote_lang": "en"
+  },
+  {
+   "key": "acetylcystein:third",
+   "indication": "Ngộ độc paracetamol – túi 3, ngay sau túi 2",
+   "route": "Truyền tĩnh mạch trong 16 giờ",
+   "age_min_days": 0,
+   "age_max_days": 6570,
+   "weight_min_kg": 5,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 100,
+   "high": 100,
+   "unit": "mg/kg",
+   "max_single": 10000,
+   "max_unit": "mg",
+   "max_note": "Nhãn giới hạn 10 000 mg cho người từ 100 kg.",
+   "doc": "spl-277963a0-8ab2-4305-a688-28e47e87c584",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Recommended Dosage in Adults and Pediatrics for Acute Acetaminophen Ingestion",
+   "quote": "Body Weight: ≥ 100 kg** […] Bag 3 (Third Dose) 100 mg/kg in 1000 mL of diluent infused over 16 hours: 10,000 mg",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:acetylcystein:vn",
+   "section": "drug_dosing_note",
+   "text": "Bộ Y tế, trẻ từ 20 kg trở xuống: 150 mg/kg trong 15–60 phút, rồi 50 mg/kg trong 4 giờ, 50 mg/kg trong 8 giờ và 50 mg/kg trong 8 giờ.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 31 · NGỘ ĐỘC PARACETAMOL › 4. ĐIỀU TRỊ › 4.3. N- acetylcystein (NAC) › 4.3.1. Trường hợp ngộ độc cấp",
+   "page": 31,
+   "quote": "Với trẻ ≤ 20 kg: […] Liều khởi đầu 150 mg/kg pha với glucose 5% 3 ml/kg truyền trong vòng 15-60 phút Liều tiếp theo: 50 mg/kg pha với glucose 5% 7 ml/kg truyền trong vòng 4 giờ Liều tiếp theo: 50 mg/kg pha với glucose 5% 7 ml/kg truyền trong vòng 8 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:acetylcystein:oral",
+   "section": "drug_dosing_note",
+   "text": "Đường uống: liều đầu 140 mg/kg, sau đó 17 liều 70 mg/kg cách nhau 4 giờ.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 30 · NGỘ ĐỘC PARACETAMOL › 4. ĐIỀU TRỊ › 4.3. N- acetylcystein (NAC) › 4.3.1. Trường hợp ngộ độc cấp",
+   "page": 30,
+   "quote": "Dùng 1 liều bolus ban đầu là 140mg/kg cân nặng, sau đó là 17 liều, mỗi liều 70mg/kg cân nặng, khoảng thời gian giữa các liều là 4 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:acetylcystein:hyper",
+   "section": "drug_adverse",
+   "text": "Phản ứng quá mẫn cấp nặng (phát ban, tụt huyết áp, khò khè, khó thở) thường xảy ra ngay khi bắt đầu truyền: ngừng truyền và xử trí ngay.",
+   "warning": true,
+   "doc": "spl-277963a0-8ab2-4305-a688-28e47e87c584",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.1 Hypersensitivity Reactions",
+   "quote": "Serious acute hypersensitivity reactions during acetylcysteine administration including rash, hypotension, wheezing, and/or shortness of breath […] occurred soon after initiation of the infusion […] immediately stop the infusion",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:acetylcystein:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi đã từng quá mẫn với acetylcystein.",
+   "warning": true,
+   "doc": "spl-277963a0-8ab2-4305-a688-28e47e87c584",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "Acetylcysteine injection is contraindicated in patients with a previous hypersensitivity reaction to acetylcysteine",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:acetylcystein:fluid",
+   "section": "drug_precaution",
+   "text": "Phải điều chỉnh thể tích dịch cho người dưới 40 kg. Quá tải dịch có thể gây hạ natri máu, co giật và tử vong.",
+   "warning": true,
+   "doc": "spl-277963a0-8ab2-4305-a688-28e47e87c584",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.2 Fluid Overload",
+   "quote": "should be adjusted for patients less than 40 kg and for those requiring fluid restriction. […] If volume is not adjusted fluid overload can occur, potentially resulting in hyponatremia, seizure and death.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ngo-doc-cap",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc cấp",
+   "en": "Acute poisoning",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ngo-doc-paracetamol",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc paracetamol",
+   "en": "Acetaminophen poisoning",
+   "curated": true
+  }
+ ]
+}

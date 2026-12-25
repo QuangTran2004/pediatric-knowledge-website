@@ -1,0 +1,42 @@
+{
+ "slug": "deflazacort",
+ "name_vi": "Deflazacort",
+ "name_en": "Deflazacort",
+ "class_vi": "Corticosteroid",
+ "group": "Corticosteroid",
+ "group_order": 4,
+ "label": "spl-14569f71-573e-49fd-b80e-b3b52531b1c8",
+ "doses": [
+  {
+   "key": "deflazacort:dmd",
+   "indication": "Loạn dưỡng cơ Duchenne",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "age": "Từ 2 tuổi",
+   "basis": "PER_DAY",
+   "low": 0.9,
+   "high": 0.9,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-14569f71-573e-49fd-b80e-b3b52531b1c8",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosing Information",
+   "quote": "The recommended oral dosage of deflazacort oral suspension is approximately 0.9 mg/kg/day once daily.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:deflazacort:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả trong loạn dưỡng cơ Duchenne đã được xác lập từ 2 tuổi.",
+   "doc": "spl-14569f71-573e-49fd-b80e-b3b52531b1c8",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of deflazacort for the treatment of DMD have been established in patients 2 years of age and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

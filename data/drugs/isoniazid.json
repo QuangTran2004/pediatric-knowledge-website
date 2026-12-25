@@ -1,0 +1,125 @@
+{
+ "slug": "isoniazid",
+ "name_vi": "Isoniazid",
+ "name_en": "Isoniazid",
+ "synonyms_en": [
+  "INH",
+  "rimifon"
+ ],
+ "class_vi": "Thuốc chống lao",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "conflict": "Lao trẻ em: Bộ Y tế 2024 dùng 7–15 mg/kg/ngày; nhãn Hoa Kỳ ghi 10–15 mg/kg/ngày. Cả hai tối đa 300 mg/ngày.",
+ "label": "spl-6dab7b7b-a3a9-47ef-b423-134bc6970d8b",
+ "doses": [
+  {
+   "key": "isoniazid:byt",
+   "indication": "Lao nhạy cảm thuốc, trong phác đồ phối hợp (Bộ Y tế 2024)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 5844,
+   "weight_max_kg": 24.9,
+   "age": "Trẻ em dưới 25 kg; từ 25 kg dùng theo thang người lớn",
+   "basis": "PER_DAY",
+   "low": 7,
+   "high": 15,
+   "unit": "mg/kg",
+   "max_daily": 300,
+   "max_unit": "mg",
+   "max_note": "Tối đa 300 mg/ngày. Liều giữa khoảng là 10 mg/kg; trẻ lớn dùng phần thấp của khoảng.",
+   "duration": "Theo phác đồ",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 180 · SHPT SHPT SH (+ P ) T SH (- P ) T SH (+ P ) T SHPT (-) LF- ( L +) A M LA L M F- (-) › 7. Các dấu hiệu gợi ý lao hoạt động trên cắt lớp vi tính (CLVT) lồng ngực",
+   "page": 180,
+   "quote": "Loại Thuốc: Isoniazid (H) | Hàng ngày cho người lớn: 05 ( từ 04 đến 6) Tổng liều tối đa 300mg | Hàng ngày cho trẻ em (*): 10 (từ 07 đến 15)(a) Tổng liều tối đa 300mg",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "isoniazid:byt-ltbi",
+   "indication": "Lao tiềm ẩn, phác đồ 6H (Bộ Y tế 2024)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 3652,
+   "age": "Dưới 10 tuổi",
+   "basis": "PER_DAY",
+   "low": 7,
+   "high": 15,
+   "unit": "mg/kg",
+   "max_daily": 300,
+   "max_unit": "mg",
+   "max_note": "Tối đa 300 mg/ngày.",
+   "duration": "6 tháng",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 115 · SƠ ĐỒ 8: QUY TRÌNH CHẨN ĐOÁN, ĐIỀU TRỊ LAO TIỀM ẨN › 2. Điều trị lao tiềm ẩn › 2.2. Các phác đồ điều trị lao tiềm ẩn › 2.2.1. Phác đồ 6H",
+   "page": 115,
+   "quote": "Trẻ dưới 10 tuổi: 10mg/kg/ngày (khoảng dao động: từ 07 đến 15mg/kg/ngày), tối đa 300 mg/ngày.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "isoniazid:fda",
+   "indication": "Lao (nhãn FDA)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 15,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_daily": 300,
+   "max_unit": "mg",
+   "max_note": "Tối đa 300 mg/ngày.",
+   "doc": "spl-6dab7b7b-a3a9-47ef-b423-134bc6970d8b",
+   "locator": "DOSAGE AND ADMINISTRATION › For Treatment of Tuberculosis",
+   "quote": "10 mg/kg to 15 mg/kg up to 300 mg daily in a single dose",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:isoniazid:neu",
+   "section": "drug_adverse",
+   "text": "Bệnh thần kinh ngoại biên là độc tính thường gặp nhất, phụ thuộc liều, hay gặp ở người suy dinh dưỡng.",
+   "doc": "spl-6dab7b7b-a3a9-47ef-b423-134bc6970d8b",
+   "locator": "ADVERSE REACTIONS › Nervous System Reactions",
+   "quote": "Peripheral neuropathy is the most common toxic effect. It is dose-related, occurs most often in the malnourished",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:isoniazid:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi từng phản ứng quá mẫn nặng hoặc tổn thương gan do isoniazid, và khi có bệnh gan cấp do bất kỳ nguyên nhân nào.",
+   "warning": true,
+   "doc": "spl-6dab7b7b-a3a9-47ef-b423-134bc6970d8b",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Isoniazid is contraindicated in patients who develop severe hypersensitivity reactions, including drug-induced hepatitis; previous isoniazid-associated hepatic injury; severe adverse reactions to isoniazid such as drug fever, chills, arthritis; and acute liver disease of any etiology.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:isoniazid:hep",
+   "section": "drug_precaution",
+   "text": "Có thể gây viêm gan nặng, đôi khi tử vong, kể cả sau nhiều tháng điều trị. Hỏi và theo dõi triệu chứng hằng tháng.",
+   "warning": true,
+   "doc": "spl-6dab7b7b-a3a9-47ef-b423-134bc6970d8b",
+   "locator": "WARNING",
+   "quote": "Severe and sometimes fatal hepatitis associated with isoniazid therapy has been reported and may occur or may develop even after many months of treatment. […] patients given isoniazid should be carefully monitored and interviewed at monthly intervals.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "lao",
+   "kind": "DISEASE",
+   "vi": "Bệnh lao trẻ em",
+   "en": "Tuberculosis",
+   "curated": true
+  }
+ ]
+}

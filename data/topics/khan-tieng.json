@@ -1,0 +1,64 @@
+{
+ "slug": "khan-tieng",
+ "kind": "SYMPTOM",
+ "name_vi": "Khàn tiếng",
+ "name_en": "Hoarseness",
+ "synonyms_vi": [
+  "mất tiếng"
+ ],
+ "synonyms_en": [
+  "hoarse voice"
+ ],
+ "specialties": [
+  "tai-mui-hong-nhi",
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "khan-tieng:vb19",
+   "section": "clinical",
+   "text": "Viêm thanh quản cấp: khàn tiếng hoặc khóc khàn, ho khan đột ngột.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 163",
+   "page": 163,
+   "quote": "− Khàn tiếng hoặc khóc khàn, ho khan đột ngột",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khan-tieng:vb0",
+   "section": "differential",
+   "text": "Viêm thanh quản cấp là viêm niêm mạc thanh quản kéo dài dưới 3 tuần.",
+   "doc": "qd-byt-5643-2015",
+   "locator": "tr. 162",
+   "page": 162,
+   "quote": "Viêm thanh quản cấp tính (VTQ cấp) là tình trạng viêm niêm mạc của thanh quản kéo dài dưới 3 tuần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-thanh-khi-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm thanh khí phế quản cấp",
+   "en": "Croup",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-5643-2015",
+   "from": 162,
+   "to": 165
+  },
+  {
+   "doc": "qd-byt-5643-2015",
+   "from": 183,
+   "to": 188
+  }
+ ]
+}

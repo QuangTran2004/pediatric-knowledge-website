@@ -1,0 +1,102 @@
+{
+ "slug": "than-hoat",
+ "name_vi": "Than hoạt",
+ "name_en": "Activated charcoal",
+ "synonyms_en": [
+  "charcoal",
+  "than hoạt tính"
+ ],
+ "class_vi": "Chất hấp phụ độc chất đường tiêu hóa",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "high_alert": true,
+ "high_alert_basis": "Nguy cơ hít sặc: không dùng khi trẻ rối loạn tri giác mà chưa bảo vệ đường thở.",
+ "conflict": "Bộ Y tế (2015) dùng rộng rãi; RCH coi vai trò rất hạn chế và yêu cầu hỏi chuyên gia chống độc, trừ khi trẻ đến trước 1 giờ với tri giác bình thường. Với paracetamol, Bộ Y tế ghi 1–2 g/kg.",
+ "doses": [
+  {
+   "key": "than-hoat:one",
+   "indication": "Ngộ độc đường uống, trong giờ đầu",
+   "route": "Uống hoặc bơm vào dạ dày",
+   "age_min_days": 0,
+   "age_max_days": 6570,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "g/kg",
+   "max_note": "Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 75 · NGUYÊN TẮC TIẾP CẬN VÀ XỬ LÝ NGỘ ĐỘC CẤP Ở TRẺ EM › 2. XỬ LÝ › 2.2. Loại trừ chất độc › 2.2.2. Những chất độc qua đường uống: Các biện pháp loại bỏ chất độc là:",
+   "page": 75,
+   "quote": "liều dùng 1g/kg cân nặng cho 1 lần. Cho bệnh nhân uống trực tiếp hoặc bơm vào dạ dày sau khi rửa dạ dày, có hiệu quả tốt nhất một giờ đầu",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "than-hoat:para",
+   "indication": "Ngộ độc paracetamol",
+   "route": "Uống",
+   "age_min_days": 0,
+   "age_max_days": 6570,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 2,
+   "unit": "g/kg",
+   "max_note": "Văn bản chỉ nêu 50–100 g cho người lớn, không nêu trần cho trẻ em.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 29 · NGỘ ĐỘC PARACETAMOL › 4. ĐIỀU TRỊ › 4.2. Loại bỏ chất độc",
+   "page": 29,
+   "quote": "Than hoạt đơn liều: 1-2g/kg ở trẻ em; 50-100g ở người lớn",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:than-hoat:noeff",
+   "section": "drug_dosing_note",
+   "text": "Không có vai trò khi ngộ độc arsen, đồng, ethanol, methanol, ethylen glycol, sắt, chì, lithi và metformin.",
+   "warning": true,
+   "doc": "pmid-41906697",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:than-hoat:death",
+   "section": "drug_adverse",
+   "text": "Đã có trẻ tử vong do than hoạt.",
+   "warning": true,
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Resuscitation/Emergency Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:than-hoat:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi rối loạn tri giác, uống chất kiềm hoặc chất ăn mòn, hydrocarbon.",
+   "warning": true,
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Resuscitation/Emergency Management",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ngo-doc-cap",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc cấp",
+   "en": "Acute poisoning",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ngo-doc-paracetamol",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc paracetamol",
+   "en": "Acetaminophen poisoning",
+   "curated": true
+  }
+ ]
+}

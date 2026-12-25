@@ -1,0 +1,410 @@
+{
+ "slug": "thap-tim",
+ "kind": "DISEASE",
+ "name_vi": "Thấp tim",
+ "name_en": "Rheumatic fever",
+ "synonyms_vi": [
+  "sốt thấp khớp",
+  "thấp khớp cấp"
+ ],
+ "synonyms_en": [
+  "acute rheumatic fever",
+  "rheumatic heart disease"
+ ],
+ "abbreviations": [
+  "ARF"
+ ],
+ "rare": true,
+ "specialties": [
+  "tim-mach-nhi",
+  "thap-khop-nhi"
+ ],
+ "codes": {
+  "orpha": "3099",
+  "omim": [
+   "268240"
+  ],
+  "icd10": [
+   "I01.1",
+   "I01.8",
+   "I01.0",
+   "I01.9",
+   "I00",
+   "I01.2"
+  ],
+  "mesh": [
+   "D012213"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": ">1 / 1000",
+   "value": "100.0",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:21386976"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "7.6",
+   "where": "NEW ZEALAND",
+   "sources": [
+    "PMID:23254495",
+    "PMID:21386976"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "12.5",
+   "where": "CANADA",
+   "sources": [
+    "PMID:21386976"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "30.0",
+   "where": "INDIA",
+   "sources": [
+    "PMID:21386976"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": ">1 / 1000",
+   "value": "100.0",
+   "where": "MEXICO",
+   "sources": [
+    "PMID:21386976"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "12.5",
+   "where": "SPAIN",
+   "sources": [
+    "PMID:21386976"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "5.0",
+   "where": "Latin America",
+   "sources": [
+    "PMID:21386976"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "5.0",
+   "where": "Europe",
+   "sources": [
+    "PMID:21386976"
+   ]
+  }
+ ],
+ "onset": [
+  "Childhood"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Rheumatic fever (RF) is a multisystem inflammatory disease occurring as a post-infectious, nonsuppurative sequela of untreated streptococcus pyogenes (Group A streptococcus [GAS]) pharyngitis, and mainly occurs in individuals aged 5 to 15 years. The most common presenting signs are fever, migratory polyarthritis and carditis.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "thap-tim:rksor2",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Trẻ nguy cơ cao thấp tim nên được dùng kháng sinh khi đau họng, bất kể các dấu hiệu khác.",
+   "doc": "rch-sore-throat",
+   "locator": "Sore throat › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002093",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp mạn",
+   "en": "Respiratory insufficiency",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002017",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn và nôn",
+   "en": "Nausea and vomiting",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002167",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of speech or vocalization",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001288",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn dáng đi",
+   "en": "Gait disturbance",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002072",
+   "kind": "PHENOTYPE",
+   "vi": "Múa giật",
+   "en": "Chorea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002019",
+   "kind": "PHENOTYPE",
+   "vi": "Táo bón",
+   "en": "Constipation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000708",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi bất thường",
+   "en": "Atypical behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001369",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm khớp",
+   "en": "Arthritis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012378",
+   "kind": "PHENOTYPE",
+   "vi": "Mệt mỏi",
+   "en": "Fatigue",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100749",
+   "kind": "PHENOTYPE",
+   "vi": "Đau ngực",
+   "en": "Chest pain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010318",
+   "kind": "PHENOTYPE",
+   "en": "Aplasia/Hypoplasia of the abdominal wall musculature",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000246",
+   "kind": "PHENOTYPE",
+   "en": "Sinusitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001654",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal heart valve morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001646",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal aortic valve morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001633",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal mitral valve morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002380",
+   "kind": "PHENOTYPE",
+   "en": "Fasciculations",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002039",
+   "kind": "PHENOTYPE",
+   "vi": "Chán ăn",
+   "en": "Anorexia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002103",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the pleura",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002076",
+   "kind": "PHENOTYPE",
+   "vi": "Đau nửa đầu",
+   "en": "Migraine",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010783",
+   "kind": "PHENOTYPE",
+   "vi": "Ban đỏ",
+   "en": "Erythema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011675",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn nhịp tim",
+   "en": "Arrhythmia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000100",
+   "kind": "PHENOTYPE",
+   "en": "Nephrotic syndrome",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001482",
+   "kind": "PHENOTYPE",
+   "vi": "Nốt dưới da",
+   "en": "Subcutaneous nodule",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000980",
+   "kind": "PHENOTYPE",
+   "vi": "Da xanh",
+   "en": "Pallor",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012819",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm cơ tim",
+   "en": "Myocarditis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012733",
+   "kind": "PHENOTYPE",
+   "en": "Macule",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010526",
+   "kind": "PHENOTYPE",
+   "en": "Dysgraphia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100776",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm họng tái phát",
+   "en": "Recurrent pharyngitis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100584",
+   "kind": "PHENOTYPE",
+   "en": "Endocarditis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010522",
+   "kind": "PHENOTYPE",
+   "en": "Dyslexia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001701",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm màng ngoài tim",
+   "en": "Pericarditis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100248",
+   "kind": "PHENOTYPE",
+   "en": "Hemiballismus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000421",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu cam",
+   "en": "Epistaxis",
+   "frequency": "Occasional (29-5%)"
+  }
+ ]
+}

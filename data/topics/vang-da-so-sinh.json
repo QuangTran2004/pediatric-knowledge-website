@@ -1,0 +1,573 @@
+{
+ "slug": "vang-da-so-sinh",
+ "kind": "DISEASE",
+ "name_vi": "Vàng da sơ sinh",
+ "name_en": "Neonatal jaundice",
+ "synonyms_vi": [
+  "vàng da ở trẻ sơ sinh",
+  "tăng bilirubin máu sơ sinh",
+  "vàng da tăng bilirubin tự do sơ sinh"
+ ],
+ "lay_vi": [
+  "vàng da bệnh lý",
+  "vàng da sinh lý"
+ ],
+ "synonyms_en": [
+  "newborn jaundice",
+  "neonatal hyperbilirubinemia"
+ ],
+ "specialties": [
+  "so-sinh",
+  "gan-mat-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "vang-da-so-sinh:vn24_112",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Chuyển tuyến khi trẻ dưới 34 tuần, vàng da nặng hoặc có bệnh kèm theo vượt khả năng điều trị.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 240",
+   "page": 240,
+   "quote": "Chuyển lên tuyến trên nếu trẻ sinh non <34 tuần hay trẻ có dấu hiệu vàng da tăng bilirubin gián tiếp nặng hoặc có các bệnh lý kèm theo vượt khả năng điều trị",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_145",
+   "section": "controversies",
+   "dimension": "immunoglobulin",
+   "text": "Chưa có bằng chứng mạnh về lợi ích của IVIG; chỉ xem xét khi vàng da do tan máu miễn dịch và đáp ứng kém với chiếu đèn.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 243",
+   "page": 243,
+   "quote": "Chưa có bằng chứng mạnh về lợi ích của IVIG. Chỉ định IVIG có thể xem xét nếu trẻ bị vàng da do tan máu miễn dịch và đáp ứng kém với chiếu đèn – biểu hiện nồng độ bilirubin toàn phần tiếp tục tăng > 0,5mg/dL (8,5 µmol/L/giờ) dù đang được chiếu đèn tích cực và khó thực hiện việc thay máu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_72_73_74_75_76_77",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Vàng da sinh lý phải đủ: trẻ khỏe; xuất hiện sau 24 giờ tuổi; bilirubin không vượt ngưỡng chiếu đèn; kéo dài dưới 2 tuần (đủ tháng) hoặc dưới 3 tuần (non tháng); tăng không quá 5 mg/dL/ngày.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 238",
+   "page": 238,
+   "quote": "Vàng da sinh lý trẻ phải đáp ứng các tiêu chí sau […] Trẻ khỏe […] Vàng da xuất hiện sau 24 giờ tuổi […] Bilirubin không vượt ngưỡng chiếu đèn […] Vàng da kéo dài <2 tuần ở trẻ đủ tháng, <3 tuần ở trẻ non tháng […] Tốc độ tăng bilirubin ≤5 mg/dL/ngày hay ≤0,2 mg/dL/giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_0",
+   "section": "definition",
+   "text": "Vàng da tăng bilirubin gián tiếp là do tăng phá hủy hồng cầu, giảm chức năng men chuyển hóa bilirubin hoặc tăng tái hấp thu bilirubin từ ruột.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 235",
+   "page": 235,
+   "quote": "Vàng da tăng bilirubin gián tiếp do tình trạng tăng phá hủy hồng cầu, giảm chức năng của men chuyển hóa bilirubin hoặc tăng tái hấp thu bilirubin từ ruột",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_78",
+   "section": "definition",
+   "text": "Vàng da kéo dài: trên 14 ngày tuổi ở trẻ đủ tháng, trên 21 ngày tuổi ở trẻ non tháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 238",
+   "page": 238,
+   "quote": "Vàng da kéo dài được định nghĩa khi vàng da kéo dài >14 ngày tuổi đối với trẻ đủ tháng hoặc >21 ngày tuổi đối với trẻ non tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_101",
+   "section": "differential",
+   "text": "Màu phân: vàng, xanh khi tăng bilirubin gián tiếp; bạc màu khi tăng bilirubin trực tiếp.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 239",
+   "page": 239,
+   "quote": "Tính chất: Màu phân | Tăng bilirubin gián tiếp: Vàng, xanh | Tăng bilirubin trực tiếp: Bạc màu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_2",
+   "section": "epidemiology",
+   "text": "Gặp ở 60–70% trẻ đủ tháng và 80% trẻ non tháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 235",
+   "page": 235,
+   "quote": "Tỉ lệ vàng da tăng bilirubin gián tiếp ở trẻ sơ sinh khoảng 60% - 70% ở trẻ đủ tháng và 80% ở trẻ non tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_4",
+   "section": "epidemiology",
+   "text": "Khoảng 75% trường hợp là vàng da sinh lý.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 235",
+   "page": 235,
+   "quote": "Khoảng 75% trường hợp vàng da tăng bilirubin gián tiếp là vàng da sinh lý",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_5_6_7",
+   "section": "etiology",
+   "text": "Tăng phá hủy hồng cầu: bất đồng nhóm máu (Rh, ABO, nhóm máu phụ), bất thường men hồng cầu như thiếu G6PD, bất thường cấu trúc hồng cầu.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 235",
+   "page": 235,
+   "quote": "Bất đồng nhóm máu (Rh, ABO, nhóm máu phụ) […] Bất thường men của hồng cầu (thiếu G6PD, thiếu pyruvate kinase, thiếu hexokinase) […] Bất thường cấu trúc hồng cầu (bệnh hồng cầu hình cầu, hồng cầu hình ellip)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_31",
+   "section": "gaps",
+   "text": "Thang Kramer nhìn bằng mắt không chính xác khi vàng da quá vùng 2, ở trẻ đẻ non, thiếu máu, đa hồng cầu hoặc đã chiếu đèn.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 236",
+   "page": 236,
+   "quote": "Lưu ý quan sát bằng mắt thường theo thang điểm Kramer không chính xác khi vàng da nhiều hơn vùng 2, trẻ đẻ non, thiếu máu, đa hồng cầu hoặc đã chiếu đèn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_55_57_58_59_61",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Xét nghiệm: bilirubin toàn phần, trực tiếp, gián tiếp; nhóm máu mẹ con; Coombs; công thức máu, phết máu ngoại biên, CRP; định lượng G6PD.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 237",
+   "page": 237,
+   "quote": "Xét nghiệm chẩn đoán phân loại và mức độ vàng da: bilirubin toàn phần, trực tiếp, gián tiếp […] Nhóm máu mẹ con […] Xét nghiệm Coombs trực tiếp, gián tiếp […] Công thức máu, phết máu ngoại biên, CRP […] Định lượng G6PD",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_109_110",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Ngưng đèn khi bilirubin dưới ngưỡng chiếu đèn ít nhất 2 mg/dL.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 240",
+   "page": 240,
+   "quote": "Ngưng đèn khi […] Bilirubin máu dưới ngưỡng chiếu đèn ≥ 2 mg/dL",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_155",
+   "section": "monitoring",
+   "text": "Đánh giá lại mỗi 6–12 giờ để quyết định tiếp tục hay ngưng đèn.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 244",
+   "page": 244,
+   "quote": "Đánh giá lại mỗi 6-12 giờ tiếp theo để xem xét tiếp tục chiếu đèn hay ngưng đèn, có thể làm lại xét nghiệm bilirubin để quyết định ngưng đèn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_121_122_123_124_125_126_127",
+   "section": "nonpharm",
+   "dimension": "phototherapy",
+   "text": "Ngưỡng chiếu đèn ở trẻ dưới 35 tuần (bilirubin, mg/dL): dưới 26 tuần chiếu ngay sau sinh; dưới 28 tuần 5–6; 28–29 6/7 tuần 6–8; 30–31 6/7 tuần 8–10; 32–33 6/7 tuần 10–12; 34–34 6/7 tuần 12–14.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 241",
+   "page": 241,
+   "quote": "Bảng 3: Chỉ định chiếu đèn đối với trẻ < 35 tuần […] Tuổi thai (tuần): < 26 | Chiếu đèn (mg/dL): Ngay sau sinh […] Tuổi thai (tuần): < 28 | Chiếu đèn (mg/dL): 5 – 6 […] Tuổi thai (tuần): 28 - 29 6/7 | Chiếu đèn (mg/dL): 6 – 8 […] Tuổi thai (tuần): 30 – 31 6/7 | Chiếu đèn (mg/dL): 8 – 10 […] Tuổi thai (tuần): 32 – 33 6/7 | Chiếu đèn (mg/dL): 10 – 12 […] Tuổi thai (tuần): 34 – 34 6/7 | Chiếu đèn (mg/dL): 12 – 14",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_114",
+   "section": "nonpharm",
+   "dimension": "phototherapy",
+   "text": "Trẻ từ 35 tuần: chiếu đèn theo biểu đồ của tài liệu gốc, có biểu đồ riêng khi có yếu tố nguy cơ ngộ độc thần kinh.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 240",
+   "page": 240,
+   "quote": "Biểu đồ 1: Chỉ định chiếu đèn ở trẻ ≥ 35 tuần không có yếu tố nguy cơ ngộ độc thần kinh Biểu đồ 2: Chỉ định chiếu đèn ở trẻ ≥ 35 tuần có yếu tố nguy cơ ngộ độc thần kinh Yếu tố nguy cơ bao gồm: tan máu miễn dịch, thiếu men G6PD, tình trạng không ổn định trong 24 giờ trước đó, nhiễm khuẩn huyết, albumin máu < 3g/dL",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_131_132_133",
+   "section": "procedure",
+   "dimension": "exchange",
+   "text": "Thay máu khi có triệu chứng bệnh não cấp do bilirubin, hoặc bilirubin ở ngưỡng hay trên ngưỡng thay máu.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 241",
+   "page": 241,
+   "quote": "b) Chỉ định thay máu […] Trẻ vàng da có triệu chứng bệnh não cấp do tăng bilirubin […] Trẻ vàng da có bilirubin ở ngưỡng hoặc trên ngưỡng thay máu (tham khảo ngưỡng thay máu)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_136_138_139_140_141_142",
+   "section": "procedure",
+   "dimension": "exchange",
+   "text": "Ngưỡng thay máu ở trẻ dưới 35 tuần (bilirubin, mg/dL): dưới 28 tuần 11–14; 28–29 6/7 tuần 12–14; 30–31 6/7 tuần 13–16; 32–33 6/7 tuần 15–18; 34–34 6/7 tuần 17–19.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 242",
+   "page": 242,
+   "quote": "Bảng 4: Chỉ định thay máu đối với trẻ < 35 tuần […] Tuổi thai (tuần): < 28 | Thay máu (mg/dL): 11 -14 […] Tuổi thai (tuần): 28 - 29 6/7 | Thay máu (mg/dL): 12 – 14 […] Tuổi thai (tuần): 30 – 31 6/7 | Thay máu (mg/dL): 13 – 16 […] Tuổi thai (tuần): 32 – 33 6/7 | Thay máu (mg/dL): 15 – 18 […] Tuổi thai (tuần): 34 – 34 6/7 | Thay máu (mg/dL): 17 – 19",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_134",
+   "section": "procedure",
+   "text": "Trong khi chuẩn bị thay máu, trẻ phải được chiếu đèn tích cực và bù dịch.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 241",
+   "page": 241,
+   "quote": "Trong quá trình chuẩn bị thay máu, trẻ phải được điều trị chiếu đèn tích cực và bù dịch",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_40_41_42_43",
+   "section": "risk",
+   "dimension": "risk_group",
+   "text": "Yếu tố nguy cơ của thể nặng: non tháng, khởi phát rất sớm, bilirubin gần ngưỡng thay máu, tan máu do bất kỳ nguyên nhân nào.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 237",
+   "page": 237,
+   "quote": "Non tháng, trẻ càng đẻ non nguy cơ càng cao […] Vàng da trong 24 giờ đầu sau sinh […] Nồng độ bilirubin qua da hay bilirubin máu gần đến ngưỡng thay máu […] Tan máu do bất kỳ nguyên nhân nào, dựa vào nồng độ bilirubin toàn phần tăng > 0,3mg/dL/giờ trong 24 giờ đầu hoặc > 0,2mg/dL/giờ sau 24 giờ tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_50_51_52_53_54",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Tiêu chí nặng: xuất hiện trước 24 giờ tuổi; vàng đến lòng bàn tay, chân; có biểu hiện thần kinh; bilirubin toàn phần tăng trên 0,3 mg/dL/giờ trong 24 giờ đầu hoặc trên 0,2 mg/dL/giờ sau đó.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 237",
+   "page": 237,
+   "quote": "Tiêu chí vàng da tăng bilirubin gián tiếp nặng […] Xuất hiện <24 giờ tuổi […] Vàng da đến lòng bàn tay, chân […] Vàng da có biểu hiện thần kinh […] Nồng độ bilirubin toàn phần tăng >0,3mg/dL/giờ trong 24 giờ đầu hay >0,2mg/dL/giờ sau 24 giờ tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_29",
+   "section": "workup",
+   "text": "Đánh giá mức độ bằng máy đo bilirubin qua da cho trẻ đủ tháng hoặc gần đủ tháng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 236",
+   "page": 236,
+   "quote": "Đánh giá mức độ nặng vàng da: sử dụng máy đo bilirubin qua da để đánh giá mức độ vàng da cho trẻ đủ tháng hay gần đủ tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_66",
+   "section": "workup",
+   "text": "Bất đồng nhóm máu ABO: mẹ nhóm O, con nhóm A hoặc B, Coombs trực tiếp dương tính ở con.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 238",
+   "page": 238,
+   "quote": "Bất đồng nhóm máu ABO: mẹ nhóm máu O, con nhóm máu A hoặc B, xét nghiệm Coombs trực tiếp (+) ở con",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_68_69",
+   "section": "workup",
+   "text": "Bất đồng Rh: mẹ Rh âm, con Rh dương, thường từ lần mang thai thứ 2; vàng da sớm và nặng trong 24 giờ đầu.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 238",
+   "page": 238,
+   "quote": "Bất đồng nhóm máu Rh: thường xảy ra trẻ sinh ra từ lần mang thai thứ 2, mẹ nhóm máu Rh (-), con nhóm máu Rh (+), xét nghiệm Coombs trực tiếp (+) ở con, gián tiếp (+) ở mẹ […] Vàng da sớm và nặng thường xuất hiện trong 24 giờ đầu sau sinh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:vn24_87",
+   "section": "workup",
+   "text": "Mọi trẻ vàng da kéo dài phải được tầm soát vàng da tăng bilirubin trực tiếp.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 238",
+   "page": 238,
+   "quote": "Hội chứng Gilbert, hội chứng Crigler- Najjar Lưu ý: Tất cả các trẻ vàng da kéo dài cần phải được tầm soát vàng da tăng bilirubin trực tiếp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:photo.aap",
+   "section": "nonpharm",
+   "dimension": "phototherapy",
+   "text": "Thiết bị chiếu đèn hiệu quả nhất: đèn LED dải hẹp xanh lam – lục khoảng 460–490 nm, cường độ ít nhất 30 µW/cm²/nm (trẻ đủ tháng), chiếu diện tích da tối đa (35% đến 80%).",
+   "doc": "pmid-39183672",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:resp.aap",
+   "section": "prognosis",
+   "text": "Chiếu đèn đúng cách ở trẻ không tan máu làm bilirubin giảm trong 4–6 giờ đầu.",
+   "doc": "pmid-39183672",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:kern.nice",
+   "section": "complications",
+   "dimension": "severity",
+   "text": "Nguy cơ vàng da nhân tăng nếu: bilirubin huyết thanh trên 340 µmol/L ở trẻ từ 37 tuần; tăng nhanh trên 8,5 µmol/L mỗi giờ; hoặc có dấu hiệu bệnh não cấp do bilirubin.",
+   "warning": true,
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.5.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:prolonged.nice",
+   "section": "followup",
+   "text": "Vàng da kéo dài trên 14 ngày ở trẻ từ 37 tuần, hoặc trên 21 ngày ở trẻ dưới 37 tuần: tìm phân bạc màu, nước tiểu sẫm và đo bilirubin liên hợp.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.7.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:how.nice",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Đo bilirubin huyết thanh cho trẻ trong 24 giờ đầu hoặc tuổi thai dưới 35 tuần. Trẻ từ 35 tuần và trên 24 giờ tuổi: đo qua da; nếu trên 250 µmol/L thì kiểm tra lại bằng bilirubin huyết thanh.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.2.15–1.2.16",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:mon.nice",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Đo lại bilirubin huyết thanh 4–6 giờ sau khi bắt đầu chiếu đèn, sau đó mỗi 6–12 giờ khi ổn định hoặc giảm; kiểm tra tăng lại 12–18 giờ sau khi ngừng.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.4.4 và 1.4.6",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:photo.nice",
+   "section": "nonpharm",
+   "dimension": "phototherapy",
+   "text": "Chỉ chiếu đèn khi bilirubin vượt ngưỡng của bảng ngưỡng theo tuổi thai và giờ tuổi; ngừng khi bilirubin huyết thanh giảm ít nhất 50 µmol/L dưới ngưỡng chiếu đèn.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.4.3 và 1.4.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:fluid.nice",
+   "section": "nonpharm",
+   "dimension": "hydration",
+   "text": "Khi chiếu đèn, có thể nghỉ ngắn (tối đa 30 phút) để bú, thay tã, ôm ấp; không cho thêm dịch ở trẻ bú mẹ.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.4.15",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:sun.nice",
+   "section": "nonpharm",
+   "text": "Không dùng ánh nắng mặt trời để điều trị tăng bilirubin.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.4.7",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:ivig.nice",
+   "section": "pharm",
+   "text": "Globulin miễn dịch tĩnh mạch 500 mg/kg trong 4 giờ, phối hợp chiếu đèn tăng cường liên tục, khi tan máu do bất đồng Rh hoặc ABO mà bilirubin vẫn tăng trên 8,5 µmol/L mỗi giờ. Khuyến cáo không nêu liều tối đa.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.8.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:ex.nice",
+   "section": "procedure",
+   "dimension": "exchange",
+   "text": "Thay máu thể tích gấp đôi khi bilirubin đạt ngưỡng của bảng ngưỡng và/hoặc có dấu hiệu bệnh não cấp do bilirubin; vẫn chiếu đèn tăng cường liên tục trong lúc thay máu.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.9.2–1.9.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:risk.nice",
+   "section": "risk",
+   "text": "Trẻ dễ tăng bilirubin đáng kể nếu: tuổi thai dưới 38 tuần; anh chị từng vàng da sơ sinh cần chiếu đèn; mẹ dự định bú mẹ hoàn toàn; vàng da nhìn thấy trong 24 giờ đầu.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.2.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:early.nice",
+   "section": "warning",
+   "dimension": "referral",
+   "text": "Vàng da trong 24 giờ đầu: đo bilirubin huyết thanh khẩn trong vòng 2 giờ, đo lại mỗi 6 giờ, và bác sĩ khám khẩn trong vòng 6 giờ để loại trừ nguyên nhân bệnh lý.",
+   "warning": true,
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.2.10–1.2.12",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:visual.nice",
+   "section": "workup",
+   "dimension": "diagnostic_criteria",
+   "text": "Không chỉ dựa vào quan sát bằng mắt để ước lượng mức bilirubin.",
+   "doc": "nice-cg98",
+   "locator": "Khuyến cáo 1.2.6",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:epi.rch",
+   "section": "epidemiology",
+   "text": "Vàng da gặp ở khoảng 60% trẻ đủ tháng và 80% trẻ non tháng trong tuần đầu.",
+   "doc": "rch-jaundice",
+   "locator": "Jaundice in early infancy › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:path.rch",
+   "section": "signs",
+   "dimension": "diagnostic_criteria",
+   "text": "Gợi ý vàng da bệnh lý: xuất hiện trước 24 giờ tuổi, bilirubin tăng nhanh, trẻ không khỏe, vàng da kéo dài, tăng bilirubin liên hợp hoặc có bằng chứng tan máu.",
+   "doc": "rch-jaundice",
+   "locator": "Jaundice in early infancy › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:stool.rch",
+   "section": "warning",
+   "text": "Phân nhạt màu hoặc bạc màu ở bất kỳ tuổi nào cần đánh giá khẩn bệnh gan ứ mật, gồm teo đường mật.",
+   "warning": true,
+   "doc": "rch-jaundice",
+   "locator": "Jaundice in early infancy › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:rkjau3",
+   "section": "warning",
+   "text": "Phân nhạt màu hoặc bạc màu ở bất kỳ tuổi nào: phải tìm khẩn bệnh gan ứ mật, gồm teo đường mật.",
+   "warning": true,
+   "doc": "rch-jaundice",
+   "locator": "Jaundice in early infancy › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Bộ Y tế 2025 có bảng Kramer nhưng ghi rõ quan sát bằng mắt không chính xác khi vàng da quá vùng 2; NICE khuyên không chỉ dựa vào quan sát bằng mắt.",
+   "dim": "diagnostic_criteria"
+  },
+  {
+   "vi": "Ngưỡng chiếu đèn khác nhau giữa các tài liệu. Dưới 35 tuần, Bộ Y tế 2025 có bảng theo tuổi thai; từ 35 tuần phải xem biểu đồ của tài liệu gốc. Hệ thống không vẽ lại biểu đồ ngưỡng.",
+   "dim": "phototherapy"
+  },
+  {
+   "vi": "Bộ Y tế 2025 và NICE đều thay máu theo ngưỡng của từng tuổi thai, hoặc khi có dấu hiệu bệnh não cấp do bilirubin.",
+   "dim": "exchange"
+  },
+  {
+   "vi": "Bộ Y tế 2025 ghi chưa có bằng chứng mạnh về IVIG, chỉ xem xét khi tan máu miễn dịch đáp ứng kém với chiếu đèn; NICE vẫn có khuyến nghị dùng.",
+   "dim": "immunoglobulin"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "slug": "vang-da",
+   "kind": "SIGN",
+   "vi": "Vàng da",
+   "en": "Jaundice",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "slug": "tang-bilirubin-gian-tiep",
+   "kind": "LAB",
+   "vi": "Tăng bilirubin gián tiếp",
+   "en": "Unconjugated hyperbilirubinemia",
+   "curated": true
+  },
+  {
+   "type": "HAS_MECHANISM",
+   "slug": "tan-mau",
+   "kind": "MECHANISM",
+   "vi": "Tan máu",
+   "en": "Hemolysis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "thieu-g6pd",
+   "kind": "DISEASE",
+   "vi": "Thiếu men G6PD",
+   "en": "Glucosephosphate dehydrogenase deficiency",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "de-non",
+   "kind": "PROGNOSTIC",
+   "vi": "Tiền sử đẻ non",
+   "en": "Prematurity",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "vang-da-nhan",
+   "kind": "COMPLICATION",
+   "vi": "Bệnh não do bilirubin và vàng da nhân",
+   "en": "Kernicterus",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "chieu-den",
+   "kind": "TREATMENT",
+   "vi": "Chiếu đèn điều trị vàng da",
+   "en": "Phototherapy",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "thay-mau",
+   "kind": "TREATMENT",
+   "vi": "Thay máu",
+   "en": "Exchange transfusion",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "ivig",
+   "kind": "DRUG",
+   "vi": "Globulin miễn dịch truyền tĩnh mạch",
+   "en": "Intravenous immunoglobulin",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "teo-duong-mat",
+   "kind": "DISEASE",
+   "vi": "Teo đường mật bẩm sinh",
+   "en": "Biliary atresia",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 223,
+   "to": 229
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 235,
+   "to": 251
+  }
+ ]
+}

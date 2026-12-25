@@ -1,0 +1,72 @@
+{
+ "slug": "burosumab",
+ "name_vi": "Burosumab",
+ "name_en": "Burosumab",
+ "class_vi": "Kháng thể kháng FGF23",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-102f96a0-6e3a-4fc1-b204-34d604683af6",
+ "doses": [
+  {
+   "key": "burosumab:u10",
+   "indication": "Hạ phosphat máu liên kết X, liều khởi đầu",
+   "route": "Tiêm dưới da mỗi 2 tuần",
+   "age_min_days": 183,
+   "age_max_days": 6574,
+   "weight_min_kg": 0,
+   "weight_max_kg": 9.9,
+   "age": "Từ 6 tháng tuổi, dưới 10 kg",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mg/kg",
+   "max_single_per_kg": 2,
+   "max_note": "Có thể tăng đến 1,5 rồi tối đa 2 mg/kg.",
+   "doc": "spl-102f96a0-6e3a-4fc1-b204-34d604683af6",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Pediatric Patients with X-linked Hypophosphatemia (6 months to less than 18 years of age)",
+   "quote": "For patients who weigh less than 10 kg, the recommended starting dosage is 1 mg/kg of body weight, rounded to the nearest 1 mg, administered every two weeks. […] For patients who weigh less than 10 kg, if serum phosphorus is below the reference range for age, the dose may be increased to 1.5 mg/kg, rounded to the nearest 1 mg, administered every two weeks. […] If additional dose increases are needed, the dose may be increased to the maximum dose of 2 mg/kg, rounded to the nearest 1 mg, administered every two weeks.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "burosumab:o10",
+   "indication": "Hạ phosphat máu liên kết X, liều khởi đầu",
+   "route": "Tiêm dưới da mỗi 2 tuần",
+   "age_min_days": 183,
+   "age_max_days": 6574,
+   "weight_min_kg": 10,
+   "weight_max_kg": 150,
+   "age": "Từ 6 tháng tuổi, từ 10 kg",
+   "basis": "PER_DOSE",
+   "low": 0.8,
+   "high": 0.8,
+   "unit": "mg/kg",
+   "max_note": "Tăng theo phosphat máu; mức tối đa xem nhãn.",
+   "doc": "spl-102f96a0-6e3a-4fc1-b204-34d604683af6",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Pediatric Patients with X-linked Hypophosphatemia (6 months to less than 18 years of age)",
+   "quote": "For patients who weigh 10 kg and greater, the recommended starting dose regimen is 0.8 mg/kg of body weight, rounded to the nearest 10 mg, administered every two weeks.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:burosumab:moni0",
+   "section": "drug_monitoring",
+   "text": "Đo phosphat máu lúc đói mỗi 4 tuần trong 3 tháng đầu.",
+   "doc": "spl-102f96a0-6e3a-4fc1-b204-34d604683af6",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Pediatric Patients with X-linked Hypophosphatemia (6 months to less than 18 years of age)",
+   "quote": "After initiation of treatment with CRYSVITA, measure fasting serum phosphorus every 4 weeks for the first 3 months of treatment, and thereafter as appropriate.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:burosumab:prec1",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ 6 tháng tuổi.",
+   "doc": "spl-102f96a0-6e3a-4fc1-b204-34d604683af6",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Safety and effectiveness of CRYSVITA have been established in pediatric patients 6 months and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

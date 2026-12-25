@@ -1,0 +1,130 @@
+{
+ "slug": "truyen-dich",
+ "kind": "TREATMENT",
+ "name_vi": "Truyền dịch tĩnh mạch",
+ "name_en": "Intravenous fluid therapy",
+ "synonyms_vi": [
+  "bù dịch",
+  "truyền dịch"
+ ],
+ "synonyms_en": [
+  "intravenous fluids",
+  "fluid resuscitation"
+ ],
+ "specialties": [
+  "hoi-suc-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "truyen-dich:rkint3",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Trẻ truyền dịch phải được cân và đo điện giải nhiều lần.",
+   "doc": "rch-intravenous-fluids",
+   "locator": "Intravenous fluids › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "truyen-dich:rkint1",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Dịch duy trì ưu tiên trong đa số trường hợp: natri clorid 0,9% kèm glucose 5%, có hoặc không thêm kali.",
+   "doc": "rch-intravenous-fluids",
+   "locator": "Intravenous fluids › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "truyen-dich:rkint2",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Đa số trẻ bệnh giữ nước và cần ít hơn lượng dịch duy trì đầy đủ, ví dụ 2/3.",
+   "doc": "rch-intravenous-fluids",
+   "locator": "Intravenous fluids › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "truyen-dich:rkint4",
+   "section": "pharm",
+   "dimension": "fluid",
+   "text": "Bù dịch thiếu do mất nước: đa số trẻ chỉ bù tối đa 5% trong 24 giờ (ngoài dịch duy trì), rồi đánh giá lại.",
+   "doc": "rch-intravenous-fluids",
+   "locator": "Intravenous fluids › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "truyen-dich:rkint0",
+   "section": "treatment_goals",
+   "text": "Dịch truyền tĩnh mạch là thuốc kê đơn: phải xét chỉ định, chống chỉ định và tác dụng phụ. Ưu tiên đường tiêu hóa khi có thể.",
+   "doc": "rch-intravenous-fluids",
+   "locator": "Intravenous fluids › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "tieu-chay-cap",
+   "kind": "DISEASE",
+   "vi": "Tiêu chảy cấp",
+   "en": "Acute gastroenteritis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "nhiem-toan-ceton",
+   "kind": "DISEASE",
+   "vi": "Nhiễm toan ceton do đái tháo đường",
+   "en": "Diabetic ketoacidosis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "soc-nhiem-khuan",
+   "kind": "DISEASE",
+   "vi": "Sốc nhiễm khuẩn",
+   "en": "Septic shock",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "phan-ve",
+   "kind": "DISEASE",
+   "vi": "Phản vệ",
+   "en": "Anaphylaxis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "long-ruot",
+   "kind": "DISEASE",
+   "vi": "Lồng ruột",
+   "en": "Intussusception",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  }
+ ]
+}

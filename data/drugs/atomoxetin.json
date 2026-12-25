@@ -1,0 +1,49 @@
+{
+ "slug": "atomoxetin",
+ "name_vi": "Atomoxetin",
+ "name_en": "Atomoxetine",
+ "class_vi": "Ức chế tái thu hồi noradrenalin",
+ "group": "Tâm thần",
+ "group_order": 17,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo ý nghĩ và hành vi tự sát ở trẻ em.",
+ "label": "spl-4953df7b-ccdb-452c-8699-5fd7259609b4",
+ "doses": [
+  {
+   "key": "atomoxetin:ini",
+   "indication": "Rối loạn tăng động giảm chú ý, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "weight_min_kg": 0,
+   "weight_max_kg": 70,
+   "age": "Từ 6 tuổi, dưới 70 kg",
+   "basis": "PER_DAY",
+   "low": 0.5,
+   "high": 0.5,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 2,
+   "max_daily": 100,
+   "max_unit": "mg",
+   "max_note": "Ít nhất 3 ngày rồi tăng đến 1,2 mg/kg; không quá 1,4 mg/kg/ngày hoặc 100 mg/ngày.",
+   "doc": "spl-4953df7b-ccdb-452c-8699-5fd7259609b4",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage",
+   "quote": "Table 1 includes the recommended atomoxetine capsules dosage in adult patients and pediatric patients 6 years of age and older for acute treatment of ADHD. […] Pediatric patients who weigh less than 70 kg | 0.5 mg/kg/day | Minimum of 3 days | 1.2 mg/kg/daya,b | 1.4 mg/kg/day or 100 mg/day, whichever is lessa […] Administer either as once daily dosage in the morning or as evenly divided twice daily dosage in the morning and late afternoon/early evening.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:atomoxetin:prec0",
+   "section": "drug_precaution",
+   "text": "Theo dõi sát ý nghĩ, hành vi tự sát và thay đổi hành vi, nhất là vài tháng đầu.",
+   "warning": true,
+   "doc": "spl-4953df7b-ccdb-452c-8699-5fd7259609b4",
+   "locator": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS IN PEDIATRIC PATIENTS 6 YEARS OF AGE AND OLDER",
+   "quote": "All atomoxetine-treated pediatric patients 6 years of age or older should be monitored and observed closely for suicidal thoughts and behavior, clinical worsening, or unusual changes in behavior, especially during the initial months of therapy or at times of dosage changes.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

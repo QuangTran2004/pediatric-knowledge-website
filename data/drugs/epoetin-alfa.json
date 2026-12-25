@@ -1,0 +1,47 @@
+{
+ "slug": "epoetin-alfa",
+ "name_vi": "Epoetin alfa",
+ "name_en": "Epoetin",
+ "synonyms_en": [
+  "epoetin alfa",
+  "erythropoietin"
+ ],
+ "class_vi": "Kích thích tạo hồng cầu",
+ "group": "Huyết học",
+ "group_order": 10,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo tăng tử vong, biến cố tim mạch nặng và đột quỵ khi nâng hemoglobin quá cao.",
+ "label": "spl-e6e4dd0c-25ca-40b2-ba6b-6138a68621fe",
+ "doses": [
+  {
+   "key": "epoetin-alfa:ckd",
+   "indication": "Thiếu máu do bệnh thận mạn, liều khởi đầu",
+   "route": "Tĩnh mạch hoặc dưới da",
+   "age_min_days": 30,
+   "age_max_days": 6574,
+   "age": "Từ 1 tháng tuổi",
+   "basis": "PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "đơn vị/kg",
+   "max_note": "Ba lần mỗi tuần; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-e6e4dd0c-25ca-40b2-ba6b-6138a68621fe",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Patients with Chronic Kidney Disease",
+   "quote": "•The recommended starting dose for pediatric patients (ages 1 month or older) is 50 Units/kg 3 times weekly intravenously or subcutaneously.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:epoetin-alfa:neon0",
+   "section": "drug_neonatal",
+   "text": "Trẻ sơ sinh và nhũ nhi: chỉ dùng lọ đơn liều không có benzyl alcohol.",
+   "warning": true,
+   "doc": "spl-e6e4dd0c-25ca-40b2-ba6b-6138a68621fe",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Important Dosing Information",
+   "quote": "In pregnant women, lactating women, neonates, and infants use only single-dose vials (the benzyl alcohol-free formulation) [see Contraindications (4) and Use in Specific Populations (8.1, 8.2, and 8.4)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

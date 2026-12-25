@@ -1,0 +1,59 @@
+{
+ "slug": "enterovirus-a71",
+ "kind": "PATHOGEN",
+ "name_vi": "Enterovirus A71",
+ "name_en": "Enterovirus A71",
+ "synonyms_en": [
+  "enterovirus 71"
+ ],
+ "abbreviations": [
+  "EV71",
+  "EV-A71"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "enterovirus-a71:gp2",
+   "section": "signs",
+   "text": "Viêm não do enterovirus 71: mẩn đỏ, bọng nước ở lòng bàn tay, bàn chân kèm loét miệng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 490 · VIÊM NÃO › 3. CHẨN ĐOÁN › 3.2. Lâm sàng › 3.2.1. Giai đoạn khởi phát",
+   "page": 490,
+   "quote": "Phát ban: mẩn đỏ, bọng nước hoặc ban ở lòng bàn tay, bàn chân kèm loét miệng (bệnh tay- chân – miệng gặp ở viêm não do Enterovirus 71)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "enterovirus-a71:gp1",
+   "section": "complications",
+   "text": "Biến chứng nặng của bệnh tay chân miệng thường do enterovirus 71.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 225 · BỆNH TAY - CHÂN - MIỆNG › 1. ĐẠI CƯƠNG",
+   "page": 225,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "tay-chan-mieng",
+   "kind": "DISEASE",
+   "vi": "Bệnh tay chân miệng",
+   "en": "Hand, foot and mouth disease",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ]
+}

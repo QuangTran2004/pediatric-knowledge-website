@@ -1,0 +1,52 @@
+{
+ "slug": "phinh-dong-mach-vanh",
+ "kind": "COMPLICATION",
+ "name_vi": "Phình động mạch vành",
+ "name_en": "Coronary artery aneurysm",
+ "synonyms_vi": [
+  "giãn động mạch vành"
+ ],
+ "synonyms_en": [
+  "coronary artery abnormalities"
+ ],
+ "specialties": [
+  "tim-mach-nhi",
+  "thap-khop-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "phinh-dong-mach-vanh:gp2",
+   "section": "complications",
+   "text": "Phình giãn mạch vành trong bệnh Kawasaki gây nhồi máu cơ tim và về sau suy vành mạn tính.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 311 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ BỆNH KAWASAKI › 1. ĐẠI CƯƠNG",
+   "page": 311,
+   "quote": "Biểu hiện và biến chứng hay gặp của bệnh là viêm tim, phình giãn động mạch vành gây nhồi máu cơ tim và suy vành mãn tính về sau",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phinh-dong-mach-vanh:gp1",
+   "section": "criteria",
+   "text": "Bệnh Kawasaki: mạch vành giãn hay phình khi đường kính trong trên 3 mm ở trẻ dưới 5 tuổi và trên 4 mm ở trẻ từ 5 tuổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 312 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ BỆNH KAWASAKI › 3. CHẨN ĐOÁN › 3.2. Thay đổi cận lâm sàng",
+   "page": 312,
+   "quote": "Hình ảnh dãn hay phình ĐMV, khi đường kính trong (lumen diameter) >3 mm ở trẻ dưới 5 tuổi và > 4 mm trẻ 5 tuổi hoặc hơn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "benh-kawasaki",
+   "kind": "DISEASE",
+   "vi": "Bệnh Kawasaki",
+   "en": "Kawasaki disease",
+   "curated": true
+  }
+ ]
+}

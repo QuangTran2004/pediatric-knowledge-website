@@ -1,0 +1,438 @@
+{
+ "slug": "dai-thao-duong-typ-1",
+ "kind": "DISEASE",
+ "name_vi": "Đái tháo đường týp 1",
+ "name_en": "Type 1 diabetes mellitus",
+ "synonyms_vi": [
+  "tiểu đường típ 1",
+  "tiểu đường tuýp 1",
+  "tiểu đường type 1",
+  "đái tháo đường typ 1",
+  "đái tháo đường típ 1",
+  "đái tháo đường type 1"
+ ],
+ "lay_vi": [
+  "tiểu đường",
+  "đái tháo đường"
+ ],
+ "synonyms_en": [
+  "type 1 diabetes",
+  "insulin-dependent diabetes mellitus"
+ ],
+ "abbreviations": [
+  "T1D",
+  "T1DM",
+  "ĐTĐ1"
+ ],
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "noi-tiet-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dai-thao-duong-typ-1:adm.byt",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Mọi trẻ mới chẩn đoán cần nhập viện để điều chỉnh liều insulin và giáo dục sức khỏe.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 14 · PHẦN 4: ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG KHÔNG CÓ BIẾN CHỨNG NHIỄM TOAN CETON KHI MỚI CHẨN ĐOÁN › 2. Điều trị › 2.2. Điều trị duy trì",
+   "page": 14,
+   "quote": "Tất cả các trẻ ĐTĐ mới chẩn đoán. Trẻ cần được nhập viện để điều chỉnh liều insulin và giáo dục sức khỏe về ĐTĐ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:hypo.byt",
+   "section": "complications",
+   "dimension": "hypoglycaemia",
+   "text": "Hạ glucose huyết khi dưới 3,9 mmol/L: cho trẻ uống 0,3 g/kg đường, đo lại sau 15 phút. Hôn mê hoặc không nuốt được: glucagon (trên 25 kg 1 mg, dưới 25 kg 0,5 mg) tiêm dưới da hoặc bắp, hoặc glucose tĩnh mạch 0,2–0,5 g/kg.",
+   "warning": true,
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 43 · PHẦN 10: HẠ GLUCOSE HUYẾT TRONG ĐÁI THÁO ĐƯỜNG Ở TRẺ EM VÀ THANH THIẾU NIÊN",
+   "page": 43,
+   "quote": "Khi glucose huyết tương < 3,9 mmol/L (70 mg/dL) […] Trẻ em: 0,3 g/kg (viên glucose hoặc nước hoa quả/mật ong) […] Kiểm tra lại glucose huyết tương sau 15 phút […] Trẻ hôn mê/không có khả năng nuốt: […] > 25kg: tiêm dưới da/tiêm bắp 1mg […] < 25kg: tiêm dưới da/tiêm bắp 0,5mg […] Tiêm tĩnh mạch glucose 0,2g – 0,5 g/kg",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Cần một trong các tiêu chí: glucose bất kỳ từ 11,1 mmol/L kèm triệu chứng cổ điển; glucose lúc đói từ 7,0 mmol/L; glucose sau 2 giờ nghiệm pháp dung nạp từ 11,1 mmol/L; HbA1c từ 6,5%. Riêng tiêu chí đầu chỉ cần một lần xét nghiệm.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.1. Tiêu chuẩn chẩn đoán ĐTĐ dựa vào 1 trong 4 tiêu chí sau đây:",
+   "page": 10,
+   "quote": "mức glucose huyết tương bất kỳ ≥ 200 mg/dL (11,1 mmol/L). […] Glucose huyết tương lúc đói ≥ 126 mg/dL (hay 7,0 mmol/L) […] sau 2 giờ thực hiện nghiệm pháp dung nạp glucose đường uống ≥ 200 mg/dL (hay 11,1 mmol/L) […] HbA1C ≥ 6,5% (48 mmol/mol) […] riêng tiêu chí (i) thì chỉ cần một lần xét nghiệm duy nhất.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:a1c.byt",
+   "section": "criteria",
+   "text": "HbA1c dưới 6,5% chưa loại trừ được đái tháo đường ở trẻ em.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.1. Tiêu chuẩn chẩn đoán ĐTĐ dựa vào 1 trong 4 tiêu chí sau đây:",
+   "page": 10,
+   "quote": "Vai trò của HbA1C trong chẩn đoán ĐTĐ típ 1 ở trẻ em không rõ ràng, nếu HbA1C < 6,5% cũng chưa loại trừ được ĐTĐ ở trẻ em.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:def.byt",
+   "section": "definition",
+   "text": "Đái tháo đường típ 1 đặc trưng bởi sự phá hủy tế bào β, thường do quá trình tự miễn, dẫn đến mất khả năng sản xuất insulin nội sinh.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 7 · PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ",
+   "page": 7,
+   "quote": "ĐTĐ típ 1, được đặc trưng bởi sự phá hủy các tế bào β, thường do quá trình tự miễn, dẫn đến mất khả năng sản xuất insulin nội sinh.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:ddx.byt",
+   "section": "differential",
+   "text": "Nghĩ đến thể khác khi tự kháng thể âm tính và: gia đình có đột biến trội (MODY); khởi phát dưới 12 tháng, nhất là dưới 6 tháng; tăng nhẹ glucose lúc đói 5,5–8,5 mmol/L; “trăng mật” kéo dài trên 1 năm.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.2. Chẩn đoán ĐTĐ típ 1 và chẩn đoán phân biệt",
+   "page": 10,
+   "quote": "Tiền sử gia đình có đột biến gen trội của ĐTĐ (MODY); […] ĐTĐ khởi phát dưới 12 tháng, đặc biệt là dưới 6 tháng tuổi (ĐTĐ sơ sinh); […] Tăng nhẹ glucose huyết tương lúc đói (5,5-8,5 mmol/L […] kéo dài trên 1 năm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:epi.byt",
+   "section": "epidemiology",
+   "text": "Chiếm 90% đái tháo đường ở trẻ em; khởi phát hay gặp nhất 10–14 tuổi. Cả nước có khoảng gần 2000 trẻ được chẩn đoán, số mắc có xu hướng tăng.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 7 · PHẦN 1: ĐỊNH NGHĨA VÀ DỊCH TỄ",
+   "page": 7,
+   "quote": "ĐTĐ típ 1 là loại ĐTĐ phổ biến nhất ở trẻ em và thanh thiếu niên, chiếm 90% bệnh ĐTĐ ở trẻ em. […] tuổi khởi phát hay gặp nhất từ 10-14 tuổi […] cả nước có khoảng gần 2000 trẻ được chẩn đoán ĐTĐ típ 1. […] có xu hướng gia tăng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:sick.byt",
+   "section": "followup",
+   "text": "Khi trẻ ốm không được dừng insulin, kể cả khi ăn kém; kiểm tra glucose và ceton thường xuyên hơn.",
+   "warning": true,
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 41 · PHẦN 9: CHĂM SÓC TRẺ ĐÁI THÁO ĐƯỜNG TÍP 1 KHI BỊ ỐM › 2. Không dừng insulin",
+   "page": 41,
+   "quote": "Ngay cả khi bị bệnh, trẻ ăn kém hoặc không ăn được cũng sẽ cần insulin.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:gene.byt",
+   "section": "genetics",
+   "text": "Nguy cơ ở anh chị em ruột 6–7%, ở cặp sinh đôi cùng trứng có thể vượt quá 70%. Vùng HLA trên nhiễm sắc thể 6p21 liên quan 30–50% trường hợp.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 12 · PHẦN 3: CƠ CHẾ BỆNH SINH VÀ CÁC GIAI ĐOẠN ĐÁI THÁO ĐƯỜNG TÍP 1",
+   "page": 12,
+   "quote": "tỷ lệ mắc của anh chị em ruột là 6-7% […] ở các cặp sinh đôi cùng trứng thì tỷ lệ này có thể vượt quá 70%. […] vùng HLA trên nhiễm sắc thể 6p21 liên quan đến 30-50%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:ab.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Tự kháng thể GAD65, IA2, IAA, ZnT8: có một hoặc nhiều kháng thể giúp xác định típ 1. Đo ceton cho mọi trẻ có glucose từ 11,1 mmol/L; ceton dương tính thì làm khí máu tĩnh mạch.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.2. Chẩn đoán ĐTĐ típ 1 và chẩn đoán phân biệt",
+   "page": 10,
+   "quote": "glutamic acid decarboxylase 65 (GAD65), tyrosine phosphatase-like insulinoma antigen 2 (IA2), kháng thể kháng insulin (IAA) […] (ZnT8). Sự hiện diện của một hoặc nhiều các kháng thể trên giúp chẩn đoán xác định ĐTĐ típ 1. […] Ceton máu tại giường (nếu có) hoặc ceton niệu với mọi trẻ có glucose huyết ≥ 11,1 mmol/L. […] Nếu ceton dương tính, cần chỉ định khí máu tĩnh mạch",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:a1ct.byt",
+   "section": "monitoring",
+   "dimension": "glycaemic_target",
+   "text": "Mục tiêu HbA1c dưới 7,0%; dưới 6,5% trong giai đoạn “trăng mật”, khi có theo dõi glucose liên tục hoặc bơm insulin tự động. Đo HbA1c 4 lần mỗi năm.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 39 · PHẦN 8: THEO DÕI GLUCOSE HUYẾT TRONG ĐÁI THÁO ĐƯỜNG TÍP 1 Ở TRẺ EM VÀ THANH THIẾU NIÊN › 1. HbA1c",
+   "page": 39,
+   "quote": "Mỗi năm người bệnh phải được đo lường HbA1c 4 lần […] Đích khuyến cáo trong ĐTĐ típ 1 ở trẻ em và thanh thiếu niên là < 53 mmol/mol (< 7,0%). […] Mức HbA1c < 48 mmol/mol (6,5%) được khuyến cáo cho giai đoạn đầu của ĐTĐ, “trăng mật”, khi đang được theo dõi qua CGM hoặc khi đang điều trị bằng insulin bơm tự động.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:smbg.byt",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Đo glucose mao mạch ít nhất 4–6 lần mỗi ngày.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 39 · PHẦN 8: THEO DÕI GLUCOSE HUYẾT TRONG ĐÁI THÁO ĐƯỜNG TÍP 1 Ở TRẺ EM VÀ THANH THIẾU NIÊN › 2. Test glucose mao mạch - SMBG",
+   "page": 39,
+   "quote": "SMBG nên được đánh giá ít nhất từ 4-6 lần mỗi ngày đối với người mắc bệnh ĐTĐ đang dùng insulin.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:stage.byt",
+   "section": "pathogenesis",
+   "text": "Diễn tiến qua các giai đoạn: 1 – có tự kháng thể, đường huyết bình thường; 2 – rối loạn dung nạp glucose, chưa có triệu chứng; 3 – khởi phát có triệu chứng; 4 – bệnh kéo dài.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 12 · PHẦN 3: CƠ CHẾ BỆNH SINH VÀ CÁC GIAI ĐOẠN ĐÁI THÁO ĐƯỜNG TÍP 1",
+   "page": 12,
+   "quote": "Giai đoạn 1: có thể kéo dài hàng tháng đến nhiều năm, đặc trưng bởi sự xuất hiện của các tự kháng thể kháng tế bào β […] glucose huyết tương bình thường. […] Giai đoạn 2: rối loạn dung nạp glucose huyết tương nhưng chưa có triệu chứng lâm sàng […] Giai đoạn 3: khởi phát bệnh và có triệu chứng lâm sàng. […] Giai đoạn 4. ĐTĐ típ 1 kéo dài.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:stat.byt",
+   "section": "pharm",
+   "dimension": "insulin",
+   "text": "Xử trí ban đầu khi không nhiễm toan ceton: insulin tác dụng nhanh 0,25 UI/kg tiêm dưới da; giảm 50% liều nếu trẻ từ 4 tuổi trở xuống. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 13 · PHẦN 4: ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG KHÔNG CÓ BIẾN CHỨNG NHIỄM TOAN CETON KHI MỚI CHẨN ĐOÁN › 2. Điều trị › 2.1. Xử trí ban đầu",
+   "page": 13,
+   "quote": "Tiêm ngay: Insulin tác dụng nhanh, tiêm dưới da với liều: 0,25 UI/kg […] Giảm 50% liều nếu trẻ ≤ 4 tuổi.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:mdi.byt",
+   "section": "pharm",
+   "dimension": "insulin",
+   "text": "Phác đồ tiêm nhiều lần, liều chỉ mang tính định hướng: tổng liều bắt đầu 1,0 UI/kg/ngày; insulin nền 0,4 UI/kg buổi tối, phần còn lại insulin tác dụng nhanh chia đều 3 lần trước bữa ăn (khoảng 0,2 UI/kg mỗi bữa).",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 14 · PHẦN 4: ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG KHÔNG CÓ BIẾN CHỨNG NHIỄM TOAN CETON KHI MỚI CHẨN ĐOÁN › 2. Điều trị › 2.2. Điều trị duy trì",
+   "page": 13,
+   "quote": "Lựa chọn insulin và liều dùng dưới đây chỉ mang tính định hướng […] Bắt đầu với tổng liều hàng ngày: 1,0 UI/kg/ngày. […] Liều insulin nền: 0,4 UI/kg […] Liều insulin tác dụng nhanh còn lại chia đều cho 3 lần trước các bữa ăn (khoảng 0,2 UI/kg trước mỗi bữa chính).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:phase.byt",
+   "section": "pharm",
+   "text": "Nhu cầu insulin theo giai đoạn: “trăng mật” dưới 0,5; mẫu giáo 0,4–0,8; tiền dậy thì 0,7–1; dậy thì 1–2 UI/kg/ngày. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 29 · PHẦN 6: SỬ DỤNG INSULIN ĐIỀU TRỊ ĐÁI THÁO ĐƯỜNG TÍP 1 Ở TRẺ EM VÀ THANH THIẾU NIÊN › 3. Hướng dẫn chỉnh liều › 3.1. Các yếu tố ảnh hưởng đến liều insulin",
+   "page": 29,
+   "quote": "giảm liều insulin < 0,5 UI/kg/ngày. […] 0,4 – 0,8 UI/kg/ngày […] 0,7-1 UI/kg/ngày. […] Giai đoạn dậy thì: 1-2 UI/kg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:sym.byt",
+   "section": "symptoms",
+   "text": "Triệu chứng điển hình: đái nhiều, uống nhiều, đái đêm, sụt cân, ăn nhiều, mệt mỏi, rối loạn hành vi, mắt mờ. 28–42% có nhiễm toan ceton ngay khi được chẩn đoán.",
+   "doc": "qd-byt-1760-2024",
+   "locator": "tr. 10 · GATA6; EIF2AK3; FOXP3 › 2. Chẩn đoán › 2.1. Tiêu chuẩn chẩn đoán ĐTĐ dựa vào 1 trong 4 tiêu chí sau đây:",
+   "page": 10,
+   "quote": "đái nhiều, uống nhiều, đái đêm, sụt cân, ăn nhiều, mệt mỏi, rối loạn hành vi, mắt mờ. Có thể có các triệu chứng của nhiễm toan ceton do ĐTĐ khi được chẩn đoán (chiếm tỉ lệ 28-42% trong số các trẻ ĐTĐ típ 1).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:a1ct.ispad",
+   "section": "monitoring",
+   "dimension": "glycaemic_target",
+   "text": "ISPAD: HbA1c từ 6,5% trở xuống khi có theo dõi glucose liên tục và bơm insulin tự động; nơi khác từ 7,0% trở xuống.",
+   "doc": "pmid-39701064",
+   "locator": "Abstract",
+   "quote": "A new target for hemoglobin A1c (HbA1c) of ≤6.5% (48 mmol/mol) is recommended for those who have access to advanced diabetes technologies like continuous glucose monitoring and automated insulin delivery. […] In other settings, the HbA1c target is ≤7.0% (53 mmol/mol).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:met.nice",
+   "section": "gaps",
+   "text": "Chỉ phối hợp metformin với insulin trong khuôn khổ nghiên cứu vì chưa rõ có cải thiện đường huyết.",
+   "doc": "nice-ng18",
+   "locator": "Khuyến cáo 1.2.31",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:detemir.nice",
+   "section": "latest",
+   "dimension": "changes",
+   "text": "Insulin detemir (Levemir) ngừng cung cấp từ cuối năm 2026: NICE yêu cầu không bắt đầu thuốc này cho trẻ và đổi sang insulin khác cho trẻ đang dùng. Hướng dẫn hiện hành của Bộ Y tế còn liệt kê detemir.",
+   "warning": true,
+   "doc": "nice-ng18",
+   "locator": "Diabetes (type 1 and type 2) in children and young people: diagnosis and management › Recommendations › 1.2 Type 1 diabetes › Insulin therapy",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:a1ct.nice",
+   "section": "monitoring",
+   "dimension": "glycaemic_target",
+   "text": "HbA1c từ 6,5% trở xuống để giảm tối đa nguy cơ biến chứng lâu dài.",
+   "doc": "nice-ng18",
+   "locator": "Diabetes (type 1 and type 2) in children and young people: diagnosis and management › Recommendations › 1.2 Type 1 diabetes › Blood glucose and HbA1c targets and monitoring › HbA1c targets and monitoring",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:mdi.nice",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Dùng phác đồ tiêm nhiều lần trong ngày (nền – nhanh) ngay từ khi chẩn đoán; nếu không phù hợp, cân nhắc bơm insulin.",
+   "doc": "nice-ng18",
+   "locator": "Diabetes (type 1 and type 2) in children and young people: diagnosis and management › Recommendations › 1.2 Type 1 diabetes › Insulin therapy › 1.2.17",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:lab.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Đo ceton máu tại giường khi glucose từ 11,1 mmol/L; pH dưới 7,3 hoặc bicarbonat dưới 18 mmol/L thì xử trí như nhiễm toan ceton. Làm thêm tự kháng thể, huyết thanh celiac, chức năng tuyến giáp.",
+   "doc": "rch-diabetes-new",
+   "locator": "Diabetes Mellitus: new presentation › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:rkdia0",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Mọi trẻ đái tháo đường bị bệnh phải đo ceton máu, vì ceton có thể tăng cả khi đường máu bình thường.",
+   "warning": true,
+   "doc": "rch-diabetes-mellitus-management-of-unwell-children-with-establi",
+   "locator": "Diabetes mellitus: management of unwell children with established diabetes in hospital › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:mdi.rch",
+   "section": "pharm",
+   "dimension": "insulin",
+   "text": "RCH, tổng liều khởi đầu theo tuổi: 1–5 tuổi 0,5; 5–10 tuổi 0,7; trên 10 tuổi 0,7–1,0 đơn vị/kg/ngày. Chia 40% insulin nền, 60% insulin nhanh theo 3 bữa. Dưới 1 tuổi: hỏi chuyên khoa nội tiết nhi.",
+   "doc": "rch-diabetes-new",
+   "locator": "Diabetes Mellitus: new presentation › Management › Treatment › Subcutaneous insulin (for children not in DKA )",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:warn.rch",
+   "section": "warning",
+   "text": "Nôn, suy hô hấp, mất nước, đau bụng hoặc rối loạn ý thức có thể là biểu hiện nhiễm ceton hoặc nhiễm toan ceton. Trẻ đã hết đái dầm nay đái dầm trở lại cũng phải nghĩ đến đái tháo đường.",
+   "warning": true,
+   "doc": "rch-diabetes-new",
+   "locator": "Diabetes Mellitus: new presentation › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:rkdia1",
+   "section": "warning",
+   "dimension": "insulin",
+   "text": "Không bao giờ ngừng insulin nền, kể cả khi trẻ bệnh, nhịn ăn hoặc hạ đường huyết.",
+   "warning": true,
+   "doc": "rch-diabetes-mellitus-management-of-unwell-children-with-establi",
+   "locator": "Diabetes mellitus: management of unwell children with established diabetes in hospital › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:rkdia2",
+   "section": "warning",
+   "text": "Trẻ đái tháo đường bị nôn: coi là dấu hiệu thiếu insulin.",
+   "warning": true,
+   "doc": "rch-diabetes-mellitus-management-of-unwell-children-with-establi",
+   "locator": "Diabetes mellitus: management of unwell children with established diabetes in hospital › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Tổng liều khởi đầu: Bộ Y tế 2024 nêu 1,0 UI/kg/ngày và ghi rõ đây là liều định hướng, cần cá thể hóa; RCH chia theo tuổi, từ 0,5 đến 1,0 đơn vị/kg/ngày. Tỷ lệ insulin nền – nhanh giống nhau, khoảng 40% và 60%.",
+   "dim": "insulin"
+  },
+  {
+   "vi": "NICE đặt mục tiêu 6,5% cho mọi trẻ; Bộ Y tế và ISPAD dùng 7,0%, hạ xuống 6,5% khi có thiết bị theo dõi liên tục hoặc bơm tự động.",
+   "dim": "glycaemic_target"
+  },
+  {
+   "vi": "Tiêu chuẩn của Bộ Y tế 2024 và RCH cùng ngưỡng glucose 11,1 mmol/L.",
+   "dim": "diagnostic_criteria"
+  }
+ ],
+ "relations": [
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "nhiem-toan-ceton",
+   "kind": "DISEASE",
+   "vi": "Nhiễm toan ceton do đái tháo đường",
+   "en": "Diabetic ketoacidosis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "dai-nhieu",
+   "kind": "SYMPTOM",
+   "vi": "Đái nhiều",
+   "en": "Polyuria",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "khat-nhieu",
+   "kind": "SYMPTOM",
+   "vi": "Uống nhiều",
+   "en": "Polydipsia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sut-can",
+   "kind": "SYMPTOM",
+   "vi": "Sụt cân",
+   "en": "Weight loss",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "slug": "khang-the-tieu-dao-tuy",
+   "kind": "BIOMARKER",
+   "vi": "Tự kháng thể kháng tiểu đảo tụy",
+   "en": "Islet autoantibodies",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "slug": "hba1c",
+   "kind": "BIOMARKER",
+   "vi": "HbA1c",
+   "en": "Glycated hemoglobin",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "nhiem-toan-ceton",
+   "kind": "DISEASE",
+   "vi": "Nhiễm toan ceton do đái tháo đường",
+   "en": "Diabetic ketoacidosis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "ha-duong-huyet",
+   "kind": "DISEASE",
+   "vi": "Hạ đường huyết",
+   "en": "Hypoglycemia",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "insulin",
+   "kind": "DRUG",
+   "vi": "Insulin",
+   "en": "Insulin",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "benh-celiac",
+   "kind": "DISEASE",
+   "vi": "Bệnh celiac",
+   "en": "Celiac disease",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 407,
+   "to": 410
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "filgrastim",
+ "name_vi": "Filgrastim",
+ "name_en": "Filgrastim",
+ "synonyms_en": [
+  "g-csf"
+ ],
+ "class_vi": "Yếu tố kích thích dòng bạch cầu hạt",
+ "group": "Huyết học",
+ "group_order": 10,
+ "label": "spl-c0d1c22b-566b-4776-bdbf-00f96dad0cae",
+ "doses": [
+  {
+   "key": "filgrastim:chemo",
+   "indication": "Phòng sốt giảm bạch cầu hạt sau hóa trị",
+   "route": "Tiêm dưới da hoặc truyền tĩnh mạch",
+   "age_min_days": 30,
+   "age_max_days": 6574,
+   "age": "Theo nhãn, không tách riêng trẻ em",
+   "basis": "PER_DAY",
+   "low": 5,
+   "high": 5,
+   "unit": "mcg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Có thể tăng mỗi bậc 5 mcg/kg theo chu kỳ; câu trích không nêu mức trần.",
+   "doc": "spl-c0d1c22b-566b-4776-bdbf-00f96dad0cae",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage in Patients with Cancer Receiving Myelosuppressive Chemotherapy or Induction and/or Consolidation Chemotherapy for AML",
+   "quote": "The recommended starting dosage of ZARXIO is 5 mcg/kg/day‚ administered as a single daily injection by subcutaneous injection‚ by short intravenous infusion (15 to 30 minutes)‚ or by continuous intravenous infusion.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:filgrastim:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi từng dị ứng nặng với yếu tố kích thích bạch cầu hạt.",
+   "doc": "spl-c0d1c22b-566b-4776-bdbf-00f96dad0cae",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "ZARXIO is contraindicated in patients with a history of serious allergic reactions to human granulocyte colony-stimulating factors such as filgrastim products or pegfilgrastim products [see Warnings and Precautions ( 5.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

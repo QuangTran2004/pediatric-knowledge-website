@@ -1,0 +1,65 @@
+{
+ "slug": "ferritin-huyet-thanh",
+ "kind": "BIOMARKER",
+ "name_vi": "Ferritin huyết thanh",
+ "name_en": "Serum ferritin",
+ "specialties": [
+  "huyet-hoc-nhi",
+  "xet-nghiem-giai-phau-benh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ferritin-huyet-thanh:gp2",
+   "section": "labs",
+   "text": "Bệnh thận mạn: ferritin bình thường hoặc cao không loại trừ thiếu sắt, vì ferritin còn tăng khi nhiễm trùng hoặc viêm.",
+   "doc": "qd-byt-2388-2024",
+   "locator": "tr. 41 · THẬN SUY › 4.4. KIỂM SOÁT THIẾU MÁU › 4.4.2. Kiểm soát thiếu máu › 4.4.2.1. Bù sắt",
+   "page": 41,
+   "quote": "Giá trị Ferritin huyết thanh bình thường hoặc cao (≥100 µg/L) không loại trừ tình trạng thiếu sắt, vì có thể do các nguyên nhân khác như nhiễm trùng hoặc viêm nhiễm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ferritin-huyet-thanh:gp3",
+   "section": "warning",
+   "text": "Ferritin tăng rất cao kèm diễn biến toàn thân nhanh ở trẻ viêm khớp thiếu niên gợi ý hội chứng hoạt hóa đại thực bào, một biến chứng đe dọa tính mạng.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 721 · VIÊM KHỚP TỰ PHÁT THIẾU NIÊN › 1. ĐẠI CƯƠNG › 1.5. Biểu hiện lâm sàng và đặc điểm các thể bệnh:",
+   "page": 721,
+   "quote": "Hội chứng hoạt hóa đại thực bào: đây là một trong những biến chứng làm ảnh hưởng đến tính mạng của trẻ, tiến triển rất nhanh, khó phân biệt với đợt cấp của Viêm khớp thiếu niên.Tiến triển nhanh với các đặc điểm toàn thân như hội chứng tiệu thụ máu trong mạch, Ferritin tăng rất cao",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ferritin-huyet-thanh:gp1",
+   "section": "labs",
+   "text": "Thiếu máu thiếu sắt là thiếu máu nhược sắc, sắt và ferritin huyết thanh giảm.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 42 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ THIẾU MÁU THIẾU SẮT › 1. ĐẠI CƯƠNG",
+   "page": 42,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "thieu-mau-thieu-sat",
+   "kind": "DISEASE",
+   "vi": "Thiếu máu thiếu sắt",
+   "en": "Iron deficiency anemia",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  }
+ ]
+}

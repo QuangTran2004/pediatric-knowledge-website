@@ -1,0 +1,90 @@
+{
+ "slug": "vigabatrin",
+ "name_vi": "Vigabatrin",
+ "name_en": "Vigabatrin",
+ "synonyms_en": [
+  "sabril"
+ ],
+ "class_vi": "Thuốc chống động kinh",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo thu hẹp thị trường hai mắt vĩnh viễn. Khởi phát không dự đoán được, có thể sau vài tuần hoặc sau nhiều năm.",
+ "conflict": "Liều trong hội chứng West khác nhau: 10–50 mg/kg/ngày (Bộ Y tế 2015); khởi đầu 50 và tăng đến 150 mg/kg/ngày (nhãn FDA).",
+ "label": "spl-e7cbc0a5-8c28-4451-9176-b608e228ba66",
+ "doses": [
+  {
+   "key": "vigabatrin:is",
+   "indication": "Co thắt nhũ nhi (hội chứng West), liều khởi đầu theo nhãn FDA",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 730,
+   "age": "1 tháng đến 2 tuổi",
+   "basis": "PER_DAY",
+   "low": 50,
+   "high": 50,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_daily_per_kg": 150,
+   "max_note": "Tăng 25–50 mg/kg/ngày mỗi 3 ngày, tối đa 150 mg/kg/ngày.",
+   "doc": "spl-e7cbc0a5-8c28-4451-9176-b608e228ba66",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Infantile Spasms",
+   "quote": "The initial daily dosing is 50 mg/kg/day given in two divided doses (25 mg/kg twice daily); subsequent dosing can be titrated by 25 mg/kg/day to 50 mg/kg/day increments every 3 days, up to a maximum of 150 mg/kg/day given in 2 divided doses",
+   "quote_lang": "en"
+  },
+  {
+   "key": "vigabatrin:byt",
+   "indication": "Hội chứng West (Bộ Y tế 2015)",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 730,
+   "age": "Trẻ nhỏ mắc hội chứng West",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 50,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa và số lần chia.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 463 · ĐỘNG KINH Ở TRẺ EM › 6. ĐIỀU TRỊ ĐỘNG KINH › 6.2. Quyết định phẫu thuật khi",
+   "page": 463,
+   "quote": "Sabril 10-50mg/kg/ngày (với hội chứng West)",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:vigabatrin:stop",
+   "section": "drug_monitoring",
+   "text": "Co thắt nhũ nhi: ngừng thuốc nếu không thấy lợi ích rõ trong 2–4 tuần.",
+   "warning": true,
+   "doc": "spl-e7cbc0a5-8c28-4451-9176-b608e228ba66",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Infantile Spasms",
+   "quote": "should be withdrawn if a substantial clinical benefit is not observed within 2 to 4 weeks.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:vigabatrin:vision",
+   "section": "drug_precaution",
+   "text": "Có thể gây thu hẹp thị trường đồng tâm hai mắt vĩnh viễn, gồm nhìn hình ống, dẫn đến tàn tật.",
+   "warning": true,
+   "doc": "spl-e7cbc0a5-8c28-4451-9176-b608e228ba66",
+   "locator": "WARNING: PERMANENT VISION LOSS",
+   "quote": "Vigabatrin can cause permanent bilateral concentric visual field constriction, including tunnel vision that can result in disability.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "dong-kinh",
+   "kind": "DISEASE",
+   "vi": "Động kinh",
+   "en": "Epilepsy",
+   "curated": true
+  }
+ ]
+}

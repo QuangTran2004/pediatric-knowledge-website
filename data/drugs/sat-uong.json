@@ -1,0 +1,108 @@
+{
+ "slug": "sat-uong",
+ "name_vi": "Sắt uống (tính theo sắt nguyên tố)",
+ "name_en": "Oral iron (elemental iron)",
+ "synonyms_en": [
+  "Oral iron",
+  "liều sắt",
+  "sắt uống",
+  "uống sắt",
+  "viên sắt",
+  "thuốc sắt",
+  "bổ sung sắt",
+  "chế phẩm sắt",
+  "sắt nguyên tố",
+  "elemental iron",
+  "ferrous sulfate",
+  "iron supplementation",
+  "bổ sung sắt đường uống"
+ ],
+ "class_vi": "Vi chất, điều trị thiếu máu thiếu sắt",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "conflict": "Liều điều trị gần nhau: 4–6 mg/kg/ngày (Bộ Y tế 2015), 3–6 mg/kg/ngày (RCH, đồng thuận Ba Lan). Chỉ bản Ba Lan nêu tối đa cho liều điều trị: 150–200 mg/ngày.",
+ "doses": [
+  {
+   "key": "sat-uong:byt",
+   "indication": "Điều trị thiếu máu thiếu sắt (Bộ Y tế 2015)",
+   "route": "Uống",
+   "age_min_days": 61,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 4,
+   "high": 6,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa.",
+   "duration": "6–8 tuần",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 541 · THIẾU MÁU THIẾU SẮT › 4. ĐIỀU TRỊ › 4.2 Điều trị cụ thể",
+   "page": 541,
+   "quote": "4 - 6mg Fe/kg/ ngày, trong 6 - 8 tuần lễ.",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "sat-uong:pl",
+   "indication": "Điều trị thiếu máu thiếu sắt (đồng thuận Ba Lan)",
+   "route": "Uống",
+   "age_min_days": 61,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 3,
+   "high": 6,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 3,
+   "max_daily": 200,
+   "max_unit": "mg",
+   "max_note": "Tối đa 150–200 mg sắt nguyên tố/ngày.",
+   "doc": "pmid-39519457",
+   "locator": "6. Treatment of Iron Deficiency/Iron Deficiency Anemia › 6.2. Oral Iron Supplementation",
+   "quote": "The total daily therapeutic dose of elemental iron is 3–6 mg/kg of body weight (BW) in 1–3 divided doses. […] The maximum daily dose is 150–200 mg of elemental iron",
+   "quote_lang": "en"
+  },
+  {
+   "key": "sat-uong:pro",
+   "indication": "Dự phòng thiếu sắt (RCH)",
+   "route": "Uống",
+   "age_min_days": 61,
+   "age_max_days": 6939,
+   "age": "Trẻ có nguy cơ thiếu sắt",
+   "basis": "PER_DAY",
+   "low": 1,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_daily": 30,
+   "max_unit": "mg",
+   "max_note": "Tối đa 30 mg/ngày.",
+   "doc": "rch-iron",
+   "locator": "Iron deficiency › Management › Treatment"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:sat-uong:sam",
+   "section": "drug_precaution",
+   "text": "Suy dinh dưỡng cấp tính nặng: không bổ sung sắt trong giai đoạn đầu vì có thể làm nhiễm khuẩn xấu đi.",
+   "warning": true,
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 20 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 2. Điều trị nội trú › 2.3. Phác đồ điều trị nội trú theo các giai đoạn › 2.3.1. Giai đoạn cấp cứu",
+   "page": 20,
+   "quote": "không bổ sung sắt trong giai đoạn này vì có thể làm cho tình trạng nhiễm khuẩn xấu đi.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "thieu-mau-thieu-sat",
+   "kind": "DISEASE",
+   "vi": "Thiếu máu thiếu sắt",
+   "en": "Iron deficiency anemia",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "slug": "soc-giam-the-tich",
+ "kind": "COMPLICATION",
+ "name_vi": "Sốc giảm thể tích",
+ "name_en": "Hypovolemic shock",
+ "synonyms_vi": [
+  "sốc"
+ ],
+ "synonyms_en": [
+  "shock"
+ ],
+ "specialties": [
+  "hoi-suc-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "soc-giam-the-tich:vn17",
+   "section": "clinical",
+   "text": "Dấu hiệu giảm tưới máu não: ở giai đoạn sốc sớm trẻ thay đổi ý thức trẻ kích thích nhưng tỉnh, giai đoạn muộn vật vã li bì hoặc hôn mê.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 97",
+   "page": 97,
+   "quote": "Dấu hiệu giảm tưới máu não: ở giai đoạn sốc sớm trẻ thay đổi ý thức trẻ kích thích nhưng tỉnh, giai đoạn muộn vật vã li bì hoặc hôn mê",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-giam-the-tich:vn41",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Lâm sàng: trẻ có tình trạng sốc kèm dấu hiệu mất nước hoặc mất máu cấp và nặng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 99",
+   "page": 99,
+   "quote": "Lâm sàng: khi trẻ có tình trạng sốc kèm với dấu hiệu mất nước/mất máu cấp và nặng (bảng 1 và 2)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-giam-the-tich:vn0",
+   "section": "definition",
+   "text": "Sốc giảm thể tích tuần hoàn là loại sốc đặc trưng bởi tưới máu tổ chức không thỏa đáng do giảm nặng thể tích dịch trong lòng mạch.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 97",
+   "page": 97,
+   "quote": "Sốc giảm thể tích tuần hoàn là loại sốc đặc trưng bởi tưới máu tổ chức không thỏa đáng do giảm nặng thể tích dịch trong lòng mạch",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-giam-the-tich:vn56",
+   "section": "treatment_goals",
+   "dimension": "fluid",
+   "text": "Khẩn trương bù lại thể tích tuần hoàn đã mất, giám sát dịch tiếp tục mất, điều chỉnh nội môi.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 101",
+   "page": 101,
+   "quote": "Khẩn trương bù lại thể tích tuần hoàn đã mất, giám sát dịch tiếp tục mất, điều chỉnh nội môi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "tieu-chay-cap",
+   "kind": "DISEASE",
+   "vi": "Tiêu chảy cấp",
+   "en": "Acute gastroenteritis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "long-ruot",
+   "kind": "DISEASE",
+   "vi": "Lồng ruột",
+   "en": "Intussusception",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 97,
+   "to": 102
+  }
+ ]
+}

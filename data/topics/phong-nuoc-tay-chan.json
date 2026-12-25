@@ -1,0 +1,44 @@
+{
+ "slug": "phong-nuoc-tay-chan",
+ "kind": "SIGN",
+ "name_vi": "Phỏng nước ở tay chân",
+ "name_en": "Vesicular rash of hands and feet",
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "da-lieu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "phong-nuoc-tay-chan:gp2",
+   "section": "differential",
+   "text": "Ly thượng bì bọng nước bẩm sinh thể đơn giản mức độ nhẹ: bọng nước khu trú chủ yếu ở lòng bàn tay và lòng bàn chân.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 376 · LY THƯỢNG BÌ BỌNG NƯỚC BẨM SINH › 2. CHẨN ĐOÁN › 2.4. Chẩn đoán thể lâm sàng",
+   "page": 376,
+   "quote": "Ly thượng bì bọng nước bẩm sinh thể đơn giản mức độ nhẹ: hay gặp nhất, tổn thương bọng nước khu trú, chủ yếu ở lòng bàn tay và lòng bàn chân",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phong-nuoc-tay-chan:gp1",
+   "section": "signs",
+   "text": "Tay chân miệng: phỏng nước điển hình ở miệng, lòng bàn tay, lòng bàn chân, gối, mông, có thể kèm sốt hoặc không.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 226 · BỆNH TAY - CHÂN - MIỆNG › 2. CHẨN ĐOÁN › 2.3. Chẩn đoán",
+   "page": 226,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "tay-chan-mieng",
+   "kind": "DISEASE",
+   "vi": "Bệnh tay chân miệng",
+   "en": "Hand, foot and mouth disease",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "ganaxolon",
+ "name_vi": "Ganaxolon",
+ "name_en": "Ganaxolone",
+ "class_vi": "Điều biến thụ thể GABA-A",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
+ "doses": [
+  {
+   "key": "ganaxolon:d1",
+   "indication": "Co giật do thiếu CDKL5, ngày 1–7",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 0,
+   "weight_max_kg": 28,
+   "age": "Từ 2 tuổi, đến 28 kg",
+   "basis": "PER_DOSE",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_daily_per_kg": 6,
+   "max_note": "Bước đầu, tổng 6 mg/kg/ngày; tăng dần mỗi tuần theo nhãn.",
+   "doc": "spl-d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage Information",
+   "quote": "Dosage: 2 mg/kg three times daily | Total Daily Dose: 6 mg/kg/day | Day: 1 to 7",
+   "quote_lang": "en"
+  },
+  {
+   "key": "ganaxolon:main",
+   "indication": "Co giật do thiếu CDKL5, từ ngày 29",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 0,
+   "weight_max_kg": 28,
+   "age": "Từ 2 tuổi, đến 28 kg",
+   "basis": "PER_DOSE",
+   "low": 21,
+   "high": 21,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_daily_per_kg": 63,
+   "max_note": "Tổng 63 mg/kg/ngày.",
+   "doc": "spl-d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage Information",
+   "quote": "Dosage: 21 mg/kg three times daily | Total Daily Dose: 63 mg/kg/day | Day: 29 and thereafter",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ganaxolon:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Chỉ định: co giật do rối loạn thiếu CDKL5, từ 2 tuổi.",
+   "doc": "spl-d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "ZTALMY is indicated for the treatment of seizures associated with cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder (CDD) in patients 2 years of age and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

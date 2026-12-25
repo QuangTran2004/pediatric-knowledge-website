@@ -1,0 +1,38 @@
+{
+ "slug": "dap-ung-steroid",
+ "kind": "PROGNOSTIC",
+ "name_vi": "Đáp ứng corticosteroid",
+ "name_en": "Steroid response",
+ "synonyms_vi": [
+  "nhạy cảm steroid"
+ ],
+ "synonyms_en": [
+  "steroid-sensitive"
+ ],
+ "specialties": [
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dap-ung-steroid:gp1",
+   "section": "prognosis",
+   "text": "80% trẻ mắc hội chứng thận hư tiên phát đáp ứng với corticoid.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 50 · HỘI CHỨNG THẬN HƯ TIÊN PHÁT Ở TRẺ EM › 1. ĐẠI CƯƠNG",
+   "page": 50,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "PROGNOSTIC_FACTOR",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  }
+ ]
+}

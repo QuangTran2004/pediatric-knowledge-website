@@ -1,0 +1,114 @@
+{
+ "slug": "dai-thao-duong-so-sinh",
+ "kind": "DISEASE",
+ "name_vi": "Đái tháo đường sơ sinh",
+ "name_en": "Neonatal diabetes",
+ "synonyms_en": [
+  "neonatal diabetes mellitus"
+ ],
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "so-sinh",
+  "di-truyen-hoc-gen"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dai-thao-duong-so-sinh:vc8",
+   "section": "age_presentation",
+   "text": "Thường biểu hiện khi trẻ 2 tuần tuổi, có thể trong vài giờ sau sinh.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 110",
+   "page": 110,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-so-sinh:vc1",
+   "section": "definition",
+   "text": "Tăng glucose máu xuất hiện trong 12 tháng đầu sau đẻ.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 110",
+   "page": 110,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-so-sinh:vc2",
+   "section": "epidemiology",
+   "text": "Hiếm gặp; khoảng 50% trường hợp biểu hiện trong 4 tuần đầu sau đẻ.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 110",
+   "page": 110,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-so-sinh:vc27",
+   "section": "pharm",
+   "dimension": "insulin",
+   "text": "Khi có nhiễm toan ceton phải điều trị bằng insulin.",
+   "warning": true,
+   "doc": "nhitw-2020",
+   "locator": "tr. 111",
+   "page": 111,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-so-sinh:vc29",
+   "section": "pharm",
+   "text": "Hết nhiễm toan ceton: dùng insulin tiêm dưới da hoặc sulfonylurea uống, tùy kết quả phân tử.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 111",
+   "page": 111,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-so-sinh:ab16205",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Thể vĩnh viễn: chẩn đoán khi đái tháo đường phát hiện trong sáu tháng đầu và không tự hết.",
+   "doc": "pmid-20301620",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-so-sinh:ab16200",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Thể vĩnh viễn: tăng đường huyết khởi phát trong sáu tháng đầu đời, trung bình 7 tuần tuổi.",
+   "doc": "pmid-20301620",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-so-sinh:ab16207",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Thể vĩnh viễn liên quan gen ABCC8 hoặc KCNJ11: sau giai đoạn đầu dùng insulin, chuyển sang sulfonylurea uống.",
+   "doc": "pmid-20301620",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-so-sinh:ab162010",
+   "section": "warning",
+   "dimension": "insulin",
+   "text": "Nói chung tránh insulin tác dụng nhanh và insulin thường (trừ truyền liên tục) vì dễ gây hạ đường huyết nặng ở trẻ nhỏ.",
+   "warning": true,
+   "doc": "pmid-20301620",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Phác đồ Bệnh viện Nhi Trung ương 2020 dùng insulin khi có nhiễm toan ceton; nguồn quốc tế khuyên tránh insulin tác dụng nhanh và insulin thường, trừ truyền liên tục.",
+   "dim": "insulin"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 110,
+   "to": 114
+  }
+ ]
+}

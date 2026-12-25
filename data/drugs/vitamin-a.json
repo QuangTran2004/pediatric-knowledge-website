@@ -1,0 +1,113 @@
+{
+ "slug": "vitamin-a",
+ "name_vi": "Vitamin A",
+ "name_en": "Vitamin A",
+ "synonyms_en": [
+  "retinol",
+  "viên nang vitamin A liều cao"
+ ],
+ "class_vi": "Vitamin tan trong dầu",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "high_alert": true,
+ "high_alert_basis": "Liều tính bằng đơn vị quốc tế (IU), không phải mg. Dùng lặp lại ngoài phác đồ có thể gây ngộ độc.",
+ "doses": [
+  {
+   "key": "vitamin-a:m6",
+   "indication": "Bệnh sởi",
+   "route": "Uống",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 182,
+   "age": "Dưới 6 tháng",
+   "basis": "FIXED_PER_DOSE",
+   "low": 50000,
+   "high": 50000,
+   "unit": "IU",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định theo tuổi.",
+   "duration": "2 liều cách nhau 24 giờ",
+   "doc": "qd-byt-1019-2025",
+   "locator": "tr. 11 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ BỆNH SỞI › 3. ĐIỀU TRỊ BỆNH SỞI › 3.2. Điều trị cụ thể › 3.2.1. Điều trị bệnh Sởi không biến chứng",
+   "page": 11,
+   "quote": "Trẻ < 6 tháng | 50.000 IU | Uống 2 lần cách nhau 24 giờ",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "vitamin-a:m11",
+   "indication": "Bệnh sởi",
+   "route": "Uống",
+   "age_min_days": 183,
+   "age_max_days": 364,
+   "age": "6–11 tháng",
+   "basis": "FIXED_PER_DOSE",
+   "low": 100000,
+   "high": 100000,
+   "unit": "IU",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định theo tuổi.",
+   "duration": "2 liều cách nhau 24 giờ",
+   "doc": "qd-byt-1019-2025",
+   "locator": "tr. 12 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ BỆNH SỞI › 3. ĐIỀU TRỊ BỆNH SỞI › 3.2. Điều trị cụ thể › 3.2.1. Điều trị bệnh Sởi không biến chứng",
+   "page": 12,
+   "quote": "Trẻ 6 - 11 tháng | Liều Vitamin A (IU/liều): 100.000 IU | Số lần uống: Uống 2 lần cách nhau 24 giờ",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "vitamin-a:m12",
+   "indication": "Bệnh sởi",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6570,
+   "age": "Từ 12 tháng",
+   "basis": "FIXED_PER_DOSE",
+   "low": 200000,
+   "high": 200000,
+   "unit": "IU",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định theo tuổi.",
+   "duration": "2 liều cách nhau 24 giờ",
+   "doc": "qd-byt-1019-2025",
+   "locator": "tr. 12 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ BỆNH SỞI › 3. ĐIỀU TRỊ BỆNH SỞI › 3.2. Điều trị cụ thể › 3.2.1. Điều trị bệnh Sởi không biến chứng",
+   "page": 12,
+   "quote": "Trẻ ≥ 12 tháng | Liều Vitamin A (IU/liều): 200.000 IU | Số lần uống: Uống 2 lần cách nhau 24 giờ",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:vitamin-a:third",
+   "section": "drug_dosing_note",
+   "text": "Suy dinh dưỡng nặng, thiếu vitamin A hoặc biến chứng nặng: thêm liều thứ 3 theo tuổi sau 4–6 tuần.",
+   "doc": "qd-byt-1019-2025",
+   "locator": "tr. 12 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ BỆNH SỞI › 3. ĐIỀU TRỊ BỆNH SỞI › 3.2. Điều trị cụ thể › 3.2.1. Điều trị bệnh Sởi không biến chứng",
+   "page": 12,
+   "quote": "Trẻ suy dinh dưỡng nặng hoặc thiếu Vitamin A hoặc biến chứng nặng | Liều Vitamin A (IU/liều): Theo tuổi | Số lần uống: Bổ sung liều thứ 3 sau 4-6 tuần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:vitamin-a:tox",
+   "section": "drug_precaution",
+   "text": "Chỉ dùng khi có giám sát y tế để tránh ngộ độc; tránh dùng khi mang thai.",
+   "warning": true,
+   "doc": "pmid-43062859",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  }
+ ]
+}

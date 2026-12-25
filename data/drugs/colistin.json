@@ -1,0 +1,68 @@
+{
+ "slug": "colistin",
+ "name_vi": "Colistin (colistimethat natri)",
+ "name_en": "Colistin",
+ "synonyms_en": [
+  "polymyxin e",
+  "colistimethate"
+ ],
+ "class_vi": "Polymyxin",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "high_alert": true,
+ "high_alert_basis": "Suy thận làm tăng nguy cơ ngừng thở và ức chế thần kinh – cơ. Tính liều theo colistin base.",
+ "label": "spl-bf556f89-6373-45cb-b465-d991fde7eab9",
+ "doses": [
+  {
+   "key": "colistin:std",
+   "indication": "Nhiễm trực khuẩn Gram âm nhạy cảm",
+   "route": "Tĩnh mạch hoặc tiêm bắp",
+   "age_min_days": 30,
+   "age_max_days": 6574,
+   "age": "Chức năng thận bình thường",
+   "basis": "PER_DAY",
+   "low": 2.5,
+   "high": 5,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 4,
+   "max_note": "5 mg/kg/ngày là mức cao nhất nhãn nêu, tính theo colistin base.",
+   "doc": "spl-bf556f89-6373-45cb-b465-d991fde7eab9",
+   "locator": "DOSAGE AND ADMINISTRATION › Dosage › Adults and Pediatric Patients - Intravenous or Intramuscular Administration",
+   "quote": "The dose of Colistimethate for Injection, USP should be 2.5 to 5 mg/kg per day of colistin base in 2 to 4 divided doses for patients with normal renal function, depending on the severity of the infection.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "colistin:c12",
+   "indication": "Nhiễm khuẩn ở trẻ mắc COVID-19",
+   "route": "Truyền tĩnh mạch trong 60 phút",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 25000,
+   "high": 50000,
+   "unit": "IU/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 69 · PHỤ LỤC 12: LIỀU LƯỢNG THUỐC ĐIỀU TRỊ TRẺ EM MẮC BỆNH COVID-19",
+   "page": 69,
+   "quote": "Colistin 25.000 UI - 50.000 UI/kg/lần x 3 lần/ngày, TTM trong 60 phút",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:colistin:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi từng quá mẫn với thuốc.",
+   "doc": "spl-bf556f89-6373-45cb-b465-d991fde7eab9",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "The use of Colistimethate for Injection, USP is contraindicated for patients with a history of sensitivity to the drug or any of its components.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "slug": "viem-cau-than-cap",
+ "kind": "DISEASE",
+ "name_vi": "Viêm cầu thận cấp",
+ "name_en": "Acute glomerulonephritis",
+ "synonyms_vi": [
+  "viêm cầu thận cấp hậu nhiễm liên cầu"
+ ],
+ "synonyms_en": [
+  "poststreptococcal glomerulonephritis"
+ ],
+ "abbreviations": [
+  "PSGN",
+  "VCTC"
+ ],
+ "specialties": [
+  "than-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-cau-than-cap:adm.aspna",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Theo dõi nội trú khi phù nhiều, tăng huyết áp nặng hoặc tổn thương thận cấp.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:crit.aspna",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Viêm cầu thận cấp: đái máu và protein niệu, kèm phù, thiểu niệu hoặc tăng huyết áp. Nghĩ đến thể hậu nhiễm khi mới nhiễm liên cầu hoặc tụ cầu và giảm bổ thể thoáng qua.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:def.aspna",
+   "section": "definition",
+   "text": "Viêm cầu thận liên quan nhiễm khuẩn là nguyên nhân hàng đầu gây viêm cầu thận cấp ở trẻ em trên thế giới, nhất là ở nước thu nhập thấp và trung bình.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:fu.aspna",
+   "section": "followup",
+   "dimension": "monitoring",
+   "text": "Mọi bệnh nhân cần theo dõi lâu dài creatinin máu, nước tiểu và huyết áp, nhất là thể liềm hoặc tiến triển nhanh.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:tx.aspna",
+   "section": "pharm",
+   "dimension": "supportive",
+   "text": "Điều trị chủ yếu là hỗ trợ: hạn chế dịch và muối khi phù hoặc tăng huyết áp, lợi tiểu khi quá tải dịch, thuốc chẹn kênh calci khi tăng huyết áp độ 2.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:abx.aspna",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Kháng sinh cho viêm cầu thận do tụ cầu, do viêm nội tâm mạc nhiễm khuẩn và viêm thận do shunt.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:imm.aspna",
+   "section": "pharm",
+   "dimension": "immunosuppression",
+   "text": "Gợi ý thuốc ức chế miễn dịch khi có tổn thương hình liềm hoặc diễn biến tiến triển nhanh.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:work.aspna",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Tổng phân tích nước tiểu, chức năng thận, albumin máu, bổ thể C3, công thức máu và siêu âm thận.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:bx.aspna",
+   "section": "workup",
+   "dimension": "biopsy",
+   "text": "Sinh thiết thận khi có biểu hiện không điển hình, hội chứng thận hư, C3 thấp kéo dài quá 12 tuần, hoặc viêm cầu thận tiến triển nhanh.",
+   "doc": "pmid-41627401",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:ref.rch",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Hội chẩn khi trẻ toàn trạng kém, đái máu kèm bất kỳ dấu hiệu cờ đỏ nào hoặc có biểu hiện viêm thận.",
+   "doc": "rch-haematuria",
+   "locator": "Haematuria › Consider consultation with local paediatric team when",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:rkpos2",
+   "section": "followup",
+   "dimension": "monitoring",
+   "text": "Theo dõi sát để chắc chắn khỏi trong 8 tuần; đái máu vi thể có thể kéo dài tới 2 năm.",
+   "doc": "rch-post-streptococcal-glomerulonephritis-psgn",
+   "locator": "Post-streptococcal glomerulonephritis (PSGN) › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:rkpos1",
+   "section": "treatment_goals",
+   "dimension": "preferred_treatment",
+   "text": "Ưu tiên kiểm soát huyết áp, phù và phát hiện sớm biến chứng.",
+   "doc": "rch-post-streptococcal-glomerulonephritis-psgn",
+   "locator": "Post-streptococcal glomerulonephritis (PSGN) › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:warn.rch",
+   "section": "warning",
+   "text": "Dấu hiệu cờ đỏ khi có đái máu: protein niệu, tăng huyết áp, quá tải dịch (phù, cổ trướng), đau hông lưng hoặc bụng, suy giảm miễn dịch.",
+   "warning": true,
+   "doc": "rch-haematuria",
+   "locator": "Haematuria › Assessment › Red flags",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:work.rch",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Đái máu đại thể: soi và cấy nước tiểu; tỷ lệ protein/creatinin và calci/creatinin niệu; công thức máu, chức năng thận, gan, đông máu; siêu âm thận. Không đau thì tầm soát viêm cầu thận.",
+   "doc": "rch-haematuria",
+   "locator": "Haematuria › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:comp.ndt",
+   "section": "complications",
+   "text": "Cấp cứu tăng huyết áp, suy tim sung huyết, hội chứng thận hư, tổn thương thận cấp nặng và viêm cầu thận tiến triển nhanh.",
+   "warning": true,
+   "doc": "pmid-40650562",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:epi.np",
+   "section": "epidemiology",
+   "text": "Ở Nepal, trẻ trên 5 tuổi, nhất là 8 đến 11 tuổi và trẻ nam, bị nặng hơn; nhiễm khuẩn da là đường nhiễm liên cầu chính, không phải họng.",
+   "doc": "pmid-40119285",
+   "locator": "Abstract",
+   "quote": "Children over five years of age, particularly those aged 8 to 11 years and predominantly male, were more severely affected. […] pyoderma identified as the main route of preceding streptococcal infection rather than throat infection",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:etio.ndt",
+   "section": "etiology",
+   "text": "Viêm cầu thận cấp hậu nhiễm liên cầu do các chủng liên cầu tan máu beta nhóm A có khả năng gây viêm thận, sau nhiễm khuẩn họng hoặc da.",
+   "doc": "pmid-40650562",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:gap.np",
+   "section": "gaps",
+   "text": "Theo dõi quá ba tháng còn ít trong phần lớn nghiên cứu, nên khó dự đoán tỷ lệ hết protein niệu.",
+   "doc": "pmid-40119285",
+   "locator": "Results › Outcomes of APSGN and PIGN",
+   "quote": "the limited long-term follow-up beyond three months in most studies makes it difficult to predict the overall resolution rate of proteinuria",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:lab.np",
+   "section": "labs",
+   "text": "Trong các nghiên cứu ở Nepal: ASO dương tính ở 34–72,7% bệnh nhân, C3 giảm ở 61,9–100%, đái máu ở 67–100%.",
+   "doc": "pmid-40119285",
+   "locator": "Abstract",
+   "quote": "The anti-streptolysin O titre was positive in 34-72.7% of patients, while complement C3 levels were depressed in 61.9-100% of cases. Urinalysis showed haematuria in 67-100% of patients",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:patho.ndt",
+   "section": "pathogenesis",
+   "text": "Phức hợp miễn dịch hoạt hóa bổ thể theo đường thay thế, gây viêm cầu thận và tổn thương thận.",
+   "doc": "pmid-40650562",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:imm.np",
+   "section": "pharm",
+   "dimension": "immunosuppression",
+   "text": "Trong các nghiên cứu ở Nepal, chỉ một số ít bệnh nhân cần thuốc ức chế miễn dịch hoặc điều trị thay thế thận.",
+   "doc": "pmid-40119285",
+   "locator": "Results › Treatment pattern of APSGN",
+   "quote": "only a small percentage of patients needed kidney replacement therapy. […] Immunosuppressive medications (primarily corticosteroids and one patient received cyclophosphamide) were required in only a few patients",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:prev.ndt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Phòng nhiễm liên cầu ở họng và da, cùng với chẩn đoán và điều trị sớm, là nền tảng xử trí.",
+   "doc": "pmid-40650562",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:prog.ndt",
+   "section": "prognosis",
+   "text": "Phần lớn hồi phục hoàn toàn. Protein niệu kéo dài, tăng huyết áp hoặc tiến triển bệnh thận mạn có thể cần theo dõi lâu dài.",
+   "doc": "pmid-40650562",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:sign.np",
+   "section": "signs",
+   "text": "Biểu hiện kinh điển: phù, tăng huyết áp, đái máu đại thể và thiểu niệu.",
+   "doc": "pmid-40119285",
+   "locator": "Abstract",
+   "quote": "The classical manifestations were oedema, hypertension, gross haematuria, and oliguria",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:bx.ndt",
+   "section": "workup",
+   "dimension": "biopsy",
+   "text": "Hiếm khi cần sinh thiết; chủ yếu khi chẩn đoán chưa rõ, viêm cầu thận tiến triển nhanh hoặc diễn biến không điển hình.",
+   "doc": "pmid-40650562",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Các nguồn thống nhất: không sinh thiết thường quy, dành cho ca không điển hình hoặc tiến triển nhanh.",
+   "dim": "biopsy"
+  },
+  {
+   "vi": "Hướng dẫn châu Á chỉ gợi ý ức chế miễn dịch cho thể liềm hoặc tiến triển nhanh; dữ liệu Nepal cho thấy ít bệnh nhân cần đến.",
+   "dim": "immunosuppression"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "slug": "lien-cau-a",
+   "kind": "PATHOGEN",
+   "vi": "Liên cầu nhóm A",
+   "en": "Group A Streptococcus",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "phu",
+   "kind": "SIGN",
+   "vi": "Phù",
+   "en": "Edema",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "dai-mau",
+   "kind": "SIGN",
+   "vi": "Đái máu",
+   "en": "Haematuria",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tang-huyet-ap",
+   "kind": "DISEASE",
+   "vi": "Tăng huyết áp trẻ em",
+   "en": "Hypertension in children",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "slug": "protein-nieu",
+   "kind": "LAB",
+   "vi": "Protein niệu",
+   "en": "Proteinuria",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "slug": "bo-the-c3",
+   "kind": "BIOMARKER",
+   "vi": "Bổ thể C3",
+   "en": "Complement C3",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "suy-tim",
+   "kind": "DISEASE",
+   "vi": "Suy tim",
+   "en": "Heart failure",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "viem-da-co-dia",
+   "kind": "DISEASE",
+   "vi": "Viêm da cơ địa",
+   "en": "Atopic dermatitis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "thuy-dau",
+   "kind": "DISEASE",
+   "vi": "Thủy đậu",
+   "en": "Chickenpox",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  }
+ ]
+}

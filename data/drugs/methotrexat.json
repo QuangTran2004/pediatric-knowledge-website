@@ -1,0 +1,46 @@
+{
+ "slug": "methotrexat",
+ "name_vi": "Methotrexat",
+ "name_en": "Methotrexate",
+ "class_vi": "Kháng folat",
+ "group": "Ung thư",
+ "group_order": 15,
+ "high_alert": true,
+ "high_alert_basis": "Thuốc độc tế bào, gây độc cho phôi thai: chỉ chuyên khoa kê đơn. Trang này không hiển thị liều hóa trị.",
+ "label": "spl-346ec9ce-dc98-4a55-b55e-d3af11f2d703",
+ "claims": [
+  {
+   "key": "drug:methotrexat:moni1",
+   "section": "drug_monitoring",
+   "text": "Liều từ 500 mg/m² trở lên phải giải cứu bằng leucovorin.",
+   "warning": true,
+   "doc": "spl-346ec9ce-dc98-4a55-b55e-d3af11f2d703",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Monitoring and Concomitant Therapies for Intermediate- and High-Dose Regimens",
+   "quote": "Administer leucovorin rescue in patients receiving Methotrexate Injection doses of 500 mg/m^2 or greater (e.g., high-dose).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:methotrexat:neon0",
+   "section": "drug_neonatal",
+   "text": "Trẻ sơ sinh, trẻ nhẹ cân và mọi trường hợp tiêm nội tủy: chỉ dùng chế phẩm không có chất bảo quản.",
+   "warning": true,
+   "doc": "spl-346ec9ce-dc98-4a55-b55e-d3af11f2d703",
+   "locator": "WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, BENZYL ALCOHOL TOXICITY, and OTHER SERIOUS ADVERSE REACTIONS",
+   "quote": "Use only preservative-free Methotrexate Injection for treatment of neonates or low birth weight infants and for intrathecal use.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:methotrexat:prec2",
+   "section": "drug_precaution",
+   "text": "Có thể gây độc cho phôi thai, kể cả thai chết.",
+   "warning": true,
+   "doc": "spl-346ec9ce-dc98-4a55-b55e-d3af11f2d703",
+   "locator": "WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS, BENZYL ALCOHOL TOXICITY, and OTHER SERIOUS ADVERSE REACTIONS",
+   "quote": "Methotrexate Injection can cause embryo-fetal toxicity, including fetal death.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

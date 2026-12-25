@@ -1,0 +1,80 @@
+{
+ "slug": "esomeprazol",
+ "name_vi": "Esomeprazol",
+ "name_en": "Esomeprazole",
+ "class_vi": "Ức chế bơm proton",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "label": "spl-f4853677-1622-4037-688b-fdf533a11d96",
+ "doses": [
+  {
+   "key": "esomeprazol:a12",
+   "indication": "Trào ngược dạ dày thực quản có triệu chứng",
+   "route": "Uống",
+   "age_min_days": 4383,
+   "age_max_days": 6574,
+   "age": "12–17 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 20,
+   "high": 20,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Dùng 4 tuần; liều cố định.",
+   "doc": "spl-f4853677-1622-4037-688b-fdf533a11d96",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage in Pediatric Patients by Indication",
+   "quote": "Treatment of Symptomatic GERD | 12 years to 17 years | NEXIUM delayed-release capsules or NEXIUM for delayed-release oral suspension: 20 mg once daily | 4 weeks",
+   "quote_lang": "en"
+  },
+  {
+   "key": "esomeprazol:a1",
+   "indication": "Trào ngược dạ dày thực quản có triệu chứng",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 4382,
+   "age": "1–11 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Dùng đến 8 tuần; chưa nghiên cứu liều trên 1 mg/kg/ngày.",
+   "doc": "spl-f4853677-1622-4037-688b-fdf533a11d96",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage in Pediatric Patients by Indication",
+   "quote": "Healing of EE | 1 year to 11 yearsDosages over 1 mg/kg/day have not been studied | NEXIUM for delayed-release oral suspension: Less than 20 kg 10 mg once daily 20 kg and greater 10 mg or 20 mg once daily | 8 weeks […] Treatment of Symptomatic GERD | 1 year to 11 years | NEXIUM for delayed-release oral suspension: 10 mg once daily1 | Up to 8 weeks",
+   "quote_lang": "en"
+  },
+  {
+   "key": "esomeprazol:ee12",
+   "indication": "Viêm thực quản trợt",
+   "route": "Uống",
+   "age_min_days": 4383,
+   "age_max_days": 6574,
+   "age": "12–17 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 20,
+   "high": 40,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Dùng 4–8 tuần; liều cố định.",
+   "doc": "spl-f4853677-1622-4037-688b-fdf533a11d96",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage in Pediatric Patients by Indication",
+   "quote": "Healing of EE | 12 years to 17 years | NEXIUM delayed-release capsules or NEXIUM for delayed-release oral suspension: 20 mg or 40 mg once daily | 4 to 8 Weeks",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:esomeprazol:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Viêm thực quản trợt do trào ngược ở trẻ 1 tháng đến dưới 1 tuổi: 3–5 kg dùng 2,5 mg, trên 5 đến 7,5 kg dùng 5 mg, mỗi ngày một lần.",
+   "doc": "spl-f4853677-1622-4037-688b-fdf533a11d96",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage in Pediatric Patients by Indication",
+   "quote": "Treatment of EE due to Acid-Mediated GERD | 1 month to less than 1 yearDosages over 1.33 mg/kg/day have not been studied | NEXIUM for delayed-release oral suspension: 3 kg to 5 kg 2.5 mg once daily Greater than 5 kg to 7.5 kg 5 mg once daily Greater than 7.5 kg to 12 kg 10 mg once daily | Up to 6 weeks",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

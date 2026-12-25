@@ -1,0 +1,63 @@
+{
+ "slug": "phu-phoi-cap",
+ "kind": "COMPLICATION",
+ "name_vi": "Phù phổi cấp",
+ "name_en": "Pulmonary edema",
+ "synonyms_en": [
+  "pulmonary oedema"
+ ],
+ "specialties": [
+  "hoi-suc-nhi",
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "phu-phoi-cap:ab154301",
+   "section": "definition",
+   "text": "Ứ dịch bất thường ở kẽ phổi và phế nang, giảm trao đổi khí, gây khó thở và giảm oxy máu từ nhẹ đến đe dọa tính mạng.",
+   "warning": true,
+   "doc": "pmid-32491543",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu-phoi-cap:ab15436",
+   "section": "pharm",
+   "dimension": "diuretic",
+   "text": "Phù phổi do tim đáp ứng với thuốc giãn mạch, lợi tiểu và thông khí không xâm nhập (câu trích không nêu liều).",
+   "doc": "pmid-32491543",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "tay-chan-mieng",
+   "kind": "DISEASE",
+   "vi": "Bệnh tay chân miệng",
+   "en": "Hand, foot and mouth disease",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "viem-co-tim",
+   "kind": "DISEASE",
+   "vi": "Viêm cơ tim",
+   "en": "Myocarditis",
+   "curated": true
+  }
+ ]
+}

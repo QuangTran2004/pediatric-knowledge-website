@@ -1,0 +1,79 @@
+{
+ "slug": "cafein-citrat",
+ "name_vi": "Cafein citrat",
+ "name_en": "Caffeine citrate",
+ "synonyms_en": [
+  "cafein",
+  "caffeine"
+ ],
+ "class_vi": "Kích thích hô hấp nhóm methylxanthin",
+ "group": "Sơ sinh",
+ "group_order": 12,
+ "high_alert": true,
+ "high_alert_basis": "Liều ở đây tính theo cafein citrat. Cafein base chỉ bằng một nửa: nhầm dạng là sai gấp đôi.",
+ "label": "spl-21489401-f2a7-47d3-897a-4b7efa04dd7a",
+ "doses": [
+  {
+   "key": "cafein-citrat:load",
+   "indication": "Cơn ngừng thở ở trẻ đẻ non – liều nạp",
+   "route": "Truyền tĩnh mạch trong 30 phút",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 60,
+   "age": "Trẻ đẻ non",
+   "basis": "PER_DOSE",
+   "low": 20,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_note": "Một liều nạp; nguồn không nêu trần khác.",
+   "doc": "spl-21489401-f2a7-47d3-897a-4b7efa04dd7a",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Dose of Caffeine Citrate mg/kg | Route | Frequency […] Loading Dose | 1 mL/kg | 20 mg/kg | Intravenous* (over 30 minutes) | One time",
+   "quote_lang": "en"
+  },
+  {
+   "key": "cafein-citrat:main",
+   "indication": "Cơn ngừng thở ở trẻ đẻ non – duy trì",
+   "route": "Truyền tĩnh mạch trong 10 phút, uống",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 60,
+   "age": "Trẻ đẻ non, bắt đầu sau liều nạp",
+   "basis": "PER_DOSE",
+   "low": 5,
+   "high": 5,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Nguồn không nêu trần khác.",
+   "doc": "spl-21489401-f2a7-47d3-897a-4b7efa04dd7a",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "Maintenance Dose | 0.25 mL/kg | 5 mg/kg | Intravenous* (over 10 minutes) or Orally | Every 24 hours",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:cafein-citrat:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với bất kỳ thành phần nào.",
+   "warning": true,
+   "doc": "spl-21489401-f2a7-47d3-897a-4b7efa04dd7a",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Caffeine Citrate Injection is contraindicated in patients who have demonstrated hypersensitivity to any of its components.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:cafein-citrat:base",
+   "section": "drug_dosing_note",
+   "text": "20 mg cafein citrat tương đương 10 mg cafein base.",
+   "warning": true,
+   "doc": "spl-21489401-f2a7-47d3-897a-4b7efa04dd7a",
+   "locator": "DESCRIPTION",
+   "quote": "Each mL contains 20 mg caffeine citrate (equivalent to 10 mg of caffeine base)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

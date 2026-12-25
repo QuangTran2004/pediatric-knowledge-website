@@ -1,0 +1,53 @@
+{
+ "slug": "fluoxetin",
+ "name_vi": "Fluoxetin",
+ "name_en": "Fluoxetine",
+ "class_vi": "Ức chế tái thu hồi serotonin",
+ "group": "Tâm thần",
+ "group_order": 17,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo tăng ý nghĩ và hành vi tự sát ở trẻ em và người trẻ.",
+ "label": "spl-a408c325-d2d5-4e88-85ce-96913eb58183",
+ "doses": [
+  {
+   "key": "fluoxetin:mdd",
+   "indication": "Trầm cảm nặng, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 2922,
+   "age_max_days": 6574,
+   "age": "Từ 8 tuổi",
+   "basis": "FIXED_PER_DAY",
+   "low": 10,
+   "high": 20,
+   "unit": "mg",
+   "max_note": "Trẻ nhẹ cân: khởi đầu và liều đích có thể chỉ 10 mg/ngày.",
+   "doc": "spl-a408c325-d2d5-4e88-85ce-96913eb58183",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Major Depressive Disorder",
+   "quote": "Pediatric (children and adolescents)— Initiate Fluoxetine 10 mg/day or 20 mg/day. […] However, due to higher plasma levels in lower weight children, the starting and target dose in this group may be 10 mg/day.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:fluoxetin:prec0",
+   "section": "drug_precaution",
+   "text": "Thuốc chống trầm cảm làm tăng nguy cơ ý nghĩ và hành vi tự sát ở trẻ em, vị thành niên và người trẻ.",
+   "warning": true,
+   "doc": "spl-a408c325-d2d5-4e88-85ce-96913eb58183",
+   "locator": "WARNING: SUICIDAL THOUGHTS AND BEHAVIORS",
+   "quote": "Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and young adults in short-term studies.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:fluoxetin:prec1",
+   "section": "drug_precaution",
+   "text": "Hiệu quả trong trầm cảm nặng được chứng minh ở 315 trẻ ngoại trú từ 8 đến 18 tuổi.",
+   "doc": "spl-a408c325-d2d5-4e88-85ce-96913eb58183",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Use of fluoxetine in children- The efficacy of fluoxetine for the treatment of Major Depressive Disorder was demonstrated in two 8- to 9-week placebo-controlled clinical trials with 315 pediatric outpatients ages 8 to ≤ 18 [see Clinical Studies (14.1)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

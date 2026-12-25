@@ -1,0 +1,53 @@
+{
+ "slug": "khang-sinh-tinh-mach",
+ "kind": "TREATMENT",
+ "name_vi": "Kháng sinh đường tĩnh mạch",
+ "name_en": "Intravenous antibiotics",
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "duoc-lam-sang-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "khang-sinh-tinh-mach:gp1",
+   "section": "pharm",
+   "text": "Viêm thận bể thận ở trẻ dưới 1 tuổi: nhập viện, kháng sinh tĩnh mạch trên 3 ngày, hết sốt thì chuyển đường uống 11 ngày, tổng cộng 14 ngày.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 422 · TIẾP CẬN CHẨN ĐOÁN › 8. ĐIỀU TRỊ",
+   "page": 422,
+   "quote": "Trẻ dưới 1 tuổi: Nhập viện, điều trị kháng sinh tĩnh mạch > 3 ngày, hết sốt điều trị kháng sinh đường uống 11 ngày (tổng cộng 14 ngày)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khang-sinh-tinh-mach:gp2",
+   "section": "pharm",
+   "text": "Viêm nội tâm mạc nhiễm khuẩn: phối hợp kháng sinh diệt khuẩn theo kháng sinh đồ, đường tĩnh mạch, kéo dài 4–6 tuần.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 307 · VIÊM NỘI TÂM MẠC NHIỄM TRÙNG › 4. ĐIỀU TRỊ",
+   "page": 307,
+   "quote": "Cần phải dùng kháng sinh phối hợp, diệt khuẩn, thích hợp với vi khuẩn gây bệnh theo kháng sinh đồ, đường tĩnh mạch, kéo dài từ 4 đến 6 tuần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 427,
+   "to": 434
+  }
+ ]
+}

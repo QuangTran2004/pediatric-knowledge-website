@@ -1,0 +1,518 @@
+{
+ "slug": "hoi-chung-silver-russell",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Silver-Russell",
+ "name_en": "Silver-Russell syndrome",
+ "synonyms_en": [
+  "Silver-Russell dwarfism"
+ ],
+ "rare": true,
+ "specialties": [
+  "di-truyen-hoc-gen",
+  "benh-hiem",
+  "tang-truong-phat-trien"
+ ],
+ "codes": {
+  "orpha": "813",
+  "omim": [
+   "180860",
+   "616489",
+   "312780"
+  ],
+  "icd10": [
+   "Q87.1"
+  ],
+  "mesh": [
+   "D056730"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 1 000 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "1.0",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:16128241"
+   ]
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:16128241"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-5 / 10 000",
+   "value": "15.5",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.7",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Antenatal",
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Not applicable",
+  "Autosomal dominant"
+ ],
+ "definition": "A rare imprinting disorder, characterized by fetal growth restriction with no catch-up associated with feeding anomalies and dysmorphic features.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-silver-russell:ab14990",
+   "section": "clinical",
+   "text": "Chậm tăng trưởng trong tử cung, sinh ra nhỏ so với tuổi thai, đầu tương đối to.",
+   "doc": "pmid-20301499",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:ab14991",
+   "section": "clinical",
+   "text": "Sau sinh tiếp tục chậm lớn, có thể chênh lệch chiều dài chi và khó nuôi dưỡng.",
+   "doc": "pmid-20301499",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:ab149913",
+   "section": "nonpharm",
+   "dimension": "preferred_treatment",
+   "text": "Cần theo dõi đa chuyên khoa và can thiệp sớm, gồm chuyển nội tiết sớm.",
+   "doc": "pmid-20301499",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-silver-russell:ab149925",
+   "section": "warning",
+   "dimension": "hypoglycaemia",
+   "text": "Tránh nhịn ăn kéo dài ở trẻ nhỏ vì nguy cơ hạ đường huyết; tránh phẫu thuật chưa cần thiết khi có thể.",
+   "warning": true,
+   "doc": "pmid-20301499",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002650",
+   "kind": "PHENOTYPE",
+   "vi": "Vẹo cột sống",
+   "en": "Scoliosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000826",
+   "kind": "PHENOTYPE",
+   "en": "Precocious puberty",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002360",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn giấc ngủ",
+   "en": "Sleep abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002019",
+   "kind": "PHENOTYPE",
+   "vi": "Táo bón",
+   "en": "Constipation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000975",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng tiết mồ hôi",
+   "en": "Hyperhidrosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tuổi xương",
+   "en": "Delayed skeletal maturation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004322",
+   "kind": "PHENOTYPE",
+   "vi": "Tầm vóc thấp",
+   "en": "Short stature",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002020",
+   "kind": "PHENOTYPE",
+   "vi": "Trào ngược dạ dày thực quản",
+   "en": "Gastroesophageal reflux",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001256",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ nhẹ",
+   "en": "Intellectual disability, mild",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011968",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuôi ăn",
+   "en": "Feeding difficulties",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003199",
+   "kind": "PHENOTYPE",
+   "en": "Decreased muscle mass",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001626",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the cardiovascular system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011220",
+   "kind": "PHENOTYPE",
+   "vi": "Trán dô",
+   "en": "Prominent forehead",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001270",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm vận động",
+   "en": "Motor delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008897",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tăng trưởng sau sinh",
+   "en": "Postnatal growth retardation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000028",
+   "kind": "PHENOTYPE",
+   "vi": "Tinh hoàn không xuống bìu",
+   "en": "Cryptorchidism",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001511",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển trong tử cung",
+   "en": "Intrauterine growth retardation",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001531",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn ở trẻ nhũ nhi",
+   "en": "Failure to thrive in infancy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000369",
+   "kind": "PHENOTYPE",
+   "vi": "Tai đóng thấp",
+   "en": "Low-set ears",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001513",
+   "kind": "PHENOTYPE",
+   "vi": "Béo phì",
+   "en": "Obesity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000347",
+   "kind": "PHENOTYPE",
+   "vi": "Cằm nhỏ",
+   "en": "Micrognathia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000855",
+   "kind": "PHENOTYPE",
+   "en": "Insulin resistance",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000729",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi tự kỷ",
+   "en": "Autistic behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004326",
+   "kind": "PHENOTYPE",
+   "vi": "Suy kiệt",
+   "en": "Cachexia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000678",
+   "kind": "PHENOTYPE",
+   "en": "Dental crowding",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000358",
+   "kind": "PHENOTYPE",
+   "vi": "Tai xoay sau",
+   "en": "Posteriorly rotated ears",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004209",
+   "kind": "PHENOTYPE",
+   "vi": "Ngón út cong",
+   "en": "Clinodactyly of the 5th finger",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002714",
+   "kind": "PHENOTYPE",
+   "en": "Downturned corners of mouth",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001852",
+   "kind": "PHENOTYPE",
+   "en": "Sandal gap",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000047",
+   "kind": "PHENOTYPE",
+   "vi": "Lỗ tiểu lệch thấp",
+   "en": "Hypospadias",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008734",
+   "kind": "PHENOTYPE",
+   "en": "Decreased testicular size",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012412",
+   "kind": "PHENOTYPE",
+   "en": "Premature adrenarche",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000079",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the urinary system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001620",
+   "kind": "PHENOTYPE",
+   "en": "Abnormally high-pitched voice",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000233",
+   "kind": "PHENOTYPE",
+   "en": "Thin vermilion border",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000957",
+   "kind": "PHENOTYPE",
+   "vi": "Dát cà phê sữa",
+   "en": "Cafe-au-lait spot",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000325",
+   "kind": "PHENOTYPE",
+   "vi": "Mặt tam giác",
+   "en": "Triangular face",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000592",
+   "kind": "PHENOTYPE",
+   "en": "Blue sclerae",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100559",
+   "kind": "PHENOTYPE",
+   "en": "Lower limb asymmetry",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000142",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the vagina",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001622",
+   "kind": "PHENOTYPE",
+   "vi": "Đẻ non",
+   "en": "Premature birth",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000270",
+   "kind": "PHENOTYPE",
+   "en": "Delayed cranial suture closure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100555",
+   "kind": "PHENOTYPE",
+   "en": "Asymmetric growth",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100560",
+   "kind": "PHENOTYPE",
+   "en": "Upper limb asymmetry",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008935",
+   "kind": "PHENOTYPE",
+   "en": "Generalized neonatal hypotonia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000032",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of male external genitalia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001988",
+   "kind": "PHENOTYPE",
+   "en": "Recurrent hypoglycemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008364",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the calcaneus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011844",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal appendicular skeleton morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004482",
+   "kind": "PHENOTYPE",
+   "en": "Relative macrocephaly",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010782",
+   "kind": "PHENOTYPE",
+   "en": "Shoulder dimple",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005484",
+   "kind": "PHENOTYPE",
+   "en": "Secondary microcephaly",
+   "frequency": "Occasional (29-5%)"
+  }
+ ]
+}

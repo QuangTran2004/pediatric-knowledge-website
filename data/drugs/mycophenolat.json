@@ -1,0 +1,74 @@
+{
+ "slug": "mycophenolat",
+ "name_vi": "Mycophenolat mofetil",
+ "name_en": "Mycophenolate",
+ "class_vi": "Ức chế miễn dịch",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "high_alert": true,
+ "high_alert_basis": "Gây sẩy thai và dị tật bẩm sinh.",
+ "label": "spl-37241e87-4af4-4dc3-a1aa-ea6f20d8dc40",
+ "doses": [
+  {
+   "key": "mycophenolat:bytlu",
+   "indication": "Viêm thận lupus",
+   "route": "Uống, mỗi 12 giờ",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 600,
+   "high": 600,
+   "unit": "mg/m2",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_single": 1000,
+   "max_unit": "mg",
+   "max_note": "Tối đa 1 g mỗi 12 giờ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 434 · BỆNH LUPUS ĐỎ HỆ THỐNG Ở TRẺ EM › 4. ĐIỀU TRỊ › 4.2. Điều trị tổn thương ngoài thận:",
+   "page": 434,
+   "quote": "Mycophenolate mofetil (MPA) […] Liều: 600mg/m2/12 giờ (15-23 mg/kg/12 giờ) x 2 lần /ngày […] Tối đa 1g/12 giờ",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "mycophenolat:nhitw",
+   "indication": "Viêm gan tự miễn kháng trị",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 347 · VIÊM GAN TỰ MIỄN Ở TRẺ EM › 4. ĐIỀU TRI ̣ › 4.2. Điều tri c̣ u ̣ thể › 4.2.2. Phác đồ thay thế",
+   "page": 347
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:mycophenolat:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Ghép thận từ 3 tháng tuổi, tính theo diện tích da: 600 mg/m² ngày hai lần, tổng không quá 2 g mỗi ngày.",
+   "doc": "spl-37241e87-4af4-4dc3-a1aa-ea6f20d8dc40",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosage Recommendations for Kidney Transplant Patients",
+   "quote": "The recommended dosage of CELLCEPT oral suspension for pediatric kidney transplant patients 3 months and older is 600 mg/m^2, administered twice daily (maximum total daily dose of 2 g or 10 mL of the oral suspension).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:mycophenolat:prec1",
+   "section": "drug_precaution",
+   "text": "Dùng khi mang thai làm tăng sẩy thai ba tháng đầu và dị tật bẩm sinh.",
+   "warning": true,
+   "doc": "spl-37241e87-4af4-4dc3-a1aa-ea6f20d8dc40",
+   "locator": "WARNING: EMBRYOFETAL TOXICITY, MALIGNANCIES and SERIOUS INFECTIONS",
+   "quote": "Use during pregnancy is associated with increased risks of first trimester pregnancy loss and congenital malformations.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

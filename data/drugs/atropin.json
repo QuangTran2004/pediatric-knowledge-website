@@ -1,0 +1,41 @@
+{
+ "slug": "atropin",
+ "name_vi": "Atropin",
+ "name_en": "Atropine",
+ "class_vi": "Kháng cholinergic",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "label": "spl-ad8916e7-206e-409e-2582-30d072845dd4",
+ "doses": [
+  {
+   "key": "atropin:iv",
+   "indication": "Ức chế tác dụng muscarinic nặng",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 30,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.01,
+   "high": 0.03,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần theo mg cho trẻ em.",
+   "doc": "spl-ad8916e7-206e-409e-2582-30d072845dd4",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Pediatric Dosage",
+   "quote": "Usual initial dose is 0.01 to 0.03 mg/kg.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:atropin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Liều cho trẻ em chưa được nghiên cứu đầy đủ; khuyến cáo không dựa trên thử nghiệm lâm sàng.",
+   "warning": true,
+   "doc": "spl-ad8916e7-206e-409e-2582-30d072845dd4",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Pediatric Dosage",
+   "quote": "Dosing in pediatric populations has not been well studied. […] Recommendations for use in pediatric patients are not based on clinical trials.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

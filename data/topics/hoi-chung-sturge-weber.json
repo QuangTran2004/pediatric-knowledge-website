@@ -1,0 +1,468 @@
+{
+ "slug": "hoi-chung-sturge-weber",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Sturge-Weber",
+ "name_en": "Sturge-Weber syndrome",
+ "synonyms_en": [
+  "Encephalofacial angiomatosis",
+  "Sturge-Weber-Krabbe syndrome",
+  "Sturge-Weber-Dimitri syndrome",
+  "Encephalotrigeminal angiomatosis",
+  "Sturge-Weber-Krabbe angiomatosis"
+ ],
+ "abbreviations": [
+  "SWS"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "3205",
+  "omim": [
+   "185300"
+  ],
+  "icd10": [
+   "Q85.8"
+  ],
+  "mesh": [
+   "D013341"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "3.5",
+   "where": "Europe",
+   "sources": [
+    "PMID:24275166"
+   ]
+  }
+ ],
+ "onset": [
+  "Neonatal",
+  "Antenatal"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare congenital neurocutaneous syndrome defined by a facial capillary malformation or port-wine birthmark (PWB) associated with cerebral and ocular ipsilateral vascular malformations in most of the cases resulting in variable ocular and neurological complications.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-sturge-weber:ab37970",
+   "section": "definition",
+   "text": "Hội chứng thần kinh – da hiếm gặp với u mạch ở mặt, đám rối mạch mạc và màng mềm.",
+   "doc": "pmid-29083797",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-sturge-weber:ab37975",
+   "section": "treatment_goals",
+   "dimension": "supportive",
+   "text": "Chưa có điều trị khỏi; chủ yếu điều trị triệu chứng, gồm thuốc chống co giật.",
+   "doc": "pmid-29083797",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000256",
+   "kind": "PHENOTYPE",
+   "vi": "Đầu to",
+   "en": "Macrocephaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002514",
+   "kind": "PHENOTYPE",
+   "vi": "Vôi hóa não",
+   "en": "Cerebral calcification",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002015",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuốt",
+   "en": "Dysphagia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002360",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn giấc ngủ",
+   "en": "Sleep abnormality",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001347",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng phản xạ gân xương",
+   "en": "Hyperreflexia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000238",
+   "kind": "PHENOTYPE",
+   "vi": "Não úng thủy",
+   "en": "Hydrocephalus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000708",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi bất thường",
+   "en": "Atypical behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000689",
+   "kind": "PHENOTYPE",
+   "en": "Dental malocclusion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000212",
+   "kind": "PHENOTYPE",
+   "vi": "Phì đại lợi",
+   "en": "Gingival overgrowth",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm nói",
+   "en": "Delayed speech and language development",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000648",
+   "kind": "PHENOTYPE",
+   "vi": "Teo gai thị",
+   "en": "Optic atrophy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000618",
+   "kind": "PHENOTYPE",
+   "vi": "Mù",
+   "en": "Blindness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012469",
+   "kind": "PHENOTYPE",
+   "en": "Infantile spasms",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004936",
+   "kind": "PHENOTYPE",
+   "en": "Venous thrombosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002315",
+   "kind": "PHENOTYPE",
+   "vi": "Đau đầu",
+   "en": "Headache",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001297",
+   "kind": "PHENOTYPE",
+   "vi": "Đột quỵ",
+   "en": "Stroke",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002204",
+   "kind": "PHENOTYPE",
+   "en": "Pulmonary embolism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000486",
+   "kind": "PHENOTYPE",
+   "vi": "Lác",
+   "en": "Strabismus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007018",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn tăng động giảm chú ý",
+   "en": "Attention deficit hyperactivity disorder",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012758",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển thần kinh",
+   "en": "Neurodevelopmental delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000572",
+   "kind": "PHENOTYPE",
+   "vi": "Mất thị lực",
+   "en": "Visual loss",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000541",
+   "kind": "PHENOTYPE",
+   "en": "Retinal detachment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008046",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal retinal vascular morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002120",
+   "kind": "PHENOTYPE",
+   "vi": "Teo vỏ não",
+   "en": "Cerebral cortical atrophy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000729",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi tự kỷ",
+   "en": "Autistic behavior",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000524",
+   "kind": "PHENOTYPE",
+   "en": "Conjunctival telangiectasia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001131",
+   "kind": "PHENOTYPE",
+   "en": "Corneal dystrophy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012019",
+   "kind": "PHENOTYPE",
+   "en": "Lens luxation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000501",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng nhãn áp",
+   "en": "Glaucoma",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000612",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết mống mắt",
+   "en": "Iris coloboma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000504",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of vision",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001100",
+   "kind": "PHENOTYPE",
+   "en": "Heterochromia iridis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000557",
+   "kind": "PHENOTYPE",
+   "en": "Buphthalmos",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011787",
+   "kind": "PHENOTYPE",
+   "en": "Central hypothyroidism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034323",
+   "kind": "PHENOTYPE",
+   "en": "Reduced circulating growth hormone concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100774",
+   "kind": "PHENOTYPE",
+   "en": "Hyperostosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100659",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the cerebral vasculature",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002308",
+   "kind": "PHENOTYPE",
+   "en": "Chiari malformation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005306",
+   "kind": "PHENOTYPE",
+   "en": "Capillary hemangioma",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000610",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal choroid morphology",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000364",
+   "kind": "PHENOTYPE",
+   "en": "Hearing abnormality",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100761",
+   "kind": "PHENOTYPE",
+   "en": "Visceral angiomatosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009926",
+   "kind": "PHENOTYPE",
+   "en": "Epiphora",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001123",
+   "kind": "PHENOTYPE",
+   "en": "Visual field defect",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200026",
+   "kind": "PHENOTYPE",
+   "en": "Ocular pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007872",
+   "kind": "PHENOTYPE",
+   "en": "Choroidal hemangioma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012222",
+   "kind": "PHENOTYPE",
+   "en": "Arachnoid hemangiomatosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012377",
+   "kind": "PHENOTYPE",
+   "en": "Hemianopia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000996",
+   "kind": "PHENOTYPE",
+   "en": "Facial capillary hemangioma",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-gnaq",
+   "kind": "GENE",
+   "en": "GNAQ"
+  }
+ ]
+}

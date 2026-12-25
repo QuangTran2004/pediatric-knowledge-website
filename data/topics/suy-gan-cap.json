@@ -1,0 +1,491 @@
+{
+ "slug": "suy-gan-cap",
+ "kind": "DISEASE",
+ "name_vi": "Suy gan cấp",
+ "name_en": "Acute liver failure",
+ "synonyms_en": [
+  "Acute hepatic failure",
+  "fulminant hepatic failure",
+  "pediatric acute liver failure"
+ ],
+ "abbreviations": [
+  "PALF"
+ ],
+ "rare": true,
+ "specialties": [
+  "gan-mat-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {
+  "orpha": "90062",
+  "icd10": [
+   "K72.0"
+  ],
+  "mesh": [
+   "D017114"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "20.0",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Adult",
+  "Adolescent",
+  "Childhood",
+  "Infancy",
+  "Elderly"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare hepatic disease characterized by acute onset of severe liver dysfunction without evidence of underlying chronic liver disease. Patients present with nonspecific symptoms like jaundice, upper right abdominal pain, nausea, vomiting, pruritus, fatigue, and fever. The condition may rapidly progress to hepatic encephalopathy, coagulopathy, and life-threatening multiorgan failure. Liver biopsy typically shows massive hepatic necrosis.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "suy-gan-cap:vn0",
+   "section": "prognosis",
+   "text": "Suy gan cấp (SGC) ở trẻ em hiếm gặp song thường nặng và có nguy cơ tử vong cao.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 403",
+   "page": 403,
+   "quote": "Suy gan cấp (SGC) ở trẻ em hiếm gặp song thường nặng và có nguy cơ tử vong cao",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-gan-cap:ab39960",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Suy chức năng gan nhanh trong vòng 26 tuần ở người không có bệnh gan hay xơ gan từ trước.",
+   "warning": true,
+   "doc": "pmid-29493996",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-gan-cap:ab39963",
+   "section": "etiology",
+   "text": "Thể tối cấp thường do viêm gan A, E, ngộ độc paracetamol hoặc thiếu máu gan, nguy cơ phù não cao hơn.",
+   "warning": true,
+   "doc": "pmid-29493996",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000712",
+   "kind": "PHENOTYPE",
+   "en": "Emotional lability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002615",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ huyết áp",
+   "en": "Hypotension",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001251",
+   "kind": "PHENOTYPE",
+   "vi": "Thất điều",
+   "en": "Ataxia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000716",
+   "kind": "PHENOTYPE",
+   "vi": "Trầm cảm",
+   "en": "Depression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002516",
+   "kind": "PHENOTYPE",
+   "en": "Increased intracranial pressure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002013",
+   "kind": "PHENOTYPE",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002910",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng men gan",
+   "en": "Elevated circulating hepatic transaminase concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001943",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ đường huyết",
+   "en": "Hypoglycemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008151",
+   "kind": "PHENOTYPE",
+   "en": "Prolonged prothrombin time",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001919",
+   "kind": "PHENOTYPE",
+   "en": "Acute kidney injury",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002625",
+   "kind": "PHENOTYPE",
+   "en": "Deep venous thrombosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000952",
+   "kind": "PHENOTYPE",
+   "vi": "Vàng da",
+   "en": "Jaundice",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001350",
+   "kind": "PHENOTYPE",
+   "en": "Slurred speech",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000713",
+   "kind": "PHENOTYPE",
+   "en": "Agitation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002018",
+   "kind": "PHENOTYPE",
+   "vi": "Buồn nôn",
+   "en": "Nausea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001259",
+   "kind": "PHENOTYPE",
+   "vi": "Hôn mê",
+   "en": "Coma",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001289",
+   "kind": "PHENOTYPE",
+   "vi": "Lú lẫn",
+   "en": "Confusion",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012115",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm gan",
+   "en": "Hepatitis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002014",
+   "kind": "PHENOTYPE",
+   "vi": "Tiêu chảy",
+   "en": "Diarrhea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001298",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh não",
+   "en": "Encephalopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002793",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pattern of respiration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001987",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng amoniac máu",
+   "en": "Hyperammonemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002239",
+   "kind": "PHENOTYPE",
+   "vi": "Xuất huyết tiêu hóa",
+   "en": "Gastrointestinal hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002311",
+   "kind": "PHENOTYPE",
+   "en": "Incoordination",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000978",
+   "kind": "PHENOTYPE",
+   "vi": "Dễ bầm tím",
+   "en": "Bruising susceptibility",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000988",
+   "kind": "PHENOTYPE",
+   "vi": "Phát ban",
+   "en": "Skin rash",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002170",
+   "kind": "PHENOTYPE",
+   "en": "Intracranial hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002329",
+   "kind": "PHENOTYPE",
+   "en": "Drowsiness",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000846",
+   "kind": "PHENOTYPE",
+   "en": "Adrenal insufficiency",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001892",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu bất thường",
+   "en": "Abnormal bleeding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031273",
+   "kind": "PHENOTYPE",
+   "en": "Shock",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003256",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the coagulation cascade",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002181",
+   "kind": "PHENOTYPE",
+   "en": "Cerebral edema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002614",
+   "kind": "PHENOTYPE",
+   "en": "Hepatic periportal necrosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001941",
+   "kind": "PHENOTYPE",
+   "en": "Acidosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002883",
+   "kind": "PHENOTYPE",
+   "en": "Hyperventilation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007021",
+   "kind": "PHENOTYPE",
+   "en": "Pain insensitivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002795",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal respiratory system physiology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012417",
+   "kind": "PHENOTYPE",
+   "en": "Hypocapnia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008321",
+   "kind": "PHENOTYPE",
+   "en": "Reduced factor X activity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031844",
+   "kind": "PHENOTYPE",
+   "en": "Euphoria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002605",
+   "kind": "PHENOTYPE",
+   "en": "Hepatic necrosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003225",
+   "kind": "PHENOTYPE",
+   "en": "Reduced coagulation factor V activity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030977",
+   "kind": "PHENOTYPE",
+   "en": "Increased factor VIII activity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008169",
+   "kind": "PHENOTYPE",
+   "en": "Reduced factor VII activity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001404",
+   "kind": "PHENOTYPE",
+   "en": "Hepatocellular necrosis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001948",
+   "kind": "PHENOTYPE",
+   "en": "Alkalosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "ngo-doc-paracetamol",
+   "kind": "DISEASE",
+   "vi": "Ngộ độc paracetamol",
+   "en": "Acetaminophen poisoning",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 403,
+   "to": 407
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 318,
+   "to": 323
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 349,
+   "to": 353
+  }
+ ]
+}

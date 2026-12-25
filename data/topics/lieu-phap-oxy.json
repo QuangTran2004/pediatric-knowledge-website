@@ -1,0 +1,75 @@
+{
+ "slug": "lieu-phap-oxy",
+ "kind": "TREATMENT",
+ "name_vi": "Liệu pháp oxy",
+ "name_en": "Oxygen therapy",
+ "synonyms_vi": [
+  "thở oxy"
+ ],
+ "synonyms_en": [
+  "supplemental oxygen"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "lieu-phap-oxy:ab90810",
+   "section": "treatment_goals",
+   "text": "Thiếu oxy có thể gây rối loạn đa cơ quan, tổn thương não hoặc ngừng tim.",
+   "warning": true,
+   "doc": "pmid-31869081",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lieu-phap-oxy:ab90816",
+   "section": "warning",
+   "text": "Dùng oxy không đúng có thể gây tác dụng phụ nặng, kể cả tăng tử vong.",
+   "warning": true,
+   "doc": "pmid-31869081",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "viem-thanh-khi-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm thanh khí phế quản cấp",
+   "en": "Croup",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  }
+ ]
+}

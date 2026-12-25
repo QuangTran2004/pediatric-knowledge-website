@@ -1,0 +1,344 @@
+{
+ "slug": "hoi-chung-lennox-gastaut",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Lennox-Gastaut",
+ "name_en": "Lennox-Gastaut syndrome",
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "2382",
+  "omim": [
+   "616346",
+   "618141",
+   "617113",
+   "615369"
+  ],
+  "icd10": [
+   "G40.4"
+  ],
+  "mesh": [
+   "D065768"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "15.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 1 000 000",
+   "value": "0.1",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Childhood",
+  "Infancy"
+ ],
+ "inheritance": [
+  "Not applicable",
+  "Multigenic/multifactorial",
+  "Autosomal dominant"
+ ],
+ "definition": "A rare, severe early-onset developmental epileptic encephalopathy characterized by the triad of intellectual impairment, multiple seizure types, and typical electroencephalography (EEG) abnormalities.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-lennox-gastaut:vnlc_41_42_43_44",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Ba đặc điểm chính: phối hợp nhiều dạng co giật; điện não đồ nhọn chậm lan tỏa khi thức; chậm phát triển tinh thần, rối loạn hành vi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 461",
+   "page": 461,
+   "quote": "Hội chứng Lennox- Gatstaut: có 3 đặc điểm chính […] Sự kết hợp của nhiều dạng co giật: gồm cơn vắng ý thức không điển hình kết hợp với cơn mất trương lực, cơn giật cứng cơ […] Điện não đồ biến đổi: nhọn chậm, lan tỏa ở giai đoạn thức, sóng alpha tạo nhóm ở giai đoạn ngủ […] Chậm phát triển tinh thần, rối loạn hành vi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:ab256045",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán khi có cơn trương lực kèm ít nhất một loại cơn khác, khởi phát trước 18 tuổi, điện não đồ đặc trưng, động kinh kháng trị kéo dài và khuyết tật trí tuệ nặng.",
+   "doc": "pmid-30422560",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:ab25600",
+   "section": "definition",
+   "text": "Bệnh não động kinh nặng suốt đời: động kinh kháng trị, khuyết tật trí tuệ và nhiều loại cơn, nổi bật là cơn trương lực.",
+   "warning": true,
+   "doc": "pmid-30422560",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:ab25603",
+   "section": "etiology",
+   "text": "Khoảng 40% trường hợp không tìm được nguyên nhân.",
+   "doc": "pmid-30422560",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-lennox-gastaut:ab25601",
+   "section": "labs",
+   "dimension": "diagnostic_criteria",
+   "text": "Điện não đồ điển hình: gai – sóng chậm ngoài cơn, thường kèm hoạt động nhanh kịch phát toàn thể khi ngủ.",
+   "doc": "pmid-30422560",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Nguồn quốc tế đòi hỏi có cơn trương lực kèm ít nhất một loại cơn khác và khởi phát trước 18 tuổi; đoạn trích của Bộ Y tế năm 2015 nêu phối hợp nhiều dạng co giật, không đòi hỏi riêng cơn trương lực.",
+   "dim": "diagnostic_criteria"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002353",
+   "kind": "PHENOTYPE",
+   "vi": "Điện não đồ bất thường",
+   "en": "EEG abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002376",
+   "kind": "PHENOTYPE",
+   "vi": "Thoái triển phát triển",
+   "en": "Developmental regression",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000708",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi bất thường",
+   "en": "Atypical behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001336",
+   "kind": "PHENOTYPE",
+   "vi": "Giật cơ",
+   "en": "Myoclonus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000737",
+   "kind": "PHENOTYPE",
+   "vi": "Kích thích",
+   "en": "Irritability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002123",
+   "kind": "PHENOTYPE",
+   "vi": "Cơn giật cơ toàn thể",
+   "en": "Generalized myoclonic seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012758",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển thần kinh",
+   "en": "Neurodevelopmental delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002527",
+   "kind": "PHENOTYPE",
+   "en": "Falls",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002069",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật toàn thể co cứng co giật",
+   "en": "Bilateral tonic-clonic seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001298",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh não",
+   "en": "Encephalopathy",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007359",
+   "kind": "PHENOTYPE",
+   "vi": "Cơn động kinh cục bộ",
+   "en": "Focal-onset seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000709",
+   "kind": "PHENOTYPE",
+   "en": "Psychosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000729",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi tự kỷ",
+   "en": "Autistic behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000718",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi hung hăng",
+   "en": "Aggressive behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001268",
+   "kind": "PHENOTYPE",
+   "vi": "Sa sút tâm thần",
+   "en": "Mental deterioration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000752",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng động",
+   "en": "Hyperactivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010819",
+   "kind": "PHENOTYPE",
+   "en": "Atonic seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007270",
+   "kind": "PHENOTYPE",
+   "en": "Atypical absence seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002321",
+   "kind": "PHENOTYPE",
+   "vi": "Chóng mặt",
+   "en": "Vertigo",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000741",
+   "kind": "PHENOTYPE",
+   "en": "Apathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002363",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal brainstem morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010818",
+   "kind": "PHENOTYPE",
+   "en": "Generalized tonic seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012075",
+   "kind": "PHENOTYPE",
+   "en": "Personality disorder",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011195",
+   "kind": "PHENOTYPE",
+   "en": "EEG with focal sharp slow waves",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-mapk10",
+   "kind": "GENE",
+   "en": "MAPK10"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-cacna1a",
+   "kind": "GENE",
+   "en": "CACNA1A"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-cux2",
+   "kind": "GENE",
+   "en": "CUX2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-dnm1",
+   "kind": "GENE",
+   "en": "DNM1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-scn1a",
+   "kind": "GENE",
+   "en": "SCN1A"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-chd2",
+   "kind": "GENE",
+   "en": "CHD2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-gabrb3",
+   "kind": "GENE",
+   "en": "GABRB3"
+  }
+ ]
+}

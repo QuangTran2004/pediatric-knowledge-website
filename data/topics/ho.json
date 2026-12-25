@@ -1,0 +1,95 @@
+{
+ "slug": "ho",
+ "kind": "SYMPTOM",
+ "name_vi": "Ho",
+ "name_en": "Cough",
+ "specialties": [
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ho:ab02734",
+   "section": "classification",
+   "dimension": "diagnostic_criteria",
+   "text": "Cấp dưới 3 tuần, bán cấp 3–8 tuần, mạn trên 8 tuần; ở trẻ từ 14 tuổi trở xuống, mạn là trên 4 tuần.",
+   "doc": "pmid-29630273",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho:ab02732",
+   "section": "warning",
+   "text": "Ho là phản xạ bảo vệ, nhưng ho kéo dài hoặc nặng có thể báo hiệu bệnh nền quan trọng.",
+   "warning": true,
+   "doc": "pmid-29630273",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-thanh-khi-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm thanh khí phế quản cấp",
+   "en": "Croup",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "ho-ga",
+   "kind": "DISEASE",
+   "vi": "Ho gà",
+   "en": "Pertussis",
+   "curated": true
+  }
+ ]
+}

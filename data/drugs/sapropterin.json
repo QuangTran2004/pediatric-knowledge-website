@@ -1,0 +1,63 @@
+{
+ "slug": "sapropterin",
+ "name_vi": "Sapropterin",
+ "name_en": "Sapropterin",
+ "class_vi": "Dạng tổng hợp của BH4",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-af38711e-8873-4790-a92d-4d583e23fb89",
+ "doses": [
+  {
+   "key": "sapropterin:m1",
+   "indication": "Phenylketon niệu đáp ứng BH4, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 2555,
+   "age": "1 tháng – 6 tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 10,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_daily_per_kg": 20,
+   "max_note": "Có thể tăng đến 20 mg/kg/ngày nếu phenylalanin máu không giảm.",
+   "doc": "spl-af38711e-8873-4790-a92d-4d583e23fb89",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "Pediatric Patients 1 month to 6 years: 10 mg/kg (actual body weight) administered orally once daily. […] If blood Phe does not decrease from baseline at 10 mg/kg per day, the dose may be increased to 20 mg/kg per day.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "sapropterin:y7",
+   "indication": "Phenylketon niệu đáp ứng BH4, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 2556,
+   "age_max_days": 6574,
+   "age": "Từ 7 tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 20,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_daily_per_kg": 20,
+   "max_note": "20 mg/kg/ngày là mức cao nhất nhãn nêu.",
+   "doc": "spl-af38711e-8873-4790-a92d-4d583e23fb89",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "Patients 7 years and older: 10 to 20 mg/kg (actual body weight) administered orally once daily. […] If blood Phe does not decrease from baseline at 10 mg/kg per day, the dose may be increased to 20 mg/kg per day.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:sapropterin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Sau 1 tháng dùng 20 mg/kg/ngày mà phenylalanin máu không giảm: ngừng thuốc.",
+   "doc": "spl-af38711e-8873-4790-a92d-4d583e23fb89",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "Patients whose blood Phe does not decrease after 1 month of treatment at 20 mg/kg per day do not show a biochemical response and treatment with KUVAN should be discontinued in these patients.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

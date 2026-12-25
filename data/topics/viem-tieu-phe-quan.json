@@ -1,0 +1,683 @@
+{
+ "slug": "viem-tieu-phe-quan",
+ "kind": "DISEASE",
+ "name_vi": "Viêm tiểu phế quản",
+ "name_en": "Bronchiolitis",
+ "synonyms_vi": [
+  "viêm tiểu phế quản cấp"
+ ],
+ "synonyms_en": [
+  "acute bronchiolitis",
+  "viral bronchiolitis"
+ ],
+ "abbreviations": [
+  "VTPQ"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "cap-cuu-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-tieu-phe-quan:comp.byt",
+   "section": "complications",
+   "text": "Biến chứng: suy thở cấp, tràn khí màng phổi, viêm phổi – trung thất, xẹp phổi, tử vong; về sau có thể rối loạn chức năng hô hấp và khó thở ra tái phát.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 276 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 4. BIẾN CHỨNG › 4.1. Biến chứng gần",
+   "page": 276,
+   "quote": "Suy thở cấp […] Tràn khí màng phổi […] Viêm phổi - trung thất […] Xẹp phổi […] Tử vong […] Rối loạn chức năng hô hấp […] Xuất hiện từng cơn khó thở ra tái phát",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:def.byt",
+   "section": "definition",
+   "text": "Viêm tiểu phế quản là bệnh hô hấp cấp tính rất hay gặp ở trẻ còn bú, có thể nhẹ nhưng cũng có thể rất nặng do suy hô hấp gây tử vong.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 275 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM",
+   "page": 275,
+   "quote": "Viêm tiểu phế quản là bệnh hô hấp cấp tính rất hay gặp ở trẻ còn bú, vào mùa đông xuân, thời tiết ẩm ướt. Bệnh có thể nhẹ nhưng có thể rất nặng do suy hô hấp gây tử vong.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:ddx.byt",
+   "section": "differential",
+   "text": "Phân biệt với hen phế quản (rất khó phân biệt với cơn hen đầu tiên), viêm phổi do vi khuẩn hoặc virus, mềm sụn thanh khí quản, chèn ép khí phế quản, dị vật đường thở, trào ngược dạ dày thực quản.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 276 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 3. CHẨN ĐOÁN › 3.3. Chẩn đoán phân biệt",
+   "page": 276,
+   "quote": "Hen phế quản: rất khó phân biệt với những cơn hen đầu tiên […] Viêm phổi do vi khuẩn hoặc virus […] Mềm sụn thanh khí quản […] Chèn ép khí phế quản từ ngoài vào […] Dị vật đường thở […] Trào ngược dạ dày thực quản",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:etio.byt",
+   "section": "etiology",
+   "text": "Virus hợp bào hô hấp (RSV) chiếm 30–50% trường hợp; virus cúm và á cúm 25%; adenovirus 10%.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 275 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 1. NGUYÊN NHÂN › 1.1. Tác nhân nhiễm trùng",
+   "page": 275,
+   "quote": "Virus hợp bào hô hấp (RSV) chiếm 30-50% các trường hợp. […] Virus cúm và á cúm (25%) […] Virus Adenovirus (10%)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:labs.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Tài liệu liệt kê công thức máu, khí máu (đánh giá mức độ suy hô hấp), X-quang phổi và xét nghiệm phát hiện virus.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 276 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 3. CHẨN ĐOÁN › 3.2. Tiêu chuẩn cận lâm sàng",
+   "page": 276,
+   "quote": "Công thức máu ngoại vi: số lượng bạch cầu giảm hoặc bình thường, hay tăng tỷ lệ lympho. […] có giá […] đánh giá mức độ nặng của suy hô hấp. […] X-quang phổi: hình ảnh mờ lan tỏa, ứ khí, xẹp phổi từng vùng v.v... […] Xét nghiệm phát hiện virus",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:oxy.byt",
+   "section": "nonpharm",
+   "dimension": "preferred_treatment",
+   "text": "Liệu pháp oxy, hút thông đường hô hấp trên, truyền nước – điện giải đủ theo nhu cầu; khi suy thở không cải thiện: thở NCPAP, đặt nội khí quản, hô hấp hỗ trợ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 277 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 5. XỬ TRÍ › 5.1. Xử trí cấp cứu thể nặng (Có suy hô hấp cấp)",
+   "page": 277,
+   "quote": "Hút thông đường hô hấp trên, tư thế fowler […] Truyền nước, điện giải, cung cấp đủ theo nhu cầu bù lượng bị thiếu hụt. […] Khi suy thở không cải thiện: thở NCPAP, đặt nội khí quản, hô hấp hỗ trợ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:physio.byt",
+   "section": "nonpharm",
+   "dimension": "physiotherapy",
+   "text": "Phối hợp vật lý trị liệu hô hấp, vỗ rung giải thoát đờm khi không có suy thở.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 277 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 5. XỬ TRÍ › 5.1. Xử trí cấp cứu thể nặng (Có suy hô hấp cấp)",
+   "page": 277,
+   "quote": "Phối hợp vật lý trị liệu hô hấp, vỗ rung giải thoát đờm khi không có suy thở.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:patho.byt",
+   "section": "pathophysiology",
+   "text": "Tác nhân vi sinh tấn công lớp tế bào biểu mô phế quản gây phù nề, thoái hóa, hoại tử và tăng tiết dịch; tắc nghẽn tập trung ở các tiểu phế quản dẫn đến xẹp phổi hoặc ứ khí phế nang, hậu quả là suy thở do rối loạn thông khí.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 275 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 2. CƠ CHẾ BỆNH SINH",
+   "page": 275,
+   "quote": "Tác nhân vi sinh tấn công vào lớp tế bào biểu mô niêm mạc phế quản gây phù nề, thoái hóa, hoại tử. Tăng tiết dịch, tăng độ nhày đặc biệt tập trung ở các tiểu phế quản gây tắc nghẽn. […] làm xẹp phổi hay ứ khí phế nang. Hậu quả suy thở do rối loạn thông khí đe dọa tử vong.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:saba.byt",
+   "section": "pharm",
+   "dimension": "bronchodilator",
+   "text": "Khí dung thuốc giãn phế quản tác dụng nhanh như salbutamol 150 µg/lần/kg khi có co thắt phế quản hay thở rít.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 277 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 5. XỬ TRÍ › 5.2. Điều trị các thể thông thường: (Không có suy hô hấp)",
+   "page": 277,
+   "quote": "Khí dung ẩm thuốc giãn phế quản tác dụng nhanh như salbutamol (150µg/lần/kg) khi có co thắt phế quản hay thở rít.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:steroid.byt",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Cân nhắc khi sử dụng corticoid; nếu cần có thể dùng methylprednisolon 2 mg/kg/24 giờ. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 277 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 5. XỬ TRÍ › 5.1. Xử trí cấp cứu thể nặng (Có suy hô hấp cấp)",
+   "page": 277,
+   "quote": "Cân nhắc khi sử dụng Corticoid nếu cần thiết có thể dùng Methylprenisolon 2 mg/kg/24h.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:abx.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Chỉ sử dụng kháng sinh khi có biểu hiện nhiễm vi khuẩn thứ phát.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 277 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 5. XỬ TRÍ › 5.1. Xử trí cấp cứu thể nặng (Có suy hô hấp cấp)",
+   "page": 277,
+   "quote": "Chỉ sử dụng kháng sinh trường hợp có biểu hiện nhiễm vi khuẩn thứ phát.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:prev.byt",
+   "section": "prevention",
+   "text": "Phòng bệnh không đặc hiệu: hạn chế tiếp xúc người bệnh, rửa tay thường xuyên, không hút thuốc lá, bú mẹ đầy đủ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 278 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 6. DỰ PHÒNG",
+   "page": 278,
+   "quote": "Hạn chế tiếp xúc người bệnh, biện pháp cách ly khi có bệnh. […] Rửa tay thường xuyên, không hút thuốc lá. […] Bú mẹ đầy đủ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:risk.byt",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ: tuổi nhỏ dưới 6 tháng, hút thuốc lá thụ động, bệnh tim bẩm sinh, bệnh phổi bẩm sinh, xơ nang, loạn sản phế quản phổi, suy giảm miễn dịch.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 275 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 1. NGUYÊN NHÂN › 1.2. Yếu tố nguy cơ",
+   "page": 275,
+   "quote": "Tuổi nhỏ < 6 tháng […] Hút thuốc lá bị động […] Bệnh tim bẩm sinh […] Bệnh phổi bẩm sinh, Bệnh xơ nang, loạn sản phế quản phổi v.v... […] Suy giảm miễn dịch",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:signs.byt",
+   "section": "signs",
+   "dimension": "diagnostic_criteria",
+   "text": "Thăm khám: nhịp thở nhanh, sốt vừa, co kéo cơ hô hấp, rút lõm lồng ngực, thở rên, ran rít, ran ngáy, thông khí phổi kém.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 276 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 3. CHẨN ĐOÁN › 3.1. Tiêu chuẩn lâm sàng",
+   "page": 276,
+   "quote": "Nhịp thở nhanh […] Sốt vừa […] Co kéo cơ hô hấp, rút lõm lồng ngực, thở rên […] Ran rít, ran ngáy, thông khí phổi kém",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:warn.byt",
+   "section": "warning",
+   "text": "Thể nặng: khò khè tăng, không bú được, dễ kiệt sức; có thể tím tái, ngừng thở.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 276 · VIÊM TIỂU PHẾ QUẢN CẤP Ở TRẺ EM › 3. CHẨN ĐOÁN › 3.1. Tiêu chuẩn lâm sàng",
+   "page": 276,
+   "quote": "Thể nặng: khò khè tăng, không bú được, dễ kiệt sức. […] có thể nặng thì tím tái, ngừng thở.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:consider.nice",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Cân nhắc chuyển viện nếu nhịp thở trên 60 lần/phút, khó bú hoặc uống không đủ (50–75% lượng thường ngày), mất nước trên lâm sàng, hoặc SpO₂ dưới 92% kéo dài khi thở khí trời.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.2.2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:admit.nice",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Nhập viện nếu có bất kỳ dấu hiệu nào: ngừng thở; SpO₂ khí trời dai dẳng dưới 90% ở trẻ từ 6 tuần tuổi, hoặc dưới 92% ở trẻ dưới 6 tuần tuổi hay trẻ có bệnh nền; uống không đủ (50–75% lượng thường ngày); suy hô hấp nặng kéo dài (thở rên, rút lõm lồng ngực rõ, nhịp thở trên 70 lần/phút).",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.3.2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:apnoea.nice",
+   "section": "age_presentation",
+   "text": "Trẻ nhỏ, đặc biệt dưới 6 tuần tuổi, có thể chỉ biểu hiện bằng cơn ngừng thở mà không có dấu hiệu lâm sàng khác.",
+   "warning": true,
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.1.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:crit.nice",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán khi trẻ có tiền triệu viêm long 1–3 ngày, sau đó ho dai dẳng, kèm thở nhanh và/hoặc rút lõm lồng ngực, và khò khè và/hoặc ran nổ khi nghe phổi.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.1.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:ddx.nice",
+   "section": "differential",
+   "text": "Nghĩ đến viêm phổi nếu trẻ sốt cao trên 39°C và/hoặc có ran nổ khu trú dai dẳng.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.1.6",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:dc.nice",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Xuất viện khi lâm sàng ổn định, uống đủ, và SpO₂ khí trời duy trì 4 giờ (gồm một giấc ngủ) trên 90% ở trẻ từ 6 tuần tuổi, hoặc trên 92% ở trẻ dưới 6 tuần tuổi hay trẻ có bệnh nền.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.5.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:pop.nice",
+   "section": "epidemiology",
+   "dimension": "population",
+   "text": "Bệnh xảy ra ở trẻ dưới 2 tuổi, thường gặp nhất trong năm đầu đời, đỉnh từ 3 đến 6 tháng.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.1.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:inv.nice",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Không làm xét nghiệm máu thường quy và không chụp X-quang ngực thường quy, vì hình ảnh X-quang có thể giống viêm phổi và không dùng để quyết định kháng sinh.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.3.6–1.3.7",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:physio.nice",
+   "section": "nonpharm",
+   "dimension": "physiotherapy",
+   "text": "Không thực hiện vật lý trị liệu hô hấp cho trẻ không có bệnh kèm theo liên quan.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.4.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:oxy.nice",
+   "section": "nonpharm",
+   "dimension": "oxygen",
+   "text": "Thở oxy khi SpO₂ dai dẳng dưới 90% ở trẻ từ 6 tuần tuổi, hoặc dưới 92% ở trẻ dưới 6 tuần tuổi hay trẻ có bệnh nền.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.4.4",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:fluid.nice",
+   "section": "nonpharm",
+   "dimension": "hydration",
+   "text": "Bù dịch qua ống thông mũi/miệng – dạ dày nếu trẻ không uống đủ; truyền dịch đẳng trương tĩnh mạch khi trẻ không dung nạp hoặc có nguy cơ suy hô hấp.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.4.11–1.4.12",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:saba.nice",
+   "section": "pharm",
+   "dimension": "bronchodilator",
+   "text": "Không dùng salbutamol, adrenalin khí dung hoặc ipratropium để điều trị viêm tiểu phế quản.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.4.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:steroid.nice",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Không dùng corticosteroid toàn thân hoặc dạng hít.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.4.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:abx.nice",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Không dùng kháng sinh để điều trị viêm tiểu phế quản.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.4.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:hts.nice",
+   "section": "pharm",
+   "dimension": "hypertonic_saline",
+   "text": "Không dùng muối ưu trương.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.4.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:cpap.nice",
+   "section": "procedure",
+   "dimension": "respiratory_support",
+   "text": "Cân nhắc CPAP khi trẻ có nguy cơ suy hô hấp sắp xảy ra.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.4.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:course.nice",
+   "section": "prognosis",
+   "text": "Triệu chứng thường nặng nhất từ ngày thứ 3 đến ngày thứ 5; ho hết trong vòng 3 tuần ở 90% trẻ.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.1.2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:risk.nice",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ bệnh nặng cần tính đến khi quyết định nhập viện: bệnh phổi mạn (gồm loạn sản phế quản phổi), tim bẩm sinh ảnh hưởng huyết động, trẻ dưới 3 tháng, đẻ non (nhất là dưới 32 tuần), bệnh thần kinh cơ, suy giảm miễn dịch.",
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.3.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:refer.nice",
+   "section": "warning",
+   "dimension": "referral",
+   "text": "Chuyển cấp cứu ngay nếu có: ngừng thở (chứng kiến hoặc được kể lại), trẻ trông rất nặng, suy hô hấp nặng (thở rên, rút lõm lồng ngực rõ, nhịp thở trên 70 lần/phút) hoặc tím trung tâm.",
+   "warning": true,
+   "doc": "nice-ng9",
+   "locator": "Khuyến cáo 1.2.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:dx.cps",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán chủ yếu dựa vào bệnh sử và thăm khám.",
+   "doc": "pmid-25414585",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:pop.cps",
+   "section": "epidemiology",
+   "dimension": "population",
+   "text": "Áp dụng cho trẻ khỏe mạnh nói chung, từ 2 tuổi trở xuống.",
+   "doc": "pmid-25414585",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:pop.aap",
+   "section": "epidemiology",
+   "dimension": "population",
+   "text": "Hướng dẫn áp dụng cho trẻ từ 1 đến 23 tháng tuổi.",
+   "doc": "pmid-25349312",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:inv.cps",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Xét nghiệm nhìn chung không giúp ích.",
+   "doc": "pmid-25414585",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:care.cps",
+   "section": "nonpharm",
+   "dimension": "preferred_treatment",
+   "text": "Bệnh tự giới hạn, thường chăm sóc hỗ trợ tại nhà.",
+   "doc": "pmid-25414585",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:admit.rch",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Cân nhắc nhập viện khi: có yếu tố nguy cơ, cần thở oxy, uống dưới một nửa bình thường và mất nước trên lâm sàng, hoặc tình trạng hô hấp mức trung bình – nặng.",
+   "doc": "rch-bronchiolitis",
+   "locator": "Bronchiolitis › Consider consultation with local paediatric team when",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:dx.rch",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán lâm sàng dựa trên bệnh sử và thăm khám điển hình.",
+   "doc": "rch-bronchiolitis",
+   "locator": "Bronchiolitis › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:dc.rch",
+   "section": "discharge",
+   "dimension": "discharge",
+   "text": "Có thể xuất viện khi SpO₂ từ 90% trở lên và bú/ăn đủ.",
+   "doc": "rch-bronchiolitis",
+   "locator": "Bronchiolitis › Considerations for discharge",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:pop.rch",
+   "section": "epidemiology",
+   "dimension": "population",
+   "text": "Nhiễm virus đường hô hấp dưới, thường gặp ở trẻ dưới 12 tháng tuổi.",
+   "doc": "rch-bronchiolitis",
+   "locator": "Bronchiolitis › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:inv.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Không chỉ định xét nghiệm; X-quang ngực có thể dẫn đến dùng kháng sinh không cần thiết.",
+   "doc": "rch-bronchiolitis",
+   "locator": "Bronchiolitis › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:oxy.rch",
+   "section": "nonpharm",
+   "dimension": "oxygen",
+   "text": "Chỉ thở oxy gọng mũi khi SpO₂ dai dẳng dưới 90%; các đợt giảm bão hòa ngắn không phải lý do để bắt đầu thở oxy.",
+   "doc": "rch-bronchiolitis",
+   "locator": "Bronchiolitis › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:fluid.rch",
+   "section": "nonpharm",
+   "dimension": "hydration",
+   "text": "Khi cần bù dịch ngoài đường uống, ưu tiên ống thông mũi – dạ dày; đường tĩnh mạch chỉ dùng khi không nuôi ăn qua ống được.",
+   "doc": "rch-bronchiolitis",
+   "locator": "Bronchiolitis › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tieu-phe-quan:hfnc.rch",
+   "section": "procedure",
+   "dimension": "respiratory_support",
+   "text": "Dành oxy dòng cao (HFNP) cho trẻ thất bại với oxy gọng mũi; không dùng khi SpO₂ ổn định từ 90% trở lên.",
+   "doc": "rch-bronchiolitis",
+   "locator": "Bronchiolitis › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Hướng dẫn Bộ Y tế 2015 cho phép khí dung salbutamol khi co thắt phế quản; NICE khuyến cáo không dùng. Tài liệu Việt Nam ban hành năm 2015 và chưa có bản cập nhật trong cơ sở dữ liệu.",
+   "dim": "bronchodilator"
+  },
+  {
+   "vi": "Hướng dẫn 2015 cho phép cân nhắc methylprednisolon; NICE không khuyến cáo corticosteroid.",
+   "dim": "corticosteroid"
+  },
+  {
+   "vi": "Hướng dẫn 2015 có đưa vật lý trị liệu hô hấp khi không suy thở; NICE chỉ xem xét ở trẻ có bệnh kèm theo.",
+   "dim": "physiotherapy"
+  },
+  {
+   "vi": "NICE nêu ngưỡng nhịp thở trên 70 lần/phút và ngưỡng SpO₂ thay đổi theo tuổi, bệnh nền; RCH không đưa ngưỡng nhịp thở mà dựa vào nhu cầu oxy, lượng bú và mức độ nặng. Bản 2015 của Bộ Y tế không nêu ngưỡng nhập viện cụ thể cho bệnh này trong đoạn đã đối chiếu.",
+   "dim": "admission"
+  },
+  {
+   "vi": "Tài liệu Việt Nam mô tả X-quang và công thức máu như cận lâm sàng thường làm; NICE và RCH khuyên không làm thường quy; CPS nhận định xét nghiệm nhìn chung không giúp ích ở trường hợp điển hình.",
+   "dim": "investigations"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_MECHANISM",
+   "slug": "tac-nghen-tieu-phe-quan",
+   "kind": "MECHANISM",
+   "vi": "Tắc nghẽn tiểu phế quản",
+   "en": "Small airway obstruction",
+   "curated": true
+  },
+  {
+   "type": "HAS_MECHANISM",
+   "slug": "hoai-tu-bieu-mo-duong-tho",
+   "kind": "MECHANISM",
+   "vi": "Phù nề và hoại tử biểu mô đường thở nhỏ",
+   "en": "Airway epithelial oedema and necrosis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "virus-hop-bao",
+   "kind": "PATHOGEN",
+   "vi": "Virus hợp bào hô hấp",
+   "en": "Respiratory syncytial virus",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tho-nhanh",
+   "kind": "SIGN",
+   "vi": "Thở nhanh",
+   "en": "Tachypnea",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "rut-lom-long-nguc",
+   "kind": "SIGN",
+   "vi": "Rút lõm lồng ngực",
+   "en": "Chest indrawing",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "kho-khe",
+   "kind": "SIGN",
+   "vi": "Khò khè",
+   "en": "Wheezing",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "ho",
+   "kind": "SYMPTOM",
+   "vi": "Ho",
+   "en": "Cough",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "ngung-tho",
+   "kind": "SIGN",
+   "vi": "Cơn ngừng thở",
+   "en": "Apnea",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "slug": "do-bao-hoa-oxy",
+   "kind": "LAB",
+   "vi": "Độ bão hòa oxy máu",
+   "en": "Oxygen saturation",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "de-non",
+   "kind": "PROGNOSTIC",
+   "vi": "Tiền sử đẻ non",
+   "en": "Prematurity",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "loan-san-phe-quan-phoi",
+   "kind": "DISEASE",
+   "vi": "Loạn sản phế quản phổi",
+   "en": "Bronchopulmonary dysplasia",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "tim-bam-sinh",
+   "kind": "DISEASE",
+   "vi": "Bệnh tim bẩm sinh",
+   "en": "Congenital heart disease",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "khoi-thuoc-la",
+   "kind": "PROGNOSTIC",
+   "vi": "Phơi nhiễm khói thuốc lá",
+   "en": "Tobacco smoke exposure",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "suy-giam-mien-dich-bam-sinh",
+   "kind": "DISEASE",
+   "vi": "Rối loạn miễn dịch bẩm sinh",
+   "en": "Inborn errors of immunity",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "lieu-phap-oxy",
+   "kind": "TREATMENT",
+   "vi": "Liệu pháp oxy",
+   "en": "Oxygen therapy",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "di-vat-duong-tho",
+   "kind": "DISEASE",
+   "vi": "Dị vật đường thở",
+   "en": "Foreign body aspiration",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "trao-nguoc-da-day",
+   "kind": "DISEASE",
+   "vi": "Trào ngược dạ dày thực quản",
+   "en": "Gastroesophageal reflux disease",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "suy-ho-hap-cap",
+   "kind": "DISEASE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Acute respiratory failure",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 275,
+   "to": 278
+  }
+ ]
+}

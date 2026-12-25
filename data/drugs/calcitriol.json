@@ -1,0 +1,75 @@
+{
+ "slug": "calcitriol",
+ "name_vi": "Calcitriol",
+ "name_en": "Calcitriol",
+ "class_vi": "Vitamin D hoạt tính",
+ "group": "Nội tiết",
+ "group_order": 7,
+ "label": "spl-d1013494-bf62-4e68-9f0c-e6571137f20f",
+ "doses": [
+  {
+   "key": "calcitriol:u3",
+   "indication": "Cường cận giáp thứ phát khi suy thận chưa lọc máu, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 1095,
+   "age": "Dưới 3 tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 15,
+   "unit": "ng/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-d1013494-bf62-4e68-9f0c-e6571137f20f",
+   "locator": "DOSAGE AND ADMINISTRATION › Predialysis Patients",
+   "quote": "For pediatric patients less than 3 years of age, the recommended initial dosage of Rocaltrol is 10 to 15 ng/kg/day.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "calcitriol:o3",
+   "indication": "Cường cận giáp thứ phát khi suy thận chưa lọc máu, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 1096,
+   "age_max_days": 6574,
+   "age": "Từ 3 tuổi",
+   "basis": "FIXED_PER_DAY",
+   "low": 0.25,
+   "high": 0.25,
+   "unit": "mcg",
+   "max_note": "Liều khởi đầu cố định mỗi ngày.",
+   "doc": "spl-d1013494-bf62-4e68-9f0c-e6571137f20f",
+   "locator": "DOSAGE AND ADMINISTRATION › Predialysis Patients",
+   "quote": "The recommended initial dosage of Rocaltrol is 0.25 mcg/day in adults and pediatric patients 3 years of age and older.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "calcitriol:hypo",
+   "indication": "Suy cận giáp",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 2190,
+   "age": "1–5 tuổi",
+   "basis": "FIXED_PER_DAY",
+   "low": 0.25,
+   "high": 0.75,
+   "unit": "mcg",
+   "max_note": "Khoảng liều thường dùng mỗi ngày theo nhãn.",
+   "doc": "spl-d1013494-bf62-4e68-9f0c-e6571137f20f",
+   "locator": "DOSAGE AND ADMINISTRATION › Hypoparathyroidism",
+   "quote": "Pediatric patients in the 1- to 5-year age group with hypoparathyroidism have usually been given 0.25 mcg to 0.75 mcg daily.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:calcitriol:cont0",
+   "section": "drug_contraindication",
+   "text": "Không dùng khi tăng calci máu hoặc có dấu hiệu ngộ độc vitamin D.",
+   "warning": true,
+   "doc": "spl-d1013494-bf62-4e68-9f0c-e6571137f20f",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Rocaltrol should not be given to patients with hypercalcemia or evidence of vitamin D toxicity.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

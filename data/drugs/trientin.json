@@ -1,0 +1,61 @@
+{
+ "slug": "trientin",
+ "name_vi": "Trientin",
+ "name_en": "Trientine",
+ "class_vi": "Chelat đồng",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-c34f77a7-996b-4470-b5df-d946a7fe5dbe",
+ "doses": [
+  {
+   "key": "trientin:nhitw",
+   "indication": "Bệnh Wilson",
+   "route": "Uống, xa bữa ăn 1–3 giờ",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 20,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 3,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 297 · BỆNH WILSON Ở TRẺ EM › 3. CHẨN ĐOÁN › 4.2. Điều trị cụ thể",
+   "page": 297
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:trientin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Trẻ em khởi đầu 500–750 mg/ngày chia nhiều lần, từ 12 tuổi trở xuống không quá 1 500 mg/ngày.",
+   "doc": "spl-c34f77a7-996b-4470-b5df-d946a7fe5dbe",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "However, on limited clinical experience, the recommended initial dose of Syprine is 500 to 750 mg/day for pediatric patients and 750 to 1,250 mg/day for adults given in divided doses two, three or four times daily. […] This may be increased to a maximum of 2,000 mg/day for adults or 1,500 mg/day for pediatric patients age 12 or under.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:trientin:dosi1",
+   "section": "drug_dosing_note",
+   "text": "Chỉ định: bệnh Wilson không dung nạp penicilamin.",
+   "doc": "spl-c34f77a7-996b-4470-b5df-d946a7fe5dbe",
+   "locator": "INDICATIONS AND USAGE",
+   "quote": "Syprine is indicated in the treatment of patients with Wilson’s disease who are intolerant of penicillamine.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:trientin:prec2",
+   "section": "drug_precaution",
+   "text": "Chưa có nghiên cứu đối chứng về an toàn và hiệu quả ở trẻ em.",
+   "doc": "spl-c34f77a7-996b-4470-b5df-d946a7fe5dbe",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Controlled studies of the safety and effectiveness of Syprine in pediatric patients have not been conducted.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

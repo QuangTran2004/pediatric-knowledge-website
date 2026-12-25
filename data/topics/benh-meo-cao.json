@@ -1,0 +1,235 @@
+{
+ "slug": "benh-meo-cao",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh mèo cào",
+ "name_en": "Cat-scratch disease",
+ "synonyms_en": [
+  "Bartonellosis due to Bartonella henselae infection"
+ ],
+ "rare": true,
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {
+  "orpha": "50839",
+  "icd10": [
+   "A28.1"
+  ],
+  "mesh": [
+   "D002372"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "6.6",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "Cat-scratch disease is a rare infectious disease, caused by the Gram-negative bacteria Bartonella henselae, that is transmitted to humans via a scratch or bite of an infected cat and that has a variable clinical presentation but that usually manifests with an erythematous papule at the site of inoculation followed by chronic regional lymphadenopathy. Clinical course is usually self-limiting but disseminated illness with high fever, hepatosplenomegaly, granulomatous osteolytic lesions, encephalitis, retinitis, and atypical pneumonia can also occur. Cat-scratch disease can atypically present as parinaud oculoglandular syndrome (unilateral conjunctivitis and preauricular lymphadenopathy).",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "benh-meo-cao:ab92524",
+   "section": "clinical",
+   "dimension": "diagnostic_criteria",
+   "text": "Sẩn hoặc mụn mủ ở chỗ cào, sau đó hạch vùng to đau, thường sốt nhẹ.",
+   "doc": "pmid-29489252",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-meo-cao:ab92520",
+   "section": "etiology",
+   "text": "Sốt kèm hạch khu vực bán cấp do Bartonella henselae.",
+   "doc": "pmid-29489252",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-meo-cao:ab925218",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Thường tự khỏi trong 2–4 tuần ở người có miễn dịch bình thường; kháng sinh dành cho ca có biến chứng.",
+   "doc": "pmid-29489252",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001369",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm khớp",
+   "en": "Arthritis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001945",
+   "kind": "PHENOTYPE",
+   "vi": "Sốt",
+   "en": "Fever",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001433",
+   "kind": "PHENOTYPE",
+   "vi": "Gan lách to",
+   "en": "Hepatosplenomegaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002829",
+   "kind": "PHENOTYPE",
+   "vi": "Đau khớp",
+   "en": "Arthralgia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002716",
+   "kind": "PHENOTYPE",
+   "vi": "Hạch to",
+   "en": "Lymphadenopathy",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003326",
+   "kind": "PHENOTYPE",
+   "vi": "Đau cơ",
+   "en": "Myalgia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001824",
+   "kind": "PHENOTYPE",
+   "vi": "Sụt cân",
+   "en": "Weight loss",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002039",
+   "kind": "PHENOTYPE",
+   "vi": "Chán ăn",
+   "en": "Anorexia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000541",
+   "kind": "PHENOTYPE",
+   "en": "Retinal detachment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002027",
+   "kind": "PHENOTYPE",
+   "vi": "Đau bụng",
+   "en": "Abdominal pain",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033834",
+   "kind": "PHENOTYPE",
+   "en": "Malaise",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002754",
+   "kind": "PHENOTYPE",
+   "en": "Osteomyelitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100584",
+   "kind": "PHENOTYPE",
+   "en": "Endocarditis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011227",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng CRP",
+   "en": "Elevated circulating C-reactive protein concentration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032118",
+   "kind": "PHENOTYPE",
+   "en": "Retinitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003565",
+   "kind": "PHENOTYPE",
+   "vi": "Tăng tốc độ máu lắng",
+   "en": "Elevated erythrocyte sedimentation rate",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012121",
+   "kind": "PHENOTYPE",
+   "en": "Panuveitis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0033430",
+   "kind": "PHENOTYPE",
+   "en": "Non-infectious meningitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100653",
+   "kind": "PHENOTYPE",
+   "en": "Optic neuritis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030350",
+   "kind": "PHENOTYPE",
+   "en": "Erythematous papule",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0020161",
+   "kind": "PHENOTYPE",
+   "en": "Branch retinal artery occlusion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0020165",
+   "kind": "PHENOTYPE",
+   "en": "Branch retinal vein occlusion",
+   "frequency": "Occasional (29-5%)"
+  }
+ ]
+}

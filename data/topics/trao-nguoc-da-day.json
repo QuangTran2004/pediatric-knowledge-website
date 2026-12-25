@@ -1,0 +1,110 @@
+{
+ "slug": "trao-nguoc-da-day",
+ "kind": "DISEASE",
+ "name_vi": "Trào ngược dạ dày thực quản",
+ "name_en": "Gastroesophageal reflux disease",
+ "synonyms_vi": [
+  "trào ngược"
+ ],
+ "synonyms_en": [
+  "gastroesophageal reflux"
+ ],
+ "abbreviations": [
+  "GER",
+  "GERD",
+  "TNDDTQ"
+ ],
+ "specialties": [
+  "tieu-hoa-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "trao-nguoc-da-day:vn0",
+   "section": "definition",
+   "text": "Trào ngược dạ dày thực quản là hiện tượng trào ngư ợc các chất chứa trong dạ dày vào thực quản có thể là sinh lí hay bệnh lí.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 349",
+   "page": 349,
+   "quote": "Trào ngược dạ dày thực quản là hiện tượng trào ngư ợc các chất chứa trong dạ dày vào thực quản có thể là sinh lí hay bệnh lí",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:vn49",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Thuốc điều trị chủ đạo trong bệnh TNDDTQ là thuốc kháng bài tiết axít.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 352",
+   "page": 352,
+   "quote": "Thuốc điều trị chủ đạo trong bệnh TNDDTQ là thuốc kháng bài tiết axít",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:vn41",
+   "section": "treatment_goals",
+   "text": "Giảm các triệu chứng để đạt cân nặng và tăng trưởng bình thường.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 351",
+   "page": 351,
+   "quote": "Giảm các triệu chứng để đạt cân nặng và tăng trưởng bình thường",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:rkgas1",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Bệnh trào ngược là khi trào ngược gây triệu chứng khó chịu, ảnh hưởng đến bú, tăng trưởng hoặc hô hấp.",
+   "doc": "rch-gastrooesophageal-reflux-disease-in-infants",
+   "locator": "Gastrooesophageal reflux disease in infants › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:rkgas2",
+   "section": "differential",
+   "text": "Nhũ nhi có triệu chứng bệnh trào ngược: nghĩ đến dị ứng đạm sữa bò.",
+   "doc": "rch-gastrooesophageal-reflux-disease-in-infants",
+   "locator": "Gastrooesophageal reflux disease in infants › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:rkgas0",
+   "section": "epidemiology",
+   "text": "Trào ngược dạ dày – thực quản thường gặp ở nhũ nhi khỏe, lớn tốt, và không cần xét nghiệm hay điều trị.",
+   "doc": "rch-gastrooesophageal-reflux-disease-in-infants",
+   "locator": "Gastrooesophageal reflux disease in infants › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:rkgas3",
+   "section": "pharm",
+   "dimension": "contraindication",
+   "text": "Không dùng thuốc ức chế acid để thử chẩn đoán ở nhũ nhi quấy khóc.",
+   "warning": true,
+   "doc": "rch-gastrooesophageal-reflux-disease-in-infants",
+   "locator": "Gastrooesophageal reflux disease in infants › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 349,
+   "to": 353
+  }
+ ]
+}

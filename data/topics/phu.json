@@ -1,0 +1,60 @@
+{
+ "slug": "phu",
+ "kind": "SIGN",
+ "name_vi": "Phù",
+ "name_en": "Edema",
+ "synonyms_en": [
+  "oedema"
+ ],
+ "specialties": [
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "phu:ab93396",
+   "section": "classification",
+   "text": "Phù khu trú (ví dụ côn trùng đốt) hoặc toàn thân như trong hội chứng thận hư.",
+   "doc": "pmid-32119339",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phu:ab93399",
+   "section": "clinical",
+   "text": "Cân nặng có thể tăng gần 10% trước khi thấy phù ấn lõm.",
+   "doc": "pmid-32119339",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-cau-than-cap",
+   "kind": "DISEASE",
+   "vi": "Viêm cầu thận cấp",
+   "en": "Acute glomerulonephritis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  }
+ ]
+}

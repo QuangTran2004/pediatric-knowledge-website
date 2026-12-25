@@ -1,0 +1,40 @@
+{
+ "slug": "hydroxyzin",
+ "name_vi": "Hydroxyzin",
+ "name_en": "Hydroxyzine",
+ "class_vi": "Kháng histamin H1 thế hệ 1",
+ "group": "Hô hấp, dị ứng",
+ "group_order": 3,
+ "label": "spl-be6a2f09-c0f3-44e2-aac3-37e3702b93f0",
+ "doses": [
+  {
+   "key": "hydroxyzin:sed",
+   "indication": "An thần tiền mê, sau gây mê",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6574,
+   "age": "Trẻ em",
+   "basis": "PER_DOSE",
+   "low": 0.6,
+   "high": 0.6,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối cho trẻ em.",
+   "doc": "spl-be6a2f09-c0f3-44e2-aac3-37e3702b93f0",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "As a sedative when used as a premedication and following general anesthesia: 50 to 100 mg for adults and 0.6 mg/kg of body weight in children.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:hydroxyzin:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với hydroxyzin, cetirizin hoặc levocetirizin.",
+   "doc": "spl-be6a2f09-c0f3-44e2-aac3-37e3702b93f0",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Oral hydrOXYzine hydrochloride is contraindicated in patients with known hypersensitivity to hydrOXYzine hydrochloride products, and in patients with known hypersensitivity to cetirizine hydrochloride or levocetirizine hydrochloride.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

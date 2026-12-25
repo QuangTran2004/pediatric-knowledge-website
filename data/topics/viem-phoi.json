@@ -1,0 +1,695 @@
+{
+ "slug": "viem-phoi",
+ "kind": "DISEASE",
+ "name_vi": "Viêm phổi",
+ "name_en": "Pneumonia",
+ "synonyms_vi": [
+  "viêm phổi cộng đồng",
+  "viêm phổi mắc phải cộng đồng"
+ ],
+ "synonyms_en": [
+  "community-acquired pneumonia"
+ ],
+ "abbreviations": [
+  "CAP",
+  "VPCĐ"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "viem-phoi:vn17_85",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Sơ sinh, khởi phát sớm: ampicilin hoặc penicilin phối hợp gentamicin ít nhất 5 ngày.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 177",
+   "page": 177,
+   "quote": "Viêm phổi khởi phát sớm: ampicillin/penicillin+gentamycin trong ít nhất 5 ngày",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:out.byt",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Viêm phổi (không nặng): điều trị ngoại trú, hướng dẫn chăm sóc tại nhà và cách phát hiện dấu hiệu nặng để khám lại ngay. Viêm phổi nặng: điều trị tại bệnh viện.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ",
+   "page": 263,
+   "quote": "Điều trị ngoại trú. […] theo dõi và phát hiện các dấu hiệu nặng để đưa đến khám lại ngay. […] Trẻ viêm phổi nặng được điều trị tại bệnh viện.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:class.byt",
+   "section": "classification",
+   "text": "Viêm phổi cộng đồng: mắc phải ở cộng đồng hoặc trong 48 giờ đầu nằm viện.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 262 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM",
+   "page": 262,
+   "quote": "Viêm phổi cộng đồng: viêm phổi mắc phải ở cộng đồng hoặc 48 giờ đầu nằm viện.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:comp.byt",
+   "section": "complications",
+   "text": "Viêm phổi do virus có thể dẫn đến suy hô hấp, tràn dịch màng phổi, bội nhiễm vi khuẩn.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 258 · VIÊM PHỔI DO VIRUS",
+   "page": 258,
+   "quote": "Viêm phổi do virus có thể dẫn đến các biến chứng như suy hô hấp, tràn dịch màng phổi, bội nhiễm vi khuẩn...",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:conflict.byt",
+   "section": "controversies",
+   "text": "Hai bài trong cùng tài liệu ghi liều khác nhau: erythromycin 40 mg/kg/24 giờ và 50 mg/kg/ngày; levofloxacin 15–20 mg/kg/12 giờ (ngày hai lần) và 20 mg/kg/ngày. Cần đối chiếu nguồn khác trước khi dùng hai thuốc này.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 264 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 1.2. Trẻ trên 5 tuổi:",
+   "page": 264,
+   "quote": "Erythromycin 40 mg/kg/24 giờ […] Levofloxacin tiêm tĩnh mạch chậm 15-20 mg/kg/12h, ngày hai lần. […] Erythromycin (50 mg/kg /ngày) […] Levofloxacin 20 mg/kg/ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán chủ yếu dựa vào lâm sàng: trẻ ho, sốt kèm ít nhất một dấu hiệu: thở nhanh theo tuổi, rút lõm lồng ngực, hoặc nghe phổi bất thường (ran ẩm nhỏ hạt, ran phế quản, ran nổ, giảm thông khí khu trú).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 262 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM",
+   "page": 262,
+   "quote": "ở trẻ em chủ yếu dựa vào lâm sàng. […] Trẻ ho, sốt kèm theo ít nhất một trong các dấu hiệu: […] Thở nhanh: […] Rút lõm lồng ngực (phần dưới lồng ngực lõm vào ở thì hít vào) […] Nghe phổi có tiếng bất thường: ran ẩm nhỏ hạt, ran phế quản, ran nổ, giảm thông khí khu trú.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:rr.byt",
+   "section": "criteria",
+   "text": "Ngưỡng thở nhanh: dưới 2 tháng tuổi ≥ 60 lần/phút; từ 2 đến 12 tháng ≥ 50 lần/phút; 1–5 tuổi ≥ 40 lần/phút; trên 5 tuổi ≥ 30 lần/phút.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 262 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM",
+   "page": 262,
+   "quote": "Thở nhanh: < 2 tháng tuổi ≥ 60 lần/phút 2 - ≤ 12 tháng tuối ≥ 50 lần/phút 1-5 tuổi ≥ 40 lần/phút > 5 tuổi ≥ 30 lần/phút",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:def.byt",
+   "section": "definition",
+   "text": "Viêm phổi là tình trạng viêm cấp tính lan tỏa cả phế nang, mô kẽ và phế quản, có thể một hoặc hai bên phổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 262 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM",
+   "page": 262,
+   "quote": "Viêm phổi là tình trạng viêm cấp tính lan toả cả phế nang, mô kẽ và phế quản, có thể một hoặc hai bên phổi.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:epi.byt",
+   "section": "epidemiology",
+   "text": "Viêm phổi do virus chiếm 60–70% các trường hợp viêm phổi, nhất là ở lứa tuổi 2–3 tuổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 258 · VIÊM PHỔI DO VIRUS",
+   "page": 258,
+   "quote": "Viêm phổi do virus xảy ra với tần suất cao 60 – 70% trong các trường hợp viêm phổi, nhất ở lứa tuổi 2-3 tuổi.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:etio.byt",
+   "section": "etiology",
+   "text": "Tác nhân vi khuẩn thay đổi theo tuổi. Sơ sinh: liên cầu B, trực khuẩn Gram âm đường ruột, Listeria, Chlamydia trachomatis. Từ 2 tháng đến 5 tuổi: phế cầu, H. influenzae, M. pneumoniae, tụ cầu. Trên 5 tuổi: Mycoplasma, phế cầu, tụ cầu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 3. NGUYÊN NHÂN GÂY BỆNH",
+   "page": 263,
+   "quote": "Trẻ sơ sinh: liên cầu B, trực khuẩn Gram âm đường ruột, Listeria monocytogent, Chlamydia trachomatis […] Trẻ 2 tháng đến 5 tuổi: phế cầu, HI, M. pneumonia, tụ cầu… […] Trẻ trên 5 tuổi: Mycoplasma, phế cầu, tụ cầu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:atyp.byt",
+   "section": "etiology",
+   "text": "Viêm phổi không điển hình chiếm 15–25% các trường hợp, hay gặp ở lứa tuổi 2 đến 10 tuổi; Mycoplasma pneumoniae chiếm 55–70%.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 266 · VIÊM PHỔI KHÔNG ĐIỂN HÌNH Ở TRẺ EM",
+   "page": 266,
+   "quote": "Tỷ lệ viêm phổi không điển hình từ 15-25% các trường hợp viêm phổi. Lứa tuổi hay gặp là 2 đến 10 tuổi […] Mycoplasma pneumoniae 55 - 70%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:img.byt",
+   "section": "imaging",
+   "dimension": "investigations",
+   "text": "X-quang tim phổi thẳng: đám mờ ranh giới không rõ lan tỏa hai phổi, hoặc hình mờ hệ thống có hình ảnh phế quản chứa khí.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 2. CẬN LÂM SÀNG",
+   "page": 263,
+   "quote": "X quang tim phổi thẳng: đám mờ ranh giới không rõ lan toả hai phổi hoặc hình mờ hệ thống bên trong có hình ảnh phế quản chứa khí.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:labs.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Bạch cầu máu ngoại vi, bạch cầu đa nhân trung tính và CRP thường tăng cao khi viêm phổi do vi khuẩn; bình thường nếu do virus hoặc vi khuẩn không điển hình.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 2. CẬN LÂM SÀNG",
+   "page": 263,
+   "quote": "bạch cầu máu ngoại vi, bạch cầu đa nhân trung tính, CRP máu thường tăng cao khi viêm phổi do vi khuẩn; bình thường nếu do virus hoặc do vi khuẩn không điển hình",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:oxy.byt",
+   "section": "nonpharm",
+   "dimension": "oxygen",
+   "text": "Viêm phổi nặng: thông thoáng đường thở; thở oxy khi SpO₂ dưới 90% (mask, gọng mũi, liên tục hay ngắt quãng, CPAP tùy mức độ suy hô hấp).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 264 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 2.1. Chống suy hô hấp:",
+   "page": 264,
+   "quote": "Thông thoáng đường thở. […] Thở oxy khi SpO < 90%. Tùy mức độ suy hô hấp có thể thở mask, 2 gọng mũi, thở liên tục hay ngắt quãng. Thở CPAP.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:abx.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Viêm phổi điều trị ngoại trú, uống một trong hai: amoxicillin 80 mg/kg/24 giờ chia 2 lần, hoặc amoxicillin – clavulanic 80 mg/kg/24 giờ chia 2 lần. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 1.1. Trẻ dưới 5 tuổi:",
+   "page": 263,
+   "quote": "Uống một trong các kháng sinh sau: […] Amoxicillin 80mg/kg/24 giờ, chia 2 lần hoặc […] Amoxicillin – clavulanic 80mg/kg/24 giờ, chia 2 lần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:dur.byt",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Thời gian điều trị kháng sinh uống: 5 ngày.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 1.1. Trẻ dưới 5 tuổi:",
+   "page": 263,
+   "quote": "chia 2 lần .Thời gian điều trị 5 ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:macro.byt",
+   "section": "pharm",
+   "text": "Dị ứng beta-lactam hoặc nghi do vi khuẩn không điển hình: dùng macrolid – clarithromycin 15 mg/kg/24 giờ chia 2 lần, hoặc azithromycin 10 mg/kg/24 giờ uống một lần. Thời gian 7–10 ngày; azithromycin có thể dùng 5 ngày. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 263 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 1.1. Trẻ dưới 5 tuổi:",
+   "page": 263,
+   "quote": "Nếu trẻ dị ứng với nhóm Beta – lactam hoặc nghi ngờ viêm phổi do vi khuẩn không điển hình thì dùng nhóm Macrolid […] Clarithromycin 15 mg/kg/24 giờ, uống, chia 2 lần. Hoặc […] Azithromycin 10 mg/kg/24 giờ, uống một lần khi đói. […] Thời gian điều trị 7 → 10 ngày. Azithromycin có thể dùng 5 ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:abxsev.byt",
+   "section": "pharm",
+   "text": "Viêm phổi nặng, kháng sinh ban đầu: ampicillin 200 mg/kg/24 giờ chia 4 lần tiêm tĩnh mạch chậm, hoặc amoxicillin – clavulanic 90 mg/kg/24 giờ chia 3 lần; kết hợp gentamicin 7,5 mg/kg một lần. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 264 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 2.3. Điều trị kháng sinh",
+   "page": 264,
+   "quote": "Ampicillin 200mg/kg/24 giờ, chia 4 lần, tiêm tĩnh mạch chậm cách mỗi 6 giờ. Hoặc […] Amoxicillin-clavulanic 90mg/kg/24 giờ, chia 3 lần, tiêm tĩnh mạch chậm hoặc tiêm bắp cách mỗi 8 giờ. […] Kết hợp với Gentamicin 7,5mg/kg tiêm tĩnh mạch chậm 30 phút hoặc tiêm bắp một lần.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:abx3g.byt",
+   "section": "pharm",
+   "text": "Khi thất bại với các thuốc trên hoặc dùng ngay từ đầu: ceftriaxon 80 mg/kg/24 giờ một lần, hoặc cefotaxim 100–200 mg/kg/24 giờ chia 2–3 lần; dùng kháng sinh ít nhất 5 ngày. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 265 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM › 4. ĐIỀU TRỊ › 2.3. Điều trị kháng sinh",
+   "page": 265,
+   "quote": "Dùng Ceftriaxon 80mg/kg/24h tiêm tĩnh mạch chậm 1 lần hoặc Cefotaxim 100 – 200 mg/kg/24 giờ, chia 2 - 3 lần tiêm tĩnh mạch chậm ; dùng khi thất bại với các thuốc trên hoặc dùng ngay từ đầu. […] Thời gian dùng kháng sinh ít nhất 5 ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:prev.byt",
+   "section": "prevention",
+   "text": "Phòng bệnh không đặc hiệu: chăm sóc đủ dinh dưỡng, tiêm chủng đủ theo lịch, tránh ô nhiễm môi trường.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 268 · VIÊM PHỔI KHÔNG ĐIỂN HÌNH Ở TRẺ EM › 7. PHÒNG BỆNH",
+   "page": 268,
+   "quote": "Phòng bệnh không đặc hiệu chủ yếu dựa vào chăm sóc đủ dinh dưỡng, tiêm chủng đủ theo lịch, tránh ô nhiễm môi trường.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:prog.byt",
+   "section": "prognosis",
+   "text": "Đa số viêm phổi do virus tự khỏi; viêm phổi do RSV có thể nặng ở trẻ dưới 6 tuần tuổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 261 · VIÊM PHỔI DO VIRUS › 3. TIÊN LƯỢNG",
+   "page": 261,
+   "quote": "Đa số các trường hợp viêm phổi do virus đều tự khỏi. Tuy nhiên 1 vài trường hợp viêm phổi do RSV có thể nặng ở những trẻ nhỏ dưới 6 tuần tuổi.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:severe.byt",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Viêm phổi nặng khi có dấu hiệu viêm phổi kèm ít nhất một dấu hiệu: bỏ bú hoặc không uống được; lơ mơ, hôn mê; co giật; thở rên; rút lõm lồng ngực rất nặng; tím tái hoặc SpO₂ dưới 90%; trẻ dưới 2 tháng tuổi.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 262 · VIÊM PHỔI DO VI KHUẨN Ở TRẺ EM",
+   "page": 262,
+   "quote": "Chẩn đoán viêm phổi nặng khi trẻ có dấu hiệu của viêm phổi kèm theo ít nhất một trong các dấu hiệu sau: […] Bỏ bú hoặc không uống được […] Rối loạn tri giác: lơ mơ hoặc hôn mê […] Co giật […] Thở rên, […] Rút lõm lồng ngực rất nặng […] Tím tái hoặc SpO2 < 90% […] Trẻ dưới 2 tháng tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:vnta_82_85",
+   "section": "followup",
+   "dimension": "monitoring",
+   "text": "Khám lại sau 3 ngày hoặc sớm hơn; không giảm sốt, còn thở nhanh hoặc có dấu hiệu nặng thì nhập viện.",
+   "warning": true,
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 6",
+   "page": 6,
+   "quote": "Hen trẻ khám lại sau 3 ngày hoặc sớm hơn nếu người chăm sóc trẻ phat hiện thấy có dấu hiệu nặng […] Nếu trẻ không giảm sốt, còn thở nhanh hoặc xuất hiện các dấu hiệu của viêm phối nặng, các dấu hiệu toàn thân nặng: nhập viện tìm nguyên nhân và điều tri",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:vnta_54",
+   "section": "imaging",
+   "text": "Trong 2–3 ngày đầu, X-quang phổi có thể bình thường.",
+   "warning": true,
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 5",
+   "page": 5,
+   "quote": "Tuy nhiên, trong 2-3 ngày đầu của bệnh x-quang phối có thé bình thường",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:vnta_118_119_120",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Viêm phổi nặng: điều dưỡng theo dõi mỗi 3 giờ, bác sĩ đánh giá ngày 2 lần; sau 2 ngày không cải thiện thì tìm nguyên nhân hoặc biến chứng.",
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 8",
+   "page": 8,
+   "quote": "Trẻ được y tá theo dõi mỗi 3 giờ và bác sĩ đánh giá ngày 2 lần […] Sau 2 ngày, trẻ tiến triển thuận lợi nếu: thở chậm hơn, giảm gắng sức, giảm sốt, ăn tốt hơn, độ bão hòa oxy cao hơn […] Nếu trẻ không cải thiện cần tìm nguyên nhân hoặc biến chứng",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:vnta_195",
+   "section": "monitoring",
+   "dimension": "respiratory_support",
+   "text": "Khi thở oxy: bảo đảm SpO₂ trên 92%, giảm thở nhanh hoặc gắng sức, không tím, trẻ tỉnh và ăn uống được.",
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 14",
+   "page": 14,
+   "quote": "Đảm bảo SpO; > 92%, giảm thở nhanh hoặc gắng sức, không tím da niêm mạc, trẻ tỉnh và ăn uông được. 13",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:vnta_78",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Từ 5 tuổi: nguyên nhân thường gặp nhất là M. pneumoniae, kháng sinh đầu tiên là nhóm macrolid.",
+   "doc": "qd-byt-101-2014",
+   "locator": "tr. 6",
+   "page": 6,
+   "quote": "Trẻ > 5 tuôi: nguyên nhân thường gặp nhất là M. pneumoniae, kháng sinh lựa chọn đầu tiên là nhóm Macrolid: Erythromycin 40 mg/kg/ngày, chia 4 lần, uéng khi đói",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:pop.it",
+   "section": "epidemiology",
+   "dimension": "population",
+   "text": "Áp dụng cho trẻ trên 3 tháng tuổi mắc viêm phổi cộng đồng nhẹ đến vừa tại các nước thu nhập cao.",
+   "doc": "pmid-39427174",
+   "locator": "Abstract",
+   "quote": "The review included studies conducted in high-income countries on antibiotic therapy in children over 3 months of age diagnosed with mild-moderate CAP.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:abx.it",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Amoxicillin là lựa chọn đầu tay nếu trẻ đã tiêm chủng tối thiểu với Haemophilus influenzae týp b; trẻ chưa hoặc chưa tiêm đủ vắc-xin Hib và phế cầu: amoxicillin – clavulanat hoặc cephalosporin thế hệ hai, ba.",
+   "strength": "STRONG",
+   "strength_original": "low/very low quality of evidence, strong recommendations",
+   "doc": "pmid-39427174",
+   "locator": "Abstract",
+   "quote": "Amoxicillin is the first-line treatment if the child is at least immunized against Haemophilus influenzae type b (low/very low quality of evidence, strong recommendations), while amoxicillin-clavulanate or second- or third-generation cephalosporins should be prescribed for those unimmunized or with incomplete immunization coverage for both H. influenzae type b and Streptococcus pneumoniae",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:dose.it",
+   "section": "pharm",
+   "dimension": "dosing",
+   "text": "Liều amoxicillin 90 mg/kg/ngày chia ba lần; có thể cân nhắc chia hai lần để tăng tuân thủ. Đoạn này không nêu liều tối đa.",
+   "certainty": "MODERATE",
+   "strength": "WEAK",
+   "strength_original": "moderate quality of evidence, weak recommendations",
+   "doc": "pmid-39427174",
+   "locator": "Abstract",
+   "quote": "The dosage of amoxicillin is 90 mg/kg/day divided in three doses, although two doses could be considered to improve compliance (moderate quality of evidence, weak recommendations).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:dur.it",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Khuyến cáo điều trị năm ngày, đánh giá lại lâm sàng khoảng 72 giờ sau khi bắt đầu kháng sinh.",
+   "certainty": "MODERATE",
+   "strength": "STRONG",
+   "strength_original": "moderate quality of evidence, strong recommendations",
+   "doc": "pmid-39427174",
+   "locator": "Abstract",
+   "quote": "A five-day duration of therapy is recommended, with clinical monitoring and re-assessment approximately 72 h after the start of antibiotic treatment to evaluate symptom resolution (moderate quality of evidence, strong recommendations).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:admit.rch",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Nhập viện khi trẻ cần thở oxy, cần bù dịch qua ống thông hoặc tĩnh mạch, hoặc gắng sức hô hấp vừa đến nặng.",
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:atyp.rch",
+   "section": "controversies",
+   "text": "Chưa chứng minh được lợi ích của điều trị viêm phổi do Mycoplasma pneumoniae; có thể cân nhắc khi viêm phổi nặng không đáp ứng điều trị.",
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:dx.rch",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Có thể chẩn đoán bằng lâm sàng (sốt, ho và thở nhanh khi nghỉ, kèm rút lõm ở trẻ nhỏ); nguyên nhân thường gặp nhất là virus.",
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:fu.rch",
+   "section": "followup",
+   "text": "Trẻ điều trị ngoại trú cần được khám lại trong 24–48 giờ.",
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:crp.rch",
+   "section": "labs",
+   "text": "Chất phản ứng pha cấp (CRP, procalcitonin) không phân biệt được nguyên nhân virus với vi khuẩn và không phản ánh mức độ nặng.",
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:oxy.rch",
+   "section": "nonpharm",
+   "dimension": "oxygen",
+   "text": "Thở oxy nếu độ bão hòa oxy dưới 90%.",
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:abx.rch",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Viêm phổi không nặng: amoxicillin uống liều cao, kể cả ở trẻ nội trú; hiệu quả tương đương benzylpenicillin tĩnh mạch.",
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:sev.rch",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Nghĩ đến viêm phổi nặng khi có một trong các dấu hiệu: suy hô hấp nặng, nhịp tim nhanh rõ, rối loạn tri giác, SpO₂ dưới 80% hoặc cần hỗ trợ hô hấp, viêm phổi có biến chứng; đồng thời nghĩ đến nhiễm khuẩn huyết.",
+   "warning": true,
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia › Assessment › Assessment of severity",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:inv.rch",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Không làm X-quang ngực, xét nghiệm máu và vi sinh thường quy; X-quang được khuyến cáo khi nghi viêm phổi nặng hoặc có biến chứng.",
+   "doc": "rch-cap",
+   "locator": "Community acquired pneumonia › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Tài liệu Việt Nam mô tả X-quang, công thức máu và CRP trong phần cận lâm sàng; RCH khuyên không làm thường quy và cho rằng CRP không phân biệt được virus với vi khuẩn.",
+   "dim": "investigations"
+  },
+  {
+   "vi": "Cả ba nguồn đều chọn amoxicillin đầu tay cho thể không nặng. Bản 2015 ghi 80 mg/kg/24 giờ chia 2 lần; đồng thuận Ý 2024 ghi 90 mg/kg/ngày chia 3 lần và xét tình trạng tiêm chủng.",
+   "dim": "antibiotic"
+  },
+  {
+   "vi": "Bản 2015 và đồng thuận Ý 2024 đều nêu 5 ngày.",
+   "dim": "duration"
+  },
+  {
+   "vi": "Bản 2015 dùng ngưỡng SpO₂ dưới 90%; trang RCH ghi dưới 80% hoặc cần hỗ trợ hô hấp. Hai định nghĩa không thay thế cho nhau.",
+   "dim": "severity"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "suy-dinh-duong-cap",
+   "kind": "DISEASE",
+   "vi": "Suy dinh dưỡng cấp tính",
+   "en": "Acute malnutrition",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tho-nhanh",
+   "kind": "SIGN",
+   "vi": "Thở nhanh",
+   "en": "Tachypnea",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "rut-lom-long-nguc",
+   "kind": "SIGN",
+   "vi": "Rút lõm lồng ngực",
+   "en": "Chest indrawing",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "ho",
+   "kind": "SYMPTOM",
+   "vi": "Ho",
+   "en": "Cough",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sot",
+   "kind": "SYMPTOM",
+   "vi": "Sốt",
+   "en": "Fever",
+   "curated": true
+  },
+  {
+   "type": "HAS_IMAGING",
+   "slug": "x-quang-nguc",
+   "kind": "IMAGING",
+   "vi": "X-quang ngực",
+   "en": "Chest radiography",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "phe-cau",
+   "kind": "PATHOGEN",
+   "vi": "Phế cầu",
+   "en": "Streptococcus pneumoniae",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "mycoplasma",
+   "kind": "PATHOGEN",
+   "vi": "Mycoplasma pneumoniae",
+   "en": "Mycoplasma pneumoniae",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "virus-hop-bao",
+   "kind": "PATHOGEN",
+   "vi": "Virus hợp bào hô hấp",
+   "en": "Respiratory syncytial virus",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "suy-ho-hap-cap",
+   "kind": "DISEASE",
+   "vi": "Suy hô hấp cấp",
+   "en": "Acute respiratory failure",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "tran-dich-mang-phoi",
+   "kind": "COMPLICATION",
+   "vi": "Tràn dịch màng phổi",
+   "en": "Pleural effusion",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "amoxicillin",
+   "kind": "DRUG",
+   "vi": "Amoxicillin",
+   "en": "Amoxicillin",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "amoxicillin-clavulanat",
+   "kind": "DRUG",
+   "vi": "Amoxicillin – acid clavulanic",
+   "en": "Amoxicillin and clavulanate potassium",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "khang-sinh-macrolid",
+   "kind": "DRUG_CLASS",
+   "vi": "Kháng sinh macrolid",
+   "en": "Macrolides",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "lieu-phap-oxy",
+   "kind": "TREATMENT",
+   "vi": "Liệu pháp oxy",
+   "en": "Oxygen therapy",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "benh-soi",
+   "kind": "DISEASE",
+   "vi": "Bệnh sởi",
+   "en": "Measles",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "cum",
+   "kind": "DISEASE",
+   "vi": "Cúm",
+   "en": "Influenza",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "ho-ga",
+   "kind": "DISEASE",
+   "vi": "Ho gà",
+   "en": "Pertussis",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "thuy-dau",
+   "kind": "DISEASE",
+   "vi": "Thủy đậu",
+   "en": "Chickenpox",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-ruot-thua",
+   "kind": "DISEASE",
+   "vi": "Viêm ruột thừa",
+   "en": "Appendicitis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 262,
+   "to": 265
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 174,
+   "to": 179
+  },
+  {
+   "doc": "qd-byt-101-2014",
+   "from": 2,
+   "to": 15
+  }
+ ]
+}

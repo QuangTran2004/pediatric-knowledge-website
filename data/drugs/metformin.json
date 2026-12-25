@@ -1,0 +1,45 @@
+{
+ "slug": "metformin",
+ "name_vi": "Metformin",
+ "name_en": "Metformin",
+ "class_vi": "Biguanid",
+ "group": "Nội tiết",
+ "group_order": 7,
+ "high_alert": true,
+ "high_alert_basis": "Nhiễm toan lactic, có thể tử vong.",
+ "label": "spl-056072d8-6228-4914-831d-ee7c0661b742",
+ "doses": [
+  {
+   "key": "metformin:t2",
+   "indication": "Đái tháo đường típ 2, liều khởi đầu",
+   "route": "Uống cùng bữa ăn",
+   "age_min_days": 3652,
+   "age_max_days": 6574,
+   "age": "Từ 10 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 500,
+   "high": 500,
+   "unit": "mg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Liều khởi đầu cố định; liều tăng dần xem nhãn.",
+   "doc": "spl-056072d8-6228-4914-831d-ee7c0661b742",
+   "locator": "2 DOSAGE & ADMINISTRATION › 2.2 Pediatric Dosage for metformin hydrochloride tablets",
+   "quote": "The recommended starting dose of metformin hydrochloride tablets for pediatric patients 10 years of age and older is 500 mg orally twice a day, given with meals.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:metformin:adve0",
+   "section": "drug_adverse",
+   "text": "Nhiễm toan lactic do metformin đã gây tử vong.",
+   "warning": true,
+   "doc": "spl-056072d8-6228-4914-831d-ee7c0661b742",
+   "locator": "WARNING: LACTIC ACIDOSIS",
+   "quote": "Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

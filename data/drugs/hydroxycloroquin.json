@@ -1,0 +1,58 @@
+{
+ "slug": "hydroxycloroquin",
+ "name_vi": "Hydroxycloroquin",
+ "name_en": "Hydroxychloroquine",
+ "class_vi": "Thuốc chống sốt rét, điều hòa miễn dịch",
+ "group": "Miễn dịch",
+ "group_order": 9,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo độc tính tim có thể tử vong.",
+ "label": "spl-e6f889ff-c5ba-4324-b87c-ec3ac942be2f",
+ "doses": [
+  {
+   "key": "hydroxycloroquin:pro",
+   "indication": "Dự phòng sốt rét, mỗi tuần một lần",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 31,
+   "weight_max_kg": 150,
+   "age": "Từ 31 kg",
+   "basis": "PER_DOSE",
+   "low": 6.5,
+   "high": 6.5,
+   "unit": "mg/kg",
+   "max_single": 400,
+   "max_unit": "mg",
+   "max_note": "Không quá 400 mg mỗi lần, một lần mỗi tuần.",
+   "doc": "spl-e6f889ff-c5ba-4324-b87c-ec3ac942be2f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosage for Malaria in Adult and Pediatric Patients",
+   "quote": "Pediatric patients ≥ 31 kg: 6.5 mg/kg actual body weight (up to 400 mg) once a week",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:hydroxycloroquin:adve1",
+   "section": "drug_adverse",
+   "text": "Liều hằng ngày trên 5 mg/kg làm tăng bệnh võng mạc.",
+   "warning": true,
+   "doc": "spl-e6f889ff-c5ba-4324-b87c-ec3ac942be2f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Dosage for Rheumatoid Arthritis in Adults",
+   "quote": "Daily doses exceeding 5 mg/kg (actual weight) of hydroxychloroquine sulfate increase the incidence of retinopathy [see Warnings and Precautions (5.2)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:hydroxycloroquin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Không khuyến cáo cho trẻ dưới 31 kg vì hàm lượng viên nhỏ nhất vượt liều và không chia được.",
+   "warning": true,
+   "doc": "spl-e6f889ff-c5ba-4324-b87c-ec3ac942be2f",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dosage for Malaria in Adult and Pediatric Patients",
+   "quote": "Hydroxychloroquine sulfate tablets are not recommended in pediatric patients less than 31 kg because the lowest available strength (200 mg) exceeds the recommended dose for these patients and it cannot be divided.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

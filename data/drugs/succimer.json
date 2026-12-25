@@ -1,0 +1,46 @@
+{
+ "slug": "succimer",
+ "name_vi": "Succimer (DMSA)",
+ "name_en": "Succimer",
+ "synonyms_en": [
+  "dmsa"
+ ],
+ "class_vi": "Chelat chì đường uống",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "label": "spl-62035612-9505-3a3f-1ac8-e2dbd711d24e",
+ "doses": [
+  {
+   "key": "succimer:q8",
+   "indication": "Ngộ độc chì, chì máu trên 45 mcg/dl, 5 ngày đầu",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6574,
+   "age": "Từ 1 tuổi",
+   "basis": "PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Sau 5 ngày chuyển sang mỗi 12 giờ thêm 14 ngày; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-62035612-9505-3a3f-1ac8-e2dbd711d24e",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "CHEMET is indicated for the treatment of lead poisoning in pediatric patients aged 1 year and older with blood lead levels above 45 mcg/dL. […] The recommended dosage of CHEMET for pediatric patients with lead poisoning is 10 mg/kg or 350 mg/m ^2orally every 8 hours for five days followed by 10 mg/kg or 350 mg/m ^2orally every 12 hours for an additional 14 days [see Table 1 CHEMET Pediatric Dosing Chart].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:succimer:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Phải tìm và loại bỏ nguồn chì trước khi điều trị.",
+   "warning": true,
+   "doc": "spl-62035612-9505-3a3f-1ac8-e2dbd711d24e",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Important Pretreatment Evaluations",
+   "quote": "Identify the source of lead in the pediatric patient's environment and eliminate the source prior to beginning treatment with CHEMET.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

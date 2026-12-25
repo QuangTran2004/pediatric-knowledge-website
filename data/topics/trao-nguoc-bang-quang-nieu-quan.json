@@ -1,0 +1,54 @@
+{
+ "slug": "trao-nguoc-bang-quang-nieu-quan",
+ "kind": "DISEASE",
+ "name_vi": "Trào ngược bàng quang – niệu quản",
+ "name_en": "Vesicoureteral reflux",
+ "synonyms_en": [
+  "vesico-ureteral reflux"
+ ],
+ "abbreviations": [
+  "VUR"
+ ],
+ "specialties": [
+  "tiet-nieu-nhi",
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "trao-nguoc-bang-quang-nieu-quan:ab54090",
+   "section": "definition",
+   "text": "Nước tiểu chảy ngược từ bàng quang lên đường tiết niệu trên, thường khi đi tiểu.",
+   "doc": "pmid-33085409",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-bang-quang-nieu-quan:ab540934",
+   "section": "epidemiology",
+   "text": "Gặp ở khoảng 1% trẻ sơ sinh, tăng đến 15% ở trẻ có thận ứ nước trước sinh.",
+   "doc": "pmid-33085409",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-bang-quang-nieu-quan:ab54091",
+   "section": "pathogenesis",
+   "text": "Thường do đoạn niệu quản trong thành bàng quang ngắn.",
+   "doc": "pmid-33085409",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "nhiem-trung-tieu",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn đường tiết niệu",
+   "en": "Urinary tract infection",
+   "curated": true
+  }
+ ]
+}

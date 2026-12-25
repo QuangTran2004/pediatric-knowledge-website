@@ -1,0 +1,87 @@
+{
+ "slug": "ipratropium",
+ "name_vi": "Ipratropium",
+ "name_en": "Ipratropium bromide",
+ "synonyms_en": [
+  "atrovent",
+  "ipratropium",
+  "ipratropium bromid"
+ ],
+ "class_vi": "Kháng cholinergic dạng hít",
+ "group": "Hô hấp, dị ứng",
+ "group_order": 3,
+ "label": "spl-db8095db-d1fd-4099-9fb1-d1ad4e284976",
+ "doses": [
+  {
+   "key": "ipratropium:byt-u6",
+   "indication": "Cơn hen nặng đe dọa tính mạng",
+   "route": "Bình xịt định liều qua buồng đệm",
+   "age_min_days": 365,
+   "age_max_days": 2191,
+   "age": "Dưới 6 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 2,
+   "high": 2,
+   "unit": "nhát",
+   "max_note": "2 nhát mỗi 20 phút, 3 lần trong giờ đầu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 698 · XỬ TRÍ CƠN HEN PHẾ QUẢN CẤP Ở TRẺ EM",
+   "page": 698,
+   "quote": "2 nhát (<6 T) và 4 nhát (>6T) mỗi 20 phút x 3 lần trong giờ đầu tiên",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "ipratropium:byt-o6",
+   "indication": "Cơn hen nặng đe dọa tính mạng",
+   "route": "Bình xịt định liều qua buồng đệm",
+   "age_min_days": 2192,
+   "age_max_days": 6939,
+   "age": "Trên 6 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 4,
+   "high": 4,
+   "unit": "nhát",
+   "max_note": "4 nhát mỗi 20 phút, 3 lần trong giờ đầu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 698 · XỬ TRÍ CƠN HEN PHẾ QUẢN CẤP Ở TRẺ EM",
+   "page": 698,
+   "quote": "2 nhát (<6 T) và 4 nhát (>6T) mỗi 20 phút x 3 lần trong giờ đầu tiên",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:ipratropium:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với ipratropium, atropin và dẫn chất.",
+   "warning": true,
+   "doc": "spl-db8095db-d1fd-4099-9fb1-d1ad4e284976",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "contraindicated in known or suspected cases of hypersensitivity to ipratropium bromide, or to atropine and its derivatives.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:ipratropium:ped",
+   "section": "drug_precaution",
+   "text": "Nhãn FDA của dung dịch khí dung: chưa xác lập an toàn và hiệu quả ở trẻ dưới 12 tuổi.",
+   "warning": true,
+   "doc": "spl-db8095db-d1fd-4099-9fb1-d1ad4e284976",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Safety and effectiveness in the pediatric population below the age of 12 have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  }
+ ]
+}

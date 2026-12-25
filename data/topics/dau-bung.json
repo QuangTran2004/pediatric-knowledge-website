@@ -1,0 +1,76 @@
+{
+ "slug": "dau-bung",
+ "kind": "SYMPTOM",
+ "name_vi": "Đau bụng",
+ "name_en": "Abdominal pain",
+ "specialties": [
+  "tieu-hoa-nhi",
+  "ngoai-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "dau-bung:gp3",
+   "section": "differential",
+   "text": "Viêm mạch IgA: đau bụng ngoại khoa có thể có phản ứng thành bụng, cảm ứng phúc mạc và không có biểu hiện ở da và khớp.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 165 · TÀI LIỆU THAM KHẢO › 3. CHẨN ĐOÁN › 3.2. Chẩn đoán phân biệt",
+   "page": 165,
+   "quote": "Các nguyên nhân đau bụng ngoại khoa: có thể có phản ứng thành bụng, cảm ứng phúc mạc, không có các biểu hiện trên da và khớp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-bung:gp1",
+   "section": "warning",
+   "text": "Sốt xuất huyết Dengue: đau bụng nhiều và liên tục hoặc tăng cảm giác đau, nhất là vùng gan, là biểu hiện của giai đoạn toàn phát.",
+   "warning": true,
+   "doc": "qd-byt-3848-2026",
+   "locator": "tr. 12 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ SỐT XUẤT HUYẾT DENGUE › 2. CHẨN ĐOÁN VÀ PHÂN ĐỘ SỐT XUẤT HUYẾT DENGUE › 2.1. Chẩn đoán › 2.1.1. Triệu chứng lâm sàng › 2.1.1.2 Giai đoạn toàn phát",
+   "page": 12,
+   "quote": "Đau bụng nhiều và liên tục hoặc tăng cảm giác đau nhất là ở vùng gan",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-bung:gp2",
+   "section": "criteria",
+   "text": "Đau bụng chức năng ở trẻ em: đau từng cơn hoặc liên tục, không đủ tiêu chuẩn của rối loạn chức năng tiêu hóa khác, ít nhất 1 lần/tuần trong ít nhất 2 tháng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 345 · ĐAU BỤNG CHỨC NĂNG › 3. CHẨN ĐOÁN › 3.2. Xét nghiệm",
+   "page": 345,
+   "quote": "Đau bụng từng cơn hoặc liên tục • Không đủ tiêu chuẩn chẩn đoán rối loạn chức năng ống tiêu hóa khác • Diễn biến ít nhất 1 lần/tuần và kéo dài ít nhất 2 tháng trước chẩn đoán",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "long-ruot",
+   "kind": "DISEASE",
+   "vi": "Lồng ruột",
+   "en": "Intussusception",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "reverse": true,
+   "slug": "viem-ruot-thua",
+   "kind": "DISEASE",
+   "vi": "Viêm ruột thừa",
+   "en": "Appendicitis",
+   "curated": true
+  }
+ ]
+}

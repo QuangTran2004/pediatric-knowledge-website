@@ -1,0 +1,43 @@
+{
+ "slug": "nitrofurantoin",
+ "name_vi": "Nitrofurantoin",
+ "name_en": "Nitrofurantoin",
+ "class_vi": "Kháng khuẩn đường tiết niệu",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-dd99ba40-edff-47c3-9ee4-7e5b7774e5b5",
+ "doses": [
+  {
+   "key": "nitrofurantoin:uti",
+   "indication": "Nhiễm khuẩn tiết niệu",
+   "route": "Uống",
+   "age_min_days": 30,
+   "age_max_days": 6574,
+   "age": "Từ 1 tháng tuổi",
+   "basis": "PER_DAY",
+   "low": 5,
+   "high": 7,
+   "unit": "mg/kg",
+   "per_day_min": 4,
+   "per_day_max": 4,
+   "max_note": "Câu trích không nêu liều tối đa.",
+   "doc": "spl-dd99ba40-edff-47c3-9ee4-7e5b7774e5b5",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration in Pediatric Patients (1 month of age and older)",
+   "quote": "The recommended dosage of nitrofurantoin oral suspension is 5 mg/kg to 7 mg/kg of body weight per 24 hours, given in four divided doses in pediatric patients aged 1 month and older.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:nitrofurantoin:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định dưới 1 tháng tuổi vì nguy cơ thiếu máu tan máu.",
+   "warning": true,
+   "doc": "spl-dd99ba40-edff-47c3-9ee4-7e5b7774e5b5",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Nitrofurantoin oral suspension is contraindicated in pediatric patients younger than 1 month of age because of the possibility of hemolytic anemia due to immature erythrocyte enzyme systems (glutathione instability). [see Contraindications (4)and Warnings and Precautions (5.4)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

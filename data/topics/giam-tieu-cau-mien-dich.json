@@ -1,0 +1,634 @@
+{
+ "slug": "giam-tieu-cau-mien-dich",
+ "kind": "DISEASE",
+ "name_vi": "Giảm tiểu cầu miễn dịch",
+ "name_en": "Immune thrombocytopenia",
+ "synonyms_vi": [
+  "xuất huyết giảm tiểu cầu",
+  "xuất huyết giảm tiểu cầu miễn dịch"
+ ],
+ "synonyms_en": [
+  "immune thrombocytopenic purpura",
+  "idiopathic thrombocytopenic purpura"
+ ],
+ "abbreviations": [
+  "ITP",
+  "XHGTC"
+ ],
+ "rare": true,
+ "specialties": [
+  "huyet-hoc-nhi"
+ ],
+ "codes": {
+  "orpha": "3002",
+  "omim": [
+   "188030"
+  ],
+  "icd10": [
+   "D69.3"
+  ],
+  "mesh": [
+   "D016553"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.9",
+   "where": "FRANCE",
+   "sources": [
+    "PMID:25305203"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "25.0",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "2.68",
+   "where": "DENMARK",
+   "sources": [
+    "PMID:10419881"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "6.75",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "45.0",
+   "where": "DENMARK",
+   "sources": [
+    "PMID:20066507"
+   ]
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "3.9",
+   "where": "UNITED KINGDOM",
+   "sources": [
+    "PMID:19245432"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "9.5",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:19200301"
+   ]
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Not applicable"
+ ],
+ "definition": "A rare autoimmune coagulation disorder characterized by isolated thrombocytopenia (a platelet count <100,000/microL), in the absence of any underlying disorder that may be associated with thrombocytopenia.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "giam-tieu-cau-mien-dich:adm.byt",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Tiểu cầu từ 20 G/L trở xuống: điều trị nội trú.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 61 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.1. Nguyên tắc điều trị",
+   "page": 61,
+   "quote": "Bệnh nhân có SLTC ≤ 20 G/l: Điều trị nội trú.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:phase.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Mới: 3 tháng đầu. Dai dẳng: 3–12 tháng. Mạn tính: trên 12 tháng.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 61 · TÀI LIỆU THAM KHẢO › 3. CHẨN ĐOÁN › 3.3. Chẩn đoán giai đoạn bệnh",
+   "page": 61,
+   "quote": "GTCMDNP mới (newly diagnosis): 3 tháng đầu sau chẩn đoán. […] GTCMDNP dai dẳng: Bệnh kéo dài từ 3 đến 12 tháng sau chẩn đoán. […] GTCMDNP mạn tính: Bệnh kéo dài hơn 12 tháng sau chẩn đoán.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Là chẩn đoán loại trừ, dựa trên lâm sàng và xét nghiệm. Hồng cầu, bạch cầu thường bình thường.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 59 · TÀI LIỆU THAM KHẢO › 2. TRIỆU CHỨNG LÂM SÀNG VÀ XÉT NGHIỆM › 2.2. Xét nghiệm",
+   "page": 59,
+   "quote": "Số lượng hồng cầu, lượng huyết sắc tố, số lượng bạch cầu và công thức bạch cầu thường trong giới hạn bình thường; […] chẩn đoán GTCMDNP là chẩn đoán loại trừ dựa trên: Triệu chứng lâm sàng và xét nghiệm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:def.byt",
+   "section": "definition",
+   "text": "Giảm tiểu cầu đơn độc, dưới 100 G/L ở máu ngoại vi, không do nguyên nhân hoặc bệnh lý khác.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 58 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG › 1.1. Khái niệm",
+   "page": 58,
+   "quote": "được xác định khi giảm số lượng tiểu cầu đơn độc, số lượng tiểu cầu ở máu ngoại vi < 100 (G/L) và không có nguyên nhân hoặc bệnh lý nào khác gây ra tình trạng giảm tiểu cầu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:lab.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Tủy đồ: mẫu tiểu cầu thường tăng sinh, không có tế bào ác tính. PT, APTT, TT, fibrinogen bình thường. ANA dương tính có thể tiên lượng thể mạn ở trẻ em.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 60 · TÀI LIỆU THAM KHẢO › 2. TRIỆU CHỨNG LÂM SÀNG VÀ XÉT NGHIỆM › 2.2. Xét nghiệm",
+   "page": 60,
+   "quote": "Số lượng mẫu tiểu cầu thường tăng sinh, một số bình thường; […] Không gặp tế bào ác tính. […] Các xét nghiệm PT, APTT, TT, fibrinogen: Bình thường; […] Xét nghiệm ANA dương tính có thể tiên lượng ITP mạn tính ở trẻ em;",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:ind.byt",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Điều trị khi tiểu cầu từ 30 G/L trở xuống. Từ 30 G/L trở lên, không xuất huyết hoặc xuất huyết nhẹ: theo dõi.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 61 · TÀI LIỆU THAM KHẢO › 4. ĐIỀU TRỊ › 4.1. Nguyên tắc điều trị",
+   "page": 61,
+   "quote": "Bệnh nhân có SLTC ≤ 30 G/l và không có triệu chứng xuất huyết hoặc xuất huyết mức độ nhẹ (mức độ I và II - theo WHO) trở lên: Có chỉ định điều trị. […] Bệnh nhân có SLTC ≥ 30 G/l và không có triệu chứng xuất huyết hoặc xuất huyết mức độ nhẹ (mức độ I và II - theo WHO): Theo dõi tiếp.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:pred.byt",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Trẻ em: methylprednisolon 2–4 mg/kg/ngày, tối đa 120 mg/ngày, trong 5–7 ngày.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 66",
+   "page": 66,
+   "quote": "Methylprednisolone: 2-4 mg/kg/ngày (tối đa 120 mg/ngày) x 5-7 ngày; hoặc",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:ivig.byt",
+   "section": "pharm",
+   "dimension": "immunoglobulin",
+   "text": "IVIG cho trẻ sơ sinh và dưới 2 tuổi, chảy máu cấp đe dọa tính mạng, hoặc cần nâng nhanh tiểu cầu: 0,4 g/kg/ngày × 5 ngày hoặc 1 g/kg/ngày × 2 ngày; tổng liều 2 g/kg. Văn bản không nêu liều tối đa theo gam.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 66",
+   "page": 66,
+   "quote": "Trẻ sơ sinh và dưới 2 tuổi; […] Trường hợp chảy máu cấp tính, đe dọa tính mạng; […] Trường hợp cần tăng nhanh số lượng tiểu cầu hoặc chuẩn bị phẫu thuật. […] 0,4g/kg/ngày x 5 ngày hoặc 1g/kg/ngày x 2 ngày (tổng liều 2g/kg cân nặng)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:crit2.byt",
+   "section": "pharm",
+   "dimension": "emergency",
+   "text": "Điều trị cấp cứu khi tiểu cầu dưới 10 G/L và/hoặc xuất huyết đe dọa tính mạng. Yếu tố VII hoạt hóa chỉ khi mọi cách khác thất bại.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 63",
+   "page": 63,
+   "quote": "Chỉ định: SLTC < 10 G/L và/hoặc bệnh nhân có tình trạng xuất huyết nghiêm trọng đe dọa tính mạng […] Yếu tố VII hoạt hóa tái tổ hợp: […] (nếu thất bại với tất cả các phương pháp trên và bệnh nhân cần cầm máu khẩn cấp)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:elt.byt",
+   "section": "pharm",
+   "dimension": "alternative_treatment",
+   "text": "Eltrombopag cho thể mạn ở trẻ trên 1 tuổi kháng trị với corticoid, IVIG: khởi đầu 25 mg, 1 lần/ngày; uống trước 2 giờ hoặc sau 4 giờ so với sữa, thuốc kháng acid, calci.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 67",
+   "page": 67,
+   "quote": "Điều trị giảm tiểu cầu nguyên phát mạn tính ở bệnh nhân trên 1 tuổi kháng trị với các điều trị khác (Corticoid, IVIG). […] Liều khởi đầu: 25mg, một lần mỗi ngày. […] Uống ít nhất 2 giờ trước hoặc 4 giờ sau khi dùng các sản phẩm khác như thuốc kháng acid, các thuốc có thành phần Canxi và sản phẩm từ sữa.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:spl.byt",
+   "section": "procedure",
+   "dimension": "splenectomy",
+   "text": "Chỉ cắt lách ở trẻ trên 5 tuổi, đã chẩn đoán trên 2 năm và không đáp ứng nội khoa, hoặc khi có nguy cơ chảy máu đe dọa tính mạng. Tiêm vắc xin trước ít nhất 4 tuần.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 66",
+   "page": 66,
+   "quote": "Chỉ nên chỉ định cắt lách ở trẻ em > 5 tuổi, đã được chẩn đoán > 2 năm và điều trị nội khoa không đáp ứng; hoặc […] Có nguy cơ chảy máu nặng, đe dọa tính mạng và không đáp ứng với điều trị nội khoa; […] Tiêm phòng vacxin trước cắt lách ít nhất 4 tuần",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:sign.byt",
+   "section": "signs",
+   "text": "Xuất huyết dưới da tự nhiên dạng chấm, nốt, mảng, nhiều lứa tuổi; có thể chảy máu chân răng, chảy máu mũi. Khoảng 10% trẻ không có xuất huyết lúc chẩn đoán. Gan, lách, hạch không to.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 58 · TÀI LIỆU THAM KHẢO › 2. TRIỆU CHỨNG LÂM SÀNG VÀ XÉT NGHIỆM › 2.1. Triệu chứng lâm sàng: Có thể gặp các triệu chứng và hội chứng sau:",
+   "page": 58,
+   "quote": "Người bệnh thường có xuất huyết tự nhiên dưới da đa hình thái (dạng chấm, nốt, mảng hoặc đám xuất huyết), đa lứa tuổi […] hoặc người bệnh có chảy máu chân răng, chảy máu mũi […] ở trẻ em tỷ lệ này khoảng 10%. […] Gan, lách, hạch ngoại vi không to.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:r7.mc",
+   "section": "controversies",
+   "dimension": "emergency",
+   "text": "Khuyến cáo có điều kiện không dùng yếu tố VII hoạt hóa tái tổ hợp, vì nguy cơ huyết khối.",
+   "strength": "CONDITIONAL",
+   "doc": "pmid-41637560",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:crit.mc",
+   "section": "pharm",
+   "dimension": "emergency",
+   "text": "Chảy máu nguy kịch: phối hợp corticosteroid liều cao, IVIG liều cao, truyền tiểu cầu, acid tranexamic và thuốc chủ vận thụ thể thrombopoietin. Khuyến cáo mạnh dù độ chắc chắn thấp hoặc rất thấp.",
+   "warning": true,
+   "strength": "STRONG",
+   "doc": "pmid-41637560",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:gap.ash",
+   "section": "gaps",
+   "text": "Hội Huyết học Hoa Kỳ: thiếu bằng chứng để khuyến cáo mạnh; nhìn chung ưu tiên cách xử trí tránh tác dụng phụ của thuốc.",
+   "doc": "pmid-31794604",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:ich.rch",
+   "section": "complications",
+   "text": "Nguy cơ xuất huyết nội sọ rất thấp, dưới 1%. Nghĩ đến khi đau đầu, nôn, li bì, kích thích, giảm ý thức.",
+   "warning": true,
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:crit.rch",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Tiểu cầu dưới 100 × 10⁹/L ở trẻ khỏe mạnh, công thức máu và phết máu còn lại bình thường.",
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:epi.rch",
+   "section": "epidemiology",
+   "text": "Là nguyên nhân thường gặp nhất của giảm tiểu cầu mắc phải có triệu chứng ở trẻ em; hay gặp ở 2–6 tuổi, thường sau nhiễm virus.",
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:lab.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Ban đầu chỉ cần công thức máu và phết máu; phết máu phải được xem để loại trừ chẩn đoán khác.",
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Management › Investigations",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:act.rch",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Tránh thể thao va chạm và hoạt động dễ chấn thương đầu; tránh tiêm bắp, thuốc kháng tiểu cầu, kháng viêm không steroid, chống đông.",
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:ind.rch",
+   "section": "pharm",
+   "dimension": "treatment_indication",
+   "text": "Quyết định dựa vào lâm sàng, không dựa vào số lượng tiểu cầu; đa số không cần điều trị. Chỉ có chấm, bầm tím hoặc xuất huyết miệng không đau: ngoại trú, xét nghiệm lại sau 1 tuần.",
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:pred.rch",
+   "section": "pharm",
+   "dimension": "corticosteroid",
+   "text": "Xuất huyết mức vừa nguy cơ cao: prednisolon uống 2–4 mg/kg, tối đa 100 mg, trong 4–7 ngày, để cầm máu chứ không để bình thường hóa tiểu cầu.",
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:ivig.rch",
+   "section": "pharm",
+   "dimension": "immunoglobulin",
+   "text": "Hàng thứ hai khi đáp ứng kém hoặc cần nâng nhanh tiểu cầu: IVIG 0,8–1 g/kg. Trang này không nêu liều tối đa.",
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:prog.rch",
+   "section": "prognosis",
+   "text": "Thường tự khỏi trong 3–6 tháng. Thể mạn hay gặp hơn ở vị thành niên (20–30%).",
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:red.rch",
+   "section": "warning",
+   "text": "Dấu hiệu gợi ý chẩn đoán khác: đau xương, đi khập khiễng, chán ăn, sụt cân, vàng da, sốt, vã mồ hôi, viêm khớp, loét miệng, nhiễm trùng tái diễn.",
+   "warning": true,
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Assessment › History and examination",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:txa.rch",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Không dùng acid tranexamic khi có đái máu.",
+   "warning": true,
+   "doc": "rch-itp",
+   "locator": "Immune thrombocytopenic purpura › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Khác nhau quan trọng: Bộ Y tế 2022 điều trị theo ngưỡng tiểu cầu 30 G/L; RCH quyết định theo mức chảy máu, không theo số lượng tiểu cầu, và đa số trẻ chỉ cần theo dõi.",
+   "dim": "treatment_indication"
+  },
+  {
+   "vi": "Bộ Y tế 2022 còn để yếu tố VII hoạt hóa là lựa chọn cuối cùng; hướng dẫn McMaster 2026 khuyên không dùng vì nguy cơ huyết khối.",
+   "dim": "emergency"
+  },
+  {
+   "vi": "Liều theo cân nặng giống nhau (2–4 mg/kg), thuốc và mức tối đa khác nhau: methylprednisolon 120 mg/ngày ở Việt Nam, prednisolon 100 mg ở RCH.",
+   "dim": "corticosteroid"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001873",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm tiểu cầu",
+   "en": "Thrombocytopenia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004420",
+   "kind": "PHENOTYPE",
+   "en": "Arterial thrombosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000790",
+   "kind": "PHENOTYPE",
+   "vi": "Tiểu máu",
+   "en": "Hematuria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002239",
+   "kind": "PHENOTYPE",
+   "vi": "Xuất huyết tiêu hóa",
+   "en": "Gastrointestinal hemorrhage",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000979",
+   "kind": "PHENOTYPE",
+   "vi": "Ban xuất huyết",
+   "en": "Purpura",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000978",
+   "kind": "PHENOTYPE",
+   "vi": "Dễ bầm tím",
+   "en": "Bruising susceptibility",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000421",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu cam",
+   "en": "Epistaxis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000225",
+   "kind": "PHENOTYPE",
+   "en": "Gingival bleeding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000967",
+   "kind": "PHENOTYPE",
+   "vi": "Chấm xuất huyết",
+   "en": "Petechiae",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001342",
+   "kind": "PHENOTYPE",
+   "en": "Cerebral hemorrhage",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011885",
+   "kind": "PHENOTYPE",
+   "en": "Hemorrhage of the eye",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034063",
+   "kind": "PHENOTYPE",
+   "en": "Anti-islet antigen-2 antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-4000170",
+   "kind": "PHENOTYPE",
+   "en": "Anti-platelet antigen antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034189",
+   "kind": "PHENOTYPE",
+   "en": "Anti-thyroid-stimulating hormone receptor antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034062",
+   "kind": "PHENOTYPE",
+   "en": "Anti-insulin antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0034263",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal vaginal bleeding",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025379",
+   "kind": "PHENOTYPE",
+   "en": "Anti-thyroid peroxidase antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0032069",
+   "kind": "PHENOTYPE",
+   "en": "Anti-thyroglobulin antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025329",
+   "kind": "PHENOTYPE",
+   "en": "Anti-glutamic acid decarboxylase antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030908",
+   "kind": "PHENOTYPE",
+   "en": "Liver kidney microsome type 1 antibody positivity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-fcgr2c",
+   "kind": "GENE",
+   "en": "FCGR2C"
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "xuat-huyet",
+   "kind": "SIGN",
+   "vi": "Xuất huyết",
+   "en": "Bleeding",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "slug": "tieu-cau",
+   "kind": "LAB",
+   "vi": "Số lượng tiểu cầu",
+   "en": "Platelet count",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "slug": "tuy-do",
+   "kind": "LAB",
+   "vi": "Tủy đồ",
+   "en": "Bone marrow examination",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "bach-cau-cap-lympho",
+   "kind": "DISEASE",
+   "vi": "Bạch cầu cấp dòng lympho",
+   "en": "Acute lymphoblastic leukemia",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "hoi-chung-tan-mau-ure",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng tan máu – urê huyết",
+   "en": "Hemolytic uremic syndrome",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "methylprednisolon",
+   "kind": "DRUG",
+   "vi": "Methylprednisolon",
+   "en": "Methylprednisolone",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "ivig",
+   "kind": "DRUG",
+   "vi": "Globulin miễn dịch truyền tĩnh mạch",
+   "en": "Intravenous immunoglobulin",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "eltrombopag",
+   "kind": "DRUG",
+   "vi": "Eltrombopag",
+   "en": "Eltrombopag",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "prednisolon",
+   "kind": "DRUG",
+   "vi": "Prednisolon",
+   "en": "Prednisolone",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 557,
+   "to": 563
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 45,
+   "to": 49
+  },
+  {
+   "doc": "qd-byt-1832-2022",
+   "from": 58,
+   "to": 69
+  }
+ ]
+}

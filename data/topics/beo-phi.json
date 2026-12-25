@@ -1,0 +1,120 @@
+{
+ "slug": "beo-phi",
+ "kind": "DISEASE",
+ "name_vi": "Béo phì trẻ em",
+ "name_en": "Childhood obesity",
+ "synonyms_vi": [
+  "béo phì",
+  "thừa cân béo phì"
+ ],
+ "synonyms_en": [
+  "overweight",
+  "pediatric obesity"
+ ],
+ "specialties": [
+  "dinh-duong-nhi",
+  "noi-tiet-nhi",
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "beo-phi:vno2_9_13_14_15_16",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Trẻ từ 2 tuổi, theo bách phân vị BMI: thiếu cân dưới 5; bình thường 5 đến dưới 85; thừa cân 85 đến dưới 95; béo phì 95.",
+   "doc": "qd-byt-2892-2022",
+   "locator": "tr. 24",
+   "page": 24,
+   "quote": "Đối với trẻ em từ 2 tuổi trở lên và thanh thiếu niên, BMI phân biệt theo tuổi và giới tính và thường được gọi là BMI theo tuổi […] Phân loại: Thiếu cân | Bách phân vị: < 5 […] Phân loại: Bình thường | Bách phân vị: 5 - < 85 […] Phân loại: Thừa cân | Bách phân vị: 85 - < 95 […] Phân loại: Béo phì | Bách phân vị: 95",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:vno2_18",
+   "section": "pharm",
+   "text": "Orlistat và liraglutid 3,0 mg chỉ được FDA và EMA phê duyệt cho người trên 12 tuổi.",
+   "warning": true,
+   "doc": "qd-byt-2892-2022",
+   "locator": "tr. 24",
+   "page": 24,
+   "quote": "Orlistat và Liraglutide 3,0 mg là thuốc được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) và Cơ quan dược phẩm Châu Âu (EMA) phê duyệt để sử dụng cho những người trên 12 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:vno2_6",
+   "section": "prognosis",
+   "text": "Bệnh mạn tính khó điều trị, dễ tiến triển thành béo phì ở người lớn.",
+   "doc": "qd-byt-2892-2022",
+   "locator": "tr. 24",
+   "page": 24,
+   "quote": "Đây là một bệnh mãn tính khó điều trị và dễ dàng phát triển thành béo phì ở người lớn, đòi hỏi một chế độ ăn uống lành mạnh và lối sống năng động trong suốt cuộc đời",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:vno2_17",
+   "section": "treatment_goals",
+   "text": "Quan trọng là duy trì cân nặng thích hợp bằng thay đổi lối sống.",
+   "doc": "qd-byt-2892-2022",
+   "locator": "tr. 24",
+   "page": 24,
+   "quote": "Điều trị béo phì ở trẻ em và thanh thiếu niên điều quan trọng là duy trì cân nặng thích hợp dựa trên việc thay đổi lối sống",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:vn108",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Trẻ nhỏ được bú mẹ đầy đủ, ăn bổ sung hợp lý sẽ ngăn ngừa được béo phì.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 392",
+   "page": 392,
+   "quote": "Trẻ nhỏ được bú mẹ đầy đủ, ăn bổ sung hợp lý sẽ ngăn ngừa được béo phì",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:vn75",
+   "section": "treatment_goals",
+   "text": "Trẻ em là cơ thể đang phát triển vì vậy điều trị béo phì ở trẻ em không đặt ra vấn đề giảm cân, mà là giảm tốc tăng cân hay tránh tăng cân thêm để đảm bảo sự phát triển chiều cao của trẻ.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 391",
+   "page": 391,
+   "quote": "Trẻ em là cơ thể đang phát triển vì vậy điều trị béo phì ở trẻ em không đặt ra vấn đề giảm cân, mà là giảm tốc tăng cân hay tránh tăng cân thêm để đảm bảo sự phát triển chiều cao của trẻ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 384,
+   "to": 392
+  },
+  {
+   "doc": "nhitw-2020",
+   "from": 92,
+   "to": 99
+  },
+  {
+   "doc": "qd-byt-2892-2022",
+   "from": 5,
+   "to": 24
+  }
+ ]
+}

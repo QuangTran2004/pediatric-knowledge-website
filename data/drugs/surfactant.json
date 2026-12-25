@@ -1,0 +1,103 @@
+{
+ "slug": "surfactant",
+ "name_vi": "Surfactant",
+ "name_en": "Pulmonary surfactant",
+ "synonyms_en": [
+  "Curosurf",
+  "chất hoạt diện",
+  "poractant alfa"
+ ],
+ "class_vi": "Chất hoạt diện phổi ngoại sinh",
+ "group": "Sơ sinh",
+ "group_order": 12,
+ "high_alert": true,
+ "high_alert_basis": "Mỗi chế phẩm có nồng độ khác nhau. Liều của Bộ Y tế tính bằng mg/kg, nhãn Curosurf tính bằng mL/kg: phải đọc nhãn trước khi đổi.",
+ "label": "spl-99bef307-00bd-4379-9f45-ede1380e74d4",
+ "doses": [
+  {
+   "key": "surfactant:vn1",
+   "indication": "Hội chứng nguy kịch hô hấp ở trẻ đẻ non, liều đầu",
+   "route": "Bơm vào khí quản",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh đẻ non",
+   "basis": "PER_DOSE",
+   "low": 200,
+   "high": 200,
+   "unit": "mg/kg",
+   "max_note": "Lặp lại 100 mg/kg khi có chỉ định.",
+   "duration": "Một liều",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 553 · BÀI 59 QUY TRÌNH KỸ THUẬT BƠM SURFACTANT NGOẠI SINH VÀO PHỔI › 5. CHUẨN BỊ › 5.2. Thuốc",
+   "page": 553,
+   "quote": "Hội chứng nguy kịch hô hấp trẻ non tháng: liều đầu poractant alfa 200 mg/kg hiệu quả hơn beractant hoặc poractant alfa 100 mg/kg",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "surfactant:vn2",
+   "indication": "Hội chứng nguy kịch hô hấp ở trẻ đẻ non, liều lặp lại",
+   "route": "Bơm vào khí quản",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh đẻ non",
+   "basis": "PER_DOSE",
+   "low": 100,
+   "high": 100,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "Liều 2, đôi khi liều 3",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 553 · BÀI 59 QUY TRÌNH KỸ THUẬT BƠM SURFACTANT NGOẠI SINH VÀO PHỔI › 5. CHUẨN BỊ › 5.2. Thuốc",
+   "page": 553,
+   "quote": "Hội chứng nguy kịch hô hấp trẻ non tháng: liều đầu poractant alfa 200 mg/kg hiệu quả hơn beractant hoặc poractant alfa 100 mg/kg […] Liều lặp lại: 100 mg/kg",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:surfactant:ae",
+   "section": "drug_adverse",
+   "text": "Nhịp chậm, tụt huyết áp, tắc ống nội khí quản, giảm oxy máu khi bơm: phải ngừng bơm và xử trí.",
+   "warning": true,
+   "doc": "spl-99bef307-00bd-4379-9f45-ede1380e74d4",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.2 Administration-Related Adverse Reactions",
+   "quote": "Transient adverse reactions associated with administration of CUROSURF include bradycardia, hypotension, endotracheal tube blockage, and oxygen desaturation. These events require stopping CUROSURF administration",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:surfactant:mon",
+   "section": "drug_monitoring",
+   "text": "Oxy hóa máu và độ giãn nở phổi có thể thay đổi nhanh sau bơm: theo dõi sát để chỉnh oxy và máy thở.",
+   "warning": true,
+   "doc": "spl-99bef307-00bd-4379-9f45-ede1380e74d4",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.1 Acute Changes in Oxygenation and Lung Compliance",
+   "quote": "can rapidly affect oxygenation and lung compliance. Therefore, infants receiving CUROSURF should receive frequent clinical and laboratory assessments so that oxygen and ventilatory support can be modified",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:surfactant:cur",
+   "section": "drug_preparation",
+   "text": "Riêng Curosurf: liều đầu 2,5 mL/kg cân nặng lúc sinh, lặp lại tối đa hai lần 1,25 mL/kg cách khoảng 12 giờ; tổng không quá 5 mL/kg.",
+   "doc": "spl-99bef307-00bd-4379-9f45-ede1380e74d4",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "The initial recommended dose is 2.5 mL/kg birth weight […] Up to two repeat doses of 1.25 mL/kg birth weight each may be administered at approximately 12-hour intervals […] is 5 mL/kg.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "suy-ho-hap-so-sinh",
+   "kind": "DISEASE",
+   "vi": "Hội chứng suy hô hấp sơ sinh",
+   "en": "Neonatal respiratory distress syndrome",
+   "curated": true
+  }
+ ]
+}

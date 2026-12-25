@@ -1,0 +1,82 @@
+{
+ "slug": "tinidazol",
+ "name_vi": "Tinidazol",
+ "name_en": "Tinidazole",
+ "class_vi": "Nitroimidazol",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "label": "spl-a0d01539-8413-4703-94cc-d221918630a1",
+ "doses": [
+  {
+   "key": "tinidazol:gia",
+   "indication": "Nhiễm Giardia",
+   "route": "Uống cùng thức ăn",
+   "age_min_days": 1096,
+   "age_max_days": 6574,
+   "age": "Trên 3 tuổi",
+   "basis": "PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_single": 2000,
+   "max_unit": "mg",
+   "max_note": "Liều duy nhất, không quá 2 g.",
+   "doc": "spl-a0d01539-8413-4703-94cc-d221918630a1",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Giardiasis",
+   "quote": "In pediatric patients older than three years of age, the recommended dose is a single dose of 50 mg/kg (up to 2 g) with food.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "tinidazol:amo",
+   "indication": "Lỵ amip",
+   "route": "Uống cùng thức ăn",
+   "age_min_days": 1096,
+   "age_max_days": 6574,
+   "age": "Trên 3 tuổi",
+   "basis": "PER_DAY",
+   "low": 50,
+   "high": 50,
+   "unit": "mg/kg",
+   "max_daily": 2000,
+   "max_unit": "mg",
+   "max_note": "Không quá 2 g mỗi ngày, dùng 3 ngày.",
+   "doc": "spl-a0d01539-8413-4703-94cc-d221918630a1",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Amebiasis",
+   "quote": "In pediatric patients older than three years of age, the recommended dose is 50 mg/kg/day (up to 2 g per day) for 3 days with food.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "tinidazol:liv",
+   "indication": "Áp xe gan amip",
+   "route": "Uống cùng thức ăn",
+   "age_min_days": 1096,
+   "age_max_days": 6574,
+   "age": "Trên 3 tuổi",
+   "basis": "PER_DAY",
+   "low": 50,
+   "high": 50,
+   "unit": "mg/kg",
+   "max_daily": 2000,
+   "max_unit": "mg",
+   "max_note": "Không quá 2 g mỗi ngày, dùng 3–5 ngày.",
+   "doc": "spl-a0d01539-8413-4703-94cc-d221918630a1",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Amebiasis",
+   "quote": "In pediatric patients older than three years of age, the recommended dose is 50 mg/kg/day (up to 2 g per day) for 3-5 days with food.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:tinidazol:moni0",
+   "section": "drug_monitoring",
+   "text": "Theo dõi sát trẻ khi điều trị quá 3 ngày.",
+   "doc": "spl-a0d01539-8413-4703-94cc-d221918630a1",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.5 Amebiasis",
+   "quote": "Children should be closely monitored when treatment durations exceed 3 days.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

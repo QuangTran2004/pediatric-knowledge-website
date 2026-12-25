@@ -1,0 +1,83 @@
+{
+ "slug": "dalteparin",
+ "name_vi": "Dalteparin",
+ "name_en": "Dalteparin",
+ "class_vi": "Heparin trọng lượng phân tử thấp",
+ "group": "Huyết học",
+ "group_order": 10,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo tụ máu ngoài màng cứng khi gây tê trục thần kinh hoặc chọc dò tủy sống.",
+ "label": "spl-23527b8b-9b28-4e6d-9751-33b143975ac7",
+ "doses": [
+  {
+   "key": "dalteparin:a0",
+   "indication": "Huyết khối tĩnh mạch có triệu chứng, liều khởi đầu",
+   "route": "Tiêm dưới da",
+   "age_min_days": 0,
+   "age_max_days": 730,
+   "age": "Sơ sinh từ 35 tuần tuổi thai đến dưới 2 tuổi",
+   "basis": "PER_DOSE",
+   "low": 150,
+   "high": 150,
+   "unit": "đơn vị/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Chỉnh theo anti-Xa 0,5–1 đơn vị/mL; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-23527b8b-9b28-4e6d-9751-33b143975ac7",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Treatment of Symptomatic Venous Thromboembolism (VTE) in Pediatric Patients",
+   "quote": "Table 5 / Starting Doses for Pediatric Patients with Symptomatic VTE: Birth (gestational age at least 35 weeks) to less than 2 Years | Table 5 / Starting Doses for Pediatric Patients with Symptomatic VTE: 150 units/kg twice daily […] Monitor anti-Xa level periodically in pediatric patients to maintain anti-Xa level between 0.5 units/mL and 1 unit/mL [see Clinical Pharmacology (12.3) and Clinical Studies (14.5)].",
+   "quote_lang": "en"
+  },
+  {
+   "key": "dalteparin:a2",
+   "indication": "Huyết khối tĩnh mạch có triệu chứng, liều khởi đầu",
+   "route": "Tiêm dưới da",
+   "age_min_days": 731,
+   "age_max_days": 2921,
+   "age": "2 đến dưới 8 tuổi",
+   "basis": "PER_DOSE",
+   "low": 125,
+   "high": 125,
+   "unit": "đơn vị/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Chỉnh theo anti-Xa 0,5–1 đơn vị/mL; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-23527b8b-9b28-4e6d-9751-33b143975ac7",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Treatment of Symptomatic Venous Thromboembolism (VTE) in Pediatric Patients",
+   "quote": "Table 5 / Starting Doses for Pediatric Patients with Symptomatic VTE: 2 Years to less than 8 Years | Table 5 / Starting Doses for Pediatric Patients with Symptomatic VTE: 125 units/kg twice daily […] Monitor anti-Xa level periodically in pediatric patients to maintain anti-Xa level between 0.5 units/mL and 1 unit/mL [see Clinical Pharmacology (12.3) and Clinical Studies (14.5)].",
+   "quote_lang": "en"
+  },
+  {
+   "key": "dalteparin:a8",
+   "indication": "Huyết khối tĩnh mạch có triệu chứng, liều khởi đầu",
+   "route": "Tiêm dưới da",
+   "age_min_days": 2922,
+   "age_max_days": 6205,
+   "age": "8 đến dưới 17 tuổi",
+   "basis": "PER_DOSE",
+   "low": 100,
+   "high": 100,
+   "unit": "đơn vị/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Chỉnh theo anti-Xa 0,5–1 đơn vị/mL; câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-23527b8b-9b28-4e6d-9751-33b143975ac7",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Treatment of Symptomatic Venous Thromboembolism (VTE) in Pediatric Patients",
+   "quote": "Table 5 / Starting Doses for Pediatric Patients with Symptomatic VTE: 8 Years to less than 17 Years | Table 5 / Starting Doses for Pediatric Patients with Symptomatic VTE: 100 units/kg twice daily […] Monitor anti-Xa level periodically in pediatric patients to maintain anti-Xa level between 0.5 units/mL and 1 unit/mL [see Clinical Pharmacology (12.3) and Clinical Studies (14.5)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:dalteparin:prep0",
+   "section": "drug_preparation",
+   "text": "Ưu tiên chế phẩm không có cồn benzylic cho trẻ em.",
+   "warning": true,
+   "doc": "spl-23527b8b-9b28-4e6d-9751-33b143975ac7",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Treatment of Symptomatic Venous Thromboembolism (VTE) in Pediatric Patients",
+   "quote": "Whenever possible, administer benzyl alcohol-free formulations (prefilled syringes) in pediatric patients [see Warnings and Precautions (5.3) and Use in Specific Populations (8.4)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

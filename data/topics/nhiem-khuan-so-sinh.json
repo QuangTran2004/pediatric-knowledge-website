@@ -1,0 +1,548 @@
+{
+ "slug": "nhiem-khuan-so-sinh",
+ "kind": "DISEASE",
+ "name_vi": "Nhiễm khuẩn huyết sơ sinh",
+ "name_en": "Neonatal sepsis",
+ "synonyms_vi": [
+  "nhiễm khuẩn sơ sinh",
+  "nhiễm trùng sơ sinh",
+  "nhiễm trùng huyết sơ sinh"
+ ],
+ "lay_vi": [
+  "nhiễm khuẩn sớm",
+  "nhiễm khuẩn muộn",
+  "sơ sinh nhiễm khuẩn",
+  "sơ sinh nhiễm trùng",
+  "sơ sinh bị nhiễm khuẩn"
+ ],
+ "synonyms_en": [
+  "sepsis of the newborn"
+ ],
+ "specialties": [
+  "so-sinh",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_26",
+   "section": "clinical",
+   "text": "Thân nhiệt dưới 36°C hoặc trên 38°C không do môi trường.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 484",
+   "page": 484,
+   "quote": "Rối loạn thân nhiệt (<36oC hoặc > 38oC) không do yếu tố môi trường",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_22_23_25_35",
+   "section": "clinical",
+   "text": "Vàng da trong 24 giờ đầu, chậm dung nạp tiêu hóa, li bì hoặc kích thích, có ổ nhiễm khuẩn ở da, rốn, mắt.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 484",
+   "page": 484,
+   "quote": "Vàng da sớm trong vòng 24 giờ ngay sau sinh […] Chậm dung nạp đường tiêu hóa (nôn ói, dịch dư dạ dày, chướng bụng…) […] Rối loạn tri giác (li bì, lơ mơ, kích thích) […] Có dấu hiệu nhiễm khuẩn khu trú: da, rốn, mắt",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_55",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Chẩn đoán xác định: cấy máu hoặc dịch não tủy dương tính.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 485",
+   "page": 485,
+   "quote": "Chẩn đoán xác định: cấy máu/dịch não tủy dương tính",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_2",
+   "section": "definition",
+   "text": "Khởi phát sớm: triệu chứng trong 72 giờ đầu sau sinh, thường do lây từ mẹ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 483",
+   "page": 483,
+   "quote": "Các triệu chứng của nhiễm khuẩn huyết sơ sinh khởi phát sớm (NKSSS) xảy ra trong vòng 72 giờ đầu sau sinh, thường liên quan đến sự lây truyền tác nhân gây bệnh từ mẹ sang con",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_3",
+   "section": "epidemiology",
+   "text": "Khởi phát sớm: khoảng 0,77–0,98/1000 trẻ sinh sống; 3,7/1000 ở trẻ sinh non.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 483",
+   "page": 483,
+   "quote": "Tần suất khoảng 0,77 - 0,98/1000 trẻ sơ sinh sống, 3,7/1000 ở trẻ sinh non",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_5",
+   "section": "etiology",
+   "text": "Tác nhân hàng đầu của thể sớm: Streptococcus nhóm B 43%, E. coli 25–30%.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 483",
+   "page": 483,
+   "quote": "Tác nhân hàng đầu là Streptococcus nhóm B (GBS) chiếm 43%, E. coli chiếm 25-30%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_38_39",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "CRP trên 10 mg/L khi có triệu chứng và/hoặc tăng sau 12 giờ gợi ý nhiễm khuẩn; CRP âm tính sau 12 và 24 giờ giúp loại trừ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 484",
+   "page": 484,
+   "quote": "CRP: CRP > 10 mg/L khi có triệu chứng và/hoặc tăng sau 12 giờ kế tiếp giúp chẩn đoán nhiễm khuẩn […] Nếu CRP âm tính (sau 12 giờ và sau 24 giờ) giúp loại trừ nhiễm khuẩn và ngưng kháng sinh nếu lâm sàng ổn định",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_51",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Chỉ có một yếu tố nguy cơ hoặc một triệu chứng: theo dõi liên tục 12 giờ rồi đánh giá lại.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 485",
+   "page": 485,
+   "quote": "Không có “dấu hiệu cờ đỏ” nhưng có MỘT yếu tố nguy cơ hoặc MỘT triệu chứng lâm sàng: theo dõi liên tục 12 giờ, đánh giá lại việc sử dụng kháng sinh trước đó nếu có",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_92_93",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Kháng sinh kinh nghiệm: khởi đầu ampicilin và gentamicin; thêm cephalosporin thế hệ 3 khi lâm sàng nặng.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 487",
+   "page": 487,
+   "quote": "Sử dụng kháng sinh kinh nghiệm: khởi đầu ampicilin và gentamicin cho hầu hết trường hợp […] Thêm cephalosporin thế hệ 3 khi tình trạng lâm sàng nặng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_95_96",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Cấy máu âm tính nhưng triệu chứng rõ: ít nhất 7 ngày. Cấy máu dương tính: khoảng 7–14 ngày tùy tác nhân.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 487",
+   "page": 487,
+   "quote": "Nếu cấy máu (-) nhưng triệu chứng lâm sàng rõ, điều trị kháng sinh ít nhất 7 ngày đến khi lâm sàng giảm hoàn toàn, aminoglycoside 3 - 5 ngày […] Nếu cấy máu (+): tiếp tục kháng sinh khoảng 7 - 14 ngày tùy tác nhân",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_88_89",
+   "section": "pharm",
+   "dimension": "stopping",
+   "text": "Xem xét ngưng kháng sinh sau 36–48 giờ nếu cấy máu âm tính, triệu chứng ban đầu không rõ và lâm sàng ổn định.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 487",
+   "page": 487,
+   "quote": "Xem xét kháng sinh sau 36 – 48 giờ […] Ngưng kháng sinh nếu: cấy máu (-) và triệu chứng nghi ngờ NKSSS lúc đầu không rõ ràng và tình trạng lâm sàng ổn định, không có triệu chứng nhiễm khuẩn và trị số CRP xu hướng ổn định (CRP < 15 mg/L sau 2 lần)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_16_17_18_19_20_21",
+   "section": "risk",
+   "dimension": "risk_group",
+   "text": "Nguy cơ từ mẹ: mang Streptococcus nhóm B, vỡ ối trên 18 giờ, sinh non dưới 37 tuần sau chuyển dạ tự phát, sốt trên 38°C lúc sinh, viêm màng ối.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 483",
+   "page": 483,
+   "quote": "Mẹ GBS (+), nhiễm khuẩn đường tiết niệu hoặc nhiễm khuẩn trong lần mang thai này […] Vỡ ối >24 giờ trước chuyển dạ ở trẻ đủ tháng […] Sinh non (<37 tuần) sau chuyển dạ tự phát […] Nghi ngờ hoặc xác định vỡ ối kéo dài >18 giờ […] Mẹ sốt > 38°C lúc sinh, nghi ngờ hoặc xác định nhiễm khuẩn […] Mẹ có chẩn đoán viêm màng ối",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_50",
+   "section": "treatment_goals",
+   "dimension": "antibiotic_timing",
+   "text": "Có một dấu hiệu cờ đỏ, hoặc từ 2 yếu tố nguy cơ hay triệu chứng: làm xét nghiệm và dùng kháng sinh ngay.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 485",
+   "page": 485,
+   "quote": "Nếu trẻ có một trong các “dấu hiệu cờ đỏ” hoặc trẻ không có “dấu hiệu cờ đỏ” nhưng có ≥ 2 yếu tố nguy cơ hoặc triệu chứng lâm sàng: làm xét nghiệm và chỉ định kháng sinh ngay",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_7_8_9_10_11_12_13_14",
+   "section": "warning",
+   "text": "3.1. “Dấu hiệu cờ đỏ” (“Red flags”) […] Nghi ngờ hoặc xác định nhiễm khuẩn ở một trong các trẻ sinh đa thai […] Suy hô hấp diễn tiến nặng dần kéo dài trên 4 giờ sau sinh […] Ngưng thở ở trẻ đủ tháng […] Co giật ngay sau sinh […] Cần hồi sức hô hấp tuần hoàn […] Sốc ngay sau sinh […] Cần thở máy ngay sau sinh trên trẻ đủ tháng.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 483",
+   "page": 483,
+   "quote": "3.1. “Dấu hiệu cờ đỏ” (“Red flags”) […] Nghi ngờ hoặc xác định nhiễm khuẩn ở một trong các trẻ sinh đa thai […] Suy hô hấp diễn tiến nặng dần kéo dài trên 4 giờ sau sinh […] Ngưng thở ở trẻ đủ tháng […] Co giật ngay sau sinh […] Cần hồi sức hô hấp tuần hoàn […] Sốc ngay sau sinh […] Cần thở máy ngay sau sinh trên trẻ đủ tháng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:vn50_45_46_47_48_49",
+   "section": "workup",
+   "dimension": "lumbar_puncture",
+   "text": "Chọc dò tủy sống khi nghi viêm màng não, cấy máu dương tính (trừ tụ cầu coagulase âm), hoặc không đáp ứng tốt với kháng sinh.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 485",
+   "page": 485,
+   "quote": "Chỉ định chọc dò tủy sống khi […] lâm sàng nghi ngờ viêm màng não […] cấy máu dương tính (ngoại trừ tụ cầu tiết men coagulase âm tính) hoặc […] trẻ không đáp ứng tốt với kháng sinh hoặc […] lâm sàng biểu hiện rõ tình trạng nhiễm khuẩn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:ceft.nice",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Trẻ dưới 28 ngày nhiễm khuẩn huyết cộng đồng: ceftriaxon 50 mg/kg ngày một lần chỉ khi trên 40 tuần tuổi hiệu chỉnh và không đang truyền calci. Nếu không: cefotaxim 50 mg/kg mỗi 6–12 giờ tùy tuổi. Khuyến cáo không nêu liều tối đa.",
+   "warning": true,
+   "doc": "nice-ng254",
+   "locator": "Khuyến cáo 1.8.6",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:abuse.ch",
+   "section": "controversies",
+   "text": "Trẻ sơ sinh dùng kháng sinh vì nghi nhiễm khuẩn sớm nhiều hơn hẳn số thực sự mắc; điều này ảnh hưởng sức khỏe sau này và kháng thuốc.",
+   "doc": "pmid-39417838",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:epi.ch",
+   "section": "epidemiology",
+   "text": "Ở nước thu nhập cao, khoảng 1 trên 3000–5000 trẻ đủ tháng và gần đủ tháng mắc nhiễm khuẩn sớm, tử vong khoảng 3%; ở trẻ rất non tháng cao hơn nhiều.",
+   "doc": "pmid-39417838",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:bio.ch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Một lần đo dấu ấn sinh học phân biệt kém giữa viêm và nhiễm khuẩn ở sơ sinh; không dùng đơn độc để quyết định bắt đầu hay ngừng kháng sinh. Cấy máu cần tối thiểu 1 ml.",
+   "doc": "pmid-39417838",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:abx.ch",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Thụy Sĩ: amoxicilin kết hợp aminoglycosid là lựa chọn đầu tiên. Tóm tắt không nêu liều.",
+   "doc": "pmid-39417838",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:stop.ch",
+   "section": "pharm",
+   "dimension": "stopping",
+   "text": "Có thể ngừng kháng sinh sau 24–36 giờ nếu cấy máu không mọc.",
+   "doc": "pmid-39417838",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:decide.ch",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Thụy Sĩ: khám lại nhiều lần mọi trẻ có yếu tố nguy cơ; không dùng kháng sinh cho trẻ không có dấu hiệu lâm sàng. Có dấu hiệu sốc nhiễm khuẩn thì dùng kháng sinh ngay.",
+   "doc": "pmid-39417838",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:cult.nice",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Cấy máu trước liều kháng sinh đầu tiên và đo CRP ban đầu. Không cấy nước tiểu thường quy khi nghi nhiễm khuẩn sớm.",
+   "doc": "nice-ng195",
+   "locator": "Khuyến cáo 1.13.1–1.13.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:oral.nice",
+   "section": "latest",
+   "dimension": "changes",
+   "text": "Khuyến cáo mới: trẻ sinh từ 35 tuần, cấy máu âm tính, cần kháng sinh quá 36 giờ, lâm sàng và CRP yên tâm, bú tốt thì cân nhắc chuyển sang đường uống cho đủ tối đa 7 ngày.",
+   "doc": "nice-ng195",
+   "locator": "Khuyến cáo 1.22.1 (2026)",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:abx.nice",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Nghi nhiễm khuẩn sớm: benzylpenicilin 25 mg/kg mỗi 12 giờ (cân nhắc mỗi 8 giờ nếu trẻ rất nặng) kết hợp gentamicin khởi đầu 5 mg/kg; liều gentamicin thứ hai thường sau 36 giờ, chỉnh theo nồng độ. Khuyến cáo không nêu liều tối đa.",
+   "doc": "nice-ng195",
+   "locator": "Khuyến cáo 1.20.1–1.20.5",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:stop.nice",
+   "section": "pharm",
+   "dimension": "stopping",
+   "text": "Ngừng kháng sinh sau 36 giờ nếu cấy máu âm tính, nghi ngờ ban đầu không mạnh, lâm sàng yên tâm và CRP yên tâm.",
+   "doc": "nice-ng195",
+   "locator": "Khuyến cáo 1.21.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:dur.nice",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Tổng cộng 7 ngày khi cấy máu dương tính, hoặc âm tính nhưng nghi ngờ mạnh; kéo dài hơn nếu chưa hồi phục hoặc tùy tác nhân.",
+   "doc": "nice-ng195",
+   "locator": "Khuyến cáo 1.21.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:risk.nice",
+   "section": "risk",
+   "text": "Yếu tố nguy cơ nhiễm khuẩn sớm: mẹ mang hoặc nhiễm liên cầu nhóm B; sinh non trước 37 tuần sau chuyển dạ tự nhiên; vỡ ối trên 18 giờ trước sinh non hoặc trên 24 giờ trước sinh đủ tháng; mẹ nhiễm khuẩn huyết hoặc viêm màng ối. Yếu tố cờ đỏ: trẻ khác trong cùng lần sinh đa thai nghi hoặc xác định nhiễm khuẩn.",
+   "doc": "nice-ng195",
+   "locator": "Hộp 1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:signs.nice",
+   "section": "signs",
+   "text": "Dấu hiệu khác: thay đổi hành vi hoặc trương lực cơ; bú kém; nhịp tim bất thường; suy hô hấp; vàng da trong 24 giờ đầu; nhiệt độ dưới 36 °C hoặc trên 38 °C; hạ hoặc tăng đường huyết; toan chuyển hóa.",
+   "doc": "nice-ng195",
+   "locator": "Hộp 2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:late.nice",
+   "section": "signs",
+   "text": "Nhiễm khuẩn muộn, gợi ý khi: người chăm sóc lo lắng vì trẻ khác thường; thở từ 60 lần/phút, thở rên, ngừng thở, SpO₂ dưới 90%; nhịp tim từ 160 hoặc dưới 100 lần/phút kéo dài; da nổi vân hoặc tái xám.",
+   "doc": "nice-ng195",
+   "locator": "Bảng 2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:decide.nice",
+   "section": "treatment_goals",
+   "dimension": "treatment_indication",
+   "text": "Có bất kỳ dấu hiệu cờ đỏ nào, hoặc từ 2 yếu tố nguy cơ hay dấu hiệu khác: làm xét nghiệm và bắt đầu kháng sinh, không chờ kết quả. Chỉ có 1 yếu tố: cân nhắc theo lâm sàng, nếu theo dõi thì ít nhất 12 giờ.",
+   "doc": "nice-ng195",
+   "locator": "Khuyến cáo 1.10.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:red.nice",
+   "section": "warning",
+   "dimension": "severity",
+   "text": "Dấu hiệu cờ đỏ: ngừng thở; co giật; cần hồi sức tim phổi; cần thở máy; dấu hiệu sốc.",
+   "warning": true,
+   "doc": "nice-ng195",
+   "locator": "Hộp 2",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:lp.nice",
+   "section": "workup",
+   "dimension": "lumbar_puncture",
+   "text": "Chọc dò tủy sống nếu an toàn, khi nghi ngờ lâm sàng mạnh hoặc có dấu hiệu gợi ý viêm màng não.",
+   "doc": "nice-ng195",
+   "locator": "Khuyến cáo 1.14.1",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:class.rch",
+   "section": "classification",
+   "text": "Khởi phát sớm (dưới 48 giờ): vi khuẩn từ đường sinh dục mẹ, hay gặp nhất là liên cầu nhóm B và E. coli. Khởi phát muộn (trên 48 giờ): thường mắc từ cộng đồng hoặc bệnh viện.",
+   "doc": "rch-neonatal-antimicrobial",
+   "locator": "Neonatal antimicrobial guidelines › See also › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:rkrec2",
+   "section": "clinical",
+   "text": "Trẻ nhỏ bị bệnh nặng có thể chỉ có dấu hiệu không đặc hiệu và không sốt; cần theo dõi và khám lại nhiều lần.",
+   "warning": true,
+   "doc": "rch-recognition-of-the-seriously-unwell-neonate-and-young-infant",
+   "locator": "Recognition of the seriously unwell neonate and young infant › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:hsv.rch",
+   "section": "differential",
+   "text": "Luôn nghĩ đến virus herpes simplex ở trẻ sơ sinh nhiễm khuẩn huyết; ngưỡng bắt đầu aciclovir theo kinh nghiệm rất thấp.",
+   "warning": true,
+   "doc": "rch-neonatal-antimicrobial",
+   "locator": "Neonatal antimicrobial guidelines › See also › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:rkneo5",
+   "section": "differential",
+   "text": "Nghĩ đến virus herpes simplex ở mọi trẻ sơ sinh nhiễm khuẩn huyết.",
+   "warning": true,
+   "doc": "rch-neonatal-antimicrobial",
+   "locator": "Neonatal antimicrobial guidelines › See also › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:rkneo2",
+   "section": "etiology",
+   "text": "Nhiễm khuẩn sớm (trước 48 giờ) thường do liên cầu nhóm B hoặc Escherichia coli.",
+   "doc": "rch-neonatal-antimicrobial",
+   "locator": "Neonatal antimicrobial guidelines › See also › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:time.rch",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Dùng kháng sinh trong vòng 1 giờ kể từ khi quyết định điều trị; không trì hoãn để chờ xét nghiệm.",
+   "doc": "rch-neonatal-antimicrobial",
+   "locator": "Neonatal antimicrobial guidelines › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:abx.rch",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Nhiễm khuẩn sớm, không nghi viêm màng não: benzylpenicilin và gentamicin. Nhiễm khuẩn muộn: cefazolin và gentamicin. Nghi viêm màng não: benzylpenicilin và cephalosporin thế hệ 3. Trang không nêu liều.",
+   "doc": "rch-neonatal-antimicrobial",
+   "locator": "Neonatal antimicrobial guidelines › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:rkneo1",
+   "section": "pharm",
+   "dimension": "antibiotic_timing",
+   "text": "Cho kháng sinh trong vòng 1 giờ kể từ khi quyết định điều trị.",
+   "warning": true,
+   "doc": "rch-neonatal-antimicrobial",
+   "locator": "Neonatal antimicrobial guidelines › See also › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:mort.rch",
+   "section": "prognosis",
+   "text": "Tử vong đến 20% ở các nước thu nhập cao, tỷ lệ nghịch với tuổi thai.",
+   "doc": "rch-neonatal-antimicrobial",
+   "locator": "Neonatal antimicrobial guidelines › See also › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:rkrec1",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Mọi trẻ sơ sinh sốt từ 38°C trở lên phải được xét nghiệm ban đầu và cho kháng sinh tĩnh mạch theo kinh nghiệm.",
+   "warning": true,
+   "doc": "rch-recognition-of-the-seriously-unwell-neonate-and-young-infant",
+   "locator": "Recognition of the seriously unwell neonate and young infant › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Phối hợp ban đầu khác nhau theo tác nhân và mức kháng thuốc tại chỗ: benzylpenicilin + gentamicin (NICE, RCH), amoxicilin + aminoglycosid (Thụy Sĩ), ampicilin + gentamicin, thêm cephalosporin thế hệ 3 khi nặng (Bộ Y tế 2025).",
+   "dim": "antibiotic"
+  },
+  {
+   "vi": "NICE và Bộ Y tế 2025 điều trị khi có bất kỳ dấu hiệu cờ đỏ nào, hoặc từ 2 yếu tố khác, kể cả yếu tố nguy cơ của mẹ; Thụy Sĩ không dùng kháng sinh nếu trẻ không có dấu hiệu lâm sàng.",
+   "dim": "treatment_indication"
+  },
+  {
+   "vi": "NICE xem xét ngừng ở 36 giờ, Thụy Sĩ sau 24–36 giờ, Bộ Y tế 2025 sau 36–48 giờ, đều với điều kiện cấy máu âm tính; NICE và Bộ Y tế yêu cầu thêm lâm sàng và CRP yên tâm.",
+   "dim": "stopping"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "slug": "lien-cau-b",
+   "kind": "PATHOGEN",
+   "vi": "Liên cầu nhóm B",
+   "en": "Group B Streptococcus",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "slug": "e-coli",
+   "kind": "PATHOGEN",
+   "vi": "Escherichia coli",
+   "en": "Escherichia coli",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "de-non",
+   "kind": "PROGNOSTIC",
+   "vi": "Tiền sử đẻ non",
+   "en": "Prematurity",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "ngung-tho",
+   "kind": "SIGN",
+   "vi": "Cơn ngừng thở",
+   "en": "Apnea",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "co-giat",
+   "kind": "SIGN",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "vang-da",
+   "kind": "SIGN",
+   "vi": "Vàng da",
+   "en": "Jaundice",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "gentamicin",
+   "kind": "DRUG",
+   "vi": "Gentamicin",
+   "en": "Gentamicin",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "ampicillin",
+   "kind": "DRUG",
+   "vi": "Ampicillin",
+   "en": "Ampicillin",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 483,
+   "to": 494
+  }
+ ]
+}

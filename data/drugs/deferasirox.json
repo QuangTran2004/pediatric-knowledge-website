@@ -1,0 +1,112 @@
+{
+ "slug": "deferasirox",
+ "name_vi": "Deferasirox",
+ "name_en": "Deferasirox",
+ "synonyms_en": [
+  "Exjade",
+  "Jadenu"
+ ],
+ "class_vi": "Thuốc thải sắt đường uống",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "high_alert": true,
+ "high_alert_basis": "Hai dạng bào chế có liều khác nhau: viên phân tán 20–30 mg/kg/ngày, viên bao phim 14–21 mg/kg/ngày. Nhầm dạng sẽ sai liều.",
+ "label": "spl-3495a70c-870c-4968-940e-8baea152cf85",
+ "doses": [
+  {
+   "key": "deferasirox:disp",
+   "indication": "Quá tải sắt do truyền máu – viên nén phân tán",
+   "route": "Uống trước ăn 30 phút",
+   "age_min_days": 730,
+   "age_max_days": 6570,
+   "age": "Từ 2 tuổi",
+   "basis": "PER_DAY",
+   "low": 20,
+   "high": 30,
+   "unit": "mg/kg",
+   "max_daily_per_kg": 40,
+   "max_note": "Nhãn Hoa Kỳ không khuyến cáo quá 40 mg/kg/ngày.",
+   "note": "Mức tối đa được tính từ bảng liều của nguồn, không nằm nguyên văn trong đoạn trích",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 28 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 28,
+   "quote": "Dạng bào chế viên nén phân tán: 20mg - 30mg/kg/ngày",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "deferasirox:film",
+   "indication": "Quá tải sắt do truyền máu – viên nén bao phim",
+   "route": "Uống trước ăn 30 phút",
+   "age_min_days": 730,
+   "age_max_days": 6570,
+   "age": "Từ 2 tuổi",
+   "basis": "PER_DAY",
+   "low": 14,
+   "high": 21,
+   "unit": "mg/kg",
+   "max_note": "Văn bản không nêu liều tối đa cho dạng bao phim.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 28 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 28,
+   "quote": "Dạng bào chế viên nén bao phim: 14mg - 21 mg/kg/ngày",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:deferasirox:ci",
+   "section": "drug_contraindication",
+   "text": "Không dùng cho phụ nữ có thai, người suy thận; không nên dùng cho trẻ dưới 2 tuổi.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 28 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 28,
+   "quote": "Không dùng cho phụ nữ có thai, người bệnh bị suy thận; không nên sử dụng cho trẻ dưới 2 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferasirox:max",
+   "section": "drug_dosing_note",
+   "text": "Viên phân tán: bắt đầu 20 mg/kg/ngày; không khuyến cáo quá 40 mg/kg.",
+   "doc": "spl-3495a70c-870c-4968-940e-8baea152cf85",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Transfusional Iron Overload",
+   "quote": "The recommended initial dose of Exjade for patients 2 years of age and older with eGFR greater than 60 mL/min/1.73 m^2 is 20 mg per kg body weight orally, once daily. […] Doses above 40 mg per kg are not recommended",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferasirox:ill",
+   "section": "drug_precaution",
+   "text": "Ngừng tạm thời khi trẻ bị bệnh cấp có thể gây mất nước như nôn, tiêu chảy hoặc ăn uống kém kéo dài.",
+   "warning": true,
+   "doc": "spl-3495a70c-870c-4968-940e-8baea152cf85",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Transfusional Iron Overload",
+   "quote": "Interrupt Exjade for pediatric patients who have acute illnesses, which can cause volume depletion, such as vomiting, diarrhea, or prolonged decreased oral intake",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:deferasirox:ren",
+   "section": "drug_renal",
+   "text": "Có thể gây suy thận cấp và tử vong. Chống chỉ định khi eGFR dưới 40 mL/phút/1,73 m²; theo dõi chức năng thận ít nhất mỗi tháng.",
+   "warning": true,
+   "doc": "spl-3495a70c-870c-4968-940e-8baea152cf85",
+   "locator": "WARNING: RENAL FAILURE, HEPATIC FAILURE, and GASTROINTESTINAL HEMORRHAGE",
+   "quote": "Exjade can cause acute renal failure and death […] Exjade is contraindicated in adult and pediatric patients with eGFR less than 40 mL/min/1.73 m^2. […] Monitor renal function at least monthly.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "thalassemia",
+   "kind": "DISEASE",
+   "vi": "Thalassemia",
+   "en": "Thalassemia",
+   "curated": true
+  }
+ ]
+}

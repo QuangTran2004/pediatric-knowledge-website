@@ -1,0 +1,44 @@
+{
+ "slug": "hach-to",
+ "kind": "SIGN",
+ "name_vi": "Hạch to",
+ "name_en": "Lymphadenopathy",
+ "synonyms_vi": [
+  "nổi hạch",
+  "sưng hạch"
+ ],
+ "specialties": [
+  "ung-thu-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "hach-to:ab89510",
+   "section": "epidemiology",
+   "text": "Hạch cổ to thường gặp ở trẻ em, do nhiều nguyên nhân.",
+   "doc": "pmid-26558951",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hach-to:ab89511",
+   "section": "workup",
+   "text": "Hỏi bệnh và khám kỹ để chọn ra, giữa đa số trẻ lành tính tự khỏi, những trẻ cần xét nghiệm, chẩn đoán hình ảnh và lấy mô.",
+   "doc": "pmid-26558951",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "bach-cau-cap-lympho",
+   "kind": "DISEASE",
+   "vi": "Bạch cầu cấp dòng lympho",
+   "en": "Acute lymphoblastic leukemia",
+   "curated": true
+  }
+ ]
+}

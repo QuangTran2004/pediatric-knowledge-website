@@ -1,0 +1,50 @@
+{
+ "slug": "tu-cau-vang",
+ "kind": "PATHOGEN",
+ "name_vi": "Tụ cầu vàng",
+ "name_en": "Staphylococcus aureus",
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tu-cau-vang:ab28983",
+   "section": "clinical",
+   "text": "Có thể cư trú lành tính nhưng cũng gây nhiễm trùng nặng đe dọa tính mạng.",
+   "warning": true,
+   "doc": "pmid-28722898",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-cau-vang:ab28980",
+   "section": "epidemiology",
+   "text": "Gây nhiều bệnh cảnh khác nhau, là một trong những nguyên nhân vi khuẩn hàng đầu gây bệnh tật và tử vong trên thế giới.",
+   "warning": true,
+   "doc": "pmid-28722898",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "viem-da-co-dia",
+   "kind": "DISEASE",
+   "vi": "Viêm da cơ địa",
+   "en": "Atopic dermatitis",
+   "curated": true
+  }
+ ]
+}

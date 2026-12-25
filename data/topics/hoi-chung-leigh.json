@@ -1,0 +1,842 @@
+{
+ "slug": "hoi-chung-leigh",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Leigh",
+ "name_en": "Leigh syndrome",
+ "synonyms_en": [
+  "Infantile subacute necrotizing encephalopathy"
+ ],
+ "rare": true,
+ "specialties": [
+  "dai-thao-duong-chuyen-hoa",
+  "than-kinh-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "506",
+  "omim": [
+   "256000"
+  ],
+  "icd10": [
+   "G31.8"
+  ],
+  "mesh": [
+   "D007888"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "2.8",
+   "where": "Europe",
+   "sources": []
+  },
+  {
+   "type": "Annual incidence",
+   "klass": "1-9 / 100 000",
+   "value": "1.3",
+   "where": "AUSTRALIA",
+   "sources": [
+    "PMID:8602753"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-9 / 100 000",
+   "value": "2.0",
+   "where": "Europe",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "All ages"
+ ],
+ "inheritance": [
+  "Mitochondrial inheritance",
+  "Autosomal recessive",
+  "X-linked recessive"
+ ],
+ "definition": "A progressive neurological disease defined by specific neuropathological features associating brainstem and basal ganglia lesions.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-leigh:ab13521",
+   "section": "age_presentation",
+   "text": "Thường khởi phát từ 3 đến 12 tháng tuổi, hay sau một bệnh nhiễm trùng hoặc stress chuyển hóa như phẫu thuật, nhịn ăn kéo dài.",
+   "warning": true,
+   "doc": "pmid-20301352",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:ab13520",
+   "section": "definition",
+   "text": "Phổ Leigh do ADN ty thể thuộc nhóm bệnh thoái hóa thần kinh tiến triển do bất thường tạo năng lượng ở ty thể.",
+   "doc": "pmid-20301352",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:ab135219",
+   "section": "genetics",
+   "text": "Thể do ADN ty thể di truyền theo dòng mẹ.",
+   "doc": "pmid-20301352",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:ab13528",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Điều trị là hỗ trợ.",
+   "doc": "pmid-20301352",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:ab135218",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Tránh hoặc thận trọng với natri valproat, thuốc gây toan và dicloroacetat; gây mê phải cân nhắc kỹ vì nguy cơ suy hô hấp.",
+   "warning": true,
+   "doc": "pmid-20301352",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000508",
+   "kind": "PHENOTYPE",
+   "vi": "Sụp mi",
+   "en": "Ptosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001508",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn",
+   "en": "Failure to thrive",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001250",
+   "kind": "PHENOTYPE",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001251",
+   "kind": "PHENOTYPE",
+   "vi": "Thất điều",
+   "en": "Ataxia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002015",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuốt",
+   "en": "Dysphagia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002376",
+   "kind": "PHENOTYPE",
+   "vi": "Thoái triển phát triển",
+   "en": "Developmental regression",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002072",
+   "kind": "PHENOTYPE",
+   "vi": "Múa giật",
+   "en": "Chorea",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000639",
+   "kind": "PHENOTYPE",
+   "vi": "Rung giật nhãn cầu",
+   "en": "Nystagmus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001274",
+   "kind": "PHENOTYPE",
+   "vi": "Bất sản thể chai",
+   "en": "Agenesis of corpus callosum",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001257",
+   "kind": "PHENOTYPE",
+   "vi": "Co cứng",
+   "en": "Spasticity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001263",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển toàn thể",
+   "en": "Global developmental delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000400",
+   "kind": "PHENOTYPE",
+   "vi": "Tai to",
+   "en": "Macrotia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000518",
+   "kind": "PHENOTYPE",
+   "vi": "Đục thủy tinh thể",
+   "en": "Cataract",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100660",
+   "kind": "PHENOTYPE",
+   "en": "Dyskinesia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001999",
+   "kind": "PHENOTYPE",
+   "vi": "Mặt bất thường",
+   "en": "Abnormal facial shape",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000648",
+   "kind": "PHENOTYPE",
+   "vi": "Teo gai thị",
+   "en": "Optic atrophy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000407",
+   "kind": "PHENOTYPE",
+   "vi": "Điếc tiếp nhận",
+   "en": "Sensorineural hearing impairment",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001510",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tăng trưởng",
+   "en": "Growth delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000124",
+   "kind": "PHENOTYPE",
+   "en": "Renal tubular dysfunction",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003198",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh cơ",
+   "en": "Myopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011968",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuôi ăn",
+   "en": "Feeding difficulties",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001903",
+   "kind": "PHENOTYPE",
+   "vi": "Thiếu máu",
+   "en": "Anemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012469",
+   "kind": "PHENOTYPE",
+   "en": "Infantile spasms",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012379",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal enzyme/coenzyme activity",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001399",
+   "kind": "PHENOTYPE",
+   "vi": "Suy gan",
+   "en": "Hepatic failure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003202",
+   "kind": "PHENOTYPE",
+   "vi": "Teo cơ",
+   "en": "Skeletal muscle atrophy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008947",
+   "kind": "PHENOTYPE",
+   "vi": "Trẻ mềm nhẽo",
+   "en": "Floppy infant",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001639",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh cơ tim phì đại",
+   "en": "Hypertrophic cardiomyopathy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002878",
+   "kind": "PHENOTYPE",
+   "vi": "Suy hô hấp",
+   "en": "Respiratory failure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001943",
+   "kind": "PHENOTYPE",
+   "vi": "Hạ đường huyết",
+   "en": "Hypoglycemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001635",
+   "kind": "PHENOTYPE",
+   "vi": "Suy tim ứ huyết",
+   "en": "Congestive heart failure",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009830",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh thần kinh ngoại biên",
+   "en": "Peripheral neuropathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100022",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of movement",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002487",
+   "kind": "PHENOTYPE",
+   "en": "Hyperkinetic movements",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001596",
+   "kind": "PHENOTYPE",
+   "vi": "Rụng tóc",
+   "en": "Alopecia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001511",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển trong tử cung",
+   "en": "Intrauterine growth retardation",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003390",
+   "kind": "PHENOTYPE",
+   "en": "Sensory axonal neuropathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001332",
+   "kind": "PHENOTYPE",
+   "vi": "Loạn trương lực cơ",
+   "en": "Dystonia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001272",
+   "kind": "PHENOTYPE",
+   "vi": "Teo tiểu não",
+   "en": "Cerebellar atrophy",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001947",
+   "kind": "PHENOTYPE",
+   "en": "Renal tubular acidosis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003128",
+   "kind": "PHENOTYPE",
+   "vi": "Toan lactic",
+   "en": "Lactic acidosis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002079",
+   "kind": "PHENOTYPE",
+   "vi": "Thiểu sản thể chai",
+   "en": "Hypoplasia of the corpus callosum",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000998",
+   "kind": "PHENOTYPE",
+   "en": "Hypertrichosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002490",
+   "kind": "PHENOTYPE",
+   "en": "Increased CSF lactate",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002579",
+   "kind": "PHENOTYPE",
+   "en": "Gastrointestinal dysmotility",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002151",
+   "kind": "PHENOTYPE",
+   "en": "Increased circulating lactate concentration",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012707",
+   "kind": "PHENOTYPE",
+   "en": "Elevated brain lactate level by MRS",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000602",
+   "kind": "PHENOTYPE",
+   "en": "Ophthalmoplegia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002828",
+   "kind": "PHENOTYPE",
+   "en": "Multiple joint contractures",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002460",
+   "kind": "PHENOTYPE",
+   "en": "Distal muscle weakness",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002133",
+   "kind": "PHENOTYPE",
+   "en": "Status epilepticus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002793",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pattern of respiration",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000100",
+   "kind": "PHENOTYPE",
+   "en": "Nephrotic syndrome",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001629",
+   "kind": "PHENOTYPE",
+   "vi": "Thông liên thất",
+   "en": "Ventricular septal defect",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002521",
+   "kind": "PHENOTYPE",
+   "en": "Hypsarrhythmia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004305",
+   "kind": "PHENOTYPE",
+   "en": "Involuntary movements",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002344",
+   "kind": "PHENOTYPE",
+   "en": "Progressive neurologic deterioration",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012748",
+   "kind": "PHENOTYPE",
+   "en": "Focal T2 hyperintense brainstem lesion",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0410263",
+   "kind": "PHENOTYPE",
+   "en": "Brain imaging abnormality",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001875",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm bạch cầu trung tính",
+   "en": "Decreased total neutrophil count",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000964",
+   "kind": "PHENOTYPE",
+   "vi": "Viêm da dạng chàm",
+   "en": "Eczematoid dermatitis",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002071",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of extrapyramidal motor function",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000348",
+   "kind": "PHENOTYPE",
+   "vi": "Trán cao",
+   "en": "High forehead",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001266",
+   "kind": "PHENOTYPE",
+   "en": "Choreoathetosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012751",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal basal ganglia MRI signal intensity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000587",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal optic nerve morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000924",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the skeletal system",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003648",
+   "kind": "PHENOTYPE",
+   "en": "Lacticaciduria",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003348",
+   "kind": "PHENOTYPE",
+   "en": "Hyperalaninemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002493",
+   "kind": "PHENOTYPE",
+   "en": "Upper motor neuron dysfunction",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012747",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal brainstem MRI signal intensity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008972",
+   "kind": "PHENOTYPE",
+   "en": "Decreased activity of mitochondrial respiratory chain",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011923",
+   "kind": "PHENOTYPE",
+   "en": "Decreased activity of mitochondrial complex I",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002415",
+   "kind": "PHENOTYPE",
+   "en": "Leukodystrophy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007183",
+   "kind": "PHENOTYPE",
+   "en": "Focal T2 hyperintense basal ganglia lesion",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012120",
+   "kind": "PHENOTYPE",
+   "en": "Methylmalonic aciduria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031691",
+   "kind": "PHENOTYPE",
+   "en": "Severe viral infection",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003535",
+   "kind": "PHENOTYPE",
+   "en": "3-Methylglutaconic aciduria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002909",
+   "kind": "PHENOTYPE",
+   "en": "Generalized aminoaciduria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0410145",
+   "kind": "PHENOTYPE",
+   "en": "Decreased biotinidase activity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008336",
+   "kind": "PHENOTYPE",
+   "en": "Complex organic aciduria",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006943",
+   "kind": "PHENOTYPE",
+   "en": "Diffuse spongiform leukoencephalopathy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0040197",
+   "kind": "PHENOTYPE",
+   "en": "Encephalomalacia",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002928",
+   "kind": "PHENOTYPE",
+   "en": "Decreased activity of the pyruvate dehydrogenase complex",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100321",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the dentate nucleus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002542",
+   "kind": "PHENOTYPE",
+   "en": "Olivopontocerebellar atrophy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001993",
+   "kind": "PHENOTYPE",
+   "en": "Ketoacidosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200147",
+   "kind": "PHENOTYPE",
+   "en": "Neuronal loss in basal ganglia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008314",
+   "kind": "PHENOTYPE",
+   "en": "Decreased activity of mitochondrial complex II",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002305",
+   "kind": "PHENOTYPE",
+   "en": "Athetosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003219",
+   "kind": "PHENOTYPE",
+   "en": "Ethylmalonic aciduria",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008347",
+   "kind": "PHENOTYPE",
+   "en": "Decreased activity of mitochondrial complex IV",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012696",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal thalamic MRI signal intensity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001264",
+   "kind": "PHENOTYPE",
+   "en": "Spastic diplegia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002171",
+   "kind": "PHENOTYPE",
+   "en": "Gliosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011924",
+   "kind": "PHENOTYPE",
+   "en": "Decreased activity of mitochondrial complex III",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011335",
+   "kind": "PHENOTYPE",
+   "en": "Frontal hirsutism",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-iars2",
+   "kind": "GENE",
+   "en": "IARS2"
+  }
+ ]
+}

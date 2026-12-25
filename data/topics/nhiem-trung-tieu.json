@@ -1,0 +1,454 @@
+{
+ "slug": "nhiem-trung-tieu",
+ "kind": "DISEASE",
+ "name_vi": "Nhiễm khuẩn đường tiết niệu",
+ "name_en": "Urinary tract infection",
+ "synonyms_vi": [
+  "nhiễm trùng tiểu",
+  "nhiễm khuẩn tiết niệu",
+  "nhiễm trùng đường tiểu"
+ ],
+ "synonyms_en": [
+  "pyelonephritis"
+ ],
+ "abbreviations": [
+  "NTT",
+  "UTI"
+ ],
+ "specialties": [
+  "than-nhi",
+  "truyen-nhiem-nhi",
+  "tiet-nieu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "nhiem-trung-tieu:adm.byt",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Viêm thận bể thận ở trẻ dưới 1 tuổi: nhập viện, kháng sinh tĩnh mạch trên 3 ngày, hết sốt chuyển uống cho đủ tổng cộng 14 ngày.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 422 · TIẾP CẬN CHẨN ĐOÁN › 8. ĐIỀU TRỊ",
+   "page": 422,
+   "quote": "Trẻ dưới 1 tuổi: Nhập viện, điều trị kháng sinh tĩnh mạch > 3 ngày, hết sốt điều trị kháng sinh đường uống 11 ngày (tổng cộng 14 ngày).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:neo.byt",
+   "section": "age_presentation",
+   "text": "Trẻ sơ sinh: sốt hoặc hạ nhiệt độ, vàng da, nôn, bú kém hoặc bỏ bú, ỉa lỏng. Trẻ bú mẹ: sốt cao hoặc sốt kéo dài không rõ nguyên nhân, rối loạn tiểu tiện, chậm tăng cân.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 418 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 5. TRIỆU CHỨNG",
+   "page": 418,
+   "quote": "Triệu chứng NTĐT ở trẻ sơ sinh: […] Trẻ có thể sốt hoặc hạ nhiệt độ. […] Trẻ bị vàng da […] nôn, bú kém hoặc bỏ bú, ỉa lỏng […] Sốt cao, rét run hoặc sốt kéo dài không rõ nguyên nhân. […] Chậm tăng cân.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:upper.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Nhiễm khuẩn tiết niệu cao: sốt trên 38,5 °C, có thể rét run, đau vùng lưng, CRP trên 40 mg/L, bạch cầu máu trên 15.000/mm³; ở trẻ nhỏ có thể không sốt.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 420 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 7. CHẨN ĐOÁN",
+   "page": 420,
+   "quote": "sốt cao > 38,5 độ C, CRP > 40 mg/l, BC máu > 15000/mm3 hoặc NTĐT có thể không sốt ở trẻ nhỏ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:comp.byt",
+   "section": "complications",
+   "text": "Biến chứng khi không điều trị thích hợp: áp xe quanh thận, nhiễm trùng huyết, tăng huyết áp, suy thận cấp, suy thận mạn.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 423 · TIẾP CẬN CHẨN ĐOÁN › 9. BIẾN CHỨNG",
+   "page": 423,
+   "quote": "Áp xe quanh thận, Nhiễm trùng huyết, Cao huyết áp, Suy thận cấp, Suy thận mạn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Bạch cầu niệu trên 10/mm³ ở trẻ nam và trên 30/mm³ ở trẻ nữ. Cấy nước tiểu giữa dòng là xét nghiệm xác định; mẫu lấy bằng thông tiểu hoặc chọc trên xương mu có ngưỡng khuẩn lạc thấp hơn.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 419 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 6. XÉT NGHIỆM CHẨN ĐOÁN:",
+   "page": 419,
+   "quote": "Tế bào niệu: bạch cầu > 10 / mm3 ở trẻ nam và > 30/mm3 ở trẻ nữ […] Cấy nước tiểu giữa dòng: […] Ngoài ra có thể dùng phương pháp lấy nước tiểu bằng thông tiểu […] hoặc chọc bàng quang trên xương mu",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:def.byt",
+   "section": "definition",
+   "text": "Nhiễm khuẩn đường tiết niệu xuất hiện khi vi khuẩn vào niệu đạo và nhân lên trong đường tiểu, hoặc do vi khuẩn từ máu đến thận và đường tiết niệu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 417 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 1. ĐẠI CƯƠNG",
+   "page": 417,
+   "quote": "Nhiễm trùng đường tiểu (NTĐT) là một bệnh nhiễm trùng thường gặp, xuất hiện khi vi khuẩn gây bệnh đi vào niệu đạo và nhân lên trong đường tiểu hoặc do vi khuẩn từ máu đến thận và đường tiết niệu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:epi.byt",
+   "section": "epidemiology",
+   "text": "Gặp ở khoảng 5% trẻ em gái và 1–2% trẻ em trai; ở trẻ sơ sinh 0,1–1%, tăng đến 10% ở trẻ sơ sinh nhẹ cân.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 417 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 2. DỊCH TỄ",
+   "page": 417,
+   "quote": "NTĐT xảy ra ở khoảng 5% trẻ em gái và 1-2% ở trẻ em trai. Tỉ lệ mắc NTĐT ở trẻ sơ sinh vào khoảng 0,1-1% và tăng cao đến 10% ở trẻ sơ sinh nhẹ cân.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:etio.byt",
+   "section": "etiology",
+   "text": "Escherichia coli gây 90% trường hợp; vi khuẩn khác gồm Proteus, Klebsiella.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 417 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 3. NGUYÊN NHÂN VÀ YÊU TỐ NGUY CƠ › 3.1. Nguyên nhân",
+   "page": 417,
+   "quote": "Escherichia coli (E. coli) gây nên 90% trường hợp NTĐT. Các vi khuẩn khác gây NTĐT bao gồm Proteus, Klebsiella",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:us.byt",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Siêu âm cho mọi trẻ nhiễm khuẩn tiết niệu để phát hiện dị tật.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 419 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 6. XÉT NGHIỆM CHẨN ĐOÁN:",
+   "page": 419,
+   "quote": "Siêu âm được chỉ định ở mọi trẻ bị NTĐT để phát hiện dị tật.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:abx.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Nhiễm khuẩn trên: ceftriaxon 50 mg/kg/ngày tĩnh mạch chậm, hoặc cefotaxim 100–150 mg/kg/ngày chia mỗi 8 giờ, kết hợp amikacin 15 mg/kg/ngày; aminoglycosid thường chỉ dùng 3 ngày. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 422 · TIẾP CẬN CHẨN ĐOÁN › 8. ĐIỀU TRỊ",
+   "page": 422,
+   "quote": "Ceftriaxon 50 mg / kg / ngày (tĩnh mạch chậm) hoặc Cefotaxim: 100-150 mg / kg / ngày chia mỗi 8 giờ + amikacin 15 mg/kg/ngày (tiêm bắp). […] thường chỉ dùng 3 ngày trong NTĐT không có dị tật thận tiết niệu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:abxl.byt",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Viêm bàng quang do vi khuẩn, uống 5–7 ngày: amoxicillin – clavulanic 50 mg/kg/ngày chia 2 lần, hoặc cefuroxim 20 mg/kg/ngày chia 2 lần, hoặc cefixim 8–10 mg/kg/ngày chia 2 lần. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 422 · TIẾP CẬN CHẨN ĐOÁN › 8. ĐIỀU TRỊ",
+   "page": 422,
+   "quote": "Augmentin 50 mg/kg/ngày chia 2 lần, hoặc Cefuroxim 20 mg/kg/ngày chia 2 lần, hoặc cefixim 8-10 mg/kg/ngày chia làm 2 lần, thời gian 5-7 ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:dur.byt",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Nhiễm khuẩn trên ở trẻ dưới 1 tuổi: tổng cộng 14 ngày. Viêm bàng quang: 5–7 ngày.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 422 · TIẾP CẬN CHẨN ĐOÁN › 8. ĐIỀU TRỊ",
+   "page": 422,
+   "quote": "Trẻ dưới 1 tuổi: Nhập viện, điều trị kháng sinh tĩnh mạch > 3 ngày, hết sốt điều trị kháng sinh đường uống 11 ngày (tổng cộng 14 ngày). […] thời gian 5-7 ngày.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:prev.byt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Dự phòng kháng sinh khi trào ngược bàng quang niệu quản từ độ III, bệnh tắc nghẽn đường tiết niệu có tiền sử nhiễm khuẩn, hoặc tái phát ở trẻ trên 2 tuổi; và sau lần đầu có chỉ định chụp bàng quang ngược dòng, cho tới khi được chụp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 423 · TIẾP CẬN CHẨN ĐOÁN › 8. ĐIỀU TRỊ › 8.3. Điều trị dự phòng kháng sinh:",
+   "page": 423,
+   "quote": "Khuyến cáo cho tất cả các trẻ sau NTĐT lần đầu mà có chỉ định chụp bàng quang ngược dòng cho đến khi được chụp bàng quang. Điều trị phòng NTĐT khi trẻ bị: luồng trào ngược BQ-NQ từ độ III trở lên; bệnh đường tiết niệu tắc nghẽn và tiền sử bị NTĐT; NTĐT tái phát (> 2 tuổi).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:old.byt",
+   "section": "symptoms",
+   "text": "Trẻ lớn: sốt cao, rét run; đái buốt, đái dắt, bí đái, tiểu máu, nước tiểu đục hoặc mùi bất thường; đau thắt lưng, mạn sườn hoặc bụng dưới.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 418 · NHIỄM TRÙNG ĐƯỜNG TIỂU (NTĐT) › 5. TRIỆU CHỨNG",
+   "page": 418,
+   "quote": "Triệu chứng NTĐT ở trẻ lớn: […] Sốt cao, rét run. […] đái buốt, đái dắt, bí đái, tiểu máu đôi khi tiểu đục hoặc có mùi bất thường […] Đau thắt lưng hoặc đau bên mạn sườn hoặc đau vùng bụng dưới.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:asym.byt",
+   "section": "treatment_goals",
+   "text": "Vi khuẩn niệu không triệu chứng: không điều trị.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 422 · TIẾP CẬN CHẨN ĐOÁN › 8. ĐIỀU TRỊ",
+   "page": 422,
+   "quote": "Vi khuẩn đường niệu không triệu chứng: Không điều trị.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:epi.aap",
+   "section": "epidemiology",
+   "text": "Ở nhũ nhi có sốt, tỷ lệ nhiễm khuẩn đường tiết niệu là 7%.",
+   "doc": "pmid-42803578",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:gap.aap",
+   "section": "gaps",
+   "text": "Hướng dẫn mới của AAP có 8 khuyến cáo hành động, 2 mạnh và 6 có điều kiện, đều dựa trên bằng chứng có độ chắc chắn thấp đến rất thấp.",
+   "doc": "pmid-42803578",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:us.eau",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Châu Âu (EAU/ESPU): nói chung khuyến cáo siêu âm thận và bàng quang sau lần đầu nhiễm khuẩn tiết niệu có sốt.",
+   "doc": "pmid-40615247",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:crit.aap",
+   "section": "latest",
+   "dimension": "diagnostic_criteria",
+   "text": "Định nghĩa mới của AAP gồm ba phần: triệu chứng, dấu hiệu viêm và kết quả cấy; bạch cầu niệu là tiêu chuẩn chẩn đoán, với ngưỡng riêng theo tuổi và cách lấy mẫu. Hệ thống mới đọc tóm tắt.",
+   "doc": "pmid-42803592",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:upper.nice",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Coi là nhiễm khuẩn tiết niệu trên khi có vi khuẩn niệu kèm sốt từ 38 °C, hoặc vi khuẩn niệu, sốt dưới 38 °C kèm đau hoặc ấn đau vùng thắt lưng.",
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.1.25",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:us.nice",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Siêu âm trong đợt cấp khi nhiễm khuẩn không điển hình; trẻ dưới 6 tháng mắc lần đầu, đáp ứng điều trị: siêu âm trong 6 tuần. Trẻ trên 6 tháng mắc lần đầu, đáp ứng điều trị: không siêu âm thường quy.",
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.3.1–1.3.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:dip.nice",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Từ 3 tháng đến 3 tuổi, nghi nhiễm khuẩn tiết niệu: dùng que thử. Cả esterase bạch cầu và nitrit âm tính thì không dùng kháng sinh; một trong hai dương tính thì gửi cấy và cho kháng sinh.",
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.1.19",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:coll.nice",
+   "section": "labs",
+   "text": "Ưu tiên hứng nước tiểu giữa dòng sạch. Không dùng bông, gạc hay băng vệ sinh để lấy nước tiểu.",
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.1.13–1.1.15",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:crp.nice",
+   "section": "labs",
+   "text": "Không chỉ dựa vào CRP để phân biệt nhiễm khuẩn tiết niệu trên và dưới.",
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.1.27",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:prev.nice",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Không dùng kháng sinh dự phòng thường quy sau lần đầu. Điều trị táo bón và rối loạn bài xuất, uống đủ nước, không nhịn tiểu.",
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.2.10–1.2.13",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:risk.nice",
+   "section": "risk",
+   "text": "Ghi nhận yếu tố nguy cơ: dòng tiểu yếu, đã từng nhiễm khuẩn tiết niệu, sốt tái diễn không rõ nguyên nhân, bất thường thận trước sinh, gia đình có trào ngược bàng quang niệu quản hoặc bệnh thận, táo bón, khối ở bụng, chậm lớn, tăng huyết áp.",
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.1.24",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:asym.nice",
+   "section": "treatment_goals",
+   "text": "Không dùng kháng sinh cho vi khuẩn niệu không triệu chứng.",
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.2.8",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:young.nice",
+   "section": "warning",
+   "dimension": "referral",
+   "text": "Trẻ dưới 3 tháng nghi nhiễm khuẩn tiết niệu: chuyển ngay chuyên khoa nhi và dùng kháng sinh đường tiêm.",
+   "warning": true,
+   "doc": "nice-ng224",
+   "locator": "Khuyến cáo 1.2.2–1.2.3",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:crit.rch",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Cần cấy nước tiểu dương tính kèm bạch cầu niệu để xác định chẩn đoán. Bất kỳ vi khuẩn nào mọc từ mẫu chọc trên xương mu đều gợi ý nhiễm khuẩn.",
+   "doc": "rch-uti",
+   "locator": "Urinary tract infection › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:bag.rch",
+   "section": "labs",
+   "text": "Không dùng nước tiểu lấy bằng túi để cấy vì tỷ lệ dương tính giả cao.",
+   "doc": "rch-uti",
+   "locator": "Urinary tract infection › Management › Investigation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:abx.rch",
+   "section": "pharm",
+   "dimension": "antibiotic",
+   "text": "Phần lớn trẻ dùng kháng sinh uống. Viêm bàng quang: cefalexin 20 mg/kg/lần (tối đa 750 mg), ngày ba lần. Viêm thận bể thận dưới 12 tháng: 25 mg/kg/lần (tối đa 1 g), ngày bốn lần; từ 12 tháng: 45 mg/kg/lần (tối đa 1,5 g), ngày ba lần.",
+   "doc": "rch-uti",
+   "locator": "Urinary tract infection › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:dur.rch",
+   "section": "pharm",
+   "dimension": "duration",
+   "text": "Viêm bàng quang 3–5 ngày; viêm thận bể thận 7–10 ngày.",
+   "doc": "rch-uti",
+   "locator": "Urinary tract infection › Management › Treatment",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Khác biệt lớn nhất: bản 2015 siêu âm mọi trẻ; EAU/ESPU siêu âm sau lần đầu có sốt; NICE chỉ siêu âm trẻ dưới 6 tháng, ca không điển hình hoặc tái phát.",
+   "dim": "imaging"
+  },
+  {
+   "vi": "Bản 2015 dùng cephalosporin thế hệ 3 kết hợp amikacin đường tiêm cho nhiễm khuẩn trên; RCH ưu tiên cefalexin uống khi trẻ từ 3 tháng và không nặng. Lựa chọn phải theo tình hình kháng thuốc tại chỗ.",
+   "dim": "antibiotic"
+  },
+  {
+   "vi": "Nhiễm khuẩn trên: 14 ngày (bản 2015, trẻ dưới 1 tuổi) và 7–10 ngày (RCH).",
+   "dim": "duration"
+  },
+  {
+   "vi": "Bản 2015 dự phòng kháng sinh rộng hơn; NICE không dự phòng thường quy sau lần đầu.",
+   "dim": "prevention"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "slug": "e-coli",
+   "kind": "PATHOGEN",
+   "vi": "Escherichia coli",
+   "en": "Escherichia coli",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "trao-nguoc-bang-quang-nieu-quan",
+   "kind": "DISEASE",
+   "vi": "Trào ngược bàng quang – niệu quản",
+   "en": "Vesicoureteral reflux",
+   "curated": true
+  },
+  {
+   "type": "RISK_FACTOR",
+   "slug": "tao-bon",
+   "kind": "DISEASE",
+   "vi": "Táo bón chức năng",
+   "en": "Functional constipation",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "dai-buot",
+   "kind": "SYMPTOM",
+   "vi": "Đái buốt",
+   "en": "Dysuria",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "sot",
+   "kind": "SYMPTOM",
+   "vi": "Sốt",
+   "en": "Fever",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "slug": "bach-cau-nieu",
+   "kind": "LAB",
+   "vi": "Bạch cầu niệu",
+   "en": "Pyuria",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "cephalexin",
+   "kind": "DRUG",
+   "vi": "Cephalexin",
+   "en": "Cephalexin",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "ceftriaxon",
+   "kind": "DRUG",
+   "vi": "Ceftriaxon",
+   "en": "Ceftriaxone",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-ruot-thua",
+   "kind": "DISEASE",
+   "vi": "Viêm ruột thừa",
+   "en": "Appendicitis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 417,
+   "to": 423
+  }
+ ]
+}

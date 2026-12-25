@@ -1,0 +1,47 @@
+{
+ "slug": "adenosin",
+ "name_vi": "Adenosin",
+ "name_en": "Adenosine",
+ "class_vi": "Chống loạn nhịp",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA: hiếm gặp rung thất sau tiêm, có ca tử vong.",
+ "label": "spl-5a55b45d-9cee-4c0c-9e44-021dbf70a018",
+ "doses": [
+  {
+   "key": "adenosin:first",
+   "indication": "Nhịp nhanh kịch phát trên thất, liều đầu",
+   "route": "Tiêm tĩnh mạch nhanh",
+   "age_min_days": 0,
+   "age_max_days": 6574,
+   "weight_min_kg": 0,
+   "weight_max_kg": 50,
+   "age": "Dưới 50 kg",
+   "basis": "PER_DOSE",
+   "low": 0.05,
+   "high": 0.1,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_single_per_kg": 0.3,
+   "max_note": "Nếu chưa cắt cơn sau 1–2 phút, tăng dần; liều một lần không quá 0,3 mg/kg.",
+   "doc": "spl-5a55b45d-9cee-4c0c-9e44-021dbf70a018",
+   "locator": "DOSAGE AND ADMINISTRATION › Pediatric Patients",
+   "quote": "Pediatric Patients with a Body Weight <50 kg […] Initial dose: Give 0.05 to 0.1 mg/kg as a rapid intravenous bolus given either centrally or peripherally. […] This process should continue until sinus rhythm is established or a maximum single dose of 0.3 mg/kg is used.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:adenosin:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Chưa có nghiên cứu đối chứng ở trẻ em về cắt cơn nhịp nhanh kịch phát trên thất.",
+   "doc": "spl-5a55b45d-9cee-4c0c-9e44-021dbf70a018",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "No controlled studies have been conducted in pediatric patients to establish the safety and efficacy of adenosine for the conversion of paroxysmal supraventricular tachycardia (PSVT).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "slug": "hoi-chung-tan-mau-ure",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng tan máu – urê huyết",
+ "name_en": "Hemolytic uremic syndrome",
+ "synonyms_vi": [
+  "hội chứng huyết tán urê huyết"
+ ],
+ "synonyms_en": [
+  "haemolytic uraemic syndrome"
+ ],
+ "abbreviations": [
+  "HUS"
+ ],
+ "specialties": [
+  "than-nhi",
+  "huyet-hoc-nhi",
+  "benh-hiem"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "hoi-chung-tan-mau-ure:vn133",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "STEC-HUS: Dựa vào lâm sàng, có tiền sử tiêu chảy khoảng 2 tuần trước đó, thiếu máu tan máu không do miễn dịch, suy thận.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 124",
+   "page": 124,
+   "quote": "STEC-HUS: Dựa vào lâm sàng, có tiền sử tiêu chảy khoảng 2 tuần trước đó, thiếu máu tan máu không do miễn dịch, suy thận",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tan-mau-ure:vn134",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "STEC-HUS: Xét nghiệm thấy độc tố vi khuẩn hoặc nuôi cấy có vi khuẩn trong phân.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 124",
+   "page": 124,
+   "quote": "STEC-HUS: Xét nghiệm thấy độc tố vi khuẩn hoặc nuôi cấy có vi khuẩn trong phân",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tan-mau-ure:ab15410",
+   "section": "definition",
+   "dimension": "diagnostic_criteria",
+   "text": "Bộ ba thiếu máu tan máu, giảm tiểu cầu và suy thận, do huyết khối tiểu cầu trong vi tuần hoàn thận và cơ quan khác.",
+   "doc": "pmid-20301541",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tan-mau-ure:ab15417",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Thể không điển hình: eculizumab để điều trị và đạt lui bệnh khi kháng huyết tương; truyền hoặc thay huyết tương giúp giảm tử vong (câu trích không nêu liều).",
+   "doc": "pmid-20301541",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-tan-mau-ure:ab154115",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Hội chứng do phế cầu: chống chỉ định liệu pháp huyết tương vì kháng thể trong huyết tương người lớn có thể làm bệnh nặng hơn.",
+   "warning": true,
+   "doc": "pmid-20301541",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "giam-tieu-cau-mien-dich",
+   "kind": "DISEASE",
+   "vi": "Giảm tiểu cầu miễn dịch",
+   "en": "Immune thrombocytopenia",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "reverse": true,
+   "slug": "ton-thuong-than-cap",
+   "kind": "DISEASE",
+   "vi": "Tổn thương thận cấp",
+   "en": "Acute kidney injury",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-1832-2022",
+   "from": 118,
+   "to": 125
+  }
+ ]
+}

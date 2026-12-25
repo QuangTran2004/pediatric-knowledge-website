@@ -1,0 +1,95 @@
+{
+ "slug": "yeu-to-viii",
+ "name_vi": "Yếu tố VIII cô đặc",
+ "name_en": "Factor VIII concentrate",
+ "synonyms_en": [
+  "Advate",
+  "yếu tố 8",
+  "yếu tố VIII",
+  "antihemophilic factor"
+ ],
+ "class_vi": "Yếu tố đông máu",
+ "group": "Huyết học",
+ "group_order": 10,
+ "high_alert": true,
+ "high_alert_basis": "Liều cầm máu phụ thuộc vị trí chảy máu, nồng độ hiện có và chất ức chế, nên công cụ không tính. Xem Bảng 1, tr. 10–11 của Quyết định 472/QĐ-BYT năm 2024.",
+ "conflict": "Dự phòng: Bộ Y tế 2024 dùng 10–20 IU/kg, 2–3 lần/tuần; nhãn Advate dùng 20–40 IU/kg cách ngày.",
+ "label": "spl-80fa03d2-cd4c-4155-9b57-1396c4fa42da",
+ "doses": [
+  {
+   "key": "yeu-to-viii:byt",
+   "indication": "Dự phòng chảy máu hemophilia A (Bộ Y tế 2024): 2–3 lần mỗi tuần",
+   "route": "Tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em và người lớn; văn bản không nêu giới hạn tuổi",
+   "basis": "PER_DOSE",
+   "low": 10,
+   "high": 20,
+   "unit": "IU/kg",
+   "max_note": "Văn bản không nêu liều tối đa.",
+   "duration": "Định kỳ",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 14 · _ 2. DIEU TRI › 2.8. Điều trị ngăn ngừa chảy máu › 2.8.3. Liều lượng:",
+   "page": 14,
+   "quote": "Hemophilia A: từ 10 — 20 IU/kg/lần x 2 — 3 lần/tuần;",
+   "quote_lang": "vi",
+   "scanned": true
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:yeu-to-viii:us",
+   "section": "drug_dosing_note",
+   "text": "Nhãn Advate, dự phòng: 20–40 IU/kg cách ngày, tức 3–4 lần mỗi tuần.",
+   "doc": "spl-80fa03d2-cd4c-4155-9b57-1396c4fa42da",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dose",
+   "quote": "Use dose of 20 to 40 International Units of factor VIII per kg body weight every other day (3 to 4 times weekly).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:yeu-to-viii:calc",
+   "section": "drug_dosing_note",
+   "text": "Cách tính trên nhãn Advate: liều (IU) = cân nặng (kg) × mức yếu tố VIII cần tăng (%) × 0,5. Bác sĩ phải định lượng yếu tố VIII để chỉnh liều.",
+   "doc": "spl-80fa03d2-cd4c-4155-9b57-1396c4fa42da",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dose",
+   "quote": "Required dose (International Units) = body weight (kg) × desired factor VIII rise (IU/dL or % of normal) × 0.5 (IU/kg per IU/dL) […] perform appropriate laboratory tests including serial factor VIII activity assays",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:yeu-to-viii:inh",
+   "section": "drug_monitoring",
+   "text": "Kháng thể ức chế chủ yếu gặp ở người mới điều trị. Theo dõi lâm sàng và xét nghiệm tìm chất ức chế yếu tố VIII.",
+   "warning": true,
+   "doc": "spl-80fa03d2-cd4c-4155-9b57-1396c4fa42da",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.2 Neutralizing Antibodies",
+   "quote": "Neutralizing antibodies (inhibitors) have been reported following administration of ADVATE predominantly in previously untreated patients (PUPs) and previously minimally treated patients (MTPs). Monitor all patients for the development of factor VIII inhibitors by appropriate clinical observation and laboratory testing.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:yeu-to-viii:hyp",
+   "section": "drug_precaution",
+   "text": "Có thể gây phản ứng quá mẫn, gồm phản vệ.",
+   "warning": true,
+   "doc": "spl-80fa03d2-cd4c-4155-9b57-1396c4fa42da",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.1 Hypersensitivity Reactions",
+   "quote": "Allergic-type hypersensitivity reactions, including anaphylaxis, have been reported with ADVATE.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hemophilia",
+   "kind": "DISEASE",
+   "vi": "Hemophilia",
+   "en": "Hemophilia",
+   "curated": true
+  }
+ ]
+}

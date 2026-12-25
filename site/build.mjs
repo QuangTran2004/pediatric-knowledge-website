@@ -1,0 +1,41 @@
+// data/ + images/ -> dist/. Usage: node site/build.mjs [--data dir] [--images dir] [--out dir]; BASE_PATH and SITE_ORIGIN come from GitHub Pages.
+import { createHash } from "node:crypto";
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { build as bundle } from "esbuild";
+import { loadData } from "./lib/data.mjs";
+import { buildIndex } from "./lib/index-build.mjs";
+import { buildPages } from "./lib/pages.mjs";
+
+const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.dirname(HERE), arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return path.resolve(i > 0 ? process.argv[i + 1] : d); };
+const DATA = arg("data", path.join(ROOT, "data")), IMAGES = arg("images", path.join(ROOT, "images")), OUT = arg("out", path.join(ROOT, "dist"));
+const t0 = Date.now(), step = (m) => console.log(`${((Date.now() - t0) / 1000).toFixed(1).padStart(5)}s  ${m}`), sha = (b) => createHash("sha256").update(b).digest("hex").slice(0, 10);
+const write = (p, body) => { const f = path.join(OUT, p); mkdirSync(path.dirname(f), { recursive: true }); writeFileSync(f, body); };
+rmSync(OUT, { recursive: true, force: true }); mkdirSync(OUT, { recursive: true });
+
+const data = loadData(DATA); step(`đọc ${data.documents.length} tài liệu, ${data.topics.length} chủ đề`);
+// the calculators describe themselves; their list becomes pages and search entries
+const tmp = path.join(OUT, ".tools.mjs"); await bundle({ entryPoints: [path.join(HERE, "tools/calculators.ts")], bundle: true, format: "esm", outfile: tmp, logLevel: "error" });
+const { CALCULATORS } = await import(pathToFileURL(tmp).href); rmSync(tmp);
+const openTools = new Set(data.calculators.filter((c) => c.open).map((c) => c.slug)); // a formula without a checked source stays closed
+const tools = [{ slug: "tang-truong", name: "Đánh giá tăng trưởng theo WHO", purpose: "Z-score và bách phân vị cân nặng, chiều cao, BMI, vòng đầu, 0–19 tuổi.", words: "biểu đồ tăng trưởng suy dinh dưỡng béo phì z-score growth chart percentile BMI" }, ...CALCULATORS.filter((c) => openTools.has(c.slug)).map(({ slug, name, purpose, population, ageRange, formula, limitations }) => ({ slug, name, purpose, population, ageRange, formula, limitations }))].map((t) => ({ ...t, path: `/cong-cu/${t.slug}/` }));
+
+const { files, stats } = buildIndex(data, tools); step(`chỉ mục: ${stats.units} mục, ${stats.terms} từ khóa, ${stats.shards} tệp`);
+const texts = [...files].map(([p, v]) => [p, JSON.stringify(v)]), version = sha(texts.map(([, s]) => s).join("") + readFileSync(path.join(HERE, "client/app.js")));
+for (const [p, s] of texts) write(p, s);
+
+const js = async (entry) => { const r = await bundle({ entryPoints: [path.join(HERE, `client/${entry}.js`)], bundle: true, minify: true, format: "esm", target: ["es2022", "safari16"], write: false, define: { __VERSION__: JSON.stringify(version) }, legalComments: "none", logLevel: "error" }); const f = `${entry}.${sha(r.outputFiles[0].text)}.js`; write(`assets/${f}`, r.outputFiles[0].text); return f; };
+const css = readFileSync(path.join(HERE, "styles.css"), "utf8"), cssFile = `site.${sha(css)}.css`; write(`assets/${cssFile}`, css); cpSync(path.join(HERE, "assets"), path.join(OUT, "assets"), { recursive: true });
+const o = { base: process.env.BASE_PATH ?? "", origin: process.env.SITE_ORIGIN ?? "", repo: process.env.REPO_URL ?? "", css: cssFile, js: await js("app"), tools: await js("tools") };
+
+let pages = 0; const urls = []; for (const p of buildPages(data, o, tools)) { write(p.path.endsWith("/") ? `${p.path}index.html` : p.path, p.html); pages++; if (!/^\/(404|tim-kiem)/.test(p.path)) urls.push(p.path); } step(`${pages} trang`);
+
+for (const f of readdirSync(path.join(DATA, "growth"))) write(`du-lieu/tang-truong/${f}`, JSON.stringify(JSON.parse(readFileSync(path.join(DATA, "growth", f), "utf8"))));
+const cut = (s, n) => (s && s.length > n ? `${s.slice(0, n).trimEnd()}…` : s), pics = data.images.map((i) => ({ ...i, original: undefined, license_url: i.license_url ?? data.license.get(i.license)?.url }));
+write("du-lieu/hinh.json", JSON.stringify(pics.map((i) => ({ id: i.id, hosted: i.hosted, kind: i.kind, title: i.caption_vi ? undefined : cut(i.title, 140), caption_vi: cut(i.caption_vi, 160), license: i.license, author: cut(i.author ?? i.institution ?? i.source, 70), published: i.published, sensitive: i.sensitive, topics: i.topics, page: i.hosted ? undefined : i.page }))));
+for (let k = 0; k < pics.length; k += 64) write(`du-lieu/hinh/${k / 64}.json`, JSON.stringify(pics.slice(k, k + 64)));
+if (existsSync(IMAGES)) cpSync(IMAGES, path.join(OUT, "hinh"), { recursive: true }); step("hình");
+write(".nojekyll", ""); write("robots.txt", `User-agent: *\nAllow: /\n${o.origin ? `Sitemap: ${o.origin}${o.base}/sitemap.xml\n` : ""}`);
+if (o.origin) { const day = data.manifest.generated; write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${o.origin}${o.base}${u}</loc><lastmod>${day}</lastmod></url>`).join("\n")}\n</urlset>\n`); }
+write("build.json", JSON.stringify({ generated: data.manifest.generated, version, counts: data.manifest.counts, search: stats, pages }, null, 1)); step(`xong: ${OUT}`);

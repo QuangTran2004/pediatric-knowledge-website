@@ -1,0 +1,47 @@
+{
+ "slug": "losartan",
+ "name_vi": "Losartan",
+ "name_en": "Losartan",
+ "class_vi": "Chẹn thụ thể angiotensin II",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "high_alert": true,
+ "high_alert_basis": "Ngừng ngay khi phát hiện có thai.",
+ "label": "spl-f9a92771-5c73-4f17-ac38-29fabfd4a919",
+ "doses": [
+  {
+   "key": "losartan:htn",
+   "indication": "Tăng huyết áp, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 2191,
+   "age_max_days": 6574,
+   "age": "Từ 6 tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.7,
+   "high": 0.7,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_single": 50,
+   "max_unit": "mg",
+   "max_note": "Khởi đầu không quá 50 mg; chưa nghiên cứu liều trên 1,4 mg/kg hoặc trên 100 mg mỗi ngày.",
+   "doc": "spl-f9a92771-5c73-4f17-ac38-29fabfd4a919",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Hypertension",
+   "quote": "The usual recommended starting dose is 0.7 mg per kg once daily (up to 50 mg total) administered as a tablet or a suspension [see Dosage and Administration (2.5)]. […] Doses above 1.4 mg per kg (or in excess of 100 mg) daily have not been studied in pediatric patients [see Clinical Pharmacology (12.3), Clinical Studies (14.1), and Warnings and Precautions (5.2)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:losartan:cont0",
+   "section": "drug_contraindication",
+   "text": "Không khuyến cáo dưới 6 tuổi hoặc khi mức lọc cầu thận dưới 30 ml/phút/1,73 m².",
+   "warning": true,
+   "doc": "spl-f9a92771-5c73-4f17-ac38-29fabfd4a919",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Hypertension",
+   "quote": "Losartan potassium tablets are not recommended in pediatric patients less than 6 years of age or in pediatric patients with estimated glomerular filtration rate less than 30 mL/min/1.73 m ^2 [see Use in Specific Populations (8.4), Clinical Pharmacology (12.3), and Clinical Studies (14)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "slug": "rocuronium",
+ "name_vi": "Rocuronium",
+ "name_en": "Rocuronium",
+ "class_vi": "Giãn cơ không khử cực",
+ "group": "Gây mê, an thần, giãn cơ",
+ "group_order": 14,
+ "high_alert": true,
+ "high_alert_basis": "Thuốc giãn cơ: nhãn FDA chỉ cho phép người có kinh nghiệm sử dụng.",
+ "label": "spl-cccd40ca-5f08-4acb-8548-3cad558388bb",
+ "doses": [
+  {
+   "key": "rocuronium:int",
+   "indication": "Đặt nội khí quản",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 91,
+   "age_max_days": 5478,
+   "age": "3 tháng – 14 tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.6,
+   "high": 0.6,
+   "unit": "mg/kg",
+   "max_note": "Đặt ống nhanh ở người lớn dùng 0,6–1,2 mg/kg; câu trích không nêu mức trần cho trẻ em.",
+   "doc": "spl-cccd40ca-5f08-4acb-8548-3cad558388bb",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Dose for Tracheal Intubation",
+   "quote": "The recommended initial dose of rocuronium bromide injection, regardless of anesthetic technique, is 0.6 mg/kg. […] In appropriately premedicated and adequately anesthetized patients, rocuronium bromide injection 0.6 to 1.2 mg/kg will provide excellent or good intubating conditions in most patients in less than 2 minutes [see Clinical Studies (14.1)].",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:rocuronium:prec0",
+   "section": "drug_precaution",
+   "text": "Đã được nghiên cứu ở trẻ 3 tháng đến 14 tuổi.",
+   "doc": "spl-cccd40ca-5f08-4acb-8548-3cad558388bb",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The use of rocuronium bromide has been studied in pediatric patients 3 months to 14 years of age under halothane anesthesia.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

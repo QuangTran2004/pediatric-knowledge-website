@@ -1,0 +1,119 @@
+{
+ "slug": "bai-nao",
+ "kind": "DISEASE",
+ "name_vi": "Bại não",
+ "name_en": "Cerebral palsy",
+ "abbreviations": [
+  "CP"
+ ],
+ "specialties": [
+  "than-kinh-nhi",
+  "y-hoc-phat-trien",
+  "phuc-hoi-chuc-nang-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "bai-nao:vnu315_1",
+   "section": "definition",
+   "text": "Nhóm rối loạn vĩnh viễn về vận động và tư thế, do rối loạn không tiến triển của não đang phát triển.",
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 315",
+   "page": 315,
+   "quote": "Bại não là một thuật ngữ chung mô tả ―một nhóm các rối loạn vĩnh viễn về phát triển vận động và tư thế, gây ra các giới hạn về hoạt động do những rối loạn không tiến triển xảy ra trong não bào thai hoặc não ở trẻ nhỏ đang phát triển",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-nao:vnu315_3",
+   "section": "epidemiology",
+   "text": "Ở các nước phát triển: 1,4–2,1 trên 1 000 trẻ sinh sống.",
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 315",
+   "page": 315,
+   "quote": "Tỷ lệ mới mắc bại não ở các nước phát triển là 1,4-2,1 trên 1.000 trẻ sinh ra sống",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-nao:vn0",
+   "section": "definition",
+   "text": "Bại não là tổn thương não không tiến triển gây nên bởi các yếu tố nguy cơ xảy ra ở giai đoạn trước sinh, trong khi sinh và sau sinh đến 5 tuổi.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 760",
+   "page": 760,
+   "quote": "Bại não là tổn thương não không tiến triển gây nên bởi các yếu tố nguy cơ xảy ra ở giai đoạn trước sinh, trong khi sinh và sau sinh đến 5 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-nao:vn51",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Điện não đồ: hoạt động điện não cơ bản bất thường, có các hoạt động kịch phát điển hình hoặc không điển hình, khu trú hoặc toàn thể hoá.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 762",
+   "page": 762,
+   "quote": "Điện não đồ: hoạt động điện não cơ bản bất thường, có các hoạt động kịch phát điển hình hoặc không điển hình, khu trú hoặc toàn thể hoá",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-nao:rkcer3",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Nguyên nhân không tiến triển nhưng biểu hiện có thể thay đổi theo thời gian: khám định kỳ tìm biến chứng.",
+   "doc": "rch-cerebral-palsy",
+   "locator": "Cerebral palsy › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-nao:rkcer1",
+   "section": "treatment_goals",
+   "text": "Can thiệp sớm giúp tối ưu chức năng, sàng lọc và xử trí bệnh kèm theo.",
+   "doc": "rch-cerebral-palsy",
+   "locator": "Cerebral palsy › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-nao:rkcer02",
+   "section": "warning",
+   "text": "Trẻ bại não kích thích, thay đổi khả năng vận động, giao tiếp: khám từ đầu đến chân, có thể do đau chưa được điều trị.",
+   "warning": true,
+   "doc": "rch-cerebral-palsy-pain-and-irritability",
+   "locator": "Cerebral palsy - pain and irritability › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-nao:rkcer0",
+   "section": "workup",
+   "text": "Bại não là rối loạn vận động không tiến triển, nhiều nguyên nhân. Cần tìm nguyên nhân và loại trừ bệnh tiến triển.",
+   "doc": "rch-cerebral-palsy",
+   "locator": "Cerebral palsy › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 760,
+   "to": 768
+  },
+  {
+   "doc": "qd-byt-359-2023",
+   "from": 315,
+   "to": 329
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "ns1",
+ "kind": "BIOMARKER",
+ "name_vi": "Kháng nguyên NS1",
+ "name_en": "Dengue NS1 antigen",
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "xet-nghiem-giai-phau-benh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ns1:gp1",
+   "section": "labs",
+   "text": "Tìm kháng nguyên NS1 từ ngày 1 đến ngày 7 của sốt xuất huyết Dengue, ưu tiên trong 5 ngày đầu.",
+   "doc": "qd-byt-3848-2026",
+   "locator": "tr. 14 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ SỐT XUẤT HUYẾT DENGUE › 2. CHẨN ĐOÁN VÀ PHÂN ĐỘ SỐT XUẤT HUYẾT DENGUE › 2.1. Chẩn đoán › 2.1.2. Cận lâm sàng › 2.1.2.2. Xét nghiệm chẩn đoán căn nguyên vi rút Dengue",
+   "page": 14,
+   "quote": "Xét nghiệm tìm kháng nguyên NS1 từ ngày 1 đến ngày 7 của bệnh (ưu tiên trong 5 ngày đầu)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ns1:gp2",
+   "section": "labs",
+   "text": "NS1 âm tính: tìm kháng thể IgM, IgG từ ngày thứ 5 của bệnh.",
+   "doc": "qd-byt-3848-2026",
+   "locator": "tr. 14 · CHẨN ĐOÁN VÀ ĐIỀU TRỊ SỐT XUẤT HUYẾT DENGUE › 2. CHẨN ĐOÁN VÀ PHÂN ĐỘ SỐT XUẤT HUYẾT DENGUE › 2.1. Chẩn đoán › 2.1.2. Cận lâm sàng › 2.1.2.2. Xét nghiệm chẩn đoán căn nguyên vi rút Dengue",
+   "page": 14,
+   "quote": "Xét nghiệm ELISA hoặc xét nghiệm nhanh tìm kháng thể IgM, IgG từ ngày thứ 5 của bệnh nếu NS1 âm tính",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "sot-xuat-huyet-dengue",
+   "kind": "DISEASE",
+   "vi": "Sốt xuất huyết Dengue",
+   "en": "Dengue",
+   "curated": true
+  }
+ ]
+}

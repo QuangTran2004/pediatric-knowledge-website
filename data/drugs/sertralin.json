@@ -1,0 +1,68 @@
+{
+ "slug": "sertralin",
+ "name_vi": "Sertralin",
+ "name_en": "Sertraline",
+ "class_vi": "Ức chế tái thu hồi serotonin",
+ "group": "Tâm thần",
+ "group_order": 17,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo tăng ý nghĩ và hành vi tự sát ở trẻ em và người trẻ.",
+ "label": "spl-cbc2bd3b-03fc-47b9-91d1-8989ec90c7e6",
+ "doses": [
+  {
+   "key": "sertralin:o6",
+   "indication": "Rối loạn ám ảnh cưỡng chế, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 2191,
+   "age_max_days": 4747,
+   "age": "6–12 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 25,
+   "high": 25,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_daily": 200,
+   "max_unit": "mg",
+   "max_note": "Tăng mỗi tuần 25–50 mg, không quá 200 mg/ngày.",
+   "doc": "spl-cbc2bd3b-03fc-47b9-91d1-8989ec90c7e6",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage in Patients with MDD, OCD, PD, PTSD, and SAD",
+   "quote": "For adults and pediatric patients, subsequent dosages may be increased in case of an inadequate response in 25 to 50 mg per day increments once a week, depending on tolerability, up to a maximum of 200 mg per day. […] OCD (ages 6 to 12 years old) | 25 mg | 50 to 200 mg",
+   "quote_lang": "en"
+  },
+  {
+   "key": "sertralin:o13",
+   "indication": "Rối loạn ám ảnh cưỡng chế, liều khởi đầu",
+   "route": "Uống",
+   "age_min_days": 4748,
+   "age_max_days": 6574,
+   "age": "13–17 tuổi",
+   "basis": "FIXED_PER_DOSE",
+   "low": 50,
+   "high": 50,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_daily": 200,
+   "max_unit": "mg",
+   "max_note": "Tăng mỗi tuần 25–50 mg, không quá 200 mg/ngày.",
+   "doc": "spl-cbc2bd3b-03fc-47b9-91d1-8989ec90c7e6",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Dosage in Patients with MDD, OCD, PD, PTSD, and SAD",
+   "quote": "For adults and pediatric patients, subsequent dosages may be increased in case of an inadequate response in 25 to 50 mg per day increments once a week, depending on tolerability, up to a maximum of 200 mg per day. […] OCD (ages 13 to 17 years old) | 50 mg | 50 to 200 mg",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:sertralin:hepa0",
+   "section": "drug_hepatic",
+   "text": "Suy gan nhẹ: dùng nửa liều; suy gan vừa hoặc nặng: không khuyến cáo.",
+   "warning": true,
+   "doc": "spl-cbc2bd3b-03fc-47b9-91d1-8989ec90c7e6",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Dosage Modifications in Patients with Hepatic Impairment",
+   "quote": "Both the recommended starting dosage and therapeutic range in patients with mild hepatic impairment (Child Pugh scores 5 or 6) are half the recommended daily dosage [See Dosage and Administration (2.1, 2.2)]. […] The use of sertraline hydrochloride tablets in patients with moderate (Child Pugh scores 7 to 9) or severe hepatic impairment (Child Pugh scores 10 to 15) is not recommended [See Use in Specific Populations (8.6), Clinical Pharmacology (12.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

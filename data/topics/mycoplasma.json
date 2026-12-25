@@ -1,0 +1,48 @@
+{
+ "slug": "mycoplasma",
+ "kind": "PATHOGEN",
+ "name_vi": "Mycoplasma pneumoniae",
+ "name_en": "Mycoplasma pneumoniae",
+ "synonyms_vi": [
+  "mycoplasma",
+  "vi khuẩn không điển hình"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi",
+  "ho-hap-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "mycoplasma:gp2",
+   "section": "etiology",
+   "text": "Ở trẻ nhỏ, Mycoplasma pneumoniae là một nguyên nhân quan trọng của hồng ban đa dạng.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 200 · HỒNG BAN ĐA DẠNG › 1. ĐẠI CƯƠNG › 1.3. Căn nguyên/Cơ chế bệnh sinh",
+   "page": 200,
+   "quote": "Với trẻ nhỏ, vai trò của Mycoplasma pneumoniae cũng là một nguyên nhân quan trọng gây EM",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mycoplasma:gp1",
+   "section": "epidemiology",
+   "text": "Mycoplasma pneumoniae gây 7–20% viêm phổi cộng đồng ở lứa tuổi 5–14.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 29 · VIÊM PHỔI KHÔNG ĐIỂN HÌNH Ở TRẺ EM › 2. NGUYÊN NHÂN",
+   "page": 29,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-phoi",
+   "kind": "DISEASE",
+   "vi": "Viêm phổi",
+   "en": "Pneumonia",
+   "curated": true
+  }
+ ]
+}

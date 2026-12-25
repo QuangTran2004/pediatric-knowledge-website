@@ -1,0 +1,125 @@
+{
+ "slug": "di-ung-thuoc",
+ "kind": "DISEASE",
+ "name_vi": "Dị ứng thuốc",
+ "name_en": "Drug allergy",
+ "specialties": [
+  "di-ung-mien-dich",
+  "duoc-lam-sang-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "di-ung-thuoc:vnd1_59",
+   "section": "age_presentation",
+   "text": "DRESS xuất hiện 2–8 tuần sau khi bắt đầu dùng thuốc.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 15",
+   "page": 15,
+   "quote": "Kiểu phản ứng: DRESS | Khoảng thời gian: 2-8 tuần sau khi bắt đầu phơi nhiễm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:vnd1_64",
+   "section": "differential",
+   "text": "Ở trẻ em, ban dát sẩn muộn và mày đay cấp thường do nhiễm virus hơn là do thuốc.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 15",
+   "page": 15,
+   "quote": "Khác với ở người trưởng thành, nguyên nhân có gây ban dát sẩn muộn và nổi mày đay/phù mạch cấp tính ở trẻ em thường do nhiễm virus, trẻ có những biểu hiện này thường có tỷ lệ dị ứng thuốc thấp hơn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:vnd1_72",
+   "section": "warning",
+   "text": "DRESS có khả năng đe dọa tính mạng: phát ban lan rộng, sốt, nổi hạch và rối loạn chức năng gan.",
+   "warning": true,
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 16",
+   "page": 16,
+   "quote": "DRESS là một tình trạng có khả năng đe dọa tính mạng, đặc trưng bởi phát ban lan rộng, sốt, nổi hạch (sưng to các hạch bạch huyết) và rối loạn chức năng gan",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:vne12_3",
+   "section": "age_presentation",
+   "text": "DRESS thường khởi đầu 2–6 tuần sau khi bắt đầu dùng thuốc.",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 195",
+   "page": 195,
+   "quote": "Các biểu hiện bệnh thường khởi đầu chậm 2-6 tuần sau khi bắt đầu điều trị thuốc và có thể tái phát nhiều lần, rất lâu sau khi ngừng thuốc",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:vn1",
+   "section": "definition",
+   "text": "Dị ứng thuốc là một phản ứng phụ của thuốc qua trung gian miễn dịch.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 715",
+   "page": 715,
+   "quote": "Dị ứng thuốc là một phản ứng phụ của thuốc qua trung gian miễn dịch",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:vn38",
+   "section": "treatment_goals",
+   "dimension": "preferred_treatment",
+   "text": "Nguyên tắc là điều trị triệu chứng và lựa chọn thuốc thay thế cho người bệnh.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 717",
+   "page": 717,
+   "quote": "Nguyên tắc là điều trị triệu chứng và lựa chọn thuốc thay thế cho người bệnh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:rkant2",
+   "section": "pharm",
+   "dimension": "alternative_treatment",
+   "text": "Phản ứng không tức thì và không nặng: có thể dùng kháng sinh thuộc nhóm beta-lactam còn lại.",
+   "doc": "rch-antibiotic-prescribing-in-children-with-reported-penicillin",
+   "locator": "Antibiotic prescribing in children with reported penicillin or cephalosporin allergy › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:rkant1",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Từng phản ứng tức thì hoặc nặng với penicilin hay cephalosporin: tránh cả hai nhóm beta-lactam này.",
+   "warning": true,
+   "doc": "rch-antibiotic-prescribing-in-children-with-reported-penicillin",
+   "locator": "Antibiotic prescribing in children with reported penicillin or cephalosporin allergy › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:rkant0",
+   "section": "workup",
+   "text": "Khai thác kỹ tiền sử dị ứng thuốc để chọn kháng sinh phù hợp.",
+   "doc": "rch-antibiotic-prescribing-in-children-with-reported-penicillin",
+   "locator": "Antibiotic prescribing in children with reported penicillin or cephalosporin allergy › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 715,
+   "to": 717
+  },
+  {
+   "doc": "qd-byt-4416-2023",
+   "from": 195,
+   "to": 199
+  },
+  {
+   "doc": "qd-byt-3592-2026",
+   "from": 12,
+   "to": 33
+  }
+ ]
+}

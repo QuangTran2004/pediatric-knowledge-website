@@ -1,0 +1,70 @@
+{
+ "slug": "posaconazol",
+ "name_vi": "Posaconazol",
+ "name_en": "Posaconazole",
+ "class_vi": "Kháng nấm triazol",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "label": "spl-b073b082-7b57-4423-8c06-4fd4263d6f84",
+ "doses": [
+  {
+   "key": "posaconazol:load",
+   "indication": "Aspergillus xâm lấn, phòng nhiễm nấm xâm lấn, ngày 1",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 10,
+   "weight_max_kg": 150,
+   "age": "Từ 2 tuổi, từ 10 kg",
+   "basis": "PER_DOSE",
+   "low": 6,
+   "high": 6,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_single": 300,
+   "max_unit": "mg",
+   "max_note": "Tối đa 300 mg mỗi lần.",
+   "doc": "spl-b073b082-7b57-4423-8c06-4fd4263d6f84",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage of Noxafil for the Treatment of Invasive Aspergillosis and Prophylaxis of Invasive Aspergillus and Candida Infections in Pediatric Patients 2 Years of Age and Older",
+   "quote": "The recommended dosage of (1) Noxafil injection in pediatric patients 2 years of age and older who weigh 10 kg or greater, and (2) Noxafil delayed-release tablets in pediatric patients 2 years of age and older who weigh greater than 40 kg for the treatment of invasive aspergillosis and prophylaxis of invasive Aspergillus and Candida infections is shown in Table 2 [see Dosage and Administration (2.5, 2.6, 2.7, 2.9) and Clinical Pharmacology (12.3)]. […] Recommended Pediatric Dosage by Formulation: Noxafil Injection (patients weighing 10 kg or greater): Loading dose: 6 mg/kg up to a maximum of 300 mg twice daily on the first day Maintenance dose: 6 mg/kg up to a maximum of 300 mg once daily, starting on the second day. Noxafil Delayed-Release Tablets (patients weighing greater than 40 kg): Loading dose: 300 mg (three 100 mg delayed-release tablets) twice a day on the first day. Maintenance dose: 300 mg (three 100 mg delayed-release tablets) once a day, starting on the second day. | Duration of Therapy: Treatment of invasive aspergillosis: Recommended total duration of therapy is 6 to 12 weeks Prophylaxis of invasive Aspergillus and Candida infections: Duration of therapy is based on recovery from neutropenia or immunosuppression.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "posaconazol:main",
+   "indication": "Aspergillus xâm lấn, phòng nhiễm nấm xâm lấn, từ ngày 2",
+   "route": "Truyền tĩnh mạch",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 10,
+   "weight_max_kg": 150,
+   "age": "Từ 2 tuổi, từ 10 kg",
+   "basis": "PER_DOSE",
+   "low": 6,
+   "high": 6,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_single": 300,
+   "max_unit": "mg",
+   "max_note": "Tối đa 300 mg mỗi lần.",
+   "doc": "spl-b073b082-7b57-4423-8c06-4fd4263d6f84",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage of Noxafil for the Treatment of Invasive Aspergillosis and Prophylaxis of Invasive Aspergillus and Candida Infections in Pediatric Patients 2 Years of Age and Older",
+   "quote": "The recommended dosage of (1) Noxafil injection in pediatric patients 2 years of age and older who weigh 10 kg or greater, and (2) Noxafil delayed-release tablets in pediatric patients 2 years of age and older who weigh greater than 40 kg for the treatment of invasive aspergillosis and prophylaxis of invasive Aspergillus and Candida infections is shown in Table 2 [see Dosage and Administration (2.5, 2.6, 2.7, 2.9) and Clinical Pharmacology (12.3)]. […] Recommended Pediatric Dosage by Formulation: Noxafil Injection (patients weighing 10 kg or greater): Loading dose: 6 mg/kg up to a maximum of 300 mg twice daily on the first day Maintenance dose: 6 mg/kg up to a maximum of 300 mg once daily, starting on the second day. Noxafil Delayed-Release Tablets (patients weighing greater than 40 kg): Loading dose: 300 mg (three 100 mg delayed-release tablets) twice a day on the first day. Maintenance dose: 300 mg (three 100 mg delayed-release tablets) once a day, starting on the second day. | Duration of Therapy: Treatment of invasive aspergillosis: Recommended total duration of therapy is 6 to 12 weeks Prophylaxis of invasive Aspergillus and Candida infections: Duration of therapy is based on recovery from neutropenia or immunosuppression.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:posaconazol:prec0",
+   "section": "drug_precaution",
+   "text": "Các dạng bào chế không thay thế được cho nhau.",
+   "warning": true,
+   "doc": "spl-b073b082-7b57-4423-8c06-4fd4263d6f84",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The three Noxafil dosage forms (injection, delayed-release tablets, oral suspension) and one Noxafil PowderMix (for delayed-release oral suspension) dosage form are different products; are approved for different pediatric indications, age groups, and weights; have different dosing regimens; and have different preparation and administration instructions.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

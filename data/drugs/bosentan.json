@@ -1,0 +1,69 @@
+{
+ "slug": "bosentan",
+ "name_vi": "Bosentan",
+ "name_en": "Bosentan",
+ "class_vi": "Đối kháng thụ thể endothelin",
+ "group": "Cấp cứu, tim mạch",
+ "group_order": 5,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo độc gan: phải theo dõi men gan.",
+ "label": "spl-749e42fb-2fe0-45dd-9268-b43bb3f4081c",
+ "doses": [
+  {
+   "key": "bosentan:y12",
+   "indication": "Tăng áp động mạch phổi, 4 tuần đầu",
+   "route": "Uống",
+   "age_min_days": 4383,
+   "age_max_days": 6574,
+   "weight_min_kg": 40,
+   "weight_max_kg": 150,
+   "age": "Trên 12 tuổi, trên 40 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 62.5,
+   "high": 62.5,
+   "unit": "mg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Sau đó 125 mg ngày hai lần.",
+   "doc": "spl-749e42fb-2fe0-45dd-9268-b43bb3f4081c",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage",
+   "quote": "Patients >12 years of age and >40 kg | Initial 4 weeks: 62.5 mg twice daily | Maintenance (after 4 weeks): 125 mg twice daily",
+   "quote_lang": "en"
+  },
+  {
+   "key": "bosentan:vnneo",
+   "indication": "Tăng áp phổi tồn tại ở trẻ sơ sinh, khi các thuốc khác không đáp ứng",
+   "route": "Uống",
+   "neonatal": true,
+   "age_min_days": 0,
+   "age_max_days": 28,
+   "age": "Trẻ sơ sinh",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 2,
+   "max_note": "Văn bản không nêu mức tối đa.",
+   "duration": "3–5 ngày",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 188 · BÀI 19 TĂNG ÁP PHỔI TỒN TẠI Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 188,
+   "quote": "Bosentan uống có thể dùng kết hợp trong 3-5 ngày nếu các liệu pháp trên không đáp ứng, liều 1 mg/kg/lần, ngày 2 lần",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:bosentan:adve0",
+   "section": "drug_adverse",
+   "text": "Nguy cơ độc gan: chỉ cấp phát qua chương trình quản lý nguy cơ.",
+   "warning": true,
+   "doc": "spl-749e42fb-2fe0-45dd-9268-b43bb3f4081c",
+   "locator": "WARNING: RISKS OF HEPATOTOXICITY and EMBRYO-FETAL TOXICITY",
+   "quote": "Because of the risk of hepatotoxicity, TRACLEER is available only through a restricted program called the Bosentan Risk Evaluation and Mitigation Strategy (REMS).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

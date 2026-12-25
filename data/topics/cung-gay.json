@@ -1,0 +1,55 @@
+{
+ "slug": "cung-gay",
+ "kind": "SIGN",
+ "name_vi": "Cứng gáy",
+ "name_en": "Neck stiffness",
+ "synonyms_vi": [
+  "gáy cứng",
+  "dấu hiệu màng não"
+ ],
+ "synonyms_en": [
+  "meningism",
+  "nuchal rigidity"
+ ],
+ "specialties": [
+  "than-kinh-nhi",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "cung-gay:gp2",
+   "section": "signs",
+   "text": "Ở trẻ nhỏ bị viêm màng não có thể gặp dấu hiệu cổ mềm thay cho gáy cứng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 482 · VIÊM MÀNG NÃO MỦ › 2. CHẨN ĐOÁN › 2.1. Chẩn đoán xác định › 2.1.1. Biểu hiện lâm sàng",
+   "page": 482,
+   "quote": "Gáy cứng (ở trẻ nhỏ có thể gặp dấu hiệu cổ mềm)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cung-gay:gp1",
+   "section": "warning",
+   "text": "Cổ cứng và thóp phồng ở trẻ nhỏ gợi ý viêm màng não.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 25 · NHẬN BIẾT VÀ XỬ TRÍ CÁC DẤU HIỆU ĐE DỌA CHỨC NĂNG SỐNG Ở TRẺ EM › 2.3. Đánh giá ban đầu chức năng thần kinh",
+   "page": 25,
+   "quote": "Dấu hiệu cổ cứng và thóp phồng ở trẻ nhỏ gợi ý về bệnh viêm màng não",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  }
+ ]
+}

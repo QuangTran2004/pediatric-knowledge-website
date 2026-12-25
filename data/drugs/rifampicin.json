@@ -1,0 +1,120 @@
+{
+ "slug": "rifampicin",
+ "name_vi": "Rifampicin",
+ "name_en": "Rifampicin",
+ "synonyms_en": [
+  "RMP",
+  "rifampin"
+ ],
+ "class_vi": "Thuốc chống lao nhóm rifamycin",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-50f706f9-5003-4e15-bece-85b6213b1f5c",
+ "doses": [
+  {
+   "key": "rifampicin:byt",
+   "indication": "Lao nhạy cảm thuốc, trong phác đồ phối hợp (Bộ Y tế 2024)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 5844,
+   "weight_max_kg": 24.9,
+   "age": "Trẻ em dưới 25 kg; từ 25 kg dùng theo thang người lớn",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_note": "Dòng này không nêu liều tối đa; phần lao tiềm ẩn của cùng văn bản ghi 600 mg/ngày. Liều giữa khoảng là 15 mg/kg.",
+   "duration": "Theo phác đồ",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 180 · SHPT SHPT SH (+ P ) T SH (- P ) T SH (+ P ) T SHPT (-) LF- ( L +) A M LA L M F- (-) › 7. Các dấu hiệu gợi ý lao hoạt động trên cắt lớp vi tính (CLVT) lồng ngực",
+   "page": 180,
+   "quote": "Loại Thuốc: Rifampicin (R) | Hàng ngày cho người lớn: 10 (từ 08 đến 12) | Hàng ngày cho trẻ em (*): 15 (từ 10 đến 20)",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "rifampicin:byt-ltbi",
+   "indication": "Lao tiềm ẩn, phối hợp isoniazid (Bộ Y tế 2024)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 3652,
+   "age": "Dưới 10 tuổi",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_daily": 600,
+   "max_unit": "mg",
+   "max_note": "Tối đa 600 mg/ngày.",
+   "duration": "3 tháng",
+   "doc": "qd-byt-162-2024",
+   "locator": "tr. 118 · SƠ ĐỒ 8: QUY TRÌNH CHẨN ĐOÁN, ĐIỀU TRỊ LAO TIỀM ẨN › 2. Điều trị lao tiềm ẩn › 2.2. Các phác đồ điều trị lao tiềm ẩn › 2.2.4. Phác đồ 3HR",
+   "page": 118,
+   "quote": "Rifampicin | Liều theo cân nặng: 15mg/kg cân nặng/ngày (dao động: 10-20mg/kg cân nặng/ngày) […] Liều tối đa/ ngày: Rifampicin: 600mg; Isoniazid: 300mg",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "rifampicin:fda",
+   "indication": "Lao (nhãn FDA)",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 10,
+   "high": 20,
+   "unit": "mg/kg",
+   "max_daily": 600,
+   "max_unit": "mg",
+   "max_note": "Tối đa 600 mg/ngày.",
+   "doc": "spl-50f706f9-5003-4e15-bece-85b6213b1f5c",
+   "locator": "DOSAGE AND ADMINISTRATION › Tuberculosis",
+   "quote": "Pediatric Patients 10 to 20 mg/kg, not to exceed 600 mg/day, oral",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:rifampicin:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với rifamycin; khi đang dùng một số thuốc kháng HIV (như atazanavir, darunavir), praziquantel hoặc lurasidon.",
+   "warning": true,
+   "doc": "spl-50f706f9-5003-4e15-bece-85b6213b1f5c",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "patients with a history of hypersensitivity to rifampin or any of the components, or to any of the rifamycins. […] atazanavir, darunavir […] Rifampin is contraindicated in patients receiving praziquantel […] Rifampin is contraindicated in patients receiving lurasidone.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:rifampicin:coag",
+   "section": "drug_monitoring",
+   "text": "Có thể gây rối loạn đông máu phụ thuộc vitamin K và chảy máu; theo dõi đông máu ở người có nguy cơ thiếu vitamin K, gồm bệnh gan mạn, dinh dưỡng kém.",
+   "doc": "spl-50f706f9-5003-4e15-bece-85b6213b1f5c",
+   "locator": "WARNINGS",
+   "quote": "Rifampin may cause vitamin K–dependent coagulation disorders and bleeding […] in patients at risk of vitamin K deficiency (such as those with chronic liver disease, poor nutritional status",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:rifampicin:liv",
+   "section": "drug_precaution",
+   "text": "Độc gan từ tăng men gan không triệu chứng đến suy gan tối cấp và tử vong. Người suy gan chỉ dùng khi thật cần, theo dõi chức năng gan mỗi 2–4 tuần.",
+   "warning": true,
+   "doc": "spl-50f706f9-5003-4e15-bece-85b6213b1f5c",
+   "locator": "WARNINGS",
+   "quote": "Severity ranged from asymptomatic elevations in liver enzymes, isolated jaundice/hyperbilirubinemia, symptomatic self-limited hepatitis to fulminant liver failure and death. […] careful monitoring of liver function should be done prior to therapy and then every 2 to 4 weeks during therapy.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "lao",
+   "kind": "DISEASE",
+   "vi": "Bệnh lao trẻ em",
+   "en": "Tuberculosis",
+   "curated": true
+  }
+ ]
+}

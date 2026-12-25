@@ -1,0 +1,72 @@
+{
+ "slug": "cham-tang-truong",
+ "kind": "COMPLICATION",
+ "name_vi": "Chậm tăng trưởng",
+ "name_en": "Growth failure",
+ "synonyms_vi": [
+  "rối loạn tăng trưởng"
+ ],
+ "synonyms_en": [
+  "failure to thrive",
+  "growth retardation"
+ ],
+ "specialties": [
+  "tang-truong-phat-trien"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "cham-tang-truong:rkslo1",
+   "section": "etiology",
+   "text": "Dưới 2 tuổi, dinh dưỡng quyết định tăng trưởng; đa số chậm tăng cân là do ăn không đủ năng lượng.",
+   "doc": "rch-slow-weight-gain",
+   "locator": "Slow weight gain › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cham-tang-truong:rkslo2",
+   "section": "risk",
+   "text": "Chậm tăng cân thường do nhiều nguyên nhân, trong đó yếu tố tâm lý xã hội hay góp phần đáng kể.",
+   "doc": "rch-slow-weight-gain",
+   "locator": "Slow weight gain › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cham-tang-truong:rkslo0",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Đánh giá tăng trưởng tốt nhất bằng nhiều lần đo trên biểu đồ tăng trưởng phù hợp.",
+   "doc": "rch-slow-weight-gain",
+   "locator": "Slow weight gain › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cham-tang-truong:rkslo3",
+   "section": "workup",
+   "text": "Trẻ nhỏ con nhưng khỏe mạnh, tăng trưởng theo đúng đường bách phân vị, có thể không cần xét nghiệm.",
+   "doc": "rch-slow-weight-gain",
+   "locator": "Slow weight gain › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "tim-bam-sinh",
+   "kind": "DISEASE",
+   "vi": "Bệnh tim bẩm sinh",
+   "en": "Congenital heart disease",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "slug": "sieu-am-tim",
+ "kind": "IMAGING",
+ "name_vi": "Siêu âm tim",
+ "name_en": "Echocardiography",
+ "specialties": [
+  "tim-mach-nhi",
+  "chan-doan-hinh-anh-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "sieu-am-tim:gp2",
+   "section": "workup",
+   "text": "Trẻ sơ sinh thở nhanh kéo dài, kém đáp ứng điều trị hoặc giảm bão hòa oxy: siêu âm tim để loại trừ tim bẩm sinh có tím.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 165 · BÀI 15 CHẬM HẤP THU DỊCH PHẾ NANG › 3. CHẨN ĐOÁN › 3.1. Chẩn đoán xác định › 3.1.2. Cận lâm sàng › 3.1.2.1. Chẩn đoán hình ảnh",
+   "page": 165,
+   "quote": "Siêu âm tim để loại trừ bệnh tim bẩm sinh có tím ở những trẻ có tình trạng thở nhanh kéo dài, kém đáp ứng điều trị hoặc giảm chỉ số bão hoà oxy",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sieu-am-tim:gp3",
+   "section": "followup",
+   "text": "Hội chứng viêm đa hệ thống ở trẻ em (MIS-C): trong giai đoạn cấp có thể nhắc lại siêu âm tim mỗi 48 giờ để đánh giá chức năng tim và mạch vành.",
+   "doc": "qd-byt-2959-2023",
+   "locator": "tr. 50 · VIII. HỘI CHỨNG VIÊM ĐA HỆ THỐNG SAU MẮC COVID-19 › 8.7. Theo dõi, ra viện và tái khám",
+   "page": 50,
+   "quote": "Điện tim, siêu âm tim (đánh giá chức năng tim, mạch vành) có thể nhắc lại sau mỗi 48h trong giai đoạn cấp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sieu-am-tim:gp1",
+   "section": "workup",
+   "text": "Mọi trẻ sơ sinh suy hô hấp cần thở oxy mức cao đều cần siêu âm tim để loại trừ tim bẩm sinh.",
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 379 · BÀI 1. PHÁT HIỆN SỚM, CAN THIỆP SỚM TRẺ CÓ TIM BẨM SINH › 2. Nguyên nhân › 1.2. Khám thực thể",
+   "page": 379,
+   "quote": "cần thực hiện siêu âm tim để loại trừ dị tật tim bẩm sinh cho mọi trẻ sơ sinh có biểu hiện suy hô hấp cần được thở oxy hỗ trợ mức cao",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_IMAGING",
+   "reverse": true,
+   "slug": "benh-kawasaki",
+   "kind": "DISEASE",
+   "vi": "Bệnh Kawasaki",
+   "en": "Kawasaki disease",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "con-ong-dong-mach",
+   "kind": "DISEASE",
+   "vi": "Còn ống động mạch",
+   "en": "Patent ductus arteriosus",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "reverse": true,
+   "slug": "viem-co-tim",
+   "kind": "DISEASE",
+   "vi": "Viêm cơ tim",
+   "en": "Myocarditis",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,754 @@
+{
+ "slug": "hoi-chung-noonan",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Noonan",
+ "name_en": "Noonan syndrome",
+ "synonyms_en": [
+  "Noonan"
+ ],
+ "rare": true,
+ "specialties": [
+  "di-truyen-hoc-gen",
+  "tim-mach-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "648",
+  "omim": [
+   "163950",
+   "613706",
+   "605275",
+   "610733",
+   "609942",
+   "613224",
+   "615355",
+   "616559",
+   "611553",
+   "616564",
+   "618499",
+   "619087",
+   "619745",
+   "618624"
+  ],
+  "icd10": [
+   "Q87.1"
+  ],
+  "mesh": [
+   "D009634"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "6-9 / 10 000",
+   "value": "70.0",
+   "where": "UNITED STATES",
+   "sources": [
+    "PMID:3895929"
+   ]
+  },
+  {
+   "type": "Point prevalence",
+   "klass": "1-5 / 10 000",
+   "value": "",
+   "where": "Worldwide",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Infancy",
+  "Childhood",
+  "Antenatal",
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Autosomal recessive",
+  "Autosomal dominant"
+ ],
+ "definition": "A rare, highly variable, multisystemic disorder mainly characterized by short stature, distinctive facial features, congenital heart defects, cardiomyopathy and an increased risk to develop tumors in childhood.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-noonan:vc10",
+   "section": "workup",
+   "text": "Chẩn đoán chủ yếu dựa vào các đặc điểm lâm sàng đặc trưng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 171",
+   "page": 171,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-noonan:ab13030",
+   "section": "clinical",
+   "text": "Nét mặt đặc trưng, tầm vóc thấp, tim bẩm sinh và chậm phát triển mức độ khác nhau.",
+   "doc": "pmid-20301303",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-noonan:ab13031",
+   "section": "clinical",
+   "text": "Có thể kèm cổ rộng hoặc có màng, lồng ngực bất thường, tinh hoàn ẩn, rối loạn đông máu, loạn sản bạch huyết và bất thường mắt.",
+   "doc": "pmid-20301303",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-noonan:ab130323",
+   "section": "genetics",
+   "text": "Thường di truyền trội trên nhiễm sắc thể thường.",
+   "doc": "pmid-20301303",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-noonan:ab130310",
+   "section": "treatment_goals",
+   "text": "Bất thường tim mạch thường được điều trị như ở trẻ khác.",
+   "doc": "pmid-20301303",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-noonan:ab130321",
+   "section": "warning",
+   "dimension": "contraindication",
+   "text": "Tránh aspirin vì có thể làm nặng cơ địa chảy máu.",
+   "warning": true,
+   "doc": "pmid-20301303",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002650",
+   "kind": "PHENOTYPE",
+   "vi": "Vẹo cột sống",
+   "en": "Scoliosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000508",
+   "kind": "PHENOTYPE",
+   "vi": "Sụp mi",
+   "en": "Ptosis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001324",
+   "kind": "PHENOTYPE",
+   "vi": "Yếu cơ",
+   "en": "Muscle weakness",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002167",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of speech or vocalization",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001260",
+   "kind": "PHENOTYPE",
+   "vi": "Nói khó",
+   "en": "Dysarthria",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000639",
+   "kind": "PHENOTYPE",
+   "vi": "Rung giật nhãn cầu",
+   "en": "Nystagmus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000218",
+   "kind": "PHENOTYPE",
+   "vi": "Vòm miệng cao",
+   "en": "High palate",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001252",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm trương lực cơ",
+   "en": "Hypotonia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000938",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm mật độ xương",
+   "en": "Osteopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002750",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tuổi xương",
+   "en": "Delayed skeletal maturation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000316",
+   "kind": "PHENOTYPE",
+   "vi": "Hai mắt xa nhau",
+   "en": "Hypertelorism",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000768",
+   "kind": "PHENOTYPE",
+   "vi": "Ngực gà",
+   "en": "Pectus carinatum",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004322",
+   "kind": "PHENOTYPE",
+   "vi": "Tầm vóc thấp",
+   "en": "Short stature",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002208",
+   "kind": "PHENOTYPE",
+   "en": "Coarse hair",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000407",
+   "kind": "PHENOTYPE",
+   "vi": "Điếc tiếp nhận",
+   "en": "Sensorineural hearing impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008872",
+   "kind": "PHENOTYPE",
+   "vi": "Khó nuôi ăn ở trẻ nhũ nhi",
+   "en": "Feeding difficulties in infancy",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001639",
+   "kind": "PHENOTYPE",
+   "vi": "Bệnh cơ tim phì đại",
+   "en": "Hypertrophic cardiomyopathy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010318",
+   "kind": "PHENOTYPE",
+   "en": "Aplasia/Hypoplasia of the abdominal wall musculature",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030680",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal cardiovascular system morphology",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000179",
+   "kind": "PHENOTYPE",
+   "en": "Thick lower lip vermilion",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008897",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm tăng trưởng sau sinh",
+   "en": "Postnatal growth retardation",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000486",
+   "kind": "PHENOTYPE",
+   "vi": "Lác",
+   "en": "Strabismus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100625",
+   "kind": "PHENOTYPE",
+   "en": "Enlarged thorax",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001004",
+   "kind": "PHENOTYPE",
+   "en": "Lymphedema",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000028",
+   "kind": "PHENOTYPE",
+   "vi": "Tinh hoàn không xuống bìu",
+   "en": "Cryptorchidism",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000995",
+   "kind": "PHENOTYPE",
+   "en": "Melanocytic nevus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000465",
+   "kind": "PHENOTYPE",
+   "en": "Webbed neck",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006610",
+   "kind": "PHENOTYPE",
+   "en": "Wide intermamillary distance",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001680",
+   "kind": "PHENOTYPE",
+   "vi": "Hẹp eo động mạch chủ",
+   "en": "Coarctation of aorta",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000767",
+   "kind": "PHENOTYPE",
+   "vi": "Lõm ngực",
+   "en": "Pectus excavatum",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000474",
+   "kind": "PHENOTYPE",
+   "en": "Thickened nuchal skin fold",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001328",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn học tập đặc hiệu",
+   "en": "Specific learning disability",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000476",
+   "kind": "PHENOTYPE",
+   "en": "Cystic hygroma",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007477",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal dermatoglyphics",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012758",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm phát triển thần kinh",
+   "en": "Neurodevelopmental delay",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001631",
+   "kind": "PHENOTYPE",
+   "vi": "Thông liên nhĩ",
+   "en": "Atrial septal defect",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002162",
+   "kind": "PHENOTYPE",
+   "vi": "Chân tóc gáy thấp",
+   "en": "Low posterior hairline",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000347",
+   "kind": "PHENOTYPE",
+   "vi": "Cằm nhỏ",
+   "en": "Micrognathia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003115",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal EKG",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000044",
+   "kind": "PHENOTYPE",
+   "vi": "Suy sinh dục do thiếu gonadotropin",
+   "en": "Hypogonadotropic hypogonadism",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001382",
+   "kind": "PHENOTYPE",
+   "vi": "Khớp quá mềm dẻo",
+   "en": "Joint hypermobility",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011675",
+   "kind": "PHENOTYPE",
+   "vi": "Rối loạn nhịp tim",
+   "en": "Arrhythmia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012569",
+   "kind": "PHENOTYPE",
+   "en": "Delayed menarche",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000494",
+   "kind": "PHENOTYPE",
+   "vi": "Khe mắt xếch xuống",
+   "en": "Downslanted palpebral fissures",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000358",
+   "kind": "PHENOTYPE",
+   "vi": "Tai xoay sau",
+   "en": "Posteriorly rotated ears",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004209",
+   "kind": "PHENOTYPE",
+   "vi": "Ngón út cong",
+   "en": "Clinodactyly of the 5th finger",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001156",
+   "kind": "PHENOTYPE",
+   "vi": "Ngón ngắn",
+   "en": "Brachydactyly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001643",
+   "kind": "PHENOTYPE",
+   "vi": "Còn ống động mạch",
+   "en": "Patent ductus arteriosus",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100763",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the lymphatic system",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000520",
+   "kind": "PHENOTYPE",
+   "vi": "Lồi mắt",
+   "en": "Proptosis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001743",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the spleen",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001641",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal pulmonary valve morphology",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000978",
+   "kind": "PHENOTYPE",
+   "vi": "Dễ bầm tím",
+   "en": "Bruising susceptibility",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011869",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal platelet function",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002974",
+   "kind": "PHENOTYPE",
+   "en": "Radioulnar synostosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000348",
+   "kind": "PHENOTYPE",
+   "vi": "Trán cao",
+   "en": "High forehead",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000635",
+   "kind": "PHENOTYPE",
+   "en": "Blue irides",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000078",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of the genital system",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011362",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal hair quantity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012209",
+   "kind": "PHENOTYPE",
+   "en": "Juvenile myelomonocytic leukemia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001892",
+   "kind": "PHENOTYPE",
+   "vi": "Chảy máu bất thường",
+   "en": "Abnormal bleeding",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001928",
+   "kind": "PHENOTYPE",
+   "en": "Abnormality of coagulation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010946",
+   "kind": "PHENOTYPE",
+   "en": "Dilatation of the renal pelvis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0004415",
+   "kind": "PHENOTYPE",
+   "en": "Pulmonary artery stenosis",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000325",
+   "kind": "PHENOTYPE",
+   "vi": "Mặt tam giác",
+   "en": "Triangular face",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000391",
+   "kind": "PHENOTYPE",
+   "en": "Thickened helices",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011381",
+   "kind": "PHENOTYPE",
+   "en": "Aplasia of the semicircular canal",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011800",
+   "kind": "PHENOTYPE",
+   "vi": "Thiểu sản tầng giữa mặt",
+   "en": "Midface retrusion",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-rras",
+   "kind": "GENE",
+   "en": "RRAS"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-cbl",
+   "kind": "GENE",
+   "en": "CBL"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-nras",
+   "kind": "GENE",
+   "en": "NRAS"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-kras",
+   "kind": "GENE",
+   "en": "KRAS"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-spred2",
+   "kind": "GENE",
+   "en": "SPRED2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-lztr1",
+   "kind": "GENE",
+   "en": "LZTR1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-mras",
+   "kind": "GENE",
+   "en": "MRAS"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-sos1",
+   "kind": "GENE",
+   "en": "SOS1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-rras2",
+   "kind": "GENE",
+   "en": "RRAS2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-braf",
+   "kind": "GENE",
+   "en": "BRAF"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-ptpn11",
+   "kind": "GENE",
+   "en": "PTPN11"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-rasa2",
+   "kind": "GENE",
+   "en": "RASA2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-sos2",
+   "kind": "GENE",
+   "en": "SOS2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-raf1",
+   "kind": "GENE",
+   "en": "RAF1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-rit1",
+   "kind": "GENE",
+   "en": "RIT1"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 170,
+   "to": 177
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "slug": "teduglutid",
+ "name_vi": "Teduglutid",
+ "name_en": "Teduglutide",
+ "class_vi": "Tương tự GLP-2",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "label": "spl-66b69c1e-b25c-44d3-b5ff-1c1de9a516fa",
+ "doses": [
+  {
+   "key": "teduglutid:sbs",
+   "indication": "Hội chứng ruột ngắn phụ thuộc nuôi tĩnh mạch",
+   "route": "Tiêm dưới da",
+   "age_min_days": 365,
+   "age_max_days": 6574,
+   "age": "Từ 1 tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.05,
+   "high": 0.05,
+   "unit": "mg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-66b69c1e-b25c-44d3-b5ff-1c1de9a516fa",
+   "locator": "1 INDICATIONS AND USAGE",
+   "quote": "GATTEX® is indicated for the treatment of adults and pediatric patients 1 year of age and older with Short Bowel Syndrome (SBS) who are dependent on parenteral support. […] The recommended dosage of GATTEX is 0.05 mg/kg once daily administered by subcutaneous injection.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:teduglutid:rena0",
+   "section": "drug_renal",
+   "text": "Giảm nửa liều khi eGFR dưới 60 mL/phút/1,73 m².",
+   "warning": true,
+   "doc": "spl-66b69c1e-b25c-44d3-b5ff-1c1de9a516fa",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.6 Renal Impairment",
+   "quote": "Reduce the dosage of GATTEX by half in both pediatric and adult patients with eGFR less than 60 mL/min/1.73 m^2 [see Dosage and Administration (2.3)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

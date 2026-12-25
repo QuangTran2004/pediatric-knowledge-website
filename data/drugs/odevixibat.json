@@ -1,0 +1,44 @@
+{
+ "slug": "odevixibat",
+ "name_vi": "Odevixibat",
+ "name_en": "Odevixibat",
+ "class_vi": "Ức chế vận chuyển acid mật ở hồi tràng",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "label": "spl-0935cd31-3251-4a0a-ac23-25ca4be12be9",
+ "doses": [
+  {
+   "key": "odevixibat:pfic",
+   "indication": "Ngứa do ứ mật trong gan tiến triển có tính gia đình",
+   "route": "Uống buổi sáng, cùng bữa ăn",
+   "age_min_days": 91,
+   "age_max_days": 6574,
+   "age": "Từ 3 tháng tuổi",
+   "basis": "PER_DAY",
+   "low": 40,
+   "high": 120,
+   "unit": "mcg/kg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_daily": 6,
+   "max_unit": "mg",
+   "max_note": "Bắt đầu 40 mcg/kg, tăng mỗi bậc 40 mcg/kg sau 3 tháng; không quá 6 mg/ngày.",
+   "doc": "spl-0935cd31-3251-4a0a-ac23-25ca4be12be9",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.1 Recommended Dosage for Progressive Familial Intrahepatic Cholestasis (PFIC) in Patients Aged 3 Months and Older",
+   "quote": "The recommended dosage of BYLVAY is 40 mcg/kg taken orally once daily in the morning with a meal. […] If there is no improvement in pruritus after 3 months, the dosage may be increased in 40 mcg/kg increments up to 120 mcg/kg once daily not to exceed a daily dosage of 6 mg/day.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:odevixibat:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập ở trẻ 3 tháng đến 17 tuổi.",
+   "doc": "spl-0935cd31-3251-4a0a-ac23-25ca4be12be9",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of BYLVAY have been established in pediatric patients 3 months to 17 years of age for the treatment of pruritus in PFIC.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

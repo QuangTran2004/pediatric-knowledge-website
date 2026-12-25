@@ -1,0 +1,50 @@
+{
+ "slug": "hoi-chung-nuoi-an-lai",
+ "kind": "COMPLICATION",
+ "name_vi": "Hội chứng nuôi ăn lại",
+ "name_en": "Refeeding syndrome",
+ "specialties": [
+  "dinh-duong-nhi",
+  "hoi-suc-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "hoi-chung-nuoi-an-lai:ab20947",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "ASPEN 2020: phân độ theo mức giảm phosphat, kali, magie huyết thanh trong vòng 5 ngày sau khi cho ăn lại.",
+   "doc": "pmid-33232094",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-nuoi-an-lai:ab20940",
+   "section": "definition",
+   "text": "Biến chứng chuyển hóa nặng, có thể tử vong, khi cho ăn lại nhanh sau thời gian dài thiếu ăn hoặc nhịn đói.",
+   "warning": true,
+   "doc": "pmid-33232094",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-nuoi-an-lai:ab20941",
+   "section": "pathophysiology",
+   "text": "Insulin tăng vọt đẩy phosphat, kali, magie vào tế bào và làm tăng nhu cầu thiamin.",
+   "doc": "pmid-33232094",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "suy-dinh-duong-cap",
+   "kind": "DISEASE",
+   "vi": "Suy dinh dưỡng cấp tính",
+   "en": "Acute malnutrition",
+   "curated": true
+  }
+ ]
+}

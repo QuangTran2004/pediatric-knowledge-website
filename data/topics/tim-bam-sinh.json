@@ -1,0 +1,402 @@
+{
+ "slug": "tim-bam-sinh",
+ "kind": "DISEASE",
+ "name_vi": "Bệnh tim bẩm sinh",
+ "name_en": "Congenital heart disease",
+ "synonyms_vi": [
+  "tim bẩm sinh",
+  "dị tật tim bẩm sinh"
+ ],
+ "synonyms_en": [
+  "congenital heart defects"
+ ],
+ "abbreviations": [
+  "CHD",
+  "TBS"
+ ],
+ "specialties": [
+  "tim-mach-nhi",
+  "so-sinh"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tim-bam-sinh:vnl1_96",
+   "section": "admission",
+   "dimension": "referral",
+   "text": "Nghe tim có tiếng thổi khi sàng lọc: chuyển khám bác sĩ nhi tim mạch sớm.",
+   "warning": true,
+   "doc": "qd-byt-2818-2026",
+   "locator": "tr. 14",
+   "page": 14,
+   "quote": "Trong quá trình sàng lọc cần lưu ý tình trạng lâm sàng của trẻ, nếu nghe tim có tiếng bất thường (tiếng thổi) cần chuyển khám bác sĩ nhi tim mạch sớm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vnl1_87",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Sàng lọc đạt: bão hòa oxy từ 95% ở tay phải và chân, chênh lệch giữa hai vị trí không quá 3%.",
+   "doc": "qd-byt-2818-2026",
+   "locator": "tr. 14",
+   "page": 14,
+   "quote": "Kết quả đạt: nếu độ bão hòa oxy ≥ 95% ở bàn tay phải và bàn chân (phải hoặc trái) và độ chênh lệch độ bão hòa giữa 2 vị trí đo ≤ 3%, ở bất cứ lần đo nào của quá trình sàng lọc",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vnl1_90_91",
+   "section": "warning",
+   "dimension": "referral",
+   "text": "Bão hòa oxy dưới 90% ở tay phải và chân trong bất cứ lần đo nào: chuyển khám bác sĩ nhi tim mạch sớm.",
+   "warning": true,
+   "doc": "qd-byt-2818-2026",
+   "locator": "tr. 14",
+   "page": 14,
+   "quote": "Trường hợp chưa đạt A: độ bão hòa oxy ở bàn tay phải và bàn chân (phải hoặc trái) < 90% ở bất cứ lần đo nào của quá trình sàng lọc […] Chuyển khám bác sĩ nhi tim mạch sớm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vnl1_90_91_92_93_94",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Bão hòa oxy dưới 95% ở tay phải và chân, hoặc chênh lệch trên 3%, ở lần đo đầu: đo lại sau một giờ; vẫn chưa đạt thì khám lâm sàng và làm xét nghiệm chẩn đoán. Riêng dưới 90%: chuyển khám bác sĩ nhi tim mạch sớm.",
+   "doc": "qd-byt-2818-2026",
+   "locator": "tr. 14",
+   "page": 14,
+   "quote": "Trường hợp chưa đạt A: độ bão hòa oxy ở bàn tay phải và bàn chân (phải hoặc trái) < 90% ở bất cứ lần đo nào của quá trình sàng lọc […] Chuyển khám bác sĩ nhi tim mạch sớm […] Trường hợp chưa đạt B: độ bão hòa oxy < 95% ở bàn tay phải và bàn chân (phải hoặc trái) hoặc mức chênh lệch độ bão hòa giữa 2 vị trí > 3%, ở bất cứ lần đo nào của quá trình sàng lọc […] Nếu trẻ có kết quả chưa đạt như trường hợp B, trong lần sàng lọc đầu tiên, tiếp tục đo lần thứ hai sau lần đo thứ nhất một giờ […] Nếu kết quả sàng lọc lần thứ hai vẫn chưa đạt (theo trường hợp B), trẻ cần được khám lâm sàng và chỉ định các xét nghiệm chẩn đoán phù hợp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vn23_114",
+   "section": "differential",
+   "text": "Tắc nghẽn tim trái có thể giống sốc nhiễm trùng.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 225",
+   "page": 225,
+   "quote": "Biểu hiện lâm sàng của nhóm TBS có tắc nghẽn tim trái có thể giống sốc nhiễm trùng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vn23_177_178",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Nghi tim bẩm sinh phụ thuộc ống động mạch: truyền PGE1 để giữ ống mở, khởi đầu 0,05–0,1 µg/kg/phút.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 230",
+   "page": 230,
+   "quote": "Nếu nghi ngờ bệnh tim bẩm sinh phụ thuộc ống động mạch: sử dụng PGE1 để duy trì ống động mạch mở, giúp đảm bảo tuần hoàn từ thất phải lên phổi hoặc từ động mạch chủ tới tuần hoàn hệ thống […] Liều khởi đầu thấp 0,05-0,1 µg/kg/phút, theo dõi sát dấu hiệu do tác dụng phụ của PGE1",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vn23_105",
+   "section": "signs",
+   "text": "Chênh SpO2 trên 3% giữa tay phải và chân gợi ý tim bẩm sinh.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 224",
+   "page": 224,
+   "quote": "Sự khác biệt SpO2 trên 3% giữa tay phải (trước ống động mạch) và chân (sau ống động mạch) gợi ý trẻ có TBS. Có hai trường hợp xảy ra",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vn23_76",
+   "section": "warning",
+   "text": "Tuần hoàn hệ thống phụ thuộc ống động mạch: khi ống đóng, lưu lượng máu hệ thống giảm đột ngột.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 221",
+   "page": 221,
+   "quote": "a) TBS tuần hoàn hệ thống phụ thuộc ống động mạch: Thời điểm ống động mạch đóng và kháng lực mạch máu phổi giảm, lưu lượng máu hệ thống bị giảm đột ngột dẫn đến tình trạng sốc tim với biểu hiện giảm tưới máu ngoại biên",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vn23_77",
+   "section": "warning",
+   "text": "Tuần hoàn phổi phụ thuộc ống động mạch: khi ống đóng, trẻ tím nặng.",
+   "warning": true,
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 221",
+   "page": 221,
+   "quote": "b) TBS tuần hoàn phổi phụ thuộc ống động mạch: Lưu lượng máu lên phổi giảm đột ngột liên quan đến đóng ống động mạch dẫn đến tình trạng tím nặng trên lâm sàng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vnu375_3",
+   "section": "epidemiology",
+   "text": "Dị tật bẩm sinh phổ biến nhất và là nguyên nhân hàng đầu gây tử vong sơ sinh.",
+   "warning": true,
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 375",
+   "page": 375,
+   "quote": "Dị tật tim bẩm sinh là dị tật phổ biến nhất trong các dị tật bẩm sinh, là nguyên nhân hàng đầu gây tử vong ở giai đoạn sơ sinh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vnu386_17",
+   "section": "pharm",
+   "dimension": "preferred_treatment",
+   "text": "Nghi tuần hoàn phụ thuộc ống động mạch: truyền prostaglandin E1 ngay cho tới khi có chẩn đoán xác định.",
+   "warning": true,
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 388",
+   "page": 388,
+   "quote": "Prostaglandin E1 — Trẻ sơ sinh nghi ngờ hoặc có dị tật tim bẩm sinh với tuần hoàn phụ thuộc ống động mạch, cần chỉ định truyền PGE1 ngay lập tức cho tới khi có chẩn đoán xác định hoặc một biện pháp điều trị khác áp dụng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vnu386_21",
+   "section": "pharm",
+   "text": "Nguy cơ ngừng thở tăng khi tăng liều prostaglandin E1.",
+   "warning": true,
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 388",
+   "page": 388,
+   "quote": "Nguy cơ ngừng thở ở trẻ tăng lên khi tăng liều PGE1",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:vnu375_68",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "SpO₂ dưới 90% sau khi kiểm tra lại: sàng lọc theo quy trình và thăm dò sâu hơn.",
+   "warning": true,
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 378",
+   "page": 378,
+   "quote": "Nếu giá trị bão hòa oxy <90% sau khi đã kiểm tra lại, trẻ cần được sàng lọc theo quy trình và làm các thăm dò sâu hơn nếu có chỉ định",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:fu.byt",
+   "section": "followup",
+   "dimension": "referral",
+   "text": "Trẻ suy tim: tất cả phải được chuyên khoa tim mạch khám và quản lý để tìm nguyên nhân, đặc biệt là chỉ định phẫu thuật.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 296",
+   "page": 296,
+   "quote": "Tất cả các bệnh nhân phải được khám và quản lý tại chuyên khoa tim mạch để xác định và điều trị nguyên nhân, đặc biệt là chỉ định phẫu thuật.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:echo.byt",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Siêu âm tim phát hiện bất thường van, vách ngăn, mạch máu lớn và đánh giá sức co bóp.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294",
+   "page": 294,
+   "quote": "Siêu âm: phát hiện bất thường van tim, vách ngăn tim, các mạch máu lớn, giảm sức co bóp cơ tim và phân suất tống máu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:hftx.byt",
+   "section": "pharm",
+   "dimension": "diuretic",
+   "text": "Suy tim cấp: nằm đầu cao, oxy, ngưng dịch đang truyền để kiểm tra; furosemid 1–2 mg/kg tĩnh mạch, trừ khi nguyên nhân là chèn ép tim. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294",
+   "page": 294,
+   "quote": "Ngưng ngay dịch và kiểm tra CVP nếu đang truyền dịch. […] Nằm đầu cao […] Lợi tiểu: Furosemide 1-2 mg/kg/TMC, ngoại trừ nguyên nhân chèn ép tim do tràn dịch màng ngoài tim.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:ino.byt",
+   "section": "pharm",
+   "dimension": "vasoactive",
+   "text": "Suy tim kèm tụt huyết áp: dopamin 3–5 µg/kg/phút hoặc dobutamin 3–10 µg/kg/phút. Đoạn này không nêu tốc độ tối đa khác.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 295",
+   "page": 295,
+   "quote": "Dopamine và Dobutamine được chỉ định trong trường hợp suy tim kèm tụt huyết áp. […] Dopamine liều 3-5 µg/kg/phút. […] Dobutamine liều 3-10 µg/kg/phút",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:hfs.byt",
+   "section": "signs",
+   "text": "Dấu hiệu suy tim: tim nhanh, thở nhanh, tim to, gan to, phù, tĩnh mạch cổ nổi, ran phổi. Da xanh, tím tái, tụt huyết áp là dấu hiệu nặng.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 294",
+   "page": 294,
+   "quote": "Tim nhanh, thở nhanh. […] Tim to. […] Ứ trệ tuần hoàn hệ thống: gan to, phù chân hoặc mặt, tĩnh mạch cổ nổi […] Da xanh, tím tái, tụt huyết áp (dấu hiệu nặng)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:hf.byt",
+   "section": "symptoms",
+   "text": "Khi suy tim, nhũ nhi bỏ bú, bú chậm, khó thở, đổ mồ hôi, tím tái; trẻ lớn khó thở, biếng ăn, xanh xao, chậm lớn.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 293",
+   "page": 293,
+   "quote": "Trẻ nhũ nhi: bỏ bú, bú chậm, khó thở, đổ mồ hôi, tím tái, ho, quấy. […] Trẻ lớn: Khó thở, biếng ăn, xanh xao, chậm lớn, tức ngực, ngồi thở.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:lim.aap",
+   "section": "warning",
+   "text": "Sàng lọc bằng SpO₂ có giới hạn và cần được giải thích cho người thực hiện; kết quả đạt không thay việc khám.",
+   "warning": true,
+   "doc": "pmid-39679594",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:scr.aap",
+   "section": "workup",
+   "dimension": "screening",
+   "text": "Sàng lọc sơ sinh bằng đo SpO₂: đạt khi SpO₂ từ 95% ở cả trước ống và sau ống. Trẻ không đạt lần đầu chỉ đo lại 1 lần, không phải 2 lần như trước.",
+   "doc": "pmid-39679594",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:nut.nhitw",
+   "section": "complications",
+   "text": "Chậm tăng trưởng là biến chứng thường gặp; suy dinh dưỡng cao rõ rệt ở nhóm tim bẩm sinh có tím.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 420",
+   "page": 420,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:kcal.nhitw",
+   "section": "nonpharm",
+   "dimension": "hydration",
+   "text": "Năng lượng 120–150 kcal/kg/ngày để tăng trưởng tốt, ưu tiên đường tiêu hóa và thức ăn đậm độ năng lượng cao; hạn chế nước khi phù hoặc thiểu niệu.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 421",
+   "page": 421,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tim-bam-sinh:spell.rch",
+   "section": "warning",
+   "text": "Cơn tím (tet spell) thường ở trẻ 2–6 tháng có tứ chứng Fallot hoặc teo động mạch phổi, khi trẻ bệnh, khóc hoặc vừa thức dậy. Đa số tự hết; cơn kéo dài có thể đe dọa tính mạng.",
+   "warning": true,
+   "doc": "rch-cyanotic-episodes",
+   "locator": "Cyanotic episodes in congenital heart disease › Key points",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "RISK_FACTOR",
+   "reverse": true,
+   "slug": "viem-tieu-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Viêm tiểu phế quản",
+   "en": "Bronchiolitis",
+   "curated": true
+  },
+  {
+   "type": "SUBTYPE_OF",
+   "reverse": true,
+   "slug": "con-ong-dong-mach",
+   "kind": "DISEASE",
+   "vi": "Còn ống động mạch",
+   "en": "Patent ductus arteriosus",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tim-tai",
+   "kind": "SIGN",
+   "vi": "Tím tái",
+   "en": "Cyanosis",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "kho-tho",
+   "kind": "SYMPTOM",
+   "vi": "Khó thở",
+   "en": "Dyspnoea",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "suy-tim",
+   "kind": "DISEASE",
+   "vi": "Suy tim",
+   "en": "Heart failure",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "cham-tang-truong",
+   "kind": "COMPLICATION",
+   "vi": "Chậm tăng trưởng",
+   "en": "Growth failure",
+   "curated": true
+  },
+  {
+   "type": "HAS_LAB",
+   "slug": "do-bao-hoa-oxy",
+   "kind": "LAB",
+   "vi": "Độ bão hòa oxy máu",
+   "en": "Oxygen saturation",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "furosemid",
+   "kind": "DRUG",
+   "vi": "Furosemid",
+   "en": "Furosemide",
+   "curated": true
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "tu-chung-fallot",
+   "kind": "DISEASE",
+   "vi": "Tứ chứng Fallot",
+   "en": "Tetralogy of Fallot",
+   "curated": true
+  },
+  {
+   "type": "SUBTYPE_OF",
+   "reverse": true,
+   "slug": "tu-chung-fallot",
+   "kind": "DISEASE",
+   "vi": "Tứ chứng Fallot",
+   "en": "Tetralogy of Fallot",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 420,
+   "to": 421
+  },
+  {
+   "doc": "qd-byt-2323-2025",
+   "from": 216,
+   "to": 232
+  },
+  {
+   "doc": "qd-byt-359-2023",
+   "from": 375,
+   "to": 393
+  }
+ ]
+}

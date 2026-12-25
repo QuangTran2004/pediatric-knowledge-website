@@ -1,0 +1,65 @@
+{
+ "slug": "lansoprazol",
+ "name_vi": "Lansoprazol",
+ "name_en": "Lansoprazole",
+ "class_vi": "Ức chế bơm proton",
+ "group": "Tiêu hóa, vi chất",
+ "group_order": 8,
+ "label": "spl-71ba78cb-7e46-43eb-9425-fa130f537f84",
+ "doses": [
+  {
+   "key": "lansoprazol:w0",
+   "indication": "Trào ngược, viêm thực quản trợt",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 4382,
+   "weight_min_kg": 0,
+   "weight_max_kg": 30,
+   "age": "1–11 tuổi, đến 30 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 15,
+   "high": 15,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Dùng đến 12 tuần; liều cố định.",
+   "doc": "spl-71ba78cb-7e46-43eb-9425-fa130f537f84",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Pediatric Dosage by Indication",
+   "quote": "Pediatric Patients 1 to 11 Years of Age […] Indication: ≤30 kg | Recommended Dose: 15 mg | Frequency: Once daily for up to 12 weeks",
+   "quote_lang": "en"
+  },
+  {
+   "key": "lansoprazol:w30",
+   "indication": "Trào ngược, viêm thực quản trợt",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 4382,
+   "weight_min_kg": 30,
+   "weight_max_kg": 150,
+   "age": "1–11 tuổi, trên 30 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 30,
+   "high": 30,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Dùng đến 12 tuần; liều cố định.",
+   "doc": "spl-71ba78cb-7e46-43eb-9425-fa130f537f84",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Pediatric Dosage by Indication",
+   "quote": "Pediatric Patients 1 to 11 Years of Age […] Indication: >30 kg | Recommended Dose: 30 mg | Frequency: Once daily for up to 12 weeks",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:lansoprazol:prec0",
+   "section": "drug_precaution",
+   "text": "An toàn và hiệu quả đã được xác lập từ 1 đến 17 tuổi cho điều trị ngắn hạn.",
+   "doc": "spl-71ba78cb-7e46-43eb-9425-fa130f537f84",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "The safety and effectiveness of PREVACID and PREVACID SoluTab have been established in pediatric patients one year to 17 years of age for short-term treatment of symptomatic GERD and erosive esophagitis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

@@ -1,0 +1,443 @@
+{
+ "slug": "hoi-chung-dravet",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng Dravet",
+ "name_en": "Dravet syndrome",
+ "synonyms_en": [
+  "Severe myoclonic epilepsy of infancy",
+  "Severe myoclonus epilepsy of infancy"
+ ],
+ "abbreviations": [
+  "SMEI"
+ ],
+ "rare": true,
+ "specialties": [
+  "than-kinh-nhi",
+  "benh-hiem"
+ ],
+ "codes": {
+  "orpha": "33069",
+  "omim": [
+   "615744",
+   "607208",
+   "612164"
+  ],
+  "icd10": [
+   "G40.4"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Prevalence at birth",
+   "klass": "1-9 / 100 000",
+   "value": "3.3",
+   "where": "Europe",
+   "sources": [
+    "PMID:25772213",
+    "PMID:31302675",
+    "PMID:22719002"
+   ]
+  }
+ ],
+ "onset": [
+  "Neonatal",
+  "Infancy"
+ ],
+ "inheritance": [
+  "Autosomal dominant"
+ ],
+ "definition": "A rare, genetic, developmental and epileptic encephalopathy characterized by infantile onset of intractable seizures that are often febrile, and associated with cognitive and motor impairment.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-dravet:ab03613",
+   "section": "workup",
+   "dimension": "genetic_testing",
+   "text": "Trẻ 2–15 tháng có cơn co giật nửa người kéo dài lần đầu hoặc trạng thái động kinh co giật lần đầu kèm sốt hay sau tiêm chủng, không có nguyên nhân khác: nên xét nghiệm gen.",
+   "warning": true,
+   "doc": "pmid-35490361",
+   "locator": "Abstract",
+   "quote": "Results: There was strong consensus that infants 2–15 months old, presenting with either a first prolonged hemiclonic seizure or first convulsive status epilepticus with fever or following vaccination, in the absence of another cause, should undergo genetic testing for DS.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002376",
+   "kind": "PHENOTYPE",
+   "vi": "Thoái triển phát triển",
+   "en": "Developmental regression",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001763",
+   "kind": "PHENOTYPE",
+   "vi": "Bàn chân bẹt",
+   "en": "Pes planus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100543",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giảm nhận thức",
+   "en": "Cognitive impairment",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001336",
+   "kind": "PHENOTYPE",
+   "vi": "Giật cơ",
+   "en": "Myoclonus",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008947",
+   "kind": "PHENOTYPE",
+   "vi": "Trẻ mềm nhẽo",
+   "en": "Floppy infant",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002123",
+   "kind": "PHENOTYPE",
+   "vi": "Cơn giật cơ toàn thể",
+   "en": "Generalized myoclonic seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000739",
+   "kind": "PHENOTYPE",
+   "vi": "Lo âu",
+   "en": "Anxiety",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007010",
+   "kind": "PHENOTYPE",
+   "en": "Poor fine motor coordination",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000736",
+   "kind": "PHENOTYPE",
+   "en": "Short attention span",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007359",
+   "kind": "PHENOTYPE",
+   "vi": "Cơn động kinh cục bộ",
+   "en": "Focal-onset seizure",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008770",
+   "kind": "PHENOTYPE",
+   "en": "Obsessive-compulsive trait",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000729",
+   "kind": "PHENOTYPE",
+   "vi": "Hành vi tự kỷ",
+   "en": "Autistic behavior",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002307",
+   "kind": "PHENOTYPE",
+   "en": "Drooling",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007270",
+   "kind": "PHENOTYPE",
+   "en": "Atypical absence seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008081",
+   "kind": "PHENOTYPE",
+   "en": "Pes valgus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002067",
+   "kind": "PHENOTYPE",
+   "en": "Bradykinesia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000980",
+   "kind": "PHENOTYPE",
+   "vi": "Da xanh",
+   "en": "Pallor",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002373",
+   "kind": "PHENOTYPE",
+   "en": "Febrile seizure (within the age range of 3 months to 6 years)",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007207",
+   "kind": "PHENOTYPE",
+   "en": "Photosensitive tonic-clonic seizures",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002311",
+   "kind": "PHENOTYPE",
+   "en": "Incoordination",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002384",
+   "kind": "PHENOTYPE",
+   "en": "Focal impaired awareness seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002063",
+   "kind": "PHENOTYPE",
+   "vi": "Co cứng cơ kiểu ngoại tháp",
+   "en": "Rigidity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001300",
+   "kind": "PHENOTYPE",
+   "en": "Parkinsonism",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100710",
+   "kind": "PHENOTYPE",
+   "en": "Impulsivity",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002345",
+   "kind": "PHENOTYPE",
+   "en": "Action tremor",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007240",
+   "kind": "PHENOTYPE",
+   "en": "Progressive gait ataxia",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011198",
+   "kind": "PHENOTYPE",
+   "en": "EEG with generalized epileptiform discharges",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002283",
+   "kind": "PHENOTYPE",
+   "en": "Global brain atrophy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003066",
+   "kind": "PHENOTYPE",
+   "en": "Limited knee extension",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011185",
+   "kind": "PHENOTYPE",
+   "en": "EEG with focal epileptiform discharges",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010818",
+   "kind": "PHENOTYPE",
+   "en": "Generalized tonic seizure",
+   "frequency": "Very rare (<4-1%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011182",
+   "kind": "PHENOTYPE",
+   "en": "Interictal epileptiform activity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0100694",
+   "kind": "PHENOTYPE",
+   "en": "Tibial torsion",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0010841",
+   "kind": "PHENOTYPE",
+   "en": "Multifocal epileptiform discharges",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011169",
+   "kind": "PHENOTYPE",
+   "en": "Generalized clonic seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011468",
+   "kind": "PHENOTYPE",
+   "en": "Facial tics",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011172",
+   "kind": "PHENOTYPE",
+   "en": "Complex febrile seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0025101",
+   "kind": "PHENOTYPE",
+   "en": "Dysgenesis of the hippocampus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006813",
+   "kind": "PHENOTYPE",
+   "en": "Focal hemiclonic seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002396",
+   "kind": "PHENOTYPE",
+   "en": "Cogwheel rigidity",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001327",
+   "kind": "PHENOTYPE",
+   "en": "Photomyoclonic seizures",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002349",
+   "kind": "PHENOTYPE",
+   "en": "Focal aware seizure",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0200048",
+   "kind": "PHENOTYPE",
+   "en": "Cyanotic episode",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012847",
+   "kind": "PHENOTYPE",
+   "en": "Epilepsia partialis continua",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0031475",
+   "kind": "PHENOTYPE",
+   "en": "Status epilepticus without prominent motor symptoms",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000466",
+   "kind": "PHENOTYPE",
+   "en": "Limited neck range of motion",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "ASSOCIATED_WITH",
+   "slug": "gen-scn9a",
+   "kind": "GENE",
+   "en": "SCN9A"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-gabra1",
+   "kind": "GENE",
+   "en": "GABRA1"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-scn2a",
+   "kind": "GENE",
+   "en": "SCN2A"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-scn1a",
+   "kind": "GENE",
+   "en": "SCN1A"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-scn1b",
+   "kind": "GENE",
+   "en": "SCN1B"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-gabrg2",
+   "kind": "GENE",
+   "en": "GABRG2"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-pcdh19",
+   "kind": "GENE",
+   "en": "PCDH19"
+  }
+ ]
+}

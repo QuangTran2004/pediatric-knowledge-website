@@ -1,0 +1,41 @@
+{
+ "slug": "risperidon",
+ "name_vi": "Risperidon",
+ "name_en": "Risperidone",
+ "class_vi": "Chống loạn thần không điển hình",
+ "group": "Tâm thần",
+ "group_order": 17,
+ "label": "spl-bc55f60a-8121-44bb-bdfc-1d311879ba4f",
+ "doses": [
+  {
+   "key": "risperidon:byt",
+   "indication": "Rối loạn tic",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 0.05,
+   "high": 0.1,
+   "unit": "mg/kg",
+   "max_note": "Bắt đầu 0,05 mg/kg/24 giờ rồi tăng dần; văn bản không nêu mức tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 741 · RỐI LOẠN TIC › 6. ĐIỀU TRỊ",
+   "page": 741,
+   "quote": "Risperidone: liều ban đầu 0,05mg/kg/24giờ sau đó tăng dần liều […] Liều trung bình: 0,05 – 0,1 mg/kg/24giờ",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:risperidon:dosi0",
+   "section": "drug_dosing_note",
+   "text": "Tâm thần phân liệt ở vị thành niên: khởi đầu 0,5 mg, đích 3 mg mỗi ngày; trên 3 mg mỗi ngày không thấy lợi ích thêm.",
+   "doc": "spl-bc55f60a-8121-44bb-bdfc-1d311879ba4f",
+   "locator": "2 DOSAGE AND ADMINISTRATION",
+   "quote": "Schizophrenia: adolescents (2.2) | Initial Dose: 0.5 mg | Titration (Increments): 0.5 mg to 1 mg | Target Dose: 3 mg | Effective Dose Range: 1 mg to 6 mg […] Although efficacy has been demonstrated in studies of adolescent patients with schizophrenia at doses between 1 mg per day to 6 mg per day, no additional benefit was observed above 3 mg per day, and higher doses were associated with more adverse events.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

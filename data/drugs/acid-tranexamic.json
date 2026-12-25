@@ -1,0 +1,121 @@
+{
+ "slug": "acid-tranexamic",
+ "name_vi": "Acid tranexamic",
+ "name_en": "Tranexamic acid",
+ "synonyms_en": [
+  "TXA",
+  "Transamin",
+  "tranexamic"
+ ],
+ "class_vi": "Thuốc chống tiêu fibrin",
+ "group": "Huyết học",
+ "group_order": 10,
+ "high_alert": true,
+ "high_alert_basis": "Không dùng khi đái máu. Thuốc tiêm chỉ dùng đường tĩnh mạch: đã có ca co giật, loạn nhịp do tiêm nhầm vào tủy sống.",
+ "label": "spl-32750a05-6617-46e8-b9e7-04e613e6bf4b",
+ "doses": [
+  {
+   "key": "acid-tranexamic:byt-iv",
+   "indication": "Chảy máu ở người bệnh hemophilia, đặc biệt ở niêm mạc",
+   "route": "Tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em và người lớn; văn bản không nêu liều riêng theo tuổi",
+   "basis": "PER_DOSE",
+   "low": 10,
+   "high": 10,
+   "unit": "mg/kg",
+   "per_day_min": 2,
+   "per_day_max": 3,
+   "max_note": "Văn bản không nêu liều tối đa.",
+   "duration": "5–10 ngày",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 12 · _ 2. DIEU TRI › 2.5. Điều trị hỗ trợ › 2.5.1. Thuốc ức chế tiêu fibrin: Acid tranexamic",
+   "page": 12,
+   "quote": "10mg/kg x 2 — 3 lần/ngày tiêm tĩnh mạch hoặc 15 —- 25 mg/kg cân nặng x 3 — 4 lần/ngày uống; dùng trong 5 — 10 ngày.",
+   "quote_lang": "vi",
+   "scanned": true
+  },
+  {
+   "key": "acid-tranexamic:byt-po",
+   "indication": "Chảy máu ở người bệnh hemophilia, đặc biệt ở niêm mạc",
+   "route": "Uống",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "age": "Trẻ em và người lớn; văn bản không nêu liều riêng theo tuổi",
+   "basis": "PER_DOSE",
+   "low": 15,
+   "high": 25,
+   "unit": "mg/kg",
+   "per_day_min": 3,
+   "per_day_max": 4,
+   "max_note": "Văn bản không nêu liều tối đa.",
+   "duration": "5–10 ngày",
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 12 · _ 2. DIEU TRI › 2.5. Điều trị hỗ trợ › 2.5.1. Thuốc ức chế tiêu fibrin: Acid tranexamic",
+   "page": 12,
+   "quote": "10mg/kg x 2 — 3 lần/ngày tiêm tĩnh mạch hoặc 15 —- 25 mg/kg cân nặng x 3 — 4 lần/ngày uống; dùng trong 5 — 10 ngày.",
+   "quote_lang": "vi",
+   "scanned": true
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:acid-tranexamic:ci-byt",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi đái máu, phẫu thuật lồng ngực; và ở người bệnh hemophilia B đang điều trị bằng phức hợp prothrombin cô đặc, vì tăng nguy cơ huyết khối.",
+   "warning": true,
+   "doc": "qd-byt-472-2024",
+   "locator": "tr. 12 · _ 2. DIEU TRI › 2.5. Điều trị hỗ trợ › 2.5.1. Thuốc ức chế tiêu fibrin: Acid tranexamic",
+   "page": 12,
+   "quote": "Chống chỉ định: đái máu, phẫu thuật lồng ngực; […] người bệnh hemophilia B điều trị bằng phức hợp prothrombin cô đặc do làm tăng nguy cơ huyết khối.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:acid-tranexamic:ci",
+   "section": "drug_contraindication",
+   "text": "Nhãn Hoa Kỳ: chống chỉ định khi xuất huyết dưới nhện hoặc đông máu nội mạch đang hoạt động.",
+   "warning": true,
+   "doc": "spl-32750a05-6617-46e8-b9e7-04e613e6bf4b",
+   "locator": "4 CONTRAINDICATIONS",
+   "quote": "In patients with subarachnoid hemorrhage. […] In patients with active intravascular clotting",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:acid-tranexamic:route",
+   "section": "drug_precaution",
+   "text": "Chỉ dùng đường tĩnh mạch. Tiêm nhầm vào tủy sống đã gây co giật và loạn nhịp tim.",
+   "warning": true,
+   "doc": "spl-32750a05-6617-46e8-b9e7-04e613e6bf4b",
+   "locator": "5 WARNINGS AND PRECAUTIONS › 5.2 Risk of Medication Errors Due to Incorrect Route of Administration",
+   "quote": "Tranexamic acid injection is for intravenous use only. Serious adverse reactions including seizures and cardiac arrythmias have occurred when Tranexamic acid injection was inadvertently administered intrathecally instead of intravenously.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:acid-tranexamic:ren",
+   "section": "drug_renal",
+   "text": "Giảm liều khi suy thận mức trung bình đến nặng.",
+   "warning": true,
+   "doc": "spl-32750a05-6617-46e8-b9e7-04e613e6bf4b",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage for Patients with Varying Degrees of Renal Impairment*",
+   "quote": "For patients with moderate to severe impaired renal function, the following dosages are recommended:",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hemophilia",
+   "kind": "DISEASE",
+   "vi": "Hemophilia",
+   "en": "Hemophilia",
+   "curated": true
+  }
+ ]
+}

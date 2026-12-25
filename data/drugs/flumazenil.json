@@ -1,0 +1,45 @@
+{
+ "slug": "flumazenil",
+ "name_vi": "Flumazenil",
+ "name_en": "Flumazenil",
+ "class_vi": "Đối kháng benzodiazepin",
+ "group": "Giải độc, thải sắt",
+ "group_order": 11,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo co giật, nhất là khi ngộ độc kèm thuốc chống trầm cảm vòng.",
+ "label": "spl-8175c1eb-80af-48f1-813c-c8f0e736d894",
+ "doses": [
+  {
+   "key": "flumazenil:rev",
+   "indication": "Giải an thần do benzodiazepin",
+   "route": "Tiêm tĩnh mạch trong 15 giây",
+   "age_min_days": 366,
+   "age_max_days": 6574,
+   "age": "Trên 1 tuổi",
+   "basis": "PER_DOSE",
+   "low": 0.01,
+   "high": 0.01,
+   "unit": "mg/kg",
+   "max_single": 0.2,
+   "max_unit": "mg",
+   "max_note": "Mỗi liều không quá 0,2 mg; có thể nhắc lại mỗi 60 giây.",
+   "doc": "spl-8175c1eb-80af-48f1-813c-c8f0e736d894",
+   "locator": "DOSAGE AND ADMINISTRATION › Reversal of Conscious Sedation: › Pediatric Patients",
+   "quote": "For the reversal of the sedative effects of benzodiazepines administered for conscious sedation in pediatric patients greater than 1 year of age, the recommended initial dose is 0.01 mg/kg (up to 0.2 mg) administered intravenously over 15 seconds. […] If the desired level of consciousness is not obtained after waiting an additional 45 seconds, further injections of 0.01 mg/kg (up to 0.2 mg) can be administered and repeated at 60-second intervals where necessary (up to a maximum of 4 additional times) to a maximum total dose of 0.05 mg/kg or 1 mg, whichever is lower.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:flumazenil:moni0",
+   "section": "drug_monitoring",
+   "text": "7 trên 60 trẻ đã tỉnh hoàn toàn bị an thần trở lại sau khi dùng thuốc.",
+   "warning": true,
+   "doc": "spl-8175c1eb-80af-48f1-813c-c8f0e736d894",
+   "locator": "DOSAGE AND ADMINISTRATION › Reversal of Conscious Sedation: › Pediatric Patients",
+   "quote": "Resedation occurred in 7 of 60 pediatric patients who were fully alert 10 minutes after the start of flumazenil administration (see PRECAUTIONS: Pediatric Use).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

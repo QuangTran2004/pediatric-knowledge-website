@@ -1,0 +1,137 @@
+{
+ "slug": "prednisolon",
+ "name_vi": "Prednisolon",
+ "name_en": "Prednisolone",
+ "synonyms_en": [
+  "prednison",
+  "prednisone"
+ ],
+ "class_vi": "Corticosteroid",
+ "group": "Corticosteroid",
+ "group_order": 4,
+ "conflict": "Liều tối đa trong hội chứng thận hư khác nhau: 80 mg/ngày (Bộ Y tế 2015) và 60 mg/ngày (Bệnh viện Nhi Trung ương 2020).",
+ "label": "spl-95208441-1700-5d3f-e053-2a95a90a7da2",
+ "doses": [
+  {
+   "key": "prednisolon:ns-byt",
+   "indication": "Hội chứng thận hư lần đầu (Bộ Y tế 2015)",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 5844,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 60,
+   "high": 60,
+   "unit": "mg/m2",
+   "max_daily": 80,
+   "max_unit": "mg",
+   "max_note": "Tối đa 80 mg/ngày.",
+   "duration": "4 tuần",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 426 · HỘI CHỨNG THẬN HƯ TIÊN PHÁT Ở TRẺ EM › 4. ĐIỀU TRỊ › 4.1. Điều trị đặc hiệu",
+   "page": 426,
+   "quote": "Prednisolon 60mg/m2/ngày (tối đa 80mg/ngày)",
+   "quote_lang": "vi"
+  },
+  {
+   "key": "prednisolon:ns-nhitw",
+   "indication": "Hội chứng thận hư lần đầu (Bệnh viện Nhi Trung ương 2020)",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 2,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_daily": 60,
+   "max_unit": "mg",
+   "max_note": "Tối đa 60 mg/ngày.",
+   "duration": "4 tuần",
+   "doc": "nhitw-2020",
+   "locator": "tr. 52 · HỘI CHỨNG THẬN HƯ TIÊN PHÁT Ở TRẺ EM › 4. ĐIỀU TRỊ › 4.1. Điều trị đặc hiệu",
+   "page": 52
+  },
+  {
+   "key": "prednisolon:ns-fda",
+   "indication": "Hội chứng thận hư (nhãn FDA)",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6939,
+   "age": "Trẻ trên 2 tuổi",
+   "basis": "PER_DAY",
+   "low": 60,
+   "high": 60,
+   "unit": "mg/m2",
+   "per_day_min": 3,
+   "per_day_max": 3,
+   "max_note": "Đoạn trích không nêu liều tối đa.",
+   "duration": "4 tuần",
+   "doc": "spl-95208441-1700-5d3f-e053-2a95a90a7da2",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "The standard regimen used to treat nephrotic syndrome in pediatric patients is 60 mg/m2/day given in three divided doses for 4 weeks",
+   "quote_lang": "en"
+  },
+  {
+   "key": "prednisolon:asthma",
+   "indication": "Đợt cấp hen (khuyến cáo NHLBI trích trong nhãn)",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6939,
+   "age": "Trẻ em",
+   "basis": "PER_DAY",
+   "low": 1,
+   "high": 2,
+   "unit": "mg/kg",
+   "max_note": "Đoạn trích không nêu liều tối đa.",
+   "duration": "3–10 ngày",
+   "doc": "spl-95208441-1700-5d3f-e053-2a95a90a7da2",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "in children whose asthma is uncontrolled by inhaled corticosteroids and long-acting bronchodilators is 1-2 mg/kg/day in single or divided doses",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:prednisolon:ci",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi nhiễm nấm toàn thân hoặc quá mẫn với thuốc.",
+   "warning": true,
+   "doc": "spl-95208441-1700-5d3f-e053-2a95a90a7da2",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Systemic fungal infections. […] Hypersensitivity to the drug or any of its components.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "drug:prednisolon:mon",
+   "section": "drug_monitoring",
+   "text": "Theo dõi huyết áp, cân nặng, chiều cao, nhãn áp và dấu hiệu nhiễm khuẩn.",
+   "doc": "spl-95208441-1700-5d3f-e053-2a95a90a7da2",
+   "locator": "PRECAUTIONS",
+   "quote": "pediatric patients should be carefully observed with frequent measurements of blood pressure, weight, height, intraocular pressure, and clinical evaluation for the presence of infection",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "hen-phe-quan",
+   "kind": "DISEASE",
+   "vi": "Hen phế quản",
+   "en": "Asthma",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "reverse": true,
+   "slug": "giam-tieu-cau-mien-dich",
+   "kind": "DISEASE",
+   "vi": "Giảm tiểu cầu miễn dịch",
+   "en": "Immune thrombocytopenia",
+   "curated": true
+  }
+ ]
+}

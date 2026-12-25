@@ -1,0 +1,485 @@
+{
+ "slug": "thalassemia",
+ "kind": "DISEASE",
+ "name_vi": "Thalassemia",
+ "name_en": "Thalassemia",
+ "synonyms_vi": [
+  "beta thalassemia",
+  "bệnh thalassemia",
+  "tan máu bẩm sinh"
+ ],
+ "synonyms_en": [
+  "beta-thalassemia",
+  "alpha-thalassemia"
+ ],
+ "specialties": [
+  "huyet-hoc-nhi",
+  "di-truyen-hoc-gen"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "thalassemia:vnu398_24",
+   "section": "epidemiology",
+   "text": "Beta-thalassemia là nguyên nhân của 49% thiếu máu tan máu nặng ở trẻ em Việt Nam.",
+   "doc": "qd-byt-359-2023",
+   "locator": "tr. 399",
+   "page": 399,
+   "quote": "β-Thalassemia là nguyên nhân của 49% các trường hợp thiếu máu tan máu nặng ở trẻ em Việt Nam",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:age.byt",
+   "section": "age_presentation",
+   "text": "Mức độ nặng: thiếu máu từ vài tháng tuổi. Trung bình: biểu hiện khi 4–6 tuổi. Nhẹ: thiếu máu rất kín đáo. Rất nặng: phù thai, thường ở 3 tháng cuối thai kỳ.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 20 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.1. Lâm sàng",
+   "page": 20,
+   "quote": "Mức độ rất nặng, gây phù thai, thường ở 3 tháng cuối của thai kỳ; Mức độ nặng, trẻ có biểu hiện thiếu máu sớm khi được vài tháng tuổi; Mức độ trung bình biểu hiện khi trẻ được 4-6 tuổi; Mức độ nhẹ, triệu chứng thiếu máu rất kín đáo",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:sev.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Beta thalassemia nặng: triệu chứng trước 2 tuổi, Hb thường dưới 70 g/L, HbF trên 50%. Trung bình: triệu chứng sau 2 tuổi, Hb khoảng 70–100 g/L, HbF 10–50%. Nhẹ: không biểu hiện, HbA2 trên 3,5%.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 23 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.5. Chẩn đoán mức độ bệnh",
+   "page": 23,
+   "quote": "Triệu chứng thiếu máu xuất hiện trước 2 tuổi. […] Hb thường dưới 70g/L; thành phần huyết sắc tố có HbF > 50% […] Triệu chứng xuất hiện khi trẻ trên 2 tuổi […] Hb khoảng 70 - 100g/L; Thành phần huyết sắc tố có HbF từ 10-50% […] HbA2 tăng (> 3,5%)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:tdt.byt",
+   "section": "classification",
+   "dimension": "severity",
+   "text": "Phụ thuộc truyền máu: phải truyền máu định kỳ, nếu không sẽ nhiều biến chứng và giảm tuổi thọ. Không phụ thuộc: chỉ cần truyền trong những điều kiện cụ thể.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 24 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.5. Chẩn đoán mức độ bệnh",
+   "page": 24,
+   "quote": "Bệnh nhân cần phải truyền máu định kỳ, nếu không được truyền máu định kỳ bệnh nhân sẽ có nhiều biến chứng và giảm tuổi thọ. […] Bệnh nhân không phải truyền máu định kỳ để duy trì sự sống, tuy nhiên họ có thể phải truyền máu trong những điều kiện cụ thể.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:comp.byt",
+   "section": "complications",
+   "text": "Phổ biến là suy các tuyến nội tiết, viêm gan B, C, suy gan, tổn thương xương, suy tim.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 29 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.4. Điều trị biến chứng: Là một phần rất quan trọng để nâng cao tuổi thọ và chất",
+   "page": 29,
+   "quote": "hầu hết người bệnh thalassemia đều có từ một đến nhiều biến chứng, phổ biến là suy các tuyến nội tiết, viêm gan (C, B), suy gan, tổn thương xương, suy tim",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:crit.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Thiếu máu, hoàng đảm, gan lách to; thiếu máu nhược sắc hồng cầu nhỏ, kèm thành phần huyết sắc tố bất thường và/hoặc đột biến gen globin.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 22 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.3. Chẩn đoán xác định",
+   "page": 22,
+   "quote": "Triệu chứng lâm sàng: Hội chứng thiếu máu, hội chứng hoàng đảm, gan, lách to. […] Xét nghiệm: Thiếu máu nhược sắc hồng cầu nhỏ, bất thường thành phần huyết sắc tố và /hoặc có đột biến gen globin.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:carrier.byt",
+   "section": "criteria",
+   "dimension": "diagnostic_criteria",
+   "text": "Người mang gen không có triệu chứng; Hb giảm nhẹ hoặc bình thường, hồng cầu nhỏ, nhược sắc, RDW trên 14%.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 22 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.3. Chẩn đoán xác định",
+   "page": 22,
+   "quote": "Lâm sàng: Không có triệu chứng […] Hb giảm nhẹ hoặc bình thường, hồng cầu nhỏ […] kích thước không đều (RDW > 14%)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:def.byt",
+   "section": "definition",
+   "text": "Thalassemia là bệnh do đột biến gen làm giảm hoặc mất tổng hợp chuỗi globin: thiếu chuỗi α gọi là alpha thalassemia, thiếu chuỗi β gọi là beta thalassemia.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 20 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG",
+   "page": 20,
+   "quote": "Bệnh do đột biến gen tổng hợp chuỗi globin dẫn đến giảm hoặc mất tổng hợp chuỗi globin được gọi là Thalassemia, thiếu hoặc không có chuỗi α globin gọi là Alpha thalassemia, thiếu hoặc không có chuỗi β globin gọi là Beta thalassemia.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:ddx.byt",
+   "section": "differential",
+   "text": "Thiếu máu thiếu sắt: ferritin giảm, thành phần huyết sắc tố bình thường. Tan máu tự miễn: diễn biến cấp, không biến dạng xương, Coombs dương tính.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 26 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.7. Chẩn đoán phân biệt",
+   "page": 26,
+   "quote": "Thiếu máu thiếu sắt: Cần phân biệt với thalassemia mức độ nhẹ. […] Sắt giảm, ferritin giảm […] Thành phần huyết sắc tố: Bình thường. […] Bệnh diễn biến cấp tính, không bị biến dạng xương đầu, mặt. […] Nghiệm pháp Coomb trực tiếp, gián tiếp: Dương tính.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:epi.byt",
+   "section": "epidemiology",
+   "text": "HbE và Hb Constant Spring rất phổ biến ở Việt Nam, thường phối hợp với thalassemia như beta thalassemia/HbE.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 20 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG",
+   "page": 20,
+   "quote": "HbE và Hb Constant Spring (HbCs) rất phổ biến ở Việt Nam. Thalassemia và bệnh huyết sắc tố bất thường có thể phối hợp với nhau như Beta thalassemia /HbE",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:gene.byt",
+   "section": "genetics",
+   "text": "Gen chuỗi α globin nằm trên nhiễm sắc thể 16; cụm gen β, δ và γ globin nằm trên nhiễm sắc thể 11.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 20 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG",
+   "page": 20,
+   "quote": "chuỗi α globin nằm trên nhiễm sắc thể (NST) 16 […] nằm trên NST 11, mỗi NST có một cụm gen gồm gen β, δ và γ globin.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:t2.byt",
+   "section": "imaging",
+   "dimension": "imaging",
+   "text": "Cộng hưởng từ gan (LIC) và tim (T2*) đánh giá nhiễm sắt. T2* dưới 10 ms là nhiễm sắt tim nặng.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 25 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.6. Chẩn đoán biến chứng",
+   "page": 25,
+   "quote": "Chụp cộng hưởng từ hạt nhân gan (MRI): Đánh giá tình trạng nhiễm sắt tại gan. […] Chụp cộng hưởng từ hạt nhân tim (MRI): Đánh giá tình trạng nhiễm sắt tại tim. […] MRI T2* (ms): < 10 | Mức độ quá tải sắt: Nặng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:iron.byt",
+   "section": "labs",
+   "dimension": "iron_overload",
+   "text": "Ferritin (ng/mL): 300–1 000 quá tải sắt nhẹ; 1 000–2 500 trung bình; từ 2 500 nặng.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 25 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.6. Chẩn đoán biến chứng",
+   "page": 25,
+   "quote": "Ferritin (ng/ml): 300 - 1000 | Mức độ quá tải sắt: Nhẹ […] Ferritin (ng/ml): 1000 - 2500 | Mức độ quá tải sắt: Trung bình […] Ferritin (ng/ml): ≥ 2500 | Mức độ quá tải sắt: Nặng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:mon.byt",
+   "section": "monitoring",
+   "dimension": "monitoring",
+   "text": "Chức năng gan tối thiểu mỗi 3 tháng; tuyến yên và đái tháo đường mỗi 6 tháng; tuyến sinh dục hằng năm từ 13 tuổi (nữ), 14 tuổi (nam); tuyến giáp, cận giáp hằng năm từ 15 tuổi; tim mạch, xương hằng năm.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 25 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.6. Chẩn đoán biến chứng",
+   "page": 25,
+   "quote": "Đái tháo đường: Cần theo dõi định kỳ 6 tháng/lần. […] Tuyến yên: Cần theo dõi định kỳ 6 tháng/lần. […] Tuyến sinh dục: Cần theo dõi định kỳ hàng năm, bắt đầu khi trẻ được 13 tuổi đối với nữ và 14 tuổi đối với nam. […] Tuyến giáp, tuyến cận giáp: Cần theo dõi định kỳ hàng năm, bắt đầu khi người bệnh được 15 tuổi. […] Xét nghiệm chức năng gan (định kỳ mỗi lần vào viện hoặc tối thiểu 3 tháng/lần).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:diet.byt",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Không uống thuốc có chứa sắt, hạn chế thức ăn nhiều sắt; ăn cân bằng, bổ sung acid folic, calci, kẽm, vitamin D và E.",
+   "warning": true,
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 29 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.5. Chế độ ăn uống",
+   "page": 29,
+   "quote": "Tránh quá tải sắt bằng cách không uống các thuốc có chứa sắt, hạn chế ăn các thức ăn có nhiều sắt. […] bổ sung acid folic, bổ sung canxi, kẽm và vitamin D, vitamin E.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:chel.byt",
+   "section": "pharm",
+   "dimension": "chelation",
+   "text": "Bắt đầu thải sắt khi có một trong các tiêu chuẩn: đã nhận từ 10 đơn vị hồng cầu; ferritin từ 800 ng/mL, hoặc từ 500 ng/mL kèm nguy cơ tích lũy sắt nhanh; LIC từ 5 mg/g.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 27 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 27,
+   "quote": "Người bệnh đã nhận ≥ 10 đơn vị khối hồng cầu. […] Ferritin huyết thanh ≥ 800ng/ml hoặc Ferritin huyết thanh ≥ 500ng/ml và người bệnh có nguy cơ tăng tích lũy sắt nhanh […] (LIC ≥ 5mg/g).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:drug.byt",
+   "section": "pharm",
+   "dimension": "chelation",
+   "text": "Nếu có thể, nên chọn deferasirox ngay từ đầu. Không dùng cho phụ nữ có thai, người suy thận; không nên dùng cho trẻ dưới 2 tuổi.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 28 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 28,
+   "quote": "(3) Deferasirox: Nếu có thể thì nên lựa chọn điều trị ngay từ đầu. […] Không dùng cho phụ nữ có thai, người bệnh bị suy thận; không nên sử dụng cho trẻ dưới 2 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:combo.byt",
+   "section": "pharm",
+   "dimension": "chelation",
+   "text": "Kết hợp deferoxamin và deferipron khi một thuốc không hiệu quả, nhiễm sắt nặng hoặc đã có biến chứng tim mạch do quá tải sắt.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 28 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 28,
+   "quote": "Khi dùng liệu pháp 1 thuốc không hiệu quả hoặc khi người bệnh có tình trạng nhiễm sắt nặng hoặc đã có biến chứng tim mạch do quá tải sắt.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:stop.byt",
+   "section": "pharm",
+   "dimension": "stopping",
+   "text": "Ngừng thải sắt khi ferritin dưới 300 ng/mL hoặc LIC dưới 3 mg/g.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 27 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 27,
+   "quote": "Tiêu chuẩn ngừng điều trị thải sắt: Khi ferritin < 300 ng/mL hoặc LIC < 3mg/g.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:hu.byt",
+   "section": "pharm",
+   "dimension": "alternative_treatment",
+   "text": "Beta thalassemia mức độ trung bình: thuốc tăng tạo HbF như hydroxyurea 10–20 mg/kg/ngày. Đáp ứng tốt khi Hb tăng thêm 10 g/L sau 6 tháng. Văn bản không nêu liều tối đa.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 29 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.3. Điều trị hỗ trợ",
+   "page": 29,
+   "quote": "Hydroxyurea: 10-20mg/kg/ngày; […] Chỉ định: Beta Thalassemia mức độ trung bình. […] Hiệu quả tốt khi Hb tăng thêm 10g/L sau 6 tháng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:prev.byt",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Tư vấn cho người bệnh và người mang gen để không sinh con mắc bệnh; sàng lọc trước sinh theo Quyết định 1807/QĐ-BYT ngày 21/4/2020.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 29 · TÀI LIỆU THAM KHẢO › 4. PHÒNG BỆNH",
+   "page": 29,
+   "quote": "Người bệnh và người mang gen bệnh thalassemia cần được tư vấn để không sinh ra con bị bệnh Thalassemia. […] Quyết định số 1807/QĐ-BYT ngày 21/4/2020.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:tf.byt",
+   "section": "procedure",
+   "dimension": "treatment_indication",
+   "text": "Bắt đầu truyền hồng cầu khi Hb dưới 70 g/L trong hai lần xét nghiệm cách nhau trên 2 tuần, hoặc trên 70–90 g/L mà có chậm phát triển, lách to nhiều, biến dạng xương hoặc sinh máu ngoài tủy.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 26 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 26,
+   "quote": "Hb < 70g/L trong hai lần xét nghiệm cách nhau trên 2 tuần; […] Hb > 70g/L - 90g/L nhưng có các biến chứng như: Chậm phát triển, lách to nhiều, biến dạng xương, sinh máu ngoài tủy.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:hsct.byt",
+   "section": "procedure",
+   "dimension": "transplant",
+   "text": "Ghép tế bào gốc là điều trị triệt để. Chỉ định: mức độ nặng, dưới 16 tuổi, chưa quá tải sắt nặng và có người cho phù hợp HLA.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 28 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.2. Ghép tế bào gốc đồng loài",
+   "page": 28,
+   "quote": "Là phương pháp điều trị triệt để, có hiệu quả cao. […] Thalassemia mức độ nặng, dưới 16 tuổi, chưa có quá tải sắt mức độ nặng và có người cho tế bào gốc phù hợp HLA.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:spl.byt",
+   "section": "procedure",
+   "dimension": "splenectomy",
+   "text": "Không khuyến khích cắt lách vì nguy cơ huyết khối và nhiễm trùng. Chỉ cân nhắc khi nhu cầu truyền máu trên 200 mL/kg/năm, quá tải sắt tăng dù đang thải sắt, lách quá to, hoặc cường lách. Không nên cắt cho trẻ dưới 5 tuổi.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 28 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.3. Điều trị hỗ trợ",
+   "page": 28,
+   "quote": "Không khuyến khích việc cắt lách, cố gắng trì hoãn càng lâu càng tốt vì sau cắt lách người bệnh có nguy cơ huyết khối, nhiễm trùng. […] Khi người bệnh tăng nhu cầu truyền máu > 200 ml/kg/năm […] Tăng tình trạng quá sắt (mặc dù người bệnh vẫn đang thải sắt theo phác đồ); […] Lách quá to […] Giảm bạch cầu hoặc tiểu cầu do cường lách. […] Không nên cắt lách cho trẻ dưới 5 tuổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:sign.byt",
+   "section": "signs",
+   "text": "Thiếu máu mạn, hoàng đảm, lách to, gan to; biến dạng xương đầu, mặt như trán dô, mũi tẹt; quá tải sắt gây da xạm, suy gan, suy nội tiết, suy tim.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 20 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.1. Lâm sàng",
+   "page": 20,
+   "quote": "Hội chứng thiếu máu mạn. […] Hội chứng hoàng đảm. […] Lách to, gan to. […] Phì đại các xương dẹt làm biến dạng đầu, mặt như trán dô, mũi tẹt, bướu chẩm […] Quá tải sắt: Da xạm đen, khô; tổn thương cơ quan như suy gan, suy nội tiết, suy tim",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:target.byt",
+   "section": "treatment_goals",
+   "dimension": "transfusion",
+   "text": "Mức độ nặng: giữ Hb trước truyền khoảng 90 g/L, truyền mỗi 2–5 tuần. Nên dùng khối hồng cầu lọc bạch cầu, hòa hợp kháng nguyên ngoài hệ ABO.",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 26 · TÀI LIỆU THAM KHẢO › 3. ĐIỀU TRỊ › 3.1. Điều trị cơ bản:",
+   "page": 26,
+   "quote": "Với bệnh nhân mức độ nặng nên duy trì huyết sắc tố trước truyền khoảng 90 g/L. […] Mức độ nặng 2 - 5 tuần/đợt […] Xét nghiệm kháng nguyên hồng cầu ngoài hệ ABO để truyền máu hòa hợp […] Nên truyền khối hồng cầu lọc bạch cầu hoặc nghèo bạch cầu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:chel.iap",
+   "section": "pharm",
+   "dimension": "chelation",
+   "text": "Bắt đầu thải sắt sau 10–20 lần truyền hoặc khi ferritin trên 1 000 ng/mL; deferasirox uống là lựa chọn đầu tiên.",
+   "doc": "pmid-42490030",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:stop.iap",
+   "section": "pharm",
+   "dimension": "stopping",
+   "text": "Giảm bậc thải sắt khi ferritin tiến gần dưới 500 ng/mL.",
+   "doc": "pmid-42490030",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:prev.iap",
+   "section": "prevention",
+   "dimension": "prevention",
+   "text": "Sàng lọc trước sinh cho mọi thai phụ, sàng lọc gia đình người mang gen và tiếp cận chẩn đoán trước sinh.",
+   "doc": "pmid-42490030",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:hsct.iap",
+   "section": "procedure",
+   "dimension": "transplant",
+   "text": "Tư vấn ghép tế bào gốc ngay khi chẩn đoán, tốt nhất ghép ở tuổi nhỏ.",
+   "doc": "pmid-42490030",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:target.iap",
+   "section": "treatment_goals",
+   "dimension": "transfusion",
+   "text": "Truyền khối hồng cầu lọc bạch cầu đều đặn để giữ Hb trước truyền 9,5–10,5 g/dL ở bệnh nhân phụ thuộc truyền máu.",
+   "doc": "pmid-42490030",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Việt Nam giữ Hb trước truyền khoảng 90 g/L; Ấn Độ 2026 giữ 9,5–10,5 g/dL (tức 95–105 g/L).",
+   "dim": "transfusion"
+  },
+  {
+   "vi": "Ngưỡng ferritin để bắt đầu của Việt Nam (từ 800 ng/mL, hoặc 500 ng/mL khi có nguy cơ) thấp hơn của Ấn Độ (trên 1 000 ng/mL). Hai nguồn cùng ưu tiên deferasirox.",
+   "dim": "chelation"
+  },
+  {
+   "vi": "Việt Nam ngừng khi ferritin dưới 300 ng/mL; Ấn Độ giảm bậc khi gần dưới 500 ng/mL.",
+   "dim": "stopping"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "slug": "vang-da",
+   "kind": "SIGN",
+   "vi": "Vàng da",
+   "en": "Jaundice",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "da-xanh-nhot",
+   "kind": "SIGN",
+   "vi": "Da xanh niêm mạc nhợt",
+   "en": "Pallor",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "gan-lach-to",
+   "kind": "SIGN",
+   "vi": "Gan lách to",
+   "en": "Hepatosplenomegaly",
+   "curated": true
+  },
+  {
+   "type": "HAS_BIOMARKER",
+   "slug": "ferritin-huyet-thanh",
+   "kind": "BIOMARKER",
+   "vi": "Ferritin huyết thanh",
+   "en": "Serum ferritin",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "slug": "thieu-mau-thieu-sat",
+   "kind": "DISEASE",
+   "vi": "Thiếu máu thiếu sắt",
+   "en": "Iron deficiency anemia",
+   "curated": true
+  },
+  {
+   "type": "COMPLICATED_BY",
+   "slug": "suy-tim",
+   "kind": "DISEASE",
+   "vi": "Suy tim",
+   "en": "Heart failure",
+   "curated": true
+  },
+  {
+   "type": "HAS_MECHANISM",
+   "slug": "tan-mau",
+   "kind": "MECHANISM",
+   "vi": "Tan máu",
+   "en": "Hemolysis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "deferasirox",
+   "kind": "DRUG",
+   "vi": "Deferasirox",
+   "en": "Deferasirox",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "deferoxamin",
+   "kind": "DRUG",
+   "vi": "Deferoxamin",
+   "en": "Deferoxamine",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "deferipron",
+   "kind": "DRUG",
+   "vi": "Deferipron",
+   "en": "Deferiprone",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 543,
+   "to": 550
+  },
+  {
+   "doc": "qd-byt-1832-2022",
+   "from": 20,
+   "to": 31
+  },
+  {
+   "doc": "qd-byt-359-2023",
+   "from": 398,
+   "to": 408
+  }
+ ]
+}

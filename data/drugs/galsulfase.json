@@ -1,0 +1,42 @@
+{
+ "slug": "galsulfase",
+ "name_vi": "Galsulfase",
+ "name_en": "Galsulfase",
+ "class_vi": "Enzym thay thế",
+ "group": "Chuyển hóa, bệnh hiếm",
+ "group_order": 16,
+ "high_alert": true,
+ "high_alert_basis": "Nhãn FDA cảnh báo phản vệ đe dọa tính mạng.",
+ "label": "spl-59341250-deac-ed71-3823-a4f5d64dbd77",
+ "doses": [
+  {
+   "key": "galsulfase:mps6",
+   "indication": "Mucopolysaccharid typ VI",
+   "route": "Truyền tĩnh mạch mỗi tuần một lần",
+   "age_min_days": 1826,
+   "age_max_days": 6574,
+   "age": "Từ 5 tuổi (tuổi nhỏ nhất trong thử nghiệm)",
+   "basis": "PER_DOSE",
+   "low": 1,
+   "high": 1,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-59341250-deac-ed71-3823-a4f5d64dbd77",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.2 Recommended Dosage and Administration",
+   "quote": "The recommended dosage regimen of NAGLAZYME is 1 mg per kg of body weight administered once weekly as an intravenous infusion.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:galsulfase:prec0",
+   "section": "drug_precaution",
+   "text": "Nghiên cứu lâm sàng gồm bệnh nhân 5–29 tuổi, đa số là trẻ em.",
+   "doc": "spl-59341250-deac-ed71-3823-a4f5d64dbd77",
+   "locator": "8 USE IN SPECIFIC POPULATIONS › 8.4 Pediatric Use",
+   "quote": "Clinical studies with NAGLAZYME were conducted in 56 patients, ages 5 to 29 years, with the majority of these patients in the pediatric age group [see Clinical Studies (14)].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

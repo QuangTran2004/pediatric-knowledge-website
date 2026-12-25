@@ -1,0 +1,69 @@
+{
+ "slug": "artesunat",
+ "name_vi": "Artesunat",
+ "name_en": "Artesunate",
+ "class_vi": "Thuốc trị sốt rét dẫn xuất artemisinin",
+ "group": "Kháng nấm, ký sinh trùng",
+ "group_order": 13,
+ "high_alert": true,
+ "high_alert_basis": "Dùng cho sốt rét ác tính tại đơn vị hồi sức. Văn bản quốc gia ghi hai mức liều khác nhau cho trẻ dưới 20 kg; xem dòng liều.",
+ "doses": [
+  {
+   "key": "artesunat:byt1",
+   "indication": "Sốt rét ác tính",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "weight_min_kg": 20,
+   "age": "Trẻ trên 20 kg",
+   "basis": "PER_DOSE",
+   "low": 2.4,
+   "high": 2.4,
+   "unit": "mg/kg",
+   "max_note": "Văn bản giới hạn thời gian (tối đa 7 ngày), không nêu liều tối đa theo mg.",
+   "duration": "Giờ đầu, giờ thứ 12, sau đó mỗi ngày 1 liều đến khi uống được",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 11 · II. DIEU TRI › 2.3. Điều trị sốt rét ác tính",
+   "page": 11,
+   "quote": "Trẻ em > 20 kg và người lớn: Liều giờ đầu 2,4 mg/kg, tiêm nhắc lại 2,4 mg/kg vào giờ thứ 12 (ngày đầu) […] Sau đó mỗi ngày tiêm 1 liều 2,4 mg/kg cho dén khi người bệnh tỉnh, có thé udng và hap thu được, chuyển sang uống pyronaridin tetraphosphat - artesunat (Pyramax) 3 ngày",
+   "quote_lang": "vi",
+   "scanned": true
+  },
+  {
+   "key": "artesunat:byt2",
+   "indication": "Sốt rét ác tính",
+   "route": "Tiêm tĩnh mạch",
+   "age_min_days": 29,
+   "age_max_days": 6939,
+   "weight_max_kg": 20,
+   "age": "Trẻ dưới 20 kg",
+   "basis": "PER_DOSE",
+   "low": 3,
+   "high": 3,
+   "unit": "mg/kg",
+   "max_note": "Phụ lục I của cùng văn bản ghi 2,4 mg/kg cho mọi cân nặng; phần điều trị ghi riêng 3 mg/kg cho trẻ dưới 20 kg.",
+   "duration": "Như trẻ trên 20 kg: giờ đầu, giờ thứ 12, sau đó mỗi ngày 1 liều",
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 11 · II. DIEU TRI › 2.3. Điều trị sốt rét ác tính",
+   "page": 11,
+   "quote": "Trẻ em < 20kg liều sử dụng artesunat tiêm là 3mg/kg/lần, quy trình điều trị như trẻ > 20kg",
+   "quote_lang": "vi",
+   "scanned": true
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:artesunat:ped",
+   "section": "drug_precaution",
+   "text": "Người bệnh là trẻ em: pha thêm 5 ml natri clorid 0,9% để chia liều chính xác.",
+   "warning": true,
+   "doc": "qd-byt-3377-2023",
+   "locator": "tr. 15 · PHU LUC I: THUỐC DIEU TRI VA LIEU DUNG",
+   "page": 15,
+   "quote": "Việc pha thêm 5 ml natriclorua 0,9% là dé chia liều lượng chính xác cho người bệnh là trẻ em",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

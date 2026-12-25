@@ -1,0 +1,55 @@
+{
+ "slug": "muac",
+ "kind": "SIGN",
+ "name_vi": "Chu vi vòng cánh tay",
+ "name_en": "Mid-upper arm circumference",
+ "synonyms_vi": [
+  "vòng cánh tay"
+ ],
+ "synonyms_en": [
+  "MUAC"
+ ],
+ "abbreviations": [
+  "MUAC"
+ ],
+ "specialties": [
+  "dinh-duong-nhi",
+  "tang-truong-phat-trien"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "muac:gp1",
+   "section": "criteria",
+   "text": "Chu vi vòng cánh tay dưới 125 mm ở trẻ 6–59 tháng là một tiêu chí chẩn đoán suy dinh dưỡng cấp tính; dưới 115 mm là mức độ nặng.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 14 · II. CHẨN ĐOÁN SUY DINH DƯỠNG CẤP TÍNH › 6. Quy trình chẩn đoán suy dinh dưỡng cấp tính",
+   "page": 14,
+   "quote": "Trẻ được chẩn đoán SDDCT khi có ít nhất một trong các tiêu chí sau: - CN/CC (CN/CD) < -2 SD. - MUAC < 125 mm (trẻ 6–59 tháng); hoặc Z-score MUAC/T< - 2 SD. - Có phù dinh dưỡng hai bên. Bước 4. Phân loại mức độ suy dinh dưỡng cấp tính - Suy dinh dưỡng cấp tính mức độ vừa: -3 ≤ CN/CC < -2 SD; hoặc 115 mm ≤ MUAC < 125 mm (hoặc -3 SD ≤ Z-score MUAC/T < -2 SD). - Suy dinh dưỡng cấp tính mức độ nặng: CN/CC < -3 SD; hoặc MUAC < 115 mm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "muac:gp2",
+   "section": "discharge",
+   "text": "Ra khỏi giai đoạn phục hồi dinh dưỡng ngoại trú khi cân nặng theo chiều cao từ -2SD và vòng cánh tay từ 125 mm.",
+   "doc": "qd-byt-2989-2026",
+   "locator": "tr. 27 · III. ĐIỀU TRỊ SUY DINH DƯỠNG CẤP TÍNH › 3. Điều trị ngoại trú › 3.5. Đánh giá đáp ứng điều trị",
+   "page": 27,
+   "quote": "Trẻ sẽ kết thúc giai đoạn phục hồi dinh dưỡng trong điều trị ngoại trú khi đạt tiêu chuẩn khỏi SDDCT (CN/CC hoặc CN/CD ≥ -2SD VÀ MUAC ≥ 125 mm)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_BIOMARKER",
+   "reverse": true,
+   "slug": "suy-dinh-duong-cap",
+   "kind": "DISEASE",
+   "vi": "Suy dinh dưỡng cấp tính",
+   "en": "Acute malnutrition",
+   "curated": true
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "suy-ho-hap",
+ "kind": "SIGN",
+ "name_vi": "Gắng sức hô hấp",
+ "name_en": "Respiratory distress",
+ "synonyms_vi": [
+  "khó thở"
+ ],
+ "synonyms_en": [
+  "dyspnea"
+ ],
+ "specialties": [
+  "ho-hap-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "suy-ho-hap:gp1",
+   "section": "epidemiology",
+   "text": "Suy hô hấp là lý do nhập viện hàng đầu ở trẻ sơ sinh, tần suất khoảng 3%.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 150 · BÀI 14 SUY HÔ HẤP SƠ SINH › 1. ĐẠI CƯƠNG",
+   "page": 150,
+   "quote": "Suy hô hấp là lý do nhập viện hàng đầu ở trẻ sơ sinh, tần suất xuất hiện khoảng 3%",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap:gp2",
+   "section": "etiology",
+   "text": "Suy hô hấp sơ sinh có hai nhóm nguyên nhân: tại phổi và ngoài phổi.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 150 · BÀI 14 SUY HÔ HẤP SƠ SINH › 2. NGUYÊN NHÂN",
+   "page": 150,
+   "quote": "Có 2 nhóm nguyên nhân gây suy hô hấp sơ sinh là các nguyên nhân tại phổi và ngoài phổi",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap:gp3",
+   "section": "nonpharm",
+   "text": "Hỗ trợ hô hấp sớm và liên tục ngay khi trẻ sơ sinh có biểu hiện; chọn thở oxy, CPAP hay thở máy theo mức độ, tuổi thai và nguyên nhân.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 153 · BÀI 14 SUY HÔ HẤP SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.1. Nguyên tắc chăm sóc và điều trị › 4.1.1. Đảm bảo các bước ổn định trẻ",
+   "page": 153,
+   "quote": "Hỗ trợ hô hấp sớm, liên tục ngay khi trẻ có biểu hiện suy hô hấp: tùy mức độ suy hô hấp, tuổi thai và định hướng nguyên nhân để quyết định phương pháp hỗ trợ hô hấp phù hợp như thở oxi, thở CPAP hoặc thở máy",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "COMPLICATED_BY",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ]
+}

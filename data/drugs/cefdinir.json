@@ -1,0 +1,42 @@
+{
+ "slug": "cefdinir",
+ "name_vi": "Cefdinir",
+ "name_en": "Cefdinir",
+ "class_vi": "Cephalosporin thế hệ 3, uống",
+ "group": "Kháng sinh",
+ "group_order": 1,
+ "label": "spl-a1f49fe1-b511-4f6b-a912-8ae8662d95a5",
+ "doses": [
+  {
+   "key": "cefdinir:all",
+   "indication": "Viêm tai giữa, viêm xoang, viêm họng, nhiễm khuẩn da",
+   "route": "Uống",
+   "age_min_days": 183,
+   "age_max_days": 6574,
+   "age": "Từ 6 tháng tuổi",
+   "basis": "PER_DAY",
+   "low": 14,
+   "high": 14,
+   "unit": "mg/kg",
+   "max_daily": 600,
+   "max_unit": "mg",
+   "max_note": "Không quá 600 mg/ngày.",
+   "doc": "spl-a1f49fe1-b511-4f6b-a912-8ae8662d95a5",
+   "locator": "DOSAGE AND ADMINISTRATION › Powder for Oral Suspension",
+   "quote": "The recommended dosage and duration of treatment for infections in pediatric patients are described in the following chart; the total daily dose for all infections is 14 mg/kg, up to a maximum dose of 600 mg per day.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:cefdinir:prec0",
+   "section": "drug_precaution",
+   "text": "Chưa xác lập an toàn và hiệu quả ở trẻ dưới 6 tháng tuổi.",
+   "doc": "spl-a1f49fe1-b511-4f6b-a912-8ae8662d95a5",
+   "locator": "PRECAUTIONS › Pediatric Use",
+   "quote": "Safety and efficacy in neonates and infants less than 6 months of age have not been established.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

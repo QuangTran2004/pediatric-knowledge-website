@@ -1,0 +1,59 @@
+{
+ "slug": "nao-mo-cau",
+ "kind": "PATHOGEN",
+ "name_vi": "Não mô cầu",
+ "name_en": "Neisseria meningitidis",
+ "synonyms_en": [
+  "meningococcus"
+ ],
+ "specialties": [
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "nao-mo-cau:ab10392",
+   "section": "epidemiology",
+   "text": "Đến 10% dân số mang vi khuẩn ở mũi họng mà không có triệu chứng.",
+   "doc": "pmid-31751039",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nao-mo-cau:ab10391",
+   "section": "etiology",
+   "text": "Chỉ gây bệnh ở người.",
+   "doc": "pmid-31751039",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nao-mo-cau:ab10393",
+   "section": "risk",
+   "text": "Dễ mang trùng: vị thành niên và người trẻ, nam, sống tập thể, tiếp xúc khói thuốc, hay dự tụ tập đông người.",
+   "doc": "pmid-31751039",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "nhiem-khuan-huyet",
+   "kind": "DISEASE",
+   "vi": "Nhiễm khuẩn huyết",
+   "en": "Sepsis",
+   "curated": true
+  },
+  {
+   "type": "CAUSED_BY",
+   "reverse": true,
+   "slug": "viem-mang-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm màng não nhiễm khuẩn",
+   "en": "Bacterial meningitis",
+   "curated": true
+  }
+ ]
+}

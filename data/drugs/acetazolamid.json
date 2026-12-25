@@ -1,0 +1,41 @@
+{
+ "slug": "acetazolamid",
+ "name_vi": "Acetazolamid",
+ "name_en": "Acetazolamide",
+ "class_vi": "Ức chế carbonic anhydrase",
+ "group": "Thần kinh",
+ "group_order": 6,
+ "label": "spl-ddfd44dc-3136-4dda-8ed0-eb2991c2a0b6",
+ "doses": [
+  {
+   "key": "acetazolamid:epi",
+   "indication": "Động kinh, liều gợi ý",
+   "route": "Uống",
+   "age_min_days": 365,
+   "age_max_days": 6574,
+   "age": "Trẻ em; nhãn không nêu giới hạn tuổi",
+   "basis": "PER_DAY",
+   "low": 8,
+   "high": 30,
+   "unit": "mg/kg",
+   "max_note": "Câu trích không nêu mức trần tuyệt đối.",
+   "doc": "spl-ddfd44dc-3136-4dda-8ed0-eb2991c2a0b6",
+   "locator": "DOSAGE AND ADMINISTRATION",
+   "quote": "The best results to date have been seen in petit mal in pediatric patients. […] The suggested total daily dose is 8 to 30 mg per kg in divided doses.",
+   "quote_lang": "en"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:acetazolamid:cont0",
+   "section": "drug_contraindication",
+   "text": "Chống chỉ định khi quá mẫn với acetazolamid.",
+   "warning": true,
+   "doc": "spl-ddfd44dc-3136-4dda-8ed0-eb2991c2a0b6",
+   "locator": "CONTRAINDICATIONS",
+   "quote": "Hypersensitivity to acetazolamide or any excipients in the formulation.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

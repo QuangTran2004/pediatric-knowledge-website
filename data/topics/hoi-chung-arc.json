@@ -1,0 +1,350 @@
+{
+ "slug": "hoi-chung-arc",
+ "kind": "SYNDROME",
+ "name_vi": "Hội chứng ARC",
+ "name_en": "Arthrogryposis-renal dysfunction-cholestasis syndrome",
+ "synonyms_en": [
+  "ARC syndrome"
+ ],
+ "rare": true,
+ "specialties": [
+  "benh-hiem",
+  "gan-mat-nhi"
+ ],
+ "codes": {
+  "orpha": "2697",
+  "omim": [
+   "613404",
+   "208085"
+  ],
+  "icd10": [
+   "Q89.7"
+  ],
+  "mesh": [
+   "C535382"
+  ]
+ },
+ "prevalence": [
+  {
+   "type": "Point prevalence",
+   "klass": "<1 / 1 000 000",
+   "value": "",
+   "where": "Worldwide",
+   "sources": []
+  }
+ ],
+ "onset": [
+  "Neonatal"
+ ],
+ "inheritance": [
+  "Autosomal recessive"
+ ],
+ "definition": "A rare, multisystem disorder, characterized by neurogenic arthrogryposis multiplex congenita, renal tubular dysfunction and neonatal cholestasis with low serum gamma-glutamyl transferase activity.",
+ "definition_lang": "en",
+ "definition_source": "Orphanet, CC BY 4.0",
+ "claims": [
+  {
+   "key": "hoi-chung-arc:vc26",
+   "section": "criteria",
+   "text": "Tam chứng từ sơ sinh: co cứng khớp, toan ống thận và vàng da ứ mật với GGT thấp.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 342",
+   "page": 342,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-arc:vc33",
+   "section": "treatment_goals",
+   "text": "Chưa có điều trị đặc hiệu.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 343",
+   "page": 343,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-arc:vc28",
+   "section": "workup",
+   "dimension": "genetic_testing",
+   "text": "Giải trình tự gen tìm đột biến VPS33B và VIPAR.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 342",
+   "page": 342,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-arc:ab12071",
+   "section": "clinical",
+   "text": "Điển hình: cứng đa khớp, mất chức năng ống thận và vàng da ứ mật ở sơ sinh; đa số không sống quá một năm.",
+   "warning": true,
+   "doc": "pmid-35761207",
+   "locator": "Abstract",
+   "quote": "ARC syndrome typically presents with arthrogryposis, renal tubular leak and neonatal cholestatic jaundice, and most patients with this disease do not survive beyond one year.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-arc:ab12070",
+   "section": "etiology",
+   "text": "Bệnh hiếm, tử vong cao, do đột biến gen VPS33B hoặc VIPAS39.",
+   "warning": true,
+   "doc": "pmid-35761207",
+   "locator": "Abstract",
+   "quote": "Background: Arthrogryposis-renal dysfunction-cholestasis (ARC) syndrome is a rare disease with a high mortality rate caused by VPS33B or VIPAS39 mutations.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000821",
+   "kind": "PHENOTYPE",
+   "vi": "Suy giáp",
+   "en": "Hypothyroidism",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001249",
+   "kind": "PHENOTYPE",
+   "vi": "Khuyết tật trí tuệ",
+   "en": "Intellectual disability",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001252",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm trương lực cơ",
+   "en": "Hypotonia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000938",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm mật độ xương",
+   "en": "Osteopenia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000365",
+   "kind": "PHENOTYPE",
+   "vi": "Giảm thính lực",
+   "en": "Hearing impairment",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002240",
+   "kind": "PHENOTYPE",
+   "vi": "Gan to",
+   "en": "Hepatomegaly",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008064",
+   "kind": "PHENOTYPE",
+   "vi": "Vảy cá",
+   "en": "Ichthyosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000252",
+   "kind": "PHENOTYPE",
+   "vi": "Đầu nhỏ",
+   "en": "Microcephaly",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000121",
+   "kind": "PHENOTYPE",
+   "vi": "Vôi hóa thận",
+   "en": "Nephrocalcinosis",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000124",
+   "kind": "PHENOTYPE",
+   "en": "Renal tubular dysfunction",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0009806",
+   "kind": "PHENOTYPE",
+   "en": "Nephrogenic diabetes insipidus",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001994",
+   "kind": "PHENOTYPE",
+   "en": "Renal Fanconi syndrome",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002028",
+   "kind": "PHENOTYPE",
+   "en": "Chronic diarrhea",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0003202",
+   "kind": "PHENOTYPE",
+   "vi": "Teo cơ",
+   "en": "Skeletal muscle atrophy",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000962",
+   "kind": "PHENOTYPE",
+   "vi": "Dày sừng",
+   "en": "Hyperkeratosis",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001562",
+   "kind": "PHENOTYPE",
+   "vi": "Thiểu ối",
+   "en": "Oligohydramnios",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001531",
+   "kind": "PHENOTYPE",
+   "vi": "Chậm lớn ở trẻ nhũ nhi",
+   "en": "Failure to thrive in infancy",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000369",
+   "kind": "PHENOTYPE",
+   "vi": "Tai đóng thấp",
+   "en": "Low-set ears",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0001558",
+   "kind": "PHENOTYPE",
+   "en": "Decreased fetal movement",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002719",
+   "kind": "PHENOTYPE",
+   "vi": "Nhiễm khuẩn tái diễn",
+   "en": "Recurrent infections",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002756",
+   "kind": "PHENOTYPE",
+   "en": "Pathologic fracture",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002908",
+   "kind": "PHENOTYPE",
+   "en": "Conjugated hyperbilirubinemia",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0002804",
+   "kind": "PHENOTYPE",
+   "en": "Arthrogryposis multiplex congenita",
+   "frequency": "Very frequent (99-80%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0007370",
+   "kind": "PHENOTYPE",
+   "en": "Aplasia/Hypoplasia of the corpus callosum",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0006566",
+   "kind": "PHENOTYPE",
+   "en": "Neonatal cholestatic liver disease",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0000973",
+   "kind": "PHENOTYPE",
+   "en": "Cutis laxa",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0005248",
+   "kind": "PHENOTYPE",
+   "en": "Intrahepatic biliary atresia",
+   "frequency": "Occasional (29-5%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0008780",
+   "kind": "PHENOTYPE",
+   "en": "Congenital bilateral hip dislocation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0012483",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal alpha granules",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0011873",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal platelet count",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "HAS_PHENOTYPE",
+   "slug": "hp-0030402",
+   "kind": "PHENOTYPE",
+   "en": "Abnormal platelet aggregation",
+   "frequency": "Frequent (79-30%)"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-vipas39",
+   "kind": "GENE",
+   "en": "VIPAS39"
+  },
+  {
+   "type": "CAUSED_BY_GENE",
+   "slug": "gen-vps33b",
+   "kind": "GENE",
+   "en": "VPS33B"
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "nhitw-2020",
+   "from": 341,
+   "to": 344
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "slug": "entecavir",
+ "name_vi": "Entecavir",
+ "name_en": "Entecavir",
+ "class_vi": "Kháng virus viêm gan B",
+ "group": "Kháng virus, kháng thể dự phòng",
+ "group_order": 2,
+ "high_alert": true,
+ "high_alert_basis": "Ngừng thuốc có thể gây đợt bùng phát viêm gan B nặng.",
+ "label": "spl-def332bf-2906-4a6c-b85d-dfb56bb94312",
+ "doses": [
+  {
+   "key": "entecavir:o30",
+   "indication": "Viêm gan B mạn, chưa điều trị nucleosid",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 6574,
+   "weight_min_kg": 30,
+   "weight_max_kg": 150,
+   "age": "Từ 2 tuổi, trên 30 kg",
+   "basis": "FIXED_PER_DOSE",
+   "low": 0.5,
+   "high": 0.5,
+   "unit": "mg",
+   "per_day_min": 1,
+   "per_day_max": 1,
+   "max_note": "Liều cố định; trẻ 10–30 kg dùng dung dịch theo bảng của nhãn.",
+   "doc": "spl-def332bf-2906-4a6c-b85d-dfb56bb94312",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.3 Recommended Dosage in Pediatric Patients",
+   "quote": "Table 1 describes the recommended dose of entecavir tablets for pediatric patients 2 years of age or older and weighing at least 10 kg. […] a Children with body weight greater than 30 kg should receive 10 mL (0.5 mg) of oral solution or one 0.5 mg tablet once daily. b Children with body weight greater than 30 kg should receive 20 mL (1 mg) of oral solution or one 1 mg tablet once daily.",
+   "quote_lang": "en"
+  },
+  {
+   "key": "entecavir:byt",
+   "indication": "Viêm gan B mạn, khi có chỉ định điều trị",
+   "route": "Uống",
+   "age_min_days": 731,
+   "age_max_days": 4382,
+   "age": "Trẻ 2–11 tuổi",
+   "basis": "PER_DAY",
+   "low": 0.015,
+   "high": 0.015,
+   "unit": "mg/kg",
+   "max_daily": 0.5,
+   "max_unit": "mg",
+   "max_note": "Cao nhất 0,5 mg/ngày.",
+   "doc": "qd-byt-1740-2026",
+   "locator": "tr. 27 · IV. CHẨN ĐOÁN VÀ ĐIỀU TRỊ VIÊM GAN B MẠN › 4.2. Điều trị › 4.2.6. Điều trị các quần thể đặc biệt",
+   "page": 27,
+   "quote": "Tên thuốc: Entecavir 0,5 mg, 1 mg (ETV) | Liều trẻ em: Trẻ ≥ 2 tuổi: tính liều theo cân nặng: 0,015 mg/kg mỗi ngày (cao nhất 0,5 mg/ngày)",
+   "quote_lang": "vi"
+  }
+ ],
+ "claims": [
+  {
+   "key": "drug:entecavir:rena0",
+   "section": "drug_renal",
+   "text": "Suy thận ở trẻ em: chưa đủ dữ liệu cho mức chỉnh cụ thể; nên cân nhắc giảm liều hoặc giãn khoảng cách.",
+   "doc": "spl-def332bf-2906-4a6c-b85d-dfb56bb94312",
+   "locator": "2 DOSAGE AND ADMINISTRATION › 2.4 Renal Impairment",
+   "quote": "Although there are insufficient data to recommend a specific dose adjustment of entecavir tablets in pediatric patients with renal impairment, a reduction in the dose or an increase in the dosing interval similar to adjustments for adults should be considered.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ]
+}

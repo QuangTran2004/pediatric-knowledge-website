@@ -1,0 +1,448 @@
+{
+ "slug": "ngo-doc-cap",
+ "kind": "DISEASE",
+ "name_vi": "Ngộ độc cấp",
+ "name_en": "Acute poisoning",
+ "synonyms_vi": [
+  "ngộ độc",
+  "ngộ độc cấp tính"
+ ],
+ "lay_vi": [
+  "uống nhầm thuốc",
+  "uống nhầm hóa chất"
+ ],
+ "synonyms_en": [
+  "overdose",
+  "poisoning",
+  "acute intoxication"
+ ],
+ "specialties": [
+  "doc-chat-hoc-nhi",
+  "cap-cuu-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "ngo-doc-cap:sus.byt",
+   "section": "clinical",
+   "text": "Nghĩ đến ngộ độc khi triệu chứng bất thường (hôn mê, co giật, nôn, tiêu chảy, tím tái) xuất hiện đột ngột ở trẻ trước đó khỏe mạnh.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 73 · NGUYÊN TẮC TIẾP CẬN VÀ XỬ LÝ NGỘ ĐỘC CẤP Ở TRẺ EM › 1. CHẨN ĐOÁN",
+   "page": 73,
+   "quote": "Các triệu chứng bất thường xảy ra đột ngột (hôn mê, co giật, nôn, tiêu chảy, tím tái…) ở trẻ trước đó hoàn toàn khoẻ mạnh",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:def.byt",
+   "section": "epidemiology",
+   "text": "Ở trẻ em, ngộ độc thường là tai nạn không cố ý, nhất là dưới 12 tuổi, chủ yếu qua đường tiêu hóa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 73 · NGUYÊN TẮC TIẾP CẬN VÀ XỬ LÝ NGỘ ĐỘC CẤP Ở TRẺ EM",
+   "page": 73,
+   "quote": "Ở trẻ em, ngộ độc xảy ra như là 1 tai nạn không cố ý, đặc biệt ở trẻ em dưới 12 tuổi, chủ yếu xảy ra qua đường tiêu hoá (do ăn uống phải chất độc).",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:lab.byt",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Lấy chất nôn, dịch dạ dày, nước tiểu, máu và vật nghi ngờ để tìm độc chất. Làm công thức máu, chức năng thận, gan, điện giải đồ, đường máu, khí máu, điện tâm đồ.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 74 · NGUYÊN TẮC TIẾP CẬN VÀ XỬ LÝ NGỘ ĐỘC CẤP Ở TRẺ EM › 1. CHẨN ĐOÁN › 1.4. Xét nghiệm độc chất:",
+   "page": 74,
+   "quote": "Phải lấy các chất nôn, dịch dạ dầy, phân, nước tiểu, máu của bệnh nhân và các chất vật phẩm nghi ngờ […] Công thức máu, urê, creatinin máu, điện giải đồ, đường máu, khí máu, chức năng gan, điện tâm đồ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:abc.byt",
+   "section": "nonpharm",
+   "dimension": "supportive",
+   "text": "Bảo đảm đường thở, thở oxy, đặt nội khí quản nếu cần; khi sốc phải truyền dịch thỏa đáng trước, không dùng ngay thuốc vận mạch.",
+   "warning": true,
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 74 · NGUYÊN TẮC TIẾP CẬN VÀ XỬ LÝ NGỘ ĐỘC CẤP Ở TRẺ EM › 2. XỬ LÝ › 2.1. Đảm bảo và duy trì các chức năng sống",
+   "page": 74,
+   "quote": "làm thông đường thở, thở oxy, đặt ống nội khí quản, hô hấp hỗ trợ nếu cần. […] Nếu bệnh nhân có biểu hiện sốc thì phải truyền nhanh dung dịch có điện giải […] không được dùng ngay thuốc vận mạch nếu chưa được truyền dịch thỏa đáng",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:skin.byt",
+   "section": "nonpharm",
+   "dimension": "skin_decontamination",
+   "text": "Da: cởi quần áo bẩn, xối nước ấm và xà phòng, gội đầu. Mắt: rửa liên tục 15 phút bằng nước muối 0,9% trước khi đưa đi khám mắt.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 11 · Bảng 1.1: TÓM TẮT MỘT SỐ HỘI CHỨNG NGỘ ĐỘC",
+   "page": 11,
+   "quote": "Cởi bỏ quần áo bẩn lẫn hóa chất độc, tắm rửa bằng xối nước ấm và xà phòng, gội đầu. […] cần rửa mắt liên tục 15 phút bằng dòng nước muối 0,9% chảy liên tục trước khi đưa đi khám chuyên khoa mắt.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:ch.byt",
+   "section": "pharm",
+   "dimension": "charcoal",
+   "text": "Than hoạt 1 g/kg cho một lần, hiệu quả nhất trong một giờ đầu. Không hiệu quả với rượu, acid boric và sắt. Đoạn này không nêu liều tối đa.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 75 · NGUYÊN TẮC TIẾP CẬN VÀ XỬ LÝ NGỘ ĐỘC CẤP Ở TRẺ EM › 2. XỬ LÝ › 2.2. Loại trừ chất độc › 2.2.2. Những chất độc qua đường uống: Các biện pháp loại bỏ chất độc là:",
+   "page": 75,
+   "quote": "liều dùng 1g/kg cân nặng cho 1 lần. […] có hiệu quả tốt nhất một giờ đầu sau khi bệnh nhân ăn, uống phải chất độc. Than hoạt không có hiệu quả đối với các chất độc là: rượu, acid boric, sắt",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:ad.byt",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Thuốc giải độc đặc hiệu chỉ dùng khi biết chắc chất gây độc và chỉ phát huy hết tác dụng khi chất độc còn lưu thông trong máu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 76 · NGUYÊN TẮC TIẾP CẬN VÀ XỬ LÝ NGỘ ĐỘC CẤP Ở TRẺ EM › 2. XỬ LÝ › 2.3. Giải độc",
+   "page": 76,
+   "quote": "Chỉ dùng khi biết chắc chắn chất gây độc và chỉ phát huy hết tác dụng khi chất độc còn lưu thông trong hệ tuần hoàn.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:em.byt",
+   "section": "procedure",
+   "dimension": "emesis",
+   "text": "Theo quyết định này, có thể gây nôn nếu mới uống, còn tỉnh, chưa có triệu chứng. Chống chỉ định khi lờ đờ, hôn mê, co giật, hoặc ngộ độc acid hay kiềm mạnh.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 12 · Bảng 1.1: TÓM TẮT MỘT SỐ HỘI CHỨNG NGỘ ĐỘC",
+   "page": 12,
+   "quote": "Gây nôn: Chỉ định: nếu mới uống, ăn phải chất độc và nạn nhân còn tỉnh táo, chưa có triệu chứng ngộ độc. Chống chỉ định: nạn nhân lờ đờ, hôn mê hay co giật , ngộ độc axít hay kiềm mạnh.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:lav.byt",
+   "section": "procedure",
+   "dimension": "gastric_lavage",
+   "text": "Rửa dạ dày hiệu quả nhất trong 60 phút đầu. Chống chỉ định sau uống chất ăn mòn; dầu hỏa, xăng chỉ hút bằng ống nhỏ mềm; hôn mê, co giật phải đặt nội khí quản trước.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 12 · Bảng 1.1: TÓM TẮT MỘT SỐ HỘI CHỨNG NGỘ ĐỘC",
+   "page": 12,
+   "quote": "Hiệu quả nhất trong 60 phút đầu bị ngộ độc cấp […] Sau uống các chất ăn mòn : acid, kiềm mạnh […] dầu hoả, ét xăng, parafin: đặt sonde nhỏ mềm và hút để phòng tránh biến chứng sặc vào phổi […] Bệnh nhân hôn mê, co giật trừ khi được đặt ống NKQ bơm bóng chèn",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:opi.byt",
+   "section": "signs",
+   "text": "Opioid: hôn mê, đồng tử co nhỏ, có thể phù phổi cấp.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 11, bảng hội chứng",
+   "page": 11,
+   "quote": "Nhóm chất độc: Opioids […] Thần kinh: Hôn mê | Đồng tử: Co nhỏ […] Khác: Có thể phù phổi cấp",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:chol.byt",
+   "section": "signs",
+   "text": "Phospho hữu cơ, carbamat: máy cơ, liệt; đồng tử co nhỏ; nôn, ỉa chảy; tăng tiết các tuyến.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 11, bảng hội chứng",
+   "page": 11,
+   "quote": "Cholinergic (phospho hữu cơ, carbamate) […] Thần kinh: Máy cơ, liệt | Đồng tử: Co nhỏ […] nôn, ỉa chảy […] Tăng tiết các tuyến và co thắt các cơ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:anti.byt",
+   "section": "signs",
+   "text": "Kháng cholinergic, ví dụ atropin: kích thích, sảng; đồng tử giãn; liệt ruột; da khô, đỏ; cầu bàng quang.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 11, bảng hội chứng",
+   "page": 11,
+   "quote": "Anticholinergic (VD atropin) […] Thần kinh: Kích thích sảng | Đồng tử: Giãn | Tiêu hóa: Liệt ruột […] da khô, đỏ, cầu bàng quang (+)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:first.byt",
+   "section": "treatment_goals",
+   "dimension": "supportive",
+   "text": "Đã có triệu chứng: ưu tiên hồi sức và thuốc giải độc nếu có. Đến sớm, chưa có triệu chứng: ưu tiên hạn chế hấp thu và chống độc.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 8 · CÁC BIỆN PHÁP CHUNG CHẨN ĐOÁN VÀ XỬ TRÍ CHUNG VỚI NGỘ ĐỘC CẤP › 1. ĐẠI CƯƠNG",
+   "page": 8,
+   "quote": "Khi bệnh nhân đã có triệu chứng, ưu tiên các biện pháp nhóm 1 và thuốc giải độc (nếu có); khi bệnh nhân đến sớm chưa có triệu chứng, ưu tiên các biện pháp nhóm 2.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:hist.byt",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Khoảng 95% chẩn đoán nguyên nhân là nhờ hỏi bệnh. Yêu cầu gia đình mang vật nghi gây độc: đồ ăn uống, vỏ lọ, bao bì thuốc, hóa chất.",
+   "doc": "qd-byt-3610-2015",
+   "locator": "tr. 10 · CÁC BIỆN PHÁP CHUNG CHẨN ĐOÁN VÀ XỬ TRÍ CHUNG VỚI NGỘ ĐỘC CẤP › 2. XỬ TRÍ CỤ THỂ",
+   "page": 10,
+   "quote": "khoảng 95% chẩn đoán nguyên nhân ngộ độc là do hỏi bệnh; cần kiên trì, hỏi người bệnh, người nhà, nhiều lần, để nắm được thông tin trung thực. Yêu cầu người nhà mang đến vật chứng nghi gây độc (đồ ăn uống, vỏ lọ, bao bì thuốc, hoá chất…)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:ch.int",
+   "section": "pharm",
+   "dimension": "charcoal",
+   "text": "Đồng thuận quốc tế: than hoạt không có vai trò với ethanol, methanol, ethylen glycol, sắt, chì, lithi, metformin, arsen. Với nhiều chất khác, có thể dùng đến 6 giờ sau uống theo đánh giá nguy cơ từng người.",
+   "doc": "pmid-41906697",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:adm.rch",
+   "section": "admission",
+   "dimension": "admission",
+   "text": "Cân nhắc nhập viện cho mọi vị thành niên cố ý dùng quá liều.",
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:lab.rch",
+   "section": "labs",
+   "dimension": "investigations",
+   "text": "Uống nhiều loại hoặc không rõ loại: đo nồng độ paracetamol.",
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Risk Assessment",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:seiz.rch",
+   "section": "pharm",
+   "dimension": "anticonvulsant",
+   "text": "Co giật do ngộ độc thường đáp ứng với benzodiazepin, hàng hai là barbiturat; không khuyến cáo phenytoin.",
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Resuscitation/Emergency Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:ch.rch",
+   "section": "pharm",
+   "dimension": "charcoal",
+   "text": "Than hoạt có vai trò rất hạn chế, không dùng khi chưa hỏi chuyên gia chống độc, trừ khi đến trước 1 giờ sau một liều có thể gây độc và tri giác bình thường. Đã có trẻ tử vong do than hoạt.",
+   "warning": true,
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Resuscitation/Emergency Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:ad.rch",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Opioid: naloxon. Phospho hữu cơ: atropin, pralidoxim. Paracetamol: acetylcystein. Sắt: deferoxamin. Chẹn beta: glucagon. Chống trầm cảm ba vòng: natri bicarbonat. Methemoglobin máu: xanh methylen.",
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Resuscitation/Emergency Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:rkora1",
+   "section": "pharm",
+   "dimension": "antidote",
+   "text": "Quá liều sulfonylurea kèm hạ đường huyết có triệu chứng: điều trị bằng cả glucose tĩnh mạch và octreotid (ý này không nêu liều).",
+   "doc": "rch-oral-hypoglycaemic-poisoning",
+   "locator": "Oral Hypoglycaemic Poisoning › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:em.rch",
+   "section": "procedure",
+   "dimension": "emesis",
+   "text": "Gây nôn không có vai trò trong bệnh viện.",
+   "warning": true,
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Resuscitation/Emergency Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:lav.rch",
+   "section": "procedure",
+   "dimension": "gastric_lavage",
+   "text": "Rửa dạ dày có vai trò rất hạn chế, cần đặt nội khí quản bảo vệ đường thở và không làm khi chưa hội chẩn.",
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Resuscitation/Emergency Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:rkpoi0",
+   "section": "risk",
+   "text": "Đa số trẻ nhỏ uống nhầm không nguy hiểm, nhưng một số chất rất độc chỉ với 1–2 viên.",
+   "warning": true,
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:rksod0",
+   "section": "risk",
+   "text": "Ngộ độc valproat phụ thuộc liều; ít khi có triệu chứng nặng nếu uống dưới 400 mg/kg.",
+   "doc": "rch-sodium-valproate-poisoning",
+   "locator": "Sodium valproate poisoning › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:one.rch",
+   "section": "warning",
+   "text": "Phần lớn lần uống nhầm của trẻ nhỏ không đáng kể, nhưng một số thuốc rất độc chỉ với 1–2 viên ở lứa tuổi này.",
+   "warning": true,
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:abuse.rch",
+   "section": "warning",
+   "text": "Cân nhắc bạo hành hoặc sao nhãng khi ngộ độc không phù hợp với mức phát triển của trẻ, lời kể không nhất quán hoặc đã từng ngộ độc.",
+   "warning": true,
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Background",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:rkpoi2",
+   "section": "warning",
+   "text": "Mức phát triển của trẻ không phù hợp với uống nhầm: nghĩ đến đầu độc có chủ ý.",
+   "warning": true,
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:rkque1",
+   "section": "warning",
+   "dimension": "adrenaline",
+   "text": "Ngộ độc quetiapin cần thuốc vận mạch thì dùng noradrenalin, vì adrenalin lại làm tụt huyết áp nặng hơn.",
+   "warning": true,
+   "doc": "rch-quetiapine-poisoning",
+   "locator": "Quetiapine Poisoning › Key Points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:rkser01",
+   "section": "warning",
+   "text": "Ngộ độc thuốc ức chế tái thu hồi serotonin và noradrenalin có thể đe dọa tính mạng: thường gây co giật, liều lớn gây độc tim mạch.",
+   "warning": true,
+   "doc": "rch-serotonin-and-noradrenaline-re-uptake-inhibitors-snris-poiso",
+   "locator": "Serotonin and noradrenaline re-uptake inhibitors SNRIs poisoning › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:rkora23",
+   "section": "warning",
+   "dimension": "monitoring",
+   "text": "Trẻ có thể đã uống sulfonylurea phải theo dõi 24 giờ vì hạ đường huyết có thể muộn; chỉ một viên 2 mg đã có thể gây hạ đường huyết ở trẻ nhỏ.",
+   "warning": true,
+   "doc": "rch-oral-hypoglycaemic-poisoning",
+   "locator": "Oral Hypoglycaemic Poisoning › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cap:hist.rch",
+   "section": "workup",
+   "dimension": "investigations",
+   "text": "Cần biết: chất gì và dạng bào chế, đường vào, thời điểm, liều theo kg, cân nặng, triệu chứng. Tính theo lượng tối đa có thể đã uống và đề phòng khai liều không chính xác.",
+   "doc": "rch-poisoning",
+   "locator": "Poisoning - Acute Guidelines For Initial Management › Risk Assessment",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "comparison_notes": [
+  {
+   "vi": "Mâu thuẫn rõ: hai văn bản 2015 của Bộ Y tế còn chỉ định gây nôn trong giờ đầu hoặc khi mới uống; RCH ghi gây nôn không có vai trò trong bệnh viện.",
+   "dim": "emesis"
+  },
+  {
+   "vi": "Bản 2015 chỉ định rửa dạ dày rộng rãi; RCH coi vai trò rất hạn chế và phải hội chẩn.",
+   "dim": "gastric_lavage"
+  },
+  {
+   "vi": "RCH chỉ dùng trong 1 giờ đầu nếu chưa hội chẩn. Đồng thuận quốc tế 2026 chấp nhận đến 6 giờ với nhiều chất. Các nguồn thống nhất: không hiệu quả với rượu và sắt.",
+   "dim": "charcoal"
+  }
+ ],
+ "relations": [
+  {
+   "type": "HAS_SIGN",
+   "slug": "co-giat",
+   "kind": "SIGN",
+   "vi": "Co giật",
+   "en": "Seizure",
+   "curated": true
+  },
+  {
+   "type": "HAS_SYMPTOM",
+   "slug": "non",
+   "kind": "SYMPTOM",
+   "vi": "Nôn",
+   "en": "Vomiting",
+   "curated": true
+  },
+  {
+   "type": "HAS_SIGN",
+   "slug": "tim-tai",
+   "kind": "SIGN",
+   "vi": "Tím tái",
+   "en": "Cyanosis",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "than-hoat",
+   "kind": "DRUG",
+   "vi": "Than hoạt",
+   "en": "Activated charcoal",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "acetylcystein",
+   "kind": "DRUG",
+   "vi": "Acetylcystein",
+   "en": "Acetylcysteine",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "glucagon",
+   "kind": "DRUG",
+   "vi": "Glucagon",
+   "en": "Glucagon",
+   "curated": true
+  },
+  {
+   "type": "TREATED_WITH",
+   "slug": "deferoxamin",
+   "kind": "DRUG",
+   "vi": "Deferoxamin",
+   "en": "Deferoxamine",
+   "curated": true
+  },
+  {
+   "type": "DIFFERENTIAL",
+   "reverse": true,
+   "slug": "viem-nao",
+   "kind": "DISEASE",
+   "vi": "Viêm não",
+   "en": "Encephalitis",
+   "curated": true
+  }
+ ],
+ "chapters": [
+  {
+   "doc": "qd-byt-3312-2015",
+   "from": 73,
+   "to": 76
+  },
+  {
+   "doc": "qd-byt-3610-2015",
+   "from": 8,
+   "to": 15
+  }
+ ]
+}

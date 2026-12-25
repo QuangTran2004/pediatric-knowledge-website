@@ -1,0 +1,48 @@
+{
+ "slug": "khang-steroid",
+ "kind": "PROGNOSTIC",
+ "name_vi": "Kháng corticosteroid",
+ "name_en": "Steroid resistance",
+ "synonyms_vi": [
+  "kháng steroid",
+  "kháng corticoid"
+ ],
+ "synonyms_en": [
+  "steroid-resistant"
+ ],
+ "specialties": [
+  "than-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "khang-steroid:gp2",
+   "section": "classification",
+   "text": "Kháng steroid thứ phát là hội chứng thận hư ban đầu nhạy cảm với steroid, về sau thành kháng.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 51 · HỘI CHỨNG THẬN HƯ TIÊN PHÁT Ở TRẺ EM › 2. CHẨN ĐOÁN › 2.2. Chẩn đoán thể bệnh › 2.2.2. Một số thể bệnh",
+   "page": 51,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khang-steroid:gp1",
+   "section": "definition",
+   "text": "Hội chứng thận hư kháng steroid: không thuyên giảm sau 4 tuần điều trị prednison 2 mg/kg/ngày.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 51 · HỘI CHỨNG THẬN HƯ TIÊN PHÁT Ở TRẺ EM › 2. CHẨN ĐOÁN › 2.2. Chẩn đoán thể bệnh › 2.2.2. Một số thể bệnh",
+   "page": 51,
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "relations": [
+  {
+   "type": "PROGNOSTIC_FACTOR",
+   "reverse": true,
+   "slug": "hoi-chung-than-hu",
+   "kind": "SYNDROME",
+   "vi": "Hội chứng thận hư",
+   "en": "Nephrotic syndrome",
+   "curated": true
+  }
+ ]
+}
