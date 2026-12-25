@@ -1,0 +1,82 @@
+{
+ "note": "Worked examples for every calculator, computed apart from the code: by hand from the published formula, or taken from the source named in `from`. `value` is the number the reader must see, `refuse` a case the tool must turn down. Checked by the unit tests, by the tests of the public site and by the gate before publication.",
+ "tools": {
+  "dich-duy-tri": [
+   { "in": { "w": "8" }, "value": "800", "from": "100 ml × 8" },
+   { "in": { "w": "15" }, "value": "1 250", "from": "1000 + 50 × 5" },
+   { "in": { "w": "25" }, "value": "1 600", "from": "1500 + 20 × 5" },
+   { "in": { "w": "4", "neo": true }, "refuse": true },
+   { "in": { "w": "0" }, "refuse": true }
+  ],
+  "bu-dich-tieu-chay": [
+   { "in": { "w": "10", "grade": "B" }, "value": "750", "from": "75 ml × 10 kg" },
+   { "in": { "w": "-3", "grade": "B" }, "refuse": true }
+  ],
+  "phan-do-mat-nuoc": [
+   { "in": { "age": "older", "general": "2", "eyes": true, "drink": "0", "skin": "0" }, "value": "nặng", "from": "li bì và mắt trũng: hai dấu hiệu của mất nước nặng" },
+   { "in": { "age": "older", "general": "1", "eyes": true, "drink": "0", "skin": "0" }, "value": "Có mất nước", "from": "kích thích và mắt trũng: hai dấu hiệu" },
+   { "in": { "age": "older", "general": "0", "eyes": false, "drink": "0", "skin": "0" }, "value": "Chưa đủ dấu hiệu mất nước", "from": "không có dấu hiệu nào" }
+  ],
+  "thang-diem-mat-nuoc": [
+   { "in": { "a": "0", "b": "0", "c": "0", "d": "0" }, "value": "0", "from": "0 + 0 + 0 + 0" },
+   { "in": { "a": "2", "b": "1", "c": "1", "d": "2" }, "value": "6", "from": "2 + 1 + 1 + 2" }
+  ],
+  "dien-tich-da": [
+   { "in": { "h": "120", "w": "30" }, "value": "1", "from": "√(120 × 30 ÷ 3600) = √1" },
+   { "in": { "h": "90", "w": "10" }, "value": "0,5", "from": "√(900 ÷ 3600) = √0,25" },
+   { "in": { "h": "300", "w": "30" }, "refuse": true }
+  ],
+  "muc-loc-cau-than": [
+   { "in": { "age": "8", "h": "100", "cr": "0,413", "u": "mg" }, "value": "100", "from": "0,413 × 100 ÷ 0,413" },
+   { "in": { "age": "8", "h": "120", "cr": "88,4", "u": "umol" }, "value": "50", "from": "88,4 µmol/L = 1 mg/dL; 0,413 × 120 = 49,56" }
+  ],
+  "tuoi-hieu-chinh": [
+   { "in": { "dob": "2026-01-01", "on": "2026-07-01", "gw": "32", "gd": "0" }, "value": "4 tháng", "from": "sinh sớm 8 tuần: ngày sinh hiệu chỉnh 26/02/2026" }
+  ],
+  "tuoi-thai": [
+   { "in": { "lmp": "2026-01-01", "on": "2026-03-12" }, "value": "10 tuần 0 ngày", "summary": "08/10/2026", "from": "70 ngày; quy tắc Naegele: cộng 7 ngày, lùi 3 tháng" },
+   { "in": { "lmp": "2026-03-12", "on": "2026-01-01" }, "refuse": true }
+  ],
+  "ha-huyet-ap": [
+   { "in": { "y": "4", "sbp": "77" }, "value": "Hạ huyết áp tâm thu", "summary": "78", "from": "70 + 2 × 4 = 78" },
+   { "in": { "y": "4", "sbp": "78" }, "value": "Không dưới ngưỡng", "from": "78 không thấp hơn 78" },
+   { "in": { "y": "12", "sbp": "89" }, "value": "Hạ huyết áp tâm thu", "summary": "90", "from": "từ 10 tuổi: 90" },
+   { "in": { "y": "4", "sbp": "77", "neo": true }, "refuse": true }
+  ],
+  "chan-thuong-dau-pecarn": [
+   { "in": { "age": "o2", "gcs": true }, "value": "Nguy cơ rất thấp", "from": "không có yếu tố nào" },
+   { "in": { "age": "o2", "gcs": true, "vom": true }, "value": "Không thuộc nhóm", "from": "có nôn" },
+   { "in": { "age": "o2", "gcs": false }, "refuse": true }
+  ],
+  "suy-dinh-duong-cap": [
+   { "in": { "muac": "114" }, "value": "nặng", "from": "dưới 115 mm" },
+   { "in": { "muac": "115" }, "value": "vừa", "from": "từ 115 đến dưới 125 mm" },
+   { "in": { "muac": "125", "z": "-1" }, "value": "Không đủ tiêu chuẩn", "from": "trên cả hai ngưỡng" },
+   { "in": { "z": "-3,01" }, "value": "nặng", "from": "dưới −3 SD" },
+   { "in": {}, "refuse": true }
+  ],
+  "natri-thieu": [
+   { "in": { "w": "10", "na": "125" }, "value": "60", "from": "0,6 × 10 × 10" },
+   { "in": { "w": "3", "na": "118" }, "value": "30,6", "from": "0,6 × 3 × 17" },
+   { "in": { "w": "10", "na": "136" }, "refuse": true },
+   { "in": { "w": "10", "na": "60" }, "refuse": true }
+  ],
+  "nuoc-thieu": [
+   { "in": { "w": "10", "na": "160", "goal": "145" }, "value": "563", "from": "0,6 × 10 × (1 − 145 ÷ 160) = 0,5625 lít; nguồn ước chừng 3–4 ml/kg cho mỗi mmol: 450–600 ml" },
+   { "in": { "w": "3", "na": "180", "goal": "150" }, "value": "300", "from": "0,6 × 3 × (1 ÷ 6) = 0,3 lít" },
+   { "in": { "w": "10", "na": "140", "goal": "145" }, "refuse": true },
+   { "in": { "w": "10", "na": "150", "goal": "155" }, "refuse": true }
+  ],
+  "ap-luc-tham-thau": [
+   { "in": { "na": "122", "u": "23", "g": "13" }, "value": "280", "from": "ví dụ trong hướng dẫn PMID 36370077" },
+   { "in": { "na": "122", "u": "4", "g": "30" }, "value": "278", "from": "ví dụ trong hướng dẫn PMID 36370077" },
+   { "in": { "na": "140", "u": "5", "g": "500" }, "refuse": true }
+  ],
+  "khoang-trong-anion": [
+   { "in": { "na": "140", "cl": "104", "b": "24" }, "value": "12", "from": "140 − 128" },
+   { "in": { "na": "135", "cl": "100", "b": "8" }, "value": "27", "summary": "Tăng", "from": "135 − 108" },
+   { "in": { "na": "138", "cl": "101", "b": "20", "elbw": true }, "value": "17", "summary": "bình thường", "from": "dưới 18 ở trẻ dưới 1 000 g" },
+   { "in": { "na": "138", "cl": "101" }, "refuse": true }
+  ]
+ }
+}

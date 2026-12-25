@@ -6,10 +6,11 @@ export function loadData(root) {
   const read = (f) => JSON.parse(readFileSync(path.join(root, f), "utf8"));
   const dir = (d) => (existsSync(path.join(root, d)) ? readdirSync(path.join(root, d)).filter((f) => f.endsWith(".json")).sort().map((f) => read(`${d}/${f}`)) : []);
   const documents = dir("documents").flat().sort((a, b) => (a.id < b.id ? -1 : 1)), topics = dir("topics"), drugs = dir("drugs"), guidelines = dir("guidelines");
-  const data = { manifest: read("manifest.json"), report: read("report.json"), labels: read("labels.json"), facets: read("facets.json"), glossary: read("glossary.json"), licenses: read("licenses.json"), specialties: read("specialties.json"), documents, topics, drugs, guidelines, rare: dir("rare").flat().sort((a, b) => (a.slug < b.slug ? -1 : 1)), signs: read("signs.json"), values: read("reference-values.json"), calculators: read("calculators.json"), images: read("images.json") };
+  const data = { manifest: read("manifest.json"), report: read("report.json"), labels: read("labels.json"), facets: read("facets.json"), glossary: read("glossary.json"), licenses: read("licenses.json"), specialties: read("specialties.json"), documents, topics, drugs, guidelines, rare: dir("rare").flat().sort((a, b) => (a.slug < b.slug ? -1 : 1)), signs: read("signs.json"), values: read("reference-values.json"), calculators: read("calculators.json"), images: read("images.json"), visuals: read("visuals.json"), navigation: read("navigation.json") };
   data.doc = new Map(documents.map((d) => [d.id, d])); data.topic = new Map(topics.map((t) => [t.slug, t])); data.drug = new Map(drugs.map((d) => [d.slug, d])); data.guide = new Map(guidelines.map((g) => [g.id, g])); data.license = new Map(data.licenses.map((l) => [l.code, l])); data.sign = new Map(data.signs.map((s) => [s.hpo, s])); data.rareBy = new Map(data.rare.map((r) => [r.slug, r]));
   data.claim = new Map([...topics, ...drugs].flatMap((t) => (t.claims ?? []).map((c) => [c.key, c])));
   data.section = new Map(data.labels.sections.map((s, i) => [s.key, { ...s, i }]));
+  data.image = new Map(data.images.map((i) => [i.id, i])); data.visualsOf = new Map(); for (const v of data.visuals) { if (!data.visualsOf.has(v.article_id)) data.visualsOf.set(v.article_id, []); data.visualsOf.get(v.article_id).push(v); }
   return data;
 }
 export const isDisease = (t) => ["DISEASE", "SYNDROME"].includes(t.kind);

@@ -196,5 +196,45 @@ export const CALCULATORS: Calculator[] = [
       return { ok: true, value: "Không đủ tiêu chuẩn", tone: "ok", summary: hz && hm ? "Cả hai chỉ số trên ngưỡng." : "Mới có một chỉ số; nên đo đủ cả hai.", steps };
     },
   },
+  {
+    slug: "natri-thieu", name: "Lượng natri thiếu trong hạ natri máu", purpose: "Tính lượng natri cần bù ở trẻ hạ natri máu có mất nước, theo hướng dẫn của Bộ Y tế.", version: "1.0", population: "Trẻ hạ natri máu có mất nước", ageRange: "Trẻ em và trẻ sơ sinh",
+    formula: ["Natri thiếu (mmol) = 0,6 × cân nặng (kg) × (135 − natri máu đo được)"], limitations: ["Không dùng khi hạ natri do quá tải dịch hoặc tiết ADH không thích hợp: nguồn hướng dẫn hạn chế dịch, không bù natri.", "Hạ natri nặng dưới 120 mmol/L hoặc có co giật, triệu chứng thần kinh: xử trí cấp cứu bằng natri clorid ưu trương theo phác đồ, không chờ phép tính này.", "Kết quả chưa gồm natri nhu cầu hằng ngày và lượng tiếp tục mất."],
+    fields: [{ key: "w", label: "Cân nặng", type: "number", unit: "kg", min: 0.5, max: 100, step: 0.1 }, { key: "na", label: "Natri máu đo được", type: "number", unit: "mmol/L", min: 95, max: 160, step: 0.1 }],
+    compute(v) {
+      const w = n(v, "w"), na = n(v, "na"); if (na >= 135) return refuse("Natri máu từ 135 mmol/L trở lên: không có lượng natri thiếu để tính.");
+      const d = 0.6 * w * (135 - na), severe = na < 120;
+      return { ok: true, value: nf(d, 1), unit: "mmol", tone: severe ? "alert" : "info", summary: "Lượng natri thiếu, bù trong 24 giờ cùng với natri nhu cầu hằng ngày.", steps: [`135 − ${nf(na, 1)} = ${nf(135 - na, 1)} mmol/L`, `0,6 × ${nf(w, 1)} × ${nf(135 - na, 1)} = ${nf(d, 1)} mmol`], extra: [{ label: "Trong 8 giờ đầu (một nửa)", value: `${nf(d / 2, 1)} mmol` }, { label: "Trong 16 giờ tiếp theo (một nửa)", value: `${nf(d / 2, 1)} mmol` }],
+        warnings: [...(severe ? ["Natri dưới 120 mmol/L: đánh giá co giật, tri giác và xử trí cấp cứu trước."] : []), "Không để natri máu tăng quá 0,5 mmol/L mỗi giờ. Kiểm tra lại điện giải đồ trong khi bù."] };
+    },
+  },
+  {
+    slug: "nuoc-thieu", name: "Lượng nước tự do thiếu trong tăng natri máu", purpose: "Ước tính lượng nước tự do cần bù để đưa natri máu về mức mong muốn, theo hướng dẫn của Bộ Y tế.", version: "1.0", population: "Trẻ tăng natri máu đã qua giai đoạn bù thể tích", ageRange: "Trẻ em và trẻ sơ sinh",
+    formula: ["Nước tự do thiếu (lít) = 0,6 × cân nặng (kg) × (1 − natri mong muốn ÷ natri máu)"], limitations: ["Trẻ có sốc: bù thể tích tuần hoàn trước, chưa dùng phép tính này.", "Hướng dẫn năm 2015 ghi công thức này hiếm khi được áp dụng trên lâm sàng; phần lớn trẻ mất nước tăng natri đáp ứng tốt với dịch truyền chứa natri ở tốc độ phù hợp.", "Kết quả chưa gồm dịch duy trì và lượng tiếp tục mất."],
+    fields: [{ key: "w", label: "Cân nặng", type: "number", unit: "kg", min: 0.5, max: 100, step: 0.1 }, { key: "na", label: "Natri máu đo được", type: "number", unit: "mmol/L", min: 130, max: 200, step: 0.1 }, { key: "goal", label: "Natri máu mong muốn", type: "number", unit: "mmol/L", min: 140, max: 170, step: 1, help: "Nguồn cho trẻ em dùng mốc 145" }],
+    compute(v) {
+      const w = n(v, "w"), na = n(v, "na"), goal = n(v, "goal"); if (na <= 145) return refuse("Natri máu từ 145 mmol/L trở xuống: không cần tính lượng nước thiếu."); if (goal >= na) return refuse("Natri mong muốn phải thấp hơn natri đo được.");
+      const l = 0.6 * w * (1 - goal / na), hours = (na - goal) / 0.5;
+      return { ok: true, value: nf(l * 1000, 0), unit: "ml", tone: "watch", summary: `Lượng nước tự do thiếu để đưa natri từ ${nf(na, 1)} về ${nf(goal, 0)} mmol/L.`, steps: [`1 − ${nf(goal, 0)} ÷ ${nf(na, 1)} = ${nf(1 - goal / na, 4)}`, `0,6 × ${nf(w, 1)} × ${nf(1 - goal / na, 4)} = ${nf(l, 3)} lít`], extra: [{ label: "Thời gian ngắn nhất nếu giảm 0,5 mmol/L mỗi giờ", value: `${nf(hours, 0)} giờ` }],
+        warnings: ["Không hạ natri quá 0,5 mmol/L mỗi giờ (10–12 mmol/L mỗi ngày): hạ nhanh gây phù não và co giật.", "Xét nghiệm lại điện giải đồ mỗi 2–4 giờ cho đến khi đạt mức mong muốn."] };
+    },
+  },
+  {
+    slug: "ap-luc-tham-thau", name: "Áp lực thẩm thấu máu ước tính", purpose: "Ước tính từ natri, ure và glucose máu, đều tính bằng mmol/L.", version: "1.0", population: "Trẻ cần theo dõi áp lực thẩm thấu máu", ageRange: "Mọi lứa tuổi",
+    formula: ["Áp lực thẩm thấu máu = 2 × natri + ure + glucose (mmol/L)"], limitations: ["Là số ước tính, không thay cho đo trực tiếp.", "Ure tăng làm tăng kết quả nhưng áp lực thẩm thấu hiệu dụng thấp hơn nhiều."],
+    fields: [{ key: "na", label: "Natri", type: "number", unit: "mmol/L", min: 95, max: 200, step: 0.1 }, { key: "u", label: "Ure", type: "number", unit: "mmol/L", min: 0.3, max: 90, step: 0.1 }, { key: "g", label: "Glucose", type: "number", unit: "mmol/L", min: 0.3, max: 120, step: 0.1 }],
+    compute(v) {
+      const na = n(v, "na"), u = n(v, "u"), g = n(v, "g"), o = 2 * na + u + g;
+      return { ok: true, value: nf(o, 0), unit: "mOsm/kg", tone: "info", summary: "Khi dùng manitol để giảm áp lực nội sọ, nguồn khuyên duy trì trong khoảng 300–320 mOsm.", steps: [`2 × ${nf(na, 1)} = ${nf(2 * na, 1)}`, `${nf(2 * na, 1)} + ${nf(u, 1)} + ${nf(g, 1)} = ${nf(o, 1)}`], warnings: ["Kiểm tra đơn vị: ure và glucose phải là mmol/L, không phải mg/dL."] };
+    },
+  },
+  {
+    slug: "khoang-trong-anion", name: "Khoảng trống anion", purpose: "Phân biệt toan chuyển hóa tăng khoảng trống anion với toan chuyển hóa khoảng trống anion bình thường.", version: "1.0", population: "Trẻ toan chuyển hóa", ageRange: "Trẻ em và trẻ sơ sinh",
+    formula: ["Khoảng trống anion = natri − (clo + HCO₃⁻)", "Bình thường 8–16 mmol/L; trẻ sơ sinh dưới 1 000 g có thể tới 18 mmol/L"], limitations: ["Công thức này không có kali. Hướng dẫn năm 2015 ghi khoảng bình thường 12 ± 4 mEq/L, tức cũng là 8–16.", "Albumin máu thấp làm khoảng trống anion thấp hơn thực tế.", "Cần đọc cùng pH, PaCO₂ và lâm sàng."],
+    fields: [{ key: "na", label: "Natri", type: "number", unit: "mmol/L", min: 95, max: 200, step: 0.1 }, { key: "cl", label: "Clo", type: "number", unit: "mmol/L", min: 60, max: 160, step: 0.1 }, { key: "b", label: "HCO₃⁻", type: "number", unit: "mmol/L", min: 1, max: 60, step: 0.1 }, { key: "elbw", label: "Trẻ sơ sinh cân nặng dưới 1 000 g", type: "check" }],
+    compute(v) {
+      const na = n(v, "na"), cl = n(v, "cl"), b = n(v, "b"), top = v.elbw ? 18 : 16, ag = na - (cl + b); if (ag < -10) return refuse("Kết quả âm nhiều: kiểm tra lại số liệu natri, clo và HCO₃⁻.");
+      const high = ag > top; return { ok: true, value: nf(ag, 1), unit: "mmol/L", tone: high ? "watch" : ag < 8 ? "info" : "ok", summary: high ? `Tăng (trên ${top} mmol/L).` : ag < 8 ? "Thấp hơn khoảng bình thường 8 mmol/L: kiểm tra lại xét nghiệm và albumin máu." : `Trong khoảng bình thường 8–${top} mmol/L.`, steps: [`${nf(cl, 1)} + ${nf(b, 1)} = ${nf(cl + b, 1)}`, `${nf(na, 1)} − ${nf(cl + b, 1)} = ${nf(ag, 1)} mmol/L`] };
+    },
+  },
 ];
 export const calculator = (slug: string) => CALCULATORS.find((c) => c.slug === slug) ?? null;

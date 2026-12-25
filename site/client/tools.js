@@ -24,7 +24,7 @@ for (const el of document.querySelectorAll("[data-calculator]")) {
 }
 
 // ------------------------------------------------------------------ dose for one drug
-for (const el of document.querySelectorAll("[data-dose]")) {
+function mountDose(el, preset = {}) {
   const raw = JSON.parse(el.dataset.dose), n = (v) => (v === undefined ? null : v), rows = raw.map((d) => ({ indication: d.indication, route: d.route, neonatal: !!d.neonatal, ageMin: n(d.age_min_days), ageMax: n(d.age_max_days), weightMin: n(d.weight_min_kg), weightMax: n(d.weight_max_kg), ageText: d.age, basis: d.basis, low: d.low, high: d.high, unit: d.unit, perDayMin: n(d.per_day_min), perDayMax: n(d.per_day_max), maxSingle: n(d.max_single), maxDaily: n(d.max_daily), maxUnit: n(d.max_unit), maxSinglePerKg: n(d.max_single_per_kg), maxDailyPerKg: n(d.max_daily_per_kg), maxRate: n(d.max_rate), maxNote: d.max_note, duration: n(d.duration), note: null }));
   const out = h("div", { "aria-live": "polite", class: "stack" }), form = h("form", { class: "panel form" }, field("Dòng liều", select("row", rows.map((d, i) => [i, `${d.indication}: ${doseText(d)}, ${d.route} (${d.ageText})`]), null)), field("Cân nặng (kg)", text("w")), h("div", { class: "two" }, field("Tuổi", text("age")), field("Đơn vị tuổi", select("unit", [["365.25", "năm"], ["30.4375", "tháng"], ["1", "ngày"]], null))), field("Chiều cao (cm), chỉ cần khi liều theo m²", text("cm")), h("details", null, h("summary", { class: "small" }, "Đổi tốc độ truyền sang ml/giờ"), h("div", { class: "form" }, field("Lượng thuốc đã pha", text("amount")), field("Đơn vị", h("select", { class: "input", name: "aunit" })), field("Tổng thể tích sau pha (ml)", text("ml")))));
   const f = form.elements, units = () => f.aunit.replaceChildren(...amountUnits(rows[f.row.value].unit.split("/")[0]).map((u) => h("option", null, u)));
@@ -34,7 +34,24 @@ for (const el of document.querySelectorAll("[data-dose]")) {
     const pump = r.rate ? pumpRate(r.rate, r.unit, num(f.amount.value) ?? NaN, f.aunit.value, num(f.ml.value) ?? NaN) : null;
     out.replaceChildren(h("div", { class: "note note-info" }, r.rate ? r.rate.map((x) => h("p", { class: "out", "data-testid": "dose-rate" }, `${range(...x.value)} ${r.unit}/${x.per}`)) : [r.perDose ? h("p", { class: "out", "data-testid": "dose-per-dose" }, `${range(...r.perDose)} ${r.unit}/lần`) : null, r.perDay ? h("p", { "data-testid": "dose-per-day" }, `${range(...r.perDay)} ${r.unit}/ngày`) : null], pump ? h("p", { class: "strong" }, `${range(...pump.ml)} ml/giờ`) : null), ...r.capped.map((x) => note("note-watch", x)), h("div", null, h("h3", null, "Các bước tính"), h("ol", null, [...r.steps, ...(pump?.steps ?? [])].map((x) => h("li", null, x)))), h("p", null, h("strong", null, "Liều tối đa: "), d.maxNote), ...r.warnings.map((x) => note("note-watch", x)), el.dataset.alert ? note("note-alert", "Thuốc nguy cơ cao: cần hai người kiểm tra độc lập.") : "", h("p", { class: "small muted" }, "Kết quả chỉ là phép nhân từ dòng liều có nguồn ở trên. Kiểm tra lại trước khi dùng."));
   };
-  form.addEventListener("input", (e) => { if (e.target.name === "row") units(); draw(); }); form.addEventListener("submit", (e) => e.preventDefault()); units(); draw(); el.replaceChildren(h("div", { class: "grid2" }, form, out));
+  form.addEventListener("input", (e) => { if (e.target.name === "row") units(); draw(); }); form.addEventListener("submit", (e) => e.preventDefault()); for (const [k, v] of Object.entries(preset)) if (f[k] && v) f[k].value = v; units(); draw(); el.replaceChildren(h("div", { class: "grid2" }, form, out)); return () => ({ w: f.w.value, age: f.age.value, unit: f.unit.value, cm: f.cm.value });
+}
+for (const el of document.querySelectorAll("[data-dose]")) mountDose(el);
+
+// ------------------------------------------------------------------ dose looked up by name: the calculator, warnings and contraindications of that medicine's own page
+for (const el of document.querySelectorAll("[data-dose-lookup]")) {
+  const input = el.querySelector("input"), place = el.querySelector("[data-place]"), plain = (x) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/gi, "d").toLowerCase().trim(), options = [...el.querySelectorAll("datalist option")]; let keep = () => ({}), turn = 0;
+  const open = async (o, write = true) => {
+    const t = ++turn, path = o.dataset.p; place.replaceChildren(h("p", { class: "muted" }, "Đang mở…"));
+    try {
+      const r = await fetch(`${BASE}${path}`); if (!r.ok) throw new Error(path); const d = new DOMParser().parseFromString(await r.text(), "text/html"); if (t !== turn) return; const src = d.querySelector("[data-dose]"), box = h("div"), notes = [...d.querySelectorAll(".body > .note-alert, .body > .note-watch")].map((x) => document.importNode(x, true)), contra = [...d.querySelectorAll("#drug_contraindication li > p:first-child")].slice(0, 4).map((x) => h("li", null, x.textContent));
+      for (const a of ["data-dose", "data-drug", "data-alert"]) if (src?.hasAttribute(a)) box.setAttribute(a, src.getAttribute(a)); const before = keep();
+      place.replaceChildren(h("h2", null, h("a", { href: `${BASE}${path}` }, o.value)), ...notes, box, h("div", { class: "sec" }, h("h3", null, "Chống chỉ định"), contra.length ? h("ul", { class: "plain" }, contra) : h("p", { class: "note note-watch" }, "Chưa có nguồn đã đối chiếu về chống chỉ định. Xem tờ hướng dẫn sử dụng thuốc."), h("p", { class: "small" }, h("a", { href: `${BASE}${path}` }, "Mở trang thuốc: câu gốc của từng dòng liều, tương tác, theo dõi"))));
+      keep = mountDose(box, before); if (write) history.replaceState(null, "", `?thuoc=${path.split("/")[2]}`);
+    } catch (e) { console.error(e); if (t === turn) place.replaceChildren(note("note-alert", "Không mở được dữ liệu của thuốc này. Kiểm tra kết nối mạng rồi thử lại.")); }
+  };
+  const pick = () => { const q = plain(input.value), o = q && (options.find((x) => plain(x.value) === q) ?? (options.filter((x) => plain(x.value).startsWith(q)).length === 1 ? options.find((x) => plain(x.value).startsWith(q)) : null)); if (o) open(o); else if (q) place.replaceChildren(note("note-watch", "Chưa có thuốc này trong danh sách thuốc có liều trẻ em đã đối chiếu. Chọn một tên trong gợi ý, hoặc tìm ở mục Thuốc.")); };
+  input.addEventListener("change", pick); el.querySelector("form").addEventListener("submit", (e) => { e.preventDefault(); pick(); }); const want = new URLSearchParams(location.search).get("thuoc"), first = want && options.find((x) => x.dataset.p === `/thuoc/${want}/`); if (first) { input.value = first.value; open(first, false); }
 }
 
 // ------------------------------------------------------------------ WHO growth

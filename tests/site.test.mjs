@@ -60,3 +60,31 @@ test("trang cũ còn trong bộ đệm vẫn dùng được sau khi cập nhật
   const meta = JSON.parse(readFileSync(path.join(DIST, "search/meta.json"), "utf8")), build = JSON.parse(readFileSync(path.join(DIST, "build.json"), "utf8")); assert.equal(meta.version, build.version); assert.match(build.version, /^[0-9a-f]{10}$/);
   const page = html("benh/viem-phoi/"); assert.match(page, /assets\/app\.js\?v=[0-9a-f]{10}"/); assert.match(page, /assets\/site\.css\?v=[0-9a-f]{10}"/); assert.ok(readFileSync(path.join(DIST, "assets/app.js"), "utf8").includes(build.version));
 });
+
+// ------------------------------------------------------------ what a reader meets beside the text, and the pages that gather
+const DATASET = (f) => JSON.parse(readFileSync(path.join(DATA, f), "utf8"));
+test("kết quả chia nhóm: bài đúng tên đứng riêng, mỗi nhóm tối đa bốn mục, số đếm khớp", async () => {
+  const r = await engine.search("viêm phổi", { groups: 4 }), all = await find("viêm phổi"); assert.equal(r.best.u, "/benh/viem-phoi/"); assert.ok(r.best.parts.some((x) => x.u.endsWith("#pharm")));
+  assert.deepEqual(r.groups.map((g) => g.key).slice(0, 5), ["benh", "dau-hieu", "thuoc", "luu-do", "huong-dan"]); assert.ok(r.groups.every((g) => g.items.length && g.items.length <= 4 && g.items.length <= g.total && g.items.every((i) => g.cats.includes(i.cat)))); assert.equal(r.groups.reduce((n, g) => n + g.total, 0), all.total); assert.ok(!r.groups.find((g) => g.key === "benh").items.some((i) => i.u.startsWith("/benh/viem-phoi/#")));
+});
+test("nhóm tiếp cận gồm triệu chứng và lưu đồ chẩn đoán; lọc theo nhóm giữ cả hai", async () => { const r = await find("ho", { cat: "dau-hieu" }); assert.ok(r.items.every((i) => ["dau-hieu", "tiep-can"].includes(i.cat))); const s = await find("tiếp cận trẻ ho sốt", { cat: "dau-hieu" }); assert.ok(s.items.some((i) => i.cat === "tiep-can")); });
+test("tìm được phác đồ, hướng dẫn, thuốc, công cụ theo tên trong gợi ý", async () => { const has = async (q, cat) => assert.ok((await engine.suggest(q, 10)).some((x) => x.c === cat), `${q} → ${cat}`); await has("cắt cơn co giật", "luu-do"); await has("parac", "thuoc"); await has("khoảng trống anion", "cong-cu"); await has("hen ph", "benh"); });
+test("mọi hình, lưu đồ, bảng của danh mục đứng trong bài, được đánh số và có trong mục lục", () => {
+  const v = DATASET("visuals.json"), pics = v.filter((x) => x.type === "IMAGE"); assert.ok(pics.length > 150 && v.length > 400);
+  for (const x of v.filter((_, i) => i % 7 === 0)) { const h = readFileSync(["benh", "chu-de"].map((k) => path.join(DIST, k, x.article_id, "index.html")).find(existsSync), "utf8"), id = `hinh-${x.visual_id.split("/")[1]}`; assert.ok(h.includes(`id="${id}" data-kind="${x.type}"`), x.visual_id); assert.match(h, new RegExp(`<a href="#${id}"><span class="muted">(Hình|Lưu đồ|Bảng|Biểu đồ) \\d+</span>`)); }
+  const k = html("benh/benh-kawasaki/"), fig = k.slice(k.indexOf('id="hinh-da-niem-mac"'), k.indexOf("</figure>", k.indexOf('id="hinh-da-niem-mac"'))); for (const s of ["Hình 1.", "Nguồn:", "CC-BY-4.0", "chưa có bác sĩ duyệt", "width=", "loading=\"lazy\""]) assert.ok(fig.includes(s), s); assert.ok(k.indexOf('id="lam-sang"') < k.indexOf('id="hinh-da-niem-mac"') && k.indexOf('id="hinh-da-niem-mac"') < k.indexOf('id="chan-doan"'));
+  const near = pics.filter((x) => x.after); assert.ok(near.length > 80); for (const x of near) assert.match(html(`${existsSync(path.join(DIST, "benh", x.article_id)) ? "benh" : "chu-de"}/${x.article_id}/`), new RegExp(`href="#hinh-${x.visual_id.split("/")[1]}">\\(Hình \\d+\\)</a>`), x.visual_id);
+});
+test("biểu đồ tự dựng đúng con số của phát biểu và có nguồn", () => { const h = html("benh/truot-chom-xuong-dui/"), i = h.indexOf('id="hinh-vi-tri-dau"'), f = h.slice(i, h.indexOf("</figure>", i)); for (const s of ["52%", "13,9%", 'width="52%"', 'class="cite"', "Nguồn: <a"]) assert.ok(f.includes(s), s); });
+test("mỗi chuyên khoa có đủ các phần mà dữ liệu cho phép, không có liên kết trống", () => {
+  for (const s of DATASET("specialties.json")) { const h = html(`chuyen-khoa/${s.slug}/`); assert.ok(h.includes('id="tong-quan"'), s.slug); assert.ok(h.includes('id="huong-dan"') || h.includes('id="nghien-cuu"'), s.slug); }
+  const h = html("chuyen-khoa/ho-hap-nhi/"); for (const k of ["tong-quan", "benh", "trieu-chung", "chan-doan", "xet-nghiem", "dieu-tri", "thuoc", "huong-dan", "nghien-cuu"]) assert.ok(h.includes(`<section class="sec" id="${k}">`), k); const n = DATASET("report.json").specialties.length; assert.equal(n, 40);
+});
+test("trang chủ gọn, không tự nhận là được xem nhiều; các trang gom có nội dung thật", () => {
+  const h = html("/"); assert.ok(h.length < 30_000, String(h.length)); assert.ok(!/xem nhiều|phổ biến nhất/i.test(h)); for (const p of ["cap-cuu", "trieu-chung", "tieu-chuan", "so-sanh", "cong-cu"]) assert.ok(html(`${p}/`).length > 8_000, p); assert.ok(html("tieu-chuan/").includes("Phân loại, mức độ nặng")); assert.ok(html("cong-cu/khoang-trong-anion/").includes("Anion gap (AG) = Na+"));
+});
+test("số trên trang chủ đúng với dữ liệu: bài tổng quan, thuốc, lưu đồ và bảng", () => {
+  const h = html("").replace(/<[^>]+>/g, " ").replace(/\s+/g, " "), topics = readdirSync(path.join(DATA, "topics")).map((f) => JSON.parse(readFileSync(path.join(DATA, "topics", f), "utf8")));
+  const shown = (w) => Number(new RegExp(`([\\d .]+) ${w}`).exec(h)?.[1].replace(/\D/g, "")); assert.equal(shown("bài tổng quan"), topics.filter((t) => t.article).length); assert.equal(shown("thuốc, liều có nguồn"), readdirSync(path.join(DATA, "drugs")).length);
+  assert.equal(shown("lưu đồ và bảng"), topics.flatMap((t) => t.figures ?? []).filter((f) => f.kind !== "CHART").length);
+});

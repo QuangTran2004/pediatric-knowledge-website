@@ -2,23 +2,13 @@
 // The words are the checked statements themselves, so nothing can be said here that has no source, and none of them can go missing.
 import { fold } from "../client/text.js";
 import { docPath, drugPath } from "./data.mjs";
-import { PLACE, drawFigure } from "./figure.mjs";
+import { drawFigure } from "./figure.mjs";
 import { cls, day, esc, int } from "./html.mjs";
+import { PARTS, figureKeys } from "./parts.mjs";
+import { drawPicture, number, pointer, tag, visualAnchor } from "./visuals.mjs";
 
-/** The headings of the article and the kinds of statement under each. */
-export const PARTS = [
-  ["dinh-nghia", "Định nghĩa và phân loại", ["definition", "classification"]],
-  ["dich-te", "Dịch tễ học", ["epidemiology"]],
-  ["nguyen-nhan", "Nguyên nhân và yếu tố nguy cơ", ["etiology", "risk", "genetics"]],
-  ["sinh-ly-benh", "Sinh lý bệnh", ["anatomy", "physiology", "development", "pathogenesis", "pathophysiology", "molecular"]],
-  ["lam-sang", "Biểu hiện lâm sàng", ["clinical", "symptoms", "signs", "age_presentation"]],
-  ["chan-doan", "Đánh giá và chẩn đoán", ["history", "workup", "criteria", "labs", "imaging", "histology"]],
-  ["phan-biet", "Chẩn đoán phân biệt", ["differential"]],
-  ["dieu-tri", "Điều trị", ["treatment_goals", "nonpharm", "pharm", "procedure", "monitoring", "discharge"]],
-  ["tien-luong", "Biến chứng và tiên lượng", ["complications", "prognosis", "recurrence", "longterm"]],
-  ["du-phong", "Theo dõi và dự phòng", ["followup", "prevention"]],
-  ["cap-nhat", "Cập nhật và vấn đề còn tranh luận", ["latest", "controversies", "gaps"]],
-];
+export { PARTS };
+
 /** Where several authorities speak, each keeps its own paragraph or list; their advice is never run together. */
 const BY_SOURCE = new Set(["classification", "criteria", "workup", "labs", "imaging", "admission", "treatment_goals", "nonpharm", "pharm", "procedure", "monitoring", "discharge", "followup", "prevention", "warning"]);
 const GUIDE = (d) => ["MOH_NATIONAL", "NATIONAL_CONSENSUS", "INTL_GUIDELINE", "HOSPITAL_PROTOCOL"].includes(d.class) || ["GUIDELINE", "CONSENSUS"].includes(d.type);
@@ -30,7 +20,7 @@ const VN_FIRST = new Set(["admission", "treatment_goals", "nonpharm", "pharm", "
 const stop = (s) => (/[.!?…:]$/.test(s.trim()) ? s.trim() : `${s.trim()}.`);
 const chunk = (xs, n) => { const out = []; let w = 0; for (const x of xs) { if (!out.length || w > n) { out.push([]); w = 0; } out.at(-1).push(x); w += x.text.split(" ").length; } return out; };
 
-export function composeArticle(t, data, S, { doseText }) {
+export function composeArticle(t, data, S, { doseText, images }) {
   const { a, out } = S, claims = t.claims ?? [], byKey = new Map(claims.map((c) => [c.key, c])), by = new Map(); for (const c of claims) by.set(c.section, [...(by.get(c.section) ?? []), c]);
   const refs = new Map(), used = new Map();
   const ref = (id, part) => { if (!refs.has(id)) { refs.set(id, refs.size + 1); used.set(id, new Set()); } if (part) used.get(id).add(part); return refs.get(id); };
@@ -42,23 +32,37 @@ export function composeArticle(t, data, S, { doseText }) {
   const run = (cs, part) => cs.map((c, i) => `${c.warning ? `<strong class="w">${esc(stop(c.text))}</strong>` : esc(stop(c.text))}${cs[i + 1]?.doc === c.doc && cs[i + 1]?.page === c.page ? "" : cite(c, part)}`).join(" ");
   const from = (id) => { const d = data.doc.get(id); return `<span class="by">${a(docPath(data, d), esc(who(d)))}${when(d) ? ` (${when(d)})` : ""}</span>`; };
 
+  // pictures, charts, flowcharts and tables, each by the place the source gives it: the opening of a heading, or beside a statement
+  const titles = new Map(), drawn = new Map((t.figures ?? []).map((f) => [f.id, f])), opening = new Map(), beside = new Map(), refsAt = new Map();
+  const markFig = (cs) => mark(cs, "Lưu đồ, bảng, biểu đồ"), put = (m, k, x) => m.set(k, [...(m.get(k) ?? []), x]);
+  for (const v of data.visualsOf.get(t.slug) ?? []) {
+    const id = v.visual_id.slice(t.slug.length + 1), anchor = visualAnchor(id), f = drawn.get(id); titles.set(anchor, v.title);
+    const draw = () => (v.type === "IMAGE" ? drawPicture(v, { data, S, images }) : drawFigure(f, { data, S, byKey: (k) => data.claim.get(k), mark: markFig, label: data.labels.figure_kind[f.kind] }));
+    if (PARTS.some(([p]) => p === v.section_id)) put(opening, v.section_id, { type: v.type, draw }); else put(beside, v.section_id, { after: v.after, draw, anchor });
+    // the paragraph that rests on the same statement points to the figure
+    const own = v.after ?? (f ? [...figureKeys(f)].find((k) => byKey.has(k) && PARTS.some(([p, , ks]) => p === v.section_id && ks.includes(byKey.get(k).section))) : null); if (own) put(refsAt, own, anchor);
+  }
+  const point = (cs) => [...new Set(cs.flatMap((c) => refsAt.get(c.key) ?? []))].map(pointer).join("");
   const section = (key, part) => {
     const all = by.get(key) ?? []; if (!all.length) return "";
     const placed = (t.article?.[key] ?? []).map((p) => p.map((k) => byKey.get(k)).filter((c) => c && c.section === key)).filter((p) => p.length), taken = new Set(placed.flat().map((c) => c.key)), rest = all.filter((c) => !taken.has(c.key));
+    const figs = [...(beside.get(key) ?? [])]; beside.delete(key);
+    /** What stands next to these statements, straight after them. */
+    const next = (cs) => { const ks = new Set(cs.map((c) => c.key)), here = figs.filter((f) => f.after && ks.has(f.after)); for (const f of here) figs.splice(figs.indexOf(f), 1); return here.map((f) => f.draw()).join(""); };
     if (VN_FIRST.has(key)) placed.sort((x, y) => rank(x[0]) - rank(y[0]));
     // guidance names its author where it begins, so that a hospital protocol or foreign advice is never read as national policy
-    let said = null; const html = placed.map((p) => { const one = VN_FIRST.has(key) && p.every((c) => c.doc === p[0].doc) && rank(p[0]) <= 4 ? p[0].doc : null, by = one && one !== said ? `${from(one)}. ` : ""; said = one; return `<p>${by}${run(p, part)}</p>`; });
+    let said = null; const html = placed.map((p) => { const one = VN_FIRST.has(key) && p.every((c) => c.doc === p[0].doc) && rank(p[0]) <= 4 ? p[0].doc : null, by = one && one !== said ? `${from(one)}. ` : ""; said = one; return `<p>${by}${run(p, part)}${point(p)}</p>${next(p)}`; });
     const groups = new Map(); for (const c of rest) groups.set(c.doc, [...(groups.get(c.doc) ?? []), c]);
-    if (rest.length && BY_SOURCE.has(key) && (groups.size > 1 || placed.length || rest.length > 3)) for (const [id, cs] of groups) html.push(cs.length > 2 ? `<p class="lead-in">${from(id)}</p><ul>${cs.map((c) => `<li>${run([c], part)}</li>`).join("")}</ul>` : `<p>${from(id)}. ${run(cs, part)}</p>`);
-    else for (const p of chunk(rest, 85)) html.push(`<p>${run(p, part)}</p>`);
-    return html.join("");
+    if (rest.length && BY_SOURCE.has(key) && (groups.size > 1 || placed.length || rest.length > 3)) for (const [id, cs] of groups) html.push((cs.length > 2 ? `<p class="lead-in">${from(id)}</p><ul>${cs.map((c) => `<li>${run([c], part)}${point([c])}</li>`).join("")}</ul>` : `<p>${from(id)}. ${run(cs, part)}${point(cs)}</p>`) + next(cs));
+    else for (const p of chunk(rest, 85)) html.push(`<p>${run(p, part)}${point(p)}</p>${next(p)}`);
+    return html.join("") + figs.map((f) => f.draw()).join("");
   };
 
-  const parts = [], toc = [], add = (id, title, html) => { if (!html) return; toc.push([id, title]); parts.push({ id, title, html }); };
+  const parts = [], add = (id, title, html, subs = []) => { if (html) parts.push({ id, title, html, subs }); };
   /** Every statement of a heading again, short, with its exact place and, where the licence allows, the original sentence. */
   const trace = (cs) => `<details class="more trace noprint"><summary>Câu gốc và vị trí trong nguồn (${int(cs.length)})</summary><ul>${cs.map((c) => { const d = data.doc.get(c.doc), grade = [c.strength ? `Độ mạnh khuyến cáo: ${data.labels.strength[c.strength]}${c.strength_original ? ` (“${esc(c.strength_original)}”)` : ""}` : "", c.certainty ? `Độ chắc chắn của bằng chứng: ${data.labels.certainty[c.certainty]}${c.certainty_basis ? ` (${esc(c.certainty_basis)})` : ""}` : ""].filter(Boolean).join(". "); return `<li><p>${esc(c.text.length > 110 ? `${c.text.slice(0, 104).trimEnd()}…` : c.text)} <a href="#tl-${ref(c.doc)}">[${ref(c.doc)}]</a></p>${c.quote ? `<blockquote class="quote" lang="${c.quote_lang ?? "vi"}">${esc(c.quote)}</blockquote>` : ""}<p class="small muted">${esc(c.locator)}${c.page ? ` · ${a(docPath(data, d, c.page), `trang ${c.page}`)}` : ""}${c.quote ? "" : ". Nguồn giữ bản quyền nên không đăng lại câu gốc"}${c.scanned ? ". Chữ nhận dạng từ bản quét, có thể sai chính tả" : ""}${grade ? `. ${grade}` : ""}${c.reviewer ? `. Bác sĩ đã duyệt: ${esc(c.reviewer)}` : ""}</p></li>`; }).join("")}</ul></details>`;
 
-  const figures = [], draw = (id, at) => (t.figures ?? []).filter((f) => PLACE[f.kind][0] === id && PLACE[f.kind][1] === at).map((f) => { figures.push([`hinh-${f.id}`, f.title]); return drawFigure(f, { data, S, byKey: (k) => data.claim.get(k), mark: (cs) => mark(cs, "Lưu đồ, bảng"), label: data.labels.figure_kind[f.kind] }); }).join("");
+  const open = (id) => { const fs = opening.get(id) ?? []; opening.delete(id); return fs.sort((x, y) => (x.type === "IMAGE") - (y.type === "IMAGE")).map((f) => f.draw()).join(""); };
   const lead = (...ks) => { for (const k of ks) { const c = t.article?.[k]?.[0]?.map((x) => byKey.get(x)).find(Boolean) ?? by.get(k)?.[0]; if (c) return c; } };
   /** The first advice of the highest-ranking source; what holds for the newborn only does not speak for a disease of all ages. */
   const newborn = /sơ sinh|đẻ non/i, best = (...ks) => ks.flatMap((k) => { const placed = (t.article?.[k] ?? []).flat().map((x) => byKey.get(x)).filter(Boolean); return [...placed, ...(by.get(k) ?? []).filter((c) => !placed.includes(c))]; }).map((c, i) => [c, rank(c) + (newborn.test(c.text) && !newborn.test(t.name_vi ?? "") && t.specialties?.[0] !== "so-sinh" ? 4 : 0), i]).sort((x, y) => x[1] - y[1] || x[2] - y[2])[0]?.[0];
@@ -73,9 +77,11 @@ export function composeArticle(t, data, S, { doseText }) {
     add(warn ? "warning" : "nhap-vien", T, `<div class="redflag article">${warn ? `<div>${adm ? "<h3>Dấu hiệu nguy hiểm</h3>" : ""}${items(warn)}</div>` : ""}${adm ? `<div id="admission">${warn ? "<h3>Chỉ định nhập viện, chuyển tuyến</h3>" : ""}${section("admission", T)}</div>` : ""}</div>${trace([...(warn ?? []), ...(adm ?? [])])}`); }
   add("phac-do", "Hướng dẫn và phác đồ áp dụng", guidance());
   for (const [id, title, keys] of PARTS) {
-    const have = keys.filter((k) => by.has(k)), top = draw(id, 0);
-    if (!have.length) { const all = top + draw(id, 1); if (all) add(id, title, all); continue; }
-    add(id, title, `${top}<div class="prose article">${have.map((k) => `<div id="${k}">${have.length > 1 || (title !== data.section.get(k)?.vi && !(id === "dinh-nghia" && k === "definition")) ? `<h3>${esc(data.section.get(k)?.vi ?? k)}</h3>` : ""}${section(k, title)}</div>`).join("")}${id === "dieu-tri" ? doses() : ""}</div>${draw(id, 1)}${id === "dinh-nghia" ? orphanet : ""}${trace(have.flatMap((k) => by.get(k)))}`);
+    const have = keys.filter((k) => by.has(k)), top = open(id);
+    if (!have.length) { if (top) add(id, title, top); continue; }
+    // a subheading that only repeats the heading above it is left out
+    const subs = have.map((k, i) => [k, (data.section.get(k)?.vi ?? k) === title && !i ? null : have.length > 1 || !(id === "dinh-nghia" && k === "definition") ? (data.section.get(k)?.vi ?? k) : null]);
+    add(id, title, `<div class="prose article">${top}${subs.map(([k, h]) => `<div id="${k}">${h ? `<h3>${esc(h)}</h3>` : ""}${section(k, title)}</div>`).join("")}${id === "dieu-tri" ? doses() : ""}</div>${id === "dinh-nghia" ? orphanet : ""}${trace(have.flatMap((k) => by.get(k)))}`, subs.filter(([, h]) => h));
   }
   /** Which guidance exists for this disease: from Vietnam first, each with its issuer, year and validity, and a plain word when there is none. */
   function guidance() {
@@ -93,7 +99,8 @@ export function composeArticle(t, data, S, { doseText }) {
     const names = [t.name_vi, ...(t.synonyms_vi ?? [])].filter((x) => x && x.length > 3).map((x) => ` ${fold(x)} `), rows = [];
     for (const d of data.drugs) for (const x of d.doses ?? []) if (names.some((n) => ` ${fold(x.indication).replace(/[^a-z0-9]+/g, " ")} `.includes(n))) rows.push([d, x]);
     if (!rows.length) return "";
-    return `<div id="lieu-thuoc"><h3>Liều thuốc đã đối chiếu</h3><div class="tablewrap" tabindex="0" role="region" aria-label="Liều thuốc"><table class="table"><thead><tr><th>Thuốc</th><th>Chỉ định, tuổi</th><th>Liều</th><th>Tối đa</th></tr></thead><tbody>${rows.slice(0, 14).map(([d, x]) => `<tr><th scope="row">${a(drugPath(d), esc(d.name_vi))}</th><td>${esc(x.indication)}. <span class="muted">${esc(x.age)}</span></td><td><strong>${esc(doseText(x))}</strong>, ${esc(x.route)}${x.per_day_min !== undefined ? `, ${x.per_day_min}${x.per_day_max && x.per_day_max !== x.per_day_min ? `–${x.per_day_max}` : ""} lần/ngày` : ""}${cite(x, "Điều trị")}</td><td>${esc(x.max_note)}</td></tr>`).join("")}</tbody></table></div>${rows.length > 14 ? `<p class="small">${a(`/tim-kiem/?q=${encodeURIComponent(t.name_vi)}&loai=thuoc`, `Xem cả ${int(rows.length)} dòng liều`)}</p>` : ""}</div>`;
+    titles.set("bang-lieu-thuoc", "Liều thuốc đã đối chiếu");
+    return `<div id="lieu-thuoc"><h3>Liều thuốc đã đối chiếu</h3><figure class="tab" id="bang-lieu-thuoc" data-kind="TABLE"><figcaption><strong>${tag("bang-lieu-thuoc")}.</strong> Liều thuốc có dẫn nguồn cho ${esc((t.name_vi ?? t.name_en).toLowerCase())}</figcaption><div class="tablewrap" tabindex="0" role="region" aria-label="Liều thuốc"><table class="table"><thead><tr><th>Thuốc</th><th>Chỉ định, tuổi</th><th>Liều</th><th>Tối đa</th></tr></thead><tbody>${rows.slice(0, 14).map(([d, x]) => `<tr><th scope="row">${a(drugPath(d), esc(d.name_vi))}</th><td>${esc(x.indication)}. <span class="muted">${esc(x.age)}</span></td><td><strong>${esc(doseText(x))}</strong>, ${esc(x.route)}${x.per_day_min !== undefined ? `, ${x.per_day_min}${x.per_day_max && x.per_day_max !== x.per_day_min ? `–${x.per_day_max}` : ""} lần/ngày` : ""}${cite(x, "Điều trị")}</td><td>${esc(x.max_note)}</td></tr>`).join("")}</tbody></table></div></figure>${rows.length > 14 ? `<p class="small">${a(`/tim-kiem/?q=${encodeURIComponent(t.name_vi)}&loai=thuoc`, `Xem cả ${int(rows.length)} dòng liều`)}</p>` : ""}</div>`;
   }
   const key = claims.filter((c) => c.warning && !["warning", "admission"].includes(c.section)); if (key.length > 1) add("diem-thuc-hanh", "Điểm thực hành quan trọng", `<div class="prose article"><ul>${key.slice(0, 10).map((c) => `<li>${esc(stop(c.text))}${cite(c, "Điểm thực hành")}</li>`).join("")}</ul></div>`);
 
@@ -106,6 +113,7 @@ export function composeArticle(t, data, S, { doseText }) {
     }).join("")}</ol>`;
   };
   const missing = PARTS.slice(0, 10).filter(([, , ks]) => !ks.some((k) => by.has(k))).map(([, title]) => title.toLowerCase());
-  return { parts, toc, figures, references, missing, words: claims.reduce((n, c) => n + c.text.split(" ").length, 0) };
+  const lost = [...opening.keys(), ...beside.keys()]; if (lost.length) throw new Error(`${t.slug}: hình không có chỗ trong bài (${lost.join(", ")})`);
+  return { parts, titles, number, references, refs, missing, words: claims.reduce((n, c) => n + c.text.split(" ").length, 0) };
 }
 export const articleHeading = (n, title, more = "") => `<div class="${cls("arthead", more && "sechead")}"><h2><span class="num" aria-hidden="true">${n}</span>${title}</h2>${more}</div>`;

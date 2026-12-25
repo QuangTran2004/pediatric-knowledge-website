@@ -17,7 +17,7 @@ Kho này gộp dữ liệu từ nhiều nguồn, mỗi nguồn theo giấy phép
 
 Phông chữ: Be Vietnam Pro, Source Serif 4 và Ephesis, giấy phép SIL OFL 1.1 (`site/assets/fonts`). Thư viện tìm kiếm: MiniSearch, giấy phép MIT.
 
-Hình được thu nhỏ và đổi định dạng, không sửa nội dung. Hình có điều khoản "không phái sinh" chỉ được dẫn liên kết.
+Hình được thu nhỏ và đổi định dạng, không sửa nội dung. Hình đặt trong bài có tên và chú thích tiếng Việt do trang này soạn theo chú thích gốc, kèm liên kết tới chú thích gốc. Với hình theo giấy phép có điều khoản "chia sẻ tương tự" (CC BY-SA, CC BY-NC-SA), chú thích tiếng Việt cũng theo cùng giấy phép đó. Lưu đồ, bảng phác đồ và biểu đồ do trang này tự dựng. Hình có điều khoản "không phái sinh" chỉ được dẫn liên kết.
 
 Mã nguồn trong `site/`, `scripts/`, `tests/`: tác giả chưa chọn giấy phép dùng lại.
 

@@ -5,7 +5,9 @@ export const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "
 export const cls = (...c) => c.filter(Boolean).join(" ");
 /** Exact words of the Owner. Never changed, translated, shortened or removed. */
 export const DEDICATION = "Dành tặng em yêu ĐTL 🖤";
-export const NAV = [["/", "Trang chủ"], ["/chuyen-khoa/", "Chuyên khoa"], ["/benh/", "Bệnh"], ["/thuoc/", "Thuốc"], ["/luu-do/", "Lưu đồ"], ["/huong-dan/", "Hướng dẫn"], ["/xet-nghiem/", "Xét nghiệm"], ["/tai-lieu/", "Tài liệu tham khảo"], ["/gioi-thieu/", "Giới thiệu"]];
+/** The six ways in, always in sight; the rest one click away. */
+export const NAV = [["/chuyen-khoa/", "Chuyên khoa"], ["/benh/", "Bệnh học"], ["/thuoc/", "Thuốc"], ["/luu-do/", "Phác đồ"], ["/huong-dan/", "Hướng dẫn"], ["/cong-cu/", "Công cụ"]];
+export const MORE = [["/cap-cuu/", "Cấp cứu"], ["/trieu-chung/", "Triệu chứng"], ["/tieu-chuan/", "Tiêu chuẩn chẩn đoán"], ["/so-sanh/", "So sánh hướng dẫn"], ["/xet-nghiem/", "Xét nghiệm"], ["/hinh-anh/", "Hình ảnh"], ["/benh-hiem/", "Bệnh hiếm"], ["/tai-lieu/", "Tài liệu tham khảo"], ["/thuat-ngu/", "Từ điển thuật ngữ"], ["/da-luu/", "Đã lưu, đã xem"], ["/gioi-thieu/", "Giới thiệu"]];
 export const day = (d) => (!d ? "" : /^\d{4}-\d{2}(-\d{2})?$/.test(d) ? d.split("-").reverse().join("/") : d);
 export const int = (n) => new Intl.NumberFormat("vi-VN").format(n);
 /** Clinical values: thousands set apart by a space, because "1.500" reads as one and a half next to sources that write decimals with a dot. */
@@ -16,11 +18,10 @@ export function makeSite(data, o) {
   const base = o.base.replace(/\/$/, ""), url = (p) => (/^(https?:|#|mailto:)/.test(p) ? p : base + p);
   const a = (p, label, attrs = "") => `<a href="${esc(url(p))}"${attrs}>${label}</a>`;
   const out = (href, label, c = "") => (/^https?:\/\//.test(href ?? "") ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer"${c ? ` class="${c}"` : ""}>${label}</a>` : "");
-  const searchBox = (big) => `<form class="search" role="search" action="${url("/tim-kiem/")}" data-suggest><input class="input" type="search" name="q" autocomplete="off" spellcheck="false" aria-label="Tìm bệnh, thuốc, triệu chứng, hướng dẫn, PMID hoặc DOI" placeholder="${big ? "Tìm bệnh, thuốc, triệu chứng, hướng dẫn…" : "Tìm trong thư viện"}"${big ? " autofocus" : ""}><button class="btn btn-main">Tìm</button></form>`;
+  const searchBox = (big) => `<form class="search" role="search" action="${url("/tim-kiem/")}" data-suggest><input class="input" type="search" name="q" autocomplete="off" spellcheck="false" aria-label="Tìm bệnh, thuốc, triệu chứng, hướng dẫn, PMID hoặc DOI" placeholder="${big ? "Tìm bệnh, thuốc, triệu chứng, phác đồ…" : "Tìm bệnh, thuốc, triệu chứng…"}"${big ? " autofocus" : ""}><button class="btn btn-main">Tìm</button></form>`;
   /** body is ready HTML; title and description are text. */
-  function page({ path, title, description, body, script, wide, hero, noindex }) {
-    const here = NAV.filter(([h]) => (h === "/" ? path === "/" : path.startsWith(h))).map(([h]) => h)[0] ?? (/^\/(benh-hiem|dau-hieu|chu-de)\//.test(path) ? "/benh/" : null);
-    const links = NAV.map(([h, l]) => a(h, l, h === here ? ' aria-current="page"' : "")).join("");
+  function page({ path, title, description, body, script, wide, hero, noindex, reader }) {
+    const here = [...NAV, ...MORE].filter(([h]) => path.startsWith(h)).map(([h]) => h)[0] ?? (/^\/chu-de\//.test(path) ? "/benh/" : /^\/dau-hieu\//.test(path) ? "/trieu-chung/" : null), list = (xs) => xs.map(([h, l]) => a(h, l, h === here ? ' aria-current="page"' : "")).join("");
     const full = path === "/" ? "PEDIATRIC KNOWLEDGE: tra cứu Nhi khoa có nguồn" : `${title} | PEDIATRIC KNOWLEDGE`;
     return `<!doctype html>
 <html lang="vi" data-base="${esc(base)}">
@@ -30,16 +31,16 @@ export function makeSite(data, o) {
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>${esc(full)}</title><meta name="description" content="${esc(description ?? title)}">${noindex ? '<meta name="robots" content="noindex">' : ""}
 ${o.origin ? `<link rel="canonical" href="${esc(o.origin + url(path))}">` : ""}<link rel="icon" href="${url("/assets/icon.svg")}" type="image/svg+xml">
-<link rel="stylesheet" href="${url(`/assets/${o.css}`)}"><script type="module" src="${url(`/assets/${o.js}`)}"></script>${script ? `<script type="module" src="${url(`/assets/${o.tools}`)}"></script>` : ""}
+<link rel="stylesheet" href="${url(`/assets/${o.css}`)}"><script type="module" src="${url(`/assets/${o.js}`)}"></script>${reader ? `<script type="module" src="${url(`/assets/${o.reader}`)}"></script>` : ""}${script ? `<script type="module" src="${url(`/assets/${o.tools}`)}"></script>` : ""}<script src="${url(`/assets/${o.pre}`)}"></script>
 </head>
 <body>
 <a class="skip" href="#noi-dung">Tới nội dung chính</a>
-<header class="head"><div class="wrap"><a class="brand" href="${url("/")}">${LOGO}<span>PEDIATRIC KNOWLEDGE</span></a><nav class="nav" aria-label="Danh mục chính">${links}</nav><details class="menu"><summary class="btn btn-sm">Danh mục</summary><nav aria-label="Danh mục">${links}</nav></details></div></header>
-${hero ?? (path === "/tim-kiem/" ? "" : `<div class="bar noprint"><div class="wrap">${searchBox(false)}</div></div>`)}
+<header class="head"><div class="wrap"><a class="brand" href="${url("/")}">${LOGO}<span>PEDIATRIC KNOWLEDGE</span></a>${hero || path === "/tim-kiem/" ? "" : searchBox(false)}<nav class="nav" aria-label="Danh mục chính">${list(NAV)}</nav><details class="menu"><summary class="btn btn-sm"><span class="few">Danh mục</span><span class="many">Thêm</span></summary><nav aria-label="Danh mục"><div class="first">${list(NAV)}</div>${list(MORE)}</nav></details><button type="button" class="icon i-theme" data-theme-toggle aria-label="Đổi nền sáng, tối" title="Đổi nền sáng, tối"></button></div></header>
+${hero ?? ""}
 <main id="noi-dung"><div class="${cls("wrap", wide && "wide")}">
 ${body}
 </div></main>
-<footer class="foot"><p class="small muted">Tài liệu tra cứu dành cho học tập và tham khảo. Không thay thế khám bệnh, đánh giá lâm sàng, tờ hướng dẫn sử dụng thuốc được phê duyệt và chỉ định của bác sĩ. Chưa có bác sĩ nào duyệt nội dung.</p><nav aria-label="Chân trang">${a("/gioi-thieu/", "Phương pháp và giới hạn")}${a("/gioi-thieu/#ban-quyen", "Nguồn và bản quyền")}${a("/thuat-ngu/", "Từ điển thuật ngữ")}${a("/hinh-anh/", "Thư viện hình ảnh")}${a("/cong-cu/", "Công cụ tính")}${o.repo ? out(`${o.repo}/issues`, "Báo lỗi nội dung") : ""}</nav>
+<footer class="foot"><p class="small muted">Tài liệu tra cứu dành cho học tập và tham khảo. Không thay thế khám bệnh, đánh giá lâm sàng, tờ hướng dẫn sử dụng thuốc được phê duyệt và chỉ định của bác sĩ. Chưa có bác sĩ nào duyệt nội dung.</p><nav aria-label="Chân trang">${a("/gioi-thieu/", "Phương pháp và giới hạn")}${a("/gioi-thieu/#ban-quyen", "Nguồn và bản quyền")}${a("/thuat-ngu/", "Từ điển thuật ngữ")}${a("/hinh-anh/", "Thư viện hình ảnh")}${o.repo ? out(`${o.repo}/issues`, "Báo lỗi nội dung") : ""}</nav>
 <p lang="vi" translate="no" class="dedication notranslate" data-testid="dedication">${DEDICATION}</p></footer>
 </body>
 </html>

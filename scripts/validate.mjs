@@ -1,9 +1,10 @@
 // The gate before publication. Any problem ends with an error, and the deployment does not run.
-// Usage: node scripts/validate.mjs [--data dir] [--images dir] [--dist dir] [--skip-dist]
+// Usage: node scripts/validate.mjs [--data dir] [--images dir] [--dist dir] [--examples file] [--skip-dist]
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { PARTS, figureKeys, visualType } from "../site/lib/parts.mjs";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))), arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return path.resolve(i > 0 ? process.argv[i + 1] : path.join(ROOT, d)); };
 const DATA = arg("data", "data"), IMAGES = arg("images", "images"), DIST = arg("dist", "dist"), DEDICATION = "Dành tặng em yêu ĐTL 🖤", MB = 1024 * 1024, LIMIT = 900 * MB, WISH = 500 * MB;
@@ -57,10 +58,28 @@ for (const t of topics) { const ids = new Set(); for (const f of t.figures ?? []
   const at = `${t.slug}/${f.id}`, targets = new Set(), jumps = []; drawings++; if (ids.has(f.id)) bad("hai lưu đồ cùng tên", at); ids.add(f.id); if (!KINDS[f.kind] || !f.title || !f.for || !/^\d{4}-\d{2}-\d{2}$/.test(f.updated ?? "")) bad("lưu đồ thiếu loại, tên, đối tượng hoặc ngày", at);
   const piece = (text, keys, own = true) => { boxes++; const cs = (keys ?? []).map((k) => said.get(k)); if (own && !cs.length) bad("ô lưu đồ không có nguồn", `${at}: ${text}`); if (cs.some((c) => !c)) return bad("ô lưu đồ dựa vào phát biểu không có", `${at}: ${text}`); const have = new Set(cs.flatMap((c) => nums(c.text))); for (const n of nums(text)) if (!have.has(n)) bad("số trong lưu đồ không có trong phát biểu", `${at}: ${n} (${text})`); };
   const walk = (xs) => xs.forEach((s) => { if (s.go) return void jumps.push(s.go); if (s.id) targets.add(s.id); piece(s.t, s.c); for (const i of s.list ?? []) piece(i.t, i.c); if (s.if && s.if.length < 2) bad("câu hỏi trong lưu đồ chỉ có một nhánh", at); for (const b of s.if ?? []) { piece(b.a, [...(b.c ?? []), ...(s.c ?? [])]); if (!b.then?.length) bad("nhánh lưu đồ trống", `${at}: ${b.a}`); else walk(b.then); } });
-  if (f.flow) walk(f.flow); else if (f.rows?.length) for (const r of f.rows) { if (r.length !== f.cols.length) bad("bảng phác đồ lệch cột", at); for (const c of r) for (const i of c) piece(i.t, i.c); } else bad("lưu đồ trống", at);
+  if (f.flow) walk(f.flow); else if (f.rows?.length) for (const r of f.rows) { if (r.length !== f.cols.length) bad("bảng phác đồ lệch cột", at); for (const c of r) for (const i of c) piece(i.t, i.c); } else if (f.bars?.length > 2 && f.unit) for (const b of f.bars) piece(`${b.t}: ${b.v} ${f.unit}`, b.c); else bad("lưu đồ trống", at);
   for (const j of jumps) if (!targets.has(j)) bad("lưu đồ chuyển tới ô không có", `${at} → ${j}`);
 } }
 if ((manifest.counts.figures ?? 0) !== drawings) bad("số bản ghi lệch manifest", `lưu đồ: ${drawings} ≠ ${manifest.counts.figures}`); if (manifest.counts.figures_withheld) warnings.push(`${manifest.counts.figures_withheld} lưu đồ bị giữ lại vì phát biểu mà nó dựa vào không còn được đăng`);
+
+// ------------------------------------------------------------ 2d. what stands beside the text: every figure belongs to an article, to a heading of it, and to a source; every picture may be shown
+const visuals = read("visuals.json"), bySlug = new Map(topics.map((t) => [t.slug, t])), byImage = new Map(images.map((i) => [i.id, i])); unique("hình trong bài", visuals.map((v) => v.visual_id));
+const seenVisual = new Set(visuals.map((v) => v.visual_id)); for (const t of topics) for (const f of t.figures ?? []) if (!seenVisual.has(`${t.slug}/${f.id}`)) bad("lưu đồ không có trong danh mục hình", `${t.slug}/${f.id}`);
+for (const v of visuals) {
+  const t = bySlug.get(v.article_id), at = v.visual_id; if (!t) { bad("hình gắn bài không có", `${at} → ${v.article_id}`); continue; } if (!at.startsWith(`${v.article_id}/`)) bad("mã hình không khớp bài", at);
+  const have = new Set((t.claims ?? []).map((c) => c.section)), part = PARTS.find(([id]) => id === v.section_id); if (!(part ? v.type !== "IMAGE" || part[2].some((k) => have.has(k)) : have.has(v.section_id) && PARTS.some(([, , ks]) => ks.includes(v.section_id)))) bad("hình gắn mục không có", `${at} → ${v.section_id}`);
+  if (v.after && !(t.claims ?? []).some((c) => c.key === v.after && c.section === v.section_id)) bad("hình đứng cạnh câu không có", `${at} → ${v.after}`);
+  if (!v.title || !v.type || !/^\d{4}-\d{2}-\d{2}$/.test(v.updated ?? "")) bad("hình thiếu tên, loại hoặc ngày", at); for (const d of v.sources ?? []) if (!doc.has(d)) bad("hình dẫn tài liệu không có", `${at} → ${d}`);
+  if (v.type === "IMAGE") { const i = byImage.get(v.image), l = licenses.get(v.license); if (!i) bad("hình không có trong thư viện", `${at} → ${v.image}`); else if (!i.hosted || !l?.figure || i.license !== v.license) bad("hình trong bài chưa rõ quyền đăng lại", `${at} (${v.license ?? "không ghi"})`); if (!v.source_url || !v.author) bad("hình không có nguồn", at); if (!v.caption) bad("hình thiếu chú thích", at); if (existsSync(IMAGES) && !existsSync(path.join(IMAGES, `${v.image}.webp`))) bad("hình trong bài thiếu tệp", `${at} → ${v.image}.webp`); }
+  else { const f = (t.figures ?? []).find((x) => `${t.slug}/${x.id}` === at); if (!f) bad("danh mục có lưu đồ mà bài không có", at); else { if (visualType(f) !== v.type) bad("loại hình không khớp", at); if (!figureKeys(f).size || !v.sources?.length) bad("hình không có nguồn", at); } }
+}
+// ------------------------------------------------------------ 2e. shortcuts lead somewhere; calculators give the results worked out by hand
+const nav = read("navigation.json"); for (const x of [...nav.common, ...nav.recent, ...Object.values(nav.tools).flat()]) if (!slugs.has(x)) bad("lối tắt dẫn tới bài không có", x); for (const x of [...nav.guidelines, ...nav.abroad]) if (!doc.has(x)) bad("lối tắt dẫn tới tài liệu không có", x);
+let worked = 0; {
+  const { build: bundle } = await import("esbuild"), out = await bundle({ entryPoints: [path.join(ROOT, "site/tools/calculators.ts")], bundle: true, format: "esm", write: false, logLevel: "error" }), { CALCULATORS, run } = await import(`data:text/javascript;base64,${Buffer.from(out.outputFiles[0].text).toString("base64")}`), book = JSON.parse(readFileSync(arg("examples", "site/tools/examples.json"), "utf8")).tools, plain = (x) => x.replace(/[\u00a0\u202f]/g, " "), says = (text, want) => (/^\d/.test(want) ? new RegExp(`(?<![\\d,.])${want.replace(/[,.]/g, "\\$&")}(?![\\d,.]\\d|\\d)`).test(plain(text)) : plain(text).includes(want));
+  const open = new Set(calculators.filter((c) => c.open).map((c) => c.slug)); for (const c of CALCULATORS) { if (!open.has(c.slug)) { warnings.push(`công cụ ${c.slug} chưa mở vì nguồn chưa đối chiếu được`); continue; } const ex = book[c.slug] ?? []; if (!ex.some((e) => e.value)) bad("công cụ không có ví dụ kiểm chứng", c.slug); for (const e of ex) { worked++; const r = run(c, e.in), ok = e.refuse ? !r.ok : r.ok && says(`${r.value} ${r.unit ?? ""}`, e.value) && (!e.summary || plain(r.summary).includes(e.summary)); if (!ok) bad("công cụ tính sai ví dụ chuẩn", `${c.slug} ${JSON.stringify(e.in)}: ${r.ok ? r.value : r.problems.join("; ")} ≠ ${e.value ?? "từ chối"}`); } }
+}
 
 // ------------------------------------------------------------ 3. nothing secret, nothing of the kind that must stay private
 const SECRET = [[/-----BEGIN [A-Z ]*PRIVATE KEY-----/, "khóa riêng"], [/\bgh[pousr]_[A-Za-z0-9]{30,}\b|\bgithub_pat_[A-Za-z0-9_]{40,}/, "mã GitHub"], [/\bsk-(ant-|proj-)?[A-Za-z0-9_-]{24,}/, "khóa AI"], [/\bAKIA[0-9A-Z]{16}\b/, "khóa AWS"], [/postgres(ql)?:\/\/[^\s"'<]+:[^\s"'<]+@/, "địa chỉ cơ sở dữ liệu"], [/\bxox[abpr]-[A-Za-z0-9-]{10,}/, "mã Slack"], [/\beyJ[A-Za-z0-9_-]{15,}\.eyJ[A-Za-z0-9_-]{15,}\./, "mã phiên"], [/(POSTGRES_PASSWORD|PK_AI_API_KEY|NCBI_API_KEY|SESSION_SECRET)\s*[=:]\s*["']?[A-Za-z0-9]/, "biến bí mật"], [/\/home\/user\/|\/root\//, "đường dẫn máy nội bộ"]];
@@ -69,7 +88,7 @@ const scan = (files, root) => { for (const p of files) { const rel = path.relati
 scan(walk(DATA), DATA); if (path.dirname(DATA) === ROOT) scan(walk(ROOT).filter((p) => !p.startsWith(DATA) && !p.startsWith(DIST) && !p.startsWith(IMAGES)), ROOT);
 
 // ------------------------------------------------------------ 4. pictures: exactly the permitted ones
-if (existsSync(IMAGES)) { const may = new Set(images.filter((i) => i.hosted).map((i) => `${i.id}.webp`)), have = new Set(readdirSync(IMAGES)); for (const f of have) if (!may.has(f)) bad("tệp hình không được phép", f); const miss = [...may].filter((f) => !have.has(f)); if (miss.length > may.size * 0.02) bad("thiếu quá nhiều tệp hình", `${miss.length}/${may.size}`); else if (miss.length) warnings.push(`${miss.length} hình chưa tải được`); }
+if (existsSync(IMAGES)) { const may = new Set(images.filter((i) => i.hosted).map((i) => `${i.id}.webp`)), large = new Set(visuals.filter((v) => v.image && byImage.get(v.image)?.hosted).map((v) => `${v.image}.lon.webp`)), have = new Set(readdirSync(IMAGES)); for (const f of have) if (!may.has(f) && !large.has(f)) bad("tệp hình không được phép", f); const miss = [...may].filter((f) => !have.has(f)); if (miss.length > may.size * 0.02) bad("thiếu quá nhiều tệp hình", `${miss.length}/${may.size}`); else if (miss.length) warnings.push(`${miss.length} hình chưa tải được`); }
 
 // ------------------------------------------------------------ 5. the built site
 if (!process.argv.includes("--skip-dist")) {
@@ -88,10 +107,16 @@ if (!process.argv.includes("--skip-dist")) {
     const f = ["benh", "chu-de"].map((k) => path.join(DIST, k, t.slug, "index.html")).find(existsSync); if (!f) { bad("chủ đề không có trang", t.slug); continue; }
     if (!t.claims?.length) continue; const h = readFileSync(f, "utf8"), text = plain(h), refs = (h.match(/<ol class="refs">[\s\S]*?<\/ol>/) ?? [""])[0];
     for (const c of t.claims) if (text.includes(c.text.trim())) shown++; else bad("phát biểu không có trên trang", c.key);
-    for (const g of t.figures ?? []) if (!h.includes(`<figure class="algo" id="hinh-${g.id}">`) || !listed.includes(`/${t.slug}/#hinh-${g.id}"`)) bad("lưu đồ không có trên trang bài hoặc trong danh mục", `${t.slug}/${g.id}`);
+    for (const g of t.figures ?? []) if (!h.includes(`<figure class="algo" id="hinh-${g.id}" data-kind="`) || !listed.includes(`/${t.slug}/#hinh-${g.id}"`)) bad("lưu đồ không có trên trang bài hoặc trong danh mục", `${t.slug}/${g.id}`);
     const n = new Set(t.claims.map((c) => c.doc)).size, m = (refs.match(/<li id="tl-/g) ?? []).length; if (m < n) bad("danh mục tài liệu tham khảo thiếu", `${t.slug}: ${m}/${n}`);
   }
   count.shown = shown;
+  // every figure of the register stands on its page, under its heading, numbered, and in the list of figures
+  for (const v of visuals) {
+    const f = ["benh", "chu-de"].map((k) => path.join(DIST, k, v.article_id, "index.html")).find(existsSync); if (!f) continue; const h = readFileSync(f, "utf8"), id = `hinh-${v.visual_id.split("/")[1]}`, at = h.indexOf(`id="${id}" data-kind="${v.type}"`); if (at < 0) { bad("hình không có trên trang bài", v.visual_id); continue; }
+    const heads = [...h.slice(0, at).matchAll(/<(?:section class="sec part"|div) id="([^"]+)"/g)].map((m) => m[1]).filter((x) => x === v.section_id || PARTS.some(([p, , ks]) => p === x || ks.includes(x))); if (heads.at(-1) !== v.section_id) bad("hình đứng sai mục", `${v.visual_id}: ${heads.at(-1)} ≠ ${v.section_id}`);
+    if (!h.includes(`<a href="#${id}">`)) bad("hình không có trong mục lục hình", v.visual_id); if (h.includes("{{so:")) bad("hình chưa được đánh số", v.visual_id);
+  }
   // every entry of the index leads somewhere, and every record is in the index
   const meta = JSON.parse(readFileSync(path.join(DIST, "search/meta.json"), "utf8")), attrs = JSON.parse(readFileSync(path.join(DIST, "search/attrs.json"), "utf8")); let units = 0; const inIndex = new Set(), entryUrls = new Set();
   for (let b = 0; b * meta.block < meta.units; b++) for (const u of JSON.parse(readFileSync(path.join(DIST, `search/u/${b}.json`), "utf8"))) { units++; if (u.doc) inIndex.add(u.doc.id); const e = resolve("/index.html", base + u.u); if (e) bad("mục tìm kiếm dẫn tới chỗ trống", e); entryUrls.add(u.u.split("#")[0]); }
@@ -100,7 +125,7 @@ if (!process.argv.includes("--skip-dist")) {
   let postings = 0; for (let s = 0; s < meta.shards.length; s++) for (const e of Object.values(JSON.parse(readFileSync(path.join(DIST, `search/t/${s}.json`), "utf8")))) for (const l of Object.values(e)) { let u = -1; for (let i = 0; i < l.length; i += 2) { if (!(l[i] > 0)) bad("chỉ mục hỏng", `mảnh ${s}`); u += l[i]; } if (u >= units) bad("chỉ mục trỏ ra ngoài", `mảnh ${s}`); postings += l.length / 2; }
   console.log(`Trang: ${html.length} trang, ${files.length} tệp, ${(size / MB).toFixed(0)} MB; ${done.size} liên kết nội bộ; ${units} mục tìm kiếm, ${postings} vị trí; ${count.shown} phát biểu có đủ trên trang bài.`);
 }
-if (drawings) console.log(`Lưu đồ và bảng phác đồ: ${drawings}, ${boxes} ô, ô nào cũng có nguồn.`);
+if (drawings) console.log(`Lưu đồ, bảng và biểu đồ: ${drawings}, ${boxes} ô, ô nào cũng có nguồn. Hình trong bài: ${visuals.filter((v) => v.type === "IMAGE").length}, hình nào cũng có mục, nguồn và giấy phép. Công cụ tính: ${worked} ví dụ, đúng cả.`);
 console.log(`Dữ liệu ngày ${manifest.generated}: ${docs.length} tài liệu, ${topics.length} chủ đề, ${manifest.counts.statements} phát biểu, ${manifest.counts.doses} dòng liều, ${images.length} hình.`);
 for (const w of warnings) console.log(`Lưu ý: ${w}`);
 if (problems.length) { console.error(`\nKHÔNG ĐƯỢC ĐĂNG. ${Object.entries(count).filter(([k]) => !["bytes", "links", "shown"].includes(k)).map(([k, n]) => `${k} (${n})`).join("; ")}\n${problems.map((p) => `  - ${p}`).join("\n")}`); process.exit(1); }

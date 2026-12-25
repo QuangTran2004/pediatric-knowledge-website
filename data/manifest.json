@@ -37,15 +37,18 @@
   "images": 4329,
   "images_hosted": 3652,
   "specialties": 40,
-  "calculators": 12,
-  "figures": 214,
-  "figures_withheld": 0
+  "calculators": 16,
+  "figures": 242,
+  "figures_withheld": 0,
+  "visuals": 453,
+  "pictures_placed": 211,
+  "pictures_withheld": 0
  },
  "files": [
   {
    "path": "calculators.json",
-   "bytes": 4096,
-   "sha256": "0595cce2a501ff1874941ac7d274462fa0dbcb7094766ffdf01fcb6d285437c7"
+   "bytes": 6732,
+   "sha256": "001bb63a5d025e90cc5f0a1167addbcc895750a1c71f62b4053a8fbf05d0981b"
   },
   {
    "path": "documents/00.json",
@@ -154,8 +157,8 @@
   },
   {
    "path": "documents/21.json",
-   "bytes": 403769,
-   "sha256": "3d3ebff2eae293b77c962ff714437d011a964c37445b4a35e313222208138879"
+   "bytes": 403780,
+   "sha256": "37bf0d5e5c7ecce8868a3ccdf8409ebd4a51f21d22fb47e2297c89b6cf62cc6f"
   },
   {
    "path": "documents/22.json",
@@ -2524,13 +2527,18 @@
   },
   {
    "path": "labels.json",
-   "bytes": 13679,
-   "sha256": "572ad738f32eb6f1dea170f2bd5910860e9b976212d3efdf61cb4f0763e639b8"
+   "bytes": 13706,
+   "sha256": "5c76746238d617361bd1644f718e811f7c35eacb2696880cc9b82c2535d5a8f7"
   },
   {
    "path": "licenses.json",
    "bytes": 6197,
    "sha256": "4211c1b7c9209ceba345f4d2dfee0d11b37ffa44ace5ff51074ba1ecee9a1a8d"
+  },
+  {
+   "path": "navigation.json",
+   "bytes": 2383,
+   "sha256": "c6d4d8d91f20bf47d2fb98efe2dc9abe472bfc319c1a7e38e0317f7b0359a235"
   },
   {
    "path": "rare/00.json",
@@ -2699,8 +2707,8 @@
   },
   {
    "path": "report.json",
-   "bytes": 15234,
-   "sha256": "076f1c59ae06c8e84fd51b794644d6b06ffc222d242931aa32763084fa6c7527"
+   "bytes": 15304,
+   "sha256": "2008007ce902d0a9c48dc27f68b0d1be5969a86c0339fcfc91f16288b3470edf"
   },
   {
    "path": "signs.json",
@@ -2819,8 +2827,8 @@
   },
   {
    "path": "topics/bai-nao.json",
-   "bytes": 10315,
-   "sha256": "0cd0e2985cabb499ae79ee79bcf5a90ee0968a66e3d9b9e07011123286843335"
+   "bytes": 10952,
+   "sha256": "39bc48597fa3edb8c250935e93f830fb3d39acb85ac357429b6bba041db3cde3"
   },
   {
    "path": "topics/ban-chan-bet.json",
@@ -2909,8 +2917,8 @@
   },
   {
    "path": "topics/benh-ghep-chong-chu.json",
-   "bytes": 7725,
-   "sha256": "1b7001f934010d8a010655ec9b3601950f944530e31bbbc42b55d81c4497783f"
+   "bytes": 8274,
+   "sha256": "5d051130193f5d11b3685684e4040259665184e1047ece35c2bad63e4ade97b0"
   },
   {
    "path": "topics/benh-hirschsprung.json",
@@ -2984,8 +2992,8 @@
   },
   {
    "path": "topics/benh-pompe.json",
-   "bytes": 7794,
-   "sha256": "2103e2bfffb2a6d052e2a188af42521fccd8af562f4f170e6acc04a9beff793e"
+   "bytes": 8345,
+   "sha256": "e464ac3008e99eb23bfd2eccb4eb27f06677376be78a795aca09a6eba82ff124"
   },
   {
    "path": "topics/benh-ruot-viem.json",
@@ -3210,7 +3218,7 @@
   {
    "path": "topics/che-do-an-sinh-ceton.json",
    "bytes": 2045,
-   "sha256": "ae4c98674b678c33464079efa5464c67781c365ec31c7d5db4ce7787cab79438"
+   "sha256": "c2404abfc989212f08e090bb94380f631d6e64734d34d4c619665a7f8179ec9d"
   },
   {
    "path": "topics/chi-ran.json",
@@ -3224,8 +3232,8 @@
   },
   {
    "path": "topics/choc.json",
-   "bytes": 19033,
-   "sha256": "c443977b050ea5e8dc11483b8ed3f65ad4b805cd7d5573db951d745d7222679a"
+   "bytes": 19535,
+   "sha256": "12e40bb61b33908f79fbc46c4d5dac2bfed564f4144d21a756a704a66919258e"
   },
   {
    "path": "topics/chup-cat-lop-vi-tinh-o-tre-em.json",
@@ -3244,13 +3252,13 @@
   },
   {
    "path": "topics/co-giat-do-sot.json",
-   "bytes": 26590,
-   "sha256": "336d1945daf3154735389e46dd2aef04e7dfb2bd1bbc9392fbfb4b939b9d158b"
+   "bytes": 27176,
+   "sha256": "738c196da28b03fbcd3e8773dee0f40d8e371bd2e1a5fa6b9ee118e14f3bad9a"
   },
   {
    "path": "topics/co-giat-so-sinh.json",
-   "bytes": 24239,
-   "sha256": "0c931d0e12dcce6cd24455916adeb2c1804e8054f8af9164b2db662cad190571"
+   "bytes": 25108,
+   "sha256": "d4bce6ddf8cae1bb1cabc67ddca9348acc5b7f60914f3a089fcca3855d73edbb"
   },
   {
    "path": "topics/co-giat.json",
@@ -3414,8 +3422,8 @@
   },
   {
    "path": "topics/dau-bung-chuc-nang.json",
-   "bytes": 7949,
-   "sha256": "f98e2453e4237ece17f04012e391ecac7e3f5d229b451b4e0b2b834eae90276d"
+   "bytes": 8502,
+   "sha256": "f5031f85f3e4eedadca50875e9ab9133e9b039421a43685dc6a2e5677579f76e"
   },
   {
    "path": "topics/dau-bung-kinh.json",
@@ -3570,7 +3578,7 @@
   {
    "path": "topics/dien-nao-do.json",
    "bytes": 1943,
-   "sha256": "ee853e2921af4744d0d41b4ab1fb8bcb200f3fb05015b8db5458bea7e419c759"
+   "sha256": "753419e0e40ea4a1078fbf5598f235b98e7437af0ace4c6b6ea6088d5b3ca202"
   },
   {
    "path": "topics/dinh-duong-dieu-tri.json",
@@ -3659,8 +3667,8 @@
   },
   {
    "path": "topics/galactosemia.json",
-   "bytes": 6180,
-   "sha256": "e089101cda7cec2564eecc18297e4dd8a23d90c551c222b98460fe5a6975cbc2"
+   "bytes": 6949,
+   "sha256": "cab23b8cd12d59aca9048e4da1b8c7196e8ca7bbbae907217988b96f7a7ed198"
   },
   {
    "path": "topics/gan-lach-to.json",
@@ -3770,7 +3778,7 @@
   {
    "path": "topics/ha-than-nhiet.json",
    "bytes": 960,
-   "sha256": "d5f45410ad42407905590e34dc1ca77889a6884a0efdb7d148aba4b4a36868ad"
+   "sha256": "4521ebb52aa72e36041e4c1407f49e4977a091ccd64e6a42fed6af213964d3a7"
   },
   {
    "path": "topics/hach-co-to.json",
@@ -3814,8 +3822,8 @@
   },
   {
    "path": "topics/hep-bao-quy-dau.json",
-   "bytes": 7633,
-   "sha256": "f964909474b1efef668c2364cd9c48610d04eb4c28eb8dae3110fd97dba074d5"
+   "bytes": 8274,
+   "sha256": "7bb10da429b384cda085be9af2c4cf63a757856e8a3b31f16d4f7f1e3c8e3304"
   },
   {
    "path": "topics/hep-eo-dong-mach-chu.json",
@@ -3949,8 +3957,8 @@
   },
   {
    "path": "topics/hoi-chung-down.json",
-   "bytes": 22593,
-   "sha256": "312d455227c7227c15d7e9cc47b8cbbadfff9901598e8cda1b95c639f2d6da63"
+   "bytes": 23184,
+   "sha256": "5e904cd99247205fc0a88caef675b776cf5a9649f9fb666d217fcbcc3bf17a63"
   },
   {
    "path": "topics/hoi-chung-dravet.json",
@@ -3984,8 +3992,8 @@
   },
   {
    "path": "topics/hoi-chung-hit-phan-su.json",
-   "bytes": 12447,
-   "sha256": "55082ea6ae185b2da6c3038cb940570de3ab92e884779611fbcf2f71eeae0a83"
+   "bytes": 13004,
+   "sha256": "b761e1ecc74b9ed45b5db181f5c6d2c8edc7a6a7e9c57bf35e8beadcb9128c23"
   },
   {
    "path": "topics/hoi-chung-hoat-hoa-dai-thuc-bao.json",
@@ -4034,8 +4042,8 @@
   },
   {
    "path": "topics/hoi-chung-patau.json",
-   "bytes": 4564,
-   "sha256": "69217fe1cf09e46dab1c906b86efcbd8e10fff5dfa9681f30a20201ddaa27dcc"
+   "bytes": 5148,
+   "sha256": "3f4224beb0f6c6df57b8aab1ed07f38779467dba6221f1989b24fbec324311dd"
   },
   {
    "path": "topics/hoi-chung-peutz-jeghers.json",
@@ -4889,8 +4897,8 @@
   },
   {
    "path": "topics/nhiem-toxoplasma-bam-sinh.json",
-   "bytes": 16522,
-   "sha256": "2659c9fa00c25fbce5c019c283a3b5a28bfbfbb027bb50a9a5a03c5f5c55fe92"
+   "bytes": 17262,
+   "sha256": "eaa1004026d8b4bcc749cde372b1f21dbcca799b0ad3c28d828bc3b3825fdc81"
   },
   {
    "path": "topics/nhiem-trung-bao-thai.json",
@@ -4939,8 +4947,8 @@
   },
   {
    "path": "topics/nhuyen-chat-trang-quanh-nao-that.json",
-   "bytes": 11122,
-   "sha256": "2f237c9cf3f547962c73feebbed21ee8046fbbd64d849e8abc5a160ba99727a0"
+   "bytes": 11722,
+   "sha256": "d45a835e8924cef79a9988a289b503e4fe1d8c41e5b15ef8af69177b3d1767ad"
   },
   {
    "path": "topics/noi-lap.json",
@@ -5084,8 +5092,8 @@
   },
   {
    "path": "topics/phuc-hop-xo-cung-cu.json",
-   "bytes": 20481,
-   "sha256": "375a6b47c1f7b60d341a2d3c081435be2c5ed6862f8c20f941ac50cb48d0af3e"
+   "bytes": 21077,
+   "sha256": "51b07fc9b77c86e7dd81404e64dbf4135b7de050a5cbc71ca570359d08d0809b"
   },
   {
    "path": "topics/polyp-dai-truc-trang.json",
@@ -5294,8 +5302,8 @@
   },
   {
    "path": "topics/sarcom-ewing.json",
-   "bytes": 8010,
-   "sha256": "5d3ce306a555f1ddca94d3f11e42b9d3d9ce31329c36f8f5d84f69439edfb8f4"
+   "bytes": 8573,
+   "sha256": "8361519df65e768bb31b17cbc086931163faf9b35f654627ae51a0156c8f1607"
   },
   {
    "path": "topics/sarcom-xuong.json",
@@ -5354,8 +5362,8 @@
   },
   {
    "path": "topics/soi-tiet-nieu.json",
-   "bytes": 5422,
-   "sha256": "39ff70ae205ad4ad876164abe138a8cf704f563f6bfe9770499e48f3cc61d54c"
+   "bytes": 6052,
+   "sha256": "be4e9891ae1cbdf657e09dcbc57bc271682829f6b4be4603f96ad5b590d5b036"
   },
   {
    "path": "topics/sot-dia-trung-hai-gia-dinh.json",
@@ -5439,8 +5447,8 @@
   },
   {
    "path": "topics/suy-ho-hap-so-sinh.json",
-   "bytes": 25687,
-   "sha256": "714050c7644290acf783f68e4fb8d7b2e0ec790ddbeadf94b477c0213031d513"
+   "bytes": 26341,
+   "sha256": "f4deb38628ae3cefbda6a2907462496cca78258c59435b7b576fc03ea0c4f4b8"
   },
   {
    "path": "topics/suy-ho-hap.json",
@@ -5944,13 +5952,13 @@
   },
   {
    "path": "topics/tran-dich-mang-ngoai-tim.json",
-   "bytes": 11161,
-   "sha256": "6b903436e12a56946867f68e2f9c07eebadc2bd9ac091fc8ab07e2e79b50b8b7"
+   "bytes": 12602,
+   "sha256": "04c4357c906a4538a09976425c30a992fdb93113eeb7fdec1a4ca0f5bfd05003"
   },
   {
    "path": "topics/tran-dich-mang-phoi.json",
    "bytes": 4252,
-   "sha256": "be0e0e3d0bbb3fce1c305a131b7069eb9e7f30246f1b8706e2885f4ba7446be3"
+   "sha256": "22f1056dfaff9cddf2ac9a2b2faf1721571f956a4542c1205b1e91358b50d2f2"
   },
   {
    "path": "topics/tran-khi-mang-phoi.json",
@@ -5989,8 +5997,8 @@
   },
   {
    "path": "topics/truot-chom-xuong-dui.json",
-   "bytes": 9443,
-   "sha256": "1ac29c864555e917f4aaa2cccda20fd23b5f7d7c1449d76359caa39d81e73e05"
+   "bytes": 10086,
+   "sha256": "1e3a0947a4f4e27038464aa4a180a1df45e7520a54ebaafc6c0d34167e809c42"
   },
   {
    "path": "topics/truyen-dich.json",
@@ -6009,8 +6017,8 @@
   },
   {
    "path": "topics/tu-chung-fallot.json",
-   "bytes": 21303,
-   "sha256": "4fc5cd32239feef02b971b5a013ab86ebf4b418ec4a760eac2de786ce1e4d065"
+   "bytes": 21841,
+   "sha256": "e1491b4e76f2d4a8c26dd28589ee27361135a79b5ceac8b059b1fe7973a8487e"
   },
   {
    "path": "topics/tu-hai-va-nguy-co-tu-sat.json",
@@ -6064,8 +6072,8 @@
   },
   {
    "path": "topics/u-mau-o-tre-nho.json",
-   "bytes": 14160,
-   "sha256": "b8a96f1f32a652f46419ba6149efe878a9e29809858ccf7d279fd9e7d0bee30f"
+   "bytes": 14657,
+   "sha256": "740579a74122f013f56263e8c11d9956d9264c47a7aaaa24eb17878029e107ec"
   },
   {
    "path": "topics/u-mem-lay.json",
@@ -6099,8 +6107,8 @@
   },
   {
    "path": "topics/u-quai-cung-cut.json",
-   "bytes": 10848,
-   "sha256": "6a23781b54e6829c9b2e61d4e9fe0a4df0a45a5710999974bec4d458b8170562"
+   "bytes": 11528,
+   "sha256": "a1afc5e1761753359ce9484024ee5e0461ccc99832d54b198c376e2ceb9ad81d"
   },
   {
    "path": "topics/u-te-bao-mam.json",
@@ -6114,8 +6122,8 @@
   },
   {
    "path": "topics/u-wilms.json",
-   "bytes": 8480,
-   "sha256": "0927ec05c638a586c7fd897ddd951eb41b2b8fdb26cb430c9b97ccc804ff3ac1"
+   "bytes": 8990,
+   "sha256": "41f1dd8c8b19f967689f76a6e692a624dd8572e3bc83da62bf700723813a4e33"
   },
   {
    "path": "topics/u-xo-than-kinh-typ-1.json",
@@ -6349,8 +6357,8 @@
   },
   {
    "path": "topics/viem-mui-di-ung.json",
-   "bytes": 9814,
-   "sha256": "4fbc43fb58d2d21c2cc19ed4a935027fb86e83374e1919c50c1fb77c44da553f"
+   "bytes": 10353,
+   "sha256": "b9d010802617187fc3b2ea757ecdb48096ee6ac7f075cb50a2f5ff73ba0d6a9c"
   },
   {
    "path": "topics/viem-mui-hong-cap.json",
@@ -6484,8 +6492,8 @@
   },
   {
    "path": "topics/viem-tieu-phe-quan.json",
-   "bytes": 36997,
-   "sha256": "3a1d531dc0e96dc09a148160ddffe705d2893754a0c8ef4845deffac3baaf9d3"
+   "bytes": 37574,
+   "sha256": "4ae85a62b7fb96262e96e772753220ecc4f4e7155ff503709cc220e60e3b70ed"
   },
   {
    "path": "topics/viem-tuy-cap.json",
@@ -6530,7 +6538,7 @@
   {
    "path": "topics/x-quang-nguc.json",
    "bytes": 3577,
-   "sha256": "8c7fb857145311585f3d60d5c7977b7d0c1266bc4508e29f3fdf6d501bf4608f"
+   "sha256": "5118f9c76013d2d72dcc14d5679469880d24a9c33856c5361d332a8dda399cad"
   },
   {
    "path": "topics/xet-nghiem-giai-trinh-tu-gen.json",
@@ -6589,8 +6597,8 @@
   },
   {
    "path": "topics/xuat-huyet-nao-that-o-tre-de-non.json",
-   "bytes": 7408,
-   "sha256": "b95d83591fc21208ed66c8a2771f20fca1d70444b4269b374386df3e756e67e5"
+   "bytes": 8162,
+   "sha256": "8c12c23e2a7feb0f603333ed1747a7022dadef7c99a717c5d372468816d399c4"
   },
   {
    "path": "topics/xuat-huyet-noi-so.json",
@@ -6611,6 +6619,11 @@
    "path": "topics/yeu-to-dong-mau.json",
    "bytes": 1267,
    "sha256": "adda3353c6de0ae20472bc55ae3307d8b2ae372c70daa8d9dd1f99b5b8a1c2cd"
+  },
+  {
+   "path": "visuals.json",
+   "bytes": 229304,
+   "sha256": "198c309d4898b6cd255e42d6dcfbcbb839639966dc53c2f32b58bafc4fd92a24"
   }
  ]
 }

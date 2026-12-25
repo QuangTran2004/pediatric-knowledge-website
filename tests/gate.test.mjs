@@ -6,11 +6,11 @@ import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import test from "node:test";
+import { describe, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))), DATA = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(ROOT, "data"), GATE = path.join(ROOT, "scripts", "validate.mjs");
-const gate = (data) => new Promise((done) => execFile(process.execPath, [GATE, "--data", data, "--skip-dist"], { cwd: ROOT, maxBuffer: 1 << 26 }, (e, out, err) => done({ ok: !e, text: `${out}${err}` })));
+const gate = (data, ...more) => new Promise((done) => execFile(process.execPath, [GATE, "--data", data, "--skip-dist", ...more], { cwd: ROOT, maxBuffer: 1 << 26 }, (e, out, err) => done({ ok: !e, text: `${out}${err}` })));
 
 /** A copy of the data with one file rewritten; unless told not to, the list of checksums follows, as it would after a faulty export. */
 async function broken(file, change, { sign = true } = {}) {
@@ -26,9 +26,20 @@ const run = existsSync(DATA) ? test : test.skip;
 const drawn = () => readdirSync(path.join(DATA, "topics")).map((f) => `topics/${f}`).find((f) => JSON.parse(readFileSync(path.join(DATA, f), "utf8")).figures?.some((x) => x.flow?.[0]?.t));
 const edit = (fn) => (text) => { const t = JSON.parse(text); fn(t.figures.find((x) => x.flow?.[0]?.t).flow[0]); return JSON.stringify(t); };
 
+describe("cửa kiểm trước khi đăng", { concurrency: 4 }, () => {
 run("dữ liệu nguyên vẹn thì cho đăng", async () => { const r = await gate(DATA); assert.ok(r.ok, r.text.slice(-600)); });
 run("một con số trong lưu đồ không có trong phát biểu thì chặn", async () => { const r = await broken(drawn(), edit((s) => { s.t += " 7391 mg/kg"; })); assert.ok(!r.ok); assert.match(r.text, /lưu đồ/); });
 run("một ô lưu đồ dựa vào phát biểu không được công bố thì chặn", async () => { const r = await broken(drawn(), edit((s) => { s.c = ["khong-co:x"]; })); assert.ok(!r.ok); assert.match(r.text, /ô lưu đồ dựa vào phát biểu/); });
 run("một ô lưu đồ không có nguồn thì chặn", async () => { const r = await broken(drawn(), edit((s) => { s.c = []; })); assert.ok(!r.ok); assert.match(r.text, /ô lưu đồ không có nguồn/); });
 run("tệp bị sửa tay sau khi xuất thì chặn", async () => { const r = await broken(drawn(), (t) => `${t} `, { sign: false }); assert.ok(!r.ok); assert.match(r.text, /tệp/); });
 run("chuỗi giống khóa bí mật thì chặn", async () => { const r = await broken(drawn(), edit((s) => { s.t += ` ghp_${"a1B2".repeat(9)}`; })); assert.ok(!r.ok); });
+// pictures, charts and shortcuts: the register that says what stands where
+const register = (fn) => (text) => { const l = JSON.parse(text); fn(l.find((v) => v.type === "IMAGE"), l); return JSON.stringify(l); }, refused = async (fn, re) => { const r = await broken("visuals.json", register(fn)); assert.ok(!r.ok); assert.match(r.text, re); };
+run("hình gắn vào bài không có thì chặn", () => refused((v) => { v.article_id = "bai-khong-co"; }, /hình gắn bài không có/));
+run("hình gắn vào mục không có trong bài thì chặn", () => refused((v) => { v.section_id = "muc-khong-co"; delete v.after; }, /hình gắn mục không có/));
+run("hình không có nguồn thì chặn", () => refused((v) => { delete v.source_url; delete v.author; }, /hình không có nguồn/));
+run("hình chưa rõ giấy phép thì chặn", () => refused((v) => { v.license = "CC-BY-NC-ND-4.0"; }, /chưa rõ quyền đăng lại/));
+run("hình thiếu tệp thì chặn", async () => { const dir = mkdtempSync(path.join(os.tmpdir(), "hinh-")); try { const r = await gate(DATA, "--images", dir); assert.ok(!r.ok); assert.match(r.text, /hình trong bài thiếu tệp/); } finally { rmSync(dir, { recursive: true, force: true }); } });
+run("lối tắt dẫn tới bài không có thì chặn", async () => { const r = await broken("navigation.json", (t) => { const n = JSON.parse(t); n.common[0] = "bai-khong-co"; return JSON.stringify(n); }); assert.ok(!r.ok); assert.match(r.text, /lối tắt dẫn tới bài không có/); });
+run("công cụ tính lệch ví dụ chuẩn thì chặn", async () => { const dir = mkdtempSync(path.join(os.tmpdir(), "vi-du-")), f = path.join(dir, "e.json"); try { const b = JSON.parse(readFileSync(path.join(ROOT, "site/tools/examples.json"), "utf8")); b.tools["natri-thieu"][0].value = "61"; writeFileSync(f, JSON.stringify(b)); const r = await gate(DATA, "--examples", f); assert.ok(!r.ok); assert.match(r.text, /công cụ tính sai ví dụ chuẩn/); } finally { rmSync(dir, { recursive: true, force: true }); } });
+});
