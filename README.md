@@ -1,5 +1,7 @@
 # PEDIATRIC KNOWLEDGE
 
+**Mở trang: <https://quangtran2004.github.io/pediatric-knowledge-website/>**
+
 Trang tra cứu Nhi khoa tiếng Việt: bệnh, thuốc, hướng dẫn, xét nghiệm, bệnh hiếm và y văn. Mỗi phát biểu dẫn về đúng văn bản và số trang.
 
 - Miễn phí, không đăng nhập, không quảng cáo, không thu thập dữ liệu người dùng.
