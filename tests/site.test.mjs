@@ -42,6 +42,10 @@ test("tải ít dữ liệu và trả lời nhanh", async () => {
 test("trang bệnh, thuốc và văn bản giữ nguồn và con số", () => {
   const p = html("/thuoc/paracetamol/"); for (const s of ["10–15 mg/kg/lần", "3848/QĐ-BYT", "Liều tối đa:", "Chưa có bác sĩ duyệt"]) assert.ok(p.includes(s), s); const b = html("/benh/viem-phoi/"); for (const s of ["So sánh hướng dẫn", "3312/QĐ-BYT", "Mở nguồn gốc"]) assert.ok(b.includes(s), s); assert.ok(html("/huong-dan/qd-byt-2323-2025/").includes("Mục lục"));
 });
+test("hỏi bệnh và tiền sử nằm trong phần đánh giá và chẩn đoán", () => {
+  const h = readFileSync(path.join(DIST, "benh/ho-keo-dai/index.html"), "utf8"), ask = h.indexOf("Hỏi thời gian ho"), from = h.indexOf('id="chan-doan"'), to = h.indexOf('id="phan-biet"');
+  assert.ok(from > 0 && from < ask && ask < to, `${from} ${ask} ${to}`); assert.ok(h.includes("Hỏi bệnh và tiền sử")); assert.ok(!h.includes("<h3>Lịch sử"));
+});
 test("mọi con số liều trên trang giống dữ liệu", () => {
   const fmt = (n) => new Intl.NumberFormat("vi-VN", { maximumFractionDigits: 3 }).format(n).replaceAll(".", "\u00a0"), T = { PER_DOSE: "lần", FIXED_PER_DOSE: "lần", FIXED_PER_DAY: "ngày", PER_DAY: "ngày", PER_MINUTE: "phút", PER_HOUR: "giờ" }; let n = 0;
   for (const f of readdirSync(path.join(DATA, "drugs"))) { const d = JSON.parse(readFileSync(path.join(DATA, "drugs", f), "utf8")), p = html(`/thuoc/${d.slug}/`); for (const x of d.doses ?? []) { const s = `<strong>${x.low === x.high ? fmt(x.low) : `${fmt(x.low)}–${fmt(x.high)}`} ${x.unit}/${T[x.basis]}</strong>`; assert.ok(p.includes(s), `${x.key}: ${s}`); n++; } } assert.ok(n > 1000);

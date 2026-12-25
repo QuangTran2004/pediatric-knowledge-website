@@ -7,12 +7,12 @@ import { cls, day, esc, int } from "./html.mjs";
 
 /** The headings of the article and the kinds of statement under each. */
 export const PARTS = [
-  ["dinh-nghia", "Định nghĩa và phân loại", ["definition", "history", "classification"]],
+  ["dinh-nghia", "Định nghĩa và phân loại", ["definition", "classification"]],
   ["dich-te", "Dịch tễ học", ["epidemiology"]],
   ["nguyen-nhan", "Nguyên nhân và yếu tố nguy cơ", ["etiology", "risk", "genetics"]],
   ["sinh-ly-benh", "Sinh lý bệnh", ["anatomy", "physiology", "development", "pathogenesis", "pathophysiology", "molecular"]],
   ["lam-sang", "Biểu hiện lâm sàng", ["clinical", "symptoms", "signs", "age_presentation"]],
-  ["chan-doan", "Đánh giá và chẩn đoán", ["workup", "criteria", "labs", "imaging", "histology"]],
+  ["chan-doan", "Đánh giá và chẩn đoán", ["history", "workup", "criteria", "labs", "imaging", "histology"]],
   ["phan-biet", "Chẩn đoán phân biệt", ["differential"]],
   ["dieu-tri", "Điều trị", ["treatment_goals", "nonpharm", "pharm", "procedure", "monitoring", "discharge"]],
   ["tien-luong", "Biến chứng và tiên lượng", ["complications", "prognosis", "recurrence", "longterm"]],
