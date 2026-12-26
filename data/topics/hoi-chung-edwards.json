@@ -176,5 +176,137 @@
    "to": 202
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thừa một nhiễm sắc thể 18",
+   "for": "Thai nhi, trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm sắc thể không phân ly trong giảm phân",
+     "c": [
+      "hoi-chung-edwards:vc11"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thừa một nhiễm sắc thể 18",
+     "c": [
+      "hoi-chung-edwards:ab33590"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hai vùng quan trọng trên nhánh dài",
+     "c": [
+      "hoi-chung-edwards:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Trước sinh: thai chậm phát triển, đa ối, bàn tay nắm chặt",
+     "c": [
+      "hoi-chung-edwards:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sau sinh: giảm rồi tăng trương lực cơ, ngừng thở, co giật",
+     "c": [
+      "hoi-chung-edwards:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Hạn chế tuổi thọ",
+     "c": [
+      "hoi-chung-edwards:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ nghi ngờ trước sinh đến chăm sóc",
+   "for": "Thai nhi, trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá và chẩn đoán bắt đầu từ trước sinh",
+     "c": [
+      "hoi-chung-edwards:a6"
+     ]
+    },
+    {
+     "t": "Thai chậm phát triển, đa ối, nang đám rối mạch mạc, bàn tay nắm chặt ngón trỏ chồng lên",
+     "c": [
+      "hoi-chung-edwards:a4"
+     ]
+    },
+    {
+     "t": "Sau sinh: ngừng thở, co giật, rối loạn trương lực cơ",
+     "c": [
+      "hoi-chung-edwards:a5"
+     ]
+    },
+    {
+     "t": "Kế hoạch theo từng trẻ, coi trọng lựa chọn của bố mẹ; không có điều trị đặc hiệu",
+     "c": [
+      "hoi-chung-edwards:a8",
+      "hoi-chung-edwards:a7"
+     ]
+    },
+    {
+     "t": "Đánh giá khó bú, khó nuốt để biết trẻ có bảo vệ được đường thở",
+     "c": [
+      "hoi-chung-edwards:a10"
+     ]
+    },
+    {
+     "t": "Theo dõi tăng trưởng mỗi lần khám",
+     "c": [
+      "hoi-chung-edwards:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

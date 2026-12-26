@@ -214,5 +214,203 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu arylsulfatase A trong thể dị sắc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen ARSA",
+     "c": [
+      "loan-duong-chat-trang:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu arylsulfatase A",
+     "c": [
+      "loan-duong-chat-trang:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Glycolipid có sulfat không được thoái giáng",
+     "c": [
+      "loan-duong-chat-trang:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Mất các mốc phát triển đã đạt được",
+     "c": [
+      "loan-duong-chat-trang:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Học kém, thay đổi hành vi, thất điều",
+     "c": [
+      "loan-duong-chat-trang:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Bệnh tiến triển",
+     "c": [
+      "loan-duong-chat-trang:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ mất kỹ năng đã có nghi loạn dưỡng chất trắng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mất các mốc phát triển, học kém, thay đổi hành vi, thất điều",
+     "c": [
+      "loan-duong-chat-trang:a4",
+      "loan-duong-chat-trang:a5"
+     ]
+    },
+    {
+     "t": "Đo hoạt độ arylsulfatase A trong bạch cầu: thường dưới 10% bình thường",
+     "c": [
+      "loan-duong-chat-trang:a6"
+     ],
+     "list": [
+      {
+       "t": "Phân biệt với thiếu giả, gặp ở khoảng một phần trăm dân số",
+       "c": [
+        "loan-duong-chat-trang:a7"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cần cả xét nghiệm gen và xét nghiệm hóa sinh",
+     "c": [
+      "loan-duong-chat-trang:a13"
+     ]
+    },
+    {
+     "t": "Phân biệt các bệnh dự trữ lysosome khác",
+     "c": [
+      "loan-duong-chat-trang:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Lựa chọn điều trị loạn dưỡng chất trắng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thể và giai đoạn?",
+     "c": [
+      "loan-duong-chat-trang:a14",
+      "loan-duong-chat-trang:a15",
+      "loan-duong-chat-trang:a16",
+      "loan-duong-chat-trang:a10"
+     ],
+     "if": [
+      {
+       "a": "Thể dị sắc khởi phát sớm, chưa có triệu chứng",
+       "then": [
+        {
+         "t": "Cân nhắc liệu pháp gen, nếu có điều kiện",
+         "c": [
+          "loan-duong-chat-trang:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể dị sắc khởi phát muộn, chưa có hoặc rất ít biểu hiện",
+       "then": [
+        {
+         "t": "Cân nhắc ghép tế bào gốc tạo máu",
+         "c": [
+          "loan-duong-chat-trang:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể nhũ nhi muộn đã có triệu chứng",
+       "then": [
+        {
+         "t": "Không khuyến cáo ghép; điều trị triệu chứng",
+         "c": [
+          "loan-duong-chat-trang:a10",
+          "loan-duong-chat-trang:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Loạn dưỡng chất trắng thượng thận, thể não giai đoạn sớm",
+       "then": [
+        {
+         "t": "Ghép tế bào gốc tạo máu đồng loài có thể ổn định bệnh",
+         "c": [
+          "loan-duong-chat-trang:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

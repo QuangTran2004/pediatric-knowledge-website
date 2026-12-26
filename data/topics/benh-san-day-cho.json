@@ -63,6 +63,18 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-san-day-cho:f1",
+   "section": "pharm",
+   "text": "Lặp lại ít nhất 3 đợt, nghỉ 14 ngày giữa các đợt",
+   "doc": "qd-byt-1658-2022",
+   "locator": "tr. 6 · ; HUONG DAN - ˆ CHAN DOAN, DIEU TRI VA PHONG BENH SAN DAY CHO Ở NGƯỜI › 5. DIEU TRI › 5.2. Điều trị đặc hiệu › 5.2.1. Phác dé 1: albendazol (vién nén 200mg va 400mg)",
+   "page": 6,
+   "quote": "a) Liéu dùng - Người lớn: 800mg/ngày, chia 2 lần/ngày x 28 ngày. -Trẻ em > 1 tudi: 10 — 15mg/kg/ngay (tối đa 800mg/ngày), chia 2 lần/ngày x 28 ngay. b) Liéu trinh Phác dé 28 ngày dùng albendazol lặp lại ít nhất 3 lần, xen giữa các đợt điều trị là khoảng nghỉ 14 ngày.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-san-day-cho:vnx5_89",
    "section": "pharm",
    "dimension": "dosing",
@@ -235,5 +247,168 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ trứng sán đến nang",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vô tình nuốt trứng sán Echinococcus",
+     "c": [
+      "benh-san-day-cho:a1",
+      "benh-san-day-cho:vnx5_16"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ấu trùng xuyên thành ruột, theo máu hoặc bạch huyết",
+     "c": [
+      "benh-san-day-cho:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Nang ở gan, phổi, não và cơ quan khác",
+     "c": [
+      "benh-san-day-cho:a2",
+      "benh-san-day-cho:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nang lớn dần 1–15 cm, gây chèn ép",
+     "c": [
+      "benh-san-day-cho:vnx5_39"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ở não: tăng áp lực nội sọ, co giật",
+     "c": [
+      "benh-san-day-cho:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Nang vỡ: bạch cầu ái toan tăng cao",
+     "c": [
+      "benh-san-day-cho:a10",
+      "benh-san-day-cho:vnx5_52"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ nghi ngờ đến điều trị sán dây chó",
+   "for": "Trẻ em, theo Quyết định 1658/QĐ-BYT (2022)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi tiếp xúc hoặc đến từ vùng lưu hành; triệu chứng thường muộn, do nang chèn ép",
+     "c": [
+      "benh-san-day-cho:a5",
+      "benh-san-day-cho:vnx5_39"
+     ]
+    },
+    {
+     "t": "Siêu âm là kỹ thuật cơ bản để chẩn đoán",
+     "c": [
+      "benh-san-day-cho:vnx5_55"
+     ]
+    },
+    {
+     "t": "Nang không biến chứng, giai đoạn CE1 hoặc CE3a?",
+     "c": [
+      "benh-san-day-cho:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chọc hút, bơm thuốc, hút lại (PAIR) có hiệu quả",
+         "c": [
+          "benh-san-day-cho:a9"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Có rò mật hoặc nang nhiều vách",
+       "then": [
+        {
+         "t": "Chống chỉ định PAIR",
+         "c": [
+          "benh-san-day-cho:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không phải ca nào cũng cần điều trị hay can thiệp xâm lấn",
+     "c": [
+      "benh-san-day-cho:a8"
+     ]
+    },
+    {
+     "t": "Trẻ trên 1 tuổi: albendazol 10–15 mg/kg/ngày, tối đa 800 mg/ngày, chia 2 lần, trong 28 ngày",
+     "c": [
+      "benh-san-day-cho:vnx5_89"
+     ],
+     "list": [
+      {
+       "t": "Lặp lại ít nhất 3 đợt, nghỉ 14 ngày giữa các đợt",
+       "c": [
+        "benh-san-day-cho:f1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

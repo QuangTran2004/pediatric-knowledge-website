@@ -963,5 +963,192 @@
    "en": "CCDC39"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Lông chuyển bất thường làm ứ chất nhầy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Khoảng 50 gen đã biết",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:ab75591"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Lông chuyển bất thường",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ứ chất nhầy và vi khuẩn trong đường hô hấp",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Suy hô hấp sơ sinh ở trẻ đủ tháng",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ho có đờm quanh năm, viêm xoang mạn",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a9",
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Viêm tai tái diễn",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Giãn phế quản",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Mất thính lực không hồi phục",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a12"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Giảm khả năng sinh sản ở nam",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ ho có đờm quanh năm từ nhũ nhi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Suy hô hấp sơ sinh ở trẻ đủ tháng, cần oxy nhiều ngày đến nhiều tuần",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a2"
+     ]
+    },
+    {
+     "t": "Ho có đờm quanh năm, viêm xoang mạn, nghẹt mũi từ những tháng đầu",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a9",
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a10"
+     ]
+    },
+    {
+     "t": "Phối hợp: NO mũi, quay phim tốc độ cao, miễn dịch huỳnh quang, hiển vi điện tử, xét nghiệm gen",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a14"
+     ],
+     "list": [
+      {
+       "t": "Không có xét nghiệm đơn độc nào là tiêu chuẩn vàng",
+       "c": [
+        "roi-loan-van-dong-long-chuyen-nguyen-phat:a14"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh xoang – phổi mạn, giãn phế quản do nguyên nhân khác",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a4"
+     ]
+    },
+    {
+     "t": "Chưa có điều trị đặc hiệu, điều trị nhằm vào hậu quả của bệnh",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a15"
+     ]
+    },
+    {
+     "t": "Cấy đờm để chọn kháng sinh",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a6"
+     ]
+    },
+    {
+     "t": "Theo dõi định kỳ chức năng phổi và vi khuẩn trong đờm",
+     "c": [
+      "roi-loan-van-dong-long-chuyen-nguyen-phat:a7"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

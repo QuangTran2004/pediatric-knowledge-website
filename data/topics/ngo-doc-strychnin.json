@@ -246,5 +246,198 @@
    "to": 80
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Strychnin làm mất ức chế ở tủy sống",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Strychnin đối kháng cạnh tranh với glycin",
+     "c": [
+      "ngo-doc-strychnin:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Mất ức chế ở tủy sống và thân não",
+     "c": [
+      "ngo-doc-strychnin:a2",
+      "ngo-doc-strychnin:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Cơn co cơ đau từng đợt, vẫn tỉnh, ưỡn cong người",
+     "c": [
+      "ngo-doc-strychnin:a6",
+      "ngo-doc-strychnin:vn18"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng thân nhiệt, toan chuyển hóa, tiêu cơ vân",
+     "c": [
+      "ngo-doc-strychnin:ab37957"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Co cơ hô hấp, giảm thông khí",
+     "c": [
+      "ngo-doc-strychnin:a12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Suy thận",
+     "c": [
+      "ngo-doc-strychnin:ab37957"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy hô hấp",
+     "c": [
+      "ngo-doc-strychnin:a12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cause",
+     "t": "Tiếng động, ánh sáng, thăm khám",
+     "c": [
+      "ngo-doc-strychnin:vn40"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "c",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết và xử trí ngộ độc strychnin",
+   "for": "Theo Quyết định 3610/QĐ-BYT (2015), không chia theo tuổi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơn co cơ đau từng đợt trong khi vẫn tỉnh, người ưỡn cong",
+     "c": [
+      "ngo-doc-strychnin:a6",
+      "ngo-doc-strychnin:vn18"
+     ]
+    },
+    {
+     "t": "Giữa các cơn cơ còn co cứng?",
+     "c": [
+      "ngo-doc-strychnin:ab37956"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phù hợp ngộ độc strychnin",
+         "c": [
+          "ngo-doc-strychnin:ab37956"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Còn liên tục",
+       "then": [
+        {
+         "t": "Nghĩ tới uốn ván",
+         "c": [
+          "ngo-doc-strychnin:ab37956"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm tìm tăng kali máu, toan máu, tiêu cơ vân, suy thận",
+     "c": [
+      "ngo-doc-strychnin:a7"
+     ]
+    },
+    {
+     "t": "Hạn chế tiếng động, ánh sáng, thăm khám",
+     "c": [
+      "ngo-doc-strychnin:vn40"
+     ]
+    },
+    {
+     "t": "Khống chế nhanh co cơ bằng benzodiazepin (câu trích không nêu liều)",
+     "c": [
+      "ngo-doc-strychnin:a9",
+      "ngo-doc-strychnin:ab37958"
+     ]
+    },
+    {
+     "t": "Suy hô hấp do co cứng cơ: đặt nội khí quản, thở máy",
+     "c": [
+      "ngo-doc-strychnin:vn38"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Khử độc đường tiêu hóa có thể gây cơn co giật",
+     "c": [
+      "ngo-doc-strychnin:a11"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

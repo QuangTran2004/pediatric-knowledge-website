@@ -429,7 +429,98 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Độc tố cóc tác dụng giống digitalis",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn thịt, gan, trứng cóc hoặc liếm, ngậm cóc",
+     "c": [
+      "ngo-doc-noc-coc:vn38",
+      "ngo-doc-noc-coc:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Bufadienolid và bufotoxin tác dụng giống digitalis",
+     "c": [
+      "ngo-doc-noc-coc:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Triệu chứng tiêu hóa, rồi thần kinh",
+     "c": [
+      "ngo-doc-noc-coc:vn15"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tim: nhịp chậm, ngừng xoang, block nhĩ thất, muộn sau 6 giờ",
+     "c": [
+      "ngo-doc-noc-coc:a4",
+      "ngo-doc-noc-coc:vn15"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tăng kali máu sau khoảng 12 giờ",
+     "c": [
+      "ngo-doc-noc-coc:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Loạn nhịp thất, tiên lượng xấu",
+     "c": [
+      "ngo-doc-noc-coc:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

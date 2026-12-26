@@ -79,6 +79,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-leigh:f3",
+   "section": "clinical",
+   "text": "Mất đột ngột kỹ năng đã có, thường kèm tăng lactat",
+   "doc": "pmid-20301352",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-leigh:a3",
    "section": "clinical",
    "text": "Thường mất đột ngột các kỹ năng đã có ở trẻ nhũ nhi hoặc trẻ nhỏ.",
@@ -91,6 +99,14 @@
    "key": "hoi-chung-leigh:a4",
    "section": "clinical",
    "text": "Triệu chứng thần kinh gồm giảm trương lực cơ, co cứng, loạn trương lực, yếu cơ và co giật.",
+   "doc": "pmid-20301352",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:f5",
+   "section": "complications",
+   "text": "Bệnh cơ tim, rối loạn dẫn truyền ở khoảng 15%",
    "doc": "pmid-20301352",
    "locator": "Clinical Characteristics › Clinical Description",
    "status": "SOURCE_CHECKED"
@@ -128,6 +144,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-leigh:f2",
+   "section": "imaging",
+   "text": "Tổn thương đối xứng hai bên ở thân não, hạch nền",
+   "doc": "pmid-20301352",
+   "locator": "Diagnosis › Suggestive Findings",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-leigh:ab13528",
    "section": "nonpharm",
    "dimension": "supportive",
@@ -137,9 +161,33 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-leigh:f1",
+   "section": "pathophysiology",
+   "text": "Rối loạn tạo năng lượng ở ty thể",
+   "doc": "pmid-20301352",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:f6",
+   "section": "prognosis",
+   "text": "Tới 50% tử vong trước 3 tuổi, thường do suy hô hấp hoặc suy tim",
+   "doc": "pmid-20301352",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-leigh:a5",
    "section": "prognosis",
    "text": "Khởi phát sau 2 tuổi thường tiến triển chậm hơn.",
+   "doc": "pmid-20301352",
+   "locator": "Clinical Characteristics › Clinical Description",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-leigh:f4",
+   "section": "signs",
+   "text": "Tổn thương thân não: khó thở, khó nuốt, nôn kéo dài",
    "doc": "pmid-20301352",
    "locator": "Clinical Characteristics › Clinical Description",
    "status": "SOURCE_CHECKED"
@@ -934,5 +982,174 @@
    "en": "IARS2"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Rối loạn năng lượng làm tổn thương não",
+   "for": "Nhũ nhi, trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến thể gen trong nhân, khoảng 70%, hoặc ADN ty thể theo dòng mẹ",
+     "c": [
+      "hoi-chung-leigh:a2",
+      "hoi-chung-leigh:ab135219"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn tạo năng lượng ở ty thể",
+     "c": [
+      "hoi-chung-leigh:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Nhiễm trùng, phẫu thuật, nhịn ăn kéo dài",
+     "c": [
+      "hoi-chung-leigh:ab13521"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tổn thương đối xứng hai bên ở thân não, hạch nền",
+     "c": [
+      "hoi-chung-leigh:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Mất đột ngột kỹ năng đã có, thường kèm tăng lactat",
+     "c": [
+      "hoi-chung-leigh:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tổn thương thân não: khó thở, khó nuốt, nôn kéo dài",
+     "c": [
+      "hoi-chung-leigh:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Bệnh cơ tim, rối loạn dẫn truyền ở khoảng 15%",
+     "c": [
+      "hoi-chung-leigh:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tới 50% tử vong trước 3 tuổi, thường do suy hô hấp hoặc suy tim",
+     "c": [
+      "hoi-chung-leigh:f6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ nhỏ mất kỹ năng đột ngột nghi hội chứng Leigh",
+   "for": "Nhũ nhi, trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mất đột ngột kỹ năng đã có, thường lúc 3–12 tháng, sau nhiễm trùng hoặc stress chuyển hóa",
+     "c": [
+      "hoi-chung-leigh:a3",
+      "hoi-chung-leigh:ab13521"
+     ]
+    },
+    {
+     "t": "Giảm trương lực cơ, co cứng, loạn trương lực, yếu cơ, co giật",
+     "c": [
+      "hoi-chung-leigh:a4"
+     ]
+    },
+    {
+     "t": "Dùng tiêu chuẩn chẩn đoán phổ Leigh công bố năm 2023",
+     "c": [
+      "hoi-chung-leigh:a6"
+     ],
+     "list": [
+      {
+       "t": "Sinh thiết cơ ít làm ở trẻ em vì xâm lấn và phải gây mê",
+       "c": [
+        "hoi-chung-leigh:a7"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh hoặc thận trọng với natri valproat, thuốc gây toan, dicloroacetat; cân nhắc kỹ khi gây mê",
+     "c": [
+      "hoi-chung-leigh:ab135218"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Điều trị hỗ trợ, nhóm đa chuyên khoa phối hợp trung tâm chuyên sâu",
+     "c": [
+      "hoi-chung-leigh:ab13528",
+      "hoi-chung-leigh:a8"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

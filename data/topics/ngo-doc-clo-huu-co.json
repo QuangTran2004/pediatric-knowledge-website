@@ -470,7 +470,160 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Clo hữu cơ kích thích thần kinh trung ương",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thuốc bảo vệ thực vật nhóm clo hữu cơ",
+     "c": [
+      "ngo-doc-clo-huu-co:vn0"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hạ ngưỡng co giật hoặc mất tác dụng ức chế của GABA",
+     "c": [
+      "ngo-doc-clo-huu-co:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Run cơ, rối loạn ý thức, co giật toàn thể",
+     "c": [
+      "ngo-doc-clo-huu-co:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Co giật kéo dài gây tiêu cơ vân",
+     "c": [
+      "ngo-doc-clo-huu-co:f6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Suy thận",
+     "c": [
+      "ngo-doc-clo-huu-co:f6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Loạn nhịp, trụy mạch, suy hô hấp",
+     "c": [
+      "ngo-doc-clo-huu-co:a17"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Chất độc tái phân bố từ mô vào máu",
+     "c": [
+      "ngo-doc-clo-huu-co:a16"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Co giật trở lại sau 2–3 tuần",
+     "c": [
+      "ngo-doc-clo-huu-co:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Co giật sau tiếp xúc thuốc trừ sâu",
+   "for": "Theo Quyết định 3610/QĐ-BYT (2015)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Rát miệng họng, nôn, đau bụng, tiêu chảy, sau đó run cơ, co giật",
+     "c": [
+      "ngo-doc-clo-huu-co:a4",
+      "ngo-doc-clo-huu-co:a5"
+     ],
+     "list": [
+      {
+       "t": "Co giật 1–2 giờ sau uống, có thể muộn 5–6 giờ nếu đã ăn trước",
+       "c": [
+        "ngo-doc-clo-huu-co:a6"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm clo hữu cơ trong nước tiểu bằng sắc ký lớp mỏng",
+     "c": [
+      "ngo-doc-clo-huu-co:a8",
+      "ngo-doc-clo-huu-co:a9"
+     ]
+    },
+    {
+     "t": "Phân biệt động kinh, viêm não",
+     "c": [
+      "ngo-doc-clo-huu-co:a11"
+     ]
+    },
+    {
+     "t": "Có hội chứng muscarin và giảm hoạt tính cholinesterase: nghĩ tới ngộ độc phospho hữu cơ",
+     "c": [
+      "ngo-doc-clo-huu-co:a10"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

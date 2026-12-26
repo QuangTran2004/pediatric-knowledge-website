@@ -628,5 +628,147 @@
    "en": "MECP2"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đột biến gen MECP2",
+   "for": "Trẻ gái",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến MECP2, đa số mới phát sinh, thường ở nhiễm sắc thể X của bố",
+     "c": [
+      "hoi-chung-rett:a2",
+      "hoi-chung-rett:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Protein MeCP2 gắn ADN bất thường ở nhiều loại tế bào não",
+     "c": [
+      "hoi-chung-rett:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Phát triển bình thường một thời gian rồi mất kỹ năng",
+     "c": [
+      "hoi-chung-rett:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Mất động tác tay có mục đích, vặn tay lặp lại",
+     "c": [
+      "hoi-chung-rett:ab91698"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Vòng đầu chậm tăng, dáng đi bất thường",
+     "c": [
+      "hoi-chung-rett:ab91698"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Co giật, giảm nhận thức, rối loạn vận động",
+     "c": [
+      "hoi-chung-rett:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ gái mất kỹ năng đã có: nghĩ tới hội chứng Rett",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phát triển bình thường một thời gian rồi mất kỹ năng vận động và giao tiếp",
+     "c": [
+      "hoi-chung-rett:a6"
+     ]
+    },
+    {
+     "t": "Vòng đầu chậm tăng, dáng đi bất thường, vặn tay lặp lại",
+     "c": [
+      "hoi-chung-rett:ab91698"
+     ]
+    },
+    {
+     "t": "Chẩn đoán dựa vào lâm sàng",
+     "c": [
+      "hoi-chung-rett:a7"
+     ],
+     "list": [
+      {
+       "t": "Đột biến MECP2 ở trên 95% thể điển hình, nhưng chỉ có đột biến thì chưa đủ",
+       "c": [
+        "hoi-chung-rett:a8",
+        "hoi-chung-rett:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đánh giá khó khăn khi ăn uống và nhu cầu dinh dưỡng",
+     "c": [
+      "hoi-chung-rett:a17"
+     ]
+    },
+    {
+     "t": "Đo mật độ xương ban đầu; đủ tiêu chuẩn loãng xương thì dùng bisphosphonat (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-rett:a15",
+      "hoi-chung-rett:a16"
+     ]
+    },
+    {
+     "t": "Trofinetid cho trẻ từ 2 tuổi (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-rett:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

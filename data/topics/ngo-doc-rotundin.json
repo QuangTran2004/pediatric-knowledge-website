@@ -252,5 +252,106 @@
    "to": 26
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ ngủ gà, hôn mê nghi ngộ độc rotundin",
+   "for": "Theo Quyết định 3610/QĐ-BYT (2015), không chia theo tuổi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Uống quá liều hoặc cùng lúc nhiều biệt dược",
+     "c": [
+      "ngo-doc-rotundin:a1"
+     ]
+    },
+    {
+     "t": "Giảm ý thức, ức chế hô hấp, viêm phổi do hít sặc",
+     "c": [
+      "ngo-doc-rotundin:a3"
+     ]
+    },
+    {
+     "t": "Loại trừ hạ đường huyết, hạ natri máu, tai biến mạch não, thuốc ngủ và an thần khác",
+     "c": [
+      "ngo-doc-rotundin:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Điện tâm đồ: ST chênh lên, T âm hoặc hai pha, QTc kéo dài",
+     "c": [
+      "ngo-doc-rotundin:a4"
+     ]
+    },
+    {
+     "t": "Tìm rotundin trong dịch dạ dày và nước tiểu",
+     "c": [
+      "ngo-doc-rotundin:a5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí ngộ độc rotundin",
+   "for": "Theo Quyết định 3610/QĐ-BYT (2015), không chia theo tuổi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không có thuốc giải độc đặc hiệu",
+     "c": [
+      "ngo-doc-rotundin:a7"
+     ]
+    },
+    {
+     "t": "Ý thức và hô hấp?",
+     "c": [
+      "ngo-doc-rotundin:a8",
+      "ngo-doc-rotundin:a9"
+     ],
+     "if": [
+      {
+       "a": "Rối loạn ý thức",
+       "then": [
+        {
+         "t": "Nằm nghiêng an toàn, tránh tụt lưỡi, hút đờm dãi, thở oxy nếu cần",
+         "c": [
+          "ngo-doc-rotundin:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hôn mê hoặc suy hô hấp",
+       "then": [
+        {
+         "t": "Đặt nội khí quản, thở máy",
+         "c": [
+          "ngo-doc-rotundin:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Than hoạt 1 g/kg uống một lần kèm sorbitol (câu trích không nêu liều tối đa)",
+     "c": [
+      "ngo-doc-rotundin:a10"
+     ]
+    },
+    {
+     "t": "Điện tim bất thường: theo dõi mỗi 6–12 giờ",
+     "c": [
+      "ngo-doc-rotundin:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -869,5 +869,175 @@
    "en": "IL12B"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm u hạt thành động mạch lớn",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Có thể do miễn dịch qua tế bào",
+     "c": [
+      "viem-mach-takayasu:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Viêm u hạt ở thành động mạch",
+     "c": [
+      "viem-mach-takayasu:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thành động mạch xơ dày, hẹp và tắc nhiều nơi",
+     "c": [
+      "viem-mach-takayasu:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Mất cơ trơn lớp giữa",
+     "c": [
+      "viem-mach-takayasu:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Mạch chi yếu hoặc mất, tiếng thổi mạch",
+     "c": [
+      "viem-mach-takayasu:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tăng huyết áp do hẹp động mạch thận, triệu chứng thần kinh",
+     "c": [
+      "viem-mach-takayasu:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Phình mạch",
+     "c": [
+      "viem-mach-takayasu:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tăng huyết áp, mạch chi yếu nghi viêm mạch Takayasu",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giai đoạn sớm: sốt, mệt, đau cơ, sụt cân, chán ăn",
+     "c": [
+      "viem-mach-takayasu:a5"
+     ]
+    },
+    {
+     "t": "Mạch chi yếu hoặc mất, tiếng thổi mạch, tăng huyết áp",
+     "c": [
+      "viem-mach-takayasu:a7",
+      "viem-mach-takayasu:a6"
+     ]
+    },
+    {
+     "t": "Chụp mạch cắt lớp vi tính hoặc cộng hưởng từ mạch: thành mạch dày, lòng mạch hẹp",
+     "c": [
+      "viem-mach-takayasu:a14",
+      "viem-mach-takayasu:a9"
+     ]
+    },
+    {
+     "t": "Phân biệt hẹp eo động mạch chủ, bệnh Kawasaki, bệnh Behçet, sarcoidosis",
+     "c": [
+      "viem-mach-takayasu:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm mạch Takayasu",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Corticosteroid là điều trị hàng đầu (câu trích không nêu liều)",
+     "c": [
+      "viem-mach-takayasu:a15",
+      "viem-mach-takayasu:ab36665"
+     ]
+    },
+    {
+     "t": "Thuốc ức chế miễn dịch kinh điển được chọn đầu tiên khi tấn công (câu trích không nêu liều)",
+     "c": [
+      "viem-mach-takayasu:a16"
+     ]
+    },
+    {
+     "t": "Tái phát hoặc kháng trị: cân nhắc thuốc kháng TNF hoặc tocilizumab (câu trích không nêu liều)",
+     "c": [
+      "viem-mach-takayasu:a16"
+     ]
+    },
+    {
+     "t": "Tắc mạch có triệu chứng kháng thuốc: phẫu thuật",
+     "c": [
+      "viem-mach-takayasu:a12"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

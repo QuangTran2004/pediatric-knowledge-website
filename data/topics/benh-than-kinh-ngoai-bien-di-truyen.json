@@ -76,6 +76,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-than-kinh-ngoai-bien-di-truyen:f1",
+   "section": "criteria",
+   "text": "Xét nghiệm từng bước: đo dẫn truyền thần kinh vận động trước, rồi xét nghiệm gen theo kết quả",
+   "doc": "pmid-32965834",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-than-kinh-ngoai-bien-di-truyen:ab58340",
    "section": "definition",
    "text": "Bệnh Charcot-Marie-Tooth: nhóm bệnh thần kinh ngoại biên vận động – cảm giác di truyền, là bệnh thần kinh – cơ di truyền thường gặp nhất.",
@@ -197,5 +205,143 @@
    "to": 151
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tổn thương tế bào Schwann và sợi trục",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bất thường gen, hay gặp nhất PMP22, GJB1, MPZ, MFN2",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn tương tác giữa tế bào Schwann và sợi trục",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Dây thần kinh ngoại vi tổn thương",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:vnu146_1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Yếu và teo cơ tăng dần",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a11"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Giảm cảm giác",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Biến dạng bàn chân, nguyên nhân chính gây tàn tật",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ hay vấp ngã, bàn chân biến dạng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bàn chân rớt, đi nhón gót, hay vấp ngã, bong gân mắt cá",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:vnu146_49"
+     ]
+    },
+    {
+     "t": "Vụng về, chậm mốc vận động, giảm cảm giác",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a4",
+      "benh-than-kinh-ngoai-bien-di-truyen:a5"
+     ]
+    },
+    {
+     "t": "Xét nghiệm từng bước: đo dẫn truyền thần kinh vận động trước, rồi xét nghiệm gen theo kết quả",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:f1"
+     ]
+    },
+    {
+     "t": "Phân biệt với bệnh khác có yếu cơ ngọn chi, teo cơ",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a6"
+     ]
+    },
+    {
+     "t": "Phục hồi chức năng và giảm triệu chứng; chưa có thuốc làm thay đổi diễn biến",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a7"
+     ]
+    },
+    {
+     "t": "Đau cơ xương: paracetamol hoặc thuốc chống viêm không steroid (câu trích không nêu liều)",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a8"
+     ]
+    },
+    {
+     "t": "Tìm bệnh phổi hạn chế, ngừng thở khi ngủ, liệt dây thanh",
+     "c": [
+      "benh-than-kinh-ngoai-bien-di-truyen:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

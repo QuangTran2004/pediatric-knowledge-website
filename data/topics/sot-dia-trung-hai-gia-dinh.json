@@ -711,5 +711,196 @@
    "en": "MEFV"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Phức hợp viêm pyrin dễ bị hoạt hóa",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hai biến thể gây bệnh của gen MEFV",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:ab14056"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hạ ngưỡng hoạt hóa phức hợp viêm pyrin",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tăng sản xuất IL-1β",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Cơn sốt 6 giờ đến 4 ngày, giữa các cơn khỏe",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a3",
+      "sot-dia-trung-hai-gia-dinh:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Viêm phúc mạc, viêm hoặc đau khớp",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:ab14051"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Thoái hóa dạng bột thứ phát",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ sốt từng cơn, giữa các cơn khỏe",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơn sốt khởi phát trong 2–4 giờ, kéo dài 6 giờ đến 4 ngày",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a3"
+     ],
+     "list": [
+      {
+       "t": "Ở trẻ em, sốt có thể là triệu chứng duy nhất",
+       "c": [
+        "sot-dia-trung-hai-gia-dinh:a5"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đau bụng, viêm hoặc đau khớp trong cơn; giữa các cơn hoàn toàn khỏe",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:ab14051",
+      "sot-dia-trung-hai-gia-dinh:a6"
+     ]
+    },
+    {
+     "t": "Chẩn đoán chủ yếu bằng lâm sàng, xét nghiệm gen MEFV hỗ trợ",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a7",
+      "sot-dia-trung-hai-gia-dinh:ab14056"
+     ],
+     "list": [
+      {
+       "t": "Tiền sử gia đình và đáp ứng với colchicin giúp khẳng định",
+       "c": [
+        "sot-dia-trung-hai-gia-dinh:a8"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt các hội chứng sốt tái diễn di truyền khác",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Colchicin dự phòng cơn",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu: phòng cơn, hết viêm giữa các cơn, giảm nguy cơ thoái hóa dạng bột",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a10"
+     ]
+    },
+    {
+     "t": "Tuổi?",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a11",
+      "sot-dia-trung-hai-gia-dinh:a12"
+     ],
+     "if": [
+      {
+       "a": "Dưới 5 tuổi",
+       "then": [
+        {
+         "t": "Colchicin 0,03–0,07 mg/kg/ngày (câu trích không nêu liều tối đa)",
+         "c": [
+          "sot-dia-trung-hai-gia-dinh:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 10 tuổi",
+       "then": [
+        {
+         "t": "Thường dùng 1 mg/ngày (câu trích không nêu liều tối đa)",
+         "c": [
+          "sot-dia-trung-hai-gia-dinh:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đau cơ kèm sốt kéo dài dễ gây chẩn đoán nhầm",
+     "c": [
+      "sot-dia-trung-hai-gia-dinh:a15"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

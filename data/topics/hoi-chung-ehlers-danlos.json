@@ -252,5 +252,191 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Rối loạn tổng hợp và sắp xếp sợi collagen",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến ở ít nhất 20 gen",
+     "c": [
+      "hoi-chung-ehlers-danlos:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn tổng hợp và sắp xếp sợi collagen",
+     "c": [
+      "hoi-chung-ehlers-danlos:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Biểu hiện tùy loại collagen và nơi phân bố",
+     "c": [
+      "hoi-chung-ehlers-danlos:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Khớp lỏng toàn thân khi trẻ bắt đầu biết đi",
+     "c": [
+      "hoi-chung-ehlers-danlos:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Vết thương lâu liền, dễ bục",
+     "c": [
+      "hoi-chung-ehlers-danlos:a14"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Biến chứng mạch máu, nguy hiểm tính mạng nhất",
+     "c": [
+      "hoi-chung-ehlers-danlos:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ khớp lỏng nghi Ehlers-Danlos",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khớp lỏng toàn thân, vết thương lâu liền",
+     "c": [
+      "hoi-chung-ehlers-danlos:a7",
+      "hoi-chung-ehlers-danlos:a14"
+     ]
+    },
+    {
+     "t": "Nghĩ tới thể nào?",
+     "c": [
+      "hoi-chung-ehlers-danlos:a8",
+      "hoi-chung-ehlers-danlos:ab142211"
+     ],
+     "if": [
+      {
+       "a": "Thể tăng vận động, hay gặp nhất",
+       "then": [
+        {
+         "t": "Chẩn đoán bằng lâm sàng vì chưa biết gen gây bệnh",
+         "c": [
+          "hoi-chung-ehlers-danlos:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể kinh điển",
+       "then": [
+        {
+         "t": "Xác định bằng gen COL1A1, COL5A1 hoặc COL5A2",
+         "c": [
+          "hoi-chung-ehlers-danlos:ab142211"
+         ]
+        },
+        {
+         "t": "Siêu âm tim ban đầu, nhất là trẻ dưới 10 tuổi",
+         "c": [
+          "hoi-chung-ehlers-danlos:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt 13 thể và các bệnh mô liên kết di truyền khác",
+     "c": [
+      "hoi-chung-ehlers-danlos:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chăm sóc trẻ mắc hội chứng Ehlers-Danlos",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giảm triệu chứng, phòng biến chứng, theo dõi tổn thương cơ quan",
+     "c": [
+      "hoi-chung-ehlers-danlos:a11"
+     ]
+    },
+    {
+     "t": "Đau mạn tính: vật lý trị liệu, trị liệu hành vi, điều chỉnh vận động",
+     "c": [
+      "hoi-chung-ehlers-danlos:a12",
+      "hoi-chung-ehlers-danlos:a16"
+     ]
+    },
+    {
+     "t": "Tránh thể thao gây tải nặng lên khớp",
+     "c": [
+      "hoi-chung-ehlers-danlos:ab142231"
+     ]
+    },
+    {
+     "t": "Vết thương da: khâu không căng, tốt nhất hai lớp",
+     "c": [
+      "hoi-chung-ehlers-danlos:ab142212"
+     ]
+    },
+    {
+     "t": "Biến chứng mạch máu nguy hiểm tính mạng nhất",
+     "c": [
+      "hoi-chung-ehlers-danlos:a13"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

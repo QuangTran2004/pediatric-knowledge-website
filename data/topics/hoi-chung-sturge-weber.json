@@ -657,5 +657,187 @@
    "en": "GNAQ"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đột biến thể khảm gen GNAQ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến thể khảm gen GNAQ, không di truyền",
+     "c": [
+      "hoi-chung-sturge-weber:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Dị dạng mạch ở da, mắt và màng mềm",
+     "c": [
+      "hoi-chung-sturge-weber:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Bớt rượu vang ở mặt",
+     "c": [
+      "hoi-chung-sturge-weber:a3",
+      "hoi-chung-sturge-weber:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tổn thương não cùng bên với bớt, nặng hơn khi bớt rộng",
+     "c": [
+      "hoi-chung-sturge-weber:a3",
+      "hoi-chung-sturge-weber:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Co giật, cơn giống đột quỵ",
+     "c": [
+      "hoi-chung-sturge-weber:a13"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Glôcôm",
+     "c": [
+      "hoi-chung-sturge-weber:a13"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Giảm nhận thức",
+     "c": [
+      "hoi-chung-sturge-weber:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ có bớt rượu vang ở mặt",
+   "for": "Trẻ sơ sinh, trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cần 2 trong 3: bớt rượu vang đặc trưng, dị dạng mạch ở mắt, tổn thương màng mềm trên cộng hưởng từ",
+     "c": [
+      "hoi-chung-sturge-weber:a6"
+     ]
+    },
+    {
+     "t": "Đã co giật hoặc có triệu chứng thần kinh?",
+     "c": [
+      "hoi-chung-sturge-weber:a15",
+      "hoi-chung-sturge-weber:a10"
+     ],
+     "if": [
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Không khuyến cáo sàng lọc não thường quy",
+         "c": [
+          "hoi-chung-sturge-weber:a15"
+         ],
+         "list": [
+          {
+           "t": "Cộng hưởng từ bình thường lúc 1 tuổi: ít khả năng tổn thương não về sau",
+           "c": [
+            "hoi-chung-sturge-weber:a8"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thuốc chống co giật, mục tiêu chính là giảm co giật (câu trích không nêu liều)",
+         "c": [
+          "hoi-chung-sturge-weber:a10",
+          "hoi-chung-sturge-weber:ab37975"
+         ]
+        },
+        {
+         "t": "Co giật kháng trị: cân nhắc phẫu thuật",
+         "c": [
+          "hoi-chung-sturge-weber:a11"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không chụp cắt lớp vi tính thường quy ở trẻ em vì tia xạ",
+     "c": [
+      "hoi-chung-sturge-weber:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Theo dõi glôcôm, giảm nhận thức, rối loạn nội tiết",
+     "c": [
+      "hoi-chung-sturge-weber:a13"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng Klippel-Trenaunay-Weber, PHACES",
+     "c": [
+      "hoi-chung-sturge-weber:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

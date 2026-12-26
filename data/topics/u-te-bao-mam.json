@@ -214,5 +214,124 @@
    "to": 548
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nghi u tế bào mầm theo vị trí",
+   "for": "Trẻ em, theo Quyết định 1514/QĐ-BYT (2020)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vị trí và biểu hiện?",
+     "c": [
+      "u-te-bao-mam:a4",
+      "u-te-bao-mam:vngd_22_24",
+      "u-te-bao-mam:vngd_32"
+     ],
+     "if": [
+      {
+       "a": "Tinh hoàn",
+       "then": [
+        {
+         "t": "Khối chắc, không đau",
+         "c": [
+          "u-te-bao-mam:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Vùng tuyến tùng",
+       "then": [
+        {
+         "t": "Tăng áp lực nội sọ: đau đầu, nôn, nặng hơn buổi sáng",
+         "c": [
+          "u-te-bao-mam:vngd_22_24"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Vùng trên yên",
+       "then": [
+        {
+         "t": "Chậm tăng trưởng, đái tháo nhạt",
+         "c": [
+          "u-te-bao-mam:vngd_32"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "U nội sọ: AFP và β HCG?",
+     "c": [
+      "u-te-bao-mam:vngd_50",
+      "u-te-bao-mam:vngd_52"
+     ],
+     "if": [
+      {
+       "a": "Cả hai cùng tăng cao",
+       "then": [
+        {
+         "t": "U tế bào mầm không tinh; không cần mô bệnh học nếu sinh thiết nguy cơ cao",
+         "c": [
+          "u-te-bao-mam:vngd_50"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chỉ một trong hai tăng",
+       "then": [
+        {
+         "t": "Cần sinh thiết để chẩn đoán",
+         "c": [
+          "u-te-bao-mam:vngd_52"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị u túi noãn hoàng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phẫu thuật và hóa trị",
+     "c": [
+      "u-te-bao-mam:a7"
+     ]
+    },
+    {
+     "t": "Cisplatin, etoposid và bleomycin: đáp ứng tốt ở đa số (câu trích không nêu liều)",
+     "c": [
+      "u-te-bao-mam:a8"
+     ]
+    },
+    {
+     "t": "Di căn hoặc tái phát: phần lớn vẫn điều trị thành công bằng hóa trị",
+     "c": [
+      "u-te-bao-mam:a9"
+     ]
+    },
+    {
+     "t": "AFP tăng càng cao, tiên lượng càng xấu",
+     "c": [
+      "u-te-bao-mam:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

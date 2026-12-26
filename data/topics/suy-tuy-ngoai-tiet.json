@@ -207,5 +207,172 @@
    "to": 108
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu enzym tụy tới ruột non",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Xơ nang, mất nhu mô tụy, tắc đường dẫn enzym",
+     "c": [
+      "suy-tuy-ngoai-tiet:a2",
+      "suy-tuy-ngoai-tiet:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Enzym tụy tới ruột non không đủ",
+     "c": [
+      "suy-tuy-ngoai-tiet:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Mỡ kém hấp thu trước protein và carbohydrat",
+     "c": [
+      "suy-tuy-ngoai-tiet:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Phân mỡ, đầy hơi, sụt cân",
+     "c": [
+      "suy-tuy-ngoai-tiet:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Suy dinh dưỡng",
+     "c": [
+      "suy-tuy-ngoai-tiet:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ phân mỡ, sụt cân nghi suy tụy ngoại tiết",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phân mỡ, khó chịu ở bụng, đầy hơi, sụt cân",
+     "c": [
+      "suy-tuy-ngoai-tiet:a5"
+     ]
+    },
+    {
+     "t": "Hay bị bỏ sót vì biểu hiện đa dạng, không đặc hiệu",
+     "c": [
+      "suy-tuy-ngoai-tiet:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tìm nguyên nhân: ở trẻ em, xơ nang là nguyên nhân quan trọng",
+     "c": [
+      "suy-tuy-ngoai-tiet:a2"
+     ]
+    },
+    {
+     "t": "Khi chẩn đoán và ít nhất mỗi năm: cân nặng, vitamin, tình trạng dinh dưỡng",
+     "c": [
+      "suy-tuy-ngoai-tiet:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Bổ sung men tụy và dinh dưỡng",
+   "for": "Trẻ em, theo Quyết định 3558/QĐ-BYT (2024)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "suy-tuy-ngoai-tiet:vnv2_10_11"
+     ],
+     "if": [
+      {
+       "a": "Dưới 4 tuổi",
+       "then": [
+        {
+         "t": "Mỗi bữa chính 1 000–2 500 UI lipase/kg",
+         "c": [
+          "suy-tuy-ngoai-tiet:vnv2_10_11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 4 tuổi",
+       "then": [
+        {
+         "t": "Mỗi bữa chính 500–2 500 UI lipase/kg",
+         "c": [
+          "suy-tuy-ngoai-tiet:vnv2_10_11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bữa phụ: nửa liều bữa chính; uống trong bữa ăn",
+     "c": [
+      "suy-tuy-ngoai-tiet:vnv2_14",
+      "suy-tuy-ngoai-tiet:a8"
+     ]
+    },
+    {
+     "t": "Tối đa 2 500 UI lipase/kg/bữa hoặc dưới 10 000 UI lipase/kg/ngày: liều quá cao liên quan bệnh đại tràng xơ hóa",
+     "c": [
+      "suy-tuy-ngoai-tiet:vnv2_24"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Ăn nhiều năng lượng có chất béo; bổ sung vitamin tan trong dầu",
+     "c": [
+      "suy-tuy-ngoai-tiet:vnv2_35_36"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

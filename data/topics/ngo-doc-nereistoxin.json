@@ -524,7 +524,152 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nereistoxin gây liệt và ăn mòn đường tiêu hóa",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống hóa chất trừ sâu nereistoxin",
+     "c": [
+      "ngo-doc-nereistoxin:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Viêm loét, chảy máu toàn bộ đường tiêu hóa",
+     "c": [
+      "ngo-doc-nereistoxin:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Co giật rồi liệt cơ",
+     "c": [
+      "ngo-doc-nereistoxin:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nôn, tiêu chảy dữ dội, có thể ra máu liên tục",
+     "c": [
+      "ngo-doc-nereistoxin:vn12"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Toan chuyển hóa sớm, nhanh và nặng",
+     "c": [
+      "ngo-doc-nereistoxin:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Sốc giảm thể tích, tụt huyết áp",
+     "c": [
+      "ngo-doc-nereistoxin:vn13",
+      "ngo-doc-nereistoxin:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Hôn mê, suy hô hấp",
+     "c": [
+      "ngo-doc-nereistoxin:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nôn, tiêu chảy dữ dội kèm tụt huyết áp sau uống hóa chất",
+   "for": "Theo Quyết định 3610/QĐ-BYT (2015)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hóa chất trừ sâu dạng bột xanh lam, nôn, tiêu chảy dữ dội",
+     "c": [
+      "ngo-doc-nereistoxin:f1"
+     ]
+    },
+    {
+     "t": "Tụt huyết áp sớm và nặng; co giật rồi liệt cơ, hôn mê",
+     "c": [
+      "ngo-doc-nereistoxin:a3",
+      "ngo-doc-nereistoxin:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Khí máu, hematocrit, tiểu cầu, kali máu",
+     "c": [
+      "ngo-doc-nereistoxin:a5",
+      "ngo-doc-nereistoxin:a6"
+     ]
+    },
+    {
+     "t": "Hoạt độ cholinesterase bình thường hoặc giảm nhẹ",
+     "c": [
+      "ngo-doc-nereistoxin:a7"
+     ]
+    },
+    {
+     "t": "Phân biệt ngộ độc phospho hữu cơ, carbamat, phosphua kẽm, paraquat",
+     "c": [
+      "ngo-doc-nereistoxin:a9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

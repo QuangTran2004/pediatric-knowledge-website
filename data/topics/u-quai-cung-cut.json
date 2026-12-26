@@ -314,7 +314,94 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Phát hiện trước sinh và theo dõi thai có u quái cùng cụt",
+   "for": "Thai nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm sản khoa phát hiện u, giúp lập kế hoạch sinh và phẫu thuật",
+     "c": [
+      "u-quai-cung-cut:a3"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ thai: vị trí khối so với chậu hông và ổ bụng",
+     "c": [
+      "u-quai-cung-cut:a9"
+     ]
+    },
+    {
+     "t": "Siêu âm nhiều lần: kích thước u, nước ối, dấu hiệu sớm của phù thai",
+     "c": [
+      "u-quai-cung-cut:a10"
+     ],
+     "list": [
+      {
+       "t": "U lớn, nhiều mạch máu: siêu âm tim thai nhiều lần",
+       "c": [
+        "u-quai-cung-cut:a11"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tiên lượng xấu: sinh non, phù thai, suy tim cung lượng cao, thiếu máu thai, vỡ u",
+     "c": [
+      "u-quai-cung-cut:a8",
+      "u-quai-cung-cut:a13"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Phẫu thuật và theo dõi sau mổ",
+   "for": "Trẻ sơ sinh, trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cắt u sớm kèm cắt xương cụt, giảm 30–40% nguy cơ tái phát",
+     "c": [
+      "u-quai-cung-cut:a4",
+      "u-quai-cung-cut:a5"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "U rất lớn: chảy máu ồ ạt, suy tim cung lượng cao, đông máu rải rác",
+     "c": [
+      "u-quai-cung-cut:ab36381"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Sau mổ: tìm nhiễm khuẩn, bung vết mổ, tổn thương trực tràng, chảy máu",
+     "c": [
+      "u-quai-cung-cut:a6"
+     ]
+    },
+    {
+     "t": "Theo dõi 6 năm để phát hiện tái phát",
+     "c": [
+      "u-quai-cung-cut:a16"
+     ],
+     "list": [
+      {
+       "t": "Nguy cơ cao hơn ở typ II, III theo Altman, u chưa trưởng thành hoặc ác tính",
+       "c": [
+        "u-quai-cung-cut:a15"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

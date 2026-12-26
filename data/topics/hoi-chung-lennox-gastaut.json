@@ -506,5 +506,172 @@
    "en": "GABRB3"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ tổn thương não lan tỏa đến động kinh kháng trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Khoảng 60% thứ phát: tổn thương não lan tỏa, xơ cứng củ, nhiễm trùng thần kinh trung ương",
+     "c": [
+      "hoi-chung-lennox-gastaut:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Khoảng 40% không tìm được nguyên nhân",
+     "c": [
+      "hoi-chung-lennox-gastaut:ab25603"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hoạt động não bất thường, rối loạn kết nối thần kinh",
+     "c": [
+      "hoi-chung-lennox-gastaut:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nhiều dạng co giật, bắt đầu trước 8 tuổi",
+     "c": [
+      "hoi-chung-lennox-gastaut:vnlc_41_42_43_44",
+      "hoi-chung-lennox-gastaut:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Điện não đồ gai – sóng chậm ngoài cơn",
+     "c": [
+      "hoi-chung-lennox-gastaut:ab25601"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Ngã đột ngột, chấn thương",
+     "c": [
+      "hoi-chung-lennox-gastaut:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Khuyết tật trí tuệ, rối loạn hành vi",
+     "c": [
+      "hoi-chung-lennox-gastaut:vnlc_41_42_43_44"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Chẩn đoán hội chứng Lennox-Gastaut",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ba đặc điểm: nhiều dạng co giật, điện não đồ nhọn chậm lan tỏa, chậm phát triển tinh thần",
+     "c": [
+      "hoi-chung-lennox-gastaut:vnlc_41_42_43_44"
+     ]
+    },
+    {
+     "t": "Có cơn trương lực kèm ít nhất một loại cơn khác, khởi phát trước 18 tuổi, kháng trị kéo dài",
+     "c": [
+      "hoi-chung-lennox-gastaut:ab256045"
+     ]
+    },
+    {
+     "t": "Điện não đồ: gai – sóng chậm ngoài cơn, hoạt động nhanh kịch phát khi ngủ",
+     "c": [
+      "hoi-chung-lennox-gastaut:ab25601"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng Dravet, động kinh giật cơ – mất trương lực; có thể phải theo dõi nhiều năm",
+     "c": [
+      "hoi-chung-lennox-gastaut:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Ưu tiên khi điều trị hội chứng Lennox-Gastaut",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ưu tiên cơn trương lực và mất trương lực vì gây ngã, chấn thương",
+     "c": [
+      "hoi-chung-lennox-gastaut:a8"
+     ]
+    },
+    {
+     "t": "Thuốc trị loại cơn này có thể làm nặng loại cơn khác",
+     "c": [
+      "hoi-chung-lennox-gastaut:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Lamotrigin cho trẻ từ 2 tuổi: hiệu quả với cơn co cứng – co giật (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-lennox-gastaut:a11"
+     ]
+    },
+    {
+     "t": "Tiên lượng phụ thuộc mức kiểm soát co giật",
+     "c": [
+      "hoi-chung-lennox-gastaut:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

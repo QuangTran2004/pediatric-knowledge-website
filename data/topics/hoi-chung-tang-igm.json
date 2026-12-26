@@ -227,5 +227,150 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào B không chuyển được lớp kháng thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen phối tử CD40, liên kết nhiễm sắc thể X",
+     "c": [
+      "hoi-chung-tang-igm:a3",
+      "hoi-chung-tang-igm:ab52730"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Phối tử CD40 không gắn được vào CD40",
+     "c": [
+      "hoi-chung-tang-igm:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào B không chuyển lớp kháng thể",
+     "c": [
+      "hoi-chung-tang-igm:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "IgG, IgA, IgE giảm; IgM bình thường hoặc tăng",
+     "c": [
+      "hoi-chung-tang-igm:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Suy giảm miễn dịch kết hợp, giảm bạch cầu trung tính",
+     "c": [
+      "hoi-chung-tang-igm:a6",
+      "hoi-chung-tang-igm:a9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Nhiễm trùng cơ hội, nhất là 2 năm đầu",
+     "c": [
+      "hoi-chung-tang-igm:a7",
+      "hoi-chung-tang-igm:ab52732"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bệnh tự miễn, khối u ác tính",
+     "c": [
+      "hoi-chung-tang-igm:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhiễm trùng cơ hội nghi hội chứng tăng IgM",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhiễm trùng phổi, đường tiêu hóa tái diễn; Pneumocystis jirovecii, Cryptosporidium",
+     "c": [
+      "hoi-chung-tang-igm:a7"
+     ]
+    },
+    {
+     "t": "Đo IgG, IgA, IgE, IgM, đếm lympho B và bạch cầu trung tính",
+     "c": [
+      "hoi-chung-tang-igm:a8",
+      "hoi-chung-tang-igm:a9"
+     ]
+    },
+    {
+     "t": "IgM bình thường không loại trừ bệnh; hay chẩn đoán chậm",
+     "c": [
+      "hoi-chung-tang-igm:a10",
+      "hoi-chung-tang-igm:ab52731"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Immunoglobulin thay thế, G-CSF, kháng sinh dự phòng (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-tang-igm:a11"
+     ]
+    },
+    {
+     "t": "Ghép tế bào gốc tạo máu càng sớm càng tốt",
+     "c": [
+      "hoi-chung-tang-igm:a12"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

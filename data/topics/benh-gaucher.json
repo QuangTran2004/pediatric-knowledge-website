@@ -272,6 +272,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-gaucher:f1",
+   "section": "pathophysiology",
+   "text": "Tủy xương giảm tạo tiểu cầu, lách phá hủy tế bào máu",
+   "doc": "pmid-28846219",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gaucher:f2",
+   "section": "pathophysiology",
+   "text": "Dễ chảy máu và nhiễm trùng khi tế bào máu bị phá hủy sớm",
+   "doc": "pmid-28846219",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gaucher:f3",
+   "section": "pathophysiology",
+   "text": "Đại thực bào đầy lipid cản trở máu nuôi xương",
+   "doc": "pmid-28846219",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-gaucher:a3",
    "section": "pathophysiology",
    "text": "Thiếu glucocerebrosidase trong lysosom làm glucocerebrosid tích tụ, chủ yếu ở gan, lách và tủy xương.",
@@ -1122,5 +1146,205 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu glucocerebrosidase",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hai biến thể gây bệnh của gen GBA1, di truyền lặn",
+     "c": [
+      "benh-gaucher:ab14468",
+      "benh-gaucher:ab144622"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu glucocerebrosidase trong lysosom",
+     "c": [
+      "benh-gaucher:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Glucocerebrosid tích tụ trong đại thực bào ở gan, lách, tủy xương",
+     "c": [
+      "benh-gaucher:a3",
+      "benh-gaucher:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Gan lách to",
+     "c": [
+      "benh-gaucher:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tủy xương giảm tạo tiểu cầu, lách phá hủy tế bào máu",
+     "c": [
+      "benh-gaucher:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Giảm các dòng tế bào máu, dễ chảy máu và nhiễm trùng",
+     "c": [
+      "benh-gaucher:a6",
+      "benh-gaucher:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Đại thực bào đầy lipid cản trở máu nuôi xương",
+     "c": [
+      "benh-gaucher:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Loãng xương, gãy xương bệnh lý",
+     "c": [
+      "benh-gaucher:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ gan lách to đến điều trị bệnh Gaucher",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Gan lách to không đau, giảm các dòng tế bào máu, đau xương khớp",
+     "c": [
+      "benh-gaucher:a6"
+     ]
+    },
+    {
+     "t": "Đo hoạt độ glucocerebrosidase trong bạch cầu và tìm đột biến gen GBA1",
+     "c": [
+      "benh-gaucher:a7"
+     ],
+     "list": [
+      {
+       "t": "Dưới 15% mức trung bình bình thường: có giá trị chẩn đoán",
+       "c": [
+        "benh-gaucher:a8"
+       ]
+      },
+      {
+       "t": "Không cần sinh thiết gan hoặc tủy xương",
+       "c": [
+        "benh-gaucher:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt với bệnh Niemann-Pick",
+     "c": [
+      "benh-gaucher:a10"
+     ]
+    },
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "benh-gaucher:ab14461",
+      "benh-gaucher:a16"
+     ],
+     "if": [
+      {
+       "a": "Typ 1 và typ 3",
+       "then": [
+        {
+         "t": "Enzym thay thế là điều trị chuẩn: imiglucerase, velaglucerase alfa (câu trích không nêu liều)",
+         "c": [
+          "benh-gaucher:a16",
+          "benh-gaucher:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có tổn thương thần kinh trung ương",
+       "then": [
+        {
+         "t": "Enzym thay thế không qua hàng rào máu não, không có hiệu quả với tổn thương này",
+         "c": [
+          "benh-gaucher:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Giảm tiểu cầu vừa đến nặng: tránh thuốc chống viêm không steroid",
+     "c": [
+      "benh-gaucher:ab144616"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

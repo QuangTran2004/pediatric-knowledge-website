@@ -977,5 +977,157 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất gen UBE3A nguồn gốc mẹ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mất chức năng gen UBE3A của mẹ ở 15q11.2-q13",
+     "c": [
+      "hoi-chung-angelman:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ở não, alen của bố vốn bị bất hoạt",
+     "c": [
+      "hoi-chung-angelman:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Rối loạn dẫn truyền và tính mềm dẻo của synap",
+     "c": [
+      "hoi-chung-angelman:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Bú khó, chậm phát triển rõ lúc 6–12 tháng",
+     "c": [
+      "hoi-chung-angelman:a6",
+      "hoi-chung-angelman:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Thất điều, rối loạn lời nói nặng, hay cười",
+     "c": [
+      "hoi-chung-angelman:ab13230"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Co giật ở 80–90%, hay kháng trị",
+     "c": [
+      "hoi-chung-angelman:a11",
+      "hoi-chung-angelman:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ chậm phát triển đến xử trí hội chứng Angelman",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bú khó, chậm phát triển rõ lúc 6–12 tháng, đầu nhỏ, co giật",
+     "c": [
+      "hoi-chung-angelman:a6",
+      "hoi-chung-angelman:a7",
+      "hoi-chung-angelman:ab13231"
+     ]
+    },
+    {
+     "t": "Rối loạn lời nói nặng, thất điều, hay cười, dễ hưng phấn",
+     "c": [
+      "hoi-chung-angelman:ab13230"
+     ]
+    },
+    {
+     "t": "Phân tích methyl hóa là xét nghiệm đầu tiên",
+     "c": [
+      "hoi-chung-angelman:a8"
+     ],
+     "list": [
+      {
+       "t": "Kết quả bất thường xác định chẩn đoán nhưng chưa cho biết cơ chế",
+       "c": [
+        "hoi-chung-angelman:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Co giật: clobazam hoặc levetiracetam, cân nhắc chế độ ăn sinh ceton (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-angelman:a17"
+     ],
+     "list": [
+      {
+       "t": "Kê sẵn thuốc cắt cơn cho cơn kéo dài",
+       "c": [
+        "hoi-chung-angelman:a18"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cử động bất thường dễ bị nhầm là co giật, dẫn tới dùng quá nhiều thuốc",
+     "c": [
+      "hoi-chung-angelman:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hành vi hoặc giấc ngủ mới thay đổi: tìm nhiễm trùng, táo bón, trào ngược, đau răng, vẹo cột sống",
+     "c": [
+      "hoi-chung-angelman:a20"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

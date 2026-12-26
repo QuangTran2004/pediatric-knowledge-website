@@ -247,7 +247,194 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào miễn dịch của người cho tấn công mô người nhận",
+   "for": "Trẻ được ghép tế bào gốc",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ghép tế bào gốc tạo máu đồng loài",
+     "c": [
+      "benh-ghep-chong-chu:ab58232"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào miễn dịch của người cho nhận mô người nhận là lạ",
+     "c": [
+      "benh-ghep-chong-chu:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Đường tiêu hóa, da, gan",
+     "c": [
+      "benh-ghep-chong-chu:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Ban dát sẩn từ lòng bàn tay, lòng bàn chân, vai và gáy",
+     "c": [
+      "benh-ghep-chong-chu:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Viêm tiểu phế quản tắc nghẽn, bệnh phổi kẽ",
+     "c": [
+      "benh-ghep-chong-chu:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết và phân độ thể cấp",
+   "for": "Trẻ được ghép tế bào gốc",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ban dát sẩn ngứa hoặc đau, bắt đầu ở lòng bàn tay, lòng bàn chân",
+     "c": [
+      "benh-ghep-chong-chu:a4"
+     ]
+    },
+    {
+     "t": "Đánh giá da, gan và ruột để phân độ I đến IV",
+     "c": [
+      "benh-ghep-chong-chu:vnoa_0_2_3_4_5"
+     ]
+    },
+    {
+     "t": "Phân biệt tùy cơ quan bị tổn thương",
+     "c": [
+      "benh-ghep-chong-chu:a5"
+     ]
+    },
+    {
+     "t": "Thời điểm sau ghép?",
+     "c": [
+      "benh-ghep-chong-chu:ab58233"
+     ],
+     "if": [
+      {
+       "a": "Trong 100 ngày đầu",
+       "then": [
+        {
+         "t": "Thể cấp, theo cách chia truyền thống",
+         "c": [
+          "benh-ghep-chong-chu:ab58233"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sau 100 ngày",
+       "then": [
+        {
+         "t": "Thể mạn, theo cách chia truyền thống",
+         "c": [
+          "benh-ghep-chong-chu:ab58233"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị thể cấp theo mức độ",
+   "for": "Theo Quyết định 1832/QĐ-BYT (2022), không chia theo tuổi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ?",
+     "c": [
+      "benh-ghep-chong-chu:vnoa_7_8",
+      "benh-ghep-chong-chu:vnoa_18_19"
+     ],
+     "if": [
+      {
+       "a": "Độ I, chủ yếu ở da",
+       "then": [
+        {
+         "t": "Corticosteroid tại chỗ",
+         "c": [
+          "benh-ghep-chong-chu:vnoa_7_8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Độ II–IV",
+       "then": [
+        {
+         "t": "Corticosteroid đơn thuần hoặc phối hợp thuốc ức chế calcineurin (câu trích không nêu liều)",
+         "c": [
+          "benh-ghep-chong-chu:vnoa_7_8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kháng corticosteroid sau tối thiểu 6 ngày: chuyển điều trị hàng 2",
+     "c": [
+      "benh-ghep-chong-chu:vnoa_18_19"
+     ]
+    },
+    {
+     "t": "Dự phòng cho mọi người được ghép: ciclosporin và methotrexat (câu trích không nêu liều)",
+     "c": [
+      "benh-ghep-chong-chu:a7",
+      "benh-ghep-chong-chu:a8"
+     ]
+    },
+    {
+     "t": "Thêm dự phòng vi khuẩn, virus và nấm",
+     "c": [
+      "benh-ghep-chong-chu:a9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

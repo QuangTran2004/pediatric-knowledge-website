@@ -926,5 +926,165 @@
    "to": 177
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Rối loạn con đường RAS-MAPK",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen, thường di truyền trội",
+     "c": [
+      "hoi-chung-noonan:ab130323",
+      "hoi-chung-noonan:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Con đường RAS-MAPK bất thường",
+     "c": [
+      "hoi-chung-noonan:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tim bẩm sinh",
+     "c": [
+      "hoi-chung-noonan:ab13030"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Kháng một phần hormon tăng trưởng, IGF-1 thấp",
+     "c": [
+      "hoi-chung-noonan:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Rối loạn đông máu, loạn sản bạch huyết",
+     "c": [
+      "hoi-chung-noonan:ab13031"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tầm vóc thấp",
+     "c": [
+      "hoi-chung-noonan:ab13030"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Cổ rộng hoặc có màng, lồng ngực bất thường, tinh hoàn ẩn",
+     "c": [
+      "hoi-chung-noonan:ab13031"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận và theo dõi hội chứng Noonan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tầm vóc thấp, tim bẩm sinh, cổ rộng hoặc có màng, lồng ngực bất thường",
+     "c": [
+      "hoi-chung-noonan:ab13030",
+      "hoi-chung-noonan:ab13031"
+     ]
+    },
+    {
+     "t": "Chẩn đoán chủ yếu dựa vào lâm sàng, xét nghiệm gen để xác định",
+     "c": [
+      "hoi-chung-noonan:vc10",
+      "hoi-chung-noonan:a7"
+     ]
+    },
+    {
+     "t": "Ở nữ: phân biệt hội chứng Turner bằng nhiễm sắc thể giới tính",
+     "c": [
+      "hoi-chung-noonan:a9"
+     ]
+    },
+    {
+     "t": "Sau chẩn đoán: đánh giá kỹ các hệ cơ quan",
+     "c": [
+      "hoi-chung-noonan:a8"
+     ]
+    },
+    {
+     "t": "Bất thường tim mạch điều trị như ở trẻ khác",
+     "c": [
+      "hoi-chung-noonan:ab130310"
+     ]
+    },
+    {
+     "t": "Trẻ thấp: có thể cân nhắc hormon tăng trưởng, chưa có liều chuẩn (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-noonan:a11"
+     ]
+    },
+    {
+     "t": "Tránh aspirin vì có thể làm nặng cơ địa chảy máu",
+     "c": [
+      "hoi-chung-noonan:ab130321"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Khám tai và mắt đều đặn",
+     "c": [
+      "hoi-chung-noonan:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

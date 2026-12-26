@@ -226,5 +226,147 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Protein bất thường ở màng tế bào cơ",
+   "for": "Trẻ sơ sinh, trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bất thường gen riêng của từng thể",
+     "c": [
+      "loan-duong-co-bam-sinh:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Protein bất thường ở màng tế bào hoặc chỗ tiếp giáp màng – chất nền",
+     "c": [
+      "loan-duong-co-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Yếu cơ từ lúc sinh",
+     "c": [
+      "loan-duong-co-bam-sinh:a2",
+      "loan-duong-co-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Khóc yếu, ít cử động, giảm trương lực, co rút khớp",
+     "c": [
+      "loan-duong-co-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Yếu cơ hô hấp: xẹp phổi, hít sặc, viêm phổi",
+     "c": [
+      "loan-duong-co-bam-sinh:a12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Suy hô hấp mạn",
+     "c": [
+      "loan-duong-co-bam-sinh:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ sơ sinh yếu cơ nghi loạn dưỡng cơ bẩm sinh",
+   "for": "Trẻ sơ sinh, trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khóc yếu, ít cử động tự phát, giảm trương lực, có thể co rút khớp",
+     "c": [
+      "loan-duong-co-bam-sinh:a4"
+     ]
+    },
+    {
+     "t": "Cân nhắc CK, aldolase, transaminase, điện cơ, tốc độ dẫn truyền thần kinh",
+     "c": [
+      "loan-duong-co-bam-sinh:a6"
+     ],
+     "list": [
+      {
+       "t": "CK có thể bình thường hoặc tăng nhiều tùy thể",
+       "c": [
+        "loan-duong-co-bam-sinh:a7"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hình ảnh não, hình ảnh cơ và sinh thiết cơ giúp dự đoán thể bệnh",
+     "c": [
+      "loan-duong-co-bam-sinh:a15"
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh cơ bẩm sinh",
+     "c": [
+      "loan-duong-co-bam-sinh:a8"
+     ]
+    },
+    {
+     "t": "Vật lý trị liệu và hoạt động trị liệu tích cực, duy trì tại nhà",
+     "c": [
+      "loan-duong-co-bam-sinh:a10"
+     ]
+    },
+    {
+     "t": "Cơ hô hấp bị tổn thương: thở máy tại nhà; nhóm đa chuyên khoa",
+     "c": [
+      "loan-duong-co-bam-sinh:a11",
+      "loan-duong-co-bam-sinh:a16"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

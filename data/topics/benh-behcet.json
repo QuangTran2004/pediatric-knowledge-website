@@ -191,5 +191,179 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm mạch ở động mạch và tĩnh mạch mọi kích thước",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền và môi trường",
+     "c": [
+      "benh-behcet:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Viêm mạch tự viêm",
+     "c": [
+      "benh-behcet:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tổn thương động mạch và tĩnh mạch mọi kích thước, nhất là tiểu tĩnh mạch",
+     "c": [
+      "benh-behcet:a3",
+      "benh-behcet:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Loét miệng, loét sinh dục, hồng ban nút",
+     "c": [
+      "benh-behcet:a5",
+      "benh-behcet:ab20800"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Viêm màng bồ đào",
+     "c": [
+      "benh-behcet:a6",
+      "benh-behcet:ab20800"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Phình động mạch phổi",
+     "c": [
+      "benh-behcet:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tổn thương thần kinh, tàn tật",
+     "c": [
+      "benh-behcet:a6",
+      "benh-behcet:a12",
+      "benh-behcet:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ loét miệng tái diễn đến điều trị bệnh Behçet",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loét miệng tái diễn: dấu hiệu đầu tiên ở đa số người bệnh",
+     "c": [
+      "benh-behcet:a5"
+     ]
+    },
+    {
+     "t": "Tìm thêm loét sinh dục, viêm màng bồ đào, hồng ban nút",
+     "c": [
+      "benh-behcet:ab20800"
+     ]
+    },
+    {
+     "t": "Chẩn đoán dựa vào lâm sàng, không có xét nghiệm đặc trưng",
+     "c": [
+      "benh-behcet:a7"
+     ]
+    },
+    {
+     "t": "Loại trừ bệnh ruột viêm, lupus ban đỏ hệ thống, viêm khớp phản ứng, nhiễm herpes",
+     "c": [
+      "benh-behcet:a9"
+     ]
+    },
+    {
+     "t": "Tổn thương?",
+     "c": [
+      "benh-behcet:a6",
+      "benh-behcet:a11"
+     ],
+     "if": [
+      {
+       "a": "Loét miệng",
+       "then": [
+        {
+         "t": "Corticosteroid tại chỗ hoặc sucralfat (câu trích không nêu liều)",
+         "c": [
+          "benh-behcet:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mắt, mạch lớn hoặc thần kinh",
+       "c": [
+        "benh-behcet:a6"
+       ],
+       "then": [
+        {
+         "t": "Thể nặng nhất: điều trị theo cơ quan tổn thương",
+         "c": [
+          "benh-behcet:a6",
+          "benh-behcet:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -503,5 +503,144 @@
    "to": 344
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tổn thương khớp, ống thận và gan do cùng một khiếm khuyết gen",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen VPS33B hoặc VIPAS39, di truyền lặn",
+     "c": [
+      "hoi-chung-arc:ab12070",
+      "hoi-chung-arc:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Khớp: co cứng, trật khớp háng, bàn chân vẹo",
+     "c": [
+      "hoi-chung-arc:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thận: toan ống thận, đái tháo nhạt do thận",
+     "c": [
+      "hoi-chung-arc:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Gan: ứ mật, GGT thấp",
+     "c": [
+      "hoi-chung-arc:a5",
+      "hoi-chung-arc:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Da vảy cá, rối loạn chức năng tiểu cầu",
+     "c": [
+      "hoi-chung-arc:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Mất nước nặng, toan chuyển hóa, chảy máu, nhiễm trùng tái diễn",
+     "c": [
+      "hoi-chung-arc:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ sơ sinh cứng khớp kèm vàng da ứ mật",
+   "for": "Trẻ sơ sinh, theo phác đồ Bệnh viện Nhi Trung ương (2020)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tam chứng từ sơ sinh: co cứng khớp, toan ống thận, vàng da ứ mật",
+     "c": [
+      "hoi-chung-arc:vc26"
+     ]
+    },
+    {
+     "t": "Bilirubin trực tiếp tăng nhưng GGT thấp hoặc bình thường",
+     "c": [
+      "hoi-chung-arc:a7"
+     ]
+    },
+    {
+     "t": "Giải trình tự gen tìm đột biến VPS33B và VIPAR",
+     "c": [
+      "hoi-chung-arc:vc28"
+     ]
+    },
+    {
+     "t": "Phân biệt ứ mật trong gan tiến triển có tính gia đình, hội chứng Bruck",
+     "c": [
+      "hoi-chung-arc:a8"
+     ]
+    },
+    {
+     "t": "Hỗ trợ: truyền dịch, kháng sinh, acid ursodeoxycholic, vitamin tan trong dầu (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-arc:a9"
+     ]
+    },
+    {
+     "t": "Không khuyến cáo chỉnh hình tích cực; ghép gan phải cân nhắc thận trọng",
+     "c": [
+      "hoi-chung-arc:a10"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

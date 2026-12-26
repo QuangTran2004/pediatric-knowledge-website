@@ -239,5 +239,107 @@
    "to": 281
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Phát hiện và hỗ trợ trẻ rối loạn sắc giác",
+   "for": "Trẻ em, theo Quyết định 359/QĐ-BYT (2023)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kiểm tra sắc giác cho trẻ 3–5 tuổi, nhất là trẻ trai",
+     "c": [
+      "roi-loan-sac-giac:a14",
+      "roi-loan-sac-giac:vnu277_6"
+     ]
+    },
+    {
+     "t": "Dùng sai màu khi vẽ, khó phân biệt màu trong ánh sáng yếu",
+     "c": [
+      "roi-loan-sac-giac:a4"
+     ]
+    },
+    {
+     "t": "Nghiệm pháp nào?",
+     "c": [
+      "roi-loan-sac-giac:a6",
+      "roi-loan-sac-giac:a7",
+      "roi-loan-sac-giac:a8"
+     ],
+     "if": [
+      {
+       "a": "Bảng Ishihara",
+       "then": [
+        {
+         "t": "Chuẩn để phát hiện rối loạn lục – đỏ bẩm sinh",
+         "c": [
+          "roi-loan-sac-giac:a6"
+         ]
+        },
+        {
+         "t": "Không phát hiện rối loạn sắc giác lam, không cho biết mức độ",
+         "c": [
+          "roi-loan-sac-giac:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Farnsworth D15 hoặc 100 Hue",
+       "then": [
+        {
+         "t": "Đánh giá được cả đỏ, lục và lam",
+         "c": [
+          "roi-loan-sac-giac:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bẩm sinh hay mắc phải?",
+     "c": [
+      "roi-loan-sac-giac:a2",
+      "roi-loan-sac-giac:a3",
+      "roi-loan-sac-giac:a9"
+     ],
+     "if": [
+      {
+       "a": "Mắc phải",
+       "then": [
+        {
+         "t": "Điều trị bệnh gây ra trước, sắc giác có thể cải thiện",
+         "c": [
+          "roi-loan-sac-giac:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bẩm sinh",
+       "then": [
+        {
+         "t": "Chưa có cách chữa khỏi hoàn toàn; kính lọc màu giúp nhận biết màu",
+         "c": [
+          "roi-loan-sac-giac:a10",
+          "roi-loan-sac-giac:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Báo cho giáo viên; dạy trẻ nhớ thứ tự đèn giao thông",
+     "c": [
+      "roi-loan-sac-giac:a12",
+      "roi-loan-sac-giac:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

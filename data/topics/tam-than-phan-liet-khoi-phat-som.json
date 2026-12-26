@@ -194,5 +194,103 @@
    "to": 87
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Vị thành niên có triệu chứng loạn thần",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ảo giác, hoang tưởng, nói và hành vi hỗn loạn; giảm động lực, giảm biểu cảm",
+     "c": [
+      "tam-than-phan-liet-khoi-phat-som:ab96861"
+     ]
+    },
+    {
+     "t": "Chẩn đoán lâm sàng sau khi hỏi bệnh, khám tâm thần",
+     "c": [
+      "tam-than-phan-liet-khoi-phat-som:ab96869"
+     ]
+    },
+    {
+     "t": "Loại trừ nguyên nhân thực thể và rối loạn tâm thần khác",
+     "c": [
+      "tam-than-phan-liet-khoi-phat-som:ab96869",
+      "tam-than-phan-liet-khoi-phat-som:a7"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Xét nghiệm, chẩn đoán hình ảnh để loại trừ nguyên nhân khác",
+       "c": [
+        "tam-than-phan-liet-khoi-phat-som:a6"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hỏi sang chấn tuổi nhỏ, dùng cần sa",
+     "c": [
+      "tam-than-phan-liet-khoi-phat-som:a3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Phối hợp điều trị tâm thần phân liệt",
+   "for": "Vị thành niên, theo Quyết định 2058/QĐ-BYT (2020)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phối hợp biện pháp dùng thuốc và không dùng thuốc",
+     "c": [
+      "tam-than-phan-liet-khoi-phat-som:a8"
+     ]
+    },
+    {
+     "t": "Nhóm triệu chứng?",
+     "c": [
+      "tam-than-phan-liet-khoi-phat-som:vb31",
+      "tam-than-phan-liet-khoi-phat-som:vb32"
+     ],
+     "if": [
+      {
+       "a": "Dương tính",
+       "then": [
+        {
+         "t": "Hóa dược liệu pháp có vai trò quan trọng (câu trích không nêu liều)",
+         "c": [
+          "tam-than-phan-liet-khoi-phat-som:vb31"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Âm tính",
+       "then": [
+        {
+         "t": "Liệu pháp tâm lý, lao động, tái thích ứng xã hội",
+         "c": [
+          "tam-than-phan-liet-khoi-phat-som:vb32"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nguy cơ tử vong do tự sát suốt đời 5–10% (số liệu chung)",
+     "c": [
+      "tam-than-phan-liet-khoi-phat-som:ab96866"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

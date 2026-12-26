@@ -753,5 +753,79 @@
    "en": "SLC12A3"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận hạ kali máu, huyết áp không tăng",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hạ kali máu tình cờ hoặc mệt mỏi; huyết áp bình thường hoặc thấp",
+     "c": [
+      "hoi-chung-gitelman:a4",
+      "hoi-chung-gitelman:a6"
+     ]
+    },
+    {
+     "t": "Loại trừ lạm dụng thuốc lợi tiểu và nôn kín đáo",
+     "c": [
+      "hoi-chung-gitelman:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hạ magnesi máu và giảm calci niệu rất gợi ý, nhưng không bắt buộc",
+     "c": [
+      "hoi-chung-gitelman:ab35834"
+     ]
+    },
+    {
+     "t": "Phân biệt tiêu chảy, hội chứng Cushing, hội chứng Bartter",
+     "c": [
+      "hoi-chung-gitelman:a13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị hội chứng Gitelman",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ăn đủ muối, bổ sung magnesi và kali đường uống (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-gitelman:a14"
+     ]
+    },
+    {
+     "t": "Phải dùng kali clorid, không dùng muối gluconat hoặc aspartat",
+     "c": [
+      "hoi-chung-gitelman:a10"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Có thể cần kali clorid liều lớn (câu trích không nêu liều)",
+       "c": [
+        "hoi-chung-gitelman:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hiếm nhưng nặng: co giật, tetani, nhịp nhanh thất, tiêu cơ vân",
+     "c": [
+      "hoi-chung-gitelman:a11"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

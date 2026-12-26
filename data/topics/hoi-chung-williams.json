@@ -1793,5 +1793,172 @@
    "en": "FKBP6"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất đoạn 7q11.23 và thiếu elastin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mất nhiều gen liền kề ở vùng 7q11.23",
+     "c": [
+      "hoi-chung-williams:a2",
+      "hoi-chung-williams:ab14273"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Mất gen ELN mã hóa elastin",
+     "c": [
+      "hoi-chung-williams:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hẹp trên van động mạch chủ, bệnh động mạch lan tỏa",
+     "c": [
+      "hoi-chung-williams:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hẹp động mạch phổi ngoại vi, tăng huyết áp",
+     "c": [
+      "hoi-chung-williams:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Giảm trương lực, khớp lỏng, chậm vận động",
+     "c": [
+      "hoi-chung-williams:ab14271"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Ngôn ngữ tốt nhưng rất yếu về không gian",
+     "c": [
+      "hoi-chung-williams:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bệnh tim mạch là nguyên nhân chính gây bệnh nặng",
+     "c": [
+      "hoi-chung-williams:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận và theo dõi hội chứng Williams",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chậm phát triển, tính cách đặc trưng, hẹp trên van động mạch chủ",
+     "c": [
+      "hoi-chung-williams:ab14270"
+     ]
+    },
+    {
+     "t": "Xác định bằng mất đoạn 1,5–1,8 Mb ở 7q11.23",
+     "c": [
+      "hoi-chung-williams:ab14273"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng rượu bào thai, DiGeorge, Noonan, Kabuki",
+     "c": [
+      "hoi-chung-williams:a7"
+     ]
+    },
+    {
+     "t": "Đánh giá calci máu, TSH, thính lực, thị lực, siêu âm tim, điện tâm đồ",
+     "c": [
+      "hoi-chung-williams:a6"
+     ],
+     "list": [
+      {
+       "t": "Dưới hai tuổi: calci máu mỗi bốn đến sáu tháng",
+       "c": [
+        "hoi-chung-williams:ab142716"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh vitamin tổng hợp vì chế phẩm nào cũng có vitamin D",
+     "c": [
+      "hoi-chung-williams:ab142721"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hẹp trên van động mạch chủ có thể phải mổ tim hở, nguy cơ biến chứng cao hơn",
+     "c": [
+      "hoi-chung-williams:a8",
+      "hoi-chung-williams:a11"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Dùng biểu đồ tăng trưởng riêng, không dùng biểu đồ của trẻ bình thường",
+     "c": [
+      "hoi-chung-williams:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

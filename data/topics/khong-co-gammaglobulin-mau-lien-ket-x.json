@@ -728,5 +728,183 @@
    "en": "BTK"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đột biến gen BTK và thiếu kháng thể",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen BTK, liên kết nhiễm sắc thể X",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a2",
+      "khong-co-gammaglobulin-mau-lien-ket-x:ab162618"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "IgG, IgM, IgA rất thấp",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a6",
+      "khong-co-gammaglobulin-mau-lien-ket-x:a8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Kháng thể của mẹ bảo vệ trong vài tháng đầu",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nhiễm khuẩn tái diễn trong hai năm đầu, nhất là viêm tai",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:ab16260",
+      "khong-co-gammaglobulin-mau-lien-ket-x:ab16261"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Bệnh phổi, nhiễm khuẩn huyết, viêm màng não",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "down"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ trai nhiễm khuẩn tái diễn",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhiễm khuẩn tái diễn trong hai năm đầu; viêm phổi do vi khuẩn",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:ab16260",
+      "khong-co-gammaglobulin-mau-lien-ket-x:a5"
+     ]
+    },
+    {
+     "t": "Đo IgG, IgM, IgA: cả ba cùng thấp rất gợi ý",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a6",
+      "khong-co-gammaglobulin-mau-lien-ket-x:a8"
+     ]
+    },
+    {
+     "t": "Đo kháng thể 3–4 tuần sau tiêm vắc xin: ít hoặc không tăng",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a7"
+     ]
+    },
+    {
+     "t": "Xác định bằng biến thể gen BTK",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:ab16267"
+     ]
+    },
+    {
+     "t": "Phân biệt giảm gammaglobulin tạm thời ở trẻ nhỏ, suy giảm miễn dịch biến thiên phổ biến",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Thay thế immunoglobulin suốt đời",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường dùng?",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:ab162610",
+      "khong-co-gammaglobulin-mau-lien-ket-x:a11",
+      "khong-co-gammaglobulin-mau-lien-ket-x:a12"
+     ],
+     "if": [
+      {
+       "a": "Tĩnh mạch",
+       "then": [
+        {
+         "t": "400–800 mg/kg mỗi 3–4 tuần (câu trích không nêu liều tối đa)",
+         "c": [
+          "khong-co-gammaglobulin-mau-lien-ket-x:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dưới da",
+       "then": [
+        {
+         "t": "Tiêm hằng tuần; ít phản ứng hơn, IgG đáy ổn định hơn",
+         "c": [
+          "khong-co-gammaglobulin-mau-lien-ket-x:ab162610",
+          "khong-co-gammaglobulin-mau-lien-ket-x:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhiễm trùng cấp: kháng sinh dài ít nhất gấp đôi người khỏe",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a10"
+     ]
+    },
+    {
+     "t": "Tránh vắc xin virus sống, nhất là vắc xin bại liệt uống",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:ab162616"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Triệu chứng tiêu hóa kéo dài: đánh giá toàn diện",
+     "c": [
+      "khong-co-gammaglobulin-mau-lien-ket-x:a15"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

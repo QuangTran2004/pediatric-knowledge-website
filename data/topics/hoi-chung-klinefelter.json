@@ -213,5 +213,172 @@
    "to": 164
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thừa nhiễm sắc thể X và suy sinh dục nguyên phát",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nam có thêm nhiễm sắc thể X: 47,XXY và các dạng khác",
+     "c": [
+      "hoi-chung-klinefelter:vc1",
+      "hoi-chung-klinefelter:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tinh hoàn hyalin hóa và xơ hóa",
+     "c": [
+      "hoi-chung-klinefelter:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Suy sinh dục nguyên phát, tiến triển qua tuổi vị thành niên",
+     "c": [
+      "hoi-chung-klinefelter:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "FSH, LH tăng; testosteron thấp",
+     "c": [
+      "hoi-chung-klinefelter:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tinh hoàn nhỏ, chắc; vú to",
+     "c": [
+      "hoi-chung-klinefelter:a6",
+      "hoi-chung-klinefelter:ab39393"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Vô sinh do không có tinh trùng",
+     "c": [
+      "hoi-chung-klinefelter:a10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chậm nói, chậm vận động",
+     "c": [
+      "hoi-chung-klinefelter:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết và chăm sóc hội chứng Klinefelter theo tuổi",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "hoi-chung-klinefelter:a5",
+      "hoi-chung-klinefelter:a6"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh",
+       "then": [
+        {
+         "t": "Dương vật nhỏ, lỗ tiểu lệch thấp, tinh hoàn ẩn",
+         "c": [
+          "hoi-chung-klinefelter:a5"
+         ]
+        },
+        {
+         "t": "Tinh hoàn ẩn, thoát vị bẹn: phẫu thuật",
+         "c": [
+          "hoi-chung-klinefelter:a9"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Dậy thì",
+       "then": [
+        {
+         "t": "Tinh hoàn hiếm khi trên 4 ml, chắc; thường cao, chân tay dài",
+         "c": [
+          "hoi-chung-klinefelter:a6",
+          "hoi-chung-klinefelter:a4"
+         ]
+        },
+        {
+         "t": "FSH, LH tăng, testosteron thấp hoặc gần thấp",
+         "c": [
+          "hoi-chung-klinefelter:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sàng lọc chậm nói, chậm vận động và can thiệp sớm",
+     "c": [
+      "hoi-chung-klinefelter:a8"
+     ]
+    },
+    {
+     "t": "Androgen thay thế, hỗ trợ tâm lý – thần kinh (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-klinefelter:ab39397"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

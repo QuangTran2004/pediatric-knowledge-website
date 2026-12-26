@@ -646,5 +646,214 @@
    "frequency": "Very rare (<4-1%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Khiếm khuyết collagen typ IV ở màng đáy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen COL4A5, COL4A3 hoặc COL4A4",
+     "c": [
+      "hoi-chung-alport:ab13861516"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giảm mạng collagen typ IV α345 trong màng đáy",
+     "c": [
+      "hoi-chung-alport:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Màng đáy cầu thận để hồng cầu lọt qua",
+     "c": [
+      "hoi-chung-alport:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Ốc tai và mắt có cùng loại collagen",
+     "c": [
+      "hoi-chung-alport:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đái máu vi thể dai dẳng, thường trước 10 tuổi",
+     "c": [
+      "hoi-chung-alport:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Protein niệu tăng dần theo tuổi",
+     "c": [
+      "hoi-chung-alport:a9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Nghe kém tiếp nhận hai bên, giảm thị lực",
+     "c": [
+      "hoi-chung-alport:a10",
+      "hoi-chung-alport:a19"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Xơ hóa ống kẽ thận, bệnh thận giai đoạn cuối",
+     "c": [
+      "hoi-chung-alport:a7b",
+      "hoi-chung-alport:a20"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận đái máu dai dẳng nghi hội chứng Alport",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đái máu, protein niệu hoặc chức năng thận bất thường kèm tổn thương tai, mắt",
+     "c": [
+      "hoi-chung-alport:a12"
+     ]
+    },
+    {
+     "t": "Hỏi tiền sử gia đình, soi nước tiểu, đánh giá chức năng thận",
+     "c": [
+      "hoi-chung-alport:a13"
+     ]
+    },
+    {
+     "t": "Phân tích gen COL4A3, COL4A4, COL4A5: xét nghiệm then chốt",
+     "c": [
+      "hoi-chung-alport:a21",
+      "hoi-chung-alport:ab13865"
+     ]
+    },
+    {
+     "t": "Nghi thể liên kết nhiễm sắc thể X: sinh thiết da nhuộm kháng chuỗi alpha-5, ít xâm lấn hơn",
+     "c": [
+      "hoi-chung-alport:a15"
+     ]
+    },
+    {
+     "t": "Nước tiểu bất thường, có trụ hồng cầu hoặc giảm chức năng thận: sinh thiết thận",
+     "c": [
+      "hoi-chung-alport:a14"
+     ],
+     "list": [
+      {
+       "t": "Giai đoạn sớm có thể bình thường trên kính hiển vi quang học",
+       "c": [
+        "hoi-chung-alport:a14b"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh thận IgA, bệnh màng đáy mỏng, viêm cầu thận sau nhiễm liên cầu",
+     "c": [
+      "hoi-chung-alport:a16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Bảo vệ thận trong hội chứng Alport",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu: hạn chế protein niệu, làm chậm tiến triển của bệnh thận",
+     "c": [
+      "hoi-chung-alport:a17"
+     ]
+    },
+    {
+     "t": "Ức chế hệ renin–angiotensin sớm là điều trị chuẩn, kể cả khi chức năng thận còn bình thường (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-alport:a22",
+      "hoi-chung-alport:a18"
+     ]
+    },
+    {
+     "t": "Điều trị tăng huyết áp",
+     "c": [
+      "hoi-chung-alport:ab13867"
+     ]
+    },
+    {
+     "t": "Mỗi 6–12 tháng: nước tiểu, chức năng thận, huyết áp; đo thính lực định kỳ",
+     "c": [
+      "hoi-chung-alport:ab138610"
+     ]
+    },
+    {
+     "t": "Suy thận giai đoạn cuối: ghép thận",
+     "c": [
+      "hoi-chung-alport:ab13867"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

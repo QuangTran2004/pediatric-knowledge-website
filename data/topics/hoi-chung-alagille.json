@@ -648,5 +648,218 @@
    "to": 365
   }
  ],
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Rối loạn đường truyền tín hiệu Notch",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen JAG1 (98%) hoặc NOTCH2 (2%), di truyền trội",
+     "c": [
+      "hoi-chung-alagille:vc2",
+      "hoi-chung-alagille:ab14508"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn đường truyền tín hiệu Notch trong phát triển phôi thai",
+     "c": [
+      "hoi-chung-alagille:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ít đường mật trong gan",
+     "c": [
+      "hoi-chung-alagille:ab14501"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tim bẩm sinh, chủ yếu ở động mạch phổi",
+     "c": [
+      "hoi-chung-alagille:ab14501"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Đốt sống hình bướm, bất thường mắt",
+     "c": [
+      "hoi-chung-alagille:ab14501"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Ứ mật: vàng da, ngứa, u vàng, giảm hấp thu chất béo",
+     "c": [
+      "hoi-chung-alagille:vc5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Xơ hóa gan, tăng áp lực tĩnh mạch cửa",
+     "c": [
+      "hoi-chung-alagille:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Dị dạng mạch não, nguy cơ xuất huyết nội sọ",
+     "c": [
+      "hoi-chung-alagille:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhỏ ứ mật nghi hội chứng Alagille",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vàng da, ngứa, GGT tăng trong 3 tháng đầu",
+     "c": [
+      "hoi-chung-alagille:a3"
+     ]
+    },
+    {
+     "t": "Loại trừ teo đường mật, rất giống hội chứng Alagille",
+     "c": [
+      "hoi-chung-alagille:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tìm dấu hiệu ngoài gan: tim bẩm sinh, đốt sống hình bướm, bất thường mắt",
+     "c": [
+      "hoi-chung-alagille:ab14501"
+     ]
+    },
+    {
+     "t": "Sinh thiết gan: hình ảnh ít đường mật có thể chưa rõ trước 6 tháng tuổi",
+     "c": [
+      "hoi-chung-alagille:a5"
+     ]
+    },
+    {
+     "t": "Chẩn đoán khi đủ tiêu chuẩn lâm sàng hoặc có biến thể gen JAG1, NOTCH2",
+     "c": [
+      "hoi-chung-alagille:ab14503"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị và theo dõi hội chứng Alagille",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kiểm soát ngứa, tối ưu dinh dưỡng, bù vitamin tan trong mỡ",
+     "c": [
+      "hoi-chung-alagille:a7"
+     ]
+    },
+    {
+     "t": "Tuổi?",
+     "c": [
+      "hoi-chung-alagille:a8"
+     ],
+     "if": [
+      {
+       "a": "Trên 3 tháng",
+       "then": [
+        {
+         "t": "Có thể dùng maralixibat (câu trích không nêu liều)",
+         "c": [
+          "hoi-chung-alagille:a8",
+          "hoi-chung-alagille:ab14504"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 12 tháng",
+       "then": [
+        {
+         "t": "Có thể dùng odevixibat (câu trích không nêu liều)",
+         "c": [
+          "hoi-chung-alagille:a8",
+          "hoi-chung-alagille:ab14504"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Alpha-fetoprotein và siêu âm gan mỗi 6 tháng",
+     "c": [
+      "hoi-chung-alagille:ab14506"
+     ]
+    },
+    {
+     "t": "Bệnh gan giai đoạn cuối: ghép gan",
+     "c": [
+      "hoi-chung-alagille:a9"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-26"
 }

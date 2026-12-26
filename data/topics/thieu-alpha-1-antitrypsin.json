@@ -206,5 +206,153 @@
    "to": 335
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Protein gấp sai ở gan, phổi mất bảo vệ",
+   "for": "Trẻ em, người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến thể gen SERPINA1",
+     "c": [
+      "thieu-alpha-1-antitrypsin:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Protein gấp cuộn sai, tạo polyme trong tế bào gan",
+     "c": [
+      "thieu-alpha-1-antitrypsin:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thiếu protein bảo vệ phổi khỏi elastase của bạch cầu trung tính",
+     "c": [
+      "thieu-alpha-1-antitrypsin:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "outcome",
+     "t": "Rối loạn chức năng gan, bệnh gan mạn",
+     "c": [
+      "thieu-alpha-1-antitrypsin:ab16920",
+      "thieu-alpha-1-antitrypsin:a10"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Hen, khí phế thũng, viêm phế quản mạn",
+     "c": [
+      "thieu-alpha-1-antitrypsin:a10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Khói thuốc, bụi, khí độc",
+     "c": [
+      "thieu-alpha-1-antitrypsin:ab169219"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "e",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào tìm thiếu alpha-1 antitrypsin",
+   "for": "Trẻ em, người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bệnh gan không rõ nguyên nhân, hen đáp ứng kém, viêm mô mỡ dưới da",
+     "c": [
+      "thieu-alpha-1-antitrypsin:a6"
+     ]
+    },
+    {
+     "t": "Đo alpha-1 antitrypsin huyết thanh: thấp",
+     "c": [
+      "thieu-alpha-1-antitrypsin:ab16929"
+     ]
+    },
+    {
+     "t": "Tìm hai biến thể gây bệnh của gen SERPINA1",
+     "c": [
+      "thieu-alpha-1-antitrypsin:ab16929"
+     ]
+    },
+    {
+     "t": "Trong ba thập niên đầu đời, đe dọa chính là rối loạn chức năng gan",
+     "c": [
+      "thieu-alpha-1-antitrypsin:a11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Theo dõi và phòng tổn thương",
+   "for": "Trẻ em, người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tránh khói thuốc chủ động và thụ động, bụi, khí độc, lạm dụng rượu",
+     "c": [
+      "thieu-alpha-1-antitrypsin:ab169219"
+     ]
+    },
+    {
+     "t": "Thể nặng: theo dõi chức năng phổi và lâm sàng mỗi 6–12 tháng",
+     "c": [
+      "thieu-alpha-1-antitrypsin:a9"
+     ]
+    },
+    {
+     "t": "Bệnh gan giai đoạn cuối: ghép gan",
+     "c": [
+      "thieu-alpha-1-antitrypsin:vc42"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

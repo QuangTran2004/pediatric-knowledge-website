@@ -242,5 +242,109 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ hạ đường huyết ít ceton nghi thiếu MCAD",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khởi phát khi bị bệnh hoặc nhịn ăn lâu, ví dụ khi giảm cữ bú đêm",
+     "c": [
+      "thieu-mcad:a6"
+     ]
+    },
+    {
+     "t": "Hạ đường huyết ít ceton kèm nôn, tiến triển đến co giật, hôn mê",
+     "c": [
+      "thieu-mcad:ab96727"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Phổ acylcarnitin huyết tương, acid hữu cơ niệu bất thường: nghi ngờ",
+     "c": [
+      "thieu-mcad:a16"
+     ]
+    },
+    {
+     "t": "Khẳng định bằng xét nghiệm gen ACADM và đo hoạt độ enzym",
+     "c": [
+      "thieu-mcad:a16",
+      "thieu-mcad:ab96725"
+     ]
+    },
+    {
+     "t": "Phân biệt nhiều rối loạn chuyển hóa bẩm sinh khác",
+     "c": [
+      "thieu-mcad:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Phòng và xử trí khi trẻ thiếu MCAD bị ốm",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tránh nhịn đói lâu, bảo đảm đủ dinh dưỡng khi bị bệnh",
+     "c": [
+      "thieu-mcad:a9",
+      "thieu-mcad:a17"
+     ]
+    },
+    {
+     "t": "Có hạ đường huyết?",
+     "c": [
+      "thieu-mcad:a12",
+      "thieu-mcad:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Truyền glucose tĩnh mạch, dù trẻ vẫn uống được (câu trích không nêu liều)",
+         "c": [
+          "thieu-mcad:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, trẻ uống được",
+       "then": [
+        {
+         "t": "Ưu tiên carbohydrat đơn",
+         "c": [
+          "thieu-mcad:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dung dịch bù nước đường uống bán sẵn không đủ glucose",
+     "c": [
+      "thieu-mcad:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "L-carnitin khi carnitin huyết tương giảm (câu trích không nêu liều)",
+     "c": [
+      "thieu-mcad:a17"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

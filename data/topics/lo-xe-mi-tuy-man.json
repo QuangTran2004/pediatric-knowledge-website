@@ -394,5 +394,135 @@
    "to": 217
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Gen lai BCR::ABL1",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chuyển đoạn nhiễm sắc thể Philadelphia",
+     "c": [
+      "lo-xe-mi-tuy-man:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Gen lai BCR::ABL1 tạo tyrosine kinase luôn hoạt động",
+     "c": [
+      "lo-xe-mi-tuy-man:a2",
+      "lo-xe-mi-tuy-man:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Dòng tủy tăng sinh không kiểm soát",
+     "c": [
+      "lo-xe-mi-tuy-man:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Bạch cầu tăng, lách to, thiếu máu",
+     "c": [
+      "lo-xe-mi-tuy-man:a4",
+      "lo-xe-mi-tuy-man:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Chuyển cơn blast",
+     "c": [
+      "lo-xe-mi-tuy-man:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận bạch cầu tăng cao nghi bạch cầu mạn dòng tủy",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bạch cầu tăng tình cờ, hoặc mệt, sụt cân, lách to",
+     "c": [
+      "lo-xe-mi-tuy-man:a4",
+      "lo-xe-mi-tuy-man:a5",
+      "lo-xe-mi-tuy-man:vn9"
+     ]
+    },
+    {
+     "t": "Bước đầu: xác nhận gen lai BCR::ABL1",
+     "c": [
+      "lo-xe-mi-tuy-man:a6"
+     ]
+    },
+    {
+     "t": "Công thức máu, phết máu ngoại vi, sinh hóa, RT-PCR định lượng, di truyền tế bào",
+     "c": [
+      "lo-xe-mi-tuy-man:a7",
+      "lo-xe-mi-tuy-man:a8"
+     ]
+    },
+    {
+     "t": "Phân biệt nguyên nhân khác gây tăng bạch cầu và bệnh tăng sinh tủy khác",
+     "c": [
+      "lo-xe-mi-tuy-man:a9"
+     ]
+    },
+    {
+     "t": "Điều trị theo giai đoạn, đột biến BCR::ABL1, đáp ứng và bệnh kèm theo",
+     "c": [
+      "lo-xe-mi-tuy-man:a10"
+     ]
+    },
+    {
+     "t": "Giai đoạn mạn: thuốc ức chế tyrosine kinase như imatinib, dasatinib, nilotinib (câu trích không nêu liều)",
+     "c": [
+      "lo-xe-mi-tuy-man:a11"
+     ]
+    },
+    {
+     "t": "Bạch cầu trên 100 G/L: hạn chế truyền máu vì nguy cơ tắc mạch",
+     "c": [
+      "lo-xe-mi-tuy-man:vn78"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

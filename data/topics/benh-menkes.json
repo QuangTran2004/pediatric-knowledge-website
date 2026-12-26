@@ -152,6 +152,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-menkes:f1",
+   "section": "pathophysiology",
+   "text": "Đồng ứ lại trong tế bào ruột",
+   "doc": "pmid-32809752",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-menkes:f2",
+   "section": "pathophysiology",
+   "text": "Thiếu hoạt tính dopamin beta-hydroxylase",
+   "doc": "pmid-32809752",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-menkes:f3",
+   "section": "pathophysiology",
+   "text": "Thiếu hoạt tính lysyl oxidase: collagen và elastin liên kết kém",
+   "doc": "pmid-32809752",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-menkes:f4",
+   "section": "pathophysiology",
+   "text": "Đồng trong não thấp",
+   "doc": "pmid-32809752",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-menkes:f5",
+   "section": "pathophysiology",
+   "text": "Hạ thân nhiệt, hạ huyết áp",
+   "doc": "pmid-32809752",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-menkes:a3",
    "section": "pathophysiology",
    "text": "ATP7A vận chuyển đồng tới các enzym cần đồng, có nhiều ở tế bào ruột, nhau thai và thần kinh trung ương.",
@@ -677,5 +717,180 @@
    "en": "ATP7A"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu đồng tới các enzym cần đồng",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen ATP7A",
+     "c": [
+      "benh-menkes:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "ATP7A không đưa được đồng tới các enzym cần đồng",
+     "c": [
+      "benh-menkes:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đồng ứ lại trong tế bào ruột",
+     "c": [
+      "benh-menkes:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu hoạt tính dopamin beta-hydroxylase",
+     "c": [
+      "benh-menkes:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Thiếu hoạt tính lysyl oxidase: collagen và elastin liên kết kém",
+     "c": [
+      "benh-menkes:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Đồng trong não thấp",
+     "c": [
+      "benh-menkes:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Hạ thân nhiệt, hạ huyết áp",
+     "c": [
+      "benh-menkes:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Mạch não ngoằn ngoèo, tụ máu dưới màng cứng, gãy xương",
+     "c": [
+      "benh-menkes:a5",
+      "benh-menkes:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Co giật kháng trị, đa số không sống quá 3 tuổi",
+     "c": [
+      "benh-menkes:a9",
+      "benh-menkes:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết sớm và điều trị bệnh Menkes",
+   "for": "Trẻ sơ sinh, nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sơ sinh: vàng da kéo dài, hạ thân nhiệt, giảm trương lực cơ, bú khó",
+     "c": [
+      "benh-menkes:a4"
+     ]
+    },
+    {
+     "t": "Đo catecholamin huyết tương giúp chẩn đoán chính xác ở giai đoạn sơ sinh",
+     "c": [
+      "benh-menkes:a11"
+     ]
+    },
+    {
+     "t": "Hình ảnh gợi ý: tụ dịch, tụ máu dưới màng cứng, mạch não ngoằn ngoèo",
+     "c": [
+      "benh-menkes:a5"
+     ]
+    },
+    {
+     "t": "Gãy xương sườn dễ bị nhầm là bạo hành trẻ em",
+     "c": [
+      "benh-menkes:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bắt đầu tiêm đồng – histidin ngay trong thời kỳ sơ sinh (câu trích không nêu liều)",
+     "c": [
+      "benh-menkes:a12",
+      "benh-menkes:ab97524"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Gia đình đã có người bệnh: có thể chẩn đoán gen trước sinh",
+     "c": [
+      "benh-menkes:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

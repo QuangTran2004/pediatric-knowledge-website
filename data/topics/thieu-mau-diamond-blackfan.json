@@ -932,5 +932,176 @@
    "en": "RPL35A"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đột biến protein ribosom và suy tủy dòng hồng cầu",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen protein ribosom",
+     "c": [
+      "thieu-mau-diamond-blackfan:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Giảm sinh dòng hồng cầu trong tủy",
+     "c": [
+      "thieu-mau-diamond-blackfan:a3",
+      "thieu-mau-diamond-blackfan:a8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Thiếu máu hồng cầu to, hồng cầu lưới thấp",
+     "c": [
+      "thieu-mau-diamond-blackfan:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Dị tật xương 50%, chậm lớn 30%",
+     "c": [
+      "thieu-mau-diamond-blackfan:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Phụ thuộc truyền máu, phải thải sắt",
+     "c": [
+      "thieu-mau-diamond-blackfan:a11"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Dễ mắc ung thư",
+     "c": [
+      "thieu-mau-diamond-blackfan:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhũ nhi thiếu máu đơn thuần, hồng cầu lưới giảm",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khởi phát trước 12 tháng ở khoảng 90%",
+     "c": [
+      "thieu-mau-diamond-blackfan:a4"
+     ]
+    },
+    {
+     "t": "Thiếu máu đơn thuần, hồng cầu lưới giảm, bạch cầu và tiểu cầu bình thường",
+     "c": [
+      "thieu-mau-diamond-blackfan:a8"
+     ]
+    },
+    {
+     "t": "Adenosin deaminase hồng cầu và thể tích hồng cầu tăng",
+     "c": [
+      "thieu-mau-diamond-blackfan:a6"
+     ]
+    },
+    {
+     "t": "Tìm dị tật xương, chậm lớn",
+     "c": [
+      "thieu-mau-diamond-blackfan:a5"
+     ]
+    },
+    {
+     "t": "Phân biệt giảm nguyên hồng cầu thoáng qua, các hội chứng suy tủy xương khác",
+     "c": [
+      "thieu-mau-diamond-blackfan:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị thiếu máu Diamond-Blackfan",
+   "for": "Trẻ em, theo đồng thuận quốc tế",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Corticosteroid là điều trị hàng đầu (câu trích không nêu liều)",
+     "c": [
+      "thieu-mau-diamond-blackfan:a10"
+     ],
+     "list": [
+      {
+       "t": "Prednison duy trì: tối đa 0,3 mg/kg/ngày",
+       "c": [
+        "thieu-mau-diamond-blackfan:a16"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Truyền máu: ngưỡng hemoglobin 9–10 g/dL ở mọi lứa tuổi",
+     "c": [
+      "thieu-mau-diamond-blackfan:a17"
+     ],
+     "list": [
+      {
+       "t": "Thải sắt sớm và tích cực",
+       "c": [
+        "thieu-mau-diamond-blackfan:a17"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ghép tế bào gốc tạo máu, chỉ định nay mở rộng hơn",
+     "c": [
+      "thieu-mau-diamond-blackfan:a17",
+      "thieu-mau-diamond-blackfan:a12"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

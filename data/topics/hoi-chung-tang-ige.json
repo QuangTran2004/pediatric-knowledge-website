@@ -225,5 +225,171 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu STAT3",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến STAT3 dị hợp tử",
+     "c": [
+      "hoi-chung-tang-ige:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tín hiệu cytokin không truyền được vào nhân tế bào",
+     "c": [
+      "hoi-chung-tang-ige:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Viêm da từ nhỏ, IgE tăng rất cao",
+     "c": [
+      "hoi-chung-tang-ige:ab78220"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nhiễm trùng da, xoang và phổi tái diễn",
+     "c": [
+      "hoi-chung-tang-ige:ab78220"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Vẹo cột sống, gãy xương",
+     "c": [
+      "hoi-chung-tang-ige:a11"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Bệnh phổi, nguyên nhân chính gây tử vong",
+     "c": [
+      "hoi-chung-tang-ige:a12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Khối u ác tính ở khoảng 6,5%, nhất là u lympho",
+     "c": [
+      "hoi-chung-tang-ige:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ chàm kèm nhiễm trùng tái diễn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Viêm da từ nhỏ, nhiễm trùng da và xoang – phổi tái diễn, IgE rất cao",
+     "c": [
+      "hoi-chung-tang-ige:ab78220",
+      "hoi-chung-tang-ige:a14"
+     ]
+    },
+    {
+     "t": "Biểu hiện nổi bật?",
+     "c": [
+      "hoi-chung-tang-ige:a8",
+      "hoi-chung-tang-ige:a7"
+     ],
+     "if": [
+      {
+       "a": "Nhiễm trùng da, phổi, IgE trên 1 000 IU/mL",
+       "then": [
+        {
+         "t": "Tính điểm lâm sàng, xét nghiệm gen STAT3",
+         "c": [
+          "hoi-chung-tang-ige:a8",
+          "hoi-chung-tang-ige:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nhiễm virus nặng, dị ứng thức ăn hoặc chậm lớn",
+       "then": [
+        {
+         "t": "Xét nghiệm DOCK8",
+         "c": [
+          "hoi-chung-tang-ige:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chích rạch dẫn lưu áp xe, kháng sinh điều trị và dự phòng (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-tang-ige:a9"
+     ]
+    },
+    {
+     "t": "Có thể dùng interferon gamma, immunoglobulin tĩnh mạch (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-tang-ige:a10"
+     ]
+    },
+    {
+     "t": "Trẻ nhỏ thể STAT3 có thể viêm phổi do Pneumocystis jirovecii",
+     "c": [
+      "hoi-chung-tang-ige:a5"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -268,5 +268,228 @@
    "to": 376
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tấm ống mật phát triển bất thường",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen PKHD1, di truyền lặn",
+     "c": [
+      "xo-gan-bam-sinh:a2",
+      "xo-gan-bam-sinh:vc1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tấm ống mật phát triển bất thường từ thời kỳ phôi thai",
+     "c": [
+      "xo-gan-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Bất thường tĩnh mạch cửa, xơ quanh khoảng cửa",
+     "c": [
+      "xo-gan-bam-sinh:a3",
+      "xo-gan-bam-sinh:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Đường mật giãn không đều",
+     "c": [
+      "xo-gan-bam-sinh:a3",
+      "xo-gan-bam-sinh:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tổn thương ống thận: tăng huyết áp, đái nhiều",
+     "c": [
+      "xo-gan-bam-sinh:a3",
+      "xo-gan-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Gan to, lách to, giảm bạch cầu và tiểu cầu",
+     "c": [
+      "xo-gan-bam-sinh:a4",
+      "xo-gan-bam-sinh:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Xuất huyết do giãn tĩnh mạch thực quản",
+     "c": [
+      "xo-gan-bam-sinh:a10"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm đường mật",
+     "c": [
+      "xo-gan-bam-sinh:vc7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Gan to chắc, lách to nghi xơ gan bẩm sinh",
+   "for": "Trẻ em, theo phác đồ Bệnh viện Nhi Trung ương (2020)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Gan to, lách to; có thể tăng huyết áp, đái nhiều, khát nhiều",
+     "c": [
+      "xo-gan-bam-sinh:a4"
+     ]
+    },
+    {
+     "t": "Siêu âm: nhu mô gan và đường mật tăng âm, nang gan, lách to",
+     "c": [
+      "xo-gan-bam-sinh:a5"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ đường mật: đường mật giãn không đều dạng nang hoặc hình thoi",
+     "c": [
+      "xo-gan-bam-sinh:a6"
+     ]
+    },
+    {
+     "t": "Tổn thương đặc trưng ở cả gan và thận?",
+     "c": [
+      "xo-gan-bam-sinh:vc18",
+      "xo-gan-bam-sinh:vc17"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Một số trường hợp chỉ cần siêu âm và cộng hưởng từ đường mật",
+         "c": [
+          "xo-gan-bam-sinh:vc18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Sinh thiết gan là tiêu chuẩn vàng",
+         "c": [
+          "xo-gan-bam-sinh:vc17"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh Caroli, teo đường mật, bệnh Wilson, viêm gan tự miễn",
+     "c": [
+      "xo-gan-bam-sinh:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chăm sóc trẻ xơ gan bẩm sinh",
+   "for": "Trẻ em, theo phác đồ Bệnh viện Nhi Trung ương (2020)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Dự phòng và xử trí xuất huyết do giãn tĩnh mạch thực quản",
+     "c": [
+      "xo-gan-bam-sinh:a10"
+     ]
+    },
+    {
+     "t": "Theo dõi tăng trưởng, kích thước lách, tiểu cầu để chọn thời điểm nội soi dạ dày",
+     "c": [
+      "xo-gan-bam-sinh:a13"
+     ]
+    },
+    {
+     "t": "Tiêm phòng viêm gan A, B; lách to thì tránh chấn thương",
+     "c": [
+      "xo-gan-bam-sinh:a11",
+      "xo-gan-bam-sinh:a12"
+     ]
+    },
+    {
+     "t": "Tránh thuốc chống viêm không steroid và thuốc độc cho gan",
+     "c": [
+      "xo-gan-bam-sinh:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Sốt, phân nhạt màu, vàng da, đau hạ sườn phải: nghĩ tới viêm đường mật",
+     "c": [
+      "xo-gan-bam-sinh:vc7"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

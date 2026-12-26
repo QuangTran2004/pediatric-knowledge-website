@@ -106,6 +106,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-brugada:f1",
+   "section": "criteria",
+   "text": "Điện tim typ 1: ST chênh lên dạng vòm trên 2 mm ở ít nhất một chuyển đạo trước tim phải (V1–V3), sau đó sóng T âm; đây là dạng duy nhất có giá trị chẩn đoán.",
+   "doc": "pmid-30137852",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-brugada:f2",
+   "section": "criteria",
+   "text": "Điện tim typ 2: ST chênh lên trên 2 mm dạng yên ngựa, tự nó không đủ để chẩn đoán.",
+   "doc": "pmid-30137852",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-brugada:a1",
    "section": "etiology",
    "text": "Mức biểu hiện khác nhau và có người mang gen không mắc bệnh.",
@@ -513,5 +529,221 @@
    "en": "SCN5A"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Giảm chức năng kênh natri ở tim",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến thể gen, đa số di truyền trội",
+     "c": [
+      "hoi-chung-brugada:ab169014"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giảm chức năng kênh natri ở tim",
+     "c": [
+      "hoi-chung-brugada:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Rối loạn tái cực ở thất phải",
+     "c": [
+      "hoi-chung-brugada:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Sốt cao và một số thuốc",
+     "c": [
+      "hoi-chung-brugada:ab169012"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ngất, nhịp nhanh thất, rung thất",
+     "c": [
+      "hoi-chung-brugada:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Đột tử, hay xảy ra khi ngủ",
+     "c": [
+      "hoi-chung-brugada:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận ngất ở trẻ có tim cấu trúc bình thường",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngất hoặc đột tử ở người có tim cấu trúc bình thường: nghĩ tới bệnh",
+     "c": [
+      "hoi-chung-brugada:a9"
+     ]
+    },
+    {
+     "t": "Điện tâm đồ 12 chuyển đạo là bắt buộc",
+     "c": [
+      "hoi-chung-brugada:a7"
+     ]
+    },
+    {
+     "t": "Dạng ST chênh lên ở V1–V3?",
+     "c": [
+      "hoi-chung-brugada:f1",
+      "hoi-chung-brugada:f2"
+     ],
+     "if": [
+      {
+       "a": "Dạng vòm trên 2 mm, sóng T âm",
+       "then": [
+        {
+         "t": "Typ 1: có giá trị chẩn đoán",
+         "c": [
+          "hoi-chung-brugada:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dạng yên ngựa",
+       "then": [
+        {
+         "t": "Tự nó không đủ để chẩn đoán",
+         "c": [
+          "hoi-chung-brugada:f2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kết hợp bệnh sử và tiền sử gia đình",
+     "c": [
+      "hoi-chung-brugada:ab16905"
+     ]
+    },
+    {
+     "t": "Nghiệm pháp thuốc âm tính ở trẻ em: có thể phải làm lại sau dậy thì",
+     "c": [
+      "hoi-chung-brugada:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Phòng đột tử trong hội chứng Brugada",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tránh sốt cao, thuốc chẹn beta, chống trầm cảm ba vòng, kháng histamin thế hệ một, cocain, thuốc chống loạn nhịp nhóm 1C",
+     "c": [
+      "hoi-chung-brugada:ab169012"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đã ngất hoặc ngừng tim?",
+     "c": [
+      "hoi-chung-brugada:ab16907",
+      "hoi-chung-brugada:a11"
+     ],
+     "if": [
+      {
+       "a": "Đã có",
+       "then": [
+        {
+         "t": "Cấy máy khử rung",
+         "c": [
+          "hoi-chung-brugada:ab16907"
+         ],
+         "tone": "refer",
+         "list": [
+          {
+           "t": "Có hiệu quả ở trẻ nguy cơ cao, nhưng hay gặp biến chứng do máy",
+           "c": [
+            "hoi-chung-brugada:a14"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa, nhưng gia đình có người mắc",
+       "then": [
+        {
+         "t": "Ghi điện tâm đồ mỗi 1–2 năm từ lúc sinh",
+         "c": [
+          "hoi-chung-brugada:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cơn bão điện học: loại bỏ yếu tố khởi phát, isoproterenol (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-brugada:a10",
+      "hoi-chung-brugada:ab16907"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

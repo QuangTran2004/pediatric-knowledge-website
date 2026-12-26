@@ -299,7 +299,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhũ nhi giảm trương lực, tim to",
+   "for": "Nhũ nhi, trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhũ nhi giảm trương lực, yếu cơ, tim to, gan to",
+     "c": [
+      "benh-pompe:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đo hoạt độ GAA ở giấy thấm khô, bạch cầu hoặc nguyên bào sợi",
+     "c": [
+      "benh-pompe:vc26"
+     ],
+     "list": [
+      {
+       "t": "Khẳng định thêm bằng hai biến thể gen GAA",
+       "c": [
+        "benh-pompe:ab143810"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "benh-pompe:ab14380"
+     ],
+     "if": [
+      {
+       "a": "Khởi phát trước 12 tháng, có bệnh cơ tim",
+       "then": [
+        {
+         "t": "Thể nhũ nhi",
+         "c": [
+          "benh-pompe:ab14380"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Triệu chứng cơ từ tuổi nhỏ hoặc muộn hơn",
+       "then": [
+        {
+         "t": "Thể muộn",
+         "c": [
+          "benh-pompe:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khác các bệnh tích lũy glycogen khác: không gây hạ đường huyết",
+     "c": [
+      "benh-pompe:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Enzym thay thế và những điều cần tránh",
+   "for": "Nhũ nhi, trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xác định tình trạng CRIM trước khi dùng enzym",
+     "c": [
+      "benh-pompe:ab143811"
+     ]
+    },
+    {
+     "t": "Bắt đầu enzym thay thế ngay khi chẩn đoán thể nhũ nhi (câu trích không nêu liều)",
+     "c": [
+      "benh-pompe:ab143811",
+      "benh-pompe:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Digoxin, lợi tiểu, thuốc giảm hậu gánh có thể làm nặng tắc nghẽn đường ra thất trái",
+     "c": [
+      "benh-pompe:ab143826"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Tránh tụt huyết áp và giảm thể tích",
+       "c": [
+        "benh-pompe:ab143826"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Yếu cơ hoành, ho yếu: phòng nhiễm khuẩn hô hấp, viêm phổi hít",
+     "c": [
+      "benh-pompe:a11"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

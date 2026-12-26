@@ -167,5 +167,160 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ quan cần nhiều năng lượng bị ảnh hưởng nhiều nhất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bất thường DNA ty thể hoặc gen nhân",
+     "c": [
+      "benh-ty-the:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn chuyển hóa hiếu khí",
+     "c": [
+      "benh-ty-the:a7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Não: cơn giống đột quỵ, co giật, thất điều",
+     "c": [
+      "benh-ty-the:a5",
+      "benh-ty-the:ab13523"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Cơ, tim: bệnh cơ gốc chi, bệnh cơ tim",
+     "c": [
+      "benh-ty-the:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Mắt, tai: liệt vận nhãn, teo thị thần kinh, điếc",
+     "c": [
+      "benh-ty-the:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Đái tháo đường",
+     "c": [
+      "benh-ty-the:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy hô hấp, suy tim",
+     "c": [
+      "benh-ty-the:ab13526"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi bệnh ty thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bệnh tiến triển ở nhiều cơ quan: nghĩ tới bệnh ty thể",
+     "c": [
+      "benh-ty-the:a9"
+     ],
+     "list": [
+      {
+       "t": "Sụp mi, liệt vận nhãn, bệnh cơ gốc chi, bệnh cơ tim, điếc, đái tháo đường",
+       "c": [
+        "benh-ty-the:a8"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Teo tiểu não trên hình ảnh là dấu hiệu nổi bật ở trẻ em",
+     "c": [
+      "benh-ty-the:a3"
+     ]
+    },
+    {
+     "t": "Cơn giống đột quỵ: tổn thương không theo vùng cấp máu của một mạch lớn",
+     "c": [
+      "benh-ty-the:a5"
+     ],
+     "list": [
+      {
+       "t": "Nghi co giật trong cơn: dùng thuốc chống co giật ngay (câu trích không nêu liều)",
+       "c": [
+        "benh-ty-the:a6"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm gen để xác định chẩn đoán và tư vấn gia đình",
+     "c": [
+      "benh-ty-the:a10",
+      "benh-ty-the:a4"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

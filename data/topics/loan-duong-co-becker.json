@@ -488,5 +488,166 @@
    "to": 117
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Dystrophin bất thường",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mất đoạn hoặc lặp đoạn gen dystrophin ở Xp21.2",
+     "c": [
+      "loan-duong-co-becker:a3",
+      "loan-duong-co-becker:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hỏng phức hợp dystrophin – glycoprotein",
+     "c": [
+      "loan-duong-co-becker:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tổn thương màng tế bào, thoái hóa sợi cơ",
+     "c": [
+      "loan-duong-co-becker:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Yếu cơ gốc chi dưới tiến triển, phì đại cơ ngọn chi",
+     "c": [
+      "loan-duong-co-becker:ab05521",
+      "loan-duong-co-becker:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Mất khả năng đi lại, vẹo cột sống, co rút khớp",
+     "c": [
+      "loan-duong-co-becker:a12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Bệnh cơ tim",
+     "c": [
+      "loan-duong-co-becker:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ trai yếu cơ gốc chi, bắp chân to",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Yếu cơ gốc chi kèm phì đại cơ ngọn chi ở nam",
+     "c": [
+      "loan-duong-co-becker:a6"
+     ]
+    },
+    {
+     "t": "Đo CK và tìm mất đoạn gen dystrophin",
+     "c": [
+      "loan-duong-co-becker:a7"
+     ],
+     "list": [
+      {
+       "t": "Đa số không cần sinh thiết cơ",
+       "c": [
+        "loan-duong-co-becker:a8"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mức độ và tuổi khởi phát?",
+     "c": [
+      "loan-duong-co-becker:vnhk_23_24",
+      "loan-duong-co-becker:a9"
+     ],
+     "if": [
+      {
+       "a": "Khoảng 10–15 tuổi, nhẹ hơn",
+       "then": [
+        {
+         "t": "Loạn dưỡng cơ Becker",
+         "c": [
+          "loan-duong-co-becker:vnhk_23_24"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sớm hơn và nặng hơn",
+       "then": [
+        {
+         "t": "Loạn dưỡng cơ Duchenne",
+         "c": [
+          "loan-duong-co-becker:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xử trí thường giống các ca Duchenne nhẹ; chưa có thuốc được chấp thuận",
+     "c": [
+      "loan-duong-co-becker:a11",
+      "loan-duong-co-becker:a10"
+     ]
+    },
+    {
+     "t": "Theo dõi bệnh cơ tim, co rút khớp, vẹo cột sống, gãy xương",
+     "c": [
+      "loan-duong-co-becker:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -286,5 +286,247 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu sphingomyelinase acid",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu sphingomyelinase acid, enzym chuyển sphingomyelin thành ceramid",
+     "c": [
+      "benh-niemann-pick:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Sphingomyelin tích tụ trong tế bào",
+     "c": [
+      "benh-niemann-pick:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Gan lách to",
+     "c": [
+      "benh-niemann-pick:a5",
+      "benh-niemann-pick:a8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Bệnh phổi kẽ, giảm tiểu cầu và bạch cầu",
+     "c": [
+      "benh-niemann-pick:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tích tụ cả trong tế bào thần kinh khi enzym gần như không còn",
+     "c": [
+      "benh-niemann-pick:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thoái hóa thần kinh nhanh, vết đỏ anh đào ở hoàng điểm",
+     "c": [
+      "benh-niemann-pick:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Xơ gan, tăng áp lực tĩnh mạch cửa",
+     "c": [
+      "benh-niemann-pick:a13"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Thể nhũ nhi: thường tử vong lúc 2–3 tuổi",
+     "c": [
+      "benh-niemann-pick:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận gan lách to nghi bệnh Niemann-Pick",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Gan lách to hoặc lách to đơn độc không rõ nguyên nhân: nghĩ tới bệnh",
+     "c": [
+      "benh-niemann-pick:a8"
+     ]
+    },
+    {
+     "t": "Biểu hiện kèm theo?",
+     "c": [
+      "benh-niemann-pick:a5",
+      "benh-niemann-pick:a6",
+      "benh-niemann-pick:a7"
+     ],
+     "if": [
+      {
+       "a": "Nhũ nhi: thoái hóa thần kinh nhanh, vết đỏ anh đào ở hoàng điểm",
+       "c": [
+        "benh-niemann-pick:a5"
+       ],
+       "then": [
+        {
+         "t": "Đo hoạt độ sphingomyelinase acid",
+         "c": [
+          "benh-niemann-pick:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bệnh phổi kẽ, giảm tiểu cầu và bạch cầu",
+       "c": [
+        "benh-niemann-pick:a6"
+       ],
+       "then": [
+        {
+         "t": "Đo hoạt độ sphingomyelinase acid",
+         "c": [
+          "benh-niemann-pick:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Giảm trương lực, sau đó thất điều, nói khó, nuốt khó",
+       "c": [
+        "benh-niemann-pick:a7"
+       ],
+       "then": [
+        {
+         "t": "Xét nghiệm gen NPC1, NPC2 tìm typ C",
+         "c": [
+          "benh-niemann-pick:a17",
+          "benh-niemann-pick:ab14739"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mẫu đo enzym: bạch cầu, giọt máu khô hoặc nguyên bào sợi da; không cần sinh thiết mô",
+     "c": [
+      "benh-niemann-pick:a9",
+      "benh-niemann-pick:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo thể bệnh Niemann-Pick",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "benh-niemann-pick:a11",
+      "benh-niemann-pick:a12",
+      "benh-niemann-pick:ab147310"
+     ],
+     "if": [
+      {
+       "a": "Thể nhũ nhi có tổn thương thần kinh",
+       "then": [
+        {
+         "t": "Hỗ trợ và giảm nhẹ, chú trọng dinh dưỡng và hô hấp",
+         "c": [
+          "benh-niemann-pick:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thiếu sphingomyelinase acid, biểu hiện ở tạng",
+       "then": [
+        {
+         "t": "Olipudase alfa (câu trích không nêu liều); thuốc không qua hàng rào máu não",
+         "c": [
+          "benh-niemann-pick:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Typ C",
+       "then": [
+        {
+         "t": "Biểu hiện thần kinh: miglustat, arimoclomol, levacetylleucin, tùy nơi cấp phép (câu trích không nêu liều)",
+         "c": [
+          "benh-niemann-pick:ab147310",
+          "benh-niemann-pick:a18",
+          "benh-niemann-pick:a19"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

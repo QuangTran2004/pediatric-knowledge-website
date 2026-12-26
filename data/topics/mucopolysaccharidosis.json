@@ -88,6 +88,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "mucopolysaccharidosis:f1",
+   "section": "pathophysiology",
+   "text": "Heparan sulfat, dermatan sulfat không được thoái giáng trong typ II",
+   "doc": "pmid-32809664",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "mucopolysaccharidosis:a3",
    "section": "pathophysiology",
    "text": "Glycosaminoglycan bình thường được thoái giáng lần lượt trong lysosome nhờ nhiều enzym.",
@@ -137,6 +145,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "mucopolysaccharidosis:f2",
+   "section": "criteria",
+   "text": "Typ I: chẩn đoán khi giảm hoạt độ enzym alpha-L-iduronidase kèm glycosaminoglycan tăng, và/hoặc có biến thể gây bệnh.",
+   "doc": "pmid-20301341",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "mucopolysaccharidosis:ab13410",
    "section": "definition",
    "text": "Typ I là bệnh đa cơ quan tiến triển với mức nặng liên tục từ nhẹ đến nặng.",
@@ -150,6 +166,14 @@
    "text": "Typ I di truyền lặn trên nhiễm sắc thể thường.",
    "doc": "pmid-20301341",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mucopolysaccharidosis:f3",
+   "section": "pharm",
+   "text": "Typ I: laronidase cho biểu hiện ngoài thần kinh trung ương (câu trích không nêu liều)",
+   "doc": "pmid-20301341",
+   "locator": "Trong toàn văn",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -225,5 +249,211 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Glycosaminoglycan tích tụ trong lysosom",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu một enzym thoái giáng glycosaminoglycan",
+     "c": [
+      "mucopolysaccharidosis:a3",
+      "mucopolysaccharidosis:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Heparan sulfat, dermatan sulfat không được thoái giáng trong typ II",
+     "c": [
+      "mucopolysaccharidosis:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Glycosaminoglycan tích tụ dần",
+     "c": [
+      "mucopolysaccharidosis:a11"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Rối loạn chức năng mô, mặt thô, tạng to",
+     "c": [
+      "mucopolysaccharidosis:a9",
+      "mucopolysaccharidosis:a11"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tổn thương thần kinh ở khoảng hai phần ba người mắc typ II",
+     "c": [
+      "mucopolysaccharidosis:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tổn thương đã có có thể không hồi phục",
+     "c": [
+      "mucopolysaccharidosis:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ mặt thô, tạng to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mặt thô, tạng to: nghĩ tới các typ của bệnh và bệnh dự trữ lysosom khác",
+     "c": [
+      "mucopolysaccharidosis:a9"
+     ]
+    },
+    {
+     "t": "Đo hoạt độ enzym, sàng lọc được trên giọt máu khô",
+     "c": [
+      "mucopolysaccharidosis:a8"
+     ]
+    },
+    {
+     "t": "Enzym nào giảm?",
+     "c": [
+      "mucopolysaccharidosis:f2",
+      "mucopolysaccharidosis:a7"
+     ],
+     "if": [
+      {
+       "a": "Alpha-L-iduronidase",
+       "then": [
+        {
+         "t": "Typ I",
+         "c": [
+          "mucopolysaccharidosis:f2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Iduronat-2-sulfatase",
+       "then": [
+        {
+         "t": "Typ II, khẳng định thêm bằng gen IDS",
+         "c": [
+          "mucopolysaccharidosis:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị theo typ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Typ bệnh?",
+     "c": [
+      "mucopolysaccharidosis:ab134118",
+      "mucopolysaccharidosis:ab134120",
+      "mucopolysaccharidosis:a10"
+     ],
+     "if": [
+      {
+       "a": "Typ I thể nặng",
+       "then": [
+        {
+         "t": "Ghép tế bào gốc tạo máu là điều trị chuẩn cho trẻ em",
+         "c": [
+          "mucopolysaccharidosis:ab134120"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Typ II",
+       "then": [
+        {
+         "t": "Điều trị càng sớm càng tốt",
+         "c": [
+          "mucopolysaccharidosis:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Typ I: laronidase cho biểu hiện ngoài thần kinh trung ương (câu trích không nêu liều)",
+     "c": [
+      "mucopolysaccharidosis:f3"
+     ]
+    },
+    {
+     "t": "Ngừng thở khi ngủ: nhóm đa chuyên khoa cân nhắc cắt amidan, nạo VA vì nguy cơ gây mê",
+     "c": [
+      "mucopolysaccharidosis:a14"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đường thở vẫn tắc: mở khí quản, gần như là vĩnh viễn",
+     "c": [
+      "mucopolysaccharidosis:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

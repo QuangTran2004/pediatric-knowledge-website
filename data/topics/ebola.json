@@ -90,6 +90,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ebola:f1",
+   "section": "pathophysiology",
+   "text": "Phá hủy bạch cầu đơn nhân, giải phóng cytokin",
+   "doc": "pmid-32809414",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ebola:f2",
+   "section": "pathophysiology",
+   "text": "Kết tập tiểu cầu, tổn thương gan làm giảm yếu tố đông máu",
+   "doc": "pmid-32809414",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ebola:f3",
+   "section": "pathophysiology",
+   "text": "Phù, sốc giảm thể tích",
+   "doc": "pmid-32809414",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ebola:a3",
    "section": "pathophysiology",
    "text": "Ủ bệnh 2–21 ngày, trung bình 8–10 ngày.",
@@ -199,5 +223,171 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus Ebola phá hủy tế bào và rối loạn đông máu",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus Ebola, ủ bệnh 2–21 ngày",
+     "c": [
+      "ebola:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Phá hủy bạch cầu đơn nhân, giải phóng cytokin",
+     "c": [
+      "ebola:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Kết tập tiểu cầu, tổn thương gan làm giảm yếu tố đông máu",
+     "c": [
+      "ebola:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nôn, tiêu chảy, mất 3–5 lít dịch mỗi ngày",
+     "c": [
+      "ebola:a4",
+      "ebola:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Phù, sốc giảm thể tích",
+     "c": [
+      "ebola:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chảy máu, có thể thiếu máu nặng",
+     "c": [
+      "ebola:a11",
+      "ebola:ab94142"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tử vong khoảng 40–50%",
+     "c": [
+      "ebola:ab94146"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận và điều trị nghi bệnh Ebola",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, mệt, đau đầu, đau cơ; sau đó nôn, tiêu chảy",
+     "c": [
+      "ebola:ab94143",
+      "ebola:a4"
+     ]
+    },
+    {
+     "t": "Kiểm soát nhiễm khuẩn hiệu quả ngay từ đầu",
+     "c": [
+      "ebola:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Công thức máu, sinh hóa: tìm tổn thương thận cấp, rối loạn điện giải, men gan",
+     "c": [
+      "ebola:a6"
+     ]
+    },
+    {
+     "t": "Phân biệt nguyên nhân khác gây chảy máu ở người sốt",
+     "c": [
+      "ebola:a7"
+     ]
+    },
+    {
+     "t": "Bù dịch, truyền máu khi thiếu máu, hỗ trợ hô hấp",
+     "c": [
+      "ebola:a9"
+     ]
+    },
+    {
+     "t": "RT-PCR dương tính, hoặc trẻ sơ sinh đủ điều kiện có mẹ mắc bệnh: kháng thể đơn dòng mAb114 hoặc REGN-EB3 (câu trích không nêu liều)",
+     "c": [
+      "ebola:a12"
+     ],
+     "list": [
+      {
+       "t": "Không dùng remdesivir, ZMapp (khuyến cáo có điều kiện)",
+       "c": [
+        "ebola:a13"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

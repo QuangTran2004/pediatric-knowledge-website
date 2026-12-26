@@ -31,6 +31,33 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-pho-than-kinh-thinh-giac:f1",
+   "section": "etiology",
+   "text": "Gen; đẻ non, ngạt, vàng da nặng; nhiễm trùng, chấn thương",
+   "doc": "nhitw-2020",
+   "locator": "tr. 491 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ RỐI LOẠN PHỔ THẦN KINH THÍNH GIÁC › 2. NGUYÊN NHÂN",
+   "page": 491,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-pho-than-kinh-thinh-giac:f2",
+   "section": "pathophysiology",
+   "text": "Tế bào lông ngoài của ốc tai vẫn hoạt động bình thường",
+   "doc": "nhitw-2020",
+   "locator": "tr. 491 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ RỐI LOẠN PHỔ THẦN KINH THÍNH GIÁC › 1. ĐẠI CƯƠNG",
+   "page": 491,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-pho-than-kinh-thinh-giac:f3",
+   "section": "pathophysiology",
+   "text": "Thông tin từ ốc tai lên não không nhất quán",
+   "doc": "nhitw-2020",
+   "locator": "tr. 491 · HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ RỐI LOẠN PHỔ THẦN KINH THÍNH GIÁC › 1. ĐẠI CƯƠNG",
+   "page": 491,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-pho-than-kinh-thinh-giac:vc37",
    "section": "treatment_goals",
    "text": "Can thiệp sớm về sức nghe kèm can thiệp ngôn ngữ giúp trẻ hòa nhập và phát triển ngôn ngữ.",
@@ -175,5 +202,139 @@
    "to": 494
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tín hiệu từ ốc tai lên não mất đồng bộ",
+   "for": "Trẻ em, theo phác đồ Bệnh viện Nhi Trung ương (2020)",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Gen; đẻ non, ngạt, vàng da nặng; nhiễm trùng, chấn thương",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào lông ngoài của ốc tai vẫn hoạt động bình thường",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Dẫn truyền synap hoặc dây thần kinh thính giác bị tổn thương",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thông tin từ ốc tai lên não không nhất quán",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "OAE đạt nhưng ABR bất thường, có sóng CM",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:vc35"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Chậm phát triển ngôn ngữ",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ nghe kém nhưng OAE đạt",
+   "for": "Trẻ em, theo phác đồ Bệnh viện Nhi Trung ương (2020)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đạt sàng lọc sơ sinh không loại trừ nghe kém nhẹ, tiến triển hoặc muộn",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:a5"
+     ]
+    },
+    {
+     "t": "Đo OAE và ABR",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:vc35"
+     ],
+     "list": [
+      {
+       "t": "OAE đạt, ABR xuất hiện sóng CM: rối loạn phổ thần kinh thính giác",
+       "c": [
+        "roi-loan-pho-than-kinh-thinh-giac:vc35"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt nghe kém dẫn truyền, hỗn hợp, rối loạn xử lý âm thanh",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:a6"
+     ]
+    },
+    {
+     "t": "Nghe kém tiếp nhận đột ngột: đánh giá khẩn",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:ab14199"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Can thiệp sớm về sức nghe kèm can thiệp ngôn ngữ",
+     "c": [
+      "roi-loan-pho-than-kinh-thinh-giac:vc37"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

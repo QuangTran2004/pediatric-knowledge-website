@@ -584,5 +584,147 @@
    "en": "FMR1"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Lặp CGG làm mất protein FMRP",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đoạn lặp CGG ở gen FMR1 giãn dài, bình thường 5–44 lần",
+     "c": [
+      "hoi-chung-x-de-gay:a16",
+      "hoi-chung-x-de-gay:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Đoạn lặp bị methyl hóa quá mức",
+     "c": [
+      "hoi-chung-x-de-gay:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Giảm protein FMRP",
+     "c": [
+      "hoi-chung-x-de-gay:a4",
+      "hoi-chung-x-de-gay:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Chậm nói, đặc điểm tự kỷ ở khoảng một phần ba trẻ",
+     "c": [
+      "hoi-chung-x-de-gay:ab37685"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Khuyết tật trí tuệ vừa đến nặng",
+     "c": [
+      "hoi-chung-x-de-gay:a14"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Lác, tật khúc xạ, thoát vị bẹn; sau dậy thì có thể tinh hoàn to",
+     "c": [
+      "hoi-chung-x-de-gay:a14",
+      "hoi-chung-x-de-gay:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ chậm nói, khuyết tật trí tuệ đến hội chứng X dễ gãy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khuyết tật trí tuệ, chậm phát triển hoặc tự kỷ chưa rõ nguyên nhân: cân nhắc xét nghiệm",
+     "c": [
+      "hoi-chung-x-de-gay:ab37687"
+     ]
+    },
+    {
+     "t": "Sơ sinh thường không có biểu hiện, rõ dần nên hay chẩn đoán muộn",
+     "c": [
+      "hoi-chung-x-de-gay:a6",
+      "hoi-chung-x-de-gay:a7"
+     ]
+    },
+    {
+     "t": "Chưa rõ nguyên nhân: thêm microarray nhiễm sắc thể, xét nghiệm chuyển hóa",
+     "c": [
+      "hoi-chung-x-de-gay:a9"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng Sotos, Prader-Willi, Klinefelter, Rett, tự kỷ",
+     "c": [
+      "hoi-chung-x-de-gay:a10"
+     ]
+    },
+    {
+     "t": "Can thiệp sớm; tư vấn dinh dưỡng để giảm nguy cơ béo phì",
+     "c": [
+      "hoi-chung-x-de-gay:a15",
+      "hoi-chung-x-de-gay:a11"
+     ]
+    },
+    {
+     "t": "Rối loạn khí sắc, tự hại, ám ảnh: tư vấn tâm thần",
+     "c": [
+      "hoi-chung-x-de-gay:a12"
+     ]
+    },
+    {
+     "t": "Gia đình có người bệnh: đề nghị xét nghiệm trước sinh",
+     "c": [
+      "hoi-chung-x-de-gay:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -219,5 +219,94 @@
    "to": 276
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ nói giọng mũi, thức ăn trào lên mũi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tăng âm mũi, thoát hơi ở mũi, thức ăn trào lên mũi",
+     "c": [
+      "thieu-nang-vom-hau:vnu268_16",
+      "thieu-nang-vom-hau:a3"
+     ]
+    },
+    {
+     "t": "Tìm khe hở vòm dưới niêm mạc, lưỡi gà chẻ đôi, yếu cơ",
+     "c": [
+      "thieu-nang-vom-hau:a5"
+     ],
+     "list": [
+      {
+       "t": "Quan sát vòm mềm khi trẻ phát âm kéo dài \"e\" hoặc \"i\"",
+       "c": [
+        "thieu-nang-vom-hau:a6"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ chịu được nội soi mũi?",
+     "c": [
+      "thieu-nang-vom-hau:a7",
+      "thieu-nang-vom-hau:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nội soi bằng ống mềm: thấy trực tiếp vòm mềm",
+         "c": [
+          "thieu-nang-vom-hau:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chụp huỳnh quang động",
+         "c": [
+          "thieu-nang-vom-hau:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt phát âm sai do học hoặc do phương ngữ",
+     "c": [
+      "thieu-nang-vom-hau:a9"
+     ]
+    },
+    {
+     "t": "Nghĩ tới hội chứng mất đoạn 22q11.2",
+     "c": [
+      "thieu-nang-vom-hau:vnu268_11"
+     ]
+    },
+    {
+     "t": "Ngôn ngữ trị liệu, dụng cụ hỗ trợ và phẫu thuật",
+     "c": [
+      "thieu-nang-vom-hau:a10"
+     ],
+     "list": [
+      {
+       "t": "Thường mổ sau 3–4 tuổi, khi trẻ hợp tác được với thăm dò",
+       "c": [
+        "thieu-nang-vom-hau:a11"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -202,5 +202,82 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ són tiểu ban ngày",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi kỹ triệu chứng đi tiểu, lập nhật ký bàng quang",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:rkuri2"
+     ]
+    },
+    {
+     "t": "Hỏi táo bón, rối loạn giấc ngủ, uống quá nhiều, thuốc lợi tiểu",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:a10",
+      "tieu-khong-kiem-soat-ban-ngay:a2"
+     ]
+    },
+    {
+     "t": "Xét nghiệm nước tiểu cho mọi trẻ: nhiễm khuẩn, đường niệu, protein niệu, hồng cầu niệu",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:a11"
+     ]
+    },
+    {
+     "t": "Phân biệt nguyên nhân thần kinh, giải phẫu với rối loạn chức năng bàng quang",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:rkuri1"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nghi bàng quang quá đầy: đo nước tiểu tồn dư",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:a12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị són tiểu ban ngày",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bắt đầu từ biện pháp ít xâm lấn nhất, thường dùng nhất là thay đổi hành vi",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:a4",
+      "tieu-khong-kiem-soat-ban-ngay:rkuri3"
+     ]
+    },
+    {
+     "t": "Điều chỉnh lượng nước uống, đi tiểu theo giờ, tập bàng quang",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:a13"
+     ]
+    },
+    {
+     "t": "Điều trị táo bón",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:a13"
+     ]
+    },
+    {
+     "t": "Tránh đồ uống có caffein",
+     "c": [
+      "tieu-khong-kiem-soat-ban-ngay:a5"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

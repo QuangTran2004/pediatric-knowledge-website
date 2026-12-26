@@ -828,5 +828,172 @@
    "en": "FGFR3"
   }
  ],
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "FGFR3 hoạt động liên tục",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến điểm gen FGFR3",
+     "c": [
+      "loan-san-sun:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thụ thể FGFR3 hoạt động liên tục",
+     "c": [
+      "loan-san-sun:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Ức chế quá mức sự tăng sinh tế bào sụn",
+     "c": [
+      "loan-san-sun:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Ngắn gốc chi, đầu to, ngón tay hình đinh ba",
+     "c": [
+      "loan-san-sun:ab13311",
+      "loan-san-sun:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hẹp lỗ chẩm, hẹp ống sống",
+     "c": [
+      "loan-san-sun:a12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Gù vùng ngực – thắt lưng khi bắt đầu ngồi",
+     "c": [
+      "loan-san-sun:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Chèn ép thân não",
+     "c": [
+      "loan-san-sun:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Chẩn đoán và theo dõi loạn sản sụn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngắn gốc chi, đầu to, trán dô; nhũ nhi giảm trương lực",
+     "c": [
+      "loan-san-sun:ab13311",
+      "loan-san-sun:a5"
+     ]
+    },
+    {
+     "t": "Biểu hiện điển hình trên lâm sàng và X-quang?",
+     "c": [
+      "loan-san-sun:ab13315",
+      "loan-san-sun:a8"
+     ],
+     "if": [
+      {
+       "a": "Điển hình",
+       "then": [
+        {
+         "t": "Đủ để chẩn đoán",
+         "c": [
+          "loan-san-sun:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không điển hình",
+       "then": [
+        {
+         "t": "Xét nghiệm gen FGFR3",
+         "c": [
+          "loan-san-sun:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhũ nhi: đo đa ký giấc ngủ, chụp cộng hưởng từ tìm hẹp lỗ chẩm",
+     "c": [
+      "loan-san-sun:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Khám ít nhất mỗi 6–12 tháng, theo dõi sát béo phì",
+     "c": [
+      "loan-san-sun:ab133112",
+      "loan-san-sun:a11"
+     ]
+    },
+    {
+     "t": "Vosoritid: từ lúc sinh đến khi đóng sụn tăng trưởng (câu trích không nêu liều)",
+     "c": [
+      "loan-san-sun:ab13318"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-26"
 }

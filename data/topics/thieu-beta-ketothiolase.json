@@ -833,7 +833,93 @@
      "tone": "ok"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu enzym T2 và cơn nhiễm toan ceton",
+   "for": "Trẻ 5–24 tháng",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen ACAT1",
+     "c": [
+      "thieu-beta-ketothiolase:vn0"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn thoái giáng ceton và chuyển hóa isoleucin",
+     "c": [
+      "thieu-beta-ketothiolase:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Nhiễm trùng, tiêu chảy hoặc ăn quá nhiều protein",
+     "c": [
+      "thieu-beta-ketothiolase:vn6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nhiễm toan ceton từng đợt, pH thường rất thấp",
+     "c": [
+      "thieu-beta-ketothiolase:a3",
+      "thieu-beta-ketothiolase:vn11"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nôn, mất nước, thở nhanh, li bì",
+     "c": [
+      "thieu-beta-ketothiolase:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Hôn mê, co giật",
+     "c": [
+      "thieu-beta-ketothiolase:a4",
+      "thieu-beta-ketothiolase:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "up"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

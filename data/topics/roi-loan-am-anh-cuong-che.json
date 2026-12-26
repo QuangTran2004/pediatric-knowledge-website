@@ -166,5 +166,144 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ám ảnh, lo âu và hành vi cưỡng chế",
+   "for": "Trẻ em, người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Yếu tố nhận thức, di truyền, phân tử, môi trường, thần kinh",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tổn thương hạch nền như cầu nhạt, nhân đuôi",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Ám ảnh; trẻ em thường khó mô tả",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a3",
+      "roi-loan-am-anh-cuong-che:ab59558"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Hành vi cưỡng chế",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a3",
+      "roi-loan-am-anh-cuong-che:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Chiếm nhiều thời gian, thuộc nhóm rối loạn gây tàn tật nhiều nhất",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a3",
+      "roi-loan-am-anh-cuong-che:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có ý nghĩ hoặc hành vi lặp lại",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có ám ảnh hoặc cưỡng chế, chiếm nhiều thời gian",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a3"
+     ],
+     "list": [
+      {
+       "t": "Trẻ em thường khó mô tả các ám ảnh của mình",
+       "c": [
+        "roi-loan-am-anh-cuong-che:ab59558"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt với rối loạn tâm thần khác có triệu chứng giống",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a5"
+     ]
+    },
+    {
+     "t": "Đánh giá ý nghĩ và hành vi tự sát, khả năng hoạt động hằng ngày",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Trị liệu nhận thức – hành vi là lựa chọn đầu tay",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a6"
+     ],
+     "list": [
+      {
+       "t": "Phơi nhiễm và ngăn đáp ứng có nhiều bằng chứng nhất",
+       "c": [
+        "roi-loan-am-anh-cuong-che:a7"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bệnh mạn tính, có lúc nặng lên và lúc thuyên giảm",
+     "c": [
+      "roi-loan-am-anh-cuong-che:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

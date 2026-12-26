@@ -1264,5 +1264,151 @@
    "en": "ERCC4"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào không sửa chữa được nhiễm sắc thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen FANCA, FANCC, FANCG và gen khác",
+     "c": [
+      "thieu-mau-fanconi:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Không sửa chữa được tổn thương nhiễm sắc thể",
+     "c": [
+      "thieu-mau-fanconi:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Suy tủy xương",
+     "c": [
+      "thieu-mau-fanconi:a15"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Giảm cả ba dòng tế bào máu",
+     "c": [
+      "thieu-mau-fanconi:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Thấp, mảng da màu cà phê sữa",
+     "c": [
+      "thieu-mau-fanconi:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Rối loạn sinh tủy, bạch cầu cấp dòng tủy, u đặc",
+     "c": [
+      "thieu-mau-fanconi:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ thấp, giảm ba dòng tế bào máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thấp, trên 50% có mảng da màu cà phê sữa",
+     "c": [
+      "thieu-mau-fanconi:a7"
+     ]
+    },
+    {
+     "t": "Công thức máu giảm cả ba dòng",
+     "c": [
+      "thieu-mau-fanconi:a8"
+     ],
+     "list": [
+      {
+       "t": "Có thể chẩn đoán muộn cho tới khi suy tủy xương rõ",
+       "c": [
+        "thieu-mau-fanconi:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dùng tiêu chuẩn đồng thuận cập nhật năm 2020",
+     "c": [
+      "thieu-mau-fanconi:a10"
+     ]
+    },
+    {
+     "t": "Phân biệt các hội chứng gãy nhiễm sắc thể khác",
+     "c": [
+      "thieu-mau-fanconi:a11"
+     ]
+    },
+    {
+     "t": "Truyền hồng cầu, tiểu cầu: có tác dụng ngay",
+     "c": [
+      "thieu-mau-fanconi:a12",
+      "thieu-mau-fanconi:a13"
+     ]
+    },
+    {
+     "t": "Chờ ghép hoặc không ghép được: có thể dùng androgen (câu trích không nêu liều)",
+     "c": [
+      "thieu-mau-fanconi:a14"
+     ]
+    },
+    {
+     "t": "Theo dõi rối loạn sinh tủy, bạch cầu cấp dòng tủy, u đặc",
+     "c": [
+      "thieu-mau-fanconi:a15"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

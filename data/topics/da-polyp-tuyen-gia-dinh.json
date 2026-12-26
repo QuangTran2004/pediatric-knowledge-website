@@ -666,5 +666,127 @@
    "en": "APC"
   }
  ],
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ đột biến APC đến ung thư",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến dòng mầm gen ức chế khối u APC",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:a2",
+      "da-polyp-tuyen-gia-dinh:ab582101"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giảm chết theo chương trình, tế bào tăng sinh không kiểm soát",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hàng trăm đến hàng nghìn polyp đại trực tràng từ đầu tuổi thiếu niên",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:ab58213"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "outcome",
+     "t": "Ung thư đại trực tràng, thường trước tuổi 40",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:ab58214"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Ngoài đại tràng: ung thư tá tràng, u desmoid",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Theo dõi và phẫu thuật đa polyp tuyến gia đình",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bắt đầu nội soi đại tràng lúc 10–15 tuổi",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:a6"
+     ]
+    },
+    {
+     "t": "Thường thấy trên 100 polyp",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:a4"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng polyp do MUTYH, hội chứng polyp thiếu niên, polyp viêm",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:a8"
+     ]
+    },
+    {
+     "t": "Khuyến cáo cắt đại tràng để giảm nguy cơ ung thư",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:ab58215",
+      "da-polyp-tuyen-gia-dinh:a9"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Nội soi tiêu hóa trên lúc 20–25 tuổi, có thể cần sớm hơn ở trẻ",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:a7",
+      "da-polyp-tuyen-gia-dinh:a12"
+     ]
+    },
+    {
+     "t": "Trẻ trai dưới 5 tuổi: chú ý u nguyên bào gan",
+     "c": [
+      "da-polyp-tuyen-gia-dinh:a5"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-26"
 }

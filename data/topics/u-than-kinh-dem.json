@@ -122,6 +122,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-than-kinh-dem:f1",
+   "section": "pathophysiology",
+   "text": "Bất hoạt neurofibromin trong u xơ thần kinh typ 1",
+   "doc": "pmid-32491801",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-than-kinh-dem:f2",
+   "section": "pathophysiology",
+   "text": "Hoạt hóa đường tín hiệu RAS",
+   "doc": "pmid-32491801",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-than-kinh-dem:f3",
+   "section": "pathophysiology",
+   "text": "U ở dây thị, giao thoa thị giác hoặc vùng dưới đồi",
+   "doc": "pmid-32491801",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-than-kinh-dem:a3",
    "section": "pathophysiology",
    "text": "Hai dấu ấn phân tử dùng để phân loại là IDH và mất đồng thời 1p/19q.",
@@ -215,5 +239,205 @@
    "to": 570
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "U đường thị giác và u xơ thần kinh typ 1",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bất hoạt neurofibromin trong u xơ thần kinh typ 1",
+     "c": [
+      "u-than-kinh-dem:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hoạt hóa đường tín hiệu RAS",
+     "c": [
+      "u-than-kinh-dem:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "U ở dây thị, giao thoa thị giác hoặc vùng dưới đồi",
+     "c": [
+      "u-than-kinh-dem:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Giảm thị lực, trẻ em thường không tự kể",
+     "c": [
+      "u-than-kinh-dem:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau đầu, nôn, dấu hiệu thần kinh khu trú",
+     "c": [
+      "u-than-kinh-dem:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Thiếu nhiều hormon, rối loạn vùng dưới đồi sau phẫu thuật",
+     "c": [
+      "u-than-kinh-dem:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ nhức đầu buổi sáng, nôn, nhìn mờ",
+   "for": "Trẻ em, theo Quyết định 1514/QĐ-BYT (2020)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhức đầu buổi sáng, nôn nhiều mà không có dấu hiệu khác của bệnh dạ dày – ruột",
+     "c": [
+      "u-than-kinh-dem:vngf_9_10"
+     ]
+    },
+    {
+     "t": "Nhìn đôi, nhìn mờ, động tác vụng về, khó giữ thăng bằng",
+     "c": [
+      "u-than-kinh-dem:vngf_11_12_13"
+     ]
+    },
+    {
+     "t": "Tình huống?",
+     "c": [
+      "u-than-kinh-dem:a6",
+      "u-than-kinh-dem:a7"
+     ],
+     "if": [
+      {
+       "a": "Cấp cứu",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính sọ là thăm dò đầu tiên tốt",
+         "c": [
+          "u-than-kinh-dem:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Nghi u dây thị",
+       "then": [
+        {
+         "t": "Cộng hưởng từ não và hốc mắt",
+         "c": [
+          "u-than-kinh-dem:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mô bệnh học khẳng định loại u, độ ác tính, sinh học phân tử",
+     "c": [
+      "u-than-kinh-dem:vngf_27"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị u thần kinh đệm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vị trí u?",
+     "c": [
+      "u-than-kinh-dem:a8",
+      "u-than-kinh-dem:a9",
+      "u-than-kinh-dem:a10"
+     ],
+     "if": [
+      {
+       "a": "Phần lớn các vị trí",
+       "then": [
+        {
+         "t": "Phẫu thuật cắt tối đa trong giới hạn an toàn hoặc sinh thiết định vị",
+         "c": [
+          "u-than-kinh-dem:a8"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Đường thị giác",
+       "then": [
+        {
+         "t": "Phát triển chậm, thị lực thường ổn định",
+         "c": [
+          "u-than-kinh-dem:a9"
+         ]
+        },
+        {
+         "t": "Phẫu thuật có thể làm giảm thị lực, thiếu nhiều hormon",
+         "c": [
+          "u-than-kinh-dem:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tiên lượng phụ thuộc tuổi, độ ác tính, vị trí và mức độ cắt bỏ",
+     "c": [
+      "u-than-kinh-dem:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

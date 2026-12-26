@@ -40,6 +40,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-hanh-vi:f1",
+   "section": "classification",
+   "text": "Thể khởi phát ở tuổi nhỏ: có vấn đề trước 10 tuổi, hay gặp ở nam, gây hấn nhiều hơn, tiên lượng xấu hơn. Thể khởi phát ở vị thành niên: không có vấn đề trước 10 tuổi, ít gây hấn, tiên lượng tốt hơn.",
+   "doc": "pmid-29261891",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-hanh-vi:a1",
    "section": "classification",
    "text": "Thể khởi phát sớm có vấn đề trước 10 tuổi, hay gặp ở nam, gây hấn nhiều hơn và tiên lượng xấu hơn thể khởi phát ở vị thành niên.",
@@ -204,5 +212,110 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ có rối loạn hành vi",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chống đối thỉnh thoảng có thể gặp ở phát triển bình thường",
+     "c": [
+      "roi-loan-hanh-vi:a4"
+     ]
+    },
+    {
+     "t": "Đánh giá ở nhiều môi trường, hỏi gia đình, nhà trường",
+     "c": [
+      "roi-loan-hanh-vi:a3"
+     ]
+    },
+    {
+     "t": "Tìm tăng động giảm chú ý, trầm cảm, dùng chất gây nghiện, rối loạn học tập",
+     "c": [
+      "roi-loan-hanh-vi:ab18918"
+     ]
+    },
+    {
+     "t": "Phân biệt rối loạn khí sắc hoặc loạn thần mới khởi phát",
+     "c": [
+      "roi-loan-hanh-vi:a5"
+     ]
+    },
+    {
+     "t": "Vấn đề bắt đầu từ khi nào?",
+     "c": [
+      "roi-loan-hanh-vi:f1"
+     ],
+     "if": [
+      {
+       "a": "Trước 10 tuổi",
+       "then": [
+        {
+         "t": "Gây hấn nhiều hơn, tiên lượng xấu hơn",
+         "c": [
+          "roi-loan-hanh-vi:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ở vị thành niên",
+       "then": [
+        {
+         "t": "Ít gây hấn, tiên lượng tốt hơn",
+         "c": [
+          "roi-loan-hanh-vi:f1"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Can thiệp rối loạn hành vi",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Can thiệp nhiều mặt dựa vào gia đình và cộng đồng",
+     "c": [
+      "roi-loan-hanh-vi:a6"
+     ]
+    },
+    {
+     "t": "Trẻ 2–7 tuổi: trị liệu tương tác cha mẹ – con",
+     "c": [
+      "roi-loan-hanh-vi:a14",
+      "roi-loan-hanh-vi:a13"
+     ]
+    },
+    {
+     "t": "Trị liệu đa hệ thống: gia đình, nhà trường và bản thân trẻ",
+     "c": [
+      "roi-loan-hanh-vi:a7"
+     ]
+    },
+    {
+     "t": "Điều trị bệnh tâm thần kèm theo, can thiệp sớm quyết định tiên lượng",
+     "c": [
+      "roi-loan-hanh-vi:a8"
+     ]
+    },
+    {
+     "t": "Yếu tố bảo vệ: người lớn làm gương, nuôi dạy ấm áp",
+     "c": [
+      "roi-loan-hanh-vi:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

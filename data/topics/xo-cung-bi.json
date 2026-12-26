@@ -168,6 +168,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xo-cung-bi:f1",
+   "section": "pathophysiology",
+   "text": "Bệnh tự miễn, không rõ căn nguyên",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 125 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG",
+   "page": 125,
+   "quote": "Xơ cứng bì hệ thống hay xơ cứng bì toàn thể (XCB - Systemic Sclerosis) là một bệnh tự miễn dịch mạn tính, không rõ căn nguyên, đặc trưng về lâm sàng bởi tình trạng dầy và cứng da do sự tích luỹ collagen, liên quan đến nhiều hệ cơ quan bao gồm ống tiêu hoá, tim, phổi, thận và mạch máu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-cung-bi:f2",
+   "section": "pathophysiology",
+   "text": "Tích lũy collagen",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 125 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG",
+   "page": 125,
+   "quote": "Xơ cứng bì hệ thống hay xơ cứng bì toàn thể (XCB - Systemic Sclerosis) là một bệnh tự miễn dịch mạn tính, không rõ căn nguyên, đặc trưng về lâm sàng bởi tình trạng dầy và cứng da do sự tích luỹ collagen, liên quan đến nhiều hệ cơ quan bao gồm ống tiêu hoá, tim, phổi, thận và mạch máu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xo-cung-bi:a13",
    "section": "pharm",
    "text": "Corticosteroid dùng ở giai đoạn đầu; liều cao có thể tăng nguy cơ tổn thương thận.",
@@ -345,5 +367,257 @@
    "to": 138
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tích lũy collagen ở da và nội tạng",
+   "for": "Vị thành niên, người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bệnh tự miễn, không rõ căn nguyên",
+     "c": [
+      "xo-cung-bi:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tích lũy collagen",
+     "c": [
+      "xo-cung-bi:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Da dày cứng từ xa về gần",
+     "c": [
+      "xo-cung-bi:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Hội chứng Raynaud, có trước cứng da nhiều tháng đến nhiều năm",
+     "c": [
+      "xo-cung-bi:vnd13_21",
+      "xo-cung-bi:vnd13_15"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Ống tiêu hóa: trào ngược, giảm nhu động, nuốt nghẹn",
+     "c": [
+      "xo-cung-bi:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Bệnh phổi kẽ",
+     "c": [
+      "xo-cung-bi:vnd13_68"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Co cứng, giảm vận động khớp",
+     "c": [
+      "xo-cung-bi:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Cơn khủng hoảng thận",
+     "c": [
+      "xo-cung-bi:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Hội chứng Raynaud kèm dày cứng da",
+   "for": "Theo Quyết định 3592/QĐ-BYT (2026), không chia theo tuổi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Raynaud: đầu ngón trắng, sau tím và đau, rồi trở lại bình thường",
+     "c": [
+      "xo-cung-bi:a3"
+     ]
+    },
+    {
+     "t": "Ngón tay sưng phù, sau đó da dày cứng từ xa về gần",
+     "c": [
+      "xo-cung-bi:a4",
+      "xo-cung-bi:a5"
+     ]
+    },
+    {
+     "t": "Soi mao mạch nếp gấp móng: vai trò trung tâm trong chẩn đoán sớm",
+     "c": [
+      "xo-cung-bi:a9"
+     ]
+    },
+    {
+     "t": "Kháng thể kháng nhân thường dương tính, khoảng 5% âm tính",
+     "c": [
+      "xo-cung-bi:a7",
+      "xo-cung-bi:a8"
+     ]
+    },
+    {
+     "t": "Chẩn đoán khi tổng điểm ACR/EULAR từ 9 trở lên",
+     "c": [
+      "xo-cung-bi:a10"
+     ]
+    },
+    {
+     "t": "Phạm vi?",
+     "c": [
+      "xo-cung-bi:a2"
+     ],
+     "if": [
+      {
+       "a": "Lan tỏa",
+       "then": [
+        {
+         "t": "Thường kèm tổn thương nội tạng",
+         "c": [
+          "xo-cung-bi:a2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Khu trú",
+       "then": [
+        {
+         "t": "Đầu xa của chi, có thể ở mặt và cổ",
+         "c": [
+          "xo-cung-bi:a2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh mô liên kết hỗn hợp, xơ cứng da do thuốc, hóa chất",
+     "c": [
+      "xo-cung-bi:a11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị và theo dõi xơ cứng bì",
+   "for": "Theo phác đồ Bệnh viện Nhi Trung ương (2020) và Quyết định 3592/QĐ-BYT (2026)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kiểm soát bệnh và điều trị triệu chứng",
+     "c": [
+      "xo-cung-bi:a12"
+     ]
+    },
+    {
+     "t": "Corticosteroid ở giai đoạn đầu (câu trích không nêu liều)",
+     "c": [
+      "xo-cung-bi:a13"
+     ],
+     "list": [
+      {
+       "t": "Liều cao có thể tăng nguy cơ tổn thương thận",
+       "c": [
+        "xo-cung-bi:a13"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dùng cyclophosphamid: dự phòng viêm phổi do Pneumocystis bằng trimethoprim – sulfamethoxazol (câu trích không nêu liều)",
+     "c": [
+      "xo-cung-bi:a14"
+     ]
+    },
+    {
+     "t": "Cơn khủng hoảng thận: tiến triển nhanh, đe dọa tính mạng",
+     "c": [
+      "xo-cung-bi:a16"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Khoảng 80% tổn thương thận xuất hiện trong 4–5 năm đầu",
+       "c": [
+        "xo-cung-bi:a15"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khó thở khi gắng sức, ho khan, ran nổ đáy phổi: nghĩ tới bệnh phổi kẽ",
+     "c": [
+      "xo-cung-bi:vnd13_68"
+     ]
+    },
+    {
+     "t": "Theo dõi điểm Rodnan sửa đổi",
+     "c": [
+      "xo-cung-bi:a17"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

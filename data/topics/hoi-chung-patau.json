@@ -210,7 +210,134 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thừa nhiễm sắc thể 13 và khiếm khuyết đường giữa",
+   "for": "Thai nhi, trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Không phân ly trong giảm phân của mẹ, liên quan tuổi mẹ cao",
+     "c": [
+      "hoi-chung-patau:ab45178",
+      "hoi-chung-patau:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn dính liền trung bì trước dây sống",
+     "c": [
+      "hoi-chung-patau:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Dị tật đường giữa, gồm tim bẩm sinh",
+     "c": [
+      "hoi-chung-patau:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Hai mắt gần nhau, mắt nhỏ hoặc không có mắt, tai bất thường",
+     "c": [
+      "hoi-chung-patau:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nhẹ cân, nhỏ so với tuổi thai",
+     "c": [
+      "hoi-chung-patau:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tử vong khoảng 50% trong tháng đầu",
+     "c": [
+      "hoi-chung-patau:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ siêu âm thai đến chăm sóc hội chứng Patau",
+   "for": "Thai nhi, trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm đo khoảng sáng sau gáy lúc 11–14 tuần, thường từ 3,5 mm trở lên",
+     "c": [
+      "hoi-chung-patau:a5",
+      "hoi-chung-patau:a6"
+     ]
+    },
+    {
+     "t": "Sau sinh: nhỏ so với tuổi thai, nhiều dị tật đường giữa, tim bẩm sinh",
+     "c": [
+      "hoi-chung-patau:a3"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng Edwards",
+     "c": [
+      "hoi-chung-patau:a7"
+     ]
+    },
+    {
+     "t": "Chăm sóc cá thể hóa, từ hỗ trợ đến can thiệp có chọn lọc",
+     "c": [
+      "hoi-chung-patau:a8"
+     ],
+     "list": [
+      {
+       "t": "Thể khảm hoặc một phần có thể sống lâu hơn",
+       "c": [
+        "hoi-chung-patau:a9"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

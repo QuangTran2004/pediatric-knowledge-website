@@ -442,5 +442,196 @@
    "frequency": "Frequent (79-30%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Máu không qua được van ba lá",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rối loạn phát triển van nhĩ – thất từ gối nội tâm mạc",
+     "c": [
+      "teo-van-ba-la:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Máu không qua được van ba lá",
+     "c": [
+      "teo-van-ba-la:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thất phải kém phát triển",
+     "c": [
+      "teo-van-ba-la:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tắc đường ra phổi",
+     "c": [
+      "teo-van-ba-la:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tím từ sơ sinh, nhất là khi ống động mạch đóng",
+     "c": [
+      "teo-van-ba-la:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tăng tuần hoàn phổi",
+     "c": [
+      "teo-van-ba-la:a11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy tim",
+     "c": [
+      "teo-van-ba-la:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Không can thiệp trong năm đầu: tử vong cao",
+     "c": [
+      "teo-van-ba-la:ab93824"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ sơ sinh nghi teo van ba lá",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đa số chẩn đoán trước sinh, trung bình lúc 22 tuần",
+     "c": [
+      "teo-van-ba-la:a6"
+     ]
+    },
+    {
+     "t": "Sau sinh: sàng lọc tim bẩm sinh nặng hoặc tiếng thổi",
+     "c": [
+      "teo-van-ba-la:a7"
+     ],
+     "list": [
+      {
+       "t": "Một số trẻ không tím nên dễ bị bỏ sót",
+       "c": [
+        "teo-van-ba-la:a5"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt teo van động mạch phổi đơn thuần, tứ chứng Fallot",
+     "c": [
+      "teo-van-ba-la:a8"
+     ]
+    },
+    {
+     "t": "Tuần hoàn phổi?",
+     "c": [
+      "teo-van-ba-la:a10",
+      "teo-van-ba-la:a11"
+     ],
+     "if": [
+      {
+       "a": "Tím do hẹp động mạch phổi nặng",
+       "then": [
+        {
+         "t": "Prostaglandin sớm sau sinh (câu trích không nêu liều)",
+         "c": [
+          "teo-van-ba-la:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Tăng tuần hoàn phổi, suy tim",
+       "then": [
+        {
+         "t": "Có thể cần thuốc lợi tiểu (câu trích không nêu liều)",
+         "c": [
+          "teo-van-ba-la:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phẫu thuật tạm thời theo giai đoạn, mỗi giai đoạn đều có biến chứng",
+     "c": [
+      "teo-van-ba-la:a12"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

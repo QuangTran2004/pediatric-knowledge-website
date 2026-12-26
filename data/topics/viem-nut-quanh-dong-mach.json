@@ -574,5 +574,186 @@
    "frequency": "Frequent (79-30%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm động mạch làm hẹp lòng mạch",
+   "for": "Trẻ em, người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Không rõ nguyên nhân, hoặc sau viêm gan B, viêm gan C",
+     "c": [
+      "viem-nut-quanh-dong-mach:a1",
+      "viem-nut-quanh-dong-mach:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nội mạc tăng sinh, thành mạch dày",
+     "c": [
+      "viem-nut-quanh-dong-mach:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lòng mạch hẹp, giảm máu nuôi, dễ huyết khối",
+     "c": [
+      "viem-nut-quanh-dong-mach:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nốt đỏ đau, mạng lưới tím, loét da",
+     "c": [
+      "viem-nut-quanh-dong-mach:a6",
+      "viem-nut-quanh-dong-mach:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tăng huyết áp khi có tổn thương thận",
+     "c": [
+      "viem-nut-quanh-dong-mach:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Hoại thư chi, đột quỵ, nhồi máu ruột, suy thận",
+     "c": [
+      "viem-nut-quanh-dong-mach:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nốt đỏ đau, mạng lưới tím kèm triệu chứng toàn thân",
+   "for": "Trẻ em, người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mệt, sụt cân, sốt, đau khớp, nốt đỏ đau, mạng lưới tím, loét da",
+     "c": [
+      "viem-nut-quanh-dong-mach:a4",
+      "viem-nut-quanh-dong-mach:a6",
+      "viem-nut-quanh-dong-mach:a7"
+     ]
+    },
+    {
+     "t": "Creatinin, nước tiểu, men gan, creatin kinase; xét nghiệm viêm gan B và C",
+     "c": [
+      "viem-nut-quanh-dong-mach:a9",
+      "viem-nut-quanh-dong-mach:a10"
+     ],
+     "list": [
+      {
+       "t": "Không có xét nghiệm khẳng định; thường không kèm kháng thể ANCA",
+       "c": [
+        "viem-nut-quanh-dong-mach:a8",
+        "viem-nut-quanh-dong-mach:ab92582"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chẩn đoán hình ảnh và sinh thiết mô",
+     "c": [
+      "viem-nut-quanh-dong-mach:a17"
+     ]
+    },
+    {
+     "t": "Phân biệt viêm nội tâm mạc nhiễm khuẩn, HIV, các viêm mạch khác",
+     "c": [
+      "viem-nut-quanh-dong-mach:a11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo mức độ nặng",
+   "for": "Trẻ em, người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ?",
+     "c": [
+      "viem-nut-quanh-dong-mach:a12",
+      "viem-nut-quanh-dong-mach:a13",
+      "viem-nut-quanh-dong-mach:a18"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ hoặc chỉ ở da",
+       "then": [
+        {
+         "t": "Có thể dùng corticosteroid (câu trích không nêu liều)",
+         "c": [
+          "viem-nut-quanh-dong-mach:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng",
+       "then": [
+        {
+         "t": "Sớm: cyclophosphamid và corticosteroid, hạn chế dùng kéo dài (câu trích không nêu liều)",
+         "c": [
+          "viem-nut-quanh-dong-mach:a18"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tấn công khoảng 3–6 tháng, duy trì 12–48 tháng hoặc lâu hơn",
+     "c": [
+      "viem-nut-quanh-dong-mach:a19"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

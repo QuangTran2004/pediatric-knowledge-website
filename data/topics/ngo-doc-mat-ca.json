@@ -499,7 +499,105 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cyprinol trong mật cá gây độc cho gan và thận",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nuốt mật cá trắm, cá trôi",
+     "c": [
+      "ngo-doc-mat-ca:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Độc tố cyprinol",
+     "c": [
+      "ngo-doc-mat-ca:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Nôn, đau bụng dữ dội, tiêu chảy sau hai đến ba giờ",
+     "c": [
+      "ngo-doc-mat-ca:a4",
+      "ngo-doc-mat-ca:vn9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Suy thận cấp rất sớm, đái ít hoặc vô niệu",
+     "c": [
+      "ngo-doc-mat-ca:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Viêm gan cấp từ ngày thứ ba",
+     "c": [
+      "ngo-doc-mat-ca:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tăng kali máu, toan máu",
+     "c": [
+      "ngo-doc-mat-ca:a15"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Phù phổi cấp, phù não",
+     "c": [
+      "ngo-doc-mat-ca:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

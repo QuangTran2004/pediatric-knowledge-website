@@ -280,5 +280,108 @@
    "to": 8
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nghi nhiễm sán lá ruột nhỏ",
+   "for": "Trẻ em, theo Quyết định 1572/QĐ-BYT (2022)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ăn cá có nang ấu trùng chưa được nấu chín",
+     "c": [
+      "san-la-ruot-nho:vnsl2_27"
+     ]
+    },
+    {
+     "t": "Đau vùng thượng vị, tiêu chảy; thể nặng suy nhược, sụt cân",
+     "c": [
+      "san-la-ruot-nho:a4",
+      "san-la-ruot-nho:a5"
+     ]
+    },
+    {
+     "t": "Soi phân bằng kỹ thuật Kato, Kato-Katz hoặc lắng cặn",
+     "c": [
+      "san-la-ruot-nho:a7"
+     ],
+     "list": [
+      {
+       "t": "Có trứng trong phân hoặc dịch tá tràng: ca xác định",
+       "c": [
+        "san-la-ruot-nho:vnsl2_75"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt sán lá gan nhỏ: có thể vàng da tắc mật, trứng rất giống nhau",
+     "c": [
+      "san-la-ruot-nho:a9"
+     ]
+    },
+    {
+     "t": "Có thể xâm nhập dưới niêm mạc rồi theo máu tới tim, não, tủy sống: suy tim, co giật",
+     "c": [
+      "san-la-ruot-nho:vnsl2_62"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị sán lá ruột nhỏ",
+   "for": "Trẻ em, theo Quyết định 1572/QĐ-BYT (2022)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "san-la-ruot-nho:vnsl2_86_88_89"
+     ],
+     "if": [
+      {
+       "a": "Từ 4 tuổi",
+       "then": [
+        {
+         "t": "Praziquantel 25 mg/kg/ngày, liều duy nhất, uống ngay sau khi ăn, không nhai (nguồn không nêu liều tối đa)",
+         "c": [
+          "san-la-ruot-nho:vnsl2_86_88_89"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dưới 4 tuổi",
+       "then": [
+        {
+         "t": "Hỏi bác sĩ và theo dõi chặt",
+         "c": [
+          "san-la-ruot-nho:vnsl2_86_88_89"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tái khám sau 1 tháng để đánh giá hiệu quả",
+     "c": [
+      "san-la-ruot-nho:a10"
+     ]
+    },
+    {
+     "t": "Phòng bệnh: không ăn gỏi cá hoặc cá chưa nấu chín",
+     "c": [
+      "san-la-ruot-nho:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

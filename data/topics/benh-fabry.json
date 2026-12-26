@@ -917,5 +917,177 @@
    "en": "GLA"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu alpha-galactosidase A",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Gen trên nhiễm sắc thể X",
+     "c": [
+      "benh-fabry:ab146919"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu enzym alpha-galactosidase A",
+     "c": [
+      "benh-fabry:ab14690"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Globotriaosylceramid lắng đọng trong tế bào khắp cơ thể",
+     "c": [
+      "benh-fabry:ab14690"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Xơ hóa, viêm và stress oxy hóa",
+     "c": [
+      "benh-fabry:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Cơn đau đầu chi, u mạch sừng hóa, giảm tiết mồ hôi",
+     "c": [
+      "benh-fabry:ab14691",
+      "benh-fabry:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đục giác mạc hình xoáy",
+     "c": [
+      "benh-fabry:a10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tổn thương thận, tim, mạch não",
+     "c": [
+      "benh-fabry:ab146911"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ nghi ngờ đến điều trị bệnh Fabry",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau dữ dội từng cơn ở đầu chi, u mạch sừng hóa ở da, giảm tiết mồ hôi",
+     "c": [
+      "benh-fabry:ab14691",
+      "benh-fabry:a3"
+     ]
+    },
+    {
+     "t": "Có hơn một dấu hiệu gợi ý, ở cả nam và nữ: nghĩ tới bệnh",
+     "c": [
+      "benh-fabry:a5"
+     ]
+    },
+    {
+     "t": "Ở nam: đo hoạt độ alpha-galactosidase A là cách tin cậy nhất",
+     "c": [
+      "benh-fabry:ab14698"
+     ]
+    },
+    {
+     "t": "Đánh giá ban đầu: chức năng thận, cặn nước tiểu, điện tâm đồ, siêu âm tim",
+     "c": [
+      "benh-fabry:a4"
+     ]
+    },
+    {
+     "t": "Giới?",
+     "c": [
+      "benh-fabry:a7",
+      "benh-fabry:a12"
+     ],
+     "if": [
+      {
+       "a": "Nam",
+       "then": [
+        {
+         "t": "Điều trị enzym thay thế ngay khi chẩn đoán, dù chưa có triệu chứng (câu trích không nêu liều)",
+         "c": [
+          "benh-fabry:a7",
+          "benh-fabry:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nữ",
+       "then": [
+        {
+         "t": "Enzym thay thế khi đủ tiêu chuẩn điều trị",
+         "c": [
+          "benh-fabry:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hằng năm: triệu chứng mới, công thức máu, chức năng thận, protein niệu",
+     "c": [
+      "benh-fabry:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

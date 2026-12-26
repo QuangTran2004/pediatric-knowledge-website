@@ -662,5 +662,197 @@
    "en": "PCDH19"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Giảm chức năng kênh natri Nav1.1",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến thể gen SCN1A, phần lớn mới phát sinh",
+     "c": [
+      "hoi-chung-dravet:a6",
+      "hoi-chung-dravet:a7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giảm chức năng kênh natri Nav1.1",
+     "c": [
+      "hoi-chung-dravet:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Co giật do sốt kéo dài, nhiều lần trong năm đầu",
+     "c": [
+      "hoi-chung-dravet:a8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Phát triển bình thường trước 18 tháng, sau đó chậm dần",
+     "c": [
+      "hoi-chung-dravet:a10"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Khuyết tật trí tuệ từ 3 tuổi",
+     "c": [
+      "hoi-chung-dravet:a10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Đột tử không giải thích được trong động kinh",
+     "c": [
+      "hoi-chung-dravet:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cause",
+     "t": "Sốt, thiếu ngủ",
+     "c": [
+      "hoi-chung-dravet:a15",
+      "hoi-chung-dravet:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "c",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghi hội chứng Dravet",
+   "for": "Trẻ 2–15 tháng",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơn co giật do sốt bắt đầu trong năm đầu, kéo dài và nhiều lần",
+     "c": [
+      "hoi-chung-dravet:a8"
+     ]
+    },
+    {
+     "t": "Nguy cơ cao khi khởi phát trước 7 tháng, từ 5 cơn trở lên hoặc cơn trên 10 phút",
+     "c": [
+      "hoi-chung-dravet:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Lần đầu co giật nửa người kéo dài hoặc trạng thái động kinh kèm sốt, sau tiêm chủng, không có nguyên nhân khác: xét nghiệm gen",
+     "c": [
+      "hoi-chung-dravet:ab03613"
+     ]
+    },
+    {
+     "t": "Kiểu hình thường gặp không đủ và cũng không bắt buộc để chẩn đoán",
+     "c": [
+      "hoi-chung-dravet:a3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn và tránh thuốc trong hội chứng Dravet",
+   "for": "Trẻ em, theo đồng thuận quốc tế",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hàng đầu: acid valproic (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-dravet:a11"
+     ]
+    },
+    {
+     "t": "Hàng đầu hoặc hàng hai: clobazam, fenfluramin, stiripentol (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-dravet:a11"
+     ]
+    },
+    {
+     "t": "Đáp ứng tốt với chế độ ăn sinh ceton",
+     "c": [
+      "hoi-chung-dravet:a14"
+     ]
+    },
+    {
+     "t": "Tránh carbamazepin, lamotrigin, vigabatrin: có thể gây hoặc làm tăng cơn giật cơ",
+     "c": [
+      "hoi-chung-dravet:a12"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Phenytoin, fosphenytoin vẫn dùng được trong trạng thái động kinh",
+       "c": [
+        "hoi-chung-dravet:a13"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ưu tiên kiểm soát cơn toàn thân; tránh thiếu ngủ; hạ sốt sau tiêm chủng",
+     "c": [
+      "hoi-chung-dravet:a17",
+      "hoi-chung-dravet:a15",
+      "hoi-chung-dravet:a16"
+     ]
+    },
+    {
+     "t": "Bác sĩ chuyên về động kinh trẻ em điều trị",
+     "c": [
+      "hoi-chung-dravet:a4"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

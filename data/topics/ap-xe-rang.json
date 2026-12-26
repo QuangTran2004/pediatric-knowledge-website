@@ -20,6 +20,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ap-xe-rang:f2",
+   "section": "pharm",
+   "text": "Áp xe quanh cuống cấp, nhất là khi có viêm mô tế bào: kháng sinh toàn thân, kết hợp giảm đau",
+   "doc": "qd-byt-3108-2015",
+   "locator": "tr. 56 · IV. ĐIỀU TRỊ",
+   "page": 56,
+   "quote": "Sau đó dùng kháng sinh có tác dụng với vi khuẩn yếm khí và Gram (-), kết hợp với giảm đau, nâng cao thể trạng để tiến hành điều trị nội nha. […] Điều trị toàn thân Đối với các thể bệnh đau (viêm quanh cuống cấp, áp xe quanh cuống cấp) phải điều trị bằng kháng sinh toàn thân, đặc biệt trong trường hợp áp xe quanh cuống cấp có viêm mô tế bào. b.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ap-xe-rang:vb127",
    "section": "prevention",
    "dimension": "prevention",
@@ -32,6 +43,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ap-xe-rang:f3",
+   "section": "procedure",
+   "text": "Điều trị nội nha: loại hết mô nhiễm khuẩn và hoại tử trong ống tủy, dẫn lưu, hàn kín ống tủy",
+   "doc": "qd-byt-3108-2015",
+   "locator": "tr. 56 · IV. ĐIỀU TRỊ",
+   "page": 56,
+   "quote": "Nguyên tắc - Loại trừ toàn bộ mô nhiễm khuẩn và hoại tử trong ống tủy. - Dẫn lưu tốt mô viêm vùng cuống. - Hàn kín hệ thống ống tủy, tạo điều kiện cho mô cuống hồi phục. - Chỉ định phẫu thuật cắt cuống răng nếu tiên lượng điều trị nội nha không có kết quả.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-rang:f4",
+   "section": "procedure",
+   "text": "Điều trị nội nha không có kết quả: phẫu thuật cắt cuống răng",
+   "doc": "qd-byt-3108-2015",
+   "locator": "tr. 56 · IV. ĐIỀU TRỊ",
+   "page": 56,
+   "quote": "Nguyên tắc - Loại trừ toàn bộ mô nhiễm khuẩn và hoại tử trong ống tủy. - Dẫn lưu tốt mô viêm vùng cuống. - Hàn kín hệ thống ống tủy, tạo điều kiện cho mô cuống hồi phục. - Chỉ định phẫu thuật cắt cuống răng nếu tiên lượng điều trị nội nha không có kết quả.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ap-xe-rang:vb96",
    "section": "procedure",
    "dimension": "preferred_treatment",
@@ -40,6 +73,17 @@
    "locator": "tr. 56",
    "page": 56,
    "quote": "Loại trừ toàn bộ mô nhiễm khuẩn và hoại tử trong ống tủy",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-rang:f1",
+   "section": "treatment_goals",
+   "text": "Thể cấp hoặc bán cấp: dẫn lưu buồng tủy",
+   "doc": "qd-byt-3108-2015",
+   "locator": "tr. 56 · IV. ĐIỀU TRỊ",
+   "page": 56,
+   "quote": "Phác đồ điều trị Những răng bị viêm quanh cuống cấp hoặc bán cấp: dẫn lưu buồng tủy.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -174,5 +218,61 @@
    "to": 57
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm quanh cuống răng và áp xe răng",
+   "for": "Theo Quyết định 3108/QĐ-BYT (2015), không chia theo tuổi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khó thở, nhìn đôi, đau mắt, chảy nước dãi: dấu hiệu nhiễm trùng lan rộng",
+     "c": [
+      "ap-xe-rang:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thể cấp hoặc bán cấp: dẫn lưu buồng tủy",
+     "c": [
+      "ap-xe-rang:f1"
+     ]
+    },
+    {
+     "t": "Áp xe quanh cuống cấp, nhất là khi có viêm mô tế bào: kháng sinh toàn thân, kết hợp giảm đau",
+     "c": [
+      "ap-xe-rang:f2"
+     ],
+     "list": [
+      {
+       "t": "Thường dùng amoxicillin – acid clavulanic, hoặc clindamycin khi dị ứng penicillin (câu trích không nêu liều)",
+       "c": [
+        "ap-xe-rang:a6"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị nội nha: loại hết mô nhiễm khuẩn và hoại tử trong ống tủy, dẫn lưu, hàn kín ống tủy",
+     "c": [
+      "ap-xe-rang:f3"
+     ]
+    },
+    {
+     "t": "Răng đã thành áp xe: thường phải nhổ hoặc điều trị tủy",
+     "c": [
+      "ap-xe-rang:rkden1"
+     ]
+    },
+    {
+     "t": "Điều trị nội nha không có kết quả: phẫu thuật cắt cuống răng",
+     "c": [
+      "ap-xe-rang:f4"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

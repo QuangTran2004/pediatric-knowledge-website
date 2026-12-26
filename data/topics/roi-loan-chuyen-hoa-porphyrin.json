@@ -54,6 +54,28 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-chuyen-hoa-porphyrin:f1",
+   "section": "pathophysiology",
+   "text": "Rối loạn enzym tổng hợp hem",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 429 · BỆNH PORPHYRIN DA CHẬM › 1. ĐẠI CƯƠNG › 1.3. Căn nguyên/ Cơ chế bệnh sinh",
+   "page": 429,
+   "quote": "- Bệnh porphyrin da chậm là một bệnh da nhạy cảm với ánh sáng, chất cảm quang là porphyrin lắng đọng trong các lớp biểu bì. - Bệnh do rối loạn hoạt động của 2 trong 8 enzym điều phối quá trình tổng hợp và chuyển hóa nhân heme dẫn đến lắng đọng porphyrin ở các cơ quan.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-chuyen-hoa-porphyrin:f2",
+   "section": "pathophysiology",
+   "text": "Porphyrin lắng đọng trong da và các cơ quan",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 429 · BỆNH PORPHYRIN DA CHẬM › 1. ĐẠI CƯƠNG › 1.3. Căn nguyên/ Cơ chế bệnh sinh",
+   "page": 429,
+   "quote": "- Bệnh porphyrin da chậm là một bệnh da nhạy cảm với ánh sáng, chất cảm quang là porphyrin lắng đọng trong các lớp biểu bì. - Bệnh do rối loạn hoạt động của 2 trong 8 enzym điều phối quá trình tổng hợp và chuyển hóa nhân heme dẫn đến lắng đọng porphyrin ở các cơ quan.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-chuyen-hoa-porphyrin:a9",
    "section": "criteria",
    "text": "Khi porphobilinogen hoặc acid delta-aminolevulinic trong nước tiểu tăng, trước hết phải nghĩ tới porphyrin gan cấp.",
@@ -143,6 +165,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-chuyen-hoa-porphyrin:f3",
+   "section": "pathophysiology",
+   "text": "Thuốc, ăn thiếu năng lượng, nhiễm trùng, rượu, phẫu thuật",
+   "doc": "pmid-20301372",
+   "locator": "Clinical Characteristics › Clinical Description › Active (Symptomatic) AIP",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-chuyen-hoa-porphyrin:ab137221",
    "section": "pharm",
    "dimension": "preferred_treatment",
@@ -150,6 +180,14 @@
    "warning": true,
    "doc": "pmid-20301372",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-chuyen-hoa-porphyrin:f4",
+   "section": "prevention",
+   "text": "Tránh yếu tố gây cơn: một số thuốc, nhịn ăn, rượu",
+   "doc": "pmid-20301372",
+   "locator": "Clinical Characteristics › Clinical Description › Active (Symptomatic) AIP",
    "status": "SOURCE_CHECKED"
   }
  ],
@@ -213,5 +251,206 @@
    "to": 431
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Rối loạn tổng hợp nhân hem",
+   "for": "Vị thành niên, người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rối loạn enzym tổng hợp hem",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Porphyrin lắng đọng trong da và các cơ quan",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Ánh sáng: bọng nước căng ở vùng da hở, sẹo teo",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Thuốc, ăn thiếu năng lượng, nhiễm trùng, rượu, phẫu thuật",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Cơn cấp nội tạng – thần kinh",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:ab137221"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau bụng dữ dội, không có dấu hiệu khi khám",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:a1"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận nghi rối loạn chuyển hóa porphyrin",
+   "for": "Vị thành niên, người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Biểu hiện chính?",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:a1",
+      "roi-loan-chuyen-hoa-porphyrin:a7"
+     ],
+     "if": [
+      {
+       "a": "Đau bụng dữ dội, không có dấu hiệu khi khám",
+       "c": [
+        "roi-loan-chuyen-hoa-porphyrin:a1"
+       ],
+       "then": [
+        {
+         "t": "Đo porphobilinogen, acid delta-aminolevulinic niệu; tăng thì nghĩ tới porphyrin gan cấp",
+         "c": [
+          "roi-loan-chuyen-hoa-porphyrin:a9"
+         ],
+         "list": [
+          {
+           "t": "Không dùng riêng xét nghiệm porphyrin niệu",
+           "c": [
+            "roi-loan-chuyen-hoa-porphyrin:a10"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Phân biệt ngộ độc chì, có thiếu máu",
+         "c": [
+          "roi-loan-chuyen-hoa-porphyrin:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bọng nước ở vùng da hở, sẹo teo, tăng sắc tố",
+       "c": [
+        "roi-loan-chuyen-hoa-porphyrin:a7"
+       ],
+       "then": [
+        {
+         "t": "Porphyrin da chậm: porphyrin máu, nước tiểu và sắt huyết thanh tăng",
+         "c": [
+          "roi-loan-chuyen-hoa-porphyrin:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo thể porphyrin",
+   "for": "Vị thành niên, người lớn",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:ab137221",
+      "roi-loan-chuyen-hoa-porphyrin:a11"
+     ],
+     "if": [
+      {
+       "a": "Cơn cấp nội tạng – thần kinh",
+       "then": [
+        {
+         "t": "Hemin người tĩnh mạch: hiệu quả nhất, có thể cứu sống (câu trích không nêu liều)",
+         "c": [
+          "roi-loan-chuyen-hoa-porphyrin:ab137221"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Từ 4 cơn mỗi năm: cân nhắc dự phòng bằng hemin hoặc givosiran (câu trích không nêu liều)",
+           "c": [
+            "roi-loan-chuyen-hoa-porphyrin:a12"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Porphyrin da chậm",
+       "then": [
+        {
+         "t": "Tránh nắng, bôi kem chống nắng trước khi ra ngoài trời 30 phút",
+         "c": [
+          "roi-loan-chuyen-hoa-porphyrin:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh yếu tố gây cơn: một số thuốc, nhịn ăn, rượu",
+     "c": [
+      "roi-loan-chuyen-hoa-porphyrin:f4"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

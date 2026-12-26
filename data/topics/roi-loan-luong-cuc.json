@@ -33,6 +33,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-luong-cuc:f1",
+   "section": "pharm",
+   "text": "Thuốc chỉnh khí sắc; thuốc an thần kinh khi hưng cảm (câu trích không nêu liều)",
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 117 · RỐI LOẠN CẢM XÚC LƯỠNG CỰC › 4. ĐIỀU TRỊ › 4.1. Nguyên tắc điều trị",
+   "page": 117,
+   "quote": "Thuốc chống trầm cảm với trầm cảm, an thần kinh với các trạng thái hưng cảm và các thuốc chỉnh khí sắc.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-luong-cuc:ab44246",
    "section": "age_presentation",
    "text": "Thường khởi phát cuối tuổi vị thành niên hoặc đầu tuổi trưởng thành.",
@@ -181,5 +192,98 @@
    "to": 120
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trầm cảm hoặc hưng cảm nghi rối loạn lưỡng cực",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi bệnh sử theo thời gian, khám tâm thần; chưa có xét nghiệm đủ tin cậy",
+     "c": [
+      "roi-loan-luong-cuc:a4"
+     ]
+    },
+    {
+     "t": "Đang trầm cảm: hỏi kỹ hưng cảm nhẹ trước đó, người bệnh thường không tự kể",
+     "c": [
+      "roi-loan-luong-cuc:a5",
+      "roi-loan-luong-cuc:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Loại trừ do chất, thuốc hoặc bệnh nội khoa",
+     "c": [
+      "roi-loan-luong-cuc:a6"
+     ]
+    },
+    {
+     "t": "Khởi phát cuối tuổi vị thành niên hoặc đầu tuổi trưởng thành; hỏi sang chấn, ngược đãi",
+     "c": [
+      "roi-loan-luong-cuc:ab44246",
+      "roi-loan-luong-cuc:a2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí rối loạn lưỡng cực",
+   "for": "Vị thành niên; Quyết định 2058/QĐ-BYT (2020) không có liều riêng cho trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giai đoạn hiện tại?",
+     "c": [
+      "roi-loan-luong-cuc:a8",
+      "roi-loan-luong-cuc:vb54"
+     ],
+     "if": [
+      {
+       "a": "Hưng cảm cấp",
+       "then": [
+        {
+         "t": "Cấp cứu tâm thần",
+         "c": [
+          "roi-loan-luong-cuc:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trầm cảm có ý tưởng tự sát",
+       "then": [
+        {
+         "t": "Nhập viện sớm",
+         "c": [
+          "roi-loan-luong-cuc:vb54"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thuốc chỉnh khí sắc; thuốc an thần kinh khi hưng cảm (câu trích không nêu liều)",
+     "c": [
+      "roi-loan-luong-cuc:f1"
+     ]
+    },
+    {
+     "t": "Tránh thuốc chống trầm cảm đơn độc trong lưỡng cực I",
+     "c": [
+      "roi-loan-luong-cuc:a9"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

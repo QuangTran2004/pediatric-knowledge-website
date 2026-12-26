@@ -223,5 +223,91 @@
    "to": 289
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khám và hỗ trợ trẻ khiếm thị",
+   "for": "Trẻ em, theo Quyết định 359/QĐ-BYT (2023)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khám sàng lọc thị giác cho mọi trẻ từ lúc sinh đến tuổi trưởng thành",
+     "c": [
+      "khiem-thi:vnu298_57"
+     ]
+    },
+    {
+     "t": "Quan sát hành vi, tư thế, cách đi lại; đo khúc xạ",
+     "c": [
+      "khiem-thi:a5"
+     ],
+     "list": [
+      {
+       "t": "Thị lực dưới 6/18: thử kính lỗ",
+       "c": [
+        "khiem-thi:a6"
+       ]
+      },
+      {
+       "t": "Rung giật nhãn cầu từ những tháng đầu gợi ý mù hai mắt hoặc thị lực kém",
+       "c": [
+        "khiem-thi:vnu298_6"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nguyên nhân?",
+     "c": [
+      "khiem-thi:a2",
+      "khiem-thi:a3"
+     ],
+     "if": [
+      {
+       "a": "Ở mắt",
+       "then": [
+        {
+         "t": "Lác, tật khúc xạ nặng, glôcôm, bệnh võng mạc, bệnh thần kinh thị",
+         "c": [
+          "khiem-thi:a2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Toàn thân",
+       "then": [
+        {
+         "t": "Bạch tạng, đái tháo đường, bất thường thị giác ở vỏ não",
+         "c": [
+          "khiem-thi:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trợ thị nhìn gần: kính gọng phóng đại, kính lúp",
+     "c": [
+      "khiem-thi:a9"
+     ]
+    },
+    {
+     "t": "Tăng tương phản, chỉnh ánh sáng, tránh lóa",
+     "c": [
+      "khiem-thi:a10"
+     ]
+    },
+    {
+     "t": "Khiếm thị nặng: khai thác các giác quan khác",
+     "c": [
+      "khiem-thi:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

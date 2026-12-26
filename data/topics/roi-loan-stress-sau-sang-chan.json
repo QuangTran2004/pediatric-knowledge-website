@@ -170,5 +170,78 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá và điều trị trẻ sau sang chấn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Triệu chứng ở nhận thức, khí sắc, cơ thể và hành vi, rất thay đổi ở trẻ em",
+     "c": [
+      "roi-loan-stress-sau-sang-chan:a3",
+      "roi-loan-stress-sau-sang-chan:a4"
+     ]
+    },
+    {
+     "t": "Đánh giá tâm thần là phần quan trọng nhất",
+     "c": [
+      "roi-loan-stress-sau-sang-chan:a6"
+     ]
+    },
+    {
+     "t": "Tuổi?",
+     "c": [
+      "roi-loan-stress-sau-sang-chan:a5"
+     ],
+     "if": [
+      {
+       "a": "Trên 6 tuổi",
+       "then": [
+        {
+         "t": "Dùng tiêu chuẩn chung với người lớn",
+         "c": [
+          "roi-loan-stress-sau-sang-chan:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 6 tuổi trở xuống",
+       "then": [
+        {
+         "t": "Dùng tiêu chuẩn riêng",
+         "c": [
+          "roi-loan-stress-sau-sang-chan:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mỗi lần theo dõi: triệu chứng, ý nghĩ và hành vi tự sát, khả năng hoạt động",
+     "c": [
+      "roi-loan-stress-sau-sang-chan:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Ưu tiên trị liệu tâm lý; thuốc kém hiệu quả hơn so với người lớn",
+     "c": [
+      "roi-loan-stress-sau-sang-chan:a9"
+     ]
+    },
+    {
+     "t": "Theo từng trẻ, có sự đồng ý của trẻ và người giám hộ",
+     "c": [
+      "roi-loan-stress-sau-sang-chan:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

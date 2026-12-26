@@ -560,5 +560,180 @@
    "en": "STK11"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất gen ức chế khối u STK11",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen STK11, di truyền trội",
+     "c": [
+      "hoi-chung-peutz-jeghers:a2",
+      "hoi-chung-peutz-jeghers:ab144335"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào tăng sinh bất thường, nhất là ở ống tiêu hóa",
+     "c": [
+      "hoi-chung-peutz-jeghers:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Polyp, thường gặp nhất ở ruột non",
+     "c": [
+      "hoi-chung-peutz-jeghers:ab14431"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Sắc tố da từ tuổi nhỏ",
+     "c": [
+      "hoi-chung-peutz-jeghers:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Lồng ruột, chảy máu",
+     "c": [
+      "hoi-chung-peutz-jeghers:a10",
+      "hoi-chung-peutz-jeghers:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Ung thư ống tiêu hóa, tụy, thường ở tuổi trưởng thành",
+     "c": [
+      "hoi-chung-peutz-jeghers:a11",
+      "hoi-chung-peutz-jeghers:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có sắc tố da và đau bụng",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sắc tố da, đau bụng, nôn, chảy máu trực tràng",
+     "c": [
+      "hoi-chung-peutz-jeghers:a4"
+     ]
+    },
+    {
+     "t": "Từ 2 polyp mô thừa kiểu Peutz-Jeghers trở lên là một tiêu chuẩn",
+     "c": [
+      "hoi-chung-peutz-jeghers:a6"
+     ]
+    },
+    {
+     "t": "Đột biến STK11 xác định chẩn đoán",
+     "c": [
+      "hoi-chung-peutz-jeghers:a7"
+     ]
+    },
+    {
+     "t": "Phân biệt dựa vào tổn thương da, loại polyp và đột biến gen",
+     "c": [
+      "hoi-chung-peutz-jeghers:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Theo dõi và cắt polyp trong hội chứng Peutz-Jeghers",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có nghi lồng ruột?",
+     "c": [
+      "hoi-chung-peutz-jeghers:a16",
+      "hoi-chung-peutz-jeghers:a14"
+     ],
+     "if": [
+      {
+       "a": "Không loại trừ được sau khám và chẩn đoán hình ảnh",
+       "then": [
+        {
+         "t": "Phẫu thuật cấp cứu",
+         "c": [
+          "hoi-chung-peutz-jeghers:a16"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa có triệu chứng",
+       "then": [
+        {
+         "t": "Nội soi dạ dày – tá tràng, đại tràng lần đầu và bắt đầu theo dõi ruột non lúc 8 tuổi",
+         "c": [
+          "hoi-chung-peutz-jeghers:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Polyp ruột non lớn hơn 15–20 mm: cắt chủ động để phòng lồng ruột",
+     "c": [
+      "hoi-chung-peutz-jeghers:a15"
+     ]
+    },
+    {
+     "t": "Polyp gây triệu chứng, tắc ruột hoặc chảy máu: cắt",
+     "c": [
+      "hoi-chung-peutz-jeghers:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -253,5 +253,142 @@
    "to": 59
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Angiostrongylus cantonensis trong thần kinh trung ương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn ốc, sên hoặc thức ăn dính chất thải của chúng",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ký sinh trùng trong thần kinh trung ương",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:a4",
+      "viem-mang-nao-tang-bach-cau-ai-toan:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Viêm tại chỗ mạnh với bạch cầu ái toan",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Đau đầu nặng, cứng gáy, nôn",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Mù vĩnh viễn, khiếm khuyết thần kinh, hôn mê",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đau đầu nặng sau ăn ốc, sên sống",
+   "for": "Trẻ em, theo Quyết định 5642/QĐ-BYT (2015)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ăn ốc, sên; ủ bệnh 6–30 ngày",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:a2",
+      "viem-mang-nao-tang-bach-cau-ai-toan:vn10"
+     ]
+    },
+    {
+     "t": "Đau đầu ở tới 95%, cứng gáy, nôn, rối loạn cảm giác",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:a5",
+      "viem-mang-nao-tang-bach-cau-ai-toan:vn12"
+     ]
+    },
+    {
+     "t": "Chọc dò tủy sống khi nghi viêm màng não hoặc viêm não",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chống viêm và giảm áp lực nội sọ",
+   "for": "Trẻ em, theo Quyết định 5642/QĐ-BYT (2015)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chủ yếu chống viêm và điều trị triệu chứng; điều trị căn nguyên ít có tác dụng",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:vn51"
+     ]
+    },
+    {
+     "t": "Corticosteroid cho trường hợp nặng, dùng sớm giúp đau đầu ngắn hơn (câu trích không nêu liều)",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:vn54",
+      "viem-mang-nao-tang-bach-cau-ai-toan:a9"
+     ]
+    },
+    {
+     "t": "Tăng áp lực nội sọ: chọc dò, dẫn lưu dịch não tủy",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:vn53"
+     ]
+    },
+    {
+     "t": "Phòng bệnh: nấu chín kỹ ốc sên, tôm, cua, ếch và rau",
+     "c": [
+      "viem-mang-nao-tang-bach-cau-ai-toan:vn67"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

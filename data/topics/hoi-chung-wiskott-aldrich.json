@@ -752,5 +752,211 @@
    "en": "WAS"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu protein WASp trong tế bào máu",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen WAS",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a7",
+      "hoi-chung-wiskott-aldrich:ab96601"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu protein WASp trong tế bào máu không thuộc dòng hồng cầu",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Rối loạn truyền tín hiệu, hình thành synap miễn dịch",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Giảm tiểu cầu từ lúc sinh",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Chấm xuất huyết, bầm tím",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Chảy máu tử vong, phần lớn ở tuổi nhỏ",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a16"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bệnh ác tính, nhiều nhất ở nam vị thành niên và người trẻ",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ trai có chấm xuất huyết và giảm tiểu cầu sớm",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chấm xuất huyết, bầm tím, giảm tiểu cầu từ lúc sinh hoặc sớm",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a6",
+      "hoi-chung-wiskott-aldrich:a4"
+     ]
+    },
+    {
+     "t": "Khẳng định bằng đột biến gen WAS",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a7"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng tăng IgE, hội chứng Omenn",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a8"
+     ]
+    },
+    {
+     "t": "Phần lớn ca chảy máu tử vong ở tuổi nhỏ: cần điều trị triệt để sớm",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a16"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị hỗ trợ hội chứng Wiskott-Aldrich",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vấn đề?",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a10",
+      "hoi-chung-wiskott-aldrich:a9",
+      "hoi-chung-wiskott-aldrich:a11",
+      "hoi-chung-wiskott-aldrich:a12"
+     ],
+     "if": [
+      {
+       "a": "Nguy cơ chảy máu",
+       "then": [
+        {
+         "t": "Truyền tiểu cầu",
+         "c": [
+          "hoi-chung-wiskott-aldrich:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nhiễm trùng",
+       "then": [
+        {
+         "t": "Kháng sinh phổ rộng, thuốc kháng virus, kháng nấm (câu trích không nêu liều)",
+         "c": [
+          "hoi-chung-wiskott-aldrich:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thiếu kháng thể đáng kể",
+       "then": [
+        {
+         "t": "Immunoglobulin tĩnh mạch (câu trích không nêu liều)",
+         "c": [
+          "hoi-chung-wiskott-aldrich:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chàm",
+       "then": [
+        {
+         "t": "Corticosteroid tại chỗ",
+         "c": [
+          "hoi-chung-wiskott-aldrich:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dưới 2 tuổi, giảm tiểu cầu nặng kháng trị: tiên lượng xấu",
+     "c": [
+      "hoi-chung-wiskott-aldrich:a5"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

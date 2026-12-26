@@ -475,5 +475,227 @@
    "frequency": "Very frequent (99-80%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tích tụ acid amin chuỗi nhánh",
+   "for": "Trẻ sơ sinh, trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen BCKDHA, BCKDHB hoặc DBT",
+     "c": [
+      "benh-siro-nieu:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Phức hợp enzym khiếm khuyết",
+     "c": [
+      "benh-siro-nieu:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tích tụ acid amin chuỗi nhánh và acid ceto tương ứng",
+     "c": [
+      "benh-siro-nieu:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Mùi siro ở ráy tai, nước tiểu",
+     "c": [
+      "benh-siro-nieu:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ceton niệu, li bì, nôn, bú kém",
+     "c": [
+      "benh-siro-nieu:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Phù não; giảm áp lực thẩm thấu máu làm nặng thêm",
+     "c": [
+      "benh-siro-nieu:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tụt kẹt não",
+     "c": [
+      "benh-siro-nieu:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh nghi bệnh siro niệu",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sàng lọc thường quy trong 48 giờ sau sinh",
+     "c": [
+      "benh-siro-nieu:a7"
+     ]
+    },
+    {
+     "t": "Kết quả sàng lọc?",
+     "c": [
+      "benh-siro-nieu:a8",
+      "benh-siro-nieu:a10"
+     ],
+     "if": [
+      {
+       "a": "Dương tính",
+       "then": [
+        {
+         "t": "Bắt đầu ngay sữa không có acid amin chuỗi nhánh, không chờ kết quả khẳng định",
+         "c": [
+          "benh-siro-nieu:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Âm tính",
+       "then": [
+        {
+         "t": "Có thể bỏ sót thể từng đợt",
+         "c": [
+          "benh-siro-nieu:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mùi siro ở ráy tai lúc 12 giờ tuổi, ở nước tiểu cuối tuần đầu",
+     "c": [
+      "benh-siro-nieu:a5"
+     ]
+    },
+    {
+     "t": "Ceton niệu lúc 48–72 giờ, li bì, nôn, bú kém",
+     "c": [
+      "benh-siro-nieu:a6"
+     ]
+    },
+    {
+     "t": "Loại trừ ngạt, hạ đường huyết, vàng da nhân, viêm màng não, viêm não",
+     "c": [
+      "benh-siro-nieu:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị lâu dài bệnh siro niệu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hạn chế leucin, dùng thực phẩm y tế không có acid amin chuỗi nhánh",
+     "c": [
+      "benh-siro-nieu:ab149514"
+     ]
+    },
+    {
+     "t": "Bổ sung isoleucin và valin thận trọng",
+     "c": [
+      "benh-siro-nieu:ab149514"
+     ]
+    },
+    {
+     "t": "Tốc độ lớn?",
+     "c": [
+      "benh-siro-nieu:ab149525"
+     ],
+     "if": [
+      {
+       "a": "Trẻ nhỏ lớn nhanh",
+       "then": [
+        {
+         "t": "Định lượng acid amin mỗi tuần một hoặc hai lần",
+         "c": [
+          "benh-siro-nieu:ab149525"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lứa tuổi khác",
+       "then": [
+        {
+         "t": "Định lượng acid amin hằng tuần",
+         "c": [
+          "benh-siro-nieu:ab149525"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cần chuyên gia dinh dưỡng nhi và bệnh chuyển hóa",
+     "c": [
+      "benh-siro-nieu:a11"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

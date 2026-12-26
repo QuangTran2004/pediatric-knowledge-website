@@ -176,5 +176,138 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Năng lượng ăn vào không đủ cho tăng trưởng",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn thiếu năng lượng, bệnh thực thể hoặc cả hai",
+     "c": [
+      "thap-coi:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Độc tố nấm mốc, thiếu vệ sinh môi trường",
+     "c": [
+      "thap-coi:ab95008"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Năng lượng và vi chất không đủ cho tăng trưởng",
+     "c": [
+      "thap-coi:a1",
+      "thap-coi:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Tăng cân kém trên biểu đồ tăng trưởng",
+     "c": [
+      "thap-coi:a4",
+      "thap-coi:a9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Suy dinh dưỡng nặng thêm",
+     "c": [
+      "thap-coi:a10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Chậm phát triển",
+     "c": [
+      "thap-coi:ab42180"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ tăng trưởng kém",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xem lại biểu đồ tăng trưởng ở mỗi lần khám",
+     "c": [
+      "thap-coi:a4"
+     ]
+    },
+    {
+     "t": "Phân tích các số đo nhân trắc sẵn có",
+     "c": [
+      "thap-coi:a5"
+     ]
+    },
+    {
+     "t": "Quan sát trực tiếp trẻ nhỏ khi bú",
+     "c": [
+      "thap-coi:a6"
+     ]
+    },
+    {
+     "t": "Kiểm tra cách pha sữa công thức",
+     "c": [
+      "thap-coi:a8"
+     ]
+    },
+    {
+     "t": "Tìm nguyên nhân: bệnh thực thể, ăn thiếu năng lượng hoặc cả hai",
+     "c": [
+      "thap-coi:a3"
+     ]
+    },
+    {
+     "t": "Tối ưu năng lượng ăn vào, điều trị theo nguyên nhân",
+     "c": [
+      "thap-coi:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

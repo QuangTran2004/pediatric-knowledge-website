@@ -632,5 +632,150 @@
    "en": "ATM"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đột biến gen ATM",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen ATM, di truyền lặn",
+     "c": [
+      "that-dieu-gian-mach:a2",
+      "that-dieu-gian-mach:ab179019"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào đáp ứng kém với tia ion hóa",
+     "c": [
+      "that-dieu-gian-mach:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thất điều khi bắt đầu ngồi hoặc đi",
+     "c": [
+      "that-dieu-gian-mach:a4",
+      "that-dieu-gian-mach:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Giãn mao mạch ở mắt và da",
+     "c": [
+      "that-dieu-gian-mach:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Suy giảm miễn dịch, nhiễm trùng",
+     "c": [
+      "that-dieu-gian-mach:ab179016",
+      "that-dieu-gian-mach:a14"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Khối u, bạch cầu cấp dòng lympho",
+     "c": [
+      "that-dieu-gian-mach:a14",
+      "that-dieu-gian-mach:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ nhỏ thất điều kèm giãn mạch ở mắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thân mình không vững khi ngồi, đi loạng choạng",
+     "c": [
+      "that-dieu-gian-mach:a5"
+     ]
+    },
+    {
+     "t": "Giãn mao mạch ở mắt và da, mất điều vận động nhãn cầu",
+     "c": [
+      "that-dieu-gian-mach:a6",
+      "that-dieu-gian-mach:a7"
+     ]
+    },
+    {
+     "t": "Chẩn đoán khi có hai biến thể gây bệnh của gen ATM",
+     "c": [
+      "that-dieu-gian-mach:ab179010"
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh di truyền khác có thất điều và dấu hiệu ở mắt",
+     "c": [
+      "that-dieu-gian-mach:a9"
+     ]
+    },
+    {
+     "t": "Chống chỉ định tia ion hóa: theo dõi bằng siêu âm và cộng hưởng từ",
+     "c": [
+      "that-dieu-gian-mach:ab179016",
+      "that-dieu-gian-mach:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Vật lý trị liệu, dụng cụ hỗ trợ, hỗ trợ ở trường",
+     "c": [
+      "that-dieu-gian-mach:a10",
+      "that-dieu-gian-mach:a11"
+     ]
+    },
+    {
+     "t": "Ăn uống: ngồi đúng tư thế, dùng ống hút, làm đặc thức uống",
+     "c": [
+      "that-dieu-gian-mach:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

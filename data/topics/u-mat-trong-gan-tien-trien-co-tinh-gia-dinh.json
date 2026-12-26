@@ -108,6 +108,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:f1",
+   "section": "pathophysiology",
+   "text": "Đột biến gen ATP8B1, ABCB11 hoặc ABCB4",
+   "doc": "pmid-32644743",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a7",
    "section": "pharm",
    "text": "Acid ursodeoxycholic là điều trị hàng đầu cho cả ba typ (câu trích không nêu liều).",
@@ -192,5 +200,177 @@
    "to": 361
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào gan giảm bài tiết mật",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen ATP8B1, ABCB11 hoặc ABCB4",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào gan giảm tạo mật và bài tiết mật",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ứ mật trong gan",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:ab47431"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Vàng da, ngứa, gan to",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:vc5",
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:vc6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Thiếu vitamin tan trong dầu: gãy xương, khô da, dễ chảy máu",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tăng áp lực tĩnh mạch cửa",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bệnh gan giai đoạn cuối",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Trẻ ứ mật sau khi loại trừ nguyên nhân thường gặp",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại trừ trước các nguyên nhân ứ mật thường gặp hơn",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a5",
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a6"
+     ]
+    },
+    {
+     "t": "Sinh hóa toàn diện, thường thấy bilirubin tăng",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a4"
+     ]
+    },
+    {
+     "t": "Tuổi vàng da?",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:vc5",
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:vc6"
+     ],
+     "if": [
+      {
+       "a": "Trong 3 tháng đầu",
+       "then": [
+        {
+         "t": "Nghĩ tới PFIC1, PFIC2",
+         "c": [
+          "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:vc5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa vàng da cho tới 2–3 tuổi",
+       "then": [
+        {
+         "t": "Nghĩ tới PFIC3",
+         "c": [
+          "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:vc6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Acid ursodeoxycholic là điều trị hàng đầu cho cả ba typ (câu trích không nêu liều)",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a7"
+     ]
+    },
+    {
+     "t": "Tìm dấu hiệu thiếu vitamin tan trong dầu",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a3"
+     ]
+    },
+    {
+     "t": "Theo dõi tăng áp lực tĩnh mạch cửa; đa số tới bệnh gan giai đoạn cuối ở tuổi trưởng thành",
+     "c": [
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a9",
+      "u-mat-trong-gan-tien-trien-co-tinh-gia-dinh:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

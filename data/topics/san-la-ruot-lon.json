@@ -310,5 +310,105 @@
    "to": 7
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nghi nhiễm sán lá ruột lớn",
+   "for": "Trẻ em, theo Quyết định 1636/QĐ-BYT (2022)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Triệu chứng tiêu hóa hoặc thiếu máu, có ăn rau thủy sinh sống hoặc ở vùng lưu hành",
+     "c": [
+      "san-la-ruot-lon:a10"
+     ]
+    },
+    {
+     "t": "Nhiễm nặng: chướng bụng, tiêu chảy, phù mặt, phù chân, thiếu máu",
+     "c": [
+      "san-la-ruot-lon:vnsl1_44_45"
+     ]
+    },
+    {
+     "t": "Soi phân tìm trứng: Kato – Katz, Ether – Formalin hoặc lắng cặn",
+     "c": [
+      "san-la-ruot-lon:vnsl1_64"
+     ]
+    },
+    {
+     "t": "Bạch cầu ái toan có thể tăng tới 15–20%",
+     "c": [
+      "san-la-ruot-lon:a8"
+     ]
+    },
+    {
+     "t": "Phân biệt sán lá gan lớn, giun lươn đường ruột",
+     "c": [
+      "san-la-ruot-lon:a11"
+     ]
+    },
+    {
+     "t": "Nhiễm nhiều sán có thể gây tắc ruột cấp",
+     "c": [
+      "san-la-ruot-lon:a12"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị sán lá ruột lớn",
+   "for": "Trẻ em, theo Quyết định 1636/QĐ-BYT (2022)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "san-la-ruot-lon:vnsl1_87_88_89"
+     ],
+     "if": [
+      {
+       "a": "Từ 4 tuổi",
+       "then": [
+        {
+         "t": "Praziquantel 25 mg/kg/ngày, liều duy nhất, uống ngay sau khi ăn, không nhai (nguồn không nêu liều tối đa)",
+         "c": [
+          "san-la-ruot-lon:vnsl1_87_88_89"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dưới 4 tuổi",
+       "then": [
+        {
+         "t": "Hỏi bác sĩ và theo dõi chặt",
+         "c": [
+          "san-la-ruot-lon:vnsl1_87_88_89"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tái khám sau 1 tháng; còn nhiễm thì điều trị nhắc lại",
+     "c": [
+      "san-la-ruot-lon:vnsl1_85"
+     ]
+    },
+    {
+     "t": "Phòng bệnh: không ăn thực vật thủy sinh sống hoặc chưa nấu chín",
+     "c": [
+      "san-la-ruot-lon:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

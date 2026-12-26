@@ -185,6 +185,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-silver-russell:f1",
+   "section": "pathophysiology",
+   "text": "Giảm methyl hóa vùng 11p15.5 (35–67%), hoặc hai nhiễm sắc thể 7 cùng nguồn gốc mẹ (7–10%)",
+   "doc": "pmid-20301499",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-silver-russell:a5",
    "section": "treatment_goals",
    "text": "Đồng thuận quốc tế về xử trí đã được công bố.",
@@ -649,5 +657,211 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chậm tăng trưởng từ trong tử cung và hậu quả",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "z",
+     "role": "cause",
+     "t": "Giảm methyl hóa vùng 11p15.5 (35–67%), hoặc hai nhiễm sắc thể 7 cùng nguồn gốc mẹ (7–10%)",
+     "c": [
+      "hoi-chung-silver-russell:f1"
+     ]
+    },
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Chậm tăng trưởng trong tử cung",
+     "c": [
+      "hoi-chung-silver-russell:ab14990"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "sign",
+     "t": "Nhỏ so với tuổi thai, đầu tương đối to",
+     "c": [
+      "hoi-chung-silver-russell:ab14990"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Sau sinh tiếp tục chậm lớn, khó nuôi dưỡng",
+     "c": [
+      "hoi-chung-silver-russell:ab14991"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Hiếm khi bắt kịp tăng trưởng",
+     "c": [
+      "hoi-chung-silver-russell:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Hạ đường huyết khi nhịn ăn kéo dài",
+     "c": [
+      "hoi-chung-silver-russell:ab149925"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chênh lệch chiều dài chi",
+     "c": [
+      "hoi-chung-silver-russell:ab14991"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Nguy cơ bệnh chuyển hóa từ tuổi vị thành niên",
+     "c": [
+      "hoi-chung-silver-russell:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "z",
+     "to": "a",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhỏ so với tuổi thai, đầu tương đối to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sinh ra nhỏ so với tuổi thai, sau sinh tiếp tục chậm lớn",
+     "c": [
+      "hoi-chung-silver-russell:ab14990",
+      "hoi-chung-silver-russell:ab14991"
+     ]
+    },
+    {
+     "t": "Nghĩ tới bệnh khi có ít nhất bốn tiêu chuẩn NH-CSS",
+     "c": [
+      "hoi-chung-silver-russell:a1"
+     ],
+     "list": [
+      {
+       "t": "Hai tiêu chuẩn phải có: đầu tương đối to khi sinh và trán dô",
+       "c": [
+        "hoi-chung-silver-russell:a2"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đồng thuận mới nhất dựa chủ yếu vào tiêu chuẩn sinh học phân tử",
+     "c": [
+      "hoi-chung-silver-russell:a8"
+     ],
+     "list": [
+      {
+       "t": "Đồng thuận trước đó: kết quả phân tử bình thường không loại trừ bệnh",
+       "c": [
+        "hoi-chung-silver-russell:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt chậm phát triển trong tử cung, tầm vóc thấp do nguyên nhân khác",
+     "c": [
+      "hoi-chung-silver-russell:a4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Theo dõi và chăm sóc hội chứng Silver-Russell",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tránh nhịn ăn kéo dài ở trẻ nhỏ vì nguy cơ hạ đường huyết",
+     "c": [
+      "hoi-chung-silver-russell:ab149925"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nhóm đa chuyên khoa, chuyển nội tiết sớm",
+     "c": [
+      "hoi-chung-silver-russell:a10",
+      "hoi-chung-silver-russell:ab149913"
+     ],
+     "tone": "refer",
+     "list": [
+      {
+       "t": "Chú ý khó nuôi dưỡng, dậy thì tiến triển nhanh, bất cân xứng cơ thể",
+       "c": [
+        "hoi-chung-silver-russell:a10"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Can thiệp sớm: hoạt động trị liệu, vật lý trị liệu, ngôn ngữ, tập ăn",
+     "c": [
+      "hoi-chung-silver-russell:a6"
+     ]
+    },
+    {
+     "t": "Theo dõi tăng trưởng trên biểu đồ phù hợp",
+     "c": [
+      "hoi-chung-silver-russell:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

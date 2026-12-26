@@ -12,6 +12,50 @@
  "codes": {},
  "claims": [
   {
+   "key": "hat-com:f1",
+   "section": "pharm",
+   "text": "Thuốc bôi: mỡ salicylic 10–40%, băng bịt giúp thuốc ngấm sâu hơn",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 112 · BỆNH HẠT CƠM › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.1. Thuốc bôi tại chỗ",
+   "page": 112,
+   "quote": "- Mỡ salicylic: mỡ salicylic với nồng độ khác nhau từ 10% đến 40%, có tác dụng bạt sừng mạnh, loại bỏ các tế bào chứa virus. […] Tùy từng loại thương tổn và tùy theo vị trí […] mà có thể sử dụng thuốc với nồng độ khác nhau từ 10% đến 40%. […] Băng bịt làm thuốc có thể ngấm sâu vào thương tổn có tác dụng điều trị tốt hơn. - Acid trichloracetic 33-100%: có tác dụng đông vón protein và gây hoại tử tế bào sừng. Ưu điểm là rẻ tiền, nhược điểm là có thể gây đau nhiều và gây loét do bôi thuốc quá nhiều - Kem tretinoin 0,05%-0,1% có tác dụng bạt sừng, thường được dùng để điều trị hạt cơm phẳng, nhất là ở trẻ em. - Sulfat kẽm dạng dung dịch bôi tại chỗ, ngày bôi 1 đến 2 lần.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hat-com:f4",
+   "section": "prevention",
+   "text": "Phòng bệnh: vệ sinh bể bơi, nhà tắm công cộng",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 114 · BỆNH HẠT CƠM › 4. PHÒNG BỆNH",
+   "page": 114,
+   "quote": "- Sát khuẩn làm vệ sinh thường xuyên các địa điểm công cộng như bể bơi, nhà tắm công cộng, phòng tập thể thao… - Cần có bảo hộ lao động đối với một số nghề nghiệp có nguy cơ mắc bệnh cao như: thợ giết mổ gia súc, trồng hoa… - Điều trị loại bỏ các tổn thương nếu có thể nhằm loại bỏ nguồn lây nhiễm.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hat-com:f2",
+   "section": "procedure",
+   "text": "Liệu pháp lạnh bằng nitơ lỏng, có thể phải làm nhiều lần",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 113 · BỆNH HẠT CƠM › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.3. Liệu pháp lạnh",
+   "page": 113,
+   "quote": "Sử dụng nitơ lạnh ở nhiệt độ -196°c gây bỏng lạnh làm bong thương tổn. […] Phương pháp xịt ni tơ lỏng thường được sử dụng hơn chấm nitơ lỏng và áp nitơ vì dễ sử dụng và hiệu quả cao. […] Thời gian liền thương sau thủ thuật nhanh hơn so với laser. […] Nhược điểm của phương pháp này là có thể cần thực hiện nhiều lần.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hat-com:f5",
+   "section": "procedure",
+   "text": "Laser CO₂: sạch nhanh trong một lần, nhưng vết thương lâu lành và hay tái phát ở quanh móng",
+   "doc": "qd-byt-4416-2023",
+   "locator": "tr. 113 · BỆNH HẠT CƠM › 3. ĐIỀU TRỊ › 3.2. Điều trị cụ thể › 3.2.4. Laser",
+   "page": 113,
+   "quote": "- Loại laser thường được sử dụng nhất là laser CO2 làm phá vỡ tế bào và làm bốc bay toàn bộ tổ chức. […] Phương pháp có ưu điểm làm sạch nhanh thương tổn trong 1 lần điều trị. […] Tuy nhiên, vết thương thường lâu, tỉ lệ tái phát cao với hạt cơm dưới móng và quanh móng. - Laser màu: phá hủy các mạch máu làm giảm nguồn nuôi dưỡng các tế bào chứa virút từ đó có tác dụng điều trị bệnh.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hat-com:vne8_29",
    "section": "prognosis",
    "text": "Có thể tự khỏi khi miễn dịch tốt.",
@@ -177,5 +221,54 @@
    "to": 114
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Lựa chọn điều trị hạt cơm",
+   "for": "Mọi lứa tuổi, theo Quyết định 4416/QĐ-BYT (2023)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có thể tự khỏi; ở trẻ em khoảng 50% sau 1 năm, 2/3 sau 2 năm",
+     "c": [
+      "hat-com:vne8_29",
+      "hat-com:vc34"
+     ]
+    },
+    {
+     "t": "Chọn cách điều trị theo triệu chứng, mong muốn và chi phí; tái phát hay gặp",
+     "c": [
+      "hat-com:a6",
+      "hat-com:a7"
+     ]
+    },
+    {
+     "t": "Thuốc bôi: mỡ salicylic 10–40%, băng bịt giúp thuốc ngấm sâu hơn",
+     "c": [
+      "hat-com:f1"
+     ]
+    },
+    {
+     "t": "Liệu pháp lạnh bằng nitơ lỏng, có thể phải làm nhiều lần",
+     "c": [
+      "hat-com:f2"
+     ]
+    },
+    {
+     "t": "Laser CO₂: sạch nhanh trong một lần, nhưng vết thương lâu lành và hay tái phát ở quanh móng",
+     "c": [
+      "hat-com:f5"
+     ]
+    },
+    {
+     "t": "Phòng bệnh: vệ sinh bể bơi, nhà tắm công cộng",
+     "c": [
+      "hat-com:f4"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

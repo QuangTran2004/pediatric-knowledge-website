@@ -1095,5 +1095,200 @@
    "frequency": "Frequent (79-30%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất biểu hiện gen của bố ở 15q11.2-q13",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mất đoạn trên nhiễm sắc thể của bố, hoặc hai nhiễm sắc thể cùng nguồn gốc mẹ",
+     "c": [
+      "hoi-chung-prader-willi:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Mất biểu hiện các gen nhận từ bố",
+     "c": [
+      "hoi-chung-prader-willi:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Rối loạn vùng dưới đồi",
+     "c": [
+      "hoi-chung-prader-willi:a5",
+      "hoi-chung-prader-willi:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Sơ sinh: giảm trương lực, bú kém",
+     "c": [
+      "hoi-chung-prader-willi:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sau đó: ăn quá mức, khó thấy no",
+     "c": [
+      "hoi-chung-prader-willi:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thiếu hormon tăng trưởng, suy sinh dục, suy giáp",
+     "c": [
+      "hoi-chung-prader-willi:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Béo phì nặng, nguyên nhân chính gây tử vong",
+     "c": [
+      "hoi-chung-prader-willi:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ giảm trương lực sơ sinh đến chẩn đoán Prader-Willi",
+   "for": "Trẻ sơ sinh, trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giảm trương lực nặng, bú kém; thai ít cử động",
+     "c": [
+      "hoi-chung-prader-willi:ab15050",
+      "hoi-chung-prader-willi:a8"
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh thần kinh và cơ như loạn dưỡng cơ tăng trương lực",
+     "c": [
+      "hoi-chung-prader-willi:a11"
+     ]
+    },
+    {
+     "t": "Xét nghiệm methyl hóa ADN: phát hiện trên 99%",
+     "c": [
+      "hoi-chung-prader-willi:a10"
+     ]
+    },
+    {
+     "t": "Về sau: ăn quá nhiều, béo phì, chậm vận động và ngôn ngữ",
+     "c": [
+      "hoi-chung-prader-willi:ab15050",
+      "hoi-chung-prader-willi:ab15051"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chăm sóc theo giai đoạn trong hội chứng Prader-Willi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giai đoạn?",
+     "c": [
+      "hoi-chung-prader-willi:a12",
+      "hoi-chung-prader-willi:a13"
+     ],
+     "if": [
+      {
+       "a": "Nhũ nhi bú kém",
+       "then": [
+        {
+         "t": "Kỹ thuật cho ăn chuyên biệt, bổ sung năng lượng",
+         "c": [
+          "hoi-chung-prader-willi:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bắt đầu ăn quá mức",
+       "then": [
+        {
+         "t": "Hạn chế lượng ăn, không để trẻ tự do tiếp cận thức ăn",
+         "c": [
+          "hoi-chung-prader-willi:a13",
+          "hoi-chung-prader-willi:ab150526"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hormon tăng trưởng: có thể bắt đầu ngay khi chẩn đoán, tốt nhất trước 1 tuổi (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-prader-willi:a14"
+     ]
+    },
+    {
+     "t": "Tránh thuốc gây nôn, thuốc cầm tiêu chảy, thuốc an thần",
+     "c": [
+      "hoi-chung-prader-willi:ab150526"
+     ]
+    },
+    {
+     "t": "Tìm ngừng thở khi ngủ, giảm thông khí, viêm phổi hít",
+     "c": [
+      "hoi-chung-prader-willi:a16"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }
