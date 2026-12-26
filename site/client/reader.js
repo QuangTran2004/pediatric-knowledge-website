@@ -96,4 +96,3 @@ const enlarge = (f, by) => {
 };
 document.addEventListener("click", (e) => { const a = e.target.closest?.("a.zoom"); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); enlarge(a.closest("figure"), a); });
 for (const f of $$("figure.algo, figure.tab")) { const b = h("button", { type: "button", class: "btn btn-sm enlarge noprint", onclick: () => enlarge(f, b) }, h("span", { class: "icon i-full", "aria-hidden": "true" }), FULL); $("figcaption", f)?.append(b); }
-for (const i of $$("figure.fig img")) i.addEventListener("error", () => i.closest(".pic").replaceChildren(h("p", { class: "small muted panel" }, "Không tải được hình. Mở trang gốc ở phần nguồn bên dưới.")), { once: true });

@@ -32,12 +32,42 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-oxy-hoa-acid-beo:a32",
+   "section": "admission",
+   "text": "Với rối loạn chuỗi dài, phải nhập viện khi triệu chứng hoặc xét nghiệm gợi ý hạ đường huyết, toan chuyển hóa, tiêu cơ vân, hoặc tổn thương gan, tim, cơ.",
+   "doc": "pmid-42779363",
+   "locator": "Guideline › Treatment › What Are the Criteria for Hospital Admission?",
+   "quote": "Symptoms and laboratory testing indicative of hypoglycemia, metabolic acidosis, rhabdomyolysis, or organ involvement (liver, heart, muscle) should trigger hospital admission.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-oxy-hoa-acid-beo:a29",
    "section": "nonpharm",
    "text": "Với rối loạn chuỗi dài, khi trẻ ốm hoặc có stress chuyển hóa: rút ngắn thời gian nhịn đói, tăng carbohydrat hoặc chất béo chuỗi trung bình, giảm tổng lượng chất béo.",
    "doc": "pmid-42779363",
    "locator": "Guideline › Treatment › What Fasting Intervals Are Safe (Age Groups: Infants, Children, Adolescents, Adults)?",
    "quote": "During illness or metabolic stress, additional precautions should be taken: shorten fasting periods, increase intake of carbohydrate and/or medium‐chain fat sources, and lower overall fat intake.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-oxy-hoa-acid-beo:a33",
+   "section": "nonpharm",
+   "text": "Với rối loạn chuỗi dài, chăm sóc tại nhà khi trẻ ốm: cho ăn nhiều bữa, hạn chế chất béo chuỗi dài, tăng năng lượng và dùng thuốc hạ sốt sớm.",
+   "doc": "pmid-42779363",
+   "locator": "Guideline › Treatment › Sick Day Protocol for Intercurrent Illnesses at Home: When to Start and Which Regimen?",
+   "quote": "Sick day regimens at home should include frequent meals, long‐chain fat restriction, increased energy intake, and early antipyretic treatment in order to prevent catabolism.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-oxy-hoa-acid-beo:a34",
+   "section": "nonpharm",
+   "text": "Người bệnh và người chăm sóc cần được cấp thư hướng dẫn xử trí những ngày ốm để xử trí sớm.",
+   "doc": "pmid-42779363",
+   "locator": "Guideline › Treatment › Sick Day Protocol for Intercurrent Illnesses at Home: When to Start and Which Regimen?",
+   "quote": "Sick day protocols/emergency letters should be provided to LC‐FAOD patients and their caregivers to help with early management in acute situations, reducing the need for hospitalization and clinical complications.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },
@@ -368,12 +398,19 @@
    ],
    [
     "roi-loan-oxy-hoa-acid-beo:a29"
+   ],
+   [
+    "roi-loan-oxy-hoa-acid-beo:a33",
+    "roi-loan-oxy-hoa-acid-beo:a34"
    ]
   ],
   "admission": [
    [
     "roi-loan-oxy-hoa-acid-beo:a22",
     "roi-loan-oxy-hoa-acid-beo:a23"
+   ],
+   [
+    "roi-loan-oxy-hoa-acid-beo:a32"
    ]
   ],
   "prognosis": [
@@ -654,6 +691,73 @@
      "t": "Khẳng định: acid hữu cơ niệu, acylcarnitin huyết tương, enzym, gen",
      "c": [
       "roi-loan-oxy-hoa-acid-beo:a16"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chuoi-dai",
+   "kind": "EMERGENCY",
+   "title": "Rối loạn oxy hóa acid béo chuỗi dài: khi trẻ ốm",
+   "for": "Trẻ em, theo hướng dẫn quốc tế (2026)",
+   "updated": "2026-12-26",
+   "note": "Chỉ dành cho rối loạn chuỗi dài. Trẻ thiếu MCAD phải tránh chất béo chuỗi trung bình: xem lưu đồ riêng.",
+   "flow": [
+    {
+     "t": "Cấp sẵn thư hướng dẫn xử trí những ngày ốm cho gia đình",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a34"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu gợi ý hạ đường huyết, toan chuyển hóa, tiêu cơ vân hoặc tổn thương gan, tim, cơ?",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a32"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nhập viện",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:a32"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Truyền glucose tĩnh mạch kèm điện giải để trở lại trạng thái đồng hóa",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:a31"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ăn nhiều bữa, rút ngắn thời gian nhịn đói, tăng năng lượng",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:a33",
+          "roi-loan-oxy-hoa-acid-beo:a29"
+         ]
+        },
+        {
+         "t": "Hạn chế chất béo chuỗi dài; dùng thuốc hạ sốt sớm",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:a33"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chưa có bằng chứng ủng hộ bổ sung L-carnitin",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a30"
      ]
     }
    ]

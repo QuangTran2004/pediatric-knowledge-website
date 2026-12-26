@@ -51,6 +51,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-nao-tuy-rai-rac-cap:a27",
+   "section": "recurrence",
+   "text": "Bệnh có kháng thể kháng MOG tái phát ở 40–80% trường hợp; không có yếu tố đơn lẻ nào dự báo chắc chắn diễn biến.",
+   "doc": "pmid-41167090",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao-tuy-rai-rac-cap:a25",
+   "section": "treatment_goals",
+   "text": "Khi bệnh thuộc nhóm có kháng thể kháng MOG: đợt cấp thường dùng corticosteroid tĩnh mạch rồi giảm liều dần, chuyển nhanh sang trao đổi huyết tương nếu hồi phục không hoàn toàn; immunoglobulin tĩnh mạch là lựa chọn có thể thay thế.",
+   "doc": "pmid-41167090",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao-tuy-rai-rac-cap:a26",
+   "section": "treatment_goals",
+   "text": "Điều trị lâu dài dành cho người bệnh tái phát hoặc hồi phục không hoàn toàn sau đợt đầu.",
+   "doc": "pmid-41167090",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-nao-tuy-rai-rac-cap:a6",
    "section": "clinical",
    "text": "Bệnh thường xuất hiện trung bình 26 ngày sau nhiễm trùng, có thể từ vài ngày đến 60 ngày.",
@@ -329,6 +353,10 @@
   "treatment_goals": [
    [
     "viem-nao-tuy-rai-rac-cap:a14"
+   ],
+   [
+    "viem-nao-tuy-rai-rac-cap:a25",
+    "viem-nao-tuy-rai-rac-cap:a26"
    ]
   ],
   "pharm": [
@@ -350,6 +378,11 @@
    ],
    [
     "viem-nao-tuy-rai-rac-cap:a23"
+   ]
+  ],
+  "recurrence": [
+   [
+    "viem-nao-tuy-rai-rac-cap:a27"
    ]
   ]
  },
@@ -937,45 +970,29 @@
   {
    "id": "dieu-tri",
    "kind": "TREATMENT",
-   "title": "Điều trị",
+   "title": "Điều trị viêm não tủy rải rác cấp",
    "for": "Trẻ em",
    "updated": "2026-12-26",
    "flow": [
     {
-     "t": "Sốt, dấu hiệu màng não hoặc bệnh não cấp?",
+     "t": "Có sốt, dấu hiệu màng não hoặc bệnh não cấp: có thể bắt đầu aciclovir và kháng sinh theo kinh nghiệm trong lúc chờ kết quả",
      "c": [
       "viem-nao-tuy-rai-rac-cap:a14"
      ],
-     "if": [
-      {
-       "a": "Có",
-       "then": [
-        {
-         "t": "Có thể bắt đầu aciclovir và kháng sinh trong lúc chờ",
-         "c": [
-          "viem-nao-tuy-rai-rac-cap:a14"
-         ],
-         "tone": "alert"
-        }
-       ]
-      },
-      {
-       "a": "Không",
-       "then": [
-        {
-         "t": "Corticosteroid liều cao tĩnh mạch",
-         "c": [
-          "viem-nao-tuy-rai-rac-cap:a15"
-         ]
-        }
-       ]
-      }
-     ]
+     "tone": "alert"
     },
     {
-     "t": "Methylprednisolon 30 mg/kg/ngày, tối đa 1 000 mg/ngày, 3–5 ngày",
+     "t": "Điều trị đầu tay là corticosteroid liều cao đường tĩnh mạch",
      "c": [
-      "viem-nao-tuy-rai-rac-cap:a16"
+      "viem-nao-tuy-rai-rac-cap:a15"
+     ],
+     "list": [
+      {
+       "t": "Methylprednisolon 30 mg/kg/ngày, tối đa 1 000 mg/ngày, 3–5 ngày; sau đó prednison uống giảm liều dần trong 4–6 tuần",
+       "c": [
+        "viem-nao-tuy-rai-rac-cap:a16"
+       ]
+      }
      ]
     },
     {
@@ -986,9 +1003,40 @@
      "tone": "alert"
     },
     {
-     "t": "Kháng trị: trao đổi huyết tương hoặc cyclophosphamid",
+     "t": "Có kháng thể kháng MOG?",
      "c": [
-      "viem-nao-tuy-rai-rac-cap:a18"
+      "viem-nao-tuy-rai-rac-cap:a24",
+      "viem-nao-tuy-rai-rac-cap:a25"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hồi phục không hoàn toàn: chuyển nhanh sang trao đổi huyết tương; immunoglobulin tĩnh mạch có thể thay thế",
+         "c": [
+          "viem-nao-tuy-rai-rac-cap:a25"
+         ]
+        },
+        {
+         "t": "Tái phát hoặc hồi phục không hoàn toàn: điều trị lâu dài",
+         "c": [
+          "viem-nao-tuy-rai-rac-cap:a26"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kháng trị: trao đổi huyết tương hoặc cyclophosphamid",
+         "c": [
+          "viem-nao-tuy-rai-rac-cap:a18"
+         ]
+        }
+       ]
+      }
      ]
     }
    ]

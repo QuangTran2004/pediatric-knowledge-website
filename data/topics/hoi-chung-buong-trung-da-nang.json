@@ -224,6 +224,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-buong-trung-da-nang:a15",
+   "section": "criteria",
+   "text": "Bản cập nhật hướng dẫn quốc tế chỉ đưa nồng độ hormon kháng Müller (AMH) vào làm lựa chọn thay cho siêu âm ở người trưởng thành, không cho vị thành niên.",
+   "doc": "pmid-37580861",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-buong-trung-da-nang:ab08616",
    "section": "gaps",
    "text": "Chẩn đoán vẫn còn chậm, chất lượng bằng chứng thấp và khoảng cách giữa bằng chứng với thực hành còn tồn tại.",
@@ -254,6 +262,9 @@
    [
     "hoi-chung-buong-trung-da-nang:a5",
     "hoi-chung-buong-trung-da-nang:a6"
+   ],
+   [
+    "hoi-chung-buong-trung-da-nang:a15"
    ]
   ],
   "labs": [
@@ -312,8 +323,8 @@
    "kind": "DIAGNOSIS",
    "title": "Tiếp cận vị thành niên nghi hội chứng buồng trứng đa nang",
    "for": "Trẻ gái vị thành niên",
-   "updated": "2026-12-25",
-   "note": "Theo phác đồ của Bệnh viện Nhi Trung ương, không phải hướng dẫn quốc gia. Chưa có đồng thuận chẩn đoán ở tuổi này.",
+   "updated": "2026-12-26",
+   "note": "Chưa có đồng thuận chẩn đoán ở tuổi này.",
    "flow": [
     {
      "t": "Kinh thưa, vô kinh hoặc chảy máu bất thường; rậm lông, mụn, hói kiểu nam",
@@ -363,6 +374,13 @@
          "c": [
           "hoi-chung-buong-trung-da-nang:a8",
           "hoi-chung-buong-trung-da-nang:f3"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "AMH chỉ thay cho siêu âm ở người trưởng thành",
+         "c": [
+          "hoi-chung-buong-trung-da-nang:a15"
          ],
          "tone": "alert"
         },

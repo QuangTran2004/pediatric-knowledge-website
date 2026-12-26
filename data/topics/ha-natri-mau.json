@@ -23,6 +23,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-natri-mau:a12",
+   "section": "monitoring",
+   "text": "Sơ sinh: theo dõi điện giải đồ và đường máu mỗi 6–12 giờ; dịch xuất nhập, cân nặng, ure và creatinin máu mỗi 24 giờ.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 314 · BÀI 29 RỐI LOẠN NƯỚC ĐIỆN GIẢI Ở TRẺ SƠ SINH › 6. THEO DÕI",
+   "page": 314,
+   "quote": "- Dấu hiệu lâm sàng, tình trạng phù, lượng nước tiểu mỗi 4-8-12 giờ. - Theo dõi điện giải đồ, đường máu mỗi 6-12 giờ. - Theo dõi dịch xuất nhập, cân nặng, ure-creatinin máu mỗi 24 giờ.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-natri-mau:vn29_126",
    "section": "pharm",
    "dimension": "treatment_indication",
@@ -31,6 +42,17 @@
    "locator": "tr. 312",
    "page": 312,
    "quote": "Hạ natri máu nặng < 120 mmol/L hoặc có triệu chứng thần kinh, co giật: truyền natri clorid ưu trương 3% với liều 6-10 mL/kg trong 3-6 giờ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:a11",
+   "section": "treatment_goals",
+   "text": "Sơ sinh: bù lượng natri thiếu trong 24 giờ theo công thức 0,6 × cân nặng (kg) × (135 – natri huyết thanh). Đồng thời tìm và điều trị nguyên nhân: do mất nước thì bù dịch, do phù dư dịch thì hạn chế dịch.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 312 · BÀI 29 RỐI LOẠN NƯỚC ĐIỆN GIẢI Ở TRẺ SƠ SINH › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.3. Cấp khám bệnh, chữa bệnh chuyên sâu",
+   "page": 312,
+   "quote": "- Hạ natri máu nặng < 120 mmol/L hoặc có triệu chứng thần kinh, co giật: truyền natri clorid ưu trương 3% với liều 6-10 mL/kg trong 3-6 giờ. - Lượng Na thiếu tính bù trong 24h theo công thức: Natri thiếu = 0,6 x cân nặng (kg) x (135 – Na huyết thanh) - Tìm và điều trị nguyên nhân gây hạ natri: nếu do mất nước, cần bù dịch; nếu do phù dư dịch, cần hạn chế dịch. c.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -287,6 +309,9 @@
   "treatment_goals": [
    [
     "ha-natri-mau:a7"
+   ],
+   [
+    "ha-natri-mau:a11"
    ]
   ],
   "complications": [
@@ -298,6 +323,11 @@
   "prognosis": [
    [
     "ha-natri-mau:a10"
+   ]
+  ],
+  "monitoring": [
+   [
+    "ha-natri-mau:a12"
    ]
   ]
  },
@@ -589,6 +619,70 @@
      "t": "Đánh giá thể tích dịch: mấu chốt để tìm nguyên nhân",
      "c": [
       "ha-natri-mau:rkhyp0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "so-sinh",
+   "kind": "EMERGENCY",
+   "title": "Xử trí hạ natri máu ở trẻ sơ sinh",
+   "for": "Trẻ sơ sinh, theo Quyết định 2323/QĐ-BYT (2025)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Natri bình thường 135–145 mmol/L; giảm khi dưới 130, giảm nặng khi dưới 120",
+     "c": [
+      "ha-natri-mau:vn29_87"
+     ]
+    },
+    {
+     "t": "Dưới 120 mmol/L, hoặc có triệu chứng thần kinh, co giật: natri clorid 3% 6–10 mL/kg truyền trong 3–6 giờ (nguồn không nêu liều tối đa)",
+     "c": [
+      "ha-natri-mau:vn29_126"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bù natri thiếu trong 24 giờ: 0,6 × cân nặng (kg) × (135 – natri huyết thanh)",
+     "c": [
+      "ha-natri-mau:a11"
+     ]
+    },
+    {
+     "t": "Nguyên nhân hạ natri máu?",
+     "c": [
+      "ha-natri-mau:a11"
+     ],
+     "if": [
+      {
+       "a": "Mất nước",
+       "then": [
+        {
+         "t": "Bù dịch",
+         "c": [
+          "ha-natri-mau:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Phù dư dịch",
+       "then": [
+        {
+         "t": "Hạn chế dịch",
+         "c": [
+          "ha-natri-mau:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điện giải đồ, đường máu mỗi 6–12 giờ; cân nặng, dịch xuất nhập, ure, creatinin mỗi 24 giờ",
+     "c": [
+      "ha-natri-mau:a12"
      ]
     }
    ]

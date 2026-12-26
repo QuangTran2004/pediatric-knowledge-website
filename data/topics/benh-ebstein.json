@@ -17,6 +17,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-ebstein:a18",
+   "section": "procedure",
+   "text": "Đồng thuận của Hội Phẫu thuật Lồng ngực Hoa Kỳ (AATS), viết cho trẻ trên 1 tuổi và người lớn: khuyến cáo phẫu thuật khi có mệt, giảm khả năng gắng sức đo được, giảm bão hòa oxy động mạch (tím) hoặc khó thở khi gắng sức.",
+   "doc": "pmid-40317284",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-ebstein:a19",
+   "section": "procedure",
+   "text": "Người chưa có triệu chứng: phẫu thuật có thể có lợi khi hở van ba lá nặng, thất phải giãn vừa và van có hình thái thuận lợi để sửa.",
+   "doc": "pmid-40317284",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-ebstein:a20",
+   "section": "procedure",
+   "text": "Thông nối tĩnh mạch chủ trên – động mạch phổi hai hướng là hợp lý khi thất phải giãn nặng, giảm chức năng tâm thu nặng, hoặc không cai được máy tim phổi sau khi sửa van.",
+   "doc": "pmid-40317284",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-ebstein:a17",
    "section": "workup",
    "text": "Người chưa có triệu chứng nên làm nghiệm pháp gắng sức có đo tiêu thụ oxy (trẻ lớn và người lớn).",
@@ -241,6 +265,13 @@
    [
     "benh-ebstein:a14"
    ]
+  ],
+  "procedure": [
+   [
+    "benh-ebstein:a18",
+    "benh-ebstein:a19",
+    "benh-ebstein:a20"
+   ]
   ]
  },
  "figures": [
@@ -446,6 +477,64 @@
      "from": "e",
      "to": "f",
      "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "phau-thuat",
+   "kind": "TREATMENT",
+   "title": "Khi nào phẫu thuật bệnh Ebstein",
+   "for": "Trẻ trên 1 tuổi và người lớn, theo đồng thuận AATS (2025)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có mệt, giảm khả năng gắng sức, tím hoặc khó thở khi gắng sức?",
+     "c": [
+      "benh-ebstein:a18"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khuyến cáo phẫu thuật",
+         "c": [
+          "benh-ebstein:a18"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Chưa có triệu chứng",
+       "then": [
+        {
+         "t": "Nghiệm pháp gắng sức có đo tiêu thụ oxy",
+         "c": [
+          "benh-ebstein:a17"
+         ]
+        },
+        {
+         "t": "Phẫu thuật có thể có lợi khi hở van ba lá nặng, thất phải giãn vừa, van thuận lợi để sửa",
+         "c": [
+          "benh-ebstein:a19"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ tim: đo thể tích hai thất và mức độ hở van ba lá",
+     "c": [
+      "benh-ebstein:a16"
+     ]
+    },
+    {
+     "t": "Thất phải giãn nặng hoặc giảm chức năng nặng: thông nối tĩnh mạch chủ trên – động mạch phổi hai hướng là hợp lý",
+     "c": [
+      "benh-ebstein:a20"
+     ]
     }
    ]
   }

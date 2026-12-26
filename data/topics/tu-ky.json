@@ -20,6 +20,17 @@
  "codes": {},
  "claims": [
   {
+   "key": "tu-ky:a14",
+   "section": "criteria",
+   "text": "Bảng sàng lọc M-CHAT-R: tổng từ 3 điểm trở lên thì chuyển trẻ đi khám chuyên khoa.",
+   "doc": "bmte-1152-2026",
+   "locator": "tr. 8 · TRẮC NGHIỆM NGUY CƠ TỰ KỶ (M-CHAT-R)",
+   "page": 8,
+   "quote": "Tích vào ô “Không” trong 01 Mẫu giấy khám sức khỏe định kỳ chung đối với trẻ em dưới 06 tuổi. - Tổng điểm từ 3 điểm trở lên: Tích vào ô “Có” trong 01 Mẫu giấy khám sức khỏe định kỳ chung đối với trẻ em dưới 06 tuổi. […] Chuyển trẻ đi khám chuyên khoa.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tu-ky:vnw1_168_216_217_219_220",
    "section": "workup",
    "dimension": "diagnostic_criteria",
@@ -51,6 +62,17 @@
    "locator": "tr. 163",
    "page": 163,
    "quote": "A. Có ít nhất 6 dấu hiệu trong các phần (1), (2) và (3), trong đó có ít nhất 2 mục từ phần (1) và 1 mục từ phần (2) và (3)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-ky:a15",
+   "section": "nonpharm",
+   "text": "Chương trình can thiệp phải theo từng trẻ, liên tục và lâu dài, có làm việc nhóm giữa y tế, giáo dục, tâm lý và phục hồi chức năng. Gia đình phải tích cực tham gia dạy trẻ.",
+   "doc": "qd-byt-2058-2020",
+   "locator": "tr. 164 · RỐI LOẠN PHỔ TỰ KỶ › 4. ĐIỀU TRỊ › 4.1. Nguyên tắc điều trị",
+   "page": 164,
+   "quote": "Thường có sự kết hợp của những phương pháp khác nhau. - Nâng cao kỹ năng xã hội cho trẻ, tạo môi trường sống thích hợp. - Trị liệu tâm lý dựa vào học thuyết nhận thức và hành vi, sử dụng phương tiện nhìn. - Làm việc nhóm: bác sỹ, tâm lý, giáo viên, cán bộ dạy ngôn ngữ, phục hồi chức năng. - Can thiệp nên bắt đầu càng sớm càng tốt nhất là khi trẻ 2 - 4 tuổi. - Chương trình can thiệp mang tính cá biệt hóa, liên tục và lâu dài. - Gia đình phải tích cực tham gia dạy trẻ. - Cần có sự tham gia của nhiều ngành: y tế, giáo dục, tâm lý.",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -315,6 +337,16 @@
    [
     "tu-ky:a13"
    ]
+  ],
+  "criteria": [
+   [
+    "tu-ky:a14"
+   ]
+  ],
+  "nonpharm": [
+   [
+    "tu-ky:a15"
+   ]
   ]
  },
  "chapters": [
@@ -340,7 +372,7 @@
    "kind": "APPROACH",
    "title": "Từ dấu hiệu sớm đến can thiệp rối loạn tự kỷ",
    "for": "Trẻ nhỏ, nhất là 16–30 tháng tuổi",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "flow": [
     {
      "t": "Dấu hiệu sớm: ít giao tiếp mắt, ít đáp ứng khi gọi tên, không chỉ tay",
@@ -357,14 +389,14 @@
      ]
     },
     {
-     "t": "Kết quả sàng lọc?",
+     "t": "Tổng điểm sàng lọc?",
      "c": [
       "tu-ky:vnw1_168_216_217_219_220",
-      "tu-ky:vb42"
+      "tu-ky:a14"
      ],
      "if": [
       {
-       "a": "Tổng 1–2 điểm: nguy cơ thấp",
+       "a": "1–2 điểm: nguy cơ thấp",
        "then": [
         {
          "t": "Theo dõi thêm, kiểm tra lại khi trẻ 24 tháng tuổi",
@@ -376,11 +408,15 @@
        ]
       },
       {
-       "a": "Cao hơn, hoặc vẫn lo ngại",
+       "a": "Từ 3 điểm trở lên",
+       "c": [
+        "tu-ky:a14"
+       ],
        "then": [
         {
-         "t": "Đánh giá chuyên khoa: tiền sử phát triển, quan sát bằng ADOS-2, CARS-2",
+         "t": "Khám chuyên khoa: tiền sử phát triển, quan sát bằng ADOS-2, CARS-2",
          "c": [
+          "tu-ky:a14",
           "tu-ky:a6",
           "tu-ky:a7"
          ],
@@ -467,6 +503,12 @@
      "c": [
       "tu-ky:vb73",
       "tu-ky:vb74"
+     ]
+    },
+    {
+     "t": "Liên tục, lâu dài; làm việc nhóm y tế, giáo dục, tâm lý; gia đình tích cực tham gia dạy trẻ",
+     "c": [
+      "tu-ky:a15"
      ]
     },
     {

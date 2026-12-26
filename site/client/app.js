@@ -1,5 +1,5 @@
 // What runs in the reader's browser: suggestions, search, document records, the image library. No request leaves this site.
-import { get } from "./net.js";
+import { get, pictures } from "./net.js";
 import { CAT_VI, GROUPS, GROUP_OF, createEngine, identifier } from "./engine.js";
 import { forget, lastSearch, saved, seen, theme } from "./store.js";
 import { fold, norm, words } from "./text.js";
@@ -13,6 +13,7 @@ const engine = createEngine(load);
 const int = (n) => new Intl.NumberFormat("vi-VN").format(n), day = (d) => (!d ? "" : /^\d{4}-\d{2}(-\d{2})?$/.test(d) ? d.split("-").reverse().join("/") : String(d));
 /** Builds elements from data; text is always set as text, never as markup. */
 function h(tag, attrs, ...kids) { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs ?? {})) { if (v === null || v === undefined || v === false) continue; if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (k === "class") e.className = v; else e.setAttribute(k, v === true ? "" : v); } e.append(...kids.flat(9).filter((x) => x !== null && x !== undefined && x !== false && x !== "")); return e; }
+pictures((img) => img.closest(".pic")?.replaceChildren(h("p", { class: "small muted panel" }, "Không tải được hình. Mở trang gốc ở phần nguồn bên dưới.")));
 const ext = (href, label, c) => (/^https?:\/\//.test(href ?? "") ? h("a", { href, target: "_blank", rel: "noopener noreferrer", class: c }, label) : null);
 
 // ------------------------------------------------------------------ light and dark
