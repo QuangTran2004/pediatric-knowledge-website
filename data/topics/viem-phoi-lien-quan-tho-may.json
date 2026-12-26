@@ -219,5 +219,173 @@
    "to": 180
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vi khuẩn đi xuống theo ống nội khí quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ống nội khí quản và giảm sức đề kháng",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vi khuẩn cư trú ở đường hô hấp trên",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Xuống khí quản và đường hô hấp dưới",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Sốt, dịch tiết mủ, bạch cầu tăng hoặc giảm",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Trao đổi khí xấu đi",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Biến chứng nặng ở phổi và toàn thân",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận viêm phổi liên quan thở máy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, bạch cầu tăng hoặc giảm, dịch tiết mủ, trao đổi khí xấu đi",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a4"
+     ]
+    },
+    {
+     "t": "Có tình trạng khác cho hình ảnh tương tự?",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a6",
+      "viem-phoi-lien-quan-tho-may:a5"
+     ],
+     "if": [
+      {
+       "a": "Có thể có",
+       "then": [
+        {
+         "t": "Xẹp phổi, suy hô hấp cấp, phù phổi: khó nhận ra thâm nhiễm mới ở sơ sinh",
+         "c": [
+          "viem-phoi-lien-quan-tho-may:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nghĩ tới viêm phổi",
+       "then": [
+        {
+         "t": "Lấy bệnh phẩm nuôi cấy rồi dùng kháng sinh ngay",
+         "c": [
+          "viem-phoi-lien-quan-tho-may:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn kháng sinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lấy bệnh phẩm nuôi cấy rồi dùng kháng sinh ngay",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Theo nguy cơ vi khuẩn đa kháng, dịch tễ tại chỗ, kết quả vi sinh trước đó (câu trích không nêu liều)",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:a8"
+     ]
+    },
+    {
+     "t": "Theo thời điểm xuất hiện và mức độ nặng",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:vn38"
+     ]
+    },
+    {
+     "t": "Trung bình 14 ngày; thời gian tối ưu ở trẻ em chưa xác định",
+     "c": [
+      "viem-phoi-lien-quan-tho-may:vn37",
+      "viem-phoi-lien-quan-tho-may:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

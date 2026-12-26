@@ -194,5 +194,92 @@
    "to": 49
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất hàng rào acid của ráy tai",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Ráy tai: hàng rào bảo vệ và môi trường acid",
+     "c": [
+      "viem-tai-ngoai:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Mất cân bằng pH",
+     "c": [
+      "viem-tai-ngoai:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Pseudomonas aeruginosa, tụ cầu vàng; hiếm khi nấm",
+     "c": [
+      "viem-tai-ngoai:a1",
+      "viem-tai-ngoai:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Viêm ống tai ngoài",
+     "c": [
+      "viem-tai-ngoai:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ống tai đỏ, phù nề, có chất tiết",
+     "c": [
+      "viem-tai-ngoai:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Cản trở sinh hoạt ở khoảng 25%",
+     "c": [
+      "viem-tai-ngoai:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "a",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

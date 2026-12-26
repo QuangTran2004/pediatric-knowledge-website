@@ -559,6 +559,72 @@
      "how": "lead"
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết ngộ độc aconitin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giai đoạn?",
+     "c": [
+      "ngo-doc-aconitin:a7",
+      "ngo-doc-aconitin:a6"
+     ],
+     "if": [
+      {
+       "a": "Đầu tiên",
+       "then": [
+        {
+         "t": "Tê miệng, lưỡi và đầu chi",
+         "c": [
+          "ngo-doc-aconitin:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Vài giờ sau",
+       "then": [
+        {
+         "t": "Tăng tiết đờm dãi, nôn, tiêu chảy, khó thở",
+         "c": [
+          "ngo-doc-aconitin:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điện tâm đồ, khí máu, điện giải",
+     "c": [
+      "ngo-doc-aconitin:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nhịp chậm, block nhĩ thất, nhịp nhanh thất, xoắn đỉnh",
+     "c": [
+      "ngo-doc-aconitin:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Giữ mẫu cây, củ, chất nôn, dịch rửa dạ dày",
+     "c": [
+      "ngo-doc-aconitin:a11"
+     ]
+    },
+    {
+     "t": "Phân biệt ngộ độc glycosid tim",
+     "c": [
+      "ngo-doc-aconitin:a12"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

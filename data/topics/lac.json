@@ -186,5 +186,215 @@
    "to": 10
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai mắt không cùng nhìn một vật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ vận nhãn, dây thần kinh sọ, trung tâm trên nhân",
+     "c": [
+      "lac:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Rối loạn hợp thị",
+     "c": [
+      "lac:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Rối loạn phối hợp thần kinh – cơ",
+     "c": [
+      "lac:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Hai mắt không cùng nhìn vào một vật",
+     "c": [
+      "lac:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Nhược thị, nhất là ở trẻ em",
+     "c": [
+      "lac:ab961711"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Ảnh hưởng thị giác hai mắt, tâm lý xã hội",
+     "c": [
+      "lac:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ lệch mắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá thị giác, độ thẳng hàng, vận nhãn, thị giác hai mắt",
+     "c": [
+      "lac:a6"
+     ]
+    },
+    {
+     "t": "Kiểu lệch?",
+     "c": [
+      "lac:a8",
+      "lac:a2"
+     ],
+     "if": [
+      {
+       "a": "Từng lúc ở trẻ sơ sinh khỏe mạnh",
+       "then": [
+        {
+         "t": "Thường do hệ quy tụ đang phát triển bình thường",
+         "c": [
+          "lac:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Phát hiện trước hoặc lúc 6 tháng tuổi",
+       "then": [
+        {
+         "t": "Lác bẩm sinh sớm",
+         "c": [
+          "lac:a2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hai mắt định thị luân phiên được?",
+     "c": [
+      "lac:a7",
+      "lac:ab961711"
+     ],
+     "if": [
+      {
+       "a": "Được",
+       "then": [
+        {
+         "t": "Dấu hiệu không bị nhược thị",
+         "c": [
+          "lac:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Lác có thể gây hoặc đi kèm nhược thị",
+         "c": [
+          "lac:ab961711"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị lác",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu chính: đưa hai mắt về thẳng hàng",
+     "c": [
+      "lac:a9"
+     ]
+    },
+    {
+     "t": "Kiểu lác?",
+     "c": [
+      "lac:ab96177",
+      "lac:vb99"
+     ],
+     "if": [
+      {
+       "a": "Liệt vận nhãn",
+       "then": [
+        {
+         "t": "Điều trị nguyên nhân, phối hợp chuyên khoa khác",
+         "c": [
+          "lac:vb99"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Kiểu khác",
+       "then": [
+        {
+         "t": "Chỉnh tật khúc xạ, tập chỉnh thị, che mắt, thuốc nhỏ, phẫu thuật cơ vận nhãn",
+         "c": [
+          "lac:ab96177"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

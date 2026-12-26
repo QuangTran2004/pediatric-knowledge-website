@@ -225,5 +225,123 @@
    "to": 137
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ sàng lọc tới chẩn đoán",
+   "for": "Trẻ 8–18 tuổi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghỉ học nhiều, cáu kỉnh, triệu chứng cơ thể, từ chối",
+     "c": [
+      "roi-loan-lo-au:a6"
+     ]
+    },
+    {
+     "t": "Sàng lọc ở trẻ 8–18 tuổi",
+     "c": [
+      "roi-loan-lo-au:a7"
+     ]
+    },
+    {
+     "t": "Sàng lọc dương tính chưa phải chẩn đoán: đánh giá theo DSM-5-TR",
+     "c": [
+      "roi-loan-lo-au:a8"
+     ]
+    },
+    {
+     "t": "Kéo dài hay chỉ là phản ứng?",
+     "c": [
+      "roi-loan-lo-au:vb11",
+      "roi-loan-lo-au:a9"
+     ],
+     "if": [
+      {
+       "a": "Nhiều tuần, nhiều tháng (thường là 6 tháng)",
+       "then": [
+        {
+         "t": "Rối loạn lo âu lan tỏa",
+         "c": [
+          "roi-loan-lo-au:vb11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sợ hãi bình thường, phản ứng với hoàn cảnh",
+       "then": [
+        {
+         "t": "Phân biệt với rối loạn lo âu",
+         "c": [
+          "roi-loan-lo-au:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị rối loạn lo âu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trị liệu tâm lý: đầu tay và duy trì",
+     "c": [
+      "roi-loan-lo-au:rkanx1"
+     ]
+    },
+    {
+     "t": "Vận động đều đặn",
+     "c": [
+      "roi-loan-lo-au:a11"
+     ]
+    },
+    {
+     "t": "Có cân nhắc thuốc?",
+     "c": [
+      "roi-loan-lo-au:rkanx2",
+      "roi-loan-lo-au:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phải kèm trị liệu tâm lý liên tục",
+         "c": [
+          "roi-loan-lo-au:rkanx2"
+         ]
+        },
+        {
+         "t": "Tại Hoa Kỳ: duloxetin, escitalopram từ 7 tuổi",
+         "c": [
+          "roi-loan-lo-au:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục trị liệu tâm lý",
+         "c": [
+          "roi-loan-lo-au:rkanx1"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

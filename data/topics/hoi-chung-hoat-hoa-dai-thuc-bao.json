@@ -433,5 +433,212 @@
    "frequency": "Frequent (79-30%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới hoạt hóa đại thực bào",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không đặc hiệu, giống nhiễm trùng nặng, ung thư, bệnh tự miễn",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có các dấu hiệu của HLH-94?",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a6"
+     ],
+     "if": [
+      {
+       "a": "Sốt, giảm ít nhất 2 dòng, lách to",
+       "then": [
+        {
+         "t": "Tiến triển nhanh: xử trí sớm",
+         "c": [
+          "hoi-chung-hoat-hoa-dai-thuc-bao:a6",
+          "hoi-chung-hoat-hoa-dai-thuc-bao:ab76101"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Tăng triglycerid hoặc giảm fibrinogen",
+       "then": [
+        {
+         "t": "Tiến triển nhanh: xử trí sớm",
+         "c": [
+          "hoi-chung-hoat-hoa-dai-thuc-bao:a6",
+          "hoi-chung-hoat-hoa-dai-thuc-bao:ab76101"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thường phải sinh thiết hạch, tủy xương hoặc lách",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a7"
+     ]
+    },
+    {
+     "t": "Đừng quy hết cho nhiễm khuẩn huyết hoặc ung thư đã biết",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "EMERGENCY",
+   "title": "Hướng điều trị hoạt hóa đại thực bào",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tiến triển nhanh: xử trí sớm để phòng suy cơ quan",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:ab76101"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cần can thiệp đồng thời gì?",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:ab76106"
+     ],
+     "if": [
+      {
+       "a": "Tình trạng tăng viêm",
+       "then": [
+        {
+         "t": "Ức chế miễn dịch và thuốc gây độc tế bào",
+         "c": [
+          "hoi-chung-hoat-hoa-dai-thuc-bao:a9"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "HLH-94: dexamethason và etoposid (câu trích không nêu liều)",
+         "c": [
+          "hoi-chung-hoat-hoa-dai-thuc-bao:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nguyên nhân",
+       "then": [
+        {
+         "t": "Tìm yếu tố góp phần, can thiệp sớm",
+         "c": [
+          "hoi-chung-hoat-hoa-dai-thuc-bao:ab76106"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi sát, phối hợp đa chuyên khoa",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:ab76106"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Miễn dịch bẩm sinh mất điều hòa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen: giảm tương tác tế bào NK, lympho T CD8+",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm trùng, nhất là virus Epstein-Barr",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào NK và lympho T CD8+ mất điều hòa",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Sốt, giảm ít nhất 2 dòng tế bào máu, lách to",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tăng triglycerid hoặc giảm fibrinogen",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Suy cơ quan, tử vong",
+     "c": [
+      "hoi-chung-hoat-hoa-dai-thuc-bao:ab76101"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

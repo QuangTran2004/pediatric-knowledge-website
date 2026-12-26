@@ -397,7 +397,113 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kháng insulin và rối loạn tổng hợp steroid",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền, môi trường",
+     "c": [
+      "hoi-chung-buong-trung-da-nang:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kháng insulin",
+     "c": [
+      "hoi-chung-buong-trung-da-nang:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Rối loạn tổng hợp steroid",
+     "c": [
+      "hoi-chung-buong-trung-da-nang:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Rậm lông, mụn trứng cá, hói kiểu nam",
+     "c": [
+      "hoi-chung-buong-trung-da-nang:vc6",
+      "hoi-chung-buong-trung-da-nang:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Kinh thưa, vô kinh hoặc chu kỳ ngắn",
+     "c": [
+      "hoi-chung-buong-trung-da-nang:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Kích thích estrogen kéo dài: tăng sản nội mạc tử cung",
+     "c": [
+      "hoi-chung-buong-trung-da-nang:a12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Vô sinh, bệnh tim mạch",
+     "c": [
+      "hoi-chung-buong-trung-da-nang:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

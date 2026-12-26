@@ -172,5 +172,59 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ loạn trương lực cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nguyên phát hay thứ phát?",
+     "c": [
+      "roi-loan-van-dong-o-tre-em:a1"
+     ],
+     "if": [
+      {
+       "a": "Nguyên phát",
+       "then": [
+        {
+         "t": "Khởi phát âm thầm, ban đầu khi làm một động tác quen thuộc",
+         "c": [
+          "roi-loan-van-dong-o-tre-em:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thứ phát",
+       "then": [
+        {
+         "t": "Sau đột quỵ, u, nhiễm trùng, thiếu oxy, viêm não, bệnh Wilson",
+         "c": [
+          "roi-loan-van-dong-o-tre-em:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt bại não, bệnh dự trữ lysosome, do tâm lý",
+     "c": [
+      "roi-loan-van-dong-o-tre-em:a8"
+     ]
+    },
+    {
+     "t": "Trạng thái loạn trương lực cơ: đe dọa tính mạng nếu không điều trị ngay",
+     "c": [
+      "roi-loan-van-dong-o-tre-em:a12"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

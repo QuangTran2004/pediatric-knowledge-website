@@ -543,6 +543,85 @@
      "back": true
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết hội chứng ly giải u",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cấp cứu chuyển hóa và ung thư, thường trong 72 giờ sau hóa trị",
+     "c": [
+      "hoi-chung-ly-giai-u:ab55272",
+      "hoi-chung-ly-giai-u:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Xét nghiệm nào vượt ngưỡng?",
+     "c": [
+      "hoi-chung-ly-giai-u:vnga_13_14_15_16"
+     ],
+     "if": [
+      {
+       "a": "Acid uric",
+       "then": [
+        {
+         "t": "Từ 8 mg/dl (476 µmol/l)",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_13_14_15_16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Kali",
+       "then": [
+        {
+         "t": "Từ 6 mmol/l: điện tim có sóng T cao nhọn, QRS giãn rộng",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_13_14_15_16",
+          "hoi-chung-ly-giai-u:vnga_11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Phospho ở trẻ em",
+       "then": [
+        {
+         "t": "Từ 6,5 mg/dl (2,1 mmol/l)",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_13_14_15_16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Calci",
+       "then": [
+        {
+         "t": "Từ 7 mg/dl trở xuống: chuột rút, co giật, tetani",
+         "c": [
+          "hoi-chung-ly-giai-u:vnga_13_14_15_16",
+          "hoi-chung-ly-giai-u:a5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "X-quang ngực, cắt lớp vi tính tìm khối trung thất",
+     "c": [
+      "hoi-chung-ly-giai-u:a6"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

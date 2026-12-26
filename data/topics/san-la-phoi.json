@@ -430,7 +430,118 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường đi của ấu trùng từ ruột tới phổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn tôm, cua chưa nấu chín",
+     "c": [
+      "san-la-phoi:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Ấu trùng xuyên thành ống tiêu hóa vào ổ bụng",
+     "c": [
+      "san-la-phoi:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Qua cơ hoành và màng phổi vào phổi",
+     "c": [
+      "san-la-phoi:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Sán trưởng thành sau khoảng 5–6 tuần",
+     "c": [
+      "san-la-phoi:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ho kéo dài, đờm lẫn máu",
+     "c": [
+      "san-la-phoi:vnx3_41",
+      "san-la-phoi:vnx3_42"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tràn dịch màng phổi: tức ngực, khó thở",
+     "c": [
+      "san-la-phoi:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Sán ở gan: áp xe gan",
+     "c": [
+      "san-la-phoi:a13"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Sán ở não: động kinh",
+     "c": [
+      "san-la-phoi:vnx3_48"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

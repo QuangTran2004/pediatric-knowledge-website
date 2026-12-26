@@ -813,6 +813,99 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi tả",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tiêu chảy toàn nước, lượng nhiều, không đau bụng, nôn, không sốt",
+     "c": [
+      "ta:a4",
+      "ta:ab23551"
+     ]
+    },
+    {
+     "t": "Mất trên 10% cân nặng?",
+     "c": [
+      "ta:a6",
+      "ta:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thiểu niệu, mạch yếu hoặc không bắt được, mắt trũng, thóp lõm",
+         "c": [
+          "ta:a6"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Có thể sốc giảm thể tích",
+         "c": [
+          "ta:a5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Mất nước và giảm thể tích có thể rất nhanh",
+         "c": [
+          "ta:ab23551"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hạ kali, hạ calci máu, toan chuyển hóa",
+     "c": [
+      "ta:a7"
+     ]
+    },
+    {
+     "t": "Đang có vụ dịch?",
+     "c": [
+      "ta:a8",
+      "ta:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chẩn đoán chủ yếu bằng lâm sàng",
+         "c": [
+          "ta:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có thể không phân biệt được với tác nhân khác",
+         "c": [
+          "ta:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

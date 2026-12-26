@@ -208,5 +208,210 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ống rốn – ruột còn sót và niêm mạc lạc chỗ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ống rốn – ruột không tách hết khỏi ruột, bình thường ở tuần 7",
+     "c": [
+      "tui-thua-meckel:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Túi thừa cách van hồi manh tràng khoảng 2 feet",
+     "c": [
+      "tui-thua-meckel:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Niêm mạc dạ dày lạc chỗ tiết acid",
+     "c": [
+      "tui-thua-meckel:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Loét niêm mạc bên cạnh",
+     "c": [
+      "tui-thua-meckel:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đi ngoài ra máu không đau",
+     "c": [
+      "tui-thua-meckel:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Thiếu máu",
+     "c": [
+      "tui-thua-meckel:a14"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Lồng ruột tái phát",
+     "c": [
+      "tui-thua-meckel:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi túi thừa Meckel",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Biểu hiện?",
+     "c": [
+      "tui-thua-meckel:a6",
+      "tui-thua-meckel:a7"
+     ],
+     "if": [
+      {
+       "a": "Đi ngoài ra máu không đau, dưới 2 tuổi",
+       "then": [
+        {
+         "t": "Cần nghĩ tới bệnh",
+         "c": [
+          "tui-thua-meckel:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lồng ruột tái phát hoặc không điển hình",
+       "then": [
+        {
+         "t": "Gợi ý bệnh",
+         "c": [
+          "tui-thua-meckel:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mất máu nhiều: bù thể tích, có thể cần truyền máu",
+     "c": [
+      "tui-thua-meckel:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Xạ hình technetium-99m: nhạy nhất",
+     "c": [
+      "tui-thua-meckel:a8"
+     ]
+    },
+    {
+     "t": "Xem xét nội soi ổ bụng",
+     "c": [
+      "tui-thua-meckel:vnla_47_81"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng xử trí túi thừa Meckel",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mất máu nhiều: bù thể tích, có thể cần truyền máu",
+     "c": [
+      "tui-thua-meckel:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có triệu chứng?",
+     "c": [
+      "tui-thua-meckel:a12",
+      "tui-thua-meckel:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phẫu thuật cắt bỏ, nội soi hoặc mổ mở",
+         "c": [
+          "tui-thua-meckel:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Xử trí còn tranh luận",
+         "c": [
+          "tui-thua-meckel:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

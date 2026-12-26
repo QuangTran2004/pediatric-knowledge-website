@@ -170,5 +170,142 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tổn thương phổi do thuốc lá điện tử",
+   "for": "Thanh thiếu niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dùng thuốc lá điện tử trong 90 ngày trước",
+     "c": [
+      "hut-thuoc-la-dien-tu:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vitamin E acetat: chất được biết rõ nhất",
+     "c": [
+      "hut-thuoc-la-dien-tu:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tổn thương phổi, cơ chế chưa hiểu đầy đủ",
+     "c": [
+      "hut-thuoc-la-dien-tu:a2",
+      "hut-thuoc-la-dien-tu:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Ho, đau ngực, khó thở",
+     "c": [
+      "hut-thuoc-la-dien-tu:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau bụng, nôn, tiêu chảy",
+     "c": [
+      "hut-thuoc-la-dien-tu:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Suy hô hấp nặng ở người vốn khỏe",
+     "c": [
+      "hut-thuoc-la-dien-tu:ab47447",
+      "hut-thuoc-la-dien-tu:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Nhập viện khi tổn thương phổi",
+   "for": "Thanh thiếu niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có tiêu chuẩn nhập viện?",
+     "c": [
+      "hut-thuoc-la-dien-tu:a8"
+     ],
+     "if": [
+      {
+       "a": "Suy hô hấp, bệnh kèm, hoặc SpO₂ dưới 95%",
+       "then": [
+        {
+         "t": "Nhập viện",
+         "c": [
+          "hut-thuoc-la-dien-tu:a8"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Trên 50% phải vào khoa hồi sức",
+         "c": [
+          "hut-thuoc-la-dien-tu:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị hỗ trợ",
+         "c": [
+          "hut-thuoc-la-dien-tu:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

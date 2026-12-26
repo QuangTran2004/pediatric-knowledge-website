@@ -329,6 +329,122 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tổn thương một đoạn tủy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vô căn: thường gặp nhất",
+     "c": [
+      "viem-tuy-cat-ngang:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Sau nhiễm trùng: enterovirus, virus nhóm herpes, Mycoplasma",
+     "c": [
+      "viem-tuy-cat-ngang:a3",
+      "viem-tuy-cat-ngang:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Bệnh viêm hệ thống, bệnh đa ổ thần kinh trung ương",
+     "c": [
+      "viem-tuy-cat-ngang:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tủy bị tổn thương ở một mức",
+     "c": [
+      "viem-tuy-cat-ngang:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau, dị cảm ở mức tổn thương",
+     "c": [
+      "viem-tuy-cat-ngang:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Liệt mềm hai chân, sau chuyển liệt cứng",
+     "c": [
+      "viem-tuy-cat-ngang:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Rối loạn cảm giác, đại tiểu tiện",
+     "c": [
+      "viem-tuy-cat-ngang:ab47280"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Co cứng cơ, loét tỳ đè, nhiễm khuẩn tiết niệu tái diễn",
+     "c": [
+      "viem-tuy-cat-ngang:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

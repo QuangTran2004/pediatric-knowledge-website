@@ -170,5 +170,174 @@
    "to": 120
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tự miễn phá hủy nang giáp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền phối hợp môi trường, tính gia đình rõ",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào T và tế bào B",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phá hủy tế bào nang giáp qua tế bào và kháng thể",
+     "c": [
+      "viem-tuyen-giap-hashimoto:ab37580"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thâm nhiễm lympho, xơ hóa nang giáp",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Một số ít cường giáp lúc đầu",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Suy giáp",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm tuyến giáp Hashimoto",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đo TSH và T4",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a5"
+     ]
+    },
+    {
+     "t": "Kháng thể kháng tuyến giáp?",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a6",
+      "viem-tuyen-giap-hashimoto:a7"
+     ],
+     "if": [
+      {
+       "a": "Dương tính",
+       "then": [
+        {
+         "t": "Kháng peroxidase giáp dương tính ở trên 90%, kháng thyroglobulin 50–80%",
+         "c": [
+          "viem-tuyen-giap-hashimoto:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Âm tính",
+       "then": [
+        {
+         "t": "Phân biệt bướu giáp, bệnh Graves, suy tuyến yên",
+         "c": [
+          "viem-tuyen-giap-hashimoto:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Một số ít có cường giáp lúc đầu",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a4"
+     ]
+    },
+    {
+     "t": "Đã suy giáp?",
+     "c": [
+      "viem-tuyen-giap-hashimoto:a8",
+      "viem-tuyen-giap-hashimoto:a9"
+     ],
+     "if": [
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Thay thế hormon tuyến giáp (câu trích không nêu liều)",
+         "c": [
+          "viem-tuyen-giap-hashimoto:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Còn bình giáp",
+       "then": [
+        {
+         "t": "Nguy cơ cao suy giáp về sau",
+         "c": [
+          "viem-tuyen-giap-hashimoto:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -245,5 +245,183 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus ưa tế bào tiền thân hồng cầu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Parvovirus B19 qua giọt bắn hô hấp",
+     "c": [
+      "hong-ban-nhiem-khuan:a2",
+      "hong-ban-nhiem-khuan:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vào máu 5–10 ngày sau tiếp xúc",
+     "c": [
+      "hong-ban-nhiem-khuan:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Ái tính cao với tế bào tiền thân hồng cầu",
+     "c": [
+      "hong-ban-nhiem-khuan:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Mệt, đau cơ, đau đầu",
+     "c": [
+      "hong-ban-nhiem-khuan:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sốt nhẹ kèm phát ban; khi có ban thì không còn lây",
+     "c": [
+      "hong-ban-nhiem-khuan:a7",
+      "hong-ban-nhiem-khuan:a9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Tan máu mạn: hồng cầu hình liềm, hình cầu",
+     "c": [
+      "hong-ban-nhiem-khuan:a15"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Cơn bất sản thoáng qua, thiếu máu nặng",
+     "c": [
+      "hong-ban-nhiem-khuan:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí nhiễm parvovirus B19",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị hỗ trợ, giảm triệu chứng",
+     "c": [
+      "hong-ban-nhiem-khuan:ab06818"
+     ]
+    },
+    {
+     "t": "Sốt, đau: paracetamol hoặc thuốc chống viêm không steroid (câu trích không nêu liều)",
+     "c": [
+      "hong-ban-nhiem-khuan:a13"
+     ]
+    },
+    {
+     "t": "Thuộc nhóm nguy cơ?",
+     "c": [
+      "hong-ban-nhiem-khuan:a15",
+      "hong-ban-nhiem-khuan:ab06819",
+      "hong-ban-nhiem-khuan:a17"
+     ],
+     "if": [
+      {
+       "a": "Tan máu mạn",
+       "then": [
+        {
+         "t": "Theo dõi hemoglobin nhiều lần, truyền khối hồng cầu khi có cơn bất sản",
+         "c": [
+          "hong-ban-nhiem-khuan:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Tiếp xúc khi mang thai",
+       "then": [
+        {
+         "t": "Có thể gây phù thai",
+         "c": [
+          "hong-ban-nhiem-khuan:ab06819"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Dấu nhiễm trùng thần kinh",
+       "then": [
+        {
+         "t": "Tìm parvovirus B19 cả khi không có ban điển hình",
+         "c": [
+          "hong-ban-nhiem-khuan:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bệnh nhẹ và tự khỏi",
+         "c": [
+          "hong-ban-nhiem-khuan:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

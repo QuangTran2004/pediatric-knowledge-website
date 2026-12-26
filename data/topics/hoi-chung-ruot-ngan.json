@@ -306,6 +306,129 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất diện tích hấp thu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Xoắn ruột, dị tật ruột, viêm ruột hoại tử",
+     "c": [
+      "hoi-chung-ruot-ngan:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Cắt ruột rộng, khoảng 75% sau một lần",
+     "c": [
+      "hoi-chung-ruot-ngan:ab56208"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Diện tích hấp thu giảm, thức ăn qua ruột nhanh",
+     "c": [
+      "hoi-chung-ruot-ngan:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Kém hấp thu",
+     "c": [
+      "hoi-chung-ruot-ngan:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tiêu chảy, phân mỡ, mất nước, sụt cân",
+     "c": [
+      "hoi-chung-ruot-ngan:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thiếu vitamin, rối loạn điện giải",
+     "c": [
+      "hoi-chung-ruot-ngan:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Phải nuôi dưỡng tĩnh mạch kéo dài",
+     "c": [
+      "hoi-chung-ruot-ngan:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bệnh gan, nhiễm khuẩn huyết do ống thông",
+     "c": [
+      "hoi-chung-ruot-ngan:a11"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Bệnh xương chuyển hóa",
+     "c": [
+      "hoi-chung-ruot-ngan:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

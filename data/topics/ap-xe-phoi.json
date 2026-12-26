@@ -313,6 +313,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ hít sặc tới ổ mủ trong phổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hít dịch hầu họng chứa vi khuẩn kỵ khí",
+     "c": [
+      "ap-xe-phoi:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Vi khuẩn theo máu, như từ viêm nội tâm mạc",
+     "c": [
+      "ap-xe-phoi:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Viêm phổi hít",
+     "c": [
+      "ap-xe-phoi:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hoại tử mô sau 1–2 tuần",
+     "c": [
+      "ap-xe-phoi:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Ổ áp xe trong phổi",
+     "c": [
+      "ap-xe-phoi:a1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sốt, đau ngực, ho khan",
+     "c": [
+      "ap-xe-phoi:ab03809",
+      "ap-xe-phoi:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thông với phế quản: ho ra nhiều đờm mủ",
+     "c": [
+      "ap-xe-phoi:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tràn mủ – tràn khí màng phổi",
+     "c": [
+      "ap-xe-phoi:ab038012"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

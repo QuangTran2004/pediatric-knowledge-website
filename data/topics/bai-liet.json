@@ -736,6 +736,92 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ virus đường ruột tới biến dạng chi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus bại liệt, lây chủ yếu qua đường phân – miệng",
+     "c": [
+      "bai-liet:a2",
+      "bai-liet:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nhân lên ở hầu họng và đường tiêu hóa",
+     "c": [
+      "bai-liet:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Phần lớn không triệu chứng hoặc tự khỏi",
+     "c": [
+      "bai-liet:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Liệt vận động nhanh, không rối loạn cảm giác",
+     "c": [
+      "bai-liet:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Mất cân bằng cơ trên bộ xương đang phát triển",
+     "c": [
+      "bai-liet:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Biến dạng tăng dần, di chứng yếu cơ",
+     "c": [
+      "bai-liet:a5",
+      "bai-liet:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

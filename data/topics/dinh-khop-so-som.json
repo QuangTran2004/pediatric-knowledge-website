@@ -99,6 +99,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dinh-khop-so-som:f1",
+   "section": "pathophysiology",
+   "text": "Bệnh xương chuyển hóa: còi xương, giảm phosphatase kiềm",
+   "doc": "pmid-31335086",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dinh-khop-so-som:f2",
+   "section": "pathophysiology",
+   "text": "Chèn ép trong tử cung, não phát triển bất thường",
+   "doc": "pmid-31335086",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dinh-khop-so-som:a5",
    "section": "pathophysiology",
    "text": "Khớp sọ bình thường cho phép hộp sọ giãn ra để não phát triển.",
@@ -201,5 +217,191 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Khớp sọ liền trước khi não lớn xong",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Gen FGFR2, FGFR3; gần 20% có cơ sở di truyền",
+     "c": [
+      "dinh-khop-so-som:a3",
+      "dinh-khop-so-som:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Bệnh xương chuyển hóa: còi xương, giảm phosphatase kiềm",
+     "c": [
+      "dinh-khop-so-som:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Chèn ép trong tử cung, não phát triển bất thường",
+     "c": [
+      "dinh-khop-so-som:f2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Một hoặc nhiều khớp sọ liền sớm",
+     "c": [
+      "dinh-khop-so-som:ab50860"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hộp sọ không giãn ra được theo não",
+     "c": [
+      "dinh-khop-so-som:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "outcome",
+     "t": "Dính nhiều khớp: có thể tắc nghẽn đường thở",
+     "c": [
+      "dinh-khop-so-som:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Dính khớp sọ hay méo đầu do tư thế",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi tiền sử gia đình, thuốc khi mang thai, tư thế thai",
+     "c": [
+      "dinh-khop-so-som:a6"
+     ]
+    },
+    {
+     "t": "Hình dạng đầu?",
+     "c": [
+      "dinh-khop-so-som:a8",
+      "dinh-khop-so-som:a9"
+     ],
+     "if": [
+      {
+       "a": "Hình bình hành, tai cùng bên lệch ra trước",
+       "then": [
+        {
+         "t": "Méo đầu do tư thế",
+         "c": [
+          "dinh-khop-so-som:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không giống méo đầu do tư thế",
+       "then": [
+        {
+         "t": "Nghĩ tới dính khớp sọ sớm; X-quang khi khám chưa rõ",
+         "c": [
+          "dinh-khop-so-som:a7",
+          "dinh-khop-so-som:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Thời điểm phẫu thuật dính khớp sọ",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giải phóng khớp sọ để não phát triển và chỉnh biến dạng",
+     "c": [
+      "dinh-khop-so-som:ab50865"
+     ]
+    },
+    {
+     "t": "Tuổi?",
+     "c": [
+      "dinh-khop-so-som:a10",
+      "dinh-khop-so-som:a11"
+     ],
+     "if": [
+      {
+       "a": "Tới 6 tháng",
+       "then": [
+        {
+         "t": "Có thể phẫu thuật nội soi",
+         "c": [
+          "dinh-khop-so-som:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sau 6 tháng",
+       "then": [
+        {
+         "t": "Nội soi thường không làm vì xương sọ đã cứng",
+         "c": [
+          "dinh-khop-so-som:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thời điểm tốt nhất: trước 1 tuổi",
+     "c": [
+      "dinh-khop-so-som:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

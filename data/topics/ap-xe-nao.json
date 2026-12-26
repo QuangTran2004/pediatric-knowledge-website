@@ -127,6 +127,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ap-xe-nao:f1",
+   "section": "pathophysiology",
+   "text": "Áp xe trong nhu mô não",
+   "doc": "pmid-28722871",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ap-xe-nao:f2",
+   "section": "pathophysiology",
+   "text": "Đường máu: thường nhiều ổ, ở ranh giới chất xám – trắng",
+   "doc": "pmid-28722871",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ap-xe-nao:a13",
    "section": "procedure",
    "text": "Ổ áp xe trên 2 cm thường được cân nhắc chọc hút hoặc cắt bỏ.",
@@ -380,6 +396,129 @@
      "c": [
       "ap-xe-nao:a18"
      ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vi khuẩn tới não theo ba đường",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ổ lân cận: tai, xoang",
+     "c": [
+      "ap-xe-nao:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Đường máu từ phổi, tim",
+     "c": [
+      "ap-xe-nao:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Chấn thương hoặc phẫu thuật",
+     "c": [
+      "ap-xe-nao:ab28711"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Tim bẩm sinh có tím: trên 60% ở trẻ em",
+     "c": [
+      "ap-xe-nao:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Áp xe trong nhu mô não",
+     "c": [
+      "ap-xe-nao:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Đường máu: thường nhiều ổ, ở ranh giới chất xám – trắng",
+     "c": [
+      "ap-xe-nao:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt, đau đầu, dấu thần kinh khu trú; dưới một nửa có đủ",
+     "c": [
+      "ap-xe-nao:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Triệu chứng tùy kích thước, vị trí",
+     "c": [
+      "ap-xe-nao:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Viêm màng não, viêm não thất, tăng áp lực nội sọ",
+     "c": [
+      "ap-xe-nao:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
     }
    ]
   }

@@ -193,5 +193,177 @@
    "to": 362
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai giả thuyết về bớt rượu vang",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen làm rối loạn tín hiệu tạo mạch",
+     "c": [
+      "di-dang-mao-mach:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thiếu phân bố thần kinh cho mạch ở trung bì",
+     "c": [
+      "di-dang-mao-mach:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Dị dạng mao mạch ở da",
+     "c": [
+      "di-dang-mao-mach:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Bớt có từ lúc sinh, tồn tại suốt đời",
+     "c": [
+      "di-dang-mao-mach:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Quanh mắt: nguy cơ glôcôm",
+     "c": [
+      "di-dang-mao-mach:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Hội chứng Sturge-Weber: co giật trước 2 tuổi",
+     "c": [
+      "di-dang-mao-mach:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Quá sản mô mềm và xương",
+     "c": [
+      "di-dang-mao-mach:vnf1_11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có bớt mạch máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bớt có từ lúc sinh, lớn theo cơ thể",
+     "c": [
+      "di-dang-mao-mach:a3"
+     ]
+    },
+    {
+     "t": "Kèm bất thường da, mô mềm, xương hoặc mạch máu?",
+     "c": [
+      "di-dang-mao-mach:ab54015"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chẩn đoán lâm sàng, lành tính",
+         "c": [
+          "di-dang-mao-mach:ab54015"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khảo sát hình ảnh",
+         "c": [
+          "di-dang-mao-mach:ab54015"
+         ]
+        },
+        {
+         "t": "Siêu âm Doppler phân biệt dị dạng động – tĩnh mạch",
+         "c": [
+          "di-dang-mao-mach:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bớt quanh mắt: nguy cơ glôcôm",
+     "c": [
+      "di-dang-mao-mach:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hội chứng Sturge-Weber: co giật trước 2 tuổi",
+     "c": [
+      "di-dang-mao-mach:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Phân biệt bớt cá hồi, u máu giai đoạn sớm",
+     "c": [
+      "di-dang-mao-mach:a6"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

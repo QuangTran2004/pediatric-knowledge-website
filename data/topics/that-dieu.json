@@ -229,5 +229,74 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ thất điều cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại dáng đi không vững do yếu cơ, đau, trẻ rất mệt",
+     "c": [
+      "that-dieu:rkata2"
+     ]
+    },
+    {
+     "t": "Tìm nhiễm trùng thần kinh trung ương, chấn thương, đột quỵ, ngộ độc, khối choán chỗ",
+     "c": [
+      "that-dieu:rkata0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Kiểu thất điều?",
+     "c": [
+      "that-dieu:a4",
+      "that-dieu:a13"
+     ],
+     "if": [
+      {
+       "a": "Kèm rối loạn vận động mắt, giật cơ",
+       "then": [
+        {
+         "t": "Hội chứng rung giật nhãn cầu – giật cơ – thất điều: phải tìm u",
+         "c": [
+          "that-dieu:a4",
+          "that-dieu:a9"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Chẩn đoán hình ảnh từ cổ đến tiểu khung",
+         "c": [
+          "that-dieu:a10"
+         ]
+        },
+        {
+         "t": "Không thấy u: có thể phải làm lại",
+         "c": [
+          "that-dieu:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từng cơn",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân: thường điều trị được",
+         "c": [
+          "that-dieu:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

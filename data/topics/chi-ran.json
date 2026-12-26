@@ -260,6 +260,148 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ngứa do phản ứng quá mẫn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiếp xúc gần hoặc đồ dùng chung",
+     "c": [
+      "chi-ran:a2",
+      "chi-ran:ab20552"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Chấy đầu, rận thân, rận mu",
+     "c": [
+      "chi-ran:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phản ứng quá mẫn qua trung gian miễn dịch",
+     "c": [
+      "chi-ran:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Lần đầu: sau 2–6 tuần; tái nhiễm: sau 1–2 ngày",
+     "c": [
+      "chi-ran:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ngứa",
+     "c": [
+      "chi-ran:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Gãi gây bội nhiễm: chốc, viêm da mủ",
+     "c": [
+      "chi-ran:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tìm chấy ở trẻ ngứa da đầu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngứa là triệu chứng chính",
+     "c": [
+      "chi-ran:a5"
+     ]
+    },
+    {
+     "t": "Ánh sáng mạnh, kính lúp hoặc lược dày",
+     "c": [
+      "chi-ran:a7"
+     ]
+    },
+    {
+     "t": "Nhìn thấy ít nhất một con?",
+     "c": [
+      "chi-ran:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xác định chẩn đoán",
+         "c": [
+          "chi-ran:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt gàu, viêm da dầu, nấm nông, chàm, ghẻ",
+         "c": [
+          "chi-ran:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trứng hình bầu dục, bám chặt vào thân tóc",
+     "c": [
+      "chi-ran:a8"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

@@ -153,6 +153,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-qt-dai:f1",
+   "section": "pathophysiology",
+   "text": "Thuốc chặn dòng kali IKr",
+   "doc": "pmid-28722890",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-qt-dai:f2",
+   "section": "pathophysiology",
+   "text": "Hạ kali, hạ calci, hạ magnesi máu",
+   "doc": "pmid-28722890",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-qt-dai:a4",
    "section": "pathophysiology",
    "text": "Rối loạn kênh ion làm thừa ion dương trong tế bào sẽ kéo dài điện thế hoạt động và khoảng QT.",
@@ -382,6 +398,131 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tái cực chậm và loạn nhịp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen kênh kali, calci hoặc natri",
+     "c": [
+      "hoi-chung-qt-dai:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thuốc chặn dòng kali IKr",
+     "c": [
+      "hoi-chung-qt-dai:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Hạ kali, hạ calci, hạ magnesi máu",
+     "c": [
+      "hoi-chung-qt-dai:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thừa ion dương trong tế bào cơ tim",
+     "c": [
+      "hoi-chung-qt-dai:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Điện thế hoạt động kéo dài",
+     "c": [
+      "hoi-chung-qt-dai:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Khoảng QT kéo dài",
+     "c": [
+      "hoi-chung-qt-dai:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Xoắn đỉnh",
+     "c": [
+      "hoi-chung-qt-dai:a13"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Ngất khi gắng sức, xúc động mạnh, bơi",
+     "c": [
+      "hoi-chung-qt-dai:a5",
+      "hoi-chung-qt-dai:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Ngừng tim; tử vong là dấu hiệu đầu tiên ở 10–15%",
+     "c": [
+      "hoi-chung-qt-dai:a7",
+      "hoi-chung-qt-dai:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
     }
    ]
   }

@@ -219,5 +219,189 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus nhân lên trong tế bào gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus viêm gan C vào tế bào gan bằng nhập bào",
+     "c": [
+      "viem-gan-c:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "ARN virus dịch mã thành protein, bị protease cắt",
+     "c": [
+      "viem-gan-c:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phức hợp sao chép chứa enzym NS5B",
+     "c": [
+      "viem-gan-c:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nhiễm cấp: thường không triệu chứng, đôi khi vàng da",
+     "c": [
+      "viem-gan-c:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nhiễm mạn: phần lớn không triệu chứng",
+     "c": [
+      "viem-gan-c:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Bệnh gan giai đoạn cuối, ung thư gan",
+     "c": [
+      "viem-gan-c:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Xét nghiệm viêm gan C ở trẻ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hoàn cảnh?",
+     "c": [
+      "viem-gan-c:byt.born",
+      "viem-gan-c:a7"
+     ],
+     "if": [
+      {
+       "a": "Mẹ viêm gan C",
+       "then": [
+        {
+         "t": "Anti-HCV khi trẻ từ 18 tháng tuổi",
+         "c": [
+          "viem-gan-c:byt.born"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ có anti-HCV dương tính",
+       "then": [
+        {
+         "t": "HCV RNA sau 3 tuổi",
+         "c": [
+          "viem-gan-c:byt.rna"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kháng thể không phân biệt nhiễm cũ với nhiễm đang hoạt động",
+     "c": [
+      "viem-gan-c:a7"
+     ]
+    },
+    {
+     "t": "Phân biệt viêm gan tự miễn, tổn thương gan do thuốc",
+     "c": [
+      "viem-gan-c:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Thời điểm điều trị viêm gan C",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "viem-gan-c:byt.wait"
+     ],
+     "if": [
+      {
+       "a": "Dưới 3 tuổi",
+       "then": [
+        {
+         "t": "Trì hoãn điều trị đến khi đủ 3 tuổi",
+         "c": [
+          "viem-gan-c:byt.wait"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đủ 3 tuổi",
+       "then": [
+        {
+         "t": "Thuốc kháng virus trực tiếp: 12 tuần, khỏi 90–97% (câu trích không nêu liều)",
+         "c": [
+          "viem-gan-c:byt.wait",
+          "viem-gan-c:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mục tiêu: loại bỏ HCV RNA, đáp ứng virus bền vững",
+     "c": [
+      "viem-gan-c:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

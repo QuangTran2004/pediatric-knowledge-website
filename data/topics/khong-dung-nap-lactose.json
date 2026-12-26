@@ -18,6 +18,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "khong-dung-nap-lactose:a13",
+   "section": "workup",
+   "text": "Nghiệm pháp hơi thở với lactose là công cụ không xâm lấn có độ nhạy cao, có thể bổ sung bằng xét nghiệm gen và sinh hóa.",
+   "doc": "pmid-42309860",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "khong-dung-nap-lactose:a4",
    "section": "clinical",
    "text": "Triệu chứng xuất hiện 30 phút đến 2 giờ sau khi ăn thức ăn có lactose.",
@@ -145,6 +153,9 @@
   "workup": [
    [
     "khong-dung-nap-lactose:a6"
+   ],
+   [
+    "khong-dung-nap-lactose:a13"
    ]
   ],
   "differential": [
@@ -176,5 +187,107 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi không dung nạp lactose",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đầy hơi, đau bụng, tiêu chảy 30 phút đến 2 giờ sau khi ăn",
+     "c": [
+      "khong-dung-nap-lactose:ab53180",
+      "khong-dung-nap-lactose:a4"
+     ]
+    },
+    {
+     "t": "Bỏ lactose thì hết, ăn lại thì tái diễn?",
+     "c": [
+      "khong-dung-nap-lactose:a6",
+      "khong-dung-nap-lactose:a7"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Ủng hộ chẩn đoán",
+         "c": [
+          "khong-dung-nap-lactose:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt ruột kích thích, celiac, bệnh ruột viêm",
+         "c": [
+          "khong-dung-nap-lactose:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghiệm pháp hơi thở với lactose: không xâm lấn, độ nhạy cao",
+     "c": [
+      "khong-dung-nap-lactose:a13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Ăn uống khi không dung nạp lactose",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nguyên phát hay thứ phát?",
+     "c": [
+      "khong-dung-nap-lactose:a9",
+      "khong-dung-nap-lactose:a8"
+     ],
+     "if": [
+      {
+       "a": "Thứ phát",
+       "then": [
+        {
+         "t": "Điều trị bệnh gây ra",
+         "c": [
+          "khong-dung-nap-lactose:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Khác",
+       "then": [
+        {
+         "t": "Hiếm khi phải bỏ hoàn toàn: đa số dung nạp tới 15 g mỗi ngày",
+         "c": [
+          "khong-dung-nap-lactose:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh kiêng khem không cần thiết: có thể thiếu calci và vitamin D",
+     "c": [
+      "khong-dung-nap-lactose:a12"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

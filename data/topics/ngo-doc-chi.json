@@ -925,6 +925,53 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị ngộ độc chì",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Quan trọng nhất: tìm và loại bỏ nguồn chì khỏi môi trường của trẻ",
+     "c": [
+      "ngo-doc-chi:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tình huống?",
+     "c": [
+      "ngo-doc-chi:a13",
+      "ngo-doc-chi:vn40"
+     ],
+     "if": [
+      {
+       "a": "Nuốt lượng lớn",
+       "then": [
+        {
+         "t": "Rửa toàn bộ ruột có thể cần",
+         "c": [
+          "ngo-doc-chi:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chì máu tăng",
+       "then": [
+        {
+         "t": "Thuốc gắp chì theo nồng độ chì máu, tuổi và triệu chứng (câu trích không nêu liều)",
+         "c": [
+          "ngo-doc-chi:vn40"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

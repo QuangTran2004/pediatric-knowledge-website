@@ -200,5 +200,136 @@
    "to": 346
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mạch vỏ não trán và dưới vỏ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiền sử gia đình ở khoảng 52%",
+     "c": [
+      "hoi-chung-tourette:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Mạch nối vỏ não trán và cấu trúc dưới vỏ",
+     "c": [
+      "hoi-chung-tourette:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Cảm giác thôi thúc báo trước",
+     "c": [
+      "hoi-chung-tourette:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Động tác hoặc âm thanh, rồi nhẹ nhõm",
+     "c": [
+      "hoi-chung-tourette:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Tự gây thương tích, ảnh hưởng tâm lý xã hội",
+     "c": [
+      "hoi-chung-tourette:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào cần điều trị tic",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khẳng định chẩn đoán để gia đình yên tâm",
+     "c": [
+      "hoi-chung-tourette:a9"
+     ]
+    },
+    {
+     "t": "Tic gây đau, chấn thương, cản trở học tập, sinh hoạt?",
+     "c": [
+      "hoi-chung-tourette:ab313356"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không cần điều trị",
+         "c": [
+          "hoi-chung-tourette:ab313356"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dùng thuốc hoặc trị liệu hành vi",
+         "c": [
+          "hoi-chung-tourette:ab313356"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cùng ra quyết định với gia đình, xem bệnh kèm theo",
+     "c": [
+      "hoi-chung-tourette:a8"
+     ]
+    },
+    {
+     "t": "Hướng dẫn giáo viên và người chăm sóc",
+     "c": [
+      "hoi-chung-tourette:ab31337"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

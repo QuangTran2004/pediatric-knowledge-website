@@ -331,6 +331,121 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "LDL không vào được tế bào",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Khiếm khuyết thụ thể LDL, apoB hoặc PCSK9",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "LDL bình thường gắn thụ thể rồi vào tế bào",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "LDL-C tăng từ ngay sau sinh",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Mảng xơ vữa ở động mạch từ tuổi nhỏ",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "U vàng ở gân Achilles, gân bàn tay",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:ab46291"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Kín đáo, không biểu hiện nhiều năm",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:vc9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Biến chứng tim mạch",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:vc9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Đồng hợp tử: khó sống quá 30 tuổi nếu không điều trị đặc biệt",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

@@ -254,5 +254,85 @@
    "to": 98
   }
  ],
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng can thiệp theo kiểu lệch khớp cắn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khớp cắn lý tưởng: cắn chìa 1–2 mm, cắn phủ 1–2 mm",
+     "c": [
+      "lech-khop-can:a4"
+     ]
+    },
+    {
+     "t": "Chuyển bác sĩ chỉnh nha khi có thể ảnh hưởng sức khỏe răng miệng",
+     "c": [
+      "lech-khop-can:a5"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Phim sọ nghiêng và phim toàn cảnh",
+     "c": [
+      "lech-khop-can:a11"
+     ]
+    },
+    {
+     "t": "Kiểu lệch?",
+     "c": [
+      "lech-khop-can:a6",
+      "lech-khop-can:a13",
+      "lech-khop-can:a14"
+     ],
+     "if": [
+      {
+       "a": "Vòm hẹp, răng chen chúc",
+       "then": [
+        {
+         "t": "Khí cụ nong hàm; hiệu quả nhất trước khi xương hàm trên liền",
+         "c": [
+          "lech-khop-can:a6",
+          "lech-khop-can:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Cắn chéo",
+       "then": [
+        {
+         "t": "Giải phóng điểm cản trở hoặc nong rộng hàm",
+         "c": [
+          "lech-khop-can:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Loại II do hàm trên, còn tăng trưởng",
+       "then": [
+        {
+         "t": "Có thể dùng khí cụ ngoài mặt",
+         "c": [
+          "lech-khop-can:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại bỏ thói quen xấu gây lệch lạc răng",
+     "c": [
+      "lech-khop-can:vb69"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-26"
 }

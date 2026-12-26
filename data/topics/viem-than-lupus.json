@@ -213,5 +213,78 @@
    "to": 69
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ lupus nghi viêm thận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giai đoạn sớm thường không có triệu chứng",
+     "c": [
+      "viem-than-lupus:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nước tiểu: protein, đái máu vi thể, trụ hồng cầu; creatinin",
+     "c": [
+      "viem-than-lupus:a7",
+      "viem-than-lupus:ab29928"
+     ]
+    },
+    {
+     "t": "C3, C4 thường thấp; kháng thể kháng dsDNA",
+     "c": [
+      "viem-than-lupus:a6"
+     ]
+    },
+    {
+     "t": "Hội chứng thận hư đơn thuần?",
+     "c": [
+      "viem-than-lupus:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Gợi ý thể màng hoặc bệnh tế bào chân lồi",
+         "c": [
+          "viem-than-lupus:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt tổn thương thận do thuốc, viêm ống thận mô kẽ",
+         "c": [
+          "viem-than-lupus:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại mô bệnh học là căn cứ chính để điều trị",
+     "c": [
+      "viem-than-lupus:a9"
+     ]
+    },
+    {
+     "t": "Hydroxychloroquin trừ khi chống chỉ định, kèm khám mắt định kỳ (câu trích không nêu liều)",
+     "c": [
+      "viem-than-lupus:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -209,5 +209,91 @@
    "to": 179
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cột sống không khép kín",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ống thần kinh phát triển không hoàn toàn",
+     "c": [
+      "nut-dot-song:ab46910"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Thành phần sau của cột sống không khép, ngày 17–30 thai kỳ",
+     "c": [
+      "nut-dot-song:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Rối loạn chức năng bàng quang và ruột",
+     "c": [
+      "nut-dot-song:a11"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn tiết niệu, khoảng 48%",
+     "c": [
+      "nut-dot-song:a12"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Suy thận, 6%",
+     "c": [
+      "nut-dot-song:a12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn huyết từ đường tiết niệu",
+     "c": [
+      "nut-dot-song:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -178,5 +178,141 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ nghi bàng quang thần kinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi triệu chứng tiết niệu và thần kinh",
+     "c": [
+      "bang-quang-than-kinh:a3"
+     ]
+    },
+    {
+     "t": "Que thử nước tiểu?",
+     "c": [
+      "bang-quang-than-kinh:a4",
+      "bang-quang-than-kinh:a5"
+     ],
+     "if": [
+      {
+       "a": "Âm tính",
+       "then": [
+        {
+         "t": "Gần như loại trừ nhiễm khuẩn tiết niệu, 98%",
+         "c": [
+          "bang-quang-than-kinh:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dương tính",
+       "then": [
+        {
+         "t": "Chỉ đúng 50%",
+         "c": [
+          "bang-quang-than-kinh:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đo nước tiểu tồn dư, ưu tiên bằng siêu âm; nhật ký đi tiểu 24 giờ",
+     "c": [
+      "bang-quang-than-kinh:a6"
+     ]
+    },
+    {
+     "t": "Niệu động học càng sớm càng tốt, tốt nhất có ghi hình",
+     "c": [
+      "bang-quang-than-kinh:a11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất phối hợp giữa bàng quang và cơ thắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tổn thương tủy sống, bại não, chấn thương sọ não",
+     "c": [
+      "bang-quang-than-kinh:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Rối loạn cơ thành bàng quang",
+     "c": [
+      "bang-quang-than-kinh:ab94529"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Rối loạn cơ thắt niệu đạo",
+     "c": [
+      "bang-quang-than-kinh:ab94529"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Rối loạn chức năng bàng quang",
+     "c": [
+      "bang-quang-than-kinh:ab94529"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Tổn thương bàng quang lâu dài, ảnh hưởng đường tiết niệu trên",
+     "c": [
+      "bang-quang-than-kinh:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -450,6 +450,119 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chỏm xương đùi mất mạch nuôi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền, môi trường, tải trọng cơ học",
+     "c": [
+      "benh-legg-calve-perthes:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tăng đông",
+     "c": [
+      "benh-legg-calve-perthes:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Mạch nuôi chỏm xương đùi bị gián đoạn",
+     "c": [
+      "benh-legg-calve-perthes:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Chỏm hoại tử",
+     "c": [
+      "benh-legg-calve-perthes:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tiêu xương rồi tái cốt hóa",
+     "c": [
+      "benh-legg-calve-perthes:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Khập khiễng ít đau; đau có thể ở gối",
+     "c": [
+      "benh-legg-calve-perthes:a6",
+      "benh-legg-calve-perthes:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Hạn chế dạng và xoay trong",
+     "c": [
+      "benh-legg-calve-perthes:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Chỏm to, dẹt, bán trật ra ngoài",
+     "c": [
+      "benh-legg-calve-perthes:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

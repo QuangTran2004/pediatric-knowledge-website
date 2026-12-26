@@ -193,5 +193,217 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mật quá bão hòa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chất trong mật vượt giới hạn hòa tan",
+     "c": [
+      "soi-mat:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tinh thể kết tủa trong chất nhầy túi mật",
+     "c": [
+      "soi-mat:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Bùn mật, rồi sỏi lớn",
+     "c": [
+      "soi-mat:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Cơn đau quặn mật sau ăn",
+     "c": [
+      "soi-mat:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Đau liên tục tăng dần: viêm túi mật cấp",
+     "c": [
+      "soi-mat:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Sỏi kẹt ống mật chủ",
+     "c": [
+      "soi-mat:a12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Vàng da, viêm tụy, viêm đường mật",
+     "c": [
+      "soi-mat:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi sỏi mật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kiểu đau?",
+     "c": [
+      "soi-mat:a3",
+      "soi-mat:a4"
+     ],
+     "if": [
+      {
+       "a": "Từng cơn sau ăn, lan ra lưng hoặc bả vai",
+       "then": [
+        {
+         "t": "Cơn đau quặn mật",
+         "c": [
+          "soi-mat:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Liên tục, tăng dần",
+       "then": [
+        {
+         "t": "Gợi ý viêm túi mật cấp",
+         "c": [
+          "soi-mat:a4"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm hạ sườn phải: phát hiện sỏi từ 2 mm",
+     "c": [
+      "soi-mat:a5"
+     ]
+    },
+    {
+     "t": "Chỉ khoảng 10% sỏi thấy được trên X-quang",
+     "c": [
+      "soi-mat:a6"
+     ]
+    },
+    {
+     "t": "Vàng da, viêm tụy: sỏi kẹt ống mật chủ",
+     "c": [
+      "soi-mat:a12"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng xử trí sỏi mật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tình huống?",
+     "c": [
+      "soi-mat:a9",
+      "soi-mat:a10",
+      "soi-mat:a11"
+     ],
+     "if": [
+      {
+       "a": "Cơn đau quặn mật",
+       "then": [
+        {
+         "t": "Ăn ít mỡ, chống nôn, giảm đau",
+         "c": [
+          "soi-mat:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đau tái diễn",
+       "then": [
+        {
+         "t": "Cắt túi mật nội soi có chuẩn bị",
+         "c": [
+          "soi-mat:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đau dữ dội hoặc không ăn uống được",
+       "then": [
+        {
+         "t": "Nhập viện, mổ sớm hơn",
+         "c": [
+          "soi-mat:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

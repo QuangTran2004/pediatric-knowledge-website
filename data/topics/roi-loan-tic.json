@@ -342,6 +342,152 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mạch vỏ não trán và dưới vỏ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiền sử gia đình ở khoảng 52%",
+     "c": [
+      "roi-loan-tic:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Mạch nối vỏ não trán với cấu trúc dưới vỏ; dopamin có vai trò",
+     "c": [
+      "roi-loan-tic:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Cảm giác thôi thúc báo trước",
+     "c": [
+      "roi-loan-tic:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Động tác tic, rồi nhẹ nhõm",
+     "c": [
+      "roi-loan-tic:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Khó kìm nén hơn khi lo lắng",
+     "c": [
+      "roi-loan-tic:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Giảm dần trong tuổi vị thành niên",
+     "c": [
+      "roi-loan-tic:a13"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tự gây thương tích, ảnh hưởng tâm lý xã hội",
+     "c": [
+      "roi-loan-tic:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào cần điều trị rối loạn tic",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức ảnh hưởng?",
+     "c": [
+      "roi-loan-tic:ab31335",
+      "roi-loan-tic:a11"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ, ít ảnh hưởng sinh hoạt",
+       "then": [
+        {
+         "t": "Không cần điều trị, theo dõi",
+         "c": [
+          "roi-loan-tic:ab31335",
+          "roi-loan-tic:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ảnh hưởng nhiều",
+       "then": [
+        {
+         "t": "Can thiệp hành vi toàn diện, thuốc",
+         "c": [
+          "roi-loan-tic:a11"
+         ]
+        },
+        {
+         "t": "Dùng haloperidol: theo dõi loạn động cấp, giả parkinson, loạn động muộn",
+         "c": [
+          "roi-loan-tic:vn46"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

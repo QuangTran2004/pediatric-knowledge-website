@@ -235,5 +235,203 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Sán sống trong đường mật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn cá chưa nấu chín như gỏi cá",
+     "c": [
+      "san-la-gan-nho:vny4_17"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Clonorchis sinensis, Opisthorchis",
+     "c": [
+      "san-la-gan-nho:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Chất tiết của sán gây viêm",
+     "c": [
+      "san-la-gan-nho:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Xơ quanh đường mật, đường mật dày",
+     "c": [
+      "san-la-gan-nho:a3",
+      "san-la-gan-nho:vny4_45"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Triệu chứng sớm sau 10–30 ngày",
+     "c": [
+      "san-la-gan-nho:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tắc mật, xơ gan",
+     "c": [
+      "san-la-gan-nho:vny4_45"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Ung thư đường mật",
+     "c": [
+      "san-la-gan-nho:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi nhiễm sán lá gan nhỏ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Gợi ý từ đâu?",
+     "c": [
+      "san-la-gan-nho:a6",
+      "san-la-gan-nho:a7"
+     ],
+     "if": [
+      {
+       "a": "Ăn cá sống",
+       "then": [
+        {
+         "t": "Buồn nôn, mệt, chán ăn, đau bụng",
+         "c": [
+          "san-la-gan-nho:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ở vùng lưu hành",
+       "then": [
+        {
+         "t": "Vàng da, viêm túi mật, viêm đường mật, áp xe gan",
+         "c": [
+          "san-la-gan-nho:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm phân: trứng có nắp xác định chẩn đoán",
+     "c": [
+      "san-la-gan-nho:a8"
+     ]
+    },
+    {
+     "t": "Siêu âm: đường mật giãn, thành dày, túi mật to",
+     "c": [
+      "san-la-gan-nho:vny4_49"
+     ]
+    },
+    {
+     "t": "Phân biệt viêm gan cấp, sỏi ống mật chủ, ung thư đường mật",
+     "c": [
+      "san-la-gan-nho:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thuoc",
+   "kind": "TREATMENT",
+   "title": "Praziquantel (Bộ Y tế và WHO)",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Theo nguồn nào?",
+     "c": [
+      "san-la-gan-nho:vny4_70_71",
+      "san-la-gan-nho:a10"
+     ],
+     "if": [
+      {
+       "a": "Bộ Y tế, trẻ từ 4 tuổi",
+       "then": [
+        {
+         "t": "Praziquantel 75 mg/kg chia 3 lần, uống trong một ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "san-la-gan-nho:vny4_70_71"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "WHO",
+       "then": [
+        {
+         "t": "25 mg/kg, 3 lần mỗi ngày trong 2–3 ngày, hoặc 40 mg/kg liều duy nhất (nguồn không nêu liều tối đa)",
+         "c": [
+          "san-la-gan-nho:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

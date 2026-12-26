@@ -172,5 +172,163 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tam chứng Virchow",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tổn thương thành mạch",
+     "c": [
+      "huyet-khoi-tinh-mach:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Rối loạn dòng chảy",
+     "c": [
+      "huyet-khoi-tinh-mach:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Tăng đông",
+     "c": [
+      "huyet-khoi-tinh-mach:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Huyết khối tĩnh mạch, lan dần lên gốc chi",
+     "c": [
+      "huyet-khoi-tinh-mach:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sưng to, tím chi",
+     "c": [
+      "huyet-khoi-tinh-mach:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Thuyên tắc phổi",
+     "c": [
+      "huyet-khoi-tinh-mach:a9",
+      "huyet-khoi-tinh-mach:ab95309"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Hội chứng sau huyết khối",
+     "c": [
+      "huyet-khoi-tinh-mach:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sưng một chi nghi huyết khối",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Từ không triệu chứng tới sưng to, tím, đe dọa hoại tử",
+     "c": [
+      "huyet-khoi-tinh-mach:a4"
+     ]
+    },
+    {
+     "t": "Tìm yếu tố: tổn thương thành mạch, dòng chảy, tăng đông",
+     "c": [
+      "huyet-khoi-tinh-mach:a3"
+     ]
+    },
+    {
+     "t": "Bệnh cảnh gợi ý bệnh khác?",
+     "c": [
+      "huyet-khoi-tinh-mach:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Viêm mô tế bào, viêm tĩnh mạch nông, chấn thương, vỡ kén Baker",
+         "c": [
+          "huyet-khoi-tinh-mach:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chẩn đoán và điều trị sớm để phòng thuyên tắc phổi",
+         "c": [
+          "huyet-khoi-tinh-mach:ab95309"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Huyết khối càng lên gốc chi, triệu chứng càng nặng",
+     "c": [
+      "huyet-khoi-tinh-mach:a5"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

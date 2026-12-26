@@ -216,5 +216,217 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Một thuốc, nhiều thụ thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Trẻ nhỏ uống nhầm; khoảng điều trị hẹp",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a1",
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ức chế thụ thể α1",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Ức chế kênh kali của tim",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Kháng cholinergic",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giãn mạch, tụt huyết áp, nhịp nhanh phản xạ",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "QT kéo dài",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Giãn đồng tử, bí đái, da khô, giảm nhu động ruột",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Kích động, lú lẫn, ngủ gà",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Xoắn đỉnh, độc tính nặng trên tim",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a4",
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a13"
+     ]
+    },
+    {
+     "id": "j",
+     "role": "outcome",
+     "t": "Co giật",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "j",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc thuốc chống trầm cảm ba vòng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ổn định ngay đường thở, hô hấp, tuần hoàn",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi tên thuốc, lượng uống, thời điểm uống, thuốc dùng kèm",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a5"
+     ]
+    },
+    {
+     "t": "Đường thở đã được bảo vệ và không nôn?",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a12"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Có thể dùng than hoạt, hiệu quả nhất trong 2 giờ đầu",
+         "c": [
+          "ngo-doc-thuoc-chong-tram-cam-ba-vong:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Không dùng than hoạt",
+         "c": [
+          "ngo-doc-thuoc-chong-tram-cam-ba-vong:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phòng toan máu: toan làm thuốc gắn nhiều hơn vào kênh natri của tim",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đe dọa tính mạng, không đáp ứng điều trị chuẩn: cân nhắc nhũ tương lipid",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a16"
+     ]
+    },
+    {
+     "t": "Không khuyến cáo lọc máu",
+     "c": [
+      "ngo-doc-thuoc-chong-tram-cam-ba-vong:a15"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

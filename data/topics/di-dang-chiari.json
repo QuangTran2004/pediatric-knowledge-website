@@ -290,6 +290,186 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tiểu não tụt qua lỗ chẩm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dị tật ống thần kinh xảy ra trước (thể kèm thoát vị tủy – màng tủy)",
+     "c": [
+      "di-dang-chiari:a1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Typ 1: hạnh nhân tiểu não tụt xuống",
+     "c": [
+      "di-dang-chiari:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Chèn ép cấu trúc thần kinh ở lỗ chẩm",
+     "c": [
+      "di-dang-chiari:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Cản trở lưu thông dịch não tủy",
+     "c": [
+      "di-dang-chiari:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Typ 2: rối loạn thân não, dây thần kinh sọ thấp",
+     "c": [
+      "di-dang-chiari:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau đầu vùng chẩm, đau khi ho",
+     "c": [
+      "di-dang-chiari:a3",
+      "di-dang-chiari:ab94968"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Rối loạn hô hấp khi ngủ, dấu thần kinh khu trú",
+     "c": [
+      "di-dang-chiari:ab94968"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Vẹo cột sống",
+     "c": [
+      "di-dang-chiari:ab94968"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Khó mút, khó nuốt",
+     "c": [
+      "di-dang-chiari:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị theo typ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Typ và triệu chứng?",
+     "c": [
+      "di-dang-chiari:a8",
+      "di-dang-chiari:a13",
+      "di-dang-chiari:a14"
+     ],
+     "if": [
+      {
+       "a": "Phát hiện tình cờ, không triệu chứng",
+       "then": [
+        {
+         "t": "Điều trị bảo tồn",
+         "c": [
+          "di-dang-chiari:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Typ I kèm vẹo cột sống",
+       "then": [
+        {
+         "t": "Giải ép kèm tạo hình màng cứng trước tuổi dậy thì",
+         "c": [
+          "di-dang-chiari:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Typ II có triệu chứng",
+       "then": [
+        {
+         "t": "Khẩn trương giải ép nếu não úng thủy không mất bù",
+         "c": [
+          "di-dang-chiari:a14",
+          "di-dang-chiari:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Typ I có thể chơi thể thao vì nguy cơ nặng lên thấp",
+     "c": [
+      "di-dang-chiari:a15"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

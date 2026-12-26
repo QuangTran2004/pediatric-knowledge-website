@@ -204,5 +204,176 @@
    "to": 23
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tăng tác dụng ức chế của GABA",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống quá liều benzodiazepin",
+     "c": [
+      "ngo-doc-benzodiazepin:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Điều biến thụ thể GABA typ A",
+     "c": [
+      "ngo-doc-benzodiazepin:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ức chế thần kinh trung ương",
+     "c": [
+      "ngo-doc-benzodiazepin:a1",
+      "ngo-doc-benzodiazepin:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Thất điều: 90% ở trẻ em, trong bốn giờ sau uống",
+     "c": [
+      "ngo-doc-benzodiazepin:a3",
+      "ngo-doc-benzodiazepin:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Hôn mê yên tĩnh, thường không sâu",
+     "c": [
+      "ngo-doc-benzodiazepin:vn10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Suy hô hấp",
+     "c": [
+      "ngo-doc-benzodiazepin:vn10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Ngừng thở, viêm phổi hít",
+     "c": [
+      "ngo-doc-benzodiazepin:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc benzodiazepin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Theo dõi sát, điều trị hỗ trợ là chính",
+     "c": [
+      "ngo-doc-benzodiazepin:rkben1"
+     ]
+    },
+    {
+     "t": "Hôn mê sâu phải thở máy?",
+     "c": [
+      "ngo-doc-benzodiazepin:rkben0"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ức chế thần kinh trung ương nhẹ đến vừa: phù hợp ngộ độc đơn thuần",
+         "c": [
+          "ngo-doc-benzodiazepin:rkben0"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hiếm: tìm chất độc khác",
+         "c": [
+          "ngo-doc-benzodiazepin:rkben0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt rượu, opioid, hạ đường huyết, rối loạn natri máu, đột quỵ",
+     "c": [
+      "ngo-doc-benzodiazepin:a6"
+     ]
+    },
+    {
+     "t": "Than hoạt, lọc máu, rửa toàn bộ ruột không có vai trò",
+     "c": [
+      "ngo-doc-benzodiazepin:a7"
+     ]
+    },
+    {
+     "t": "Flumazenil chỉ dùng trong một số tình huống hạn chế",
+     "c": [
+      "ngo-doc-benzodiazepin:a8"
+     ]
+    },
+    {
+     "t": "Trường hợp cố ý: đánh giá sức khỏe tâm thần",
+     "c": [
+      "ngo-doc-benzodiazepin:rkben2"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

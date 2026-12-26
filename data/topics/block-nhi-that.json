@@ -286,6 +286,91 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Dẫn truyền từ nhĩ xuống thất bị chậm hoặc cắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thuốc làm chậm dẫn truyền, rối loạn chuyển hóa",
+     "c": [
+      "block-nhi-that:a10"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bệnh tim bẩm sinh hoặc mắc phải",
+     "c": [
+      "block-nhi-that:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Dẫn truyền chậm, hay gặp nhất ở nút nhĩ thất",
+     "c": [
+      "block-nhi-that:a3",
+      "block-nhi-that:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Độ I: hầu như không có triệu chứng",
+     "c": [
+      "block-nhi-that:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Độ III: giảm cung lượng tim và tưới máu",
+     "c": [
+      "block-nhi-that:a13"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Mệt, khó thở, tiền ngất hoặc ngất",
+     "c": [
+      "block-nhi-that:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

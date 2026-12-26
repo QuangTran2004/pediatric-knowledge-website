@@ -567,6 +567,116 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Khi ống động mạch đóng lại",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hẹp hoặc teo van động mạch chủ trong bào thai",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tim trái thiểu sản",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tưới máu toàn thân phụ thuộc ống động mạch",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Sức cản mạch phổi giảm, máu dồn lên phổi",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Ống động mạch bắt đầu đóng",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm tưới máu toàn thân",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Bú kém, li bì, tím trong vài ngày đầu",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Sốc tim, nhiễm toan, suy đa tạng",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

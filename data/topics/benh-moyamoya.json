@@ -467,6 +467,105 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mạch cảnh hẹp dần, mạch nhỏ mọc bù",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Gen RNF213; hồng cầu hình liềm, Down, u xơ thần kinh typ 1",
+     "c": [
+      "benh-moyamoya:a4",
+      "benh-moyamoya:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Hẹp các nhánh của động mạch cảnh trong",
+     "c": [
+      "benh-moyamoya:a13"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thiếu máu não mạn",
+     "c": [
+      "benh-moyamoya:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Kích thích yếu tố tăng sinh mạch",
+     "c": [
+      "benh-moyamoya:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Cơn thiếu máu não thoáng qua, nhồi máu não",
+     "c": [
+      "benh-moyamoya:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Xuất huyết nội sọ",
+     "c": [
+      "benh-moyamoya:ab10764"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Giảm trí tuệ theo số lần đột quỵ",
+     "c": [
+      "benh-moyamoya:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "maybe"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

@@ -204,5 +204,209 @@
    "to": 41
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Khi khoảng 75% tuyến yên bị tổn thương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "U tuyến yên: 61%",
+     "c": [
+      "suy-tuyen-yen:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bệnh ở vùng dưới đồi",
+     "c": [
+      "suy-tuyen-yen:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Khoảng 75% tuyến yên bị tổn thương",
+     "c": [
+      "suy-tuyen-yen:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu một hoặc nhiều hormon",
+     "c": [
+      "suy-tuyen-yen:vnia_1_2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Kín đáo, mệt mỏi",
+     "c": [
+      "suy-tuyen-yen:vnia_1_2",
+      "suy-tuyen-yen:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thiếu hormon tăng trưởng: chậm lớn, thấp lùn",
+     "c": [
+      "suy-tuyen-yen:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi suy tuyến yên",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Triệu chứng kín đáo: chú ý phát hiện sớm",
+     "c": [
+      "suy-tuyen-yen:ab205310"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chậm lớn, thấp lùn khi thiếu hormon tăng trưởng",
+     "c": [
+      "suy-tuyen-yen:a5"
+     ]
+    },
+    {
+     "t": "Đo hormon tuyến yên và hormon tuyến đích",
+     "c": [
+      "suy-tuyen-yen:a6"
+     ]
+    },
+    {
+     "t": "Hormon tuyến đích thấp?",
+     "c": [
+      "suy-tuyen-yen:a8"
+     ],
+     "if": [
+      {
+       "a": "Thấp, hormon tuyến yên bình thường",
+       "then": [
+        {
+         "t": "Dễ bị bỏ sót chẩn đoán",
+         "c": [
+          "suy-tuyen-yen:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Kết quả nền chưa rõ",
+       "then": [
+        {
+         "t": "Nồng độ đổi theo giờ, theo nhịp tiết: kết quả nền không luôn đủ",
+         "c": [
+          "suy-tuyen-yen:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Bù hormon và theo dõi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị nguyên nhân, trong đó cắt bỏ khối u là quan trọng",
+     "c": [
+      "suy-tuyen-yen:a9"
+     ]
+    },
+    {
+     "t": "Hormon bù?",
+     "c": [
+      "suy-tuyen-yen:a10",
+      "suy-tuyen-yen:vnia_185",
+      "suy-tuyen-yen:vnia_195"
+     ],
+     "if": [
+      {
+       "a": "Hormon tăng trưởng",
+       "then": [
+        {
+         "t": "Chỉnh liều theo IGF-1 (câu trích không nêu liều)",
+         "c": [
+          "suy-tuyen-yen:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Glucocorticoid",
+       "then": [
+        {
+         "t": "Đái nhiều: có thể lộ đái tháo nhạt trung ương",
+         "c": [
+          "suy-tuyen-yen:vnia_185"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "L-thyroxin",
+       "then": [
+        {
+         "t": "Không dùng TSH để đánh giá liều đã đủ",
+         "c": [
+          "suy-tuyen-yen:vnia_195"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

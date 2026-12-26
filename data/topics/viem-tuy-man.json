@@ -222,5 +222,129 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm tụy mạn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chủ động nghĩ tới khi trẻ đau bụng mạn tính",
+     "c": [
+      "viem-tuy-man:a15"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đau kéo dài xen khoảng không đau, có thể đỡ khi cúi ra trước",
+     "c": [
+      "viem-tuy-man:a4",
+      "viem-tuy-man:a5"
+     ]
+    },
+    {
+     "t": "Amylase, lipase, glucose, IgG4, triglycerid, vitamin A, D, K, B12",
+     "c": [
+      "viem-tuy-man:a7"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ, tốt nhất có kích thích bằng secretin",
+     "c": [
+      "viem-tuy-man:a16"
+     ]
+    },
+    {
+     "t": "Còn phân mỡ dù trên 10 000 đơn vị lipase/kg/ngày?",
+     "c": [
+      "viem-tuy-man:a8"
+     ],
+     "if": [
+      {
+       "a": "Còn",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân khác",
+         "c": [
+          "viem-tuy-man:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hết",
+       "then": [
+        {
+         "t": "Tiếp tục kiểm soát đau và cải thiện hấp thu",
+         "c": [
+          "viem-tuy-man:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị viêm tụy mạn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu chính: kiểm soát đau và cải thiện hấp thu",
+     "c": [
+      "viem-tuy-man:a9"
+     ]
+    },
+    {
+     "t": "Vấn đề?",
+     "c": [
+      "viem-tuy-man:a10",
+      "viem-tuy-man:a11"
+     ],
+     "if": [
+      {
+       "a": "Kém hấp thu, nhũ nhi",
+       "then": [
+        {
+         "t": "2 000–4 000 đơn vị lipase cho mỗi 120 mL sữa (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-tuy-man:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Kém hấp thu, dưới 4 tuổi",
+       "then": [
+        {
+         "t": "1 000 đơn vị lipase/kg mỗi bữa (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-tuy-man:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sỏi tụy gây tắc",
+       "then": [
+        {
+         "t": "Lấy bằng rọ",
+         "c": [
+          "viem-tuy-man:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

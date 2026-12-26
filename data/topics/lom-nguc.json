@@ -173,5 +173,112 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ lõm ngực",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có triệu chứng?",
+     "c": [
+      "lom-nguc:a4",
+      "lom-nguc:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đau ngực, hồi hộp, khó thở khi gắng sức",
+         "c": [
+          "lom-nguc:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Vẫn có thể ảnh hưởng tâm lý",
+         "c": [
+          "lom-nguc:a4",
+          "lom-nguc:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phim ngực nghiêng; cắt lớp vi tính cho chi tiết hơn",
+     "c": [
+      "lom-nguc:a6"
+     ]
+    },
+    {
+     "t": "Tìm hội chứng Ehlers-Danlos, Marfan, Noonan, vẹo cột sống",
+     "c": [
+      "lom-nguc:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào phẫu thuật lõm ngực",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có suy giảm chức năng tim phổi?",
+     "c": [
+      "lom-nguc:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phẫu thuật, thường hoãn tới sau giai đoạn lớn nhanh của dậy thì",
+         "c": [
+          "lom-nguc:a9",
+          "lom-nguc:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thẩm mỹ không phải chỉ định chính",
+         "c": [
+          "lom-nguc:a9"
+         ]
+        },
+        {
+         "t": "Chuông hút chân không: xét phẫu thuật nếu sau 6–12 tháng không kết quả",
+         "c": [
+          "lom-nguc:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi: có thể lõm nhiều hơn khi trẻ lớn",
+     "c": [
+      "lom-nguc:ab36685"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

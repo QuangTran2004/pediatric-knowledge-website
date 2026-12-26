@@ -156,5 +156,67 @@
    "to": 91
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí tăng triglycerid nặng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tăng nặng phải hạ bằng lối sống và thuốc vì nguy cơ viêm tụy (câu trích không nêu liều)",
+     "c": [
+      "tang-triglycerid-mau:ab37562"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đã viêm tụy?",
+     "c": [
+      "tang-triglycerid-mau:a7",
+      "tang-triglycerid-mau:a9"
+     ],
+     "if": [
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Truyền dịch, cho ruột nghỉ",
+         "c": [
+          "tang-triglycerid-mau:a7"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Triglycerid rất cao: lọc huyết tương có hiệu quả",
+         "c": [
+          "tang-triglycerid-mau:a8"
+         ]
+        },
+        {
+         "t": "Sau đợt viêm tụy: hạ xuống dưới 500 mg/dL",
+         "c": [
+          "tang-triglycerid-mau:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân thứ phát: hội chứng chuyển hóa, nội tiết, thuốc",
+         "c": [
+          "tang-triglycerid-mau:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

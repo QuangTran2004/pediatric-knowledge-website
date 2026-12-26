@@ -190,5 +190,237 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kích thích hô hấp và ty thể mất hiệu quả",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống quá liều salicylat",
+     "c": [
+      "ngo-doc-salicylat:rksal0"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Kích thích trực tiếp hành não",
+     "c": [
+      "ngo-doc-salicylat:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tách rời phosphoryl oxy hóa ở ty thể",
+     "c": [
+      "ngo-doc-salicylat:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng thông khí, kiềm hô hấp",
+     "c": [
+      "ngo-doc-salicylat:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ban đầu rất ít triệu chứng; nặng rõ sau 6–12 giờ",
+     "c": [
+      "ngo-doc-salicylat:rksal0"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Bệnh não, co giật, hôn mê",
+     "c": [
+      "ngo-doc-salicylat:a11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Ngừng thở, viêm phổi hít",
+     "c": [
+      "ngo-doc-salicylat:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ uống salicylat",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi thời điểm uống, lượng uống, dạng thuốc",
+     "c": [
+      "ngo-doc-salicylat:a3"
+     ]
+    },
+    {
+     "t": "Ban đầu có thể rất ít triệu chứng; nặng rõ sau 6–12 giờ",
+     "c": [
+      "ngo-doc-salicylat:rksal0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cần đo gì?",
+     "c": [
+      "ngo-doc-salicylat:a5",
+      "ngo-doc-salicylat:a6",
+      "ngo-doc-salicylat:a7"
+     ],
+     "if": [
+      {
+       "a": "Nồng độ salicylat",
+       "then": [
+        {
+         "t": "Đo nhiều lần vì hấp thu rất thay đổi",
+         "c": [
+          "ngo-doc-salicylat:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nồng độ paracetamol",
+       "then": [
+        {
+         "t": "Có thể nhầm chất đã uống",
+         "c": [
+          "ngo-doc-salicylat:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Xét nghiệm chung",
+       "then": [
+        {
+         "t": "Điện giải, khí máu, men gan, lactat, đông máu",
+         "c": [
+          "ngo-doc-salicylat:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt nhiễm khuẩn huyết, ngộ độc cafein, ethylen glycol, sắt",
+     "c": [
+      "ngo-doc-salicylat:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc salicylat",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bù dịch: thiếu dịch do tăng thông khí, sốt, tăng chuyển hóa",
+     "c": [
+      "ngo-doc-salicylat:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Dịch có dextrose, natri bicarbonat, bổ sung kali khi hạ kali (câu trích không nêu liều)",
+     "c": [
+      "ngo-doc-salicylat:a10"
+     ]
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "ngo-doc-salicylat:rksal2",
+      "ngo-doc-salicylat:rksal0"
+     ],
+     "if": [
+      {
+       "a": "Vừa đến nặng",
+       "then": [
+        {
+         "t": "Than hoạt, kiềm hóa nước tiểu sớm, có hoặc không kèm lọc máu",
+         "c": [
+          "ngo-doc-salicylat:rksal2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Ít triệu chứng lúc đầu",
+       "then": [
+        {
+         "t": "Ngộ độc nặng chỉ rõ sau 6–12 giờ",
+         "c": [
+          "ngo-doc-salicylat:rksal0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ có thể nặng lên khi nồng độ máu giảm",
+     "c": [
+      "ngo-doc-salicylat:rksal1"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

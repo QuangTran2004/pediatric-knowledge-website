@@ -110,7 +110,7 @@ if (!process.argv.includes("--skip-dist")) {
   for (const t of topics) {
     const f = ["benh", "chu-de"].map((k) => path.join(DIST, k, t.slug, "index.html")).find(existsSync); if (!f) { bad("chủ đề không có trang", t.slug); continue; }
     if (!t.claims?.length) continue; const h = readFileSync(f, "utf8"), text = plain(h), refs = (h.match(/<ol class="refs">[\s\S]*?<\/ol>/) ?? [""])[0];
-    for (const c of t.claims) if (text.includes(c.text.trim())) shown++; else bad("phát biểu không có trên trang", c.key);
+    for (const c of t.claims) if (text.replaceAll("\u00a0", " ").includes(c.text.trim().replaceAll("\u00a0", " "))) shown++; else bad("phát biểu không có trên trang", c.key);
     for (const g of t.figures ?? []) if (!h.includes(`<figure class="algo${g.kind === "MECHANISM" ? " mech" : ""}" id="hinh-${g.id}" data-kind="`) || !listed.includes(`/${t.slug}/#hinh-${g.id}"`)) bad("lưu đồ không có trên trang bài hoặc trong danh mục", `${t.slug}/${g.id}`);
     const n = new Set(t.claims.map((c) => c.doc)).size, m = (refs.match(/<li id="tl-/g) ?? []).length; if (m < n) bad("danh mục tài liệu tham khảo thiếu", `${t.slug}: ${m}/${n}`);
   }

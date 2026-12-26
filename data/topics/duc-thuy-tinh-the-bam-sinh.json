@@ -370,6 +370,103 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thủy tinh thể mờ đục và thị lực",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen di truyền",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tổn thương trong thời kỳ phát triển",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Hội chứng toàn thân",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thủy tinh thể vốn trong suốt bị mờ đục",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đồng tử trắng, lác",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:ab34463"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm thị lực",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Nhược thị không hồi phục nếu can thiệp muộn",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:ab34462"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

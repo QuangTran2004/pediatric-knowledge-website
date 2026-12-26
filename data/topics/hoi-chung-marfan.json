@@ -898,6 +898,177 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Fibrillin-1 bất thường",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen FBN1; 25% mới phát sinh",
+     "c": [
+      "hoi-chung-marfan:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Fibrillin-1, thành phần chính của sợi chun, bất thường",
+     "c": [
+      "hoi-chung-marfan:a3",
+      "hoi-chung-marfan:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "TGF-beta mất điều hòa, hoạt hóa metalloproteinase",
+     "c": [
+      "hoi-chung-marfan:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thành động mạch chủ yếu, giãn phình",
+     "c": [
+      "hoi-chung-marfan:a4",
+      "hoi-chung-marfan:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Chi dài, ngón tay dài, vẹo cột sống",
+     "c": [
+      "hoi-chung-marfan:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Lệch thủy tinh thể",
+     "c": [
+      "hoi-chung-marfan:a12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bóc tách động mạch chủ",
+     "c": [
+      "hoi-chung-marfan:a12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Trẻ nhỏ: hở van hai lá, suy tim",
+     "c": [
+      "hoi-chung-marfan:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "theo-doi",
+   "kind": "TREATMENT",
+   "title": "Quản lý lâu dài hội chứng Marfan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhóm đa chuyên khoa: di truyền, tim mạch, mắt, chỉnh hình, phẫu thuật",
+     "c": [
+      "hoi-chung-marfan:ab15109"
+     ]
+    },
+    {
+     "t": "Thuốc chẹn beta, theo dõi không xâm lấn (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-marfan:a11"
+     ]
+    },
+    {
+     "t": "Cần tránh gì?",
+     "c": [
+      "hoi-chung-marfan:ab151031"
+     ],
+     "if": [
+      {
+       "a": "Vận động",
+       "then": [
+        {
+         "t": "Thể thao va chạm, thi đấu, gắng sức tĩnh",
+         "c": [
+          "hoi-chung-marfan:ab151031"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chất kích thích tim mạch",
+       "then": [
+        {
+         "t": "Thuốc co mạch chống ngạt mũi, nhiều cafein, triptan",
+         "c": [
+          "hoi-chung-marfan:ab151031"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sửa động mạch chủ có kế hoạch cải thiện nhiều tiên lượng",
+     "c": [
+      "hoi-chung-marfan:a11"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

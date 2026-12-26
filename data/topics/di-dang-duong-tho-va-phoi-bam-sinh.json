@@ -377,5 +377,189 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận dị dạng đường thở và phổi bẩm sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thường được chẩn đoán từ trước sinh",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:a5"
+     ]
+    },
+    {
+     "t": "Có triệu chứng sau sinh?",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:a6",
+      "di-dang-duong-tho-va-phoi-bam-sinh:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hỗ trợ hô hấp tại hồi sức sơ sinh",
+         "c": [
+          "di-dang-duong-tho-va-phoi-bam-sinh:a9"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "X-quang ngực trước",
+         "c": [
+          "di-dang-duong-tho-va-phoi-bam-sinh:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính phổi trước 3 tháng tuổi",
+         "c": [
+          "di-dang-duong-tho-va-phoi-bam-sinh:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt phổi biệt lập, nang phế quản, khí phế thũng thùy bẩm sinh",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng xử trí khi chưa có triệu chứng",
+   "for": "Trẻ sơ sinh, nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Các tổng quan hệ thống chưa thống nhất",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:a13"
+     ]
+    },
+    {
+     "t": "Chọn hướng nào?",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:a13",
+      "di-dang-duong-tho-va-phoi-bam-sinh:a14"
+     ],
+     "if": [
+      {
+       "a": "Theo dõi bảo tồn",
+       "then": [
+        {
+         "t": "Nguy cơ biến cố nặng thấp khi theo dõi trung hạn",
+         "c": [
+          "di-dang-duong-tho-va-phoi-bam-sinh:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Cắt chủ động",
+       "then": [
+        {
+         "t": "Lúc 6–12 tháng: giúp phổi bù trừ phát triển, giảm nhiễm trùng",
+         "c": [
+          "di-dang-duong-tho-va-phoi-bam-sinh:a10"
+         ]
+        },
+        {
+         "t": "Một tổng quan trước cho là an toàn, ngăn triệu chứng về sau",
+         "c": [
+          "di-dang-duong-tho-va-phoi-bam-sinh:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nang phổi hình thành từ thời kỳ phôi thai",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bất thường trong các giai đoạn hình thành phổi",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Nang ở phổi, mức độ tùy kích thước",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Không triệu chứng",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:ab91286"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Suy hô hấp sơ sinh nặng",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:ab91286"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Viêm phổi, tràn khí màng phổi trong những năm đầu",
+     "c": [
+      "di-dang-duong-tho-va-phoi-bam-sinh:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

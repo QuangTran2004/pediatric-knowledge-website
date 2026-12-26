@@ -525,6 +525,103 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Các con đường dẫn tới xẹp đốt sống",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tạo xương bất toàn, loãng xương thiếu niên nguyên phát",
+     "c": [
+      "loang-xuong-o-tre-em:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Suy dinh dưỡng, kém hấp thu, thiếu vitamin D",
+     "c": [
+      "loang-xuong-o-tre-em:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Viêm mạn: lupus, viêm khớp thiếu niên",
+     "c": [
+      "loang-xuong-o-tre-em:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Corticosteroid, thuốc chống động kinh",
+     "c": [
+      "loang-xuong-o-tre-em:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Loãng xương, xẹp đốt sống",
+     "c": [
+      "loang-xuong-o-tre-em:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau cột sống, giảm khi nằm",
+     "c": [
+      "loang-xuong-o-tre-em:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Rất nhiều ca xẹp đốt sống không đau",
+     "c": [
+      "loang-xuong-o-tre-em:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

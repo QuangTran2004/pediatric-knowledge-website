@@ -760,6 +760,80 @@
      "how": "lead"
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhìn mờ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khó đọc, học kém, nheo mắt, ngồi sát màn hình",
+     "c": [
+      "tat-khuc-xa:a3"
+     ]
+    },
+    {
+     "t": "Trẻ điều tiết mạnh: đo sau khi liệt điều tiết",
+     "c": [
+      "tat-khuc-xa:a4"
+     ]
+    },
+    {
+     "t": "Loại tật khúc xạ?",
+     "c": [
+      "tat-khuc-xa:a8"
+     ],
+     "if": [
+      {
+       "a": "Cận thị",
+       "then": [
+        {
+         "t": "Nhìn xa mờ, luôn nhìn gần",
+         "c": [
+          "tat-khuc-xa:a12"
+         ]
+        },
+        {
+         "t": "Nhẹ dưới -3,00 D; trung bình -3,00 đến -6,00 D; nặng trên -6,00 D",
+         "c": [
+          "tat-khuc-xa:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Viễn thị",
+       "then": [
+        {
+         "t": "Mờ cả xa và gần; có thể kèm lác, nhược thị",
+         "c": [
+          "tat-khuc-xa:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Loạn thị",
+       "then": [
+        {
+         "t": "Hình bị biến dạng, mờ cả xa lẫn gần",
+         "c": [
+          "tat-khuc-xa:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khám sàng lọc thị lực để phát hiện sớm",
+     "c": [
+      "tat-khuc-xa:a5"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

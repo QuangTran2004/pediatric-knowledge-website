@@ -357,6 +357,109 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm mất myelin và thoái hóa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Yếu tố miễn dịch, môi trường, di truyền",
+     "c": [
+      "xo-cung-rai-rac:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Lympho, đại thực bào quanh mạch",
+     "c": [
+      "xo-cung-rai-rac:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phá hủy bao myelin",
+     "c": [
+      "xo-cung-rai-rac:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Viêm khu trú tạo mảng tổn thương",
+     "c": [
+      "xo-cung-rai-rac:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thoái hóa thần kinh",
+     "c": [
+      "xo-cung-rai-rac:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Giảm thị lực, tê, yếu khu trú, rối loạn bàng quang",
+     "c": [
+      "xo-cung-rai-rac:ab30241"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tàn tật tích lũy sau mỗi đợt tái phát",
+     "c": [
+      "xo-cung-rai-rac:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

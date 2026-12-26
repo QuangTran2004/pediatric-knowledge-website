@@ -185,5 +185,60 @@
    "to": 255
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào cắt thắng lưỡi",
+   "for": "Trẻ sơ sinh, nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ bú có vấn đề?",
+     "c": [
+      "dinh-thang-luoi:a6",
+      "dinh-thang-luoi:ab39205"
+     ],
+     "if": [
+      {
+       "a": "Bú bình thường",
+       "then": [
+        {
+         "t": "Không cần điều trị",
+         "c": [
+          "dinh-thang-luoi:a6"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Bú khó",
+       "then": [
+        {
+         "t": "Điều chỉnh tư thế, cách ngậm bắt vú, đánh giá lượng sữa, theo dõi cân nặng",
+         "c": [
+          "dinh-thang-luoi:a7"
+         ]
+        },
+        {
+         "t": "Đánh giá chức năng lưỡi trước khi cân nhắc phẫu thuật",
+         "c": [
+          "dinh-thang-luoi:ab39205"
+         ]
+        },
+        {
+         "t": "Vẫn có vấn đề về bú mẹ: phẫu thuật càng sớm càng tốt",
+         "c": [
+          "dinh-thang-luoi:vnu249_60"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

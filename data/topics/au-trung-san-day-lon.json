@@ -166,5 +166,62 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Ấu trùng ở mô hay sán trưởng thành ở ruột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "au-trung-san-day-lon:vny1_35",
+      "au-trung-san-day-lon:a3"
+     ],
+     "if": [
+      {
+       "a": "Nang ở não",
+       "then": [
+        {
+         "t": "Động kinh là triệu chứng thường gặp nhất, 50–80%",
+         "c": [
+          "au-trung-san-day-lon:vny1_35"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Nang ở não, tủy sống có thể gây tử vong",
+         "c": [
+          "au-trung-san-day-lon:vny1_32"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Sán trưởng thành ở ruột",
+       "then": [
+        {
+         "t": "Phần lớn không triệu chứng hoặc chỉ nhẹ",
+         "c": [
+          "au-trung-san-day-lon:a3"
+         ]
+        },
+        {
+         "t": "Tìm trứng trong phân; trứng thải từng đợt nên lấy mẫu cẩn thận",
+         "c": [
+          "au-trung-san-day-lon:a5",
+          "au-trung-san-day-lon:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -83,6 +83,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-ruot-kich-thich:f1",
+   "section": "pathophysiology",
+   "text": "Thay đổi hệ vi khuẩn đường ruột, không dung nạp thức ăn",
+   "doc": "pmid-30521231",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ruot-kich-thich:f2",
+   "section": "pathophysiology",
+   "text": "Viêm nhẹ ở niêm mạc, tăng tính thấm ruột",
+   "doc": "pmid-30521231",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ruot-kich-thich:f3",
+   "section": "pathophysiology",
+   "text": "Tăng nhu động ở thể tiêu chảy",
+   "doc": "pmid-30521231",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-ruot-kich-thich:a3",
    "section": "pathophysiology",
    "text": "Có thể có co bóp không đều hoặc chậm vận chuyển ở thể táo bón.",
@@ -195,5 +219,210 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi ruột kích thích",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi kỹ để phân thể và tìm dấu hiệu cảnh báo",
+     "c": [
+      "hoi-chung-ruot-kich-thich:a4"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu cảnh báo?",
+     "c": [
+      "hoi-chung-ruot-kich-thich:a6"
+     ],
+     "if": [
+      {
+       "a": "Chảy máu tiêu hóa, thiếu máu thiếu sắt, sụt cân",
+       "then": [
+        {
+         "t": "Thăm dò có chọn lọc tìm bệnh khác",
+         "c": [
+          "hoi-chung-ruot-kich-thich:a6",
+          "hoi-chung-ruot-kich-thich:ab123137",
+          "hoi-chung-ruot-kich-thich:a4"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chẩn đoán theo tiêu chuẩn Rome IV, không phải chẩn đoán loại trừ",
+         "c": [
+          "hoi-chung-ruot-kich-thich:ab123137"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khám thường bình thường",
+     "c": [
+      "hoi-chung-ruot-kich-thich:a5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Các hướng điều trị ruột kích thích",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kế hoạch tùy thể bệnh và lựa chọn của người bệnh",
+     "c": [
+      "hoi-chung-ruot-kich-thich:a8"
+     ]
+    },
+    {
+     "t": "Hướng điều trị?",
+     "c": [
+      "hoi-chung-ruot-kich-thich:a7"
+     ],
+     "if": [
+      {
+       "a": "Tâm lý",
+       "then": [
+        {
+         "t": "Thôi miên, nhận thức – hành vi: khuyến cáo mạnh",
+         "c": [
+          "hoi-chung-ruot-kich-thich:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ăn uống",
+       "then": [
+        {
+         "t": "Chất xơ hòa tan, Lactobacillus rhamnosus GG: gợi ý có điều kiện",
+         "c": [
+          "hoi-chung-ruot-kich-thich:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thuốc",
+       "then": [
+        {
+         "t": "Domperidon, cyproheptadin: bằng chứng thấp (câu trích không nêu liều)",
+         "c": [
+          "hoi-chung-ruot-kich-thich:a13"
+         ]
+        },
+        {
+         "t": "Không gợi ý buspiron",
+         "c": [
+          "hoi-chung-ruot-kich-thich:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục ruột – não và nhu động ruột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rối loạn trục ruột – não",
+     "c": [
+      "hoi-chung-ruot-kich-thich:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thay đổi hệ vi khuẩn đường ruột, không dung nạp thức ăn",
+     "c": [
+      "hoi-chung-ruot-kich-thich:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Viêm nhẹ ở niêm mạc, tăng tính thấm ruột",
+     "c": [
+      "hoi-chung-ruot-kich-thich:f2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Co bóp không đều, chậm vận chuyển ở thể táo bón",
+     "c": [
+      "hoi-chung-ruot-kich-thich:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tăng nhu động ở thể tiêu chảy",
+     "c": [
+      "hoi-chung-ruot-kich-thich:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau khi ấn bụng ở một số người",
+     "c": [
+      "hoi-chung-ruot-kich-thich:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

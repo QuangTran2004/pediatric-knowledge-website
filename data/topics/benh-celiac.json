@@ -364,7 +364,171 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Gluten, gen và niêm mạc ruột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa HLA-DQ2, HLA-DQ8",
+     "c": [
+      "benh-celiac:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Gliadin trong gluten không tiêu hóa hết",
+     "c": [
+      "benh-celiac:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đáp ứng miễn dịch ở niêm mạc ruột",
+     "c": [
+      "benh-celiac:a3",
+      "benh-celiac:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Teo nhung mao, tăng sản hốc tuyến",
+     "c": [
+      "benh-celiac:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Kém hấp thu",
+     "c": [
+      "benh-celiac:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tiêu chảy, đau và chướng bụng",
+     "c": [
+      "benh-celiac:ab17201"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tăng cân kém, chán ăn",
+     "c": [
+      "benh-celiac:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Thiếu máu thiếu sắt",
+     "c": [
+      "benh-celiac:ab17201"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Ăn không gluten và theo dõi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không gluten nghiêm ngặt suốt đời: tránh lúa mì, lúa mạch đen, đại mạch",
+     "c": [
+      "benh-celiac:ab17208"
+     ]
+    },
+    {
+     "t": "Huyết thanh học sau 6 tháng và 12 tháng",
+     "c": [
+      "benh-celiac:a15"
+     ]
+    },
+    {
+     "t": "Đã về bình thường?",
+     "c": [
+      "benh-celiac:ab172011",
+      "benh-celiac:a15"
+     ],
+     "if": [
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Tiếp tục theo dõi huyết thanh học đến khi bình thường",
+         "c": [
+          "benh-celiac:ab172011"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Mỗi năm một lần, kèm đánh giá tăng trưởng, dinh dưỡng",
+         "c": [
+          "benh-celiac:a15",
+          "benh-celiac:ab172011"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

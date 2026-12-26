@@ -248,5 +248,157 @@
    "to": 39
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mảng bám và phản ứng của lợi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mảng bám răng, hay tích tụ ở vùng thay răng",
+     "c": [
+      "viem-loi:a3",
+      "viem-loi:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Mất cân bằng giữa vi khuẩn thường trú và mô lợi",
+     "c": [
+      "viem-loi:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Viêm lợi",
+     "c": [
+      "viem-loi:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Chảy máu lợi lúc chải răng, hôi miệng",
+     "c": [
+      "viem-loi:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nhiều người không nhận ra vì không đau",
+     "c": [
+      "viem-loi:ab13547"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Viêm nha chu, không hồi phục",
+     "c": [
+      "viem-loi:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Kiểm soát mảng bám và đánh giá lại",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu chính: giảm viêm",
+     "c": [
+      "viem-loi:a11"
+     ]
+    },
+    {
+     "t": "Hướng dẫn vệ sinh răng miệng để loại trừ mảng bám",
+     "c": [
+      "viem-loi:vb40"
+     ]
+    },
+    {
+     "t": "Làm sạch cao răng, mảng bám, chất mầu",
+     "c": [
+      "viem-loi:vb41"
+     ]
+    },
+    {
+     "t": "Đánh giá lại sau 1–2 tháng",
+     "c": [
+      "viem-loi:a12"
+     ]
+    },
+    {
+     "t": "Kiểm soát được mảng bám?",
+     "c": [
+      "viem-loi:a14",
+      "viem-loi:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tiên lượng rất tốt",
+         "c": [
+          "viem-loi:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không điều trị",
+       "then": [
+        {
+         "t": "Có thể thành viêm nha chu, không hồi phục",
+         "c": [
+          "viem-loi:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

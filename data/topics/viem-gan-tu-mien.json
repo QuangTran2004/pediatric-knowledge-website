@@ -821,6 +821,119 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất dung nạp miễn dịch ở gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền",
+     "c": [
+      "viem-gan-tu-mien:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm trùng, độc chất, nitrofurantoin, minocyclin",
+     "c": [
+      "viem-gan-tu-mien:a4",
+      "viem-gan-tu-mien:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Mất dung nạp miễn dịch",
+     "c": [
+      "viem-gan-tu-mien:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Viêm qua trung gian tế bào T",
+     "c": [
+      "viem-gan-tu-mien:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Viêm tế bào gan mạn",
+     "c": [
+      "viem-gan-tu-mien:ab38191"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tăng men gan không triệu chứng, khoảng 25%",
+     "c": [
+      "viem-gan-tu-mien:a6",
+      "viem-gan-tu-mien:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Gan to, vàng da ở thể nặng",
+     "c": [
+      "viem-gan-tu-mien:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Xơ gan đã có ở 28–33% khi chẩn đoán",
+     "c": [
+      "viem-gan-tu-mien:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

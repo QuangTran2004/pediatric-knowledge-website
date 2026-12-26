@@ -211,5 +211,170 @@
    "to": 252
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục Th17 và tế bào sừng tăng sinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chấn thương, nhiễm trùng, thuốc, tự kháng nguyên",
+     "c": [
+      "vay-nen:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hoạt hóa bạch cầu trung tính, tế bào sừng, tế bào tua",
+     "c": [
+      "vay-nen:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Th17, Th22, Th1 tiết IL-17, IL-22, interferon-gamma",
+     "c": [
+      "vay-nen:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào sừng tăng sinh",
+     "c": [
+      "vay-nen:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Mạch máu tăng tạo",
+     "c": [
+      "vay-nen:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Vảy trắng dễ bong",
+     "c": [
+      "vay-nen:vc49"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Dát đỏ giới hạn rõ",
+     "c": [
+      "vay-nen:vc49"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nứt da đau, bệnh cơ xương khớp",
+     "c": [
+      "vay-nen:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị vảy nến mảng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có mụn mủ, triệu chứng toàn thân hoặc lan tỏa nặng nhanh?",
+     "c": [
+      "vay-nen:ab63444"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá lại, không áp dụng máy móc phác đồ vảy nến mảng",
+         "c": [
+          "vay-nen:ab63444"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Corticosteroid bôi hàng đầu, ngắn khoảng 1–2 tuần (câu trích không nêu liều)",
+         "c": [
+          "vay-nen:vc64"
+         ]
+        },
+        {
+         "t": "UVB dải hẹp có thể dùng cho trẻ em",
+         "c": [
+          "vay-nen:vne19_84"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh dùng corticosteroid bôi liên tục kéo dài",
+     "c": [
+      "vay-nen:a8"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

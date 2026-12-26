@@ -156,5 +156,109 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kháng insulin, mô mỡ và viêm mạn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền, béo phì, ít vận động, ăn uống không lành mạnh",
+     "c": [
+      "hoi-chung-chuyen-hoa:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kháng insulin",
+     "c": [
+      "hoi-chung-chuyen-hoa:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Rối loạn chức năng mô mỡ",
+     "c": [
+      "hoi-chung-chuyen-hoa:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Viêm mạn tính",
+     "c": [
+      "hoi-chung-chuyen-hoa:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Béo trung tâm, tăng huyết áp, rối loạn lipid máu",
+     "c": [
+      "hoi-chung-chuyen-hoa:ab37421"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đái nhiều, uống nhiều gợi ý đã có đái tháo đường",
+     "c": [
+      "hoi-chung-chuyen-hoa:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Biến chứng tim mạch",
+     "c": [
+      "hoi-chung-chuyen-hoa:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

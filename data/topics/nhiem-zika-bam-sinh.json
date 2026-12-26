@@ -193,5 +193,66 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới nhiễm Zika",
+   "for": "Thai phụ và trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tình huống?",
+     "c": [
+      "nhiem-zika-bam-sinh:a13",
+      "nhiem-zika-bam-sinh:a6"
+     ],
+     "if": [
+      {
+       "a": "Trẻ sơ sinh trong 2 tuần đầu",
+       "then": [
+        {
+         "t": "Mẹ ở hoặc đến vùng dịch trong 2 tuần trước sinh, trẻ có ít nhất 2 dấu hiệu",
+         "c": [
+          "nhiem-zika-bam-sinh:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Phụ nữ mang thai đã phơi nhiễm",
+       "then": [
+        {
+         "t": "Xét nghiệm khi siêu âm thấy bất thường hoặc trẻ có dị tật nghi do Zika",
+         "c": [
+          "nhiem-zika-bam-sinh:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm thường quy hay bình thường",
+     "c": [
+      "nhiem-zika-bam-sinh:a5"
+     ]
+    },
+    {
+     "t": "Phân biệt Dengue, Chikungunya, sốt vàng, sốt rét",
+     "c": [
+      "nhiem-zika-bam-sinh:a7"
+     ]
+    },
+    {
+     "t": "Chưa loại trừ Dengue: tránh aspirin và thuốc chống viêm không steroid",
+     "c": [
+      "nhiem-zika-bam-sinh:a9"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -614,6 +614,60 @@
      "how": "lead"
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết uốn ván sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ủ bệnh khoảng 7 ngày",
+     "c": [
+      "uon-van-so-sinh:a5"
+     ]
+    },
+    {
+     "t": "Chẩn đoán hoàn toàn dựa vào lâm sàng, không phụ thuộc xét nghiệm",
+     "c": [
+      "uon-van-so-sinh:vn48_25"
+     ]
+    },
+    {
+     "t": "Giai đoạn?",
+     "c": [
+      "uon-van-so-sinh:a6",
+      "uon-van-so-sinh:vn48_11"
+     ],
+     "if": [
+      {
+       "a": "24–72 giờ đầu",
+       "then": [
+        {
+         "t": "Bú kém, khó mở miệng do cứng hàm, co thắt cơ mặt",
+         "c": [
+          "uon-van-so-sinh:vn48_11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Sau đó",
+       "then": [
+        {
+         "t": "Co cứng toàn thân, ưỡn cong người",
+         "c": [
+          "uon-van-so-sinh:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

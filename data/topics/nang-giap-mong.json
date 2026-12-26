@@ -205,5 +205,66 @@
    "to": 277
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận khối ở đường giữa cổ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khối di động lên khi thè lưỡi hoặc nuốt?",
+     "c": [
+      "nang-giap-mong:a4",
+      "nang-giap-mong:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới nang giáp – móng",
+         "c": [
+          "nang-giap-mong:a4",
+          "nang-giap-mong:ab55992"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khối đường giữa và khối dạng nang khác ở cổ",
+         "c": [
+          "nang-giap-mong:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm được chọn đầu tiên: không tia xạ, không cần an thần",
+     "c": [
+      "nang-giap-mong:a6"
+     ]
+    },
+    {
+     "t": "Xác nhận có mô tuyến giáp bình thường",
+     "c": [
+      "nang-giap-mong:a7"
+     ]
+    },
+    {
+     "t": "Nang nhiễm trùng: kháng sinh trước khi mổ",
+     "c": [
+      "nang-giap-mong:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -201,5 +201,214 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Khí quản xẹp quá mức",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Bình thường: 16–20 vòng sụn nâng đỡ, chỉ xẹp nhẹ khi thở ra",
+     "c": [
+      "mem-khi-quan:a3",
+      "mem-khi-quan:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Khí quản mềm: bẩm sinh hoặc mắc phải",
+     "c": [
+      "mem-khi-quan:a1",
+      "mem-khi-quan:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Khí quản bị ép khi trẻ nuốt",
+     "c": [
+      "mem-khi-quan:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Triệu chứng liên tục hoặc từng lúc",
+     "c": [
+      "mem-khi-quan:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Chậm lớn",
+     "c": [
+      "mem-khi-quan:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tắc nghẽn đường thở, nhiễm khuẩn hô hấp tái diễn",
+     "c": [
+      "mem-khi-quan:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "a",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi mềm khí quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Triệu chứng liên tục hoặc từng lúc",
+     "c": [
+      "mem-khi-quan:a5"
+     ]
+    },
+    {
+     "t": "Chẩn đoán bằng nội soi",
+     "c": [
+      "mem-khi-quan:a7"
+     ]
+    },
+    {
+     "t": "Thuộc nhóm nào?",
+     "c": [
+      "mem-khi-quan:a1"
+     ],
+     "if": [
+      {
+       "a": "Bẩm sinh",
+       "then": [
+        {
+         "t": "Khiếm khuyết bẩm sinh của khí quản",
+         "c": [
+          "mem-khi-quan:a1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mắc phải",
+       "then": [
+        {
+         "t": "Bệnh làm yếu khí quản",
+         "c": [
+          "mem-khi-quan:a1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chèn ép từ ngoài",
+       "then": [
+        {
+         "t": "Chẩn đoán hình ảnh tìm nguyên nhân",
+         "c": [
+          "mem-khi-quan:a1",
+          "mem-khi-quan:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt mềm sụn thanh quản, hẹp hạ thanh môn",
+     "c": [
+      "mem-khi-quan:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị mềm khí quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ?",
+     "c": [
+      "mem-khi-quan:a13"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ",
+       "then": [
+        {
+         "t": "Bảo tồn và theo dõi: có thể tự hết",
+         "c": [
+          "mem-khi-quan:a9",
+          "mem-khi-quan:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng",
+       "then": [
+        {
+         "t": "Điều trị nội khoa hoặc phẫu thuật",
+         "c": [
+          "mem-khi-quan:a13"
+         ]
+        },
+        {
+         "t": "Cố định khí quản hoặc động mạch chủ: được ưa dùng nhất",
+         "c": [
+          "mem-khi-quan:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thuốc giãn phế quản, tiêu nhầy, kháng sinh: ít bằng chứng có lợi",
+     "c": [
+      "mem-khi-quan:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -428,6 +428,59 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi tắc ruột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau quặn từng cơn, liên tục và dữ dội khi tắc nặng lên",
+     "c": [
+      "tac-ruot:a6"
+     ]
+    },
+    {
+     "t": "Chất nôn?",
+     "c": [
+      "tac-ruot:rkvom0",
+      "tac-ruot:a7"
+     ],
+     "if": [
+      {
+       "a": "Dịch mật (màu xanh)",
+       "then": [
+        {
+         "t": "Tắc ruột cho đến khi loại trừ được: hội chẩn ngoại khẩn",
+         "c": [
+          "tac-ruot:rkvom0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Dịch dạ dày",
+       "then": [
+        {
+         "t": "Nôn lúc đầu; dịch mật xuất hiện khi tắc thấp hơn",
+         "c": [
+          "tac-ruot:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm bụng: hữu ích ở trẻ em vì không xâm lấn",
+     "c": [
+      "tac-ruot:a8"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

@@ -311,6 +311,149 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm và xơ không chỉ ở mô kẽ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến SFTPB, SFTPC, ABCA3, NKX2-1",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a12"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Viêm và xơ ở mô kẽ",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Phế nang, ống phế nang, tiểu phế quản biến đổi",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Thở nhanh, khó thở khi bú, khi gắng sức",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ho khan kéo dài, ran nổ",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tím, ngón tay dùi trống, chậm lớn",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "theo-doi",
+   "kind": "TREATMENT",
+   "title": "Sinh thiết, chụp lại và chuyển ghép phổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Suy hô hấp không giải thích được ở trẻ sơ sinh: nghĩ tới bệnh",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Xét nghiệm gen có kết luận kịp?",
+     "c": [
+      "benh-phoi-ke-o-tre-em:ab65937",
+      "benh-phoi-ke-o-tre-em:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dựa vào kết quả xét nghiệm gen",
+         "c": [
+          "benh-phoi-ke-o-tre-em:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không làm được, không kịp hoặc không kết luận",
+       "then": [
+        {
+         "t": "Sinh thiết phổi phẫu thuật khi cần xác định gấp",
+         "c": [
+          "benh-phoi-ke-o-tre-em:ab65937"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chẩn đoán trước 2 tuổi: có thể chụp lại cắt lớp vi tính (khuyến cáo có điều kiện)",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a13"
+     ]
+    },
+    {
+     "t": "Thể có tiên lượng xấu: chuyển đánh giá ghép phổi (khuyến cáo mạnh)",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a14"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

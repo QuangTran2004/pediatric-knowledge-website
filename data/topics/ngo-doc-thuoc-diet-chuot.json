@@ -251,6 +251,58 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Xác định loại thuốc diệt chuột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phải xác định nhanh và đúng loại thuốc đã uống",
+     "c": [
+      "ngo-doc-thuoc-diet-chuot:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Biểu hiện?",
+     "c": [
+      "ngo-doc-thuoc-diet-chuot:ab93153"
+     ],
+     "if": [
+      {
+       "a": "Chảy máu",
+       "then": [
+        {
+         "t": "Chất chống đông: đái máu, ho ra máu, chảy máu mũi, bầm tím",
+         "c": [
+          "ngo-doc-thuoc-diet-chuot:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Rối loạn thần kinh, chuyển hóa",
+       "then": [
+        {
+         "t": "Loại thuốc diệt chuột khác",
+         "c": [
+          "ngo-doc-thuoc-diet-chuot:ab93153"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm bất thường không đủ để khẳng định loại thuốc",
+     "c": [
+      "ngo-doc-thuoc-diet-chuot:a5"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

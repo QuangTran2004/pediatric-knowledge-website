@@ -179,5 +179,193 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất ức chế từ trên xuống",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tổn thương nơron vận động trên ở não hoặc tủy sống",
+     "c": [
+      "co-cung-co:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Mất ức chế từ trên xuống với phản xạ tủy",
+     "c": [
+      "co-cung-co:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Xử lý bất thường tín hiệu trong tủy",
+     "c": [
+      "co-cung-co:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Tăng trương lực cơ gấp khuỷu, gấp cổ tay, gấp ngón",
+     "c": [
+      "co-cung-co:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Phản xạ gân xương tăng, Babinski dương tính",
+     "c": [
+      "co-cung-co:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Co rút, tăng nguy cơ loét tì đè và nhiễm trùng",
+     "c": [
+      "co-cung-co:ab96462"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ co cứng cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tăng trương lực, phản xạ gân xương tăng, Babinski dương tính",
+     "c": [
+      "co-cung-co:a4",
+      "co-cung-co:a5"
+     ]
+    },
+    {
+     "t": "Mới xuất hiện?",
+     "c": [
+      "co-cung-co:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hỏi yếu cơ, rối loạn cảm giác, đau, chức năng bàng quang và ruột",
+         "c": [
+          "co-cung-co:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt co rút, cứng đờ, căng trương lực",
+         "c": [
+          "co-cung-co:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Có cần điều trị co cứng không",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Co cứng ảnh hưởng thế nào?",
+     "c": [
+      "co-cung-co:a8",
+      "co-cung-co:ab96464",
+      "co-cung-co:ab96462"
+     ],
+     "if": [
+      {
+       "a": "Giúp trẻ đứng hoặc đi được",
+       "then": [
+        {
+         "t": "Điều trị quá mức có thể cản trở sinh hoạt, tăng nguy cơ ngã",
+         "c": [
+          "co-cung-co:ab96464",
+          "co-cung-co:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Cản trở sinh hoạt, vệ sinh, sự thoải mái",
+       "then": [
+        {
+         "t": "Điều trị từng bước, từ bảo tồn đến phẫu thuật",
+         "c": [
+          "co-cung-co:ab96462",
+          "co-cung-co:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo khó khăn và mục tiêu của từng trẻ",
+     "c": [
+      "co-cung-co:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

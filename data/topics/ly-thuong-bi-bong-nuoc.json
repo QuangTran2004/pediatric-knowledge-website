@@ -320,6 +320,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thượng bì không bám chắc vào trung bì",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen mã hóa protein nối thượng bì và trung bì",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:vne22_1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Protein neo giữ ở màng đáy bất thường",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a4",
+      "ly-thuong-bi-bong-nuoc:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Chấn thương nhẹ cũng gây bọng nước, trợt, loét",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu hoàn toàn laminin 332",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Da mong manh từ khi sinh, vết thương lâu lành",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Mô hạt trong đường thở",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bội nhiễm, co rút chi, hẹp thực quản",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:vne22_15"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Suy hô hấp, hiếm khi sống quá 2 tuổi",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

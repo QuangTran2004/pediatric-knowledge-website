@@ -318,6 +318,72 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi dị vật mũi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chảy mũi mủ hôi một bên; trẻ nhỏ có thể chỉ quấy khóc",
+     "c": [
+      "di-vat-tai-mui:a4",
+      "di-vat-tai-mui:a6"
+     ]
+    },
+    {
+     "t": "Nghi pin hoặc nam châm?",
+     "c": [
+      "di-vat-tai-mui:a8",
+      "di-vat-tai-mui:ab36471"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chụp phim",
+         "c": [
+          "di-vat-tai-mui:a8"
+         ]
+        },
+        {
+         "t": "Lấy ra khẩn cấp",
+         "c": [
+          "di-vat-tai-mui:ab36471"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thường không cần can thiệp khẩn",
+         "c": [
+          "di-vat-tai-mui:ab36471"
+         ]
+        },
+        {
+         "t": "Nhiều dị vật không cản quang",
+         "c": [
+          "di-vat-tai-mui:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt viêm xoang, polyp, u, teo cửa mũi sau",
+     "c": [
+      "di-vat-tai-mui:a9"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

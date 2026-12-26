@@ -466,6 +466,77 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận theo vị trí tổn thương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vị trí?",
+     "c": [
+      "nam-da:a5",
+      "nam-da:vc9",
+      "nam-da:ab22473"
+     ],
+     "if": [
+      {
+       "a": "Da đầu",
+       "then": [
+        {
+         "t": "Sẩn đỏ to dần, rụng tóc",
+         "c": [
+          "nam-da:a5"
+         ]
+        },
+        {
+         "t": "Kerion: khối đau có mủ, gây rụng tóc sẹo",
+         "c": [
+          "nam-da:a5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Thân mình",
+       "then": [
+        {
+         "t": "Dát đỏ tròn, bờ có mụn nước và vảy, trung tâm lành",
+         "c": [
+          "nam-da:vc9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Kẽ chân",
+       "then": [
+        {
+         "t": "Ngứa, bong vảy, trợt giữa các ngón",
+         "c": [
+          "nam-da:ab22473"
+         ]
+        },
+        {
+         "t": "Thể dày sừng: phân biệt vảy nến, viêm da cơ địa, viêm da tiếp xúc",
+         "c": [
+          "nam-da:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Soi tươi bệnh phẩm cạo da thấy sợi nấm có vách ngăn; nuôi cấy khi cần",
+     "c": [
+      "nam-da:a6"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

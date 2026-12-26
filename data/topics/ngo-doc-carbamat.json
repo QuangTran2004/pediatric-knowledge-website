@@ -284,7 +284,91 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Acetylcholin ứ lại ở khớp thần kinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vào qua da, đường hô hấp, đường tiêu hóa",
+     "c": [
+      "ngo-doc-carbamat:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ức chế có hồi phục acetylcholinesterase",
+     "c": [
+      "ngo-doc-carbamat:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Acetylcholin tăng kéo dài",
+     "c": [
+      "ngo-doc-carbamat:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hạch thần kinh, đầu tận muscarin, khớp thần kinh – cơ",
+     "c": [
+      "ngo-doc-carbamat:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Co thắt ruột, phế quản, bàng quang",
+     "c": [
+      "ngo-doc-carbamat:vn13"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Co đồng tử",
+     "c": [
+      "ngo-doc-carbamat:vn13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

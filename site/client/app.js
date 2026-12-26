@@ -1,4 +1,5 @@
 // What runs in the reader's browser: suggestions, search, document records, the image library. No request leaves this site.
+import { get } from "./net.js";
 import { CAT_VI, GROUPS, GROUP_OF, createEngine, identifier } from "./engine.js";
 import { forget, lastSearch, saved, seen, theme } from "./store.js";
 import { fold, norm, words } from "./text.js";
@@ -7,7 +8,7 @@ const BASE = document.documentElement.dataset.base ?? "", V = __VERSION__, $ = (
 const at = (p) => (/^https?:/.test(p) ? p : BASE + p);
 /** The table of contents of the index is always asked for anew and names its build; every other part is then fetched from that same build, also by a page opened before an update. */
 let stamp = V;
-const load = async (p) => { const first = p === "search/meta.json", r = await fetch(`${BASE}/${p}?v=${stamp}`, first ? { cache: "no-cache" } : undefined); if (!r.ok) throw new Error(`Không tải được ${p}`); const j = await r.json(); if (first && j.version) stamp = j.version; return j; };
+const load = async (p) => { const first = p === "search/meta.json", r = await get(`${BASE}/${p}?v=${stamp}`, first ? { cache: "no-cache" } : undefined); if (!r.ok) throw new Error(`Không tải được ${p}`); const j = await r.json(); if (first && j.version) stamp = j.version; return j; };
 const engine = createEngine(load);
 const int = (n) => new Intl.NumberFormat("vi-VN").format(n), day = (d) => (!d ? "" : /^\d{4}-\d{2}(-\d{2})?$/.test(d) ? d.split("-").reverse().join("/") : String(d));
 /** Builds elements from data; text is always set as text, never as markup. */
@@ -57,7 +58,7 @@ function marked(text, ws, loose = plain) {
 const FIRST = ["warning", "clinical", "criteria", "workup", "differential", "admission", "treatment_goals", "pharm", "lieu", "drug_contraindication", "procedure", "prognosis", "prevention", "labs", "imaging", "definition"], jumps = (ps) => FIRST.map((k) => ps.find((x) => x.u.endsWith(`#${k}`))).filter(Boolean).slice(0, 8);
 const pages = new Map();
 async function excerpt(u, ws) {
-  const [p, id] = u.split("#"); if (!pages.has(p)) pages.set(p, fetch(at(p)).then((r) => r.text()).then((t) => new DOMParser().parseFromString(t, "text/html")));
+  const [p, id] = u.split("#"); if (!pages.has(p)) pages.set(p, get(at(p)).then((r) => r.text()).then((t) => new DOMParser().parseFromString(t, "text/html")));
   const el = (await pages.get(p)).getElementById(id); if (!el) return ""; let t = "", n = el; while (n && t.length < 420) { if (n !== el && n.id?.startsWith("d") === false && /^H\d$/.test(n.tagName)) break; t += `${n.textContent.replace(/\s+/g, " ").trim()} `; n = n.nextElementSibling; }
   const flat = fold(t), hit = Math.min(...ws.filter((w) => w.length > 2).map((w) => flat.indexOf(fold(w))).filter((i) => i >= 0), Infinity), from = Number.isFinite(hit) && hit > 160 ? t.lastIndexOf(" ", hit - 90) + 1 : 0;
   return `${from ? "…" : ""}${t.slice(from, from + 320).trimEnd()}${t.length > from + 320 ? "…" : ""}`;

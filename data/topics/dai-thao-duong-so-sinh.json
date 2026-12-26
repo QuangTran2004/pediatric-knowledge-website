@@ -152,5 +152,115 @@
    "to": 114
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Thoáng qua hay vĩnh viễn",
+   "for": "Trẻ dưới 6 tháng",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường huyết tương trên 250 mg/dL ở trẻ dưới 6 tháng",
+     "c": [
+      "dai-thao-duong-so-sinh:a1"
+     ]
+    },
+    {
+     "t": "Diễn biến?",
+     "c": [
+      "dai-thao-duong-so-sinh:a2",
+      "dai-thao-duong-so-sinh:ab16205"
+     ],
+     "if": [
+      {
+       "a": "Tự hết",
+       "then": [
+        {
+         "t": "Thể thoáng qua",
+         "c": [
+          "dai-thao-duong-so-sinh:a2",
+          "dai-thao-duong-so-sinh:ab16205"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Kéo dài, không tự hết",
+       "then": [
+        {
+         "t": "Trên 7–10 ngày: nghĩ tới thể vĩnh viễn",
+         "c": [
+          "dai-thao-duong-so-sinh:a1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh insulin tác dụng nhanh và insulin thường, trừ truyền liên tục",
+     "c": [
+      "dai-thao-duong-so-sinh:ab162010"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Insulin hay sulfonylurea",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Còn nhiễm toan ceton?",
+     "c": [
+      "dai-thao-duong-so-sinh:vc27",
+      "dai-thao-duong-so-sinh:vc29"
+     ],
+     "if": [
+      {
+       "a": "Còn",
+       "then": [
+        {
+         "t": "Điều trị bằng insulin (câu trích không nêu liều)",
+         "c": [
+          "dai-thao-duong-so-sinh:vc27"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Hết",
+       "then": [
+        {
+         "t": "Insulin tiêm dưới da hoặc sulfonylurea uống, tùy kết quả phân tử (câu trích không nêu liều)",
+         "c": [
+          "dai-thao-duong-so-sinh:vc29"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Liên quan gen ABCC8 hoặc KCNJ11: chuyển sang sulfonylurea uống",
+     "c": [
+      "dai-thao-duong-so-sinh:ab16207"
+     ]
+    },
+    {
+     "t": "Tránh insulin tác dụng nhanh và insulin thường, trừ truyền liên tục",
+     "c": [
+      "dai-thao-duong-so-sinh:ab162010"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

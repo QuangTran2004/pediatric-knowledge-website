@@ -98,3 +98,7 @@ test("số trên trang chủ đúng với dữ liệu: bài tổng quan, thuốc
   const shown = (w) => Number(new RegExp(`([\\d .]+) ${w}`).exec(h)?.[1].replace(/\D/g, "")); assert.equal(shown("bài tổng quan"), topics.filter((t) => t.article).length); assert.equal(shown("thuốc, liều có nguồn"), readdirSync(path.join(DATA, "drugs")).length);
   assert.equal(shown("lưu đồ và bảng"), topics.flatMap((t) => t.figures ?? []).filter((f) => !["CHART", "MECHANISM"].includes(f.kind)).length);
 });
+test("số hàng nghìn không bị ngắt giữa hai dòng: trong mọi bài, dấu cách giữa các hàng là dấu cách không ngắt", () => {
+  let seen = 0; for (const s of readdirSync(path.join(DIST, "benh"))) { const f = path.join(DIST, "benh", s, "index.html"); if (!existsSync(f)) continue; const t = readFileSync(f, "utf8").replace(/<(script|style)\b[\s\S]*?<\/\1>/g, "").replace(/<[^>]+>/g, "\n"); assert.ok(!/\d \d{3}(?!\d)/.test(t), `${s}: ${/.{0,20}\d \d{3}(?!\d).{0,10}/.exec(t)?.[0]}`); seen += (t.match(/\d\u00a0\d{3}(?!\d)/g) ?? []).length; }
+  assert.ok(seen > 100);
+});

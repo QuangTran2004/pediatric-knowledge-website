@@ -56,5 +56,67 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "nguong",
+   "kind": "DIAGNOSIS",
+   "title": "Ngưỡng hạ huyết áp theo tuổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "tut-huyet-ap:gp1"
+     ],
+     "if": [
+      {
+       "a": "Dưới 1 tuổi",
+       "then": [
+        {
+         "t": "Tâm thu dưới 70 mmHg",
+         "c": [
+          "tut-huyet-ap:gp1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "1–10 tuổi",
+       "then": [
+        {
+         "t": "Tâm thu dưới 70 + 2 × tuổi (mmHg)",
+         "c": [
+          "tut-huyet-ap:gp1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trên 10 tuổi",
+       "then": [
+        {
+         "t": "Tâm thu dưới 90 mmHg",
+         "c": [
+          "tut-huyet-ap:gp1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sốt xuất huyết Dengue: tâm thu dưới 70 mmHg ở trẻ trên 1 tuổi hoặc hiệu áp từ 10 mmHg trở xuống, xử trí rất khẩn trương",
+     "c": [
+      "tut-huyet-ap:gp2"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

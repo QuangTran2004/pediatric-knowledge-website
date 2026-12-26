@@ -482,6 +482,52 @@
      ]
     }
    ]
+  },
+  {
+   "id": "so-sinh",
+   "kind": "TREATMENT",
+   "title": "Vàng da ở trẻ sơ sinh thiếu G6PD",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kiểm soát vàng da, phòng vàng da nhân",
+     "c": [
+      "thieu-g6pd:a15"
+     ]
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "thieu-g6pd:a15"
+     ],
+     "if": [
+      {
+       "a": "Chưa nặng",
+       "then": [
+        {
+         "t": "Chiếu đèn",
+         "c": [
+          "thieu-g6pd:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng",
+       "then": [
+        {
+         "t": "Có thể phải thay máu",
+         "c": [
+          "thieu-g6pd:a15"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

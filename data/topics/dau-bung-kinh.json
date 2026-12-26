@@ -194,5 +194,198 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đau bụng kinh nguyên phát hay thứ phát",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi vị trí, thời điểm, thời gian đau, triệu chứng kèm",
+     "c": [
+      "dau-bung-kinh:a5"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu không điển hình?",
+     "c": [
+      "dau-bung-kinh:rkdys3",
+      "dau-bung-kinh:a7"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nguyên phát: không cần xét nghiệm thường quy",
+         "c": [
+          "dau-bung-kinh:a7",
+          "dau-bung-kinh:rkdys1"
+         ]
+        },
+        {
+         "t": "Điều trị thử rồi đánh giá lại sau 2–3 tháng",
+         "c": [
+          "dau-bung-kinh:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới lạc nội mạc tử cung, tắc đường sinh dục",
+         "c": [
+          "dau-bung-kinh:a8"
+         ]
+        },
+        {
+         "t": "Chuyển chuyên khoa phụ",
+         "c": [
+          "dau-bung-kinh:rkdys3"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị đau bụng kinh",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu: giảm đau để sinh hoạt bình thường",
+     "c": [
+      "dau-bung-kinh:a9"
+     ]
+    },
+    {
+     "t": "Thuốc kháng viêm không steroid và/hoặc điều trị nội tiết",
+     "c": [
+      "dau-bung-kinh:rkdys2"
+     ]
+    },
+    {
+     "t": "Đánh giá lại sau 2–3 tháng",
+     "c": [
+      "dau-bung-kinh:a11"
+     ]
+    },
+    {
+     "t": "Đáp ứng?",
+     "c": [
+      "dau-bung-kinh:a10",
+      "dau-bung-kinh:rkdys3"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tiếp tục điều trị",
+         "c": [
+          "dau-bung-kinh:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đau kéo dài dù điều trị đủ 3–6 tháng",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân thứ phát, chuyển chuyên khoa phụ",
+         "c": [
+          "dau-bung-kinh:a10",
+          "dau-bung-kinh:rkdys3"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Prostaglandin và cơn co tử cung",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tuổi 13–15; hút thuốc, cố giảm cân",
+     "c": [
+      "dau-bung-kinh:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Niêm mạc tử cung tiết nhiều prostaglandin",
+     "c": [
+      "dau-bung-kinh:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tăng co bóp và áp lực tử cung",
+     "c": [
+      "dau-bung-kinh:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Đau khi hành kinh",
+     "c": [
+      "dau-bung-kinh:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Ảnh hưởng sinh hoạt hằng ngày",
+     "c": [
+      "dau-bung-kinh:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

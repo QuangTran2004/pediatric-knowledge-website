@@ -1,4 +1,5 @@
 // Calculators. The formulas are the tested ones of the private project (site/tools); this file only draws the forms. Nothing typed here is sent or stored.
+import { get } from "./net.js";
 import { CALCULATORS, run } from "../tools/calculators.ts";
 import { amountUnits, computeDose, doseText, pumpRate, range } from "../tools/dose.ts";
 import { band, IMPLAUSIBLE, INDICATOR_VI, lmsValue, percentile, WEIGHT_BASED, whoZ } from "../tools/growth.ts";
@@ -44,7 +45,7 @@ for (const el of document.querySelectorAll("[data-dose-lookup]")) {
   const open = async (o, write = true) => {
     const t = ++turn, path = o.dataset.p; place.replaceChildren(h("p", { class: "muted" }, "Đang mở…"));
     try {
-      const r = await fetch(`${BASE}${path}`); if (!r.ok) throw new Error(path); const d = new DOMParser().parseFromString(await r.text(), "text/html"); if (t !== turn) return; const src = d.querySelector("[data-dose]"), box = h("div"), notes = [...d.querySelectorAll(".body > .note-alert, .body > .note-watch")].map((x) => document.importNode(x, true)), contra = [...d.querySelectorAll("#drug_contraindication li > p:first-child")].slice(0, 4).map((x) => h("li", null, x.textContent));
+      const r = await get(`${BASE}${path}`); if (!r.ok) throw new Error(path); const d = new DOMParser().parseFromString(await r.text(), "text/html"); if (t !== turn) return; const src = d.querySelector("[data-dose]"), box = h("div"), notes = [...d.querySelectorAll(".body > .note-alert, .body > .note-watch")].map((x) => document.importNode(x, true)), contra = [...d.querySelectorAll("#drug_contraindication li > p:first-child")].slice(0, 4).map((x) => h("li", null, x.textContent));
       for (const a of ["data-dose", "data-drug", "data-alert"]) if (src?.hasAttribute(a)) box.setAttribute(a, src.getAttribute(a)); const before = keep();
       place.replaceChildren(h("h2", null, h("a", { href: `${BASE}${path}` }, o.value)), ...notes, box, h("div", { class: "sec" }, h("h3", null, "Chống chỉ định"), contra.length ? h("ul", { class: "plain" }, contra) : h("p", { class: "note note-watch" }, "Chưa có nguồn đã đối chiếu về chống chỉ định. Xem tờ hướng dẫn sử dụng thuốc."), h("p", { class: "small" }, h("a", { href: `${BASE}${path}` }, "Mở trang thuốc: câu gốc của từng dòng liều, tương tác, theo dõi"))));
       keep = mountDose(box, before); if (write) history.replaceState(null, "", `?thuoc=${path.split("/")[2]}`);
@@ -56,7 +57,7 @@ for (const el of document.querySelectorAll("[data-dose-lookup]")) {
 
 // ------------------------------------------------------------------ WHO growth
 const MONTH = 30.4375, tables = new Map();
-const table = (standard, ind, sex) => { const k = `${standard}-${ind}-${sex}`; if (!tables.has(k)) tables.set(k, fetch(`${BASE}/du-lieu/tang-truong/${k}.json?v=${V}`).then((r) => { if (!r.ok) throw new Error(k); return r.json(); })); return tables.get(k); };
+const table = (standard, ind, sex) => { const k = `${standard}-${ind}-${sex}`; if (!tables.has(k)) tables.set(k, get(`${BASE}/du-lieu/tang-truong/${k}.json?v=${V}`).then((r) => { if (!r.ok) throw new Error(k); return r.json(); })); return tables.get(k); };
 /** L, M and S at x, with linear interpolation between tabulated months. */
 export function lmsAt(rows, x) { let i = rows.findLastIndex((r) => r[0] <= x + 1e-9); if (i < 0) return null; const a = rows[i]; if (Math.abs(a[0] - x) < 1e-9) return { l: a[1], m: a[2], s: a[3] }; const b = rows[i + 1]; if (!b) return null; const t = (x - a[0]) / (b[0] - a[0]); return { l: a[1] + t * (b[1] - a[1]), m: a[2] + t * (b[2] - a[2]), s: a[3] + t * (b[3] - a[3]) }; }
 export async function assess(i, get = table) {

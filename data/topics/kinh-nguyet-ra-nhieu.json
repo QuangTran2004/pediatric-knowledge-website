@@ -169,5 +169,202 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nội mạc tử cung mất phối hợp",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chu kỳ không rụng trứng: thường gặp nhất",
+     "c": [
+      "kinh-nguyet-ra-nhieu:rkado0"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bệnh von Willebrand",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Rối loạn phối hợp nội tiết, miễn dịch, mạch máu ở nội mạc tử cung",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Chảy máu kéo dài",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Da xanh, chấm xuất huyết, bầm tím",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Thiếu máu",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận vị thành niên ra kinh nhiều",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghĩ đến chảy máu liên quan thai nghén",
+     "c": [
+      "kinh-nguyet-ra-nhieu:rkado1"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tìm da xanh, chấm xuất huyết, bầm tím; đánh giá Tanner",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a4"
+     ]
+    },
+    {
+     "t": "Kinh kéo dài từ 7 ngày?",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a5"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Tìm bệnh chảy máu như von Willebrand",
+         "c": [
+          "kinh-nguyet-ra-nhieu:a5",
+          "kinh-nguyet-ra-nhieu:a2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hay gặp nhất: chu kỳ không rụng trứng",
+         "c": [
+          "kinh-nguyet-ra-nhieu:rkado0"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại chảy máu từ đường tiết niệu hoặc tiêu hóa",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a7"
+     ]
+    },
+    {
+     "t": "Chẩn đoán hình ảnh chỉ khi điều trị ban đầu thất bại",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị theo mức mất máu",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị khi thiếu máu hoặc ảnh hưởng nhiều tới sinh hoạt",
+     "c": [
+      "kinh-nguyet-ra-nhieu:a8"
+     ]
+    },
+    {
+     "t": "Hemoglobin?",
+     "c": [
+      "kinh-nguyet-ra-nhieu:rkado23"
+     ],
+     "if": [
+      {
+       "a": "Bình thường, chảy máu nhẹ",
+       "then": [
+        {
+         "t": "Thuốc không nội tiết và theo dõi (câu trích không nêu liều)",
+         "c": [
+          "kinh-nguyet-ra-nhieu:rkado23"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thiếu máu",
+       "then": [
+        {
+         "t": "Có thể phối hợp thuốc nội tiết và không nội tiết (câu trích không nêu liều)",
+         "c": [
+          "kinh-nguyet-ra-nhieu:rkado23",
+          "kinh-nguyet-ra-nhieu:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

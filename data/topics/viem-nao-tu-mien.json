@@ -368,6 +368,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kháng thể đánh vào nơron",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm trùng trước đó ở nhiều người bệnh",
+     "c": [
+      "viem-nao-tu-mien:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Khối u ở một số người bệnh",
+     "c": [
+      "viem-nao-tu-mien:a10"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đáp ứng miễn dịch quá mức với kháng nguyên của nơron",
+     "c": [
+      "viem-nao-tu-mien:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Kháng thể trực tiếp gây bệnh",
+     "c": [
+      "viem-nao-tu-mien:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tổn thương hệ viền",
+     "c": [
+      "viem-nao-tu-mien:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thay đổi hành vi, loạn thần",
+     "c": [
+      "viem-nao-tu-mien:ab17313"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Bệnh não, co giật",
+     "c": [
+      "viem-nao-tu-mien:ab17313"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Điều trị chậm: biến chứng nặng",
+     "c": [
+      "viem-nao-tu-mien:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

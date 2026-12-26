@@ -92,5 +92,64 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "thoi-gian",
+   "kind": "DIAGNOSIS",
+   "title": "Phân loại ho theo thời gian",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ho bao lâu?",
+     "c": [
+      "ho:ab02734"
+     ],
+     "if": [
+      {
+       "a": "Dưới 3 tuần",
+       "then": [
+        {
+         "t": "Ho cấp",
+         "c": [
+          "ho:ab02734"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "3–8 tuần",
+       "then": [
+        {
+         "t": "Ho bán cấp",
+         "c": [
+          "ho:ab02734"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 8 tuần, hoặc trên 4 tuần ở trẻ từ 14 tuổi trở xuống",
+       "then": [
+        {
+         "t": "Ho mạn",
+         "c": [
+          "ho:ab02734"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ho kéo dài hoặc nặng có thể báo hiệu bệnh nền quan trọng",
+     "c": [
+      "ho:ab02732"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

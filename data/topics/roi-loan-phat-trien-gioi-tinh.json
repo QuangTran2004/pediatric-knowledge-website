@@ -125,6 +125,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-phat-trien-gioi-tinh:f2",
+   "section": "pathophysiology",
+   "text": "Gen SRY trên nhiễm sắc thể Y khởi động hướng nam",
+   "doc": "pmid-32491367",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-phat-trien-gioi-tinh:f5",
+   "section": "pathophysiology",
+   "text": "Thai nam và nữ có chung mầm sinh dục tới 7 tuần",
+   "doc": "pmid-32491367",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-phat-trien-gioi-tinh:f7",
+   "section": "pathophysiology",
+   "text": "Bộ phận sinh dục nữ hoặc mơ hồ",
+   "doc": "pmid-32491367",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-phat-trien-gioi-tinh:f8",
+   "section": "pathophysiology",
+   "text": "Đột biến gen SOX9: nhiễm sắc thể XY nhưng bộ phận sinh dục nữ hoặc mơ hồ",
+   "doc": "pmid-32491367",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-phat-trien-gioi-tinh:a3",
    "section": "pathophysiology",
    "text": "Thiếu 21-hydroxylase gây nam hóa ở trẻ gái và có thể gây cơn mất muối.",
@@ -351,6 +383,105 @@
      "c": [
       "roi-loan-phat-trien-gioi-tinh:a10"
      ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai con đường biệt hóa giới tính",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Thai nam và nữ có chung mầm sinh dục tới 7 tuần",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:f5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Gen SRY trên nhiễm sắc thể Y khởi động hướng nam",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Đột biến gen SOX9: nhiễm sắc thể XY nhưng bộ phận sinh dục nữ hoặc mơ hồ",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:f8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Tăng sản thượng thận bẩm sinh: thiếu 21-hydroxylase",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:a3",
+      "roi-loan-phat-trien-gioi-tinh:a13"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Trẻ gái bị nam hóa",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Cơn mất muối ở trẻ sơ sinh",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:a3",
+      "roi-loan-phat-trien-gioi-tinh:a11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Bộ phận sinh dục nữ hoặc mơ hồ",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:f7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
     }
    ]
   }

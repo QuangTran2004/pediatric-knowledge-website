@@ -215,5 +215,194 @@
    "to": 19
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kênh clo mở kéo dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống barbiturat; khoảng liều an toàn hẹp",
+     "c": [
+      "ngo-doc-barbiturat:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kênh clo của thụ thể GABA typ A mở kéo dài",
+     "c": [
+      "ngo-doc-barbiturat:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Giảm đáp ứng với glutamat",
+     "c": [
+      "ngo-doc-barbiturat:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Ức chế thần kinh trung ương",
+     "c": [
+      "ngo-doc-barbiturat:rkphe01"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Trung tâm hô hấp ở hành não bị ức chế",
+     "c": [
+      "ngo-doc-barbiturat:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Hôn mê, giảm phản xạ gân xương",
+     "c": [
+      "ngo-doc-barbiturat:vn8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Giảm thông khí, tụt huyết áp, hạ thân nhiệt",
+     "c": [
+      "ngo-doc-barbiturat:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm phổi hít, phù phổi, suy đa tạng",
+     "c": [
+      "ngo-doc-barbiturat:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc barbiturat",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá suy hô hấp: ngừng thở, tụt lưỡi, tắc đờm",
+     "c": [
+      "ngo-doc-barbiturat:vn9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đo đường huyết tại giường khi rối loạn ý thức",
+     "c": [
+      "ngo-doc-barbiturat:a5"
+     ]
+    },
+    {
+     "t": "Không có thuốc giải độc đặc hiệu: điều trị hỗ trợ",
+     "c": [
+      "ngo-doc-barbiturat:a9"
+     ]
+    },
+    {
+     "t": "Vấn đề nổi bật?",
+     "c": [
+      "ngo-doc-barbiturat:a4"
+     ],
+     "if": [
+      {
+       "a": "Giảm thông khí",
+       "then": [
+        {
+         "t": "Đặt nội khí quản có bóng chèn, thở máy",
+         "c": [
+          "ngo-doc-barbiturat:vn32"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Tụt huyết áp",
+       "then": [
+        {
+         "t": "Dịch tinh thể và thuốc vận mạch",
+         "c": [
+          "ngo-doc-barbiturat:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt ngộ độc benzodiazepin, rượu, opioid; rối loạn natri máu",
+     "c": [
+      "ngo-doc-barbiturat:a7",
+      "ngo-doc-barbiturat:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

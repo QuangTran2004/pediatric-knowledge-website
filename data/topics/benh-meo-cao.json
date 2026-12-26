@@ -548,6 +548,174 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ vết cào tới hạch viêm hạt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bartonella henselae từ vết cào, cắn của mèo con",
+     "c": [
+      "benh-meo-cao:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "sign",
+     "t": "Sẩn hoặc mụn mủ ở chỗ cào",
+     "c": [
+      "benh-meo-cao:ab92524"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hạch gần chỗ cào sưng sau 1–2 tuần",
+     "c": [
+      "benh-meo-cao:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Phản ứng viêm hạt với hoại tử trung tâm",
+     "c": [
+      "benh-meo-cao:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Hạch to đau, kéo dài hàng tuần đến hàng tháng",
+     "c": [
+      "benh-meo-cao:a4",
+      "benh-meo-cao:ab92524"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Hạch hóa mủ tạo áp xe, khoảng 10%",
+     "c": [
+      "benh-meo-cao:a11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Biến chứng mắt, dưới 10%",
+     "c": [
+      "benh-meo-cao:a12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm não, viêm màng não vô khuẩn",
+     "c": [
+      "benh-meo-cao:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào dùng kháng sinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Miễn dịch và mức độ?",
+     "c": [
+      "benh-meo-cao:ab925218",
+      "benh-meo-cao:a9"
+     ],
+     "if": [
+      {
+       "a": "Miễn dịch bình thường, không biến chứng",
+       "then": [
+        {
+         "t": "Thường tự khỏi trong 2–4 tuần",
+         "c": [
+          "benh-meo-cao:ab925218"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có biến chứng",
+       "then": [
+        {
+         "t": "Dùng kháng sinh",
+         "c": [
+          "benh-meo-cao:ab925218"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hạch to nhiều, đau",
+       "then": [
+        {
+         "t": "Azithromycin 5 ngày giúp giảm đau, chưa chứng minh rút ngắn bệnh",
+         "c": [
+          "benh-meo-cao:a9"
+         ]
+        },
+        {
+         "t": "10 mg/kg ngày 1, sau đó 5 mg/kg ngày 2 đến ngày 5 (tối đa ở người lớn 500 mg ngày 1, 250 mg các ngày sau)",
+         "c": [
+          "benh-meo-cao:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

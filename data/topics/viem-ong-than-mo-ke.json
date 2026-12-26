@@ -326,6 +326,118 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm rồi xơ ở ống thận và mô kẽ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thuốc, như cephalosporin",
+     "c": [
+      "viem-ong-than-mo-ke:a1",
+      "viem-ong-than-mo-ke:a14"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm trùng",
+     "c": [
+      "viem-ong-than-mo-ke:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ống thận – mô kẽ nhu cầu cao mà máu nuôi ít",
+     "c": [
+      "viem-ong-than-mo-ke:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Viêm ống thận, mô kẽ; cầu thận thường không tổn thương",
+     "c": [
+      "viem-ong-than-mo-ke:ab14692"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Cytokin thúc đẩy tích tụ collagen",
+     "c": [
+      "viem-ong-than-mo-ke:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sốt, phát ban, bạch cầu ái toan; hiếm khi đủ",
+     "c": [
+      "viem-ong-than-mo-ke:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Có thể kèm viêm màng bồ đào hai bên",
+     "c": [
+      "viem-ong-than-mo-ke:a15"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Xơ hóa, giảm mức lọc cầu thận",
+     "c": [
+      "viem-ong-than-mo-ke:a3",
+      "viem-ong-than-mo-ke:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

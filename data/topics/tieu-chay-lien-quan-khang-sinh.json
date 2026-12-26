@@ -198,5 +198,164 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hệ vi khuẩn ruột bị xáo trộn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dùng kháng sinh",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hệ vi khuẩn đường ruột thay đổi",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Clostridioides difficile phát triển, sinh độc tố",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:a3",
+      "tieu-chay-lien-quan-khang-sinh:ab37081"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Tiêu chảy phân nước, sốt nhẹ, đau bụng dưới",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Viêm đại tràng giả mạc",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:ab37082"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Phình đại tràng nhiễm độc, thủng đại tràng",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:ab37082",
+      "tieu-chay-lien-quan-khang-sinh:a10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Sốc nhiễm khuẩn",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:ab37082"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào xét nghiệm Clostridioides difficile",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi nằm viện gần đây, dùng kháng sinh trong 3 tháng trước",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:a6"
+     ]
+    },
+    {
+     "t": "Phân lỏng từ 3 lần trong 24 giờ?",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:a6",
+      "tieu-chay-lien-quan-khang-sinh:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới bệnh",
+         "c": [
+          "tieu-chay-lien-quan-khang-sinh:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không tiêu chảy",
+       "then": [
+        {
+         "t": "Không xét nghiệm; độc tố dương tính cũng không cần điều trị",
+         "c": [
+          "tieu-chay-lien-quan-khang-sinh:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ sơ sinh hay mang vi khuẩn mà không có triệu chứng",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:a4"
+     ]
+    },
+    {
+     "t": "Phân biệt Salmonella, Shigella, Vibrio, viêm dạ dày ruột do virus",
+     "c": [
+      "tieu-chay-lien-quan-khang-sinh:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

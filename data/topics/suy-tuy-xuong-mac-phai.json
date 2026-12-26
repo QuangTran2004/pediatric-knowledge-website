@@ -316,6 +316,190 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào gốc tạo máu cạn dần",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vô căn: khoảng 65%",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Yếu tố di truyền và môi trường",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Cơ chế miễn dịch và cơ chế nội tại",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tế bào gốc tạo máu suy giảm",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Da xanh, mệt, khó thở do thiếu máu",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a5",
+      "suy-tuy-xuong-mac-phai:vn14"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sốt, nhiễm trùng do giảm bạch cầu",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chấm xuất huyết, chảy máu niêm mạc",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nhiễm nấm xâm lấn",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Chuyển thành bệnh tăng sinh lympho",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị suy tủy xương mắc phải",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngừng thuốc hoặc hóa chất nghi gây bệnh nếu có thể",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a11"
+     ]
+    },
+    {
+     "t": "Điều trị tùy mức độ nặng",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a11"
+     ]
+    },
+    {
+     "t": "Ghép tế bào gốc tạo máu: hiệu quả nhất hiện tại",
+     "c": [
+      "suy-tuy-xuong-mac-phai:vn77"
+     ]
+    },
+    {
+     "t": "Biến chứng cần cảnh giác?",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a5",
+      "suy-tuy-xuong-mac-phai:a6"
+     ],
+     "if": [
+      {
+       "a": "Giảm nặng bạch cầu trung tính",
+       "then": [
+        {
+         "t": "Nguy cơ nhiễm nấm xâm lấn",
+         "c": [
+          "suy-tuy-xuong-mac-phai:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Giảm tiểu cầu",
+       "then": [
+        {
+         "t": "Chấm xuất huyết, chảy máu niêm mạc",
+         "c": [
+          "suy-tuy-xuong-mac-phai:a5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

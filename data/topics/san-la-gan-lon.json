@@ -221,5 +221,191 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Sán trưởng thành trong đường mật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn sống rau thủy sinh, uống nước có ấu trùng",
+     "c": [
+      "san-la-gan-lon:vny2_17"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Giai đoạn cấp, 6–12 tuần sau khi nuốt",
+     "c": [
+      "san-la-gan-lon:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Sốt rất cao, đau hạ sườn phải, gan to",
+     "c": [
+      "san-la-gan-lon:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Sán trưởng thành đẻ trứng trong đường mật",
+     "c": [
+      "san-la-gan-lon:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Tắc mật, viêm đường mật",
+     "c": [
+      "san-la-gan-lon:vny2_66"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Viêm tụy cấp, xuất huyết tiêu hóa",
+     "c": [
+      "san-la-gan-lon:vny2_66"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi nhiễm sán lá gan lớn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi ăn rau sống, đặc biệt rau thủy sinh",
+     "c": [
+      "san-la-gan-lon:a5"
+     ]
+    },
+    {
+     "t": "Sốt rất cao, đau hạ sườn phải, gan to, đôi khi vàng da",
+     "c": [
+      "san-la-gan-lon:a4"
+     ]
+    },
+    {
+     "t": "Kết quả xét nghiệm?",
+     "c": [
+      "san-la-gan-lon:a6",
+      "san-la-gan-lon:a7"
+     ],
+     "if": [
+      {
+       "a": "Bạch cầu ái toan máu tăng rõ",
+       "then": [
+        {
+         "t": "Nghĩ tới sán lá gan lớn",
+         "c": [
+          "san-la-gan-lon:a6",
+          "san-la-gan-lon:vny2_75"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Transaminase tới hàng nghìn",
+       "then": [
+        {
+         "t": "Viêm gan cấp, viêm gan tự miễn, sốc gan",
+         "c": [
+          "san-la-gan-lon:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thuoc",
+   "kind": "TREATMENT",
+   "title": "Triclabendazol theo hai nguồn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đáp ứng kém với praziquantel và albendazol",
+     "c": [
+      "san-la-gan-lon:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Theo nguồn nào?",
+     "c": [
+      "san-la-gan-lon:vny2_106",
+      "san-la-gan-lon:a8"
+     ],
+     "if": [
+      {
+       "a": "Bộ Y tế",
+       "then": [
+        {
+         "t": "20 mg/kg/ngày trong một ngày, chia 2 lần cách nhau 6–8 giờ, sau ăn no (nguồn không nêu liều tối đa, không nêu liều riêng cho trẻ em)",
+         "c": [
+          "san-la-gan-lon:vny2_106"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tổng quan quốc tế",
+       "then": [
+        {
+         "t": "10 mg/kg/ngày trong 2 ngày, uống sau ăn (nguồn không nêu liều tối đa)",
+         "c": [
+          "san-la-gan-lon:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

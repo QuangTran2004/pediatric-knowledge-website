@@ -365,6 +365,106 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Gen lai EWS–FLI1 và khối u xương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chuyển đoạn t(11;22)(q24;q12), khoảng 85% khối u",
+     "c": [
+      "sarcom-ewing:a3",
+      "sarcom-ewing:vngj_8"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tạo gen lai EWS–FLI1",
+     "c": [
+      "sarcom-ewing:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Protein lai là yếu tố phiên mã bất thường",
+     "c": [
+      "sarcom-ewing:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "U ở xương hoặc mô mềm: khung chậu, xương trục, xương đùi",
+     "c": [
+      "sarcom-ewing:ab46096"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau từng lúc, nặng lên về đêm; sưng tại chỗ",
+     "c": [
+      "sarcom-ewing:a6",
+      "sarcom-ewing:ab46097"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Gãy xương bệnh lý",
+     "c": [
+      "sarcom-ewing:a12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Di căn phổi, xương, tủy xương",
+     "c": [
+      "sarcom-ewing:vngj_16_17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

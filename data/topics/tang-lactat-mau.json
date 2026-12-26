@@ -179,5 +179,152 @@
    "to": 684
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ tăng lactat máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại nguyên nhân do lấy máu: buộc garo, khó lấy máu",
+     "c": [
+      "tang-lactat-mau:vn5"
+     ]
+    },
+    {
+     "t": "Lactat trên 4 mmol/L, pH dưới 7,35, bicarbonat dưới 20 mmol/L?",
+     "c": [
+      "tang-lactat-mau:ab20260"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Toan lactic: tìm sốc, giảm tưới máu, nhiễm khuẩn huyết, ngộ độc",
+         "c": [
+          "tang-lactat-mau:ab20260",
+          "tang-lactat-mau:a8",
+          "tang-lactat-mau:a4"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Toan chuyển hóa nặng: nghĩ tới bệnh chuyển hóa tiên phát",
+         "c": [
+          "tang-lactat-mau:vn18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đo điện giải, khí máu; khoảng trống anion tăng khi trên 12 mEq/L",
+         "c": [
+          "tang-lactat-mau:a6",
+          "tang-lactat-mau:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Sản xuất nhiều và đào thải kém",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Giảm tưới máu mô, nhiễm khuẩn huyết",
+     "c": [
+      "tang-lactat-mau:a8"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Ngộ độc thuốc, rối loạn chuyển hóa bẩm sinh",
+     "c": [
+      "tang-lactat-mau:a8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Sản xuất nhiều lactat",
+     "c": [
+      "tang-lactat-mau:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Gan và thận giảm đào thải",
+     "c": [
+      "tang-lactat-mau:a1",
+      "tang-lactat-mau:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Lactat huyết thanh trên 4 mmol/L",
+     "c": [
+      "tang-lactat-mau:ab20260"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Toan lactic: pH dưới 7,35, bicarbonat dưới 20 mmol/L",
+     "c": [
+      "tang-lactat-mau:ab20260"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

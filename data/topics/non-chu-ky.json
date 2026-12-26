@@ -289,6 +289,181 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục ruột – não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền, môi trường, thần kinh tự chủ",
+     "c": [
+      "non-chu-ky:a1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Migraine ở bản thân hoặc gia đình: tới 82%",
+     "c": [
+      "non-chu-ky:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Rối loạn trục ruột – não",
+     "c": [
+      "non-chu-ky:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hoạt hóa trục dưới đồi – tuyến yên – thượng thận",
+     "c": [
+      "non-chu-ky:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Mất cân bằng giao cảm – phế vị",
+     "c": [
+      "non-chu-ky:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Các đợt nôn",
+     "c": [
+      "non-chu-ky:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Mất nước, rối loạn điện giải, toan chuyển hóa",
+     "c": [
+      "non-chu-ky:a12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tổn thương thận cấp",
+     "c": [
+      "non-chu-ky:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Dự phòng và cắt cơn nôn chu kỳ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giai đoạn?",
+     "c": [
+      "non-chu-ky:a10",
+      "non-chu-ky:a15"
+     ],
+     "if": [
+      {
+       "a": "Giữa các đợt",
+       "then": [
+        {
+         "t": "Ngủ đều, tránh nhịn đói lâu, tìm yếu tố khởi phát",
+         "c": [
+          "non-chu-ky:a10"
+         ]
+        },
+        {
+         "t": "Dự phòng: propranolol, cyproheptadin, aprepitant (câu trích không nêu liều)",
+         "c": [
+          "non-chu-ky:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trong cơn",
+       "then": [
+        {
+         "t": "Có migraine ở bản thân hoặc gia đình: thuốc điều trị migraine",
+         "c": [
+          "non-chu-ky:a15"
+         ]
+        },
+        {
+         "t": "Đối kháng thụ thể 5-HT3 và NK-1 uống hoặc tĩnh mạch (câu trích không nêu liều)",
+         "c": [
+          "non-chu-ky:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nôn kéo dài: mất nước, rối loạn điện giải, tổn thương thận cấp",
+     "c": [
+      "non-chu-ky:a12"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

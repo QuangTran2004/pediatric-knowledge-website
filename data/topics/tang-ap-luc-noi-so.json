@@ -509,6 +509,91 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết sớm hay muộn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ nôn: luôn nghĩ đến nguyên nhân nội sọ, gồm chấn thương do bạo hành",
+     "c": [
+      "tang-ap-luc-noi-so:rkvom2"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Triệu chứng?",
+     "c": [
+      "tang-ap-luc-noi-so:vn15",
+      "tang-ap-luc-noi-so:vn16"
+     ],
+     "if": [
+      {
+       "a": "Sớm",
+       "then": [
+        {
+         "t": "Đau đầu, nôn, kích thích, thay đổi ý thức, mắt nhìn xuống",
+         "c": [
+          "tang-ap-luc-noi-so:vn15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Muộn",
+       "then": [
+        {
+         "t": "Hôn mê, đồng tử giãn không đáp ứng, tư thế bất thường, tam chứng Cushing",
+         "c": [
+          "tang-ap-luc-noi-so:vn16"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhũ nhi?",
+     "c": [
+      "tang-ap-luc-noi-so:a7"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Giãn khớp sọ, thóp phồng; không thấy phù gai thị",
+         "c": [
+          "tang-ap-luc-noi-so:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khám mắt tìm phù gai thị",
+         "c": [
+          "tang-ap-luc-noi-so:a8",
+          "tang-ap-luc-noi-so:vn16"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chẩn đoán hình ảnh, chọc dịch não tủy, khám mắt",
+     "c": [
+      "tang-ap-luc-noi-so:a8"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

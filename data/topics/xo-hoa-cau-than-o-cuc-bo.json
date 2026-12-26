@@ -318,6 +318,118 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất tế bào có chân",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Yếu tố lưu hành trong máu chưa xác định",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm trùng, thuốc, thích nghi huyết động, di truyền",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:ab53055"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào có chân mất chân và mất dần",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a2",
+      "xo-hoa-cau-than-o-cuc-bo:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào còn lại phì đại để bù trừ",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Cầu thận xơ hóa, hyalin hóa, dính",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Phù, protein niệu nhiều, giảm albumin máu",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tăng huyết áp, suy thận giai đoạn cuối",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a14"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Huyết khối tĩnh mạch, nhiễm trùng tái diễn",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

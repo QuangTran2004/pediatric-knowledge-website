@@ -10,6 +10,17 @@
  "codes": {},
  "claims": [
   {
+   "key": "teo-ruot-non:a12",
+   "section": "admission",
+   "text": "Nơi không thể phẫu thuật: chuyển tuyến an toàn lên tuyến chuyên sâu để xử trí, phẫu thuật.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 416 · BÀI 43 CẤP CỨU DỊ TẬT BẨM SINH ĐƯỜNG TIÊU HÓA › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.2. Chăm sóc và điều trị theo các cấp khám bệnh, chữa bệnh › 4.2.2. Cấp khám bệnh, chữa bệnh cơ bản",
+   "page": 416,
+   "quote": "Như cấp khám bệnh, chữa bệnh ban đầu và: - Phát hiện dị tật qua khám lâm sàng, chụp X quang và siêu âm nếu có - Nhịn ăn, truyền dịch và sử dụng kháng sinh khi cần - Trường hợp không thể thực hiện phẫu thuật: chuyển tuyến an toàn lên tuyến chuyên sâu để xử trí, phẫu thuật",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "teo-ruot-non:vn43_87",
    "section": "clinical",
    "text": "Nôn dịch xanh từ ngày đầu hoặc ngày thứ hai; tắc càng cao nôn càng sớm và nhiều.",
@@ -41,6 +52,17 @@
    "locator": "tr. 412",
    "page": 412,
    "quote": "Tắc càng thấp, chướng bụng càng nhiều, mức khí dịch càng nhiều và rõ",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-ruot-non:a11",
+   "section": "treatment_goals",
+   "text": "Ổn định trước phẫu thuật: giữ ấm, hỗ trợ hô hấp, tuần hoàn, nhịn ăn, nuôi dưỡng tĩnh mạch, dùng kháng sinh khi cần.",
+   "doc": "qd-byt-2323-2025",
+   "locator": "tr. 415 · BÀI 43 CẤP CỨU DỊ TẬT BẨM SINH ĐƯỜNG TIÊU HÓA › 4. CHĂM SÓC VÀ ĐIỀU TRỊ › 4.1. Nguyên tắc chăm sóc và điều trị",
+   "page": 415,
+   "quote": "- Ổn định bệnh nhân trước phẫu thuật: giữ ấm, hỗ trợ hô hấp, tuần hoàn, nhịn ăn, nuôi dưỡng tĩnh mạch, dùng kháng sinh khi cần - Phẫu thuật khi có chỉ định - Chăm sóc ổn định bệnh nhân sau mổ - Chuyển tuyến khi vượt quá khả năng điều trị",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -188,6 +210,9 @@
   "treatment_goals": [
    [
     "teo-ruot-non:a8"
+   ],
+   [
+    "teo-ruot-non:a11"
    ]
   ],
   "complications": [
@@ -199,6 +224,11 @@
    [
     "teo-ruot-non:a10"
    ]
+  ],
+  "admission": [
+   [
+    "teo-ruot-non:a12"
+   ]
   ]
  },
  "chapters": [
@@ -208,5 +238,126 @@
    "to": 416
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh nghi teo ruột non",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nôn dịch xanh từ ngày đầu hoặc ngày thứ hai",
+     "c": [
+      "teo-ruot-non:vn43_87"
+     ]
+    },
+    {
+     "t": "Chụp X-quang bụng không chuẩn bị",
+     "c": [
+      "teo-ruot-non:ab19813"
+     ]
+    },
+    {
+     "t": "Tắc cao hay thấp?",
+     "c": [
+      "teo-ruot-non:vn43_87",
+      "teo-ruot-non:vn43_92"
+     ],
+     "if": [
+      {
+       "a": "Cao",
+       "then": [
+        {
+         "t": "Nôn càng sớm và nhiều",
+         "c": [
+          "teo-ruot-non:vn43_87"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thấp",
+       "then": [
+        {
+         "t": "Bụng chướng và mức khí dịch càng nhiều",
+         "c": [
+          "teo-ruot-non:vn43_92"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt ruột quay bất thường kèm xoắn ruột, Hirschsprung, tắc ruột phân su",
+     "c": [
+      "teo-ruot-non:a7"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Ổn định và chuyển phẫu thuật",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giữ ấm, hỗ trợ hô hấp, tuần hoàn, nhịn ăn, nuôi dưỡng tĩnh mạch",
+     "c": [
+      "teo-ruot-non:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đặt ống thông dạ dày giảm áp, bù dịch, điện giải",
+     "c": [
+      "teo-ruot-non:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Kháng sinh khi cần",
+     "c": [
+      "teo-ruot-non:a11"
+     ]
+    },
+    {
+     "t": "Nơi đang điều trị phẫu thuật được không?",
+     "c": [
+      "teo-ruot-non:a12"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chuyển tuyến an toàn lên tuyến chuyên sâu",
+         "c": [
+          "teo-ruot-non:a12"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Được",
+       "then": [
+        {
+         "t": "Phẫu thuật sau khi đã ổn định",
+         "c": [
+          "teo-ruot-non:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -179,5 +179,68 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có nhân tuyến giáp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi bệnh, khám; TSH là xét nghiệm đầu tiên",
+     "c": [
+      "nhan-tuyen-giap:a5",
+      "nhan-tuyen-giap:a6"
+     ]
+    },
+    {
+     "t": "Siêu âm tuyến giáp",
+     "c": [
+      "nhan-tuyen-giap:a5"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu nghi ác tính?",
+     "c": [
+      "nhan-tuyen-giap:a7"
+     ],
+     "if": [
+      {
+       "a": "Vôi hóa vi thể, bờ không đều, giảm âm",
+       "then": [
+        {
+         "t": "Phải loại trừ ung thư",
+         "c": [
+          "nhan-tuyen-giap:a7",
+          "nhan-tuyen-giap:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đa số không triệu chứng, chức năng giáp bình thường",
+         "c": [
+          "nhan-tuyen-giap:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mẫu ít tế bào nang mà không thấy tế bào ác tính không có nghĩa là lành tính",
+     "c": [
+      "nhan-tuyen-giap:a10"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

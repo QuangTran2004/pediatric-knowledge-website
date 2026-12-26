@@ -547,6 +547,170 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào tua gai tăng sinh và u hạt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến BRAF/MAPK/ERK",
+     "c": [
+      "benh-mo-bao-langerhans:a7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào tua gai tăng sinh đơn dòng",
+     "c": [
+      "benh-mo-bao-langerhans:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thu hút lympho T, bạch cầu ái toan, đại thực bào",
+     "c": [
+      "benh-mo-bao-langerhans:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "U hạt ở xương, da, gan, tuyến yên",
+     "c": [
+      "benh-mo-bao-langerhans:a3",
+      "benh-mo-bao-langerhans:ab36351"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tổn thương xương tiêu, tới 50%",
+     "c": [
+      "benh-mo-bao-langerhans:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Ban giống viêm da tiết bã",
+     "c": [
+      "benh-mo-bao-langerhans:vngc_15_16"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Viêm tai xương chũm tái diễn",
+     "c": [
+      "benh-mo-bao-langerhans:vngc_8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nguy cơ cao khi ở lách, gan, tủy xương, phổi",
+     "c": [
+      "benh-mo-bao-langerhans:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị theo cơ quan tổn thương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơ quan tổn thương?",
+     "c": [
+      "benh-mo-bao-langerhans:a10",
+      "benh-mo-bao-langerhans:a9"
+     ],
+     "if": [
+      {
+       "a": "Chỉ ở da, hạch hoặc tuyến yên",
+       "then": [
+        {
+         "t": "Nguy cơ thấp",
+         "c": [
+          "benh-mo-bao-langerhans:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lách, gan, tủy xương hoặc phổi",
+       "then": [
+        {
+         "t": "Nguy cơ cao",
+         "c": [
+          "benh-mo-bao-langerhans:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hướng điều trị tùy một hay nhiều cơ quan",
+     "c": [
+      "benh-mo-bao-langerhans:a9"
+     ]
+    },
+    {
+     "t": "Sau điều trị: mỗi 3 tháng trong 2 năm đầu, mỗi 6 tháng trong 2 năm tiếp, rồi hằng năm",
+     "c": [
+      "benh-mo-bao-langerhans:vngc_108"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

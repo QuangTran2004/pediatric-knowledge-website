@@ -631,6 +631,118 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thủy dịch không thoát được",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đa số đơn lẻ; thể di truyền thường do gen CYP1B1",
+     "c": [
+      "glocom-bam-sinh:a2",
+      "glocom-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Lưới bè và góc tiền phòng phát triển bất thường",
+     "c": [
+      "glocom-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Nhãn áp tăng",
+     "c": [
+      "glocom-bam-sinh:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Giác mạc và củng mạc giãn",
+     "c": [
+      "glocom-bam-sinh:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Mắt to, vết rạn Haab",
+     "c": [
+      "glocom-bam-sinh:a5",
+      "glocom-bam-sinh:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đục giác mạc",
+     "c": [
+      "glocom-bam-sinh:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tổn thương thần kinh thị",
+     "c": [
+      "glocom-bam-sinh:ab20676"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Mất thị lực",
+     "c": [
+      "glocom-bam-sinh:ab20676"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

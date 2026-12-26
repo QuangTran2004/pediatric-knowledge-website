@@ -159,5 +159,67 @@
    "to": 392
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ biếng ăn",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lượng ăn giảm so với trước hoặc so với trẻ bình thường",
+     "c": [
+      "bieng-an-o-tre-nho:vc24"
+     ]
+    },
+    {
+     "t": "Đối chiếu BMI, chỉ số tăng trưởng với biểu đồ chuẩn",
+     "c": [
+      "bieng-an-o-tre-nho:a4"
+     ]
+    },
+    {
+     "t": "Có suy dinh dưỡng, sụt cân hoặc thiếu chất?",
+     "c": [
+      "bieng-an-o-tre-nho:ab39061",
+      "bieng-an-o-tre-nho:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghi rối loạn né tránh, hạn chế thức ăn: đánh giá y khoa, dinh dưỡng, tâm lý",
+         "c": [
+          "bieng-an-o-tre-nho:ab39061",
+          "bieng-an-o-tre-nho:ab39067"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Công thức máu, sinh hóa, chức năng gan, tuyến giáp, vitamin, khoáng chất",
+         "c": [
+          "bieng-an-o-tre-nho:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Xét nghiệm không dùng để chẩn đoán biếng ăn",
+         "c": [
+          "bieng-an-o-tre-nho:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

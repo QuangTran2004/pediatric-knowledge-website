@@ -612,6 +612,65 @@
      "how": "lead"
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị hội chứng Bartter",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu: kali máu về bình thường bằng bù kali uống",
+     "c": [
+      "hoi-chung-bartter:a14"
+     ]
+    },
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "hoi-chung-bartter:a15",
+      "hoi-chung-bartter:a18"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh",
+       "then": [
+        {
+         "t": "Có thể phải truyền dung dịch muối để bù thể tích",
+         "c": [
+          "hoi-chung-bartter:a15"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Nhũ nhi, trẻ em",
+       "then": [
+        {
+         "t": "Thể vừa đến nặng: tái khám mỗi 3–6 tháng",
+         "c": [
+          "hoi-chung-bartter:a18"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ức chế men chuyển, chẹn thụ thể angiotensin: giảm protein niệu, tăng kali máu",
+     "c": [
+      "hoi-chung-bartter:a16"
+     ]
+    },
+    {
+     "t": "Lựa chọn khác: indomethacin, amilorid, spironolacton (câu trích không nêu liều)",
+     "c": [
+      "hoi-chung-bartter:a17"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

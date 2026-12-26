@@ -418,6 +418,73 @@
      "how": "lead"
     }
    ]
+  },
+  {
+   "id": "nhan-biet",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết cơn tím thiếu oxy",
+   "for": "Nhũ nhi, trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Các dấu hiệu trong cơn?",
+     "c": [
+      "con-tim-thieu-oxy:a8",
+      "con-tim-thieu-oxy:a3"
+     ],
+     "if": [
+      {
+       "a": "Hô hấp",
+       "then": [
+        {
+         "t": "Thở nhanh và sâu, tím nặng dần",
+         "c": [
+          "con-tim-thieu-oxy:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Toàn thân",
+       "then": [
+        {
+         "t": "Quấy khóc không dỗ được",
+         "c": [
+          "con-tim-thieu-oxy:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Tim",
+       "then": [
+        {
+         "t": "Tiếng thổi ở tim nhỏ đi",
+         "c": [
+          "con-tim-thieu-oxy:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có thể gây ngất, kèm hoặc không kèm ngừng tim",
+     "c": [
+      "con-tim-thieu-oxy:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Phân biệt bệnh tim khác có luồng thông phải – trái",
+     "c": [
+      "con-tim-thieu-oxy:a4"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

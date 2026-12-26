@@ -273,5 +273,107 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mô hình ba nguy cơ",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Trẻ có sẵn yếu tố dễ tổn thương",
+     "c": [
+      "hoi-chung-dot-tu-o-tre-nho:a5"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tác nhân khởi phát",
+     "c": [
+      "hoi-chung-dot-tu-o-tre-nho:a5"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Giai đoạn phát triển quyết định",
+     "c": [
+      "hoi-chung-dot-tu-o-tre-nho:a5"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nằm sấp: giảm phản xạ thức tỉnh",
+     "c": [
+      "hoi-chung-dot-tu-o-tre-nho:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Chăn đệm, quá nóng",
+     "c": [
+      "hoi-chung-dot-tu-o-tre-nho:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tăng nguy cơ ngạt",
+     "c": [
+      "hoi-chung-dot-tu-o-tre-nho:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Không đáp ứng trong lúc ngủ, 21 ngày đến 9 tháng tuổi",
+     "c": [
+      "hoi-chung-dot-tu-o-tre-nho:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "g",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

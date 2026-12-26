@@ -274,6 +274,116 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Enzym methylmalonyl-CoA mutase không hoạt động",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền lặn",
+     "c": [
+      "acid-methylmalonic-mau:ab140921"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu enzym methylmalonyl-CoA mutase hoặc đồng yếu tố",
+     "c": [
+      "acid-methylmalonic-mau:ab14091"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Nhịn ăn, stress, tăng đạm",
+     "c": [
+      "acid-methylmalonic-mau:ab140917"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Đợt mất bù chuyển hóa",
+     "c": [
+      "acid-methylmalonic-mau:a9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Li bì, nôn, giảm trương lực cơ, hôn mê",
+     "c": [
+      "acid-methylmalonic-mau:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Bệnh thận",
+     "c": [
+      "acid-methylmalonic-mau:a10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Viêm tụy cấp ở 10–27%",
+     "c": [
+      "acid-methylmalonic-mau:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tổn thương nhân xám trung ương",
+     "c": [
+      "acid-methylmalonic-mau:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

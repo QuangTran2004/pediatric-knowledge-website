@@ -351,6 +351,103 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Van ba lá đóng thấp và hậu quả",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Lá van ba lá không tách khỏi vách liên thất trong bào thai",
+     "c": [
+      "benh-ebstein:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Thất phải chia thành phần nhĩ hóa và phần còn hoạt động",
+     "c": [
+      "benh-ebstein:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hở van ba lá",
+     "c": [
+      "benh-ebstein:a14"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nhĩ phải to",
+     "c": [
+      "benh-ebstein:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Kèm thông liên nhĩ",
+     "c": [
+      "benh-ebstein:ab12458"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tím, khoảng 50% ở sơ sinh, nhũ nhi",
+     "c": [
+      "benh-ebstein:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy tim, rối loạn nhịp nhanh",
+     "c": [
+      "benh-ebstein:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

@@ -522,6 +522,53 @@
      "how": "lead"
     }
    ]
+  },
+  {
+   "id": "mien-dich",
+   "kind": "TREATMENT",
+   "title": "Theo dõi và bù miễn dịch",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ suy giảm miễn dịch?",
+     "c": [
+      "hoi-chung-digeorge:ab72058",
+      "hoi-chung-digeorge:a13"
+     ],
+     "if": [
+      {
+       "a": "Không có tuyến ức, giảm nặng tế bào T",
+       "then": [
+        {
+         "t": "Thể hoàn toàn, dưới 1%, đe dọa tính mạng",
+         "c": [
+          "hoi-chung-digeorge:ab72058"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Giảm gammaglobulin máu và nhiễm trùng tái diễn",
+       "then": [
+        {
+         "t": "Bù globulin miễn dịch (câu trích không nêu liều)",
+         "c": [
+          "hoi-chung-digeorge:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tế bào T mỗi 6–12 tháng ở tuổi nhỏ; globulin miễn dịch hằng năm",
+     "c": [
+      "hoi-chung-digeorge:a17"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

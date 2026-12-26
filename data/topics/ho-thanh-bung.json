@@ -468,5 +468,107 @@
    "to": 416
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ruột trần trong nước ối",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chưa rõ hoàn toàn",
+     "c": [
+      "ho-thanh-bung:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Thành bụng trước không hình thành đầy đủ",
+     "c": [
+      "ho-thanh-bung:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ruột không có màng che, tiếp xúc nước ối",
+     "c": [
+      "ho-thanh-bung:a3",
+      "ho-thanh-bung:ab18173"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Ruột dày, dính, giãn, phủ lớp fibrin",
+     "c": [
+      "ho-thanh-bung:a5",
+      "ho-thanh-bung:ab18173"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Khối ruột bên phải cuống rốn",
+     "c": [
+      "ho-thanh-bung:vn43_118"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Teo ruột non, khoảng 10%; ruột xoay bất toàn",
+     "c": [
+      "ho-thanh-bung:vn43_119"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn huyết, viêm ruột hoại tử",
+     "c": [
+      "ho-thanh-bung:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

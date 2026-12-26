@@ -310,6 +310,130 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai con đường làm tăng calci máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cường cận giáp",
+     "c": [
+      "tang-calci-mau:vn36"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Ngộ độc vitamin D, dùng thừa calci",
+     "c": [
+      "tang-calci-mau:vn36"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Ung thư, bất động kéo dài, thiazid",
+     "c": [
+      "tang-calci-mau:vn36"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Qua hormon cận giáp",
+     "c": [
+      "tang-calci-mau:a2",
+      "tang-calci-mau:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Không qua hormon cận giáp",
+     "c": [
+      "tang-calci-mau:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Calci máu tăng",
+     "c": [
+      "tang-calci-mau:ab34751"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đái nhiều, uống nhiều, táo bón, yếu cơ, nôn",
+     "c": [
+      "tang-calci-mau:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Sỏi thận, suy thận",
+     "c": [
+      "tang-calci-mau:a10"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Loạn nhịp, rối loạn ý thức",
+     "c": [
+      "tang-calci-mau:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

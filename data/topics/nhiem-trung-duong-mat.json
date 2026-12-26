@@ -293,6 +293,194 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tắc mật và vi khuẩn vào máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Sỏi ống mật chủ: thường gặp nhất",
+     "c": [
+      "nhiem-trung-duong-mat:ab43721"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Sau phẫu thuật đường mật như Kasai",
+     "c": [
+      "nhiem-trung-duong-mat:vc11"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Áp lực trong đường mật tăng",
+     "c": [
+      "nhiem-trung-duong-mat:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Biểu mô mất khả năng bảo vệ, viêm nặng",
+     "c": [
+      "nhiem-trung-duong-mat:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Vi khuẩn, hay gặp Escherichia coli",
+     "c": [
+      "nhiem-trung-duong-mat:vc13"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Vi khuẩn và nội độc tố vào máu, bạch huyết",
+     "c": [
+      "nhiem-trung-duong-mat:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Vàng da, ngứa, phân bạc màu",
+     "c": [
+      "nhiem-trung-duong-mat:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Sốt, rét run, đau bụng",
+     "c": [
+      "nhiem-trung-duong-mat:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Sốc nhiễm khuẩn khi điều trị chậm",
+     "c": [
+      "nhiem-trung-duong-mat:ab437234"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi nhiễm khuẩn đường mật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, rét run, đau bụng, vàng da, phân bạc màu",
+     "c": [
+      "nhiem-trung-duong-mat:a5"
+     ]
+    },
+    {
+     "t": "Hỏi phẫu thuật đường mật như Kasai, cắt nang ống mật chủ",
+     "c": [
+      "nhiem-trung-duong-mat:vc11"
+     ]
+    },
+    {
+     "t": "Bilirubin, phosphatase kiềm, GGT tăng kiểu ứ mật",
+     "c": [
+      "nhiem-trung-duong-mat:a7"
+     ]
+    },
+    {
+     "t": "Bạch cầu?",
+     "c": [
+      "nhiem-trung-duong-mat:a6"
+     ],
+     "if": [
+      {
+       "a": "Tăng, trung tính ưu thế",
+       "then": [
+        {
+         "t": "Phù hợp nhiễm khuẩn đường mật",
+         "c": [
+          "nhiem-trung-duong-mat:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Giảm",
+       "then": [
+        {
+         "t": "Có thể nhiễm khuẩn huyết",
+         "c": [
+          "nhiem-trung-duong-mat:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sốt cao, rét run, nhiễm trùng nhiễm độc",
+     "c": [
+      "nhiem-trung-duong-mat:vc21"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

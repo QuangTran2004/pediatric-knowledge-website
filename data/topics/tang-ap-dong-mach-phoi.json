@@ -169,5 +169,207 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Động mạch phổi nhỏ dày lên",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tế bào nội mạc giảm sản xuất nitric oxid, prostacyclin",
+     "c": [
+      "tang-ap-dong-mach-phoi:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tăng sinh tế bào nội mạc và cơ trơn",
+     "c": [
+      "tang-ap-dong-mach-phoi:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lớp áo giữa của động mạch phổi nhỏ dày lên",
+     "c": [
+      "tang-ap-dong-mach-phoi:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Khó thở, mệt, đau ngực",
+     "c": [
+      "tang-ap-dong-mach-phoi:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "P2 mạnh, thổi hở van ba lá",
+     "c": [
+      "tang-ap-dong-mach-phoi:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tiền ngất, ngất, phù chân",
+     "c": [
+      "tang-ap-dong-mach-phoi:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi tăng áp động mạch phổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khó thở, mệt, đau ngực, tiền ngất; P2 mạnh",
+     "c": [
+      "tang-ap-dong-mach-phoi:a4",
+      "tang-ap-dong-mach-phoi:a6"
+     ]
+    },
+    {
+     "t": "Triệu chứng mơ hồ, thường chậm chẩn đoán trung bình 2 năm",
+     "c": [
+      "tang-ap-dong-mach-phoi:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thăm dò từ ít xâm lấn đến thông tim phải",
+     "c": [
+      "tang-ap-dong-mach-phoi:a7"
+     ]
+    },
+    {
+     "t": "Áp lực trung bình khi thông tim phải?",
+     "c": [
+      "tang-ap-dong-mach-phoi:ab55830"
+     ],
+     "if": [
+      {
+       "a": "Trên 20 mmHg",
+       "then": [
+        {
+         "t": "Tăng áp động mạch phổi",
+         "c": [
+          "tang-ap-dong-mach-phoi:ab55830"
+         ]
+        },
+        {
+         "t": "Loại trừ bệnh mô liên kết, HIV, xơ gan, sán máng",
+         "c": [
+          "tang-ap-dong-mach-phoi:a8"
+         ]
+        },
+        {
+         "t": "Thể vô căn: chỉ khi đã loại trừ mọi nguyên nhân",
+         "c": [
+          "tang-ap-dong-mach-phoi:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không vượt",
+       "then": [
+        {
+         "t": "Chưa đủ tiêu chuẩn",
+         "c": [
+          "tang-ap-dong-mach-phoi:ab55830"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Nghiệm pháp giãn mạch và hướng dùng thuốc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghiệm pháp giãn mạch khi thông tim phải",
+     "c": [
+      "tang-ap-dong-mach-phoi:a10"
+     ]
+    },
+    {
+     "t": "Áp lực trung bình giảm 10 mmHg?",
+     "c": [
+      "tang-ap-dong-mach-phoi:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có thể dùng thuốc chẹn kênh calci (câu trích không nêu liều)",
+         "c": [
+          "tang-ap-dong-mach-phoi:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Treprostinil tiêm truyền: có hiệu quả và an toàn ở trẻ em theo dữ liệu đã công bố (câu trích không nêu liều)",
+         "c": [
+          "tang-ap-dong-mach-phoi:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

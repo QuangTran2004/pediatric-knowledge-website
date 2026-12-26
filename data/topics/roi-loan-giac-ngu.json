@@ -182,5 +182,114 @@
    "to": 154
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ rối loạn giấc ngủ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi bệnh sử, thuốc đang dùng; dùng thang điểm",
+     "c": [
+      "roi-loan-giac-ngu:a3"
+     ]
+    },
+    {
+     "t": "Kiểu rối loạn?",
+     "c": [
+      "roi-loan-giac-ngu:a2"
+     ],
+     "if": [
+      {
+       "a": "Mất ngủ",
+       "then": [
+        {
+         "t": "Ít nhất ba lần một tuần trong ít nhất một tháng",
+         "c": [
+          "roi-loan-giac-ngu:vb6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ngủ nhiều",
+       "then": [
+        {
+         "t": "Thang Epworth về mức độ buồn ngủ",
+         "c": [
+          "roi-loan-giac-ngu:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hành vi bất thường khi ngủ",
+       "then": [
+        {
+         "t": "Miên hành: choàng dậy từ giấc ngủ sâu, hành động như có mục đích",
+         "c": [
+          "roi-loan-giac-ngu:vn19"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm trầm cảm, lo âu, rối loạn căng thẳng sau sang chấn, sử dụng chất",
+     "c": [
+      "roi-loan-giac-ngu:a5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí theo loại rối loạn giấc ngủ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại rối loạn?",
+     "c": [
+      "roi-loan-giac-ngu:a6"
+     ],
+     "if": [
+      {
+       "a": "Mất ngủ",
+       "then": [
+        {
+         "t": "Liệu pháp nhận thức – hành vi",
+         "c": [
+          "roi-loan-giac-ngu:a7"
+         ]
+        },
+        {
+         "t": "Tập thư giãn trước khi ngủ: hít sâu thở đều, thả lỏng cơ",
+         "c": [
+          "roi-loan-giac-ngu:vn44"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Miên hành, hoảng sợ ban đêm",
+       "then": [
+        {
+         "t": "Vỗ về, đặt trẻ nhẹ nhàng trở lại giường",
+         "c": [
+          "roi-loan-giac-ngu:vn46"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

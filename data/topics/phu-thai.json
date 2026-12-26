@@ -449,5 +449,243 @@
    "frequency": "Very rare (<4-1%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Dịch thoát khỏi lòng mạch",
+   "for": "Thai nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tăng áp lực mao mạch",
+     "c": [
+      "phu-thai:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Giảm áp lực keo",
+     "c": [
+      "phu-thai:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Tổn thương mao mạch",
+     "c": [
+      "phu-thai:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Tắc bạch huyết",
+     "c": [
+      "phu-thai:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Dịch thoát khỏi lòng mạch nhiều hơn",
+     "c": [
+      "phu-thai:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Bạch huyết trở về chậm",
+     "c": [
+      "phu-thai:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Phù thai",
+     "c": [
+      "phu-thai:a2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Mẹ: đa ối, hội chứng gương",
+     "c": [
+      "phu-thai:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Thai chết lưu, đẻ non, tử vong sơ sinh",
+     "c": [
+      "phu-thai:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận phù thai",
+   "for": "Thai nhi và trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm: từ 2 vùng tích dịch bất thường trở lên",
+     "c": [
+      "phu-thai:ab53615"
+     ]
+    },
+    {
+     "t": "Siêu âm chi tiết thai, bánh rau, tim thai; Doppler động mạch não giữa",
+     "c": [
+      "phu-thai:a12"
+     ]
+    },
+    {
+     "t": "Sàng lọc kháng thể (Coombs gián tiếp)?",
+     "c": [
+      "phu-thai:a12",
+      "phu-thai:ab536124"
+     ],
+     "if": [
+      {
+       "a": "Thể miễn dịch",
+       "then": [
+        {
+         "t": "Thể miễn dịch",
+         "c": [
+          "phu-thai:ab536124"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể không miễn dịch",
+       "then": [
+        {
+         "t": "Chiếm 85–95%: cân nhắc mọi nguyên nhân",
+         "c": [
+          "phu-thai:ab536124",
+          "phu-thai:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sinh ở nơi có khả năng hồi sức sơ sinh",
+     "c": [
+      "phu-thai:a13"
+     ],
+     "tone": "refer"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng xử trí phù thai",
+   "for": "Thai nhi và trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trước hay sau sinh?",
+     "c": [
+      "phu-thai:a7",
+      "phu-thai:a8"
+     ],
+     "if": [
+      {
+       "a": "Trước sinh",
+       "then": [
+        {
+         "t": "Theo nguyên nhân và tuổi thai khi xuất hiện",
+         "c": [
+          "phu-thai:a7"
+         ]
+        },
+        {
+         "t": "Truyền máu song thai: có thể đốt laser mạch nối",
+         "c": [
+          "phu-thai:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sau sinh",
+       "then": [
+        {
+         "t": "Hồi sức ban đầu",
+         "c": [
+          "phu-thai:a8"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Tìm và điều trị nguyên nhân",
+         "c": [
+          "phu-thai:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

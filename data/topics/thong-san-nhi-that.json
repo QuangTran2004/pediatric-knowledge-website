@@ -205,5 +205,226 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Gối nội tâm mạc không hòa nhập",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hội chứng Down: 40–50% thai có thông sàn nhĩ thất",
+     "c": [
+      "thong-san-nhi-that:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Gối nội tâm mạc, bình thường hòa nhập cuối tuần thứ tư",
+     "c": [
+      "thong-san-nhi-that:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thông giữa các buồng tim và hở van nhĩ thất",
+     "c": [
+      "thong-san-nhi-that:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thể hoàn toàn: luồng thông trái – phải lớn",
+     "c": [
+      "thong-san-nhi-that:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Sức cản mạch phổi giảm",
+     "c": [
+      "thong-san-nhi-that:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Suy tim lúc 4–6 tuần tuổi",
+     "c": [
+      "thong-san-nhi-that:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thể bán phần: vài năm đầu có thể không triệu chứng",
+     "c": [
+      "thong-san-nhi-that:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết thể thông sàn nhĩ thất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm mặt cắt bốn buồng: chẩn đoán trước sinh",
+     "c": [
+      "thong-san-nhi-that:a9"
+     ]
+    },
+    {
+     "t": "Thể giải phẫu?",
+     "c": [
+      "thong-san-nhi-that:a2"
+     ],
+     "if": [
+      {
+       "a": "Hoàn toàn",
+       "then": [
+        {
+         "t": "Suy tim lúc 4–6 tuần tuổi",
+         "c": [
+          "thong-san-nhi-that:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Bán phần",
+       "then": [
+        {
+         "t": "Có thể không triệu chứng trong vài năm đầu",
+         "c": [
+          "thong-san-nhi-that:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trung gian",
+       "then": [
+        {
+         "t": "Thể trung gian",
+         "c": [
+          "thong-san-nhi-that:a2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thông liên nhĩ lỗ thứ nhất: không có thông liên thất, không có van chung",
+     "c": [
+      "thong-san-nhi-that:a11"
+     ]
+    },
+    {
+     "t": "Trẻ lớn chưa điều trị: thông tim đánh giá sức cản mạch phổi",
+     "c": [
+      "thong-san-nhi-that:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Thời điểm phẫu thuật thể hoàn toàn",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị triệt để: phẫu thuật sửa chữa",
+     "c": [
+      "thong-san-nhi-that:a12"
+     ]
+    },
+    {
+     "t": "Suy tim nặng hoặc chậm tăng trưởng?",
+     "c": [
+      "thong-san-nhi-that:a14"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Mổ trước 3 tháng tuổi",
+         "c": [
+          "thong-san-nhi-that:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Sửa sớm, thường trước 6 tháng tuổi",
+         "c": [
+          "thong-san-nhi-that:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Quá muộn: bệnh mạch máu phổi không hồi phục",
+     "c": [
+      "thong-san-nhi-that:a13"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

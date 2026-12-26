@@ -193,5 +193,66 @@
    "to": 181
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ thấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đo đúng: trên 2 tuổi đo đứng, dưới 2 tuổi đo nằm",
+     "c": [
+      "lun-vo-can:a4"
+     ]
+    },
+    {
+     "t": "Tốc độ tăng trưởng?",
+     "c": [
+      "lun-vo-can:a5",
+      "lun-vo-can:ab049111"
+     ],
+     "if": [
+      {
+       "a": "Bình thường",
+       "then": [
+        {
+         "t": "Gợi ý nguyên nhân sinh lý",
+         "c": [
+          "lun-vo-can:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không bình thường",
+       "then": [
+        {
+         "t": "Xét nghiệm, chẩn đoán hình ảnh, xét nghiệm phân tử theo lâm sàng",
+         "c": [
+          "lun-vo-can:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trước nghiệm pháp kích thích: mồi steroid sinh dục khi trẻ trai trên 11 tuổi, trẻ gái trên 10 tuổi chưa đạt Tanner 3",
+     "c": [
+      "lun-vo-can:a7"
+     ]
+    },
+    {
+     "t": "Không mồi: trẻ chậm lớn thể tạng dễ bị chẩn đoán nhầm",
+     "c": [
+      "lun-vo-can:a8"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

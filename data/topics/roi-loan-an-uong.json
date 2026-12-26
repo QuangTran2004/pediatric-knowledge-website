@@ -165,5 +165,137 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá an toàn trước khi cho ăn lại",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ có thể trông khỏe dù đã mất ổn định",
+     "c": [
+      "roi-loan-an-uong:rkman0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thể nào?",
+     "c": [
+      "roi-loan-an-uong:a5"
+     ],
+     "if": [
+      {
+       "a": "Chán ăn tâm thần",
+       "then": [
+        {
+         "t": "Thể chán ăn tâm thần",
+         "c": [
+          "roi-loan-an-uong:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Cuồng ăn",
+       "then": [
+        {
+         "t": "Thể cuồng ăn",
+         "c": [
+          "roi-loan-an-uong:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tránh né hoặc hạn chế thức ăn",
+       "then": [
+        {
+         "t": "Thể tránh né hoặc hạn chế",
+         "c": [
+          "roi-loan-an-uong:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chỉ cho ăn, bù nước khi đã có glucose, điện giải và kế hoạch: nguy cơ hội chứng nuôi ăn lại",
+     "c": [
+      "roi-loan-an-uong:rkman12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đánh giá khẩn ý nghĩ tự sát, rối loạn tâm thần kèm theo",
+     "c": [
+      "roi-loan-an-uong:rkman3"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nhiều bệnh nội khoa có thể giống rối loạn ăn uống",
+     "c": [
+      "roi-loan-an-uong:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị rối loạn ăn uống",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chỉ cho ăn, bù nước khi đã có glucose, điện giải và kế hoạch",
+     "c": [
+      "roi-loan-an-uong:rkman12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thường phối hợp trị liệu tâm lý và thuốc (câu trích không nêu liều)",
+     "c": [
+      "roi-loan-an-uong:a6"
+     ]
+    },
+    {
+     "t": "Thể nào?",
+     "c": [
+      "roi-loan-an-uong:a7",
+      "roi-loan-an-uong:a8"
+     ],
+     "if": [
+      {
+       "a": "Chán ăn tâm thần",
+       "then": [
+        {
+         "t": "Trị liệu dựa vào gia đình: hứa hẹn nhất",
+         "c": [
+          "roi-loan-an-uong:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tránh né thức ăn, trên 10 tuổi",
+       "then": [
+        {
+         "t": "Có thể dùng trị liệu nhận thức – hành vi",
+         "c": [
+          "roi-loan-an-uong:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

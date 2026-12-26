@@ -619,5 +619,60 @@
    "to": 416
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí ban đầu thoát vị cuống rốn",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ổn định đường thở, bọc vô khuẩn, ống thông dạ dày giảm áp, đường truyền",
+     "c": [
+      "thoat-vi-ron-cuong-ron:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Băng quá ướt hoặc quấn vòng quanh có thể làm mủn túi, cản trở tưới máu",
+     "c": [
+      "thoat-vi-ron-cuong-ron:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Kích thước khối?",
+     "c": [
+      "thoat-vi-ron-cuong-ron:a11"
+     ],
+     "if": [
+      {
+       "a": "Nhỏ",
+       "then": [
+        {
+         "t": "Có thể đóng một thì trong 72 giờ đầu",
+         "c": [
+          "thoat-vi-ron-cuong-ron:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lớn",
+       "then": [
+        {
+         "t": "Giữ túi được bọc vô khuẩn",
+         "c": [
+          "thoat-vi-ron-cuong-ron:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

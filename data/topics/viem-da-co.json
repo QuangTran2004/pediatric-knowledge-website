@@ -165,6 +165,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-da-co:f1",
+   "section": "pathophysiology",
+   "text": "Cơ địa di truyền: hệ HLA gây khuynh hướng",
+   "doc": "pmid-30480969",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-da-co:a3",
    "section": "pathophysiology",
    "text": "Bổ thể được hoạt hóa, phức hợp tấn công màng lắng đọng ở thành mạch, gây bệnh vi mạch và viêm.",
@@ -722,6 +730,118 @@
       "viem-da-co:a12"
      ],
      "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Bệnh vi mạch ở cơ và da",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "o",
+     "role": "cause",
+     "t": "Cơ địa di truyền: hệ HLA gây khuynh hướng",
+     "c": [
+      "viem-da-co:f1"
+     ]
+    },
+    {
+     "id": "a",
+     "role": "cell",
+     "t": "Tế bào T, tế bào B, gen cảm ứng interferon typ 1",
+     "c": [
+      "viem-da-co:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Bổ thể hoạt hóa, phức hợp tấn công màng lắng ở thành mạch",
+     "c": [
+      "viem-da-co:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Bệnh vi mạch và viêm",
+     "c": [
+      "viem-da-co:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Yếu cơ gốc chi: khó chải tóc, leo cầu thang",
+     "c": [
+      "viem-da-co:a6",
+      "viem-da-co:ab09692"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sẩn Gottron, ban tím quanh mắt",
+     "c": [
+      "viem-da-co:ab09692",
+      "viem-da-co:vnd14_15"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Vôi hóa, hay gặp hơn ở trẻ em",
+     "c": [
+      "viem-da-co:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Khó nuốt, viêm phổi hít",
+     "c": [
+      "viem-da-co:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "o",
+     "to": "a",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
     }
    ]
   }

@@ -172,5 +172,147 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kháng nguyên thức ăn và niêm mạc thực quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Kháng nguyên trong thức ăn, không khí",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:a2",
+      "viem-thuc-quan-tang-bach-cau-ai-toan:vnd5_47"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Yếu tố di truyền mạnh",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đáp ứng miễn dịch",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Trẻ nôn, đau bụng, khó nuốt",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:vnd5_46"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Không đỡ khi dùng thuốc chống tiết acid",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:vnd5_46"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Không dung nạp thức ăn, sụt cân",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:a3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nôn, khó nuốt kéo dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nôn, khó nuốt, đau bụng, không đỡ khi dùng thuốc chống tiết acid",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:vnd5_46"
+     ]
+    },
+    {
+     "t": "Nội soi, sinh thiết ở đoạn gần, giữa và xa của thực quản",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:a5"
+     ]
+    },
+    {
+     "t": "Đủ bằng chứng lâm sàng, nội soi và mô bệnh học?",
+     "c": [
+      "viem-thuc-quan-tang-bach-cau-ai-toan:a4",
+      "viem-thuc-quan-tang-bach-cau-ai-toan:a6",
+      "viem-thuc-quan-tang-bach-cau-ai-toan:a7"
+     ],
+     "if": [
+      {
+       "a": "Đủ",
+       "then": [
+        {
+         "t": "Loại trừ bệnh khác gây tăng bạch cầu ái toan rồi chẩn đoán",
+         "c": [
+          "viem-thuc-quan-tang-bach-cau-ai-toan:a4",
+          "viem-thuc-quan-tang-bach-cau-ai-toan:ab38296"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Trào ngược dạ dày – thực quản, Crohn, celiac, co thắt tâm vị",
+         "c": [
+          "viem-thuc-quan-tang-bach-cau-ai-toan:a6",
+          "viem-thuc-quan-tang-bach-cau-ai-toan:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

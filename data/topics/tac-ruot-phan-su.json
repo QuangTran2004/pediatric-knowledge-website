@@ -297,6 +297,177 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Phân su đặc bít lòng ruột",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Xơ nang ở khoảng 80–90% trẻ",
+     "c": [
+      "tac-ruot-phan-su:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Trẻ nhẹ cân: thể không do xơ nang",
+     "c": [
+      "tac-ruot-phan-su:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Phân su đặc, dính và khô",
+     "c": [
+      "tac-ruot-phan-su:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Lòng ruột bị tắc",
+     "c": [
+      "tac-ruot-phan-su:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nôn dịch mật, bụng chướng",
+     "c": [
+      "tac-ruot-phan-su:a13"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chậm hoặc không đi ngoài phân su",
+     "c": [
+      "tac-ruot-phan-su:a13"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy hô hấp do bụng chướng nhiều",
+     "c": [
+      "tac-ruot-phan-su:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Xoắn ruột, thủng ruột, viêm phúc mạc phân su",
+     "c": [
+      "tac-ruot-phan-su:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí tắc ruột phân su",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nôn dịch mật: nhịn ăn, đặt đường truyền tĩnh mạch bù dịch",
+     "c": [
+      "tac-ruot-phan-su:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có biến chứng?",
+     "c": [
+      "tac-ruot-phan-su:a17",
+      "tac-ruot-phan-su:a16"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thụt thuốc cản quang là điều trị đầu tiên",
+         "c": [
+          "tac-ruot-phan-su:a17"
+         ]
+        },
+        {
+         "t": "Thất bại: phẫu thuật",
+         "c": [
+          "tac-ruot-phan-su:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bụng chướng căng, sốt, sốc: nghĩ tới viêm phúc mạc phân su",
+         "c": [
+          "tac-ruot-phan-su:a16"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Phẫu thuật",
+         "c": [
+          "tac-ruot-phan-su:a17"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

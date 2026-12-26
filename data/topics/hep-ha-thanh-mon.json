@@ -210,5 +210,216 @@
    "to": 230
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ ống nội khí quản tới sẹo hẹp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đặt nội khí quản trên 12–24 giờ",
+     "c": [
+      "hep-ha-thanh-mon:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bẩm sinh",
+     "c": [
+      "hep-ha-thanh-mon:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ống ép gây hoại tử, phù nề, loét niêm mạc",
+     "c": [
+      "hep-ha-thanh-mon:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Mô hạt và mô xơ",
+     "c": [
+      "hep-ha-thanh-mon:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Đường thở dày và hẹp",
+     "c": [
+      "hep-ha-thanh-mon:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Khó thở vào, thở rít, co kéo cơ hô hấp",
+     "c": [
+      "hep-ha-thanh-mon:vb9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tắc đường thở cấp khi nhiễm trùng, viêm",
+     "c": [
+      "hep-ha-thanh-mon:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hẹp hạ thanh môn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khó thở vào, thở rít, co kéo cơ hô hấp",
+     "c": [
+      "hep-ha-thanh-mon:vb9"
+     ]
+    },
+    {
+     "t": "Hỏi đặt nội khí quản, mở khí quản, bỏng, chấn thương",
+     "c": [
+      "hep-ha-thanh-mon:vb7"
+     ]
+    },
+    {
+     "t": "Nội soi thanh quản ống mềm: phương pháp chính",
+     "c": [
+      "hep-ha-thanh-mon:a7"
+     ]
+    },
+    {
+     "t": "Đường kính hạ thanh môn ở sơ sinh?",
+     "c": [
+      "hep-ha-thanh-mon:ab54127"
+     ],
+     "if": [
+      {
+       "a": "Đủ tháng, dưới 4 mm",
+       "then": [
+        {
+         "t": "Hẹp hạ thanh môn",
+         "c": [
+          "hep-ha-thanh-mon:ab54127"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đẻ non, dưới 3 mm",
+       "then": [
+        {
+         "t": "Hẹp hạ thanh môn",
+         "c": [
+          "hep-ha-thanh-mon:ab54127"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt hẹp khí quản, vòng mạch, khối u, hít sặc",
+     "c": [
+      "hep-ha-thanh-mon:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng xử trí theo mức độ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ triệu chứng?",
+     "c": [
+      "hep-ha-thanh-mon:a9",
+      "hep-ha-thanh-mon:ab54120"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ",
+       "then": [
+        {
+         "t": "Theo dõi, đo chức năng hô hấp định kỳ",
+         "c": [
+          "hep-ha-thanh-mon:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng, đe dọa đường thở",
+       "then": [
+        {
+         "t": "Nong, đặt stent, tạo hình thanh khí quản hoặc mở khí quản",
+         "c": [
+          "hep-ha-thanh-mon:a10",
+          "hep-ha-thanh-mon:ab54120"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhiễm trùng, viêm, chấn thương thanh quản có thể gây tắc đường thở cấp",
+     "c": [
+      "hep-ha-thanh-mon:a11"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -303,6 +303,137 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu đồng yếu tố tổng hợp ADN và myelin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tự miễn: thiếu yếu tố nội",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a2",
+      "thieu-vitamin-b12-va-folat:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Kém hấp thu ở hồi tràng",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a2",
+      "thieu-vitamin-b12-va-folat:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Ăn thiếu thực phẩm nguồn động vật",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a2",
+      "thieu-vitamin-b12-va-folat:ab29520"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu vitamin B12",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Giảm tổng hợp ADN",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Giảm tổng hợp myelin",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Mệt, xanh xao, vàng da do tan máu",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Bệnh thần kinh ngoại vi, rối loạn tâm thần kinh",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy tim do thiếu máu; di chứng thần kinh nặng",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

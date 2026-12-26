@@ -389,5 +389,226 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất cân bằng dịch não tủy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tăng sản xuất dịch não tủy",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Giảm hấp thu dịch não tủy",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Áp lực nội sọ tăng",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:ab56091"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Đau đầu hằng ngày, 84%",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ù tai theo nhịp mạch, nhìn đôi",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:ab56091"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Phù gai thị",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:ab56091"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Mất thị lực vĩnh viễn",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau đầu kèm phù gai thị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau đầu, phù gai thị, nhìn đôi, ù tai theo nhịp mạch",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:ab56091"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ và chụp tĩnh mạch não",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có nguyên nhân thứ phát?",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a5",
+      "tang-ap-luc-noi-so-vo-can:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Não úng thủy, khối u, huyết khối xoang tĩnh mạch não, do thuốc",
+         "c": [
+          "tang-ap-luc-noi-so-vo-can:a5",
+          "tang-ap-luc-noi-so-vo-can:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đo áp lực: ngưỡng 25 cmH₂O ở trẻ không an thần, không béo phì",
+         "c": [
+          "tang-ap-luc-noi-so-vo-can:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Biến chứng nặng nhất: mất thị lực vĩnh viễn",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a9"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Bảo vệ thị lực là ưu tiên",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ba nguyên tắc: điều trị bệnh nền, bảo vệ thị lực, giảm đau đầu",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a7"
+     ]
+    },
+    {
+     "t": "Giảm thị lực nặng hoặc tiến triển?",
+     "c": [
+      "tang-ap-luc-noi-so-vo-can:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Can thiệp khẩn",
+         "c": [
+          "tang-ap-luc-noi-so-vo-can:a8"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Dẫn lưu dịch não tủy: hay phải mổ lại",
+         "c": [
+          "tang-ap-luc-noi-so-vo-can:a11"
+         ]
+        },
+        {
+         "t": "Stent xoang tĩnh mạch khi hẹp xoang và chênh áp",
+         "c": [
+          "tang-ap-luc-noi-so-vo-can:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị bệnh nền, giảm đau đầu",
+         "c": [
+          "tang-ap-luc-noi-so-vo-can:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

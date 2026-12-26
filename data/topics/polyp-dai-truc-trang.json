@@ -204,5 +204,70 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi polyp đại trực tràng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau bụng, chảy máu trực tràng, phân nhầy",
+     "c": [
+      "polyp-dai-truc-trang:a4"
+     ]
+    },
+    {
+     "t": "Khám trực tràng tìm polyp và nứt hậu môn",
+     "c": [
+      "polyp-dai-truc-trang:a12"
+     ]
+    },
+    {
+     "t": "Xét nghiệm máu, phân, nội soi đại tràng, chẩn đoán hình ảnh",
+     "c": [
+      "polyp-dai-truc-trang:a6"
+     ]
+    },
+    {
+     "t": "Polyp đơn lẻ hay hội chứng di truyền?",
+     "c": [
+      "polyp-dai-truc-trang:a7"
+     ],
+     "if": [
+      {
+       "a": "Đơn lẻ",
+       "then": [
+        {
+         "t": "Cắt polyp qua nội soi: triệt để nhất",
+         "c": [
+          "polyp-dai-truc-trang:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hội chứng đa polyp thiếu niên",
+       "then": [
+        {
+         "t": "Nội soi dạ dày và đại tràng từ 12–15 tuổi",
+         "c": [
+          "polyp-dai-truc-trang:a13"
+         ]
+        },
+        {
+         "t": "Có polyp: mỗi năm; không có: mỗi 2–3 năm",
+         "c": [
+          "polyp-dai-truc-trang:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

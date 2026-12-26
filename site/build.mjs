@@ -11,7 +11,9 @@ import { buildPages } from "./lib/pages.mjs";
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.dirname(HERE), arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return path.resolve(i > 0 ? process.argv[i + 1] : d); };
 const DATA = arg("data", path.join(ROOT, "data")), IMAGES = arg("images", path.join(ROOT, "images")), OUT = arg("out", path.join(ROOT, "dist"));
 const t0 = Date.now(), step = (m) => console.log(`${((Date.now() - t0) / 1000).toFixed(1).padStart(5)}s  ${m}`), sha = (b) => createHash("sha256").update(b).digest("hex").slice(0, 10);
-const write = (p, body) => { const f = path.join(OUT, p); mkdirSync(path.dirname(f), { recursive: true }); writeFileSync(f, body); };
+/** "3 000 µg" must never break after the 3 at the end of a line: inside the text of a page, the space between thousands does not break. */
+const whole = (html) => html.replace(/<(script|style)\b[\s\S]*?<\/\1>|>[^<]+/g, (m) => (m[0] === ">" ? m.replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0") : m));
+const write = (p, body) => { const f = path.join(OUT, p); mkdirSync(path.dirname(f), { recursive: true }); writeFileSync(f, p.endsWith(".html") ? whole(body) : body); };
 const some = process.argv.includes("--only") ? new Set(process.argv[process.argv.indexOf("--only") + 1].split(",")) : null;
 if (!some) rmSync(OUT, { recursive: true, force: true }); mkdirSync(OUT, { recursive: true });
 

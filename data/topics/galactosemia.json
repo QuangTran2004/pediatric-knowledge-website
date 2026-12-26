@@ -223,7 +223,69 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi galactosemia",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phát hiện từ đâu?",
+     "c": [
+      "galactosemia:a8",
+      "galactosemia:a5"
+     ],
+     "if": [
+      {
+       "a": "Sàng lọc sơ sinh",
+       "then": [
+        {
+         "t": "Galactose-1-phosphat hồng cầu, galactose máu, enzym GALT",
+         "c": [
+          "galactosemia:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Triệu chứng",
+       "then": [
+        {
+         "t": "Vàng da, gan to, không dung nạp thức ăn, xuất huyết",
+         "c": [
+          "galactosemia:a5",
+          "galactosemia:vnkf_87_88"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhiễm khuẩn huyết không loại trừ galactosemia",
+     "c": [
+      "galactosemia:a2"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Xác định: enzym GALT giảm và/hoặc hai biến thể gen GALT",
+     "c": [
+      "galactosemia:ab16919"
+     ]
+    },
+    {
+     "t": "Vẫn ăn lactose: có thể tổn thương não nặng",
+     "c": [
+      "galactosemia:a7"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

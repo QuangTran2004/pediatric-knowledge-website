@@ -161,5 +161,203 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu hormon cận giáp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cắt hoặc tổn thương tuyến khi phẫu thuật",
+     "c": [
+      "suy-can-giap:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu hormon cận giáp",
+     "c": [
+      "suy-can-giap:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hạ calci máu, tăng phosphat máu",
+     "c": [
+      "suy-can-giap:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng kích thích thần kinh – cơ",
+     "c": [
+      "suy-can-giap:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tê quanh miệng, co quắp bàn tay, bàn chân",
+     "c": [
+      "suy-can-giap:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Co thắt thanh quản, co giật",
+     "c": [
+      "suy-can-giap:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bệnh thận mạn, sỏi thận",
+     "c": [
+      "suy-can-giap:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ hạ calci máu nghi suy cận giáp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tê quanh miệng, co quắp bàn tay, co thắt thanh quản, co giật",
+     "c": [
+      "suy-can-giap:a4"
+     ]
+    },
+    {
+     "t": "Loại trừ hạ magnesi máu",
+     "c": [
+      "suy-can-giap:a5"
+     ]
+    },
+    {
+     "t": "Hormon cận giáp?",
+     "c": [
+      "suy-can-giap:a10",
+      "suy-can-giap:a6"
+     ],
+     "if": [
+      {
+       "a": "Thấp hoặc bình thường không tương xứng",
+       "then": [
+        {
+         "t": "Suy cận giáp",
+         "c": [
+          "suy-can-giap:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Khác",
+       "then": [
+        {
+         "t": "Phân biệt hạ magnesi máu, sai số xét nghiệm, kháng hormon cận giáp",
+         "c": [
+          "suy-can-giap:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị suy cận giáp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có thiếu magnesi?",
+     "c": [
+      "suy-can-giap:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phải bù magnesi mới có hiệu quả",
+         "c": [
+          "suy-can-giap:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bổ sung calci và vitamin D dạng hoạt tính, bù đủ vitamin D (câu trích không nêu liều)",
+         "c": [
+          "suy-can-giap:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Co thắt thanh quản, co giật",
+     "c": [
+      "suy-can-giap:a4"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

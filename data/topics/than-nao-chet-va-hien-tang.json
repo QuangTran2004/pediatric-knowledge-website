@@ -193,5 +193,102 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xac-dinh",
+   "kind": "DIAGNOSIS",
+   "title": "Các bước xác định chết não",
+   "for": "Trẻ em, trẻ sơ sinh đủ tháng",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi thai?",
+     "c": [
+      "than-nao-chet-va-hien-tang:a13",
+      "than-nao-chet-va-hien-tang:a12"
+     ],
+     "if": [
+      {
+       "a": "Dưới 37 tuần",
+       "then": [
+        {
+         "t": "Tài liệu không áp dụng",
+         "c": [
+          "than-nao-chet-va-hien-tang:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đủ tháng và trẻ em",
+       "then": [
+        {
+         "t": "Chẩn đoán lâm sàng",
+         "c": [
+          "than-nao-chet-va-hien-tang:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phải biết nguyên nhân hôn mê",
+     "c": [
+      "than-nao-chet-va-hien-tang:a6"
+     ]
+    },
+    {
+     "t": "Điều chỉnh tụt huyết áp, hạ thân nhiệt, rối loạn chuyển hóa; ngừng thuốc ảnh hưởng khám",
+     "c": [
+      "than-nao-chet-va-hien-tang:a14"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thân nhiệt trung tâm trên 36 °C",
+     "c": [
+      "than-nao-chet-va-hien-tang:a8"
+     ]
+    },
+    {
+     "t": "Đủ ba điều kiện: hôn mê, mất phản xạ thân não, ngừng thở?",
+     "c": [
+      "than-nao-chet-va-hien-tang:a4"
+     ],
+     "if": [
+      {
+       "a": "Đủ",
+       "then": [
+        {
+         "t": "Phản xạ nguồn gốc tủy vẫn có thể còn",
+         "c": [
+          "than-nao-chet-va-hien-tang:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa đủ",
+       "then": [
+        {
+         "t": "Một số bệnh có thể giống chết não",
+         "c": [
+          "than-nao-chet-va-hien-tang:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo tiêu chuẩn của nước mình cho từng lứa tuổi",
+     "c": [
+      "than-nao-chet-va-hien-tang:ab41861112"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

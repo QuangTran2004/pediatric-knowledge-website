@@ -429,6 +429,58 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ uống hóa chất ăn mòn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có triệu chứng hoặc loét miệng họng?",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:rkcor01"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Công thức máu, đông máu, sinh hóa, khí máu",
+         "c": [
+          "bong-hoa-chat-duong-tieu-hoa:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không loại trừ tổn thương thực quản, dạ dày; chất kiềm có thể không triệu chứng lúc đầu",
+         "c": [
+          "bong-hoa-chat-duong-tieu-hoa:rkcor01"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mất nước có thể làm hemoglobin, hematocrit cao giả",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a10"
+     ]
+    },
+    {
+     "t": "Phân biệt chấn thương, dị tật bẩm sinh, bỏng trực tiếp, nuốt nhiều loại thuốc",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a11"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

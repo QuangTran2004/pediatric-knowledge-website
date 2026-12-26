@@ -229,5 +229,184 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thất trái làm việc quá sức",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Van hai lá hoặc một lá; thấp tim",
+     "c": [
+      "hep-van-dong-mach-chu:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Áp lực tâm thu thất trái tăng",
+     "c": [
+      "hep-van-dong-mach-chu:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Cơ thất trái dày lên",
+     "c": [
+      "hep-van-dong-mach-chu:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Cần nhiều oxy, thời gian tưới máu giảm",
+     "c": [
+      "hep-van-dong-mach-chu:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ngất khi gắng sức do giảm tưới máu não",
+     "c": [
+      "hep-van-dong-mach-chu:a9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Rối loạn chức năng thất trái, suy tim",
+     "c": [
+      "hep-van-dong-mach-chu:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Nhũ nhi hẹp nặng: suy tim khoảng 2 tháng tuổi",
+     "c": [
+      "hep-van-dong-mach-chu:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Đột tử khi hẹp nặng có triệu chứng",
+     "c": [
+      "hep-van-dong-mach-chu:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hẹp van động mạch chủ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khám sơ sinh và khám định kỳ thường bỏ sót hẹp nặng",
+     "c": [
+      "hep-van-dong-mach-chu:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Biểu hiện thay đổi theo tuổi và mức hẹp?",
+     "c": [
+      "hep-van-dong-mach-chu:a7"
+     ],
+     "if": [
+      {
+       "a": "Nhũ nhi hẹp nặng",
+       "then": [
+        {
+         "t": "Thường suy tim vào khoảng 2 tháng tuổi",
+         "c": [
+          "hep-van-dong-mach-chu:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Ngất khi gắng sức",
+       "then": [
+        {
+         "t": "Do giảm tưới máu não",
+         "c": [
+          "hep-van-dong-mach-chu:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm tim: phương pháp chuẩn",
+     "c": [
+      "hep-van-dong-mach-chu:a11"
+     ]
+    },
+    {
+     "t": "Lượng giá mức hẹp bằng chênh áp qua van",
+     "c": [
+      "hep-van-dong-mach-chu:a12"
+     ]
+    },
+    {
+     "t": "Hẹp nặng có triệu chứng: nguy cơ đột tử cao",
+     "c": [
+      "hep-van-dong-mach-chu:a14"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

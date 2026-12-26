@@ -436,6 +436,55 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Virus hay vi khuẩn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bệnh cảnh?",
+     "c": [
+      "viem-phoi-do-virus:a4",
+      "viem-phoi-do-virus:a6"
+     ],
+     "if": [
+      {
+       "a": "Khởi phát từ từ, sốt không cao, có viêm long hô hấp trên trước đó",
+       "then": [
+        {
+         "t": "Gợi ý do virus",
+         "c": [
+          "viem-phoi-do-virus:a4",
+          "viem-phoi-do-virus:vn8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không điển hình",
+       "then": [
+        {
+         "t": "Không dấu hiệu nào phân biệt chắc chắn với viêm phổi do vi khuẩn",
+         "c": [
+          "viem-phoi-do-virus:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bạch cầu bình thường hay tăng nhẹ, lympho ưu thế; có thể giảm",
+     "c": [
+      "viem-phoi-do-virus:vn16",
+      "viem-phoi-do-virus:a5"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

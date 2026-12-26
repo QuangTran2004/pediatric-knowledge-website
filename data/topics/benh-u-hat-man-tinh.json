@@ -766,6 +766,104 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thực bào nuốt mà không diệt được",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Gen CYBB (liên kết X) và các gen lặn khác",
+     "c": [
+      "benh-u-hat-man-tinh:ab63742324"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "NADPH oxidase khiếm khuyết",
+     "c": [
+      "benh-u-hat-man-tinh:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Không tạo đủ gốc oxy hoạt động",
+     "c": [
+      "benh-u-hat-man-tinh:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tế bào thực bào kém diệt vi khuẩn và nấm",
+     "c": [
+      "benh-u-hat-man-tinh:ab63740"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nhiễm vi khuẩn, nấm nặng tái diễn, từ 2 năm đầu",
+     "c": [
+      "benh-u-hat-man-tinh:ab63741",
+      "benh-u-hat-man-tinh:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Phản ứng viêm rối loạn, u hạt",
+     "c": [
+      "benh-u-hat-man-tinh:ab63741"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Viêm đại tràng",
+     "c": [
+      "benh-u-hat-man-tinh:ab63741"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

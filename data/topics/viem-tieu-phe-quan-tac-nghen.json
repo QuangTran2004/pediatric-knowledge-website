@@ -210,5 +210,172 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm, sửa chữa bất thường và xơ hóa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Sau nhiễm virus: adenovirus, RSV, sởi",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a1",
+      "viem-tieu-phe-quan-tac-nghen:a13"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Sau ghép phổi hoặc ghép tế bào gốc",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:ab289514"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Viêm dưới biểu mô và sửa chữa bất thường",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Xơ hóa tiểu phế quản tận, tiểu phế quản hô hấp",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a2",
+      "viem-tieu-phe-quan-tac-nghen:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Phế nang ít thay đổi",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Khó thở và ho dai dẳng, tăng dần",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Dễ viêm phế quản, viêm phổi",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm tiểu phế quản tắc nghẽn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khó thở, ho dai dẳng tăng dần trong nhiều tuần đến nhiều tháng",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a4",
+      "viem-tieu-phe-quan-tac-nghen:a5"
+     ]
+    },
+    {
+     "t": "Hỏi khí độc, nhiễm virus gần đây, tiền sử ghép",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a6"
+     ]
+    },
+    {
+     "t": "Đo chức năng hô hấp là thiết yếu",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a7"
+     ]
+    },
+    {
+     "t": "Tắc nghẽn hồi phục sau thuốc giãn phế quản?",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a8",
+      "viem-tieu-phe-quan-tac-nghen:a9"
+     ],
+     "if": [
+      {
+       "a": "Không hồi phục, FEV1/FVC giảm",
+       "then": [
+        {
+         "t": "Phù hợp viêm tiểu phế quản tắc nghẽn",
+         "c": [
+          "viem-tieu-phe-quan-tac-nghen:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Theo cơn",
+       "then": [
+        {
+         "t": "Nghĩ tới hen",
+         "c": [
+          "viem-tieu-phe-quan-tac-nghen:a5",
+          "viem-tieu-phe-quan-tac-nghen:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt giãn phế quản, xơ nang, bệnh phổi kẽ, hít sặc",
+     "c": [
+      "viem-tieu-phe-quan-tac-nghen:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -294,6 +294,199 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hemoglobin S trùng hợp khi mất oxy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến thể gen HBB",
+     "c": [
+      "benh-hong-cau-hinh-liem:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hemoglobin S mất oxy trùng hợp thành sợi cứng",
+     "c": [
+      "benh-hong-cau-hinh-liem:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hồng cầu hình liềm, lặp lại thành không hồi phục",
+     "c": [
+      "benh-hong-cau-hinh-liem:a5",
+      "benh-hong-cau-hinh-liem:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tắc mạch",
+     "c": [
+      "benh-hong-cau-hinh-liem:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tan máu, thiếu máu",
+     "c": [
+      "benh-hong-cau-hinh-liem:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "HbF còn cao ở những tháng đầu ngăn trùng hợp",
+     "c": [
+      "benh-hong-cau-hinh-liem:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Viêm ngón tay, ngón chân trong năm đầu",
+     "c": [
+      "benh-hong-cau-hinh-liem:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Ứ máu ở lách, hội chứng ngực cấp, đột quỵ",
+     "c": [
+      "benh-hong-cau-hinh-liem:rksic0"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Phát hiện và theo dõi từ sàng lọc sơ sinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phát hiện bằng cách nào?",
+     "c": [
+      "benh-hong-cau-hinh-liem:a9"
+     ],
+     "if": [
+      {
+       "a": "Sàng lọc sơ sinh",
+       "then": [
+        {
+         "t": "Thường chưa có biến chứng vì HbF còn cao",
+         "c": [
+          "benh-hong-cau-hinh-liem:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có triệu chứng ở tuổi nhỏ",
+       "then": [
+        {
+         "t": "Viêm ngón tay, ngón chân có thể là biểu hiện sớm",
+         "c": [
+          "benh-hong-cau-hinh-liem:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sắc ký lỏng hiệu năng cao, điện di mao quản hoặc hội tụ đẳng điện",
+     "c": [
+      "benh-hong-cau-hinh-liem:a10"
+     ]
+    },
+    {
+     "t": "Kiểu gen HbSS hoặc HbSβ⁰-thalassemia?",
+     "c": [
+      "benh-hong-cau-hinh-liem:a15",
+      "benh-hong-cau-hinh-liem:a12"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Siêu âm Doppler xuyên sọ hằng năm từ 2 đến 16 tuổi",
+         "c": [
+          "benh-hong-cau-hinh-liem:a15"
+         ]
+        },
+        {
+         "t": "Hydroxyurea từ 9 tháng tuổi, bất kể mức độ nặng",
+         "c": [
+          "benh-hong-cau-hinh-liem:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Kiểu gen khác",
+       "then": [
+        {
+         "t": "Phòng và xử trí biến chứng cấp",
+         "c": [
+          "benh-hong-cau-hinh-liem:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

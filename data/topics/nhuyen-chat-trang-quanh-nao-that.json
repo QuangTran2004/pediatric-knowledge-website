@@ -285,7 +285,160 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào tạo myelin của não non tháng",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm trùng trong tử cung, vỡ ối sớm, viêm màng ối",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Stress oxy hóa",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a10"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào tiền thân của tế bào ít nhánh thoái hóa",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a10"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Quá trình tạo myelin bị gián đoạn",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a10"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Thể có nang: bại não co cứng hai bên",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a16",
+      "nhuyen-chat-trang-quanh-nao-that:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Thể lan tỏa: giảm nhận thức, rối loạn chú ý",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a16"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy giảm thị giác, thính lực",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:ab62696",
+      "nhuyen-chat-trang-quanh-nao-that:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Hình ảnh não ở trẻ đẻ non nguy cơ cao",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm qua thóp: ưu tiên ban đầu và theo dõi nhiều lần",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a12"
+     ]
+    },
+    {
+     "t": "Tăng âm quanh não thất diễn biến thế nào?",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a15",
+      "nhuyen-chat-trang-quanh-nao-that:a13"
+     ],
+     "if": [
+      {
+       "a": "Mất trong vòng một tuần, không tạo nang",
+       "then": [
+        {
+         "t": "Tăng âm thoáng qua",
+         "c": [
+          "nhuyen-chat-trang-quanh-nao-that:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Xuất hiện nang sau 2–6 tuần",
+       "then": [
+        {
+         "t": "Thể có nang",
+         "c": [
+          "nhuyen-chat-trang-quanh-nao-that:a13",
+          "nhuyen-chat-trang-quanh-nao-that:a2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghi thể không có nang: cộng hưởng từ nhạy hơn",
+     "c": [
+      "nhuyen-chat-trang-quanh-nao-that:a14"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

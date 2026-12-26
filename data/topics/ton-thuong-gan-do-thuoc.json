@@ -190,5 +190,186 @@
    "to": 353
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế nội tại và cơ chế đặc ứng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Paracetamol",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Kháng sinh, hay gặp amoxicillin – acid clavulanic",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Nội tại: phụ thuộc liều, dự đoán được",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Đặc ứng: không phụ thuộc liều, sau 7–14 ngày",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tổn thương gan",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đa số không triệu chứng; hay gặp nhất là vàng da",
+     "c": [
+      "ton-thuong-gan-do-thuoc:ab14674",
+      "ton-thuong-gan-do-thuoc:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thể miễn dịch: sốt, phát ban, tăng bạch cầu ái toan",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bệnh gan mạn tính, 17%",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi tổn thương gan do thuốc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đa số không triệu chứng; hay gặp nhất là vàng da",
+     "c": [
+      "ton-thuong-gan-do-thuoc:ab14674"
+     ]
+    },
+    {
+     "t": "Tiền sử dùng thuốc phù hợp, loại trừ bệnh gan khác",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a8"
+     ]
+    },
+    {
+     "t": "Kiểu tổn thương?",
+     "c": [
+      "ton-thuong-gan-do-thuoc:ab14671"
+     ],
+     "if": [
+      {
+       "a": "Tế bào gan",
+       "then": [
+        {
+         "t": "Thể tổn thương tế bào gan",
+         "c": [
+          "ton-thuong-gan-do-thuoc:ab14671"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ứ mật",
+       "then": [
+        {
+         "t": "Thể ứ mật",
+         "c": [
+          "ton-thuong-gan-do-thuoc:ab14671"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hỗn hợp",
+       "then": [
+        {
+         "t": "Thể hỗn hợp",
+         "c": [
+          "ton-thuong-gan-do-thuoc:ab14671"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không có xét nghiệm đặc hiệu",
+     "c": [
+      "ton-thuong-gan-do-thuoc:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

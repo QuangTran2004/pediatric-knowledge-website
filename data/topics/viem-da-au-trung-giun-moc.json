@@ -170,5 +170,138 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ấu trùng giun móc của chó, mèo",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Giun trưởng thành trong ruột chó, mèo",
+     "c": [
+      "viem-da-au-trung-giun-moc:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Trứng ra đất, sau khoảng một tuần thành ấu trùng gây nhiễm",
+     "c": [
+      "viem-da-au-trung-giun-moc:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Ancylostoma braziliense, Ancylostoma caninum",
+     "c": [
+      "viem-da-au-trung-giun-moc:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Sẩn đỏ nhỏ",
+     "c": [
+      "viem-da-au-trung-giun-moc:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đường ngoằn ngoèo rất ngứa, dài thêm 10–20 mm mỗi ngày",
+     "c": [
+      "viem-da-au-trung-giun-moc:a4",
+      "viem-da-au-trung-giun-moc:vny5_32"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Bội nhiễm tụ cầu vàng, liên cầu",
+     "c": [
+      "viem-da-au-trung-giun-moc:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "thuoc",
+   "kind": "TREATMENT",
+   "title": "Chọn thuốc theo tuổi và cân nặng (Bộ Y tế)",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chọn thuốc?",
+     "c": [
+      "viem-da-au-trung-giun-moc:vny5_55",
+      "viem-da-au-trung-giun-moc:vny5_63_64"
+     ],
+     "if": [
+      {
+       "a": "Albendazol, trên 2 tuổi",
+       "then": [
+        {
+         "t": "400 mg/ngày trong 3 ngày, uống sau ăn (liều cố định, nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-da-au-trung-giun-moc:vny5_55"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ivermectin, trên 15 kg",
+       "then": [
+        {
+         "t": "0,2 mg/kg, một liều duy nhất (nguồn không nêu liều tối đa)",
+         "c": [
+          "viem-da-au-trung-giun-moc:vny5_63_64"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bội nhiễm chủ yếu do tụ cầu vàng và liên cầu",
+     "c": [
+      "viem-da-au-trung-giun-moc:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

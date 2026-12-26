@@ -216,5 +216,216 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng tự nhiễm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ấu trùng Strongyloides xuyên qua da lành",
+     "c": [
+      "nhiem-giun-luon:a2",
+      "nhiem-giun-luon:vnx1_21_24"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "sign",
+     "t": "Ban ngoằn ngoèo rất ngứa ở nơi vào",
+     "c": [
+      "nhiem-giun-luon:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Theo máu hoặc bạch huyết tới ruột non",
+     "c": [
+      "nhiem-giun-luon:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Ấu trùng tự nhiễm ngay trong ruột",
+     "c": [
+      "nhiem-giun-luon:vnx1_21_24"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Bệnh kéo dài hàng chục năm",
+     "c": [
+      "nhiem-giun-luon:a1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tiêu chảy kéo dài, xen kẽ táo bón",
+     "c": [
+      "nhiem-giun-luon:vnx1_40"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tăng bạch cầu ái toan có thể là dấu hiệu duy nhất",
+     "c": [
+      "nhiem-giun-luon:a3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "c",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới giun lươn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hoàn cảnh?",
+     "c": [
+      "nhiem-giun-luon:a5"
+     ],
+     "if": [
+      {
+       "a": "Đến từ vùng lưu hành",
+       "then": [
+        {
+         "t": "Nghĩ tới bệnh dù không có triệu chứng",
+         "c": [
+          "nhiem-giun-luon:a5",
+          "nhiem-giun-luon:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tăng bạch cầu ái toan không rõ nguyên nhân",
+       "then": [
+        {
+         "t": "Có thể là dấu hiệu duy nhất",
+         "c": [
+          "nhiem-giun-luon:a3",
+          "nhiem-giun-luon:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sắp dùng corticosteroid hoặc thuốc sinh học",
+       "then": [
+        {
+         "t": "Sàng lọc trước để phòng hội chứng tăng nhiễm",
+         "c": [
+          "nhiem-giun-luon:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt hen, nhiễm giun đũa, giun móc",
+     "c": [
+      "nhiem-giun-luon:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thuoc",
+   "kind": "TREATMENT",
+   "title": "Thuốc điều trị giun lươn (Bộ Y tế)",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị cả người có và không có triệu chứng",
+     "c": [
+      "nhiem-giun-luon:a8"
+     ]
+    },
+    {
+     "t": "Chọn thuốc?",
+     "c": [
+      "nhiem-giun-luon:vnx1_76",
+      "nhiem-giun-luon:vnx1_87_90_94"
+     ],
+     "if": [
+      {
+       "a": "Ivermectin, trên 15 kg",
+       "then": [
+        {
+         "t": "0,2 mg/kg, dùng trong 1–2 ngày (nguồn không nêu liều tối đa)",
+         "c": [
+          "nhiem-giun-luon:vnx1_76"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Albendazol, trên 2 tuổi",
+       "then": [
+        {
+         "t": "400 mg/lần/ngày trong 3 ngày (liều cố định, nguồn không nêu liều tối đa)",
+         "c": [
+          "nhiem-giun-luon:vnx1_87_90_94"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

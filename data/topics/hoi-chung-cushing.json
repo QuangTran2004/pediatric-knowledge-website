@@ -356,6 +356,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thừa cortisol từ thuốc hoặc từ u",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dùng steroid quá liều, kéo dài",
+     "c": [
+      "hoi-chung-cushing:vnii_14"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "U tuyến yên",
+     "c": [
+      "hoi-chung-cushing:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "ACTH tăng",
+     "c": [
+      "hoi-chung-cushing:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng sản thượng thận hai bên",
+     "c": [
+      "hoi-chung-cushing:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Cortisol tăng, mất nhịp ngày đêm",
+     "c": [
+      "hoi-chung-cushing:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Mỡ tăng ở mặt, gáy, bụng; vết rạn đỏ tím",
+     "c": [
+      "hoi-chung-cushing:vnii_37",
+      "hoi-chung-cushing:vnii_40"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tăng cân nhưng chiều cao tăng chậm",
+     "c": [
+      "hoi-chung-cushing:a3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Loãng xương, bệnh cơ gốc chi, suy sinh dục",
+     "c": [
+      "hoi-chung-cushing:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

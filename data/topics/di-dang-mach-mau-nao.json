@@ -307,6 +307,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Luồng thông lưu lượng cao",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mạch máu ngừng phát triển bất thường thời kỳ phôi thai",
+     "c": [
+      "di-dang-mach-mau-nao:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Khoảng 5% mắc bệnh di truyền",
+     "c": [
+      "di-dang-mach-mau-nao:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Luồng thông lưu lượng cao, sức cản thấp",
+     "c": [
+      "di-dang-mach-mau-nao:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thành động mạch dày, mạch máu biến đổi dần",
+     "c": [
+      "di-dang-mach-mau-nao:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Động kinh, 1% mỗi năm",
+     "c": [
+      "di-dang-mach-mau-nao:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Chảy máu, 3% mỗi năm",
+     "c": [
+      "di-dang-mach-mau-nao:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Hiệu ứng khối, hôn mê",
+     "c": [
+      "di-dang-mach-mau-nao:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Chảy máu não thất, não úng thủy",
+     "c": [
+      "di-dang-mach-mau-nao:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

@@ -226,5 +226,122 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Áp lực chọn lọc và các cách kháng thuốc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Lạm dụng, dùng sai kháng sinh",
+     "c": [
+      "khang-khang-sinh:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Áp lực chọn lọc lên vi khuẩn",
+     "c": [
+      "khang-khang-sinh:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đột biến hoặc nhận gen kháng thuốc",
+     "c": [
+      "khang-khang-sinh:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tạo enzym phá hủy thuốc: beta-lactamase, carbapenemase",
+     "c": [
+      "khang-khang-sinh:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Thay đổi vị trí gắn thuốc",
+     "c": [
+      "khang-khang-sinh:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Màng sinh học làm kháng sinh khó thấm",
+     "c": [
+      "khang-khang-sinh:a9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Vi khuẩn đa kháng mang nhiều cơ chế",
+     "c": [
+      "khang-khang-sinh:a10"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm đại tràng do Clostridioides difficile",
+     "c": [
+      "khang-khang-sinh:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

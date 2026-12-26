@@ -180,5 +180,175 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hậu quả khi đau không được kiểm soát",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đau sau mổ không được kiểm soát",
+     "c": [
+      "dau-sau-mo:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tăng hoạt động giao cảm",
+     "c": [
+      "dau-sau-mo:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Giảm chức năng hô hấp",
+     "c": [
+      "dau-sau-mo:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Chậm vận động",
+     "c": [
+      "dau-sau-mo:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Rối loạn giấc ngủ, khí sắc",
+     "c": [
+      "dau-sau-mo:a1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Kéo dài nằm viện",
+     "c": [
+      "dau-sau-mo:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Đau mạn tính",
+     "c": [
+      "dau-sau-mo:a1",
+      "dau-sau-mo:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "giam-dau",
+   "kind": "TREATMENT",
+   "title": "Giảm đau sau mổ và chống chỉ định",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giảm đau đa mô thức, hạn chế opioid",
+     "c": [
+      "dau-sau-mo:ab50182"
+     ]
+    },
+    {
+     "t": "Paracetamol và thuốc chống viêm không steroid trước hoặc trong mổ, tiếp tục sau mổ (câu trích không nêu liều)",
+     "c": [
+      "dau-sau-mo:a7"
+     ]
+    },
+    {
+     "t": "Có chống chỉ định nào?",
+     "c": [
+      "dau-sau-mo:a9",
+      "dau-sau-mo:a10"
+     ],
+     "if": [
+      {
+       "a": "Dưới 12 tuổi, hoặc dưới 18 tuổi sau cắt amidan, nạo VA",
+       "then": [
+        {
+         "t": "Không dùng codein và tramadol",
+         "c": [
+          "dau-sau-mo:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đang chảy máu tiêu hóa hoặc suy thận nặng",
+       "then": [
+        {
+         "t": "Tránh thuốc chống viêm không steroid",
+         "c": [
+          "dau-sau-mo:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Opioid chỉ dùng khi cần cứu vãn (sau cắt amidan)",
+         "c": [
+          "dau-sau-mo:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

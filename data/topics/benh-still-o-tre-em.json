@@ -116,6 +116,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-still-o-tre-em:f2",
+   "section": "pathophysiology",
+   "text": "Miễn dịch mắc phải: mất cân bằng lympho T điều hòa, Th1, Th17",
+   "doc": "pmid-32119492",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-still-o-tre-em:a12",
    "section": "prognosis",
    "text": "Diễn biến khác nhau tùy thể.",
@@ -162,6 +170,22 @@
    "text": "Phải loại trừ nguyên nhân khác trước khi kết luận.",
    "doc": "pmid-30855928",
    "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-still-o-tre-em:f1",
+   "section": "pathophysiology",
+   "text": "Miễn dịch bẩm sinh: hoạt hóa bạch cầu trung tính, đại thực bào",
+   "doc": "pmid-30855928",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-still-o-tre-em:f4",
+   "section": "pathophysiology",
+   "text": "Tăng các cytokin liên quan Th-17",
+   "doc": "pmid-30855928",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   }
  ],
@@ -276,6 +300,176 @@
        ]
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn hướng điều trị và cảnh giác biến chứng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phối hợp thuốc chống viêm, điều biến miễn dịch, vật lý trị liệu",
+     "c": [
+      "benh-still-o-tre-em:a7"
+     ]
+    },
+    {
+     "t": "Chọn thuốc theo thể bệnh, mức độ nặng, bệnh kèm theo",
+     "c": [
+      "benh-still-o-tre-em:a8"
+     ]
+    },
+    {
+     "t": "Cần tìm biến chứng nào?",
+     "c": [
+      "benh-still-o-tre-em:vnhc_34",
+      "benh-still-o-tre-em:a10"
+     ],
+     "if": [
+      {
+       "a": "Tim",
+       "then": [
+        {
+         "t": "Viêm cơ tim không triệu chứng: siêu âm tim đánh giá chức năng tâm thất",
+         "c": [
+          "benh-still-o-tre-em:vnhc_34"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Mắt",
+       "then": [
+        {
+         "t": "Viêm màng bồ đào có thể không triệu chứng tới khi giảm thị lực",
+         "c": [
+          "benh-still-o-tre-em:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất cân bằng miễn dịch bẩm sinh và mắc phải",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Môi trường tác động lên cơ địa di truyền",
+     "c": [
+      "benh-still-o-tre-em:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Miễn dịch bẩm sinh: hoạt hóa bạch cầu trung tính, đại thực bào",
+     "c": [
+      "benh-still-o-tre-em:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Miễn dịch mắc phải: mất cân bằng lympho T điều hòa, Th1, Th17",
+     "c": [
+      "benh-still-o-tre-em:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tăng các cytokin liên quan Th-17",
+     "c": [
+      "benh-still-o-tre-em:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sốt trên 2 tuần, một hoặc hai cơn trong ngày",
+     "c": [
+      "benh-still-o-tre-em:vnhc_17_18"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Ban dễ phai, rõ khi sốt",
+     "c": [
+      "benh-still-o-tre-em:vnhc_23_26"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Chậm tăng trưởng, viêm màng bồ đào",
+     "c": [
+      "benh-still-o-tre-em:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Hội chứng hoạt hóa đại thực bào",
+     "c": [
+      "benh-still-o-tre-em:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
     }
    ]
   }

@@ -190,5 +190,157 @@
    "to": 450
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nang tóc mất đặc quyền miễn dịch",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền, môi trường",
+     "c": [
+      "rung-toc-tung-vung:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nang tóc mất đặc quyền miễn dịch",
+     "c": [
+      "rung-toc-tung-vung:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Rối loạn điều hòa miễn dịch, tự miễn",
+     "c": [
+      "rung-toc-tung-vung:a2",
+      "rung-toc-tung-vung:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Mảng rụng tóc nhẵn, không sẹo",
+     "c": [
+      "rung-toc-tung-vung:ab56855"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tóc hình dấu chấm than ở rìa khi bệnh hoạt động",
+     "c": [
+      "rung-toc-tung-vung:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Rụng tóc vĩnh viễn, tái phát",
+     "c": [
+      "rung-toc-tung-vung:a10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Trầm cảm, lo âu",
+     "c": [
+      "rung-toc-tung-vung:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ rụng tóc từng mảng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mảng nhẵn, đột ngột, không sẹo",
+     "c": [
+      "rung-toc-tung-vung:ab56855"
+     ]
+    },
+    {
+     "t": "Nghiệm pháp kéo tóc xác định tóc đang rụng",
+     "c": [
+      "rung-toc-tung-vung:a7"
+     ]
+    },
+    {
+     "t": "Có tóc hình dấu chấm than ở rìa?",
+     "c": [
+      "rung-toc-tung-vung:a4",
+      "rung-toc-tung-vung:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Rụng tóc từng vùng đang hoạt động",
+         "c": [
+          "rung-toc-tung-vung:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt nấm da đầu, tật nhổ tóc, rụng tóc do co kéo, giang mai",
+         "c": [
+          "rung-toc-tung-vung:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

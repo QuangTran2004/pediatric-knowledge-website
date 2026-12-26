@@ -205,5 +205,210 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu do ăn, do hấp thu hoặc do gen",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn thiếu, mất nhiều",
+     "c": [
+      "thieu-kem:ab02831"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Kém hấp thu: celiac, viêm ruột, ruột ngắn",
+     "c": [
+      "thieu-kem:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Biến thể gen SLC39A4 (viêm da đầu chi – ruột)",
+     "c": [
+      "thieu-kem:ab02834"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Nhu cầu tăng: nhũ nhi, trẻ đẻ non",
+     "c": [
+      "thieu-kem:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm hấp thu kẽm ở ruột",
+     "c": [
+      "thieu-kem:ab02834"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Thiếu kẽm",
+     "c": [
+      "thieu-kem:ab02831"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Viêm da trợt, rụng tóc",
+     "c": [
+      "thieu-kem:ab02832"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tiêu chảy, chậm lớn",
+     "c": [
+      "thieu-kem:ab02832"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Nhiễm trùng, chậm lành vết thương",
+     "c": [
+      "thieu-kem:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi thiếu kẽm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Viêm da trợt, tiêu chảy, rụng tóc, chậm lớn, nhiễm trùng",
+     "c": [
+      "thieu-kem:ab02832"
+     ]
+    },
+    {
+     "t": "Thiếu do đâu?",
+     "c": [
+      "thieu-kem:a5",
+      "thieu-kem:ab02834"
+     ],
+     "if": [
+      {
+       "a": "Ăn vào ít",
+       "then": [
+        {
+         "t": "Hỏi lượng ăn vào",
+         "c": [
+          "thieu-kem:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hấp thu kém, mất qua đường tiêu hóa",
+       "then": [
+        {
+         "t": "Tìm celiac, viêm ruột, ruột ngắn, bệnh tụy",
+         "c": [
+          "thieu-kem:a2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nhu cầu tăng",
+       "then": [
+        {
+         "t": "Nhũ nhi, trẻ đang lớn, trẻ đẻ non",
+         "c": [
+          "thieu-kem:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Di truyền",
+       "then": [
+        {
+         "t": "Viêm da đầu chi – ruột: bổ sung kẽm suốt đời",
+         "c": [
+          "thieu-kem:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm chỉ hỗ trợ, không thay đánh giá lâm sàng",
+     "c": [
+      "thieu-kem:a6"
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh dinh dưỡng, chuyển hóa, da liễu khác",
+     "c": [
+      "thieu-kem:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

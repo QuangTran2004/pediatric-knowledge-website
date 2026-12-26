@@ -314,6 +314,82 @@
      ]
     }
    ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Khám vết thương trước khi xử trí",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cầm máu bằng ép trực tiếp để thấy rõ cấu trúc bên dưới",
+     "c": [
+      "vet-thuong-phan-mem:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi thời điểm, cơ chế, bệnh nền, dị ứng, vắc xin uốn ván",
+     "c": [
+      "vet-thuong-phan-mem:a2"
+     ]
+    },
+    {
+     "t": "Cần kiểm tra gì?",
+     "c": [
+      "vet-thuong-phan-mem:a5",
+      "vet-thuong-phan-mem:a6",
+      "vet-thuong-phan-mem:a7"
+     ],
+     "if": [
+      {
+       "a": "Thần kinh",
+       "then": [
+        {
+         "t": "Cảm giác tại chỗ và phía dưới, trước khi gây tê",
+         "c": [
+          "vet-thuong-phan-mem:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Gân",
+       "then": [
+        {
+         "t": "Vận động chủ động, thụ động ở khớp trên và khớp dưới",
+         "c": [
+          "vet-thuong-phan-mem:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mạch máu",
+       "then": [
+        {
+         "t": "Thời gian đổ đầy mao mạch phía dưới, so với bên lành",
+         "c": [
+          "vet-thuong-phan-mem:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dị vật",
+       "then": [
+        {
+         "t": "Chụp chiếu khi nghi còn dị vật",
+         "c": [
+          "vet-thuong-phan-mem:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

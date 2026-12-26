@@ -379,5 +379,186 @@
    "to": 157
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chặn đường chuyển propionyl-CoA",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền lặn",
+     "c": [
+      "acid-propionic-mau:ab391832"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu enzym propionyl-CoA carboxylase",
+     "c": [
+      "acid-propionic-mau:ab39188"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Propionyl-CoA không chuyển thành methylmalonyl-CoA",
+     "c": [
+      "acid-propionic-mau:ab39188"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Trẻ sinh ra khỏe, vài ngày đầu bú kém, giảm tỉnh táo",
+     "c": [
+      "acid-propionic-mau:ab39181"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Bệnh não tiến triển",
+     "c": [
+      "acid-propionic-mau:ab39181"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi acid propionic máu",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phát hiện từ đâu?",
+     "c": [
+      "acid-propionic-mau:a2",
+      "acid-propionic-mau:ab39181"
+     ],
+     "if": [
+      {
+       "a": "Sàng lọc sơ sinh",
+       "then": [
+        {
+         "t": "C3 và tỷ số C3/C2 trên giọt máu khô",
+         "c": [
+          "acid-propionic-mau:a2"
+         ]
+        },
+        {
+         "t": "C3 tăng còn gặp trong acid methylmalonic máu",
+         "c": [
+          "acid-propionic-mau:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Triệu chứng",
+       "then": [
+        {
+         "t": "Vài ngày đầu bú kém, giảm tỉnh táo, bệnh não",
+         "c": [
+          "acid-propionic-mau:ab39181"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Khí máu: toan chuyển hóa tăng khoảng trống anion",
+         "c": [
+          "acid-propionic-mau:vc14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mất bù cấp là cấp cứu",
+     "c": [
+      "acid-propionic-mau:ab391814"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị acid propionic máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghi ngờ bệnh phải bắt đầu điều trị chuyển hóa ngay",
+     "c": [
+      "acid-propionic-mau:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Mức độ mất bù?",
+     "c": [
+      "acid-propionic-mau:ab391814",
+      "acid-propionic-mau:a5"
+     ],
+     "if": [
+      {
+       "a": "Dị hóa nhẹ tại nhà",
+       "then": [
+        {
+         "t": "Bổ sung carbohydrat, giảm protein tự nhiên, tăng carnitin",
+         "c": [
+          "acid-propionic-mau:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mất bù cấp",
+       "then": [
+        {
+         "t": "Glucose và lipid tĩnh mạch, hạn chế protein, loại bỏ chất độc (câu trích không nêu liều)",
+         "c": [
+          "acid-propionic-mau:ab391814"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

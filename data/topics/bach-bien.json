@@ -203,5 +203,144 @@
    "to": 403
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất tế bào hắc tố",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chấn thương da, stress tâm lý, hợp chất phenol",
+     "c": [
+      "bach-bien:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiều gen, nhiều yếu tố",
+     "c": [
+      "bach-bien:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tự miễn, độc tế bào, thần kinh, stress oxy hóa",
+     "c": [
+      "bach-bien:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Mất tế bào hắc tố",
+     "c": [
+      "bach-bien:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Dát, mảng mất sắc tố, ranh giới rõ",
+     "c": [
+      "bach-bien:ab45753"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Gánh nặng tâm lý; có thể kèm bệnh tự miễn khác",
+     "c": [
+      "bach-bien:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị bạch biến",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Theo mức hoạt động, diện tích và vị trí",
+     "c": [
+      "bach-bien:a9"
+     ]
+    },
+    {
+     "t": "Phạm vi?",
+     "c": [
+      "bach-bien:a10",
+      "bach-bien:ab45757"
+     ],
+     "if": [
+      {
+       "a": "Lan tỏa",
+       "then": [
+        {
+         "t": "UVB dải hẹp: điều trị chính, an toàn khi dùng lâu dài, kể cả trẻ em",
+         "c": [
+          "bach-bien:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Theo cơ chế bệnh",
+       "then": [
+        {
+         "t": "Thuốc ức chế JAK bôi và toàn thân (câu trích không nêu liều)",
+         "c": [
+          "bach-bien:ab45757"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chú ý gánh nặng tâm lý, bệnh tự miễn kèm theo",
+     "c": [
+      "bach-bien:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -293,6 +293,95 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi áp xe gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, mệt, kém ăn, sút cân, đau hạ sườn phải",
+     "c": [
+      "ap-xe-gan:vc6",
+      "ap-xe-gan:a6"
+     ]
+    },
+    {
+     "t": "Hỏi nơi đi, nhiễm trùng gần đây, thuốc đã dùng",
+     "c": [
+      "ap-xe-gan:a3"
+     ]
+    },
+    {
+     "t": "Siêu âm, cắt lớp vi tính hoặc cộng hưởng từ",
+     "c": [
+      "ap-xe-gan:vc27"
+     ]
+    },
+    {
+     "t": "Nghi áp xe do amip?",
+     "c": [
+      "ap-xe-gan:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm Entamoeba histolytica trong phân hoặc huyết thanh",
+         "c": [
+          "ap-xe-gan:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kích thước ổ áp xe?",
+         "c": [
+          "ap-xe-gan:a8"
+         ],
+         "if": [
+          {
+           "a": "Dưới 5 cm",
+           "then": [
+            {
+             "t": "Có thể chỉ cần chọc hút",
+             "c": [
+              "ap-xe-gan:a8"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Lớn hơn",
+           "then": [
+            {
+             "t": "Có thể cần đặt ống dẫn lưu",
+             "c": [
+              "ap-xe-gan:a8"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Vỡ, viêm phúc mạc, nhiều ổ lớn, dẫn lưu thất bại: phẫu thuật",
+     "c": [
+      "ap-xe-gan:a9"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

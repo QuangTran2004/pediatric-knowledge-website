@@ -229,5 +229,66 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào phẫu thuật lỗ tiểu lệch thấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kiểm tra lỗ tiểu lệch thấp trước khi cắt bao quy đầu",
+     "c": [
+      "lo-tieu-lech-thap:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thể nào?",
+     "c": [
+      "lo-tieu-lech-thap:a10",
+      "lo-tieu-lech-thap:a9"
+     ],
+     "if": [
+      {
+       "a": "Quy đầu đơn thuần",
+       "then": [
+        {
+         "t": "Thường không cần mổ",
+         "c": [
+          "lo-tieu-lech-thap:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể khác",
+       "then": [
+        {
+         "t": "Phẫu thuật thường lúc 6–18 tháng tuổi",
+         "c": [
+          "lo-tieu-lech-thap:a9"
+         ]
+        },
+        {
+         "t": "Mảnh ghép lót khi sửa lần đầu giảm nguy cơ hẹp",
+         "c": [
+          "lo-tieu-lech-thap:a15"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kỹ thuật: dựa vào kinh nghiệm và kết quả của phẫu thuật viên",
+     "c": [
+      "lo-tieu-lech-thap:a16"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

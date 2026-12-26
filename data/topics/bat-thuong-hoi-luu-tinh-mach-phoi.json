@@ -278,7 +278,158 @@
      "tone": "refer"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Máu từ phổi về sai chỗ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tĩnh mạch phổi không về nhĩ trái",
+     "c": [
+      "bat-thuong-hoi-luu-tinh-mach-phoi:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Bán phần: luồng thông trái – phải ở tầng nhĩ",
+     "c": [
+      "bat-thuong-hoi-luu-tinh-mach-phoi:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Toàn phần: tim trái phụ thuộc lỗ thông giữa hai nhĩ",
+     "c": [
+      "bat-thuong-hoi-luu-tinh-mach-phoi:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Có tắc nghẽn",
+     "c": [
+      "bat-thuong-hoi-luu-tinh-mach-phoi:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Thở nhanh, vã mồ hôi, bú kém, gan lớn",
+     "c": [
+      "bat-thuong-hoi-luu-tinh-mach-phoi:f7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tăng áp động mạch phổi, suy thất phải",
+     "c": [
+      "bat-thuong-hoi-luu-tinh-mach-phoi:a11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Phù phổi hoặc sốc tim",
+     "c": [
+      "bat-thuong-hoi-luu-tinh-mach-phoi:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chỉ định phẫu thuật theo thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thể nào?",
+     "c": [
+      "bat-thuong-hoi-luu-tinh-mach-phoi:a9",
+      "bat-thuong-hoi-luu-tinh-mach-phoi:a10"
+     ],
+     "if": [
+      {
+       "a": "Bán phần",
+       "then": [
+        {
+         "t": "Phẫu thuật khi có triệu chứng, luồng thông lớn hoặc rối loạn chức năng thất phải",
+         "c": [
+          "bat-thuong-hoi-luu-tinh-mach-phoi:a9"
+         ]
+        },
+        {
+         "t": "Một tĩnh mạch bất thường, vách nguyên vẹn: thường không triệu chứng",
+         "c": [
+          "bat-thuong-hoi-luu-tinh-mach-phoi:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Toàn phần có tắc nghẽn",
+       "then": [
+        {
+         "t": "Phù phổi hoặc sốc tim",
+         "c": [
+          "bat-thuong-hoi-luu-tinh-mach-phoi:f2"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Đôi khi đặt stent để ổn định trẻ sơ sinh",
+         "c": [
+          "bat-thuong-hoi-luu-tinh-mach-phoi:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -207,5 +207,156 @@
    "to": 310
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục nhãn cầu dài ra",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dùng màn hình kỹ thuật số kéo dài",
+     "c": [
+      "can-thi:ab38365"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Trục nhãn cầu dài thêm: 1 mm tương ứng khoảng 3 D",
+     "c": [
+      "can-thi:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Nhìn xa mờ, nhìn gần thường vẫn rõ",
+     "c": [
+      "can-thi:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nheo mắt, ngồi sát bảng, chép bài sai",
+     "c": [
+      "can-thi:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Thoái hóa, bong võng mạc",
+     "c": [
+      "can-thi:vnu304_8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Glôcôm, đục thủy tinh thể",
+     "c": [
+      "can-thi:vnu304_8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhìn xa mờ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nheo mắt, ngồi sát bảng, chép bài sai",
+     "c": [
+      "can-thi:a4"
+     ]
+    },
+    {
+     "t": "Đo khúc xạ sau khi liệt điều tiết",
+     "c": [
+      "can-thi:a5"
+     ]
+    },
+    {
+     "t": "Cận thật hay giả cận?",
+     "c": [
+      "can-thi:a1",
+      "can-thi:a7"
+     ],
+     "if": [
+      {
+       "a": "Trục nhãn cầu dài",
+       "then": [
+        {
+         "t": "Thể hay gặp nhất",
+         "c": [
+          "can-thi:a1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Co thắt cơ thể mi",
+       "then": [
+        {
+         "t": "Giả cận thị, tình trạng tạm thời",
+         "c": [
+          "can-thi:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đánh giá nhược thị ở trẻ nhỏ",
+     "c": [
+      "can-thi:a10"
+     ]
+    },
+    {
+     "t": "Hạn chế tiến triển: kính áp tròng hai tiêu cự, kính giảm lệch tiêu ngoại vi, kính chỉnh hình giác mạc",
+     "c": [
+      "can-thi:a8",
+      "can-thi:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

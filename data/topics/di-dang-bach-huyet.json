@@ -350,6 +350,104 @@
      "tone": "refer"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ống bạch huyết không nối vào dòng chính",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Liên quan hội chứng Down, Turner, Noonan",
+     "c": [
+      "di-dang-bach-huyet:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ống bạch huyết không nối đúng vào ống dẫn lưu chính",
+     "c": [
+      "di-dang-bach-huyet:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Nang bạch huyết nông hoặc sâu",
+     "c": [
+      "di-dang-bach-huyet:a1",
+      "di-dang-bach-huyet:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Thể nông: mụn nước trong, giống trứng ếch",
+     "c": [
+      "di-dang-bach-huyet:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Khối ở lưỡi, má, cổ, bóp không xẹp",
+     "c": [
+      "di-dang-bach-huyet:a10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Viêm mô tế bào, rò dịch bạch huyết",
+     "c": [
+      "di-dang-bach-huyet:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Vùng họng – miệng: khó nuốt, khó thở",
+     "c": [
+      "di-dang-bach-huyet:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

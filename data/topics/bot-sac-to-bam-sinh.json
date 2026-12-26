@@ -347,6 +347,149 @@
      ]
     }
    ]
+  },
+  {
+   "id": "theo-doi",
+   "kind": "TREATMENT",
+   "title": "Theo dõi và can thiệp bớt sắc tố",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kích thước bớt?",
+     "c": [
+      "bot-sac-to-bam-sinh:vne20_26",
+      "bot-sac-to-bam-sinh:a6"
+     ],
+     "if": [
+      {
+       "a": "Nhỏ và vừa",
+       "then": [
+        {
+         "t": "Ít nguy cơ ác tính hóa",
+         "c": [
+          "bot-sac-to-bam-sinh:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lớn và khổng lồ",
+       "then": [
+        {
+         "t": "Kế hoạch điều trị sớm",
+         "c": [
+          "bot-sac-to-bam-sinh:vne20_26"
+         ]
+        },
+        {
+         "t": "Có thể kèm co giật, tăng áp lực nội sọ, liệt dây thần kinh sọ",
+         "c": [
+          "bot-sac-to-bam-sinh:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cắt bỏ để giảm nguy cơ ác tính còn tranh luận",
+     "c": [
+      "bot-sac-to-bam-sinh:a4"
+     ]
+    },
+    {
+     "t": "Theo dõi màu sắc, ranh giới, kích thước, bề mặt, ngứa, chảy máu, loét",
+     "c": [
+      "bot-sac-to-bam-sinh:a15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào hắc tố tăng sinh từ trong tử cung",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen NRAS và KRAS",
+     "c": [
+      "bot-sac-to-bam-sinh:a8"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nguyên bào hắc tố phát triển bất thường",
+     "c": [
+      "bot-sac-to-bam-sinh:a8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào hắc tố tăng sinh quá mức, muộn nhất là tuần 24 của thai kỳ",
+     "c": [
+      "bot-sac-to-bam-sinh:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Mảng nâu đen, ranh giới rõ, nhiều lông",
+     "c": [
+      "bot-sac-to-bam-sinh:a9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "U hắc tố ác tính: nguy cơ tăng theo kích thước bớt",
+     "c": [
+      "bot-sac-to-bam-sinh:ab53157"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Hắc tố thần kinh – da: co giật, tăng áp lực nội sọ",
+     "c": [
+      "bot-sac-to-bam-sinh:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

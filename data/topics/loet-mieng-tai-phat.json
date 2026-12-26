@@ -204,5 +204,53 @@
    "to": 226
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Giảm đau và giảm tái phát",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giảm đau, giảm số lượng và kích thước vết loét",
+     "c": [
+      "loet-mieng-tai-phat:a9"
+     ]
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "loet-mieng-tai-phat:ab37136",
+      "loet-mieng-tai-phat:a10"
+     ],
+     "if": [
+      {
+       "a": "Thông thường",
+       "then": [
+        {
+         "t": "Corticosteroid tại chỗ: đầu tay (câu trích không nêu liều)",
+         "c": [
+          "loet-mieng-tai-phat:ab37136"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đợt nặng của thể lớn",
+       "then": [
+        {
+         "t": "Corticosteroid toàn thân ngắn ngày, hiếm khi kéo dài (câu trích không nêu liều)",
+         "c": [
+          "loet-mieng-tai-phat:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

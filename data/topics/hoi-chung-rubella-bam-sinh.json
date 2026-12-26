@@ -566,5 +566,187 @@
    "to": 453
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus từ mẹ sang thai",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mẹ nhiễm rubella trong ba tháng đầu",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:ab44665"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Virus vào máu mẹ",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lan tới nhiều cơ quan của thai",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nhiễm trong 12 tuần đầu: tới 85% bị dị tật",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đục thủy tinh thể",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Còn ống động mạch, hẹp động mạch phổi",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:vn46_149_150_152"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Điếc thần kinh giác quan",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Giảm thị lực, thính lực, rối loạn phát triển",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Sẩy thai, thai chết",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:ab44665"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi rubella bẩm sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đục thủy tinh thể, tim bẩm sinh, điếc: bộ ba kinh điển",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:a4"
+     ]
+    },
+    {
+     "t": "Ban dạng bánh việt quất, gan lách to, não nhỏ, giảm tiểu cầu",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:a5"
+     ]
+    },
+    {
+     "t": "Xét nghiệm nào?",
+     "c": [
+      "hoi-chung-rubella-bam-sinh:vn46_155",
+      "hoi-chung-rubella-bam-sinh:a6"
+     ],
+     "if": [
+      {
+       "a": "Từ mới sinh đến 3 tháng tuổi",
+       "then": [
+        {
+         "t": "IgM đặc hiệu dương tính",
+         "c": [
+          "hoi-chung-rubella-bam-sinh:vn46_155"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dịch mũi họng, nước tiểu, dịch miệng",
+       "then": [
+        {
+         "t": "RT-PCR tìm ARN virus",
+         "c": [
+          "hoi-chung-rubella-bam-sinh:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

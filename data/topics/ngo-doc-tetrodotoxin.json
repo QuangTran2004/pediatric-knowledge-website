@@ -178,5 +178,204 @@
    "to": 155
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chặn kênh natri của thần kinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn cá nóc",
+     "c": [
+      "ngo-doc-tetrodotoxin:ab95360"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ức chế kênh natri phụ thuộc điện thế",
+     "c": [
+      "ngo-doc-tetrodotoxin:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Liệt",
+     "c": [
+      "ngo-doc-tetrodotoxin:ab95366"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Triệu chứng thường trong 30 phút sau ăn",
+     "c": [
+      "ngo-doc-tetrodotoxin:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Thể nhẹ: khởi phát sau 30 phút đến 6 giờ, thường hồi phục sau 24 giờ",
+     "c": [
+      "ngo-doc-tetrodotoxin:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Biến chứng ngay nếu không nhận biết kịp",
+     "c": [
+      "ngo-doc-tetrodotoxin:ab95366"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận biết ngộ độc cá nóc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chẩn đoán dựa vào hỏi bệnh và triệu chứng; không có xét nghiệm đặc hiệu",
+     "c": [
+      "ngo-doc-tetrodotoxin:a5"
+     ]
+    },
+    {
+     "t": "Khởi phát sau ăn?",
+     "c": [
+      "ngo-doc-tetrodotoxin:a3",
+      "ngo-doc-tetrodotoxin:a4"
+     ],
+     "if": [
+      {
+       "a": "Trong 30 phút",
+       "then": [
+        {
+         "t": "Thường gặp; liệt, có thể biến chứng ngay",
+         "c": [
+          "ngo-doc-tetrodotoxin:a3",
+          "ngo-doc-tetrodotoxin:ab95366"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "30 phút đến 6 giờ",
+       "then": [
+        {
+         "t": "Thể nhẹ, thường hồi phục sau 24 giờ",
+         "c": [
+          "ngo-doc-tetrodotoxin:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt ciguatera, Guillain-Barré, hạ calci máu, ngộ độc nhuyễn thể",
+     "c": [
+      "ngo-doc-tetrodotoxin:a6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc cá nóc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỗ trợ hô hấp cho đến khi độc tố được đào thải",
+     "c": [
+      "ngo-doc-tetrodotoxin:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Điều trị ở cơ sở có đủ phương tiện hồi sức",
+     "c": [
+      "ngo-doc-tetrodotoxin:vn31"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Không có thuốc giải đặc hiệu",
+     "c": [
+      "ngo-doc-tetrodotoxin:ab953610"
+     ]
+    },
+    {
+     "t": "Trong 60 phút sau ăn, không rối loạn ý thức, không nôn nhiều?",
+     "c": [
+      "ngo-doc-tetrodotoxin:a8"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Có thể dùng than hoạt hoặc rửa dạ dày",
+         "c": [
+          "ngo-doc-tetrodotoxin:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục điều trị hỗ trợ",
+         "c": [
+          "ngo-doc-tetrodotoxin:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

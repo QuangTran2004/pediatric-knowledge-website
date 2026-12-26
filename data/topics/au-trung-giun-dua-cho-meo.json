@@ -229,5 +229,132 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi nhiễm ấu trùng giun đũa chó, mèo",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phần lớn không có triệu chứng",
+     "c": [
+      "au-trung-giun-dua-cho-meo:a6"
+     ]
+    },
+    {
+     "t": "Không tìm thấy trứng trong phân người",
+     "c": [
+      "au-trung-giun-dua-cho-meo:a8"
+     ]
+    },
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "au-trung-giun-dua-cho-meo:a5"
+     ],
+     "if": [
+      {
+       "a": "Thể nội tạng",
+       "then": [
+        {
+         "t": "Hay gặp ở 2–7 tuổi: gan, tim, phổi, thận, cơ",
+         "c": [
+          "au-trung-giun-dua-cho-meo:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể mắt",
+       "then": [
+        {
+         "t": "Thể mắt",
+         "c": [
+          "au-trung-giun-dua-cho-meo:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể thần kinh",
+       "then": [
+        {
+         "t": "Thể thần kinh",
+         "c": [
+          "au-trung-giun-dua-cho-meo:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể kín đáo",
+       "then": [
+        {
+         "t": "Thể kín đáo",
+         "c": [
+          "au-trung-giun-dua-cho-meo:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh khác gây tăng bạch cầu ái toan và sốt",
+     "c": [
+      "au-trung-giun-dua-cho-meo:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thuoc",
+   "kind": "TREATMENT",
+   "title": "Albendazol theo tuổi (Bộ Y tế)",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "au-trung-giun-dua-cho-meo:vnx2_100_105_108"
+     ],
+     "if": [
+      {
+       "a": "Dưới 1 tuổi",
+       "then": [
+        {
+         "t": "Chống chỉ định albendazol",
+         "c": [
+          "au-trung-giun-dua-cho-meo:vnx2_100_105_108"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trên 1 tuổi",
+       "then": [
+        {
+         "t": "Albendazol 10–15 mg/kg/ngày, chia 2 lần (tối đa 800 mg)",
+         "c": [
+          "au-trung-giun-dua-cho-meo:vnx2_100_105_108"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Liều albendazol chưa thống nhất giữa các tổ chức",
+     "c": [
+      "au-trung-giun-dua-cho-meo:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

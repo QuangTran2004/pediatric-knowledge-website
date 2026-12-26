@@ -190,5 +190,237 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ vết muỗi đốt tới khớp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Muỗi Aedes truyền virus Chikungunya",
+     "c": [
+      "nhiem-chikungunya:a1",
+      "nhiem-chikungunya:ab09570"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Virus theo bạch huyết và máu",
+     "c": [
+      "nhiem-chikungunya:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tới cơ, khớp, gan, thần kinh trung ương",
+     "c": [
+      "nhiem-chikungunya:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Ủ bệnh 3–7 ngày, sốt cao cấp tính",
+     "c": [
+      "nhiem-chikungunya:a3",
+      "nhiem-chikungunya:ab09571"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau khớp đối xứng, chủ yếu khớp xa",
+     "c": [
+      "nhiem-chikungunya:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Ban dát sẩn khoảng 3 ngày sau khi sốt",
+     "c": [
+      "nhiem-chikungunya:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Viêm khớp mạn, nhiều tháng đến nhiều năm",
+     "c": [
+      "nhiem-chikungunya:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Sơ sinh lây từ mẹ: viêm não",
+     "c": [
+      "nhiem-chikungunya:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt kèm đau khớp ở vùng lưu hành",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt cao cấp tính, phát ban, đau nhiều khớp dữ dội",
+     "c": [
+      "nhiem-chikungunya:ab09571"
+     ]
+    },
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "nhiem-chikungunya:a3",
+      "nhiem-chikungunya:a5"
+     ],
+     "if": [
+      {
+       "a": "Trẻ em",
+       "then": [
+        {
+         "t": "Đau khớp đối xứng, chủ yếu khớp xa",
+         "c": [
+          "nhiem-chikungunya:a3"
+         ]
+        },
+        {
+         "t": "Ban dát sẩn khoảng 3 ngày sau sốt",
+         "c": [
+          "nhiem-chikungunya:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sơ sinh lây từ mẹ",
+       "then": [
+        {
+         "t": "Có thể viêm não",
+         "c": [
+          "nhiem-chikungunya:a5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ở vùng lưu hành: chủ yếu chẩn đoán lâm sàng, độ nhạy 84%",
+     "c": [
+      "nhiem-chikungunya:a6"
+     ]
+    },
+    {
+     "t": "Sốt, đau khớp, phát ban không đặc hiệu: phân biệt rộng",
+     "c": [
+      "nhiem-chikungunya:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo giai đoạn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chưa có thuốc kháng virus phổ biến",
+     "c": [
+      "nhiem-chikungunya:a8"
+     ]
+    },
+    {
+     "t": "Giai đoạn?",
+     "c": [
+      "nhiem-chikungunya:a13",
+      "nhiem-chikungunya:a9"
+     ],
+     "if": [
+      {
+       "a": "Cấp",
+       "then": [
+        {
+         "t": "Bù dịch, nghỉ ngơi, giảm đau",
+         "c": [
+          "nhiem-chikungunya:a8"
+         ]
+        },
+        {
+         "t": "Chẩn đoán sớm thể không điển hình và thể nặng",
+         "c": [
+          "nhiem-chikungunya:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Mạn, viêm khớp dai dẳng",
+       "then": [
+        {
+         "t": "Có thể dùng corticosteroid hoặc hydroxychloroquin (câu trích không nêu liều)",
+         "c": [
+          "nhiem-chikungunya:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

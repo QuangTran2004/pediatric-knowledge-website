@@ -207,5 +207,159 @@
    "to": 203
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đáp ứng miễn dịch với kháng nguyên virus ở da",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Herpes simplex, Epstein-Barr",
+     "c": [
+      "hong-ban-da-dang:ab1983910"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Mycoplasma pneumoniae ở trẻ nhỏ",
+     "c": [
+      "hong-ban-da-dang:vne13_7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đáp ứng miễn dịch tế bào ở da",
+     "c": [
+      "hong-ban-da-dang:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Ban trong vòng 3 ngày, lan hướng tâm",
+     "c": [
+      "hong-ban-da-dang:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tổn thương hình bia bắn, chủ yếu ở tứ chi",
+     "c": [
+      "hong-ban-da-dang:ab19831",
+      "hong-ban-da-dang:vne13_11"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thể nặng: sốt vừa, đau mỏi, ho, đau họng",
+     "c": [
+      "hong-ban-da-dang:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Do herpes simplex: hay tái phát",
+     "c": [
+      "hong-ban-da-dang:ab1983910"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí hồng ban đa dạng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hình bia bắn điển hình; sinh thiết khi chưa chắc",
+     "c": [
+      "hong-ban-da-dang:vne13_11",
+      "hong-ban-da-dang:a6"
+     ]
+    },
+    {
+     "t": "Nguyên nhân nghi ngờ?",
+     "c": [
+      "hong-ban-da-dang:a7",
+      "hong-ban-da-dang:a9"
+     ],
+     "if": [
+      {
+       "a": "Thuốc",
+       "then": [
+        {
+         "t": "Ngừng thuốc nghi ngờ",
+         "c": [
+          "hong-ban-da-dang:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mycoplasma pneumoniae",
+       "then": [
+        {
+         "t": "Kháng sinh, không cần chờ kết quả vi sinh",
+         "c": [
+          "hong-ban-da-dang:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị hỗ trợ tới khi tự khỏi, thường trong 2 tuần",
+     "c": [
+      "hong-ban-da-dang:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

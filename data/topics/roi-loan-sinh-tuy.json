@@ -180,5 +180,162 @@
    "to": 259
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Bệnh đơn dòng của tế bào gốc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hóa trị alkyl hóa, tia xạ, benzen; sau 2–7 năm",
+     "c": [
+      "roi-loan-sinh-tuy:a2",
+      "roi-loan-sinh-tuy:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nguyên phát",
+     "c": [
+      "roi-loan-sinh-tuy:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Bệnh đơn dòng của tế bào gốc dòng tủy",
+     "c": [
+      "roi-loan-sinh-tuy:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Suy tủy xương",
+     "c": [
+      "roi-loan-sinh-tuy:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Thiếu máu: thường là biểu hiện đầu tiên, dai dẳng",
+     "c": [
+      "roi-loan-sinh-tuy:vn5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chảy máu, nhiễm trùng",
+     "c": [
+      "roi-loan-sinh-tuy:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bạch cầu cấp dòng tủy",
+     "c": [
+      "roi-loan-sinh-tuy:ab09322"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới rối loạn sinh tủy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giảm một hoặc nhiều dòng tế bào máu",
+     "c": [
+      "roi-loan-sinh-tuy:a7"
+     ]
+    },
+    {
+     "t": "Loại trừ thiếu vitamin B12, folat, nhiễm parvovirus, HIV, do thuốc",
+     "c": [
+      "roi-loan-sinh-tuy:a9"
+     ]
+    },
+    {
+     "t": "Giảm tế bào máu kéo dài bao lâu?",
+     "c": [
+      "roi-loan-sinh-tuy:a8"
+     ],
+     "if": [
+      {
+       "a": "Ổn định ít nhất 6 tháng",
+       "then": [
+        {
+         "t": "Đạt yêu cầu về thời gian",
+         "c": [
+          "roi-loan-sinh-tuy:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "2 tháng, có nhiễm sắc thể đặc trưng",
+       "then": [
+        {
+         "t": "Đạt yêu cầu về thời gian",
+         "c": [
+          "roi-loan-sinh-tuy:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thiếu máu dai dẳng, đáp ứng kém với điều trị: thường là biểu hiện đầu tiên",
+     "c": [
+      "roi-loan-sinh-tuy:vn5"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

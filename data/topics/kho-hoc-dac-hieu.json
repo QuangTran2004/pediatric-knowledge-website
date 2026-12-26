@@ -233,5 +233,66 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi khó đọc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đọc không trôi chảy và sai chính tả: hai dấu hiệu chính",
+     "c": [
+      "kho-hoc-dac-hieu:a15"
+     ]
+    },
+    {
+     "t": "Hỏi gia đình, phát triển ngôn ngữ, đọc viết sớm",
+     "c": [
+      "kho-hoc-dac-hieu:a6"
+     ]
+    },
+    {
+     "t": "Có nguyên nhân khác?",
+     "c": [
+      "kho-hoc-dac-hieu:a7",
+      "kho-hoc-dac-hieu:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghe kém, giảm thị lực, việc dạy học chưa phù hợp",
+         "c": [
+          "kho-hoc-dac-hieu:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đã loại trừ",
+       "then": [
+        {
+         "t": "Chứng khó đọc; tìm rối loạn phát triển đi kèm",
+         "c": [
+          "kho-hoc-dac-hieu:a15",
+          "kho-hoc-dac-hieu:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phát hiện sớm là ưu tiên",
+     "c": [
+      "kho-hoc-dac-hieu:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

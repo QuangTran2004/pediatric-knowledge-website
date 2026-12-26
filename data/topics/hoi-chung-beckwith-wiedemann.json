@@ -920,5 +920,187 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Gen in dấu và tăng trưởng quá mức",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bất thường vùng 11p15.5 ở khoảng 80–90%",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Gen in dấu biểu hiện bất thường",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:ab156837"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tăng trưởng quá mức",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:ab15680"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Lưỡi to, phì đại nửa người",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:ab15680"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Thai to, thoát vị cuống rốn",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:ab15680"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Hạ đường huyết sơ sinh",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:ab15680"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tổn thương đám rối cánh tay khi đẻ",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:a3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "U Wilms, u nguyên bào gan",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:ab15680",
+      "hoi-chung-beckwith-wiedemann:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hội chứng Beckwith-Wiedemann",
+   "for": "Trẻ sơ sinh và trẻ nhỏ",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lưỡi to, phì đại nửa người, thoát vị cuống rốn, hạ đường huyết sơ sinh, thai to",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:ab15680"
+     ]
+    },
+    {
+     "t": "Đủ tiêu chuẩn lâm sàng?",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:ab156813"
+     ],
+     "if": [
+      {
+       "a": "Hai dấu hiệu nhóm 1",
+       "then": [
+        {
+         "t": "Chẩn đoán lâm sàng",
+         "c": [
+          "hoi-chung-beckwith-wiedemann:ab156813"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Một dấu hiệu nhóm 1 và một dấu hiệu nhóm 2",
+       "then": [
+        {
+         "t": "Chẩn đoán lâm sàng",
+         "c": [
+          "hoi-chung-beckwith-wiedemann:ab156813"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xác định bằng xét nghiệm phân tử",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:a4"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng Sotos, Simpson-Golabi-Behmel, Costello, Perlman, Weaver",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:a5"
+     ]
+    },
+    {
+     "t": "Đo cân nặng, chiều dài, vòng đầu",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:a8"
+     ]
+    },
+    {
+     "t": "Sàng lọc khối u theo phân nhóm phân tử",
+     "c": [
+      "hoi-chung-beckwith-wiedemann:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

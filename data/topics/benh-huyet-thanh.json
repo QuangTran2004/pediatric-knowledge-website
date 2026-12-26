@@ -169,5 +169,158 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Phức hợp kháng nguyên – kháng thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Kháng nọc, rituximab, infliximab",
+     "c": [
+      "benh-huyet-thanh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kháng thể hình thành sau 6–10 ngày",
+     "c": [
+      "benh-huyet-thanh:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phức hợp kháng nguyên – kháng thể (typ III)",
+     "c": [
+      "benh-huyet-thanh:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Phức hợp lắng đọng hoạt hóa bổ thể, giảm C3, C4",
+     "c": [
+      "benh-huyet-thanh:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ban, sốt, viêm nhiều khớp",
+     "c": [
+      "benh-huyet-thanh:rkser0"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Cefaclor, penicillin, sulfonamid, nhiễm trùng",
+     "c": [
+      "benh-huyet-thanh:a4",
+      "benh-huyet-thanh:vnd1_75"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Phản ứng giống bệnh huyết thanh, sau 5–10 ngày",
+     "c": [
+      "benh-huyet-thanh:rkser1"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Bệnh huyết thanh thật hay phản ứng giống bệnh huyết thanh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ban, sốt, viêm nhiều khớp",
+     "c": [
+      "benh-huyet-thanh:rkser0"
+     ]
+    },
+    {
+     "t": "C3, C4?",
+     "c": [
+      "benh-huyet-thanh:a7"
+     ],
+     "if": [
+      {
+       "a": "Giảm",
+       "then": [
+        {
+         "t": "Bệnh huyết thanh: một đến hai tuần sau tiếp xúc đầu",
+         "c": [
+          "benh-huyet-thanh:a7",
+          "benh-huyet-thanh:rkser1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bình thường",
+       "then": [
+        {
+         "t": "Phản ứng giống bệnh huyết thanh: thường sau 5–10 ngày",
+         "c": [
+          "benh-huyet-thanh:a7",
+          "benh-huyet-thanh:rkser1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Toàn trạng tốt: có thể chỉ cần tổng phân tích nước tiểu",
+     "c": [
+      "benh-huyet-thanh:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

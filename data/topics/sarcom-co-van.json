@@ -178,6 +178,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "sarcom-co-van:f1",
+   "section": "pathophysiology",
+   "text": "Đa số đã có vi di căn khi chẩn đoán",
+   "doc": "pmid-29939543",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sarcom-co-van:f2",
+   "section": "pathophysiology",
+   "text": "Xuất phát từ tế bào trung mô nguyên thủy",
+   "doc": "pmid-29939543",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "sarcom-co-van:a4",
    "section": "pathophysiology",
    "text": "Quá trình tạo cơ bất thường, tế bào dừng ở các giai đoạn biệt hóa khác nhau.",
@@ -378,6 +394,117 @@
      "c": [
       "sarcom-co-van:a14"
      ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Quá trình tạo cơ dừng giữa chừng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đa số chưa rõ; hội chứng Noonan, Li-Fraumeni",
+     "c": [
+      "sarcom-co-van:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào trung mô tạo cơ bất thường",
+     "c": [
+      "sarcom-co-van:a4",
+      "sarcom-co-van:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Dừng ở các giai đoạn biệt hóa khác nhau",
+     "c": [
+      "sarcom-co-van:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "U có thể ở hầu như mọi vị trí",
+     "c": [
+      "sarcom-co-van:ab95431"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Hốc mắt, mũi họng: lồi mắt, chảy mũi mủ",
+     "c": [
+      "sarcom-co-van:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tiết niệu – sinh dục: đái máu, chảy máu âm đạo",
+     "c": [
+      "sarcom-co-van:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Ở chi: thường không đau",
+     "c": [
+      "sarcom-co-van:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Đa số đã có vi di căn khi chẩn đoán",
+     "c": [
+      "sarcom-co-van:f1"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
     }
    ]
   }

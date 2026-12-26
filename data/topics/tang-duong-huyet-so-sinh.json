@@ -303,6 +303,159 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường vào nhiều, insulin ít",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tốc độ truyền glucose cao",
+     "c": [
+      "tang-duong-huyet-so-sinh:a3",
+      "tang-duong-huyet-so-sinh:vn25b_10"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Đẻ non, chậm phát triển trong tử cung",
+     "c": [
+      "tang-duong-huyet-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thiếu insulin",
+     "c": [
+      "tang-duong-huyet-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Gan không giảm sản xuất glucose",
+     "c": [
+      "tang-duong-huyet-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tăng đường huyết",
+     "c": [
+      "tang-duong-huyet-so-sinh:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đái nhiều, mất nước, sụt cân, bú kém",
+     "c": [
+      "tang-duong-huyet-so-sinh:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Xác định tăng đường huyết sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không có dấu hiệu đặc hiệu; đái nhiều, mất nước, bú kém",
+     "c": [
+      "tang-duong-huyet-so-sinh:a4"
+     ]
+    },
+    {
+     "t": "Xác định bằng glucose huyết thanh trước khi điều trị",
+     "c": [
+      "tang-duong-huyet-so-sinh:a5"
+     ]
+    },
+    {
+     "t": "Ngưỡng?",
+     "c": [
+      "tang-duong-huyet-so-sinh:ab08460"
+     ],
+     "if": [
+      {
+       "a": "Huyết thanh trên 8,3 mmol/L",
+       "then": [
+        {
+         "t": "Tăng đường huyết",
+         "c": [
+          "tang-duong-huyet-so-sinh:ab08460"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Máu toàn phần trên 6,9 mmol/L",
+       "then": [
+        {
+         "t": "Tăng đường huyết",
+         "c": [
+          "tang-duong-huyet-so-sinh:ab08460"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm bệnh khác: thường không phải rối loạn chuyển hóa glucose nguyên phát",
+     "c": [
+      "tang-duong-huyet-so-sinh:a6"
+     ]
+    },
+    {
+     "t": "Đái tháo đường sơ sinh hiếm gặp",
+     "c": [
+      "tang-duong-huyet-so-sinh:a7"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

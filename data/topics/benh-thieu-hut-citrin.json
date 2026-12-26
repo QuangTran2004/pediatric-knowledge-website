@@ -116,6 +116,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-thieu-hut-citrin:f1",
+   "section": "pathophysiology",
+   "text": "Thiếu citrin, protein vận chuyển aspartat – glutamat ở màng trong ty thể",
+   "doc": "pmid-20301360",
+   "locator": "Molecular Genetics › Molecular Pathogenesis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-thieu-hut-citrin:f2",
+   "section": "pathophysiology",
+   "text": "Aspartat cần gắn citrulin trong bào tương để vào chu trình urê",
+   "doc": "pmid-20301360",
+   "locator": "Molecular Genetics › Molecular Pathogenesis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-thieu-hut-citrin:ab136021",
    "section": "warning",
    "dimension": "contraindication",
@@ -168,5 +184,219 @@
    "to": 317
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi thiếu hụt citrin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi sở thích ăn: thích giàu đạm, giàu béo, ghét tinh bột đường",
+     "c": [
+      "benh-thieu-hut-citrin:ab13601"
+     ]
+    },
+    {
+     "t": "Thể theo tuổi?",
+     "c": [
+      "benh-thieu-hut-citrin:a1"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh, nhũ nhi",
+       "then": [
+        {
+         "t": "Ứ mật trong gan; tăng citrulin, galactose, hạ đường huyết",
+         "c": [
+          "benh-thieu-hut-citrin:a1",
+          "benh-thieu-hut-citrin:a2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn",
+       "then": [
+        {
+         "t": "Chậm lớn kèm rối loạn lipid máu",
+         "c": [
+          "benh-thieu-hut-citrin:a1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Amoniac, citrulin, arginin, tỷ lệ threonin/serin tăng",
+     "c": [
+      "benh-thieu-hut-citrin:ab136013"
+     ]
+    },
+    {
+     "t": "Xét nghiệm gen SLC25A13: tiêu chuẩn vàng",
+     "c": [
+      "benh-thieu-hut-citrin:vc16",
+      "benh-thieu-hut-citrin:ab136013"
+     ]
+    },
+    {
+     "t": "Tránh ăn ít đạm nhiều đường, tránh truyền glycerol, fructose, glucose",
+     "c": [
+      "benh-thieu-hut-citrin:ab136021"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Dinh dưỡng và ghép gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tránh ăn ít đạm nhiều đường, tránh truyền glycerol, fructose, glucose",
+     "c": [
+      "benh-thieu-hut-citrin:ab136021"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tình huống?",
+     "c": [
+      "benh-thieu-hut-citrin:ab136014",
+      "benh-thieu-hut-citrin:vc25"
+     ],
+     "if": [
+      {
+       "a": "Ứ mật sơ sinh",
+       "then": [
+        {
+         "t": "Sữa không lactose, giàu triglycerid chuỗi trung bình, vitamin tan trong dầu",
+         "c": [
+          "benh-thieu-hut-citrin:ab136014"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Suy gan mất bù, không đáp ứng nội khoa",
+       "then": [
+        {
+         "t": "Ghép gan",
+         "c": [
+          "benh-thieu-hut-citrin:vc25"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Aspartat không ra khỏi ty thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền lặn, gen SLC25A13",
+     "c": [
+      "benh-thieu-hut-citrin:ab136023",
+      "benh-thieu-hut-citrin:ab136013"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu citrin, protein vận chuyển aspartat – glutamat ở màng trong ty thể",
+     "c": [
+      "benh-thieu-hut-citrin:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Aspartat cần gắn citrulin trong bào tương để vào chu trình urê",
+     "c": [
+      "benh-thieu-hut-citrin:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng citrulin máu, đôi khi tăng amoniac máu",
+     "c": [
+      "benh-thieu-hut-citrin:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tăng galactose máu, hạ đường huyết",
+     "c": [
+      "benh-thieu-hut-citrin:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chậm phát triển thể chất, má phính lúc 1,5–2 tháng tuổi",
+     "c": [
+      "benh-thieu-hut-citrin:vc4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thích ăn giàu đạm, giàu béo, ghét tinh bột đường",
+     "c": [
+      "benh-thieu-hut-citrin:ab13601"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

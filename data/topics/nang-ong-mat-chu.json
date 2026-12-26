@@ -219,5 +219,118 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới nang ống mật chủ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Biểu hiện?",
+     "c": [
+      "nang-ong-mat-chu:ab169467",
+      "nang-ong-mat-chu:a3"
+     ],
+     "if": [
+      {
+       "a": "Vàng da, đau bụng hoặc khối ở bụng",
+       "then": [
+        {
+         "t": "Phải nghĩ đến nang ống mật chủ",
+         "c": [
+          "nang-ong-mat-chu:ab169467"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không triệu chứng",
+       "then": [
+        {
+         "t": "Khoảng 85%",
+         "c": [
+          "nang-ong-mat-chu:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm máu đơn thuần không đủ để chẩn đoán",
+     "c": [
+      "nang-ong-mat-chu:a5"
+     ]
+    },
+    {
+     "t": "Sơ sinh: xạ hình gan mật phân biệt teo đường mật",
+     "c": [
+      "nang-ong-mat-chu:a6"
+     ]
+    },
+    {
+     "t": "Phân biệt nang gan, giả nang tụy, teo tá tràng",
+     "c": [
+      "nang-ong-mat-chu:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Cắt nang và kiểu nối mật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị tùy typ nang và mức độ tổn thương gan mật",
+     "c": [
+      "nang-ong-mat-chu:a8"
+     ]
+    },
+    {
+     "t": "Chẩn đoán trước sinh: mổ trước 1 tháng tuổi có nguy cơ xơ gan thấp hơn",
+     "c": [
+      "nang-ong-mat-chu:a9"
+     ]
+    },
+    {
+     "t": "Nối ống gan với đoạn ruột nào?",
+     "c": [
+      "nang-ong-mat-chu:a12",
+      "nang-ong-mat-chu:a13"
+     ],
+     "if": [
+      {
+       "a": "Tá tràng",
+       "then": [
+        {
+         "t": "Nhanh hơn, dễ trào ngược mật và viêm dạ dày hơn",
+         "c": [
+          "nang-ong-mat-chu:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hỗng tràng",
+       "then": [
+        {
+         "t": "An toàn ngang nhau trong thời gian ngắn",
+         "c": [
+          "nang-ong-mat-chu:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

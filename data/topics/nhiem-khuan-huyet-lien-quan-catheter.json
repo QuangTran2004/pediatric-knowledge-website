@@ -376,6 +376,91 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vi khuẩn da theo catheter vào máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn trên da; Gram dương khoảng 40–80%",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a1",
+      "nhiem-khuan-huyet-lien-quan-catheter:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Di chuyển dọc mặt ngoài catheter trong 7–10 ngày đầu",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Vào lòng mạch",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Sốt, rét run",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Trẻ nhỏ, suy giảm miễn dịch: li bì, rối loạn ý thức",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tụt huyết áp",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

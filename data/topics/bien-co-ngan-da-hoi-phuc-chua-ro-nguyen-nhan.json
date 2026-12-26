@@ -166,5 +166,113 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá theo nguy cơ",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi tuổi thai, tư thế, cách bú, tiếng thở, màu da, gia đình có đột tử",
+     "c": [
+      "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:a5"
+     ]
+    },
+    {
+     "t": "Nghĩ tới bạo hành, ho gà, viêm tiểu phế quản, rối loạn nhịp tim",
+     "c": [
+      "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nhóm nguy cơ?",
+     "c": [
+      "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:a6",
+      "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:a7"
+     ],
+     "if": [
+      {
+       "a": "Thấp",
+       "then": [
+        {
+         "t": "Không làm xét nghiệm thường quy",
+         "c": [
+          "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Cao",
+       "then": [
+        {
+         "t": "Đánh giá theo từng bậc",
+         "c": [
+          "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Về nhà hay nhập viện",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhóm nguy cơ?",
+     "c": [
+      "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:rkbri1",
+      "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:rkbri2"
+     ],
+     "if": [
+      {
+       "a": "Thấp",
+       "then": [
+        {
+         "t": "Theo dõi ngoại trú, không cần thăm dò",
+         "c": [
+          "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:rkbri2"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Cao",
+       "then": [
+        {
+         "t": "Cân nhắc thăm dò, hội chẩn; nhập viện theo dõi",
+         "c": [
+          "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:rkbri1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng thuốc chưa có bằng chứng như ức chế bơm proton",
+     "c": [
+      "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:a9"
+     ]
+    },
+    {
+     "t": "Hướng dẫn gia đình và hẹn theo dõi",
+     "c": [
+      "bien-co-ngan-da-hoi-phuc-chua-ro-nguyen-nhan:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

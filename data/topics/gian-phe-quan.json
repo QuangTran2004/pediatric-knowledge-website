@@ -302,6 +302,199 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng lặp nhiễm trùng – viêm – hủy hoại",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm trùng ở tuổi nhỏ: lao, sởi, RSV",
+     "c": [
+      "gian-phe-quan:a1",
+      "gian-phe-quan:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Dị vật bỏ quên",
+     "c": [
+      "gian-phe-quan:vnld_59"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hệ nhầy – lông chuyển suy giảm",
+     "c": [
+      "gian-phe-quan:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vi khuẩn cư trú lâu dài",
+     "c": [
+      "gian-phe-quan:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Bạch cầu đa nhân trung tính gây viêm",
+     "c": [
+      "gian-phe-quan:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thành phế quản bị phá hủy",
+     "c": [
+      "gian-phe-quan:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Ho kéo dài có đờm mủ",
+     "c": [
+      "gian-phe-quan:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Ho ra máu",
+     "c": [
+      "gian-phe-quan:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Áp xe phổi, tâm phế mạn, suy hô hấp",
+     "c": [
+      "gian-phe-quan:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "c",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Các mục tiêu điều trị giãn phế quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bệnh điều trị được nhưng hiếm khi khỏi hẳn",
+     "c": [
+      "gian-phe-quan:a13"
+     ]
+    },
+    {
+     "t": "Mục tiêu?",
+     "c": [
+      "gian-phe-quan:a14"
+     ],
+     "if": [
+      {
+       "a": "Nguyên nhân",
+       "then": [
+        {
+         "t": "Tìm và điều trị nguyên nhân",
+         "c": [
+          "gian-phe-quan:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đường thở",
+       "then": [
+        {
+         "t": "Làm sạch chất nhầy: dẫn lưu tư thế, kỹ thuật thở chủ động",
+         "c": [
+          "gian-phe-quan:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nhiễm khuẩn",
+       "then": [
+        {
+         "t": "Kiểm soát nhiễm khuẩn, giảm tắc nghẽn",
+         "c": [
+          "gian-phe-quan:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ho ra máu đôi khi đe dọa tính mạng",
+     "c": [
+      "gian-phe-quan:a8"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

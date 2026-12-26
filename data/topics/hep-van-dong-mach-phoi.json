@@ -148,6 +148,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hep-van-dong-mach-phoi:f1",
+   "section": "pathophysiology",
+   "text": "Mép van dính, lá van xơ, dày",
+   "doc": "pmid-32809585",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hep-van-dong-mach-phoi:a5",
    "section": "pathophysiology",
    "text": "Tắc nghẽn có thể nằm ở đường ra thất phải, vòng van, lá van hoặc động mạch phổi.",
@@ -336,6 +344,175 @@
      "c": [
       "hep-van-dong-mach-phoi:a16",
       "hep-van-dong-mach-phoi:a17"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tắc đường ra thất phải",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dính mép van, van dày; hay gặp trong hội chứng Noonan",
+     "c": [
+      "hep-van-dong-mach-phoi:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tắc nghẽn đường ra thất phải",
+     "c": [
+      "hep-van-dong-mach-phoi:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Hẹp nhẹ: không triệu chứng",
+     "c": [
+      "hep-van-dong-mach-phoi:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Hẹp vừa, nặng: khó thở khi gắng sức, mệt",
+     "c": [
+      "hep-van-dong-mach-phoi:ab95853"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hẹp rất nặng ở sơ sinh: luồng thông phải – trái ở tầng nhĩ",
+     "c": [
+      "hep-van-dong-mach-phoi:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Phụ thuộc ống động mạch",
+     "c": [
+      "hep-van-dong-mach-phoi:a6b"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tím",
+     "c": [
+      "hep-van-dong-mach-phoi:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hẹp van động mạch phổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm tim: vị trí hẹp tại van, dưới van hay trên van",
+     "c": [
+      "hep-van-dong-mach-phoi:ab95856",
+      "hep-van-dong-mach-phoi:a3"
+     ]
+    },
+    {
+     "t": "Chênh áp đỉnh qua chỗ hẹp?",
+     "c": [
+      "hep-van-dong-mach-phoi:a4"
+     ],
+     "if": [
+      {
+       "a": "Dưới 36 mmHg",
+       "then": [
+        {
+         "t": "Nhẹ, thường không triệu chứng",
+         "c": [
+          "hep-van-dong-mach-phoi:a4",
+          "hep-van-dong-mach-phoi:a7"
+         ]
+        },
+        {
+         "t": "Không triệu chứng, chênh áp trên 30 mmHg: siêu âm Doppler mỗi 2–5 năm",
+         "c": [
+          "hep-van-dong-mach-phoi:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "36–64 mmHg",
+       "then": [
+        {
+         "t": "Vừa: khó thở khi gắng sức, mệt",
+         "c": [
+          "hep-van-dong-mach-phoi:a4",
+          "hep-van-dong-mach-phoi:ab95853"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 64 mmHg",
+       "then": [
+        {
+         "t": "Nặng; sóng R cao tại V1 và aVR",
+         "c": [
+          "hep-van-dong-mach-phoi:a4",
+          "hep-van-dong-mach-phoi:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nong van bằng bóng: chênh áp đỉnh trên 60 mmHg, hoặc trên 50 mmHg kèm triệu chứng",
+     "c": [
+      "hep-van-dong-mach-phoi:a10"
      ]
     }
    ]

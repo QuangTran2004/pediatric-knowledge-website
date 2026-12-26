@@ -180,5 +180,203 @@
    "to": 68
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào cần tìm nguyên nhân viêm màng bồ đào",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi gia đình, phẫu thuật mắt, triệu chứng toàn thân",
+     "c": [
+      "viem-mang-bo-dao:a3",
+      "viem-mang-bo-dao:a4"
+     ]
+    },
+    {
+     "t": "Vị trí viêm?",
+     "c": [
+      "viem-mang-bo-dao:ab20371",
+      "viem-mang-bo-dao:a5",
+      "viem-mang-bo-dao:a6"
+     ],
+     "if": [
+      {
+       "a": "Trước, lần đầu",
+       "then": [
+        {
+         "t": "Thường chưa cần xét nghiệm",
+         "c": [
+          "viem-mang-bo-dao:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trước, tái phát",
+       "then": [
+        {
+         "t": "Cần tìm nguyên nhân",
+         "c": [
+          "viem-mang-bo-dao:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trung gian, sau hoặc toàn bộ",
+       "then": [
+        {
+         "t": "Xét nghiệm theo định hướng: dễ mất thị lực vĩnh viễn",
+         "c": [
+          "viem-mang-bo-dao:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị viêm màng bồ đào",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu: hết viêm và đau, bằng corticosteroid và thuốc liệt điều tiết tại chỗ (câu trích không nêu liều)",
+     "c": [
+      "viem-mang-bo-dao:a7"
+     ]
+    },
+    {
+     "t": "Nguyên nhân?",
+     "c": [
+      "viem-mang-bo-dao:vb46",
+      "viem-mang-bo-dao:a8",
+      "viem-mang-bo-dao:a9"
+     ],
+     "if": [
+      {
+       "a": "Nhiễm khuẩn",
+       "then": [
+        {
+         "t": "Kháng sinh tại mắt và toàn thân (câu trích không nêu liều)",
+         "c": [
+          "viem-mang-bo-dao:vb46"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Herpes",
+       "then": [
+        {
+         "t": "Thuốc kháng virus (câu trích không nêu liều)",
+         "c": [
+          "viem-mang-bo-dao:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mạn, không nhiễm trùng",
+       "then": [
+        {
+         "t": "Thường cần methotrexat, azathioprin, adalimumab (câu trích không nêu liều)",
+         "c": [
+          "viem-mang-bo-dao:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Phản ứng chéo với kháng nguyên của mắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chấn thương, viêm, nhiễm trùng",
+     "c": [
+      "viem-mang-bo-dao:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kháng nguyên vi sinh phản ứng chéo với kháng nguyên của mắt",
+     "c": [
+      "viem-mang-bo-dao:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Viêm màng bồ đào trước, trung gian, sau hoặc toàn bộ",
+     "c": [
+      "viem-mang-bo-dao:ab20371"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Đau, đỏ mắt",
+     "c": [
+      "viem-mang-bo-dao:ab20372"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Mất thị lực",
+     "c": [
+      "viem-mang-bo-dao:ab20372"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

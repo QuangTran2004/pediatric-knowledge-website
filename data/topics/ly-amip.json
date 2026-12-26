@@ -323,6 +323,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ kén tới ruột và gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nuốt kén Entamoeba histolytica từ nước, thức ăn, tay",
+     "c": [
+      "ly-amip:a14",
+      "ly-amip:a13"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kén giải phóng thể tư dưỡng ở ruột",
+     "c": [
+      "ly-amip:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Viêm đại tràng",
+     "c": [
+      "ly-amip:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Áp xe gan",
+     "c": [
+      "ly-amip:a16"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau quặn bụng, tiêu chảy có máu, sụt cân",
+     "c": [
+      "ly-amip:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sốt, đau hạ sườn phải",
+     "c": [
+      "ly-amip:a16"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Viêm đại tràng tối cấp, hoại tử: tử vong trên 40%",
+     "c": [
+      "ly-amip:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Vỡ vào ổ bụng hoặc màng ngoài tim",
+     "c": [
+      "ly-amip:a18"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"

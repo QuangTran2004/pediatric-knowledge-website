@@ -390,6 +390,71 @@
      ]
     }
    ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ xuất huyết tiêu hóa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tụt huyết áp tư thế, ngất, mệt, yếu: dấu hiệu mất máu",
+     "c": [
+      "xuat-huyet-tieu-hoa:ab21213"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Loại trừ máu từ mũi họng; khám bụng, thăm trực tràng",
+     "c": [
+      "xuat-huyet-tieu-hoa:f8"
+     ]
+    },
+    {
+     "t": "Kiểu chảy máu?",
+     "c": [
+      "xuat-huyet-tieu-hoa:a3"
+     ],
+     "if": [
+      {
+       "a": "Nôn ra máu",
+       "then": [
+        {
+         "t": "Máu đỏ hoặc màu bã cà phê",
+         "c": [
+          "xuat-huyet-tieu-hoa:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đi ngoài ra máu",
+       "then": [
+        {
+         "t": "Phân máu hoặc phân đen",
+         "c": [
+          "xuat-huyet-tieu-hoa:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hỏi thuốc chống viêm không steroid, aspirin, thuốc chống đông",
+     "c": [
+      "xuat-huyet-tieu-hoa:a4"
+     ]
+    },
+    {
+     "t": "Công thức máu, đông máu; hồng cầu nhỏ gợi ý mất máu mạn",
+     "c": [
+      "xuat-huyet-tieu-hoa:f8",
+      "xuat-huyet-tieu-hoa:a5"
+     ]
+    }
+   ]
   }
  ],
  "updated": "2026-12-26"
