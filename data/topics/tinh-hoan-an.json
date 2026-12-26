@@ -252,5 +252,101 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ không sờ thấy tinh hoàn trong bìu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khám sờ thấy tinh hoàn?",
+     "c": [
+      "tinh-hoan-an:a6"
+     ],
+     "if": [
+      {
+       "a": "Sờ thấy (trên 70%)",
+       "then": [
+        {
+         "t": "Không cần chẩn đoán hình ảnh; phân biệt tinh hoàn co rút",
+         "c": [
+          "tinh-hoan-an:a6",
+          "tinh-hoan-an:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Siêu âm thường quy không có ích; không chụp chiếu trước khi chuyển",
+         "c": [
+          "tinh-hoan-an:a7",
+          "tinh-hoan-an:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chuyển chuyên khoa khi được 6 tháng",
+     "c": [
+      "tinh-hoan-an:a15"
+     ],
+     "tone": "refer"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Thời điểm hạ tinh hoàn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hạ tinh hoàn hiệu quả nhất; không điều trị bằng hormon",
+     "c": [
+      "tinh-hoan-an:a16"
+     ]
+    },
+    {
+     "t": "Trẻ dưới 12–18 tháng?",
+     "c": [
+      "tinh-hoan-an:a17"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Nên mổ trong khoảng này",
+         "c": [
+          "tinh-hoan-an:a17"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Đã lớn hơn",
+       "then": [
+        {
+         "t": "Vẫn nên phẫu thuật sớm: khoảng cách phải hạ tăng theo tuổi",
+         "c": [
+          "tinh-hoan-an:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

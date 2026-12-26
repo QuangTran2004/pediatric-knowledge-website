@@ -138,6 +138,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-than-man:f1",
+   "section": "pathophysiology",
+   "text": "Các bệnh hay dẫn tới bệnh thận mạn gồm đái tháo đường, tăng huyết áp, viêm cầu thận nguyên phát",
+   "doc": "pmid-30571025",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-than-man:f2",
+   "section": "pathophysiology",
+   "text": "Tế bào viêm thâm nhiễm thận",
+   "doc": "pmid-30571025",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-than-man:f3",
+   "section": "pathophysiology",
+   "text": "Tế bào thận hoạt hóa rồi mất dần, mất tế bào có chân",
+   "doc": "pmid-30571025",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-than-man:f4",
+   "section": "pathophysiology",
+   "text": "Nguyên bào sợi tạo chất nền ngoại bào",
+   "doc": "pmid-30571025",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-than-man:f5",
+   "section": "pathophysiology",
+   "text": "Tăng áp lực trong cầu thận, béo phì, khói thuốc",
+   "doc": "pmid-30571025",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-than-man:a3",
    "section": "pathophysiology",
    "text": "Khác với tổn thương thận cấp, tổn thương kéo dài dẫn tới xơ hóa tiến triển và phá hủy cấu trúc thận.",
@@ -382,7 +422,203 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Quá trình xơ hóa trong bệnh thận mạn",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đái tháo đường, tăng huyết áp, viêm cầu thận, trào ngược",
+     "c": [
+      "benh-than-man:a2",
+      "benh-than-man:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào viêm thâm nhiễm thận",
+     "c": [
+      "benh-than-man:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào thận hoạt hóa rồi mất dần, mất tế bào có chân",
+     "c": [
+      "benh-than-man:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Nguyên bào sợi tạo chất nền ngoại bào",
+     "c": [
+      "benh-than-man:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Xơ hóa cầu thận, ống – kẽ thận, xơ cứng mạch",
+     "c": [
+      "benh-than-man:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Tăng áp lực trong cầu thận, béo phì, khói thuốc",
+     "c": [
+      "benh-than-man:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Giai đoạn sớm không có triệu chứng",
+     "c": [
+      "benh-than-man:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Mất dần chức năng thận",
+     "c": [
+      "benh-than-man:a3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Nôn, chán ăn, mệt, thiểu niệu, phù, ngứa",
+     "c": [
+      "benh-than-man:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Rối loạn muối nước, giai đoạn 4 và 5",
+     "c": [
+      "benh-than-man:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "e",
+     "how": "up"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Bảo tồn chức năng thận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có nguyên nhân hồi phục được?",
+     "c": [
+      "benh-than-man:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xử trí nhiễm trùng, thuốc, hạ huyết áp, giảm thể tích",
+         "c": [
+          "benh-than-man:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chuẩn bị sớm cho điều trị thay thế thận",
+         "c": [
+          "benh-than-man:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chỉnh liều thuốc theo mức lọc cầu thận",
+     "c": [
+      "benh-than-man:a11"
+     ]
+    },
+    {
+     "t": "Tránh aminoglycosid và NSAID",
+     "c": [
+      "benh-than-man:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tái khám mỗi 2 tuần – 1 tháng",
+     "c": [
+      "benh-than-man:vn81"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

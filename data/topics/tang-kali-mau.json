@@ -271,6 +271,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-kali-mau:f12",
+   "section": "pathophysiology",
+   "text": "Ống lượn xa, ống góp thải kali",
+   "doc": "pmid-29261936",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-kali-mau:f13",
+   "section": "pathophysiology",
+   "text": "Aldosteron tăng bài tiết kali",
+   "doc": "pmid-29261936",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-kali-mau:f14",
+   "section": "pathophysiology",
+   "text": "Kali ngoài tế bào tăng",
+   "doc": "pmid-29261936",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-kali-mau:a4",
    "section": "pathophysiology",
    "text": "Bơm natri – kali giữ kali trong tế bào khoảng 140 mEq/L, ngoài tế bào 4–5 mEq/L.",
@@ -493,7 +517,216 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kali đi đâu và vì sao kali máu tăng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Trước hết phải loại trừ tăng kali giả do tan máu khi lấy mẫu.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cell",
+     "t": "Bơm natri – kali giữ kali trong tế bào",
+     "c": [
+      "tang-kali-mau:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Ống lượn xa, ống góp thải kali",
+     "c": [
+      "tang-kali-mau:f12"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Aldosteron tăng bài tiết kali",
+     "c": [
+      "tang-kali-mau:f13"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Tế bào vỡ: tiêu cơ vân, hóa trị, chấn thương nặng",
+     "c": [
+      "tang-kali-mau:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Bệnh thận",
+     "c": [
+      "tang-kali-mau:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Thuốc: ức chế men chuyển, lợi tiểu giữ kali, cyclosporin",
+     "c": [
+      "tang-kali-mau:vn120"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Kali ngoài tế bào tăng",
+     "c": [
+      "tang-kali-mau:f14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Tăng nhẹ đến vừa: ít triệu chứng",
+     "c": [
+      "tang-kali-mau:a5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Yếu cơ, liệt, loạn nhịp",
+     "c": [
+      "tang-kali-mau:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "c",
+     "to": "b",
+     "how": "up"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "f",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "b",
+     "how": "up",
+     "back": true
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ có kali máu cao",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Trẻ sơ sinh: tăng khi kali trên 6 mmol/L và không tan máu.",
+   "flow": [
+    {
+     "t": "Ghi điện tâm đồ và theo dõi tim ngay",
+     "c": [
+      "tang-kali-mau:a6",
+      "tang-kali-mau:rkhyp0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Điện tâm đồ có thay đổi?",
+     "c": [
+      "tang-kali-mau:vn122"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "T cao nhọn, PR kéo dài, P dẹt, QRS giãn rộng, rung thất, vô tâm thu",
+         "c": [
+          "tang-kali-mau:vn122"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đa số tăng nhẹ đến vừa ít triệu chứng",
+         "c": [
+          "tang-kali-mau:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có thể là tăng kali giả?",
+     "c": [
+      "tang-kali-mau:vn113"
+     ],
+     "if": [
+      {
+       "a": "Tan máu hoặc thiếu máu mô khi lấy máu, tăng tiểu cầu, tăng bạch cầu",
+       "then": [
+        {
+         "t": "Nghĩ tới tăng kali giả",
+         "c": [
+          "tang-kali-mau:vn113"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tốc độ tăng ảnh hưởng tới tim nhiều hơn con số tuyệt đối",
+         "c": [
+          "tang-kali-mau:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

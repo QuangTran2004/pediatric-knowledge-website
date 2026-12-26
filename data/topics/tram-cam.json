@@ -379,7 +379,67 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo mức độ",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá mức độ và nguy cơ tự sát",
+     "c": [
+      "tram-cam:vb56"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Trầm cảm nặng có ý tưởng, hành vi tự sát, hoặc kháng thuốc?",
+     "c": [
+      "tram-cam:f1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Liệu pháp sốc điện được chỉ định ưu tiên",
+         "c": [
+          "tram-cam:f1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phối hợp thuốc và trị liệu tâm lý",
+         "c": [
+          "tram-cam:a10",
+          "tram-cam:f2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thuốc có tác dụng sau 7–10 ngày khi đạt liều",
+     "c": [
+      "tram-cam:f4"
+     ]
+    },
+    {
+     "t": "Duy trì 4–6 tháng để phòng tái phát",
+     "c": [
+      "tram-cam:f3"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

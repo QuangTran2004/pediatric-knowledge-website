@@ -113,6 +113,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dong-mau-noi-mach-rai-rac:f1",
+   "section": "pathophysiology",
+   "text": "Rối loạn hệ protein C và antithrombin III",
+   "doc": "pmid-28722864",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dong-mau-noi-mach-rai-rac:a2",
    "section": "pathophysiology",
    "text": "Yếu tố mô được giải phóng do tổn thương nội mô, nội độc tố vi khuẩn hoặc cytokin sẽ hoạt hóa yếu tố VII.",
@@ -222,5 +230,223 @@
    "to": 87
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vừa tạo cục đông vừa chảy máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm khuẩn huyết nặng, bệnh máu ác tính, chấn thương",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a1",
+      "dong-mau-noi-mach-rai-rac:ab28642"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giải phóng yếu tố mô, hoạt hóa yếu tố VII",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tạo thrombin và fibrin",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Cục máu đông trong tuần hoàn",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tiêu thụ yếu tố đông máu và tiểu cầu",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:ab28641"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Rối loạn hệ protein C và antithrombin III",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:f1"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chảy máu lợi, vết thương, tiêu hóa, nơi đặt ống thông",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tổn thương thận, phổi, não",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "c",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi đông máu rải rác trong lòng mạch",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chảy máu nhiều vị trí, thiểu niệu, khó thở, thay đổi ý thức",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a4",
+      "dong-mau-noi-mach-rai-rac:a5"
+     ]
+    },
+    {
+     "t": "Không xét nghiệm đơn lẻ nào đủ để chẩn đoán hay loại trừ",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a6"
+     ]
+    },
+    {
+     "t": "PT và aPTT kéo dài, fibrinogen giảm, tiểu cầu giảm?",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Gợi ý bệnh; tiêu bản thường có mảnh vỡ hồng cầu",
+         "c": [
+          "dong-mau-noi-mach-rai-rac:a7",
+          "dong-mau-noi-mach-rai-rac:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt hội chứng tan máu urê huyết, giảm tiểu cầu miễn dịch",
+         "c": [
+          "dong-mau-noi-mach-rai-rac:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị tích cực bệnh chính",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:vn84"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đang chảy máu, nguy cơ cao hoặc cần thủ thuật?",
+     "c": [
+      "dong-mau-noi-mach-rai-rac:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Truyền tiểu cầu và huyết tương",
+         "c": [
+          "dong-mau-noi-mach-rai-rac:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không truyền tiểu cầu, huyết tương",
+         "c": [
+          "dong-mau-noi-mach-rai-rac:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

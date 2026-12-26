@@ -317,6 +317,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "con-ong-dong-mach:f1",
+   "section": "pathophysiology",
+   "text": "Sau sinh: oxy tăng, prostaglandin giảm",
+   "doc": "pmid-28613509",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:f2",
+   "section": "pathophysiology",
+   "text": "Tăng máu lên phổi",
+   "doc": "pmid-28613509",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:f3",
+   "section": "pathophysiology",
+   "text": "Máu về nhĩ trái, thất trái nhiều, phì đại",
+   "doc": "pmid-28613509",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:f4",
+   "section": "pathophysiology",
+   "text": "Máu động mạch chủ bị lấy bớt trong thì tâm trương",
+   "doc": "pmid-28613509",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ong-dong-mach:f5",
+   "section": "pathophysiology",
+   "text": "Viêm ruột hoại tử, suy thận do giảm tưới máu nửa dưới",
+   "doc": "pmid-28613509",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "con-ong-dong-mach:a1",
    "section": "pathophysiology",
    "text": "Trong bào thai, ống động mạch cho phép máu giàu oxy từ rau thai đi tắt qua phổi.",
@@ -651,7 +691,268 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Sinh lý bệnh của còn ống động mạch",
+   "for": "Trẻ sơ sinh, nhất là đẻ non",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Prostaglandin E2 giữ ống mở",
+     "c": [
+      "con-ong-dong-mach:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Sau sinh: oxy tăng, prostaglandin giảm",
+     "c": [
+      "con-ong-dong-mach:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ống đóng về chức năng sau 12–24 giờ",
+     "c": [
+      "con-ong-dong-mach:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Ống còn mở: luồng thông trái – phải từ động mạch chủ",
+     "c": [
+      "con-ong-dong-mach:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Sức cản mạch phổi giảm sau sinh",
+     "c": [
+      "con-ong-dong-mach:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tăng máu lên phổi",
+     "c": [
+      "con-ong-dong-mach:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Máu về nhĩ trái, thất trái nhiều, phì đại",
+     "c": [
+      "con-ong-dong-mach:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Máu động mạch chủ bị lấy bớt trong thì tâm trương",
+     "c": [
+      "con-ong-dong-mach:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Tiếng thổi liên tục, hiệu áp rộng, mạch nảy mạnh",
+     "c": [
+      "con-ong-dong-mach:a6",
+      "con-ong-dong-mach:a7",
+      "con-ong-dong-mach:sign.byt"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Phù phổi, chảy máu phổi, loạn sản phế quản phổi",
+     "c": [
+      "con-ong-dong-mach:a5"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Suy tim",
+     "c": [
+      "con-ong-dong-mach:a5"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Viêm ruột hoại tử, suy thận do giảm tưới máu nửa dưới",
+     "c": [
+      "con-ong-dong-mach:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới và xác định còn ống động mạch",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ đẻ dưới 32 tuần?",
+     "c": [
+      "con-ong-dong-mach:vn22_42"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Siêu âm thường quy vào ngày thứ 2–3 sau đẻ",
+         "c": [
+          "con-ong-dong-mach:vn22_42"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếng thổi liên tục dưới đòn trái, mạch nảy mạnh, huyết áp tâm trương giảm",
+         "c": [
+          "con-ong-dong-mach:sign.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ngừng thở kéo dài, không cai được máy thở, chướng bụng, nghi viêm ruột hoại tử?",
+     "c": [
+      "con-ong-dong-mach:vn22_30_31_35_36"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới ống động mạch ở trẻ đẻ non",
+         "c": [
+          "con-ong-dong-mach:vn22_30_31_35_36"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trẻ lớn có thể chậm lớn, khó thở gắng sức, suy tim",
+         "c": [
+          "con-ong-dong-mach:sign.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm 2D kết hợp Doppler để chẩn đoán",
+     "c": [
+      "con-ong-dong-mach:vn22_41"
+     ]
+    },
+    {
+     "t": "Phân loại theo đường kính trên cân nặng",
+     "c": [
+      "con-ong-dong-mach:vn22_51"
+     ],
+     "list": [
+      {
+       "t": "Nhỏ: dưới 1,4 mm/kg",
+       "c": [
+        "con-ong-dong-mach:vn22_51"
+       ]
+      },
+      {
+       "t": "Trung bình: 1,4–2,0 mm/kg",
+       "c": [
+        "con-ong-dong-mach:vn22_51"
+       ]
+      },
+      {
+       "t": "Lớn: trên 2 mm/kg",
+       "c": [
+        "con-ong-dong-mach:vn22_51"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

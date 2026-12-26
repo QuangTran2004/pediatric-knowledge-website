@@ -75,6 +75,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "chan-dong-nao:f1",
+   "section": "pathophysiology",
+   "text": "Va đập trực tiếp vào đầu",
+   "doc": "pmid-30725702",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:f2",
+   "section": "pathophysiology",
+   "text": "Lực gián tiếp: não tăng tốc, giảm tốc đột ngột",
+   "doc": "pmid-30725702",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:f3",
+   "section": "pathophysiology",
+   "text": "Khử cực kênh ion, giải phóng chất dẫn truyền thần kinh",
+   "doc": "pmid-30725702",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:f4",
+   "section": "pathophysiology",
+   "text": "Rối loạn ty thể, thay đổi chuyển hóa glucose",
+   "doc": "pmid-30725702",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-dong-nao:f5",
+   "section": "pathophysiology",
+   "text": "Giảm dòng máu não",
+   "doc": "pmid-30725702",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "chan-dong-nao:a2",
    "section": "pathophysiology",
    "text": "Triệu chứng cấp chủ yếu do rối loạn chức năng, không phải do tổn thương cấu trúc.",
@@ -190,5 +230,189 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Rối loạn chức năng não sau chấn động",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Va đập trực tiếp vào đầu",
+     "c": [
+      "chan-dong-nao:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Lực gián tiếp: não tăng tốc, giảm tốc đột ngột",
+     "c": [
+      "chan-dong-nao:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Khử cực kênh ion, giải phóng chất dẫn truyền thần kinh",
+     "c": [
+      "chan-dong-nao:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Rối loạn ty thể, thay đổi chuyển hóa glucose",
+     "c": [
+      "chan-dong-nao:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm dòng máu não",
+     "c": [
+      "chan-dong-nao:f5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Rối loạn chức năng, không phải tổn thương cấu trúc",
+     "c": [
+      "chan-dong-nao:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Triệu chứng cấp",
+     "c": [
+      "chan-dong-nao:a2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Hội chứng sau chấn động não nhiều tuần đến nhiều tháng",
+     "c": [
+      "chan-dong-nao:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ chấn động não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngay sau chấn thương: nghĩ tới tổn thương cột sống cổ, chảy máu nội sọ, vỡ xương sọ",
+     "c": [
+      "chan-dong-nao:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Ngừng ngay hoạt động có thể khiến đầu va đập lần nữa",
+     "c": [
+      "chan-dong-nao:a9"
+     ]
+    },
+    {
+     "t": "Cần loại trừ cấp cứu ngoại thần kinh?",
+     "c": [
+      "chan-dong-nao:a6"
+     ],
+     "if": [
+      {
+       "a": "Cần",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính sọ",
+         "c": [
+          "chan-dong-nao:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chẩn đoán dựa vào bệnh sử và khám; Child SCAT-6 cho 5–12 tuổi",
+         "c": [
+          "chan-dong-nao:a4",
+          "chan-dong-nao:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghỉ ngơi tương đối 24–48 giờ, hạn chế nhìn màn hình",
+     "c": [
+      "chan-dong-nao:a13"
+     ]
+    },
+    {
+     "t": "Theo dõi tại nhà khi người chăm sóc biết dấu hiệu cảnh báo",
+     "c": [
+      "chan-dong-nao:a10"
+     ],
+     "tone": "ok"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -132,6 +132,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-nao-mo-cau:f1",
+   "section": "pathophysiology",
+   "text": "Lông (pili) bám vào tế bào niêm mạc",
+   "doc": "pmid-31751039",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-nao-mo-cau:f2",
+   "section": "pathophysiology",
+   "text": "Vào máu, nội độc tố hoạt hóa cytokin",
+   "doc": "pmid-31751039",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-nao-mo-cau:f3",
+   "section": "pathophysiology",
+   "text": "Qua đường máu vào não, màng não",
+   "doc": "pmid-31751039",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-nao-mo-cau:f4",
+   "section": "pathophysiology",
+   "text": "Không có lách, thiếu bổ thể, HIV",
+   "doc": "pmid-31751039",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-nao-mo-cau:a4",
    "section": "pathophysiology",
    "text": "Vi khuẩn cư trú ở mũi họng trước khi gây bệnh toàn thân.",
@@ -241,5 +273,260 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Não mô cầu từ mũi họng vào máu và màng não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Não mô cầu cư trú ở mũi họng",
+     "c": [
+      "nhiem-nao-mo-cau:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Lông (pili) bám vào tế bào niêm mạc",
+     "c": [
+      "nhiem-nao-mo-cau:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Vỏ polysaccharid ức chế thực bào",
+     "c": [
+      "nhiem-nao-mo-cau:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vào máu, nội độc tố hoạt hóa cytokin",
+     "c": [
+      "nhiem-nao-mo-cau:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Qua đường máu vào não, màng não",
+     "c": [
+      "nhiem-nao-mo-cau:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sốt đột ngột, đau đầu, nôn, đau cơ",
+     "c": [
+      "nhiem-nao-mo-cau:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chấm hoặc mảng xuất huyết, sốc",
+     "c": [
+      "nhiem-nao-mo-cau:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Cứng gáy, rối loạn ý thức",
+     "c": [
+      "nhiem-nao-mo-cau:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Ban xuất huyết tối cấp, suy thượng thận cấp",
+     "c": [
+      "nhiem-nao-mo-cau:a13"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Sẹo da, cắt cụt chi, giảm thính lực",
+     "c": [
+      "nhiem-nao-mo-cau:a14"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "cause",
+     "t": "Không có lách, thiếu bổ thể, HIV",
+     "c": [
+      "nhiem-nao-mo-cau:f4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "l",
+     "to": "d",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Nhận ra và xử trí nhiễm não mô cầu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt đột ngột, đau đầu, nôn, đau cơ, ban không đặc hiệu",
+     "c": [
+      "nhiem-nao-mo-cau:a7"
+     ]
+    },
+    {
+     "t": "Chấm hoặc mảng xuất huyết, cứng gáy, rối loạn ý thức, sốc?",
+     "c": [
+      "nhiem-nao-mo-cau:a8",
+      "nhiem-nao-mo-cau:rkfev0"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xử trí khẩn như nhiễm khuẩn huyết",
+         "c": [
+          "nhiem-nao-mo-cau:rkfev0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Dễ nhầm với bệnh khác",
+         "c": [
+          "nhiem-nao-mo-cau:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghi ngờ nhiều: ceftriaxon hoặc cefotaxim trong vòng 15 phút",
+     "c": [
+      "nhiem-nao-mo-cau:rkacu1"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Cấy máu trước nếu được, không trì hoãn kháng sinh",
+       "c": [
+        "nhiem-nao-mo-cau:rkacu3"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bù dịch chỉnh liều cẩn thận, đánh giá lại nhiều lần",
+     "c": [
+      "nhiem-nao-mo-cau:rkacu2"
+     ]
+    },
+    {
+     "t": "Có tăng áp lực nội sọ?",
+     "c": [
+      "nhiem-nao-mo-cau:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chống chỉ định chọc dịch não tủy",
+         "c": [
+          "nhiem-nao-mo-cau:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chọc dịch não tủy là ưu tiên",
+         "c": [
+          "nhiem-nao-mo-cau:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

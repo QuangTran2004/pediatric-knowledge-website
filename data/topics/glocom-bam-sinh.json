@@ -569,5 +569,69 @@
    "to": 304
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có mắt to, giác mạc đục",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mắt to, đục giác mạc, vết rạn Haab",
+     "c": [
+      "glocom-bam-sinh:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đường kính giác mạc trên 11,5 mm ở trẻ dưới 6 tháng?",
+     "c": [
+      "glocom-bam-sinh:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Lớn hơn bình thường: khám mắt, thường dưới gây mê",
+         "c": [
+          "glocom-bam-sinh:a8",
+          "glocom-bam-sinh:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt củng mạc hóa giác mạc, loạn dưỡng nhu mô",
+         "c": [
+          "glocom-bam-sinh:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hỏi gia đình, kết hôn cận huyết",
+     "c": [
+      "glocom-bam-sinh:a6"
+     ]
+    },
+    {
+     "t": "Điều trị sớm để hạ nhãn áp",
+     "c": [
+      "glocom-bam-sinh:vnmb_55",
+      "glocom-bam-sinh:a12"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

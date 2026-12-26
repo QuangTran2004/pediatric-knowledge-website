@@ -642,6 +642,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-mang-nao:f3",
+   "section": "pathophysiology",
+   "text": "Ổ nhiễm trùng cạnh màng não: viêm tai giữa, viêm xương chũm, viêm xoang",
+   "doc": "pmid-29083833",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:f4",
+   "section": "pathophysiology",
+   "text": "Tiết IL-1, IL-6, TNF, gốc oxy hóa, metalloproteinase",
+   "doc": "pmid-29083833",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:f5",
+   "section": "pathophysiology",
+   "text": "Hàng rào máu não bị phá vỡ",
+   "doc": "pmid-29083833",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-nao:f6",
+   "section": "pathophysiology",
+   "text": "Phù não, thiếu máu não",
+   "doc": "pmid-29083833",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mang-nao:a1",
    "section": "pathophysiology",
    "text": "Vi khuẩn cư trú ở mũi họng xuyên qua niêm mạc, vào máu rồi tới hệ thần kinh trung ương.",
@@ -1238,7 +1270,273 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của viêm màng não nhiễm khuẩn",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn cư trú ở mũi họng",
+     "c": [
+      "viem-mang-nao:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Lây từ mẹ trước hoặc trong khi đẻ",
+     "c": [
+      "viem-mang-nao:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Ổ nhiễm trùng cạnh màng não: viêm tai giữa, viêm xương chũm, viêm xoang",
+     "c": [
+      "viem-mang-nao:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vi khuẩn vào máu",
+     "c": [
+      "viem-mang-nao:a1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Vào khoang dưới nhện và nhân lên",
+     "c": [
+      "viem-mang-nao:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Tiết IL-1, IL-6, TNF, gốc oxy hóa, metalloproteinase",
+     "c": [
+      "viem-mang-nao:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hàng rào máu não bị phá vỡ",
+     "c": [
+      "viem-mang-nao:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Phù não, thiếu máu não",
+     "c": [
+      "viem-mang-nao:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Sốt, nôn, đau đầu, gáy cứng hoặc thóp phồng",
+     "c": [
+      "viem-mang-nao:sym.byt",
+      "viem-mang-nao:sign.byt"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tổn thương não: động kinh, bại não, điếc",
+     "c": [
+      "viem-mang-nao:comp.byt"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "cause",
+     "t": "Trẻ sơ sinh, đẻ non: miễn dịch chưa trưởng thành, thiếu kháng thể mẹ",
+     "c": [
+      "viem-mang-nao:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "l",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán viêm màng não",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "note": "Trẻ sơ sinh: bạch cầu dịch não tủy trên 21/mm³ thì chẩn đoán viêm màng não.",
+   "flow": [
+    {
+     "t": "Sốt cao đột ngột, quấy khóc hoặc li bì, bú kém, nôn, đau đầu",
+     "c": [
+      "viem-mang-nao:sym.byt"
+     ]
+    },
+    {
+     "t": "Khám gáy cứng, thóp phồng, Kernig, Brudzinski; không có các dấu hiệu này không loại trừ được bệnh",
+     "c": [
+      "viem-mang-nao:sign.byt",
+      "viem-mang-nao:a7"
+     ]
+    },
+    {
+     "t": "Rất nặng, sốc, suy hô hấp nặng hoặc tăng áp lực nội sọ nặng?",
+     "c": [
+      "viem-mang-nao:lp.byt",
+      "viem-mang-nao:rklum1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cho kháng sinh ngay, chưa chọc dò tủy sống",
+         "c": [
+          "viem-mang-nao:rklum1",
+          "viem-mang-nao:lp.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "go": "theo-doi"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chọc dịch não tủy sớm; không chụp hình ảnh thường quy trước đó",
+         "c": [
+          "viem-mang-nao:lp.byt",
+          "viem-mang-nao:img.nice"
+         ]
+        },
+        {
+         "t": "Dịch não tủy thế nào?",
+         "c": [
+          "viem-mang-nao:crit.byt",
+          "viem-mang-nao:ddx.byt"
+         ],
+         "if": [
+          {
+           "a": "Đục, hoặc soi hay cấy thấy vi khuẩn",
+           "then": [
+            {
+             "t": "Viêm màng não do vi khuẩn",
+             "c": [
+              "viem-mang-nao:crit.byt"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Trong, tế bào vài chục đến hàng trăm",
+           "then": [
+            {
+             "t": "Phân biệt viêm màng não do virus và lao màng não",
+             "c": [
+              "viem-mang-nao:ddx.byt"
+             ]
+            },
+            {
+             "t": "Tiếp xúc gần với người bệnh lao: nghĩ tới lao màng não",
+             "c": [
+              "viem-mang-nao:a10"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Vàng",
+           "then": [
+            {
+             "t": "Phân biệt với lao màng não",
+             "c": [
+              "viem-mang-nao:ddx.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dấu hiệu nặng: co giật, liệt khu trú, hôn mê, ban xuất huyết hoại tử, sốc",
+     "c": [
+      "viem-mang-nao:warn.byt"
+     ],
+     "id": "theo-doi"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

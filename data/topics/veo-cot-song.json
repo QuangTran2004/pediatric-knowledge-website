@@ -270,5 +270,162 @@
    "to": 187
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ vẹo cột sống",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lệch vai, lệch khung chậu, gồ sườn",
+     "c": [
+      "veo-cot-song:a8"
+     ]
+    },
+    {
+     "t": "X-quang đứng thẳng, nghiêng và cúi sang hai bên",
+     "c": [
+      "veo-cot-song:a9"
+     ]
+    },
+    {
+     "t": "Có đau?",
+     "c": [
+      "veo-cot-song:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm u xương hoặc nhiễm trùng",
+         "c": [
+          "veo-cot-song:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Vị thành niên thể vô căn thường không đau lưng nhiều",
+         "c": [
+          "veo-cot-song:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tuổi khởi phát?",
+     "c": [
+      "veo-cot-song:a1",
+      "veo-cot-song:a10",
+      "veo-cot-song:a11"
+     ],
+     "if": [
+      {
+       "a": "Dưới 10 tuổi",
+       "c": [
+        "veo-cot-song:a11"
+       ],
+       "then": [
+        {
+         "t": "Cộng hưởng từ; dưới 3 tuổi không có bất thường thì có thể trì hoãn",
+         "c": [
+          "veo-cot-song:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Vị thành niên, thể điển hình",
+       "c": [
+        "veo-cot-song:a10"
+       ],
+       "then": [
+        {
+         "t": "Không cần cộng hưởng từ",
+         "c": [
+          "veo-cot-song:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại trừ nguyên nhân thần kinh, thần kinh cơ, bẩm sinh, hội chứng",
+     "c": [
+      "veo-cot-song:a12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theo-goc",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo góc vẹo",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Góc vẹo?",
+     "c": [
+      "veo-cot-song:a14",
+      "veo-cot-song:a15"
+     ],
+     "if": [
+      {
+       "a": "10–25 độ",
+       "c": [
+        "veo-cot-song:a14"
+       ],
+       "then": [
+        {
+         "t": "Theo dõi mỗi 3, 6 hoặc 12 tháng",
+         "c": [
+          "veo-cot-song:a14"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Trên 25 và dưới 40–45 độ",
+       "c": [
+        "veo-cot-song:a15"
+       ],
+       "then": [
+        {
+         "t": "Cân nhắc áo nẹp",
+         "c": [
+          "veo-cot-song:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lớn hơn",
+       "then": [
+        {
+         "t": "Phẫu thuật là một lựa chọn",
+         "c": [
+          "veo-cot-song:ab30834"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

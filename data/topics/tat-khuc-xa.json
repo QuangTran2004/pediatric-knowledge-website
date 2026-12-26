@@ -321,6 +321,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tat-khuc-xa:f9",
+   "section": "pathophysiology",
+   "text": "Trục nhãn cầu dài ra theo tuổi",
+   "doc": "pmid-35593836",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tat-khuc-xa:f10",
+   "section": "pathophysiology",
+   "text": "Giác mạc dẹt bớt, thể thủy tinh mỏng đi để bù",
+   "doc": "pmid-35593836",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tat-khuc-xa:f11",
+   "section": "pathophysiology",
+   "text": "Cận thị: ảnh hội tụ trước võng mạc",
+   "doc": "pmid-35593836",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tat-khuc-xa:f12",
+   "section": "pathophysiology",
+   "text": "Loạn thị: hai tiêu điểm trên hai trục",
+   "doc": "pmid-35593836",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tat-khuc-xa:a24",
    "section": "prevention",
    "text": "Hoạt động ngoài trời giúp làm chậm khởi phát cận thị.",
@@ -583,7 +615,152 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao ảnh không rơi đúng võng mạc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cell",
+     "t": "Trục nhãn cầu dài ra theo tuổi",
+     "c": [
+      "tat-khuc-xa:f9"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giác mạc dẹt bớt, thể thủy tinh mỏng đi để bù",
+     "c": [
+      "tat-khuc-xa:f10"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Trục nhãn cầu quá dài",
+     "c": [
+      "tat-khuc-xa:a10"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Công suất khúc xạ quá cao",
+     "c": [
+      "tat-khuc-xa:a10"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Độ cong giác mạc không đều",
+     "c": [
+      "tat-khuc-xa:a11"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Cận thị: ảnh hội tụ trước võng mạc",
+     "c": [
+      "tat-khuc-xa:f11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Loạn thị: hai tiêu điểm trên hai trục",
+     "c": [
+      "tat-khuc-xa:f12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Nhìn xa mờ, nheo mắt, ngồi sát màn hình",
+     "c": [
+      "tat-khuc-xa:a12",
+      "tat-khuc-xa:a3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Hình biến dạng, mờ cả xa lẫn gần",
+     "c": [
+      "tat-khuc-xa:a14"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Thoái hóa, bong võng mạc, glôcôm",
+     "c": [
+      "tat-khuc-xa:a15"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Hai mắt lệch độ: nhược thị",
+     "c": [
+      "tat-khuc-xa:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

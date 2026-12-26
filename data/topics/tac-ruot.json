@@ -69,6 +69,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tac-ruot:f1",
+   "section": "pathophysiology",
+   "text": "Tăng áp lực phía trên chỗ tắc, quai ruột giãn",
+   "doc": "pmid-28846346",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tac-ruot:f2",
+   "section": "pathophysiology",
+   "text": "Cản máu tĩnh mạch, phù thành ruột",
+   "doc": "pmid-28846346",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tac-ruot:f3",
+   "section": "pathophysiology",
+   "text": "Ruột thiếu oxy",
+   "doc": "pmid-28846346",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tac-ruot:f4",
+   "section": "pathophysiology",
+   "text": "Dịch và điện giải thoát vào lòng ruột, ổ bụng",
+   "doc": "pmid-28846346",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tac-ruot:f5",
+   "section": "pathophysiology",
+   "text": "Mất dịch",
+   "doc": "pmid-28846346",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tac-ruot:a4",
    "section": "pathophysiology",
    "text": "Dòng chảy trong lòng ruột bị ngừng, ảnh hưởng thành ruột, mạch nuôi và toàn thân.",
@@ -168,5 +208,227 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hậu quả của tắc ruột non",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dính ruột, ruột quay bất thường, lồng ruột",
+     "c": [
+      "tac-ruot:a2",
+      "tac-ruot:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tăng áp lực phía trên chỗ tắc, quai ruột giãn",
+     "c": [
+      "tac-ruot:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Đau quặn từng cơn, nôn",
+     "c": [
+      "tac-ruot:a6",
+      "tac-ruot:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Cản máu tĩnh mạch, phù thành ruột",
+     "c": [
+      "tac-ruot:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Ruột thiếu oxy",
+     "c": [
+      "tac-ruot:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Dịch và điện giải thoát vào lòng ruột, ổ bụng",
+     "c": [
+      "tac-ruot:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đau liên tục và dữ dội",
+     "c": [
+      "tac-ruot:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Ruột nghẹt, thiếu máu: diễn biến rất nhanh",
+     "c": [
+      "tac-ruot:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Mất dịch",
+     "c": [
+      "tac-ruot:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Tiếp cận và xử trí trẻ tắc ruột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nôn ra dịch mật?",
+     "c": [
+      "tac-ruot:rkvom0"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tắc ruột cho đến khi loại trừ được: hội chẩn ngoại khẩn",
+         "c": [
+          "tac-ruot:rkvom0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đau quặn từng cơn, nặng dần thành liên tục",
+         "c": [
+          "tac-ruot:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Truyền dịch đẳng trương, chỉnh điện giải",
+     "c": [
+      "tac-ruot:a9"
+     ]
+    },
+    {
+     "t": "Ống thông dạ dày giảm chướng, giảm nguy cơ hít sặc",
+     "c": [
+      "tac-ruot:a10"
+     ]
+    },
+    {
+     "t": "Siêu âm bụng",
+     "c": [
+      "tac-ruot:a8"
+     ]
+    },
+    {
+     "t": "Nghi nghẹt ruột hoặc thủng ruột?",
+     "c": [
+      "tac-ruot:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng sinh phổ rộng",
+         "c": [
+          "tac-ruot:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục bù dịch, giảm áp",
+         "c": [
+          "tac-ruot:a9",
+          "tac-ruot:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

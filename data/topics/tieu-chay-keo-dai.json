@@ -574,7 +574,84 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ tiêu chảy kéo dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi số ngày, số lần, tính chất phân, chế độ ăn, thuốc đã dùng, tiền sử gia đình",
+     "c": [
+      "tieu-chay-keo-dai:a8"
+     ]
+    },
+    {
+     "t": "Tìm mất nước, nhiễm trùng, suy dinh dưỡng, phù mu chân, thiếu máu, thiếu vitamin",
+     "c": [
+      "tieu-chay-keo-dai:a9"
+     ]
+    },
+    {
+     "t": "Mất nước, suy dinh dưỡng nặng, nhiễm trùng nặng hoặc dưới 4 tháng?",
+     "c": [
+      "tieu-chay-keo-dai:vn38"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tiêu chảy kéo dài nặng",
+         "c": [
+          "tieu-chay-keo-dai:vn38"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Sụt cân ngoài ý muốn gợi ý bệnh nặng hơn",
+         "c": [
+          "tieu-chay-keo-dai:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Công thức máu, soi và cấy phân",
+     "c": [
+      "tieu-chay-keo-dai:a10"
+     ]
+    },
+    {
+     "t": "Thêm tốc độ máu lắng và CRP",
+     "c": [
+      "tieu-chay-keo-dai:a4"
+     ]
+    },
+    {
+     "t": "Kéo dài từ bốn tuần trở lên: gọi là tiêu chảy mạn",
+     "c": [
+      "tieu-chay-keo-dai:ab50571"
+     ]
+    },
+    {
+     "t": "Khám ngay khi trẻ mệt, sốt, giảm bú, phân có máu, khát nước",
+     "c": [
+      "tieu-chay-keo-dai:a20"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

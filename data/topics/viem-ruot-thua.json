@@ -359,6 +359,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-ruot-thua:f1",
+   "section": "pathophysiology",
+   "text": "Sỏi phân, dị vật, ký sinh trùng, u",
+   "doc": "pmid-29630245",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:f2",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn ái khí rồi kỵ khí phát triển",
+   "doc": "pmid-29630245",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-thua:f3",
+   "section": "pathophysiology",
+   "text": "Thủng, áp xe, viêm phúc mạc",
+   "doc": "pmid-29630245",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-ruot-thua:a7",
    "section": "pathophysiology",
    "text": "Áp lực cao gây tắc mạch nhỏ, huyết khối và ứ trệ bạch huyết; thành ruột thừa thiếu máu rồi hoại tử.",
@@ -617,7 +641,263 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của viêm ruột thừa cấp",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Quá sản mô lympho, hay gặp nhất ở trẻ em",
+     "c": [
+      "viem-ruot-thua:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Sỏi phân, dị vật, ký sinh trùng, u",
+     "c": [
+      "viem-ruot-thua:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tắc lòng ruột thừa",
+     "c": [
+      "viem-ruot-thua:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Chất nhầy ứ lại, áp lực tăng, ruột thừa căng",
+     "c": [
+      "viem-ruot-thua:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tắc mạch nhỏ, huyết khối, ứ bạch huyết",
+     "c": [
+      "viem-ruot-thua:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Vi khuẩn ái khí rồi kỵ khí phát triển",
+     "c": [
+      "viem-ruot-thua:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Thành thiếu máu, hoại tử",
+     "c": [
+      "viem-ruot-thua:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau mơ hồ quanh rốn do kích thích sợi thần kinh tạng",
+     "c": [
+      "viem-ruot-thua:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Viêm phúc mạc thành: đau khu trú hố chậu phải",
+     "c": [
+      "viem-ruot-thua:a9"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Thủng, áp xe, viêm phúc mạc",
+     "c": [
+      "viem-ruot-thua:f3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí trẻ nghi viêm ruột thừa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giảm đau đầy đủ trước khi khám bụng",
+     "c": [
+      "viem-ruot-thua:pain.rch"
+     ]
+    },
+    {
+     "t": "Nghi thủng, viêm phúc mạc hoặc nhiễm khuẩn huyết?",
+     "c": [
+      "viem-ruot-thua:abx.rch",
+      "viem-ruot-thua:ref.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng sinh và bù dịch ngay, hội chẩn ngoại",
+         "c": [
+          "viem-ruot-thua:abx.rch",
+          "viem-ruot-thua:ref.rch"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Phẫu thuật; kháng sinh sau mổ ngắn, 2–3 ngày",
+         "c": [
+          "viem-ruot-thua:op.sages",
+          "viem-ruot-thua:abx.wses"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thang Shera?",
+         "c": [
+          "viem-ruot-thua:score.rch"
+         ],
+         "if": [
+          {
+           "a": "Dưới 3 điểm",
+           "c": [
+            "viem-ruot-thua:score.rch"
+           ],
+           "then": [
+            {
+             "t": "Có thể về nhà nếu toàn trạng tốt, dặn quay lại khi nặng lên",
+             "c": [
+              "viem-ruot-thua:score.rch",
+              "viem-ruot-thua:dis.rch"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "3–7 điểm",
+           "c": [
+            "viem-ruot-thua:score.rch"
+           ],
+           "then": [
+            {
+             "t": "Xét nghiệm thêm và theo dõi",
+             "c": [
+              "viem-ruot-thua:score.rch"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Từ 8 điểm",
+           "c": [
+            "viem-ruot-thua:score.rch"
+           ],
+           "then": [
+            {
+             "t": "Hội chẩn ngoại khẩn",
+             "c": [
+              "viem-ruot-thua:score.rch"
+             ],
+             "tone": "refer"
+            },
+            {
+             "t": "Mổ nội soi; thể không biến chứng có thể chờ trong 24 giờ",
+             "c": [
+              "viem-ruot-thua:op.wses"
+             ]
+            },
+            {
+             "t": "Điều trị không mổ mà vẫn đau, sốt, không ăn được: phẫu thuật ngay",
+             "c": [
+              "viem-ruot-thua:a18"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

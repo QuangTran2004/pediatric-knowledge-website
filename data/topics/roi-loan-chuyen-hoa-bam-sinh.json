@@ -107,6 +107,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-chuyen-hoa-bam-sinh:f1",
+   "section": "pathophysiology",
+   "text": "Tắc một bước của con đường chuyển hóa",
+   "doc": "pmid-29083820",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-chuyen-hoa-bam-sinh:f2",
+   "section": "pathophysiology",
+   "text": "Tích lũy phân tử nhỏ độc: acid amin, amoniac, acid hữu cơ, galactose",
+   "doc": "pmid-29083820",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-chuyen-hoa-bam-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Thiếu chất thiết yếu ở sau chỗ tắc",
+   "doc": "pmid-29083820",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-chuyen-hoa-bam-sinh:f4",
+   "section": "pathophysiology",
+   "text": "Khỏe trong nhiều ngày đến nhiều năm, rồi có biểu hiện như ngộ độc",
+   "doc": "pmid-29083820",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-chuyen-hoa-bam-sinh:f5",
+   "section": "pathophysiology",
+   "text": "Bất thường từ trước sinh hoặc lúc sinh",
+   "doc": "pmid-29083820",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-chuyen-hoa-bam-sinh:a8",
    "section": "prognosis",
    "text": "Tiên lượng phụ thuộc loại bệnh, mức độ thiếu enzym và thời điểm chẩn đoán.",
@@ -191,5 +231,194 @@
    "to": 287
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tắc một bước chuyển hóa gây ngộ độc hoặc thiếu chất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Khiếm khuyết một gen: enzym, chất vận chuyển hoặc đồng yếu tố",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tắc một bước của con đường chuyển hóa",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tích lũy phân tử nhỏ độc: acid amin, amoniac, acid hữu cơ, galactose",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu chất thiết yếu ở sau chỗ tắc",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Khỏe trong nhiều ngày đến nhiều năm, rồi có biểu hiện như ngộ độc",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Bất thường từ trước sinh hoặc lúc sinh",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sơ sinh: bú kém, li bì, nôn, giảm trương lực, co giật",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tổn thương thần kinh trung ương, gan, tim, thận",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "EMERGENCY",
+   "title": "Khi nào nghĩ tới rối loạn chuyển hóa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ sơ sinh có bệnh não không rõ nguyên nhân, sau cuộc đẻ bình thường?",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:rkmet1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ đến rối loạn chuyển hóa",
+         "c": [
+          "roi-loan-chuyen-hoa-bam-sinh:rkmet1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có thể gặp ở mọi lứa tuổi, giống bệnh thường gặp",
+         "c": [
+          "roi-loan-chuyen-hoa-bam-sinh:rkmet0"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm và điều trị hỗ trợ cùng lúc",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:a4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Lấy máu và nước tiểu trong đợt bệnh cấp",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:rkmet23"
+     ]
+    },
+    {
+     "t": "Ổn định đường thở, hô hấp, tuần hoàn, thân nhiệt, điện giải",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:a6"
+     ]
+    },
+    {
+     "t": "Tạm ngừng chất có xu hướng gây độc: protein, chất béo, galactose, fructose",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:vn26"
+     ]
+    },
+    {
+     "t": "Hội chẩn khẩn chuyên khoa chuyển hóa",
+     "c": [
+      "roi-loan-chuyen-hoa-bam-sinh:rkmet23"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

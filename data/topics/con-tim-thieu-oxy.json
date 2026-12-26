@@ -84,6 +84,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "con-tim-thieu-oxy:f1",
+   "section": "pathophysiology",
+   "text": "Quấy khóc, đau, thiếu máu, sốt, giảm thể tích, giãn mạch ngoại biên",
+   "doc": "pmid-30020660",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:f2",
+   "section": "pathophysiology",
+   "text": "Tắc đường ra thất phải tăng đột ngột",
+   "doc": "pmid-30020660",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-tim-thieu-oxy:f3",
+   "section": "pathophysiology",
+   "text": "Thông liên thất rộng, áp lực hai thất cân bằng",
+   "doc": "pmid-30020660",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "con-tim-thieu-oxy:a11",
    "section": "procedure",
    "text": "Sau cơn cần chuyển trẻ sớm để mổ sửa toàn bộ hoặc phẫu thuật tạm thời.",
@@ -271,7 +295,130 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơn tím trong tứ chứng Fallot",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Quấy khóc, đau, thiếu máu, sốt, giảm thể tích, giãn mạch ngoại biên",
+     "c": [
+      "con-tim-thieu-oxy:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tắc đường ra thất phải tăng đột ngột",
+     "c": [
+      "con-tim-thieu-oxy:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thông liên thất rộng, áp lực hai thất cân bằng",
+     "c": [
+      "con-tim-thieu-oxy:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Luồng thông phải – trái tăng",
+     "c": [
+      "con-tim-thieu-oxy:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm nhanh máu lên phổi",
+     "c": [
+      "con-tim-thieu-oxy:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Độ bão hòa oxy giảm rõ",
+     "c": [
+      "con-tim-thieu-oxy:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thở nhanh, sâu, tím nặng dần, quấy khóc không dỗ được",
+     "c": [
+      "con-tim-thieu-oxy:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tiếng thổi ở tim nhỏ đi",
+     "c": [
+      "con-tim-thieu-oxy:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy hô hấp",
+     "c": [
+      "con-tim-thieu-oxy:a3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

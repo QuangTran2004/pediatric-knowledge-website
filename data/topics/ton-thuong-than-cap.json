@@ -335,6 +335,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ton-thuong-than-cap:f4",
+   "section": "pathophysiology",
+   "text": "Lắng đọng phức hợp miễn dịch, viêm",
+   "doc": "pmid-28722925",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ton-thuong-than-cap:f5",
+   "section": "pathophysiology",
+   "text": "Nước tiểu trào ngược, viêm kẽ, teo ống thận",
+   "doc": "pmid-28722925",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ton-thuong-than-cap:a2",
    "section": "pathophysiology",
    "text": "Trong đa số nguyên nhân, giảm dòng máu thận là con đường chung làm giảm mức lọc cầu thận.",
@@ -804,7 +820,294 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ba nhóm cơ chế của tổn thương thận cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Trước thận: sốc, mất nước",
+     "c": [
+      "ton-thuong-than-cap:etio.byt"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tại thận: độc chất, thiếu máu cục bộ",
+     "c": [
+      "ton-thuong-than-cap:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Myoglobin, tinh thể acid uric",
+     "c": [
+      "ton-thuong-than-cap:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Viêm cầu thận, viêm thận kẽ",
+     "c": [
+      "ton-thuong-than-cap:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Sau thận: tắc nghẽn",
+     "c": [
+      "ton-thuong-than-cap:etio.byt"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm dòng máu thận",
+     "c": [
+      "ton-thuong-than-cap:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Mất bờ bàn chải, tế bào ống thận chết",
+     "c": [
+      "ton-thuong-than-cap:a3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Tắc trong lòng ống thận",
+     "c": [
+      "ton-thuong-than-cap:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cell",
+     "t": "Lắng đọng phức hợp miễn dịch, viêm",
+     "c": [
+      "ton-thuong-than-cap:f4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Nước tiểu trào ngược, viêm kẽ, teo ống thận",
+     "c": [
+      "ton-thuong-than-cap:f5"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "organ",
+     "t": "Giảm mức lọc cầu thận",
+     "c": [
+      "ton-thuong-than-cap:a2"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "sign",
+     "t": "Quá tải dịch, tăng kali, toan chuyển hóa",
+     "c": [
+      "ton-thuong-than-cap:sign.byt",
+      "ton-thuong-than-cap:comp.byt"
+     ]
+    },
+    {
+     "id": "n",
+     "role": "outcome",
+     "t": "Phù phổi cấp, rối loạn nhịp, co giật",
+     "c": [
+      "ton-thuong-than-cap:comp.byt"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "l",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "m",
+     "to": "n",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán tổn thương thận cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Creatinin tăng từ 26 µmol/L trong 48 giờ, tăng từ 50% trong 7 ngày, hoặc tiểu dưới 0,5 mL/kg/giờ quá 8 giờ?",
+     "c": [
+      "ton-thuong-than-cap:crit.nice"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt với bệnh thận mạn",
+         "c": [
+          "ton-thuong-than-cap:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hỏi tiêu chảy, nôn, thuốc đã dùng kể cả NSAID; rà thuốc cản quang",
+         "c": [
+          "ton-thuong-than-cap:a6",
+          "ton-thuong-than-cap:a10"
+         ]
+        },
+        {
+         "t": "Tìm dấu quá tải, dấu mất nước",
+         "c": [
+          "ton-thuong-than-cap:sign.byt"
+         ]
+        },
+        {
+         "t": "Nguyên nhân ở đâu?",
+         "c": [
+          "ton-thuong-than-cap:a8"
+         ],
+         "if": [
+          {
+           "a": "Trước thận",
+           "then": [
+            {
+             "t": "FeNa dưới 1%, tỉ trọng nước tiểu trên 1,020",
+             "c": [
+              "ton-thuong-than-cap:fena.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Tại thận",
+           "then": [
+            {
+             "t": "FeNa trên 1%, tỉ trọng nước tiểu dưới 1,015: hoại tử ống thận cấp",
+             "c": [
+              "ton-thuong-than-cap:fena.byt"
+             ]
+            },
+            {
+             "t": "Que thử có máu và protein, không rõ nguyên nhân: nghĩ đến viêm thận, chuyển chuyên khoa thận",
+             "c": [
+              "ton-thuong-than-cap:neph.nice"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Sau thận hoặc chưa rõ",
+           "then": [
+            {
+             "t": "Siêu âm trong 24 giờ",
+             "c": [
+              "ton-thuong-than-cap:us.nice"
+             ]
+            },
+            {
+             "t": "Nghi thận ứ mủ: siêu âm trong 6 giờ",
+             "c": [
+              "ton-thuong-than-cap:us.nice"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

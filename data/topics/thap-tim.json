@@ -238,6 +238,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thap-tim:f1",
+   "section": "pathophysiology",
+   "text": "Kháng thể phản ứng chéo với mô người",
+   "doc": "pmid-37603629",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-tim:f2",
+   "section": "pathophysiology",
+   "text": "Phức hợp kháng nguyên – kháng thể lắng đọng ở khớp",
+   "doc": "pmid-37603629",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-tim:f3",
+   "section": "pathophysiology",
+   "text": "Kháng thể phản ứng chéo ở hạch nền",
+   "doc": "pmid-37603629",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-tim:f4",
+   "section": "pathophysiology",
+   "text": "Viêm đa khớp di chuyển",
+   "doc": "pmid-37603629",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thap-tim:f5",
+   "section": "pathophysiology",
+   "text": "Múa giật Sydenham",
+   "doc": "pmid-37603629",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thap-tim:a6",
    "section": "pathophysiology",
    "text": "Kháng nguyên liên cầu giống cấu trúc của cơ thể (bắt chước phân tử), gây đáp ứng miễn dịch nhầm vào mô người.",
@@ -747,7 +787,145 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Bắt chước phân tử trong thấp tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Viêm họng liên cầu nhóm A không được điều trị",
+     "c": [
+      "thap-tim:a4",
+      "thap-tim:a9"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kháng nguyên liên cầu giống cấu trúc của cơ thể",
+     "c": [
+      "thap-tim:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Kháng thể phản ứng chéo với mô người",
+     "c": [
+      "thap-tim:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Kháng thể gắn lên van tim, tế bào T bám vào nội tâm mạc",
+     "c": [
+      "thap-tim:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Phức hợp kháng nguyên – kháng thể lắng đọng ở khớp",
+     "c": [
+      "thap-tim:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Kháng thể phản ứng chéo ở hạch nền",
+     "c": [
+      "thap-tim:f3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Viêm tim: biểu hiện nặng nhất",
+     "c": [
+      "thap-tim:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Viêm đa khớp di chuyển",
+     "c": [
+      "thap-tim:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Múa giật Sydenham",
+     "c": [
+      "thap-tim:f5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Bệnh van tim do thấp sau 10–20 năm",
+     "c": [
+      "thap-tim:a19"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "maybe"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "maybe"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

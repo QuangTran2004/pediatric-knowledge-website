@@ -503,7 +503,68 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận hạ đường huyết nghi cường insulin",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hạ đường máu là cấp cứu: đường truyền tĩnh mạch",
+     "c": [
+      "cuong-insulin-bam-sinh:vn31"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Glucose dưới 3 mmol/l mà vẫn đo được insulin hoặc C-peptid?",
+     "c": [
+      "cuong-insulin-bam-sinh:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới cường insulin; ceton và acid béo tự do thấp",
+         "c": [
+          "cuong-insulin-bam-sinh:a10",
+          "cuong-insulin-bam-sinh:a11"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Xét nghiệm gen; 18F-DOPA PET/CT phân biệt khu trú với lan tỏa",
+         "c": [
+          "cuong-insulin-bam-sinh:a5",
+          "cuong-insulin-bam-sinh:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm rối loạn chuyển hóa bẩm sinh",
+         "c": [
+          "cuong-insulin-bam-sinh:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hạ đường huyết sau bữa giàu đạm kèm tăng amoniac: gen GLUD1",
+     "c": [
+      "cuong-insulin-bam-sinh:a6"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

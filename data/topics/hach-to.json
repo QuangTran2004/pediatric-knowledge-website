@@ -41,5 +41,106 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ có hạch to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi bệnh và khám kỹ để chọn trẻ cần xét nghiệm",
+     "c": [
+      "hach-to:ab89511"
+     ]
+    },
+    {
+     "t": "Có hạch thượng đòn, sốt, sụt cân, vã mồ hôi đêm, gan lách to hoặc xuất huyết?",
+     "c": [
+      "hach-co-to:a4",
+      "u-lympho-khong-hodgkin:a7",
+      "bach-cau-cap-lympho:sign.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hạch thượng đòn phần lớn liên quan tới ung thư",
+         "c": [
+          "hach-co-to:a4"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Công thức máu; nghĩ tới bạch cầu cấp, u lympho, u nguyên bào thần kinh",
+         "c": [
+          "hach-co-to:a6",
+          "hach-co-to:a7"
+         ]
+        },
+        {
+         "t": "Sinh thiết hạch là tiêu chuẩn vàng khi nghi u lympho",
+         "c": [
+          "u-lympho-khong-hodgkin:vngm_23_24"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có gợi ý nhiễm trùng?",
+         "c": [
+          "tang-bach-cau-don-nhan-nhiem-khuan:ab18680",
+          "u-lympho-khong-hodgkin:a12"
+         ],
+         "if": [
+          {
+           "a": "Sốt, viêm họng – amidan, hạch cổ đối xứng",
+           "then": [
+            {
+             "t": "Tăng bạch cầu đơn nhân nhiễm khuẩn",
+             "c": [
+              "tang-bach-cau-don-nhan-nhiem-khuan:ab18680"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Tiếp xúc người mắc lao",
+           "then": [
+            {
+             "t": "Lao cũng gây hạch to phản ứng",
+             "c": [
+              "u-lympho-khong-hodgkin:a12"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không, toàn trạng tốt",
+           "then": [
+            {
+             "t": "Thường chỉ cần theo dõi và giải thích",
+             "c": [
+              "hach-co-to:rkcer1"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

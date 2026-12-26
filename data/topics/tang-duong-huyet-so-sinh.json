@@ -243,5 +243,67 @@
    "to": 268
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí tăng đường huyết sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xác định bằng glucose huyết thanh, không chỉ thử tại giường",
+     "c": [
+      "tang-duong-huyet-so-sinh:a5"
+     ]
+    },
+    {
+     "t": "Tính tốc độ truyền glucose; giảm xuống 4–6 mg/kg/phút",
+     "c": [
+      "tang-duong-huyet-so-sinh:a8",
+      "tang-duong-huyet-so-sinh:vn25b_63"
+     ]
+    },
+    {
+     "t": "Trên 14 mmol/L, hoặc trên 12 mmol/L kèm đường niệu dù đã chỉnh tốc độ?",
+     "c": [
+      "tang-duong-huyet-so-sinh:vn25b_69"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Insulin",
+         "c": [
+          "tang-duong-huyet-so-sinh:vn25b_69"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Giữ 70–150 mg/dl",
+         "c": [
+          "tang-duong-huyet-so-sinh:ab08461"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm bệnh nền; đái tháo đường sơ sinh hiếm gặp",
+     "c": [
+      "tang-duong-huyet-so-sinh:a6",
+      "tang-duong-huyet-so-sinh:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

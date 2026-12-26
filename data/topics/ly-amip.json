@@ -254,5 +254,76 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi bệnh do amip",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "ly-amip:a15",
+      "ly-amip:a16"
+     ],
+     "if": [
+      {
+       "a": "Ruột",
+       "then": [
+        {
+         "t": "Đau bụng dưới, phân nhầy máu, sụt cân",
+         "c": [
+          "ly-amip:a15"
+         ]
+        },
+        {
+         "t": "PCR phân; soi phân không phân biệt được loài",
+         "c": [
+          "ly-amip:a6",
+          "ly-amip:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Gan",
+       "then": [
+        {
+         "t": "Sốt, đau hạ sườn phải",
+         "c": [
+          "ly-amip:a16"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Soi tươi dịch mủ dễ tìm thấy amip hơn nuôi cấy",
+         "c": [
+          "ly-amip:a17"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mọi trường hợp nhiễm E. histolytica đều phải điều trị",
+     "c": [
+      "ly-amip:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Metronidazol hoặc tinidazol; diệt cả thể ở ruột",
+     "c": [
+      "ly-amip:a9",
+      "ly-amip:a10",
+      "ly-amip:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

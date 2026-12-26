@@ -319,6 +319,46 @@
    "doc": "rch-paracetamol",
    "locator": "Paracetamol poisoning › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:f1",
+   "section": "pathophysiology",
+   "text": "Phần lớn hơn đi qua CYP450, tạo nhiều NAPQI",
+   "doc": "pmid-29493991",
+   "locator": "Toxicity",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:f2",
+   "section": "pathophysiology",
+   "text": "Glutathion trung hòa NAPQI",
+   "doc": "pmid-29493991",
+   "locator": "Toxicity",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:f3",
+   "section": "pathophysiology",
+   "text": "Glutathion cạn kiệt",
+   "doc": "pmid-29493991",
+   "locator": "Toxicity",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:f4",
+   "section": "pathophysiology",
+   "text": "NAPQI phản ứng với protein, lipid, acid nucleic",
+   "doc": "pmid-29493991",
+   "locator": "Toxicity",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-paracetamol:f5",
+   "section": "pharm",
+   "text": "N-acetylcystein: tiền chất tạo lại glutathion",
+   "doc": "pmid-29493991",
+   "locator": "Toxicity",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -559,7 +599,250 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế ngộ độc paracetamol và chỗ tác dụng của N-acetylcystein",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Quá liều paracetamol",
+     "c": [
+      "ngo-doc-paracetamol:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Đường sulfat hóa bão hòa",
+     "c": [
+      "ngo-doc-paracetamol:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phần lớn hơn đi qua CYP450, tạo nhiều NAPQI",
+     "c": [
+      "ngo-doc-paracetamol:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Glutathion trung hòa NAPQI",
+     "c": [
+      "ngo-doc-paracetamol:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Glutathion cạn kiệt",
+     "c": [
+      "ngo-doc-paracetamol:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "NAPQI phản ứng với protein, lipid, acid nucleic",
+     "c": [
+      "ngo-doc-paracetamol:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tế bào gan bị tổn thương",
+     "c": [
+      "ngo-doc-paracetamol:a2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Hoại tử ống thận",
+     "c": [
+      "ngo-doc-paracetamol:a3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Trước 24 giờ thường không có triệu chứng",
+     "c": [
+      "ngo-doc-paracetamol:early.byt"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Đau hạ sườn phải, men gan tăng",
+     "c": [
+      "ngo-doc-paracetamol:stage.byt"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Suy gan tối cấp, bệnh não gan, rối loạn đông máu",
+     "c": [
+      "ngo-doc-paracetamol:comp.byt"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "cause",
+     "t": "N-acetylcystein: tiền chất tạo lại glutathion",
+     "c": [
+      "ngo-doc-paracetamol:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "m",
+     "to": "d",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ nghi ngộ độc paracetamol",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Trước 24 giờ thường không có triệu chứng.",
+   "flow": [
+    {
+     "t": "Hỏi thời điểm uống, liều, uống một hay nhiều lần",
+     "c": [
+      "ngo-doc-paracetamol:a4"
+     ]
+    },
+    {
+     "t": "Uống một lần hay lặp lại?",
+     "c": [
+      "ngo-doc-paracetamol:a4",
+      "ngo-doc-paracetamol:tox.rch"
+     ],
+     "if": [
+      {
+       "a": "Một lần, trên 150 mg/kg",
+       "c": [
+        "ngo-doc-paracetamol:tox.byt"
+       ],
+       "then": [
+        {
+         "t": "Đến từ 1–8 giờ: định lượng lúc 2 giờ với dạng dung dịch, 4 giờ với dạng viên",
+         "c": [
+          "ngo-doc-paracetamol:lev.byt"
+         ]
+        },
+        {
+         "t": "Dạng giải phóng chậm: định lượng lần 2 sau 4 giờ",
+         "c": [
+          "ngo-doc-paracetamol:lev.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lặp lại quá liều điều trị",
+       "then": [
+        {
+         "t": "Đo paracetamol và ALT khi trên 200 mg/kg hoặc trên 10 g trong 24 giờ",
+         "c": [
+          "ngo-doc-paracetamol:tox.rch"
+         ]
+        },
+        {
+         "t": "Dùng lặp lại liều cao: nguyên nhân tử vong thường gặp ở trẻ dưới 6 tuổi",
+         "c": [
+          "ngo-doc-paracetamol:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Vị thành niên cố ý uống thuốc",
+       "then": [
+        {
+         "t": "Nghi ngộ độc paracetamol, tìm chất uống kèm",
+         "c": [
+          "ngo-doc-paracetamol:rkpar0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kiểm tra đơn vị kết quả khớp với đơn vị của toán đồ",
+     "c": [
+      "ngo-doc-paracetamol:rkpar2"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

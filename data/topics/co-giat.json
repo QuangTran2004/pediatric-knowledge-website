@@ -593,7 +593,96 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tim-nguyen-nhan",
+   "kind": "DIAGNOSIS",
+   "title": "Tìm nguyên nhân sau khi đã xử trí cơn giật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khám tri giác, sinh hiệu, SaO₂, dấu chấn thương, thiếu máu, cổ cứng, thóp phồng, dấu thần kinh khu trú",
+     "c": [
+      "co-giat:exam.byt"
+     ]
+    },
+    {
+     "t": "Hỏi tiền sử co giật do sốt, động kinh, chuyển hóa, chấn thương đầu, độc chất; tính chất và thời gian cơn",
+     "c": [
+      "co-giat:hist.byt"
+     ]
+    },
+    {
+     "t": "Cơn kéo dài quá 5 phút?",
+     "c": [
+      "co-giat:se.eu"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Trạng thái động kinh co giật: dùng thuốc cắt cơn ngay",
+         "c": [
+          "co-giat:se.eu",
+          "co-giat:urgent.eu"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cơn thường tự hết trong 2–3 phút",
+         "c": [
+          "co-giat:se.eu"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có phải co giật do sốt?",
+     "c": [
+      "co-giat:labs.byt"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Không cần thêm các xét nghiệm ở nhánh kia",
+         "c": [
+          "co-giat:labs.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đường huyết, ion đồ, chọc dò tủy sống",
+         "c": [
+          "co-giat:labs.byt"
+         ]
+        },
+        {
+         "t": "EEG nếu nghi động kinh",
+         "c": [
+          "co-giat:labs.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

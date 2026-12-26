@@ -110,5 +110,142 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ nôn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nôn dịch mật?",
+     "c": [
+      "non:gp1",
+      "xoan-ruot-do-ruot-quay-bat-toan:vn43_68"
+     ],
+     "if": [
+      {
+       "a": "Có, tái đi tái lại",
+       "then": [
+        {
+         "t": "Nghĩ tới xoắn ruột do ruột quay bất toàn",
+         "c": [
+          "xoan-ruot-do-ruot-quay-bat-toan:vn43_68"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Có, kèm bụng chướng vài giờ sau sinh",
+       "c": [
+        "non:gp1"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới tắc ruột phân su",
+         "c": [
+          "non:gp1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kèm theo điều gì?",
+         "c": [
+          "non:gp2",
+          "long-ruot:sym.rch",
+          "viem-mang-nao:sym.byt",
+          "u-nao-o-tre-em:vngo_10_12",
+          "tieu-chay-cap:a7"
+         ],
+         "if": [
+          {
+           "a": "Nôn vọt sau bú, từ 2–4 tuần tuổi, trẻ háu bú",
+           "c": [
+            "non:gp2"
+           ],
+           "then": [
+            {
+             "t": "Hẹp phì đại môn vị",
+             "c": [
+              "non:gp2"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Đau bụng từng cơn 4–5 phút, giữa cơn trông rất khỏe",
+           "c": [
+            "long-ruot:sym.rch"
+           ],
+           "then": [
+            {
+             "t": "Lồng ruột",
+             "c": [
+              "long-ruot:sym.rch"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Sốt cao, li bì, bú kém, đau đầu",
+           "c": [
+            "viem-mang-nao:sym.byt"
+           ],
+           "then": [
+            {
+             "t": "Viêm màng não",
+             "c": [
+              "viem-mang-nao:sym.byt"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Đau đầu sáng sớm lặp lại hằng ngày, nặng dần",
+           "c": [
+            "u-nao-o-tre-em:vngo_10_12"
+           ],
+           "then": [
+            {
+             "t": "U não",
+             "c": [
+              "u-nao-o-tre-em:vngo_10_12"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Sốt, tiêu chảy, thường dưới 1 tuần",
+           "c": [
+            "tieu-chay-cap:a7"
+           ],
+           "then": [
+            {
+             "t": "Tiêu chảy cấp",
+             "c": [
+              "tieu-chay-cap:a7"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -277,5 +277,78 @@
    "to": 152
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Tiếp cận trẻ sơ sinh li bì, bỏ bú sau vài ngày khỏe mạnh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bình thường khi sinh, rồi li bì, bỏ bú, hạ thân nhiệt, co giật",
+     "c": [
+      "roi-loan-chu-trinh-ure:a7"
+     ]
+    },
+    {
+     "t": "Đánh giá cả nhiễm khuẩn huyết",
+     "c": [
+      "roi-loan-chu-trinh-ure:a13"
+     ]
+    },
+    {
+     "t": "Amoniac trên 100 µmol/L ở sơ sinh hoặc trên 50 µmol/L ở trẻ lớn?",
+     "c": [
+      "roi-loan-chu-trinh-ure:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị ngay trong khi chờ chẩn đoán",
+         "c": [
+          "roi-loan-chu-trinh-ure:ab39858"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Hạn chế protein; dịch chứa dextrose 10% trở lên và lipid",
+         "c": [
+          "roi-loan-chu-trinh-ure:a14",
+          "roi-loan-chu-trinh-ure:a15"
+         ]
+        },
+        {
+         "t": "Arginin hydroclorid, natri phenylacetat, natri benzoat có giám sát",
+         "c": [
+          "roi-loan-chu-trinh-ure:a16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân khác",
+         "c": [
+          "roi-loan-chu-trinh-ure:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Lactat, acid amin huyết tương, acid hữu cơ niệu, acylcarnitin",
+     "c": [
+      "roi-loan-chu-trinh-ure:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

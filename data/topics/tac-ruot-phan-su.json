@@ -245,5 +245,59 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh nôn mật, chậm phân su",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nôn dịch mật, bụng chướng vài giờ sau sinh",
+     "c": [
+      "tac-ruot-phan-su:a13"
+     ]
+    },
+    {
+     "t": "X-quang: nhiều quai ruột giãn, hình “bong bóng xà phòng”",
+     "c": [
+      "tac-ruot-phan-su:a14"
+     ]
+    },
+    {
+     "t": "Bụng chướng căng, sốt hoặc sốc?",
+     "c": [
+      "tac-ruot-phan-su:a16"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm phúc mạc phân su",
+         "c": [
+          "tac-ruot-phan-su:a16"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chụp đại tràng cản quang: phương tiện chẩn đoán chính",
+         "c": [
+          "tac-ruot-phan-su:a15"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

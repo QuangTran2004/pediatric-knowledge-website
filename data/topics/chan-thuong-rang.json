@@ -269,5 +269,114 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí chấn thương răng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chườm lạnh giảm đau và sưng",
+     "c": [
+      "chan-thuong-rang:a15"
+     ]
+    },
+    {
+     "t": "Răng sữa hay răng vĩnh viễn?",
+     "c": [
+      "chan-thuong-rang:rkden01",
+      "chan-thuong-rang:rkden2"
+     ],
+     "if": [
+      {
+       "a": "Răng sữa",
+       "then": [
+        {
+         "t": "Thường chỉ theo dõi hoặc nhổ",
+         "c": [
+          "chan-thuong-rang:rkden01"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Răng vĩnh viễn",
+       "then": [
+        {
+         "t": "Răng bật khỏi ổ: cắm lại khẩn",
+         "c": [
+          "chan-thuong-rang:rkden2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tổn thương?",
+     "c": [
+      "chan-thuong-rang:a11",
+      "chan-thuong-rang:a18",
+      "chan-thuong-rang:a16"
+     ],
+     "if": [
+      {
+       "a": "Gãy men",
+       "c": [
+        "chan-thuong-rang:a11"
+       ],
+       "then": [
+        {
+         "t": "Khám và chụp lại sau 2 tháng, 1 năm",
+         "c": [
+          "chan-thuong-rang:a19"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lộ ngà",
+       "c": [
+        "chan-thuong-rang:a18"
+       ],
+       "then": [
+        {
+         "t": "Che ngà, phục hồi bằng composite hoặc glass ionomer",
+         "c": [
+          "chan-thuong-rang:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Còn mảnh răng",
+       "c": [
+        "chan-thuong-rang:a16"
+       ],
+       "then": [
+        {
+         "t": "Ngâm nước hoặc nước muối 20 phút, cân nhắc gắn lại",
+         "c": [
+          "chan-thuong-rang:a17",
+          "chan-thuong-rang:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "X-quang nhiều góc: gãy chân răng có thể không có dấu hiệu",
+     "c": [
+      "chan-thuong-rang:a12",
+      "chan-thuong-rang:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

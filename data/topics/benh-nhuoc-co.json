@@ -439,6 +439,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-nhuoc-co:f1",
+   "section": "pathophysiology",
+   "text": "Cơ địa di truyền; u tuyến ức ở khoảng 10%",
+   "doc": "pmid-32644757",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nhuoc-co:f2",
+   "section": "pathophysiology",
+   "text": "Nhiễm trùng, phẫu thuật, thuốc",
+   "doc": "pmid-32644757",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nhuoc-co:f3",
+   "section": "pathophysiology",
+   "text": "Hỏng phức hợp giữ thụ thể tập trung ở khớp",
+   "doc": "pmid-32644757",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nhuoc-co:f4",
+   "section": "pathophysiology",
+   "text": "Số thụ thể acetylcholin ở màng sau khớp giảm",
+   "doc": "pmid-32644757",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nhuoc-co:f5",
+   "section": "pathophysiology",
+   "text": "Điện thế sau khớp không đủ để cơ co",
+   "doc": "pmid-32644757",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nhuoc-co:f6",
+   "section": "pathophysiology",
+   "text": "Vận động lặp lại làm cạn dự trữ acetylcholin",
+   "doc": "pmid-32644757",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-nhuoc-co:a3",
    "section": "pathophysiology",
    "text": "Tự kháng thể thường gặp nhất hướng vào thụ thể acetylcholin; các đích khác là MuSK và LRP4.",
@@ -943,5 +991,343 @@
    "to": 123
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chỗ hỏng ở khớp thần kinh – cơ trong bệnh nhược cơ",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền; u tuyến ức ở khoảng 10%",
+     "c": [
+      "benh-nhuoc-co:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm trùng, phẫu thuật, thuốc",
+     "c": [
+      "benh-nhuoc-co:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tự kháng thể kháng thụ thể acetylcholin",
+     "c": [
+      "benh-nhuoc-co:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tự kháng thể kháng MuSK, LRP4",
+     "c": [
+      "benh-nhuoc-co:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Hoạt hóa bổ thể, phức hợp tấn công màng phá hủy thụ thể",
+     "c": [
+      "benh-nhuoc-co:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Chẹn acetylcholin gắn vào, tăng nhập bào thụ thể",
+     "c": [
+      "benh-nhuoc-co:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Hỏng phức hợp giữ thụ thể tập trung ở khớp",
+     "c": [
+      "benh-nhuoc-co:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Số thụ thể acetylcholin ở màng sau khớp giảm",
+     "c": [
+      "benh-nhuoc-co:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Điện thế sau khớp không đủ để cơ co",
+     "c": [
+      "benh-nhuoc-co:f5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "cell",
+     "t": "Vận động lặp lại làm cạn dự trữ acetylcholin",
+     "c": [
+      "benh-nhuoc-co:f6"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "Yếu cơ tăng khi hoạt động, về chiều; sụp mi",
+     "c": [
+      "benh-nhuoc-co:vnhk_63_92",
+      "benh-nhuoc-co:vnhk_78_79_80"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Cơn nhược cơ, liệt hô hấp",
+     "c": [
+      "benh-nhuoc-co:ab47576"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "l",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "i",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi nhược cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "benh-nhuoc-co:a7",
+      "benh-nhuoc-co:vnhk_78_79_80"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh, mẹ mắc nhược cơ",
+       "c": [
+        "benh-nhuoc-co:a7",
+        "benh-nhuoc-co:a2"
+       ],
+       "then": [
+        {
+         "t": "Triệu chứng từ 3 đến 72 giờ sau sinh; sụp mi ít gặp",
+         "c": [
+          "benh-nhuoc-co:a7",
+          "benh-nhuoc-co:a8"
+         ]
+        },
+        {
+         "t": "Phân biệt nhược cơ bẩm sinh, teo cơ tủy, bệnh cơ bẩm sinh",
+         "c": [
+          "benh-nhuoc-co:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn",
+       "c": [
+        "benh-nhuoc-co:vnhk_63_92"
+       ],
+       "then": [
+        {
+         "t": "Yếu cơ khi hoạt động, đỡ khi nghỉ, nặng về chiều; sụp mi, nhìn đôi",
+         "c": [
+          "benh-nhuoc-co:vnhk_63_92",
+          "benh-nhuoc-co:vnhk_78_79_80"
+         ]
+        },
+        {
+         "t": "Hỏi ho sau khi nuốt, ăn chậm, khàn tiếng, mau mệt",
+         "c": [
+          "benh-nhuoc-co:a6"
+         ]
+        },
+        {
+         "t": "Kháng thể kháng thụ thể acetylcholin: rất đặc hiệu",
+         "c": [
+          "benh-nhuoc-co:a11"
+         ]
+        },
+        {
+         "t": "Đỡ hơn khi vận động: nghĩ tới Lambert-Eaton",
+         "c": [
+          "benh-nhuoc-co:a17"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hai tình huống đe dọa tính mạng: cơn nhược cơ, cơn cường cholin",
+     "c": [
+      "benh-nhuoc-co:vnhk_97"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Các bước điều trị nhược cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơn nhược cơ?",
+     "c": [
+      "benh-nhuoc-co:a16"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Lọc huyết tương hoặc IVIG",
+         "c": [
+          "benh-nhuoc-co:a16"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Pyridostigmin, được ưu tiên hơn neostigmin",
+         "c": [
+          "benh-nhuoc-co:a14"
+         ]
+        },
+        {
+         "t": "Vẫn còn triệu chứng?",
+         "c": [
+          "benh-nhuoc-co:a15"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Thuốc ức chế miễn dịch",
+             "c": [
+              "benh-nhuoc-co:a15"
+             ]
+            },
+            {
+             "t": "Không đáp ứng: lọc huyết tương hoặc IVIG",
+             "c": [
+              "benh-nhuoc-co:a16"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tiếp tục thuốc ức chế cholinesterase",
+             "c": [
+              "benh-nhuoc-co:a12"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ sơ sinh có mẹ mắc nhược cơ: theo dõi sát sau sinh",
+     "c": [
+      "benh-nhuoc-co:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

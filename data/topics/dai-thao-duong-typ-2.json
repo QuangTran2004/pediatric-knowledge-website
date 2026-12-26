@@ -86,6 +86,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dai-thao-duong-typ-2:f1",
+   "section": "pathophysiology",
+   "text": "Béo phì trung tâm",
+   "doc": "pmid-30020625",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-2:f2",
+   "section": "pathophysiology",
+   "text": "Cơ địa di truyền, ít vận động, ăn uống không hợp lý",
+   "doc": "pmid-30020625",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-2:f3",
+   "section": "pathophysiology",
+   "text": "Mỡ nội tạng giải phóng acid béo tự do, rối loạn adipokin",
+   "doc": "pmid-30020625",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-2:f4",
+   "section": "pathophysiology",
+   "text": "Tế bào beta tăng tiết insulin để bù",
+   "doc": "pmid-30020625",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-2:f5",
+   "section": "pathophysiology",
+   "text": "Chức năng tế bào beta giảm dần",
+   "doc": "pmid-30020625",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dai-thao-duong-typ-2:ab06255",
    "section": "risk",
    "text": "Yếu tố nguy cơ: tuổi, béo phì, chủng tộc, lối sống tĩnh tại và di truyền, nhất là người thân bậc một.",
@@ -233,5 +273,251 @@
    "to": 109
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kháng insulin và suy giảm tế bào beta",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Béo phì trung tâm",
+     "c": [
+      "dai-thao-duong-typ-2:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Cơ địa di truyền, ít vận động, ăn uống không hợp lý",
+     "c": [
+      "dai-thao-duong-typ-2:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Mỡ nội tạng giải phóng acid béo tự do, rối loạn adipokin",
+     "c": [
+      "dai-thao-duong-typ-2:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Kháng insulin ngoại biên",
+     "c": [
+      "dai-thao-duong-typ-2:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tế bào beta tăng tiết insulin để bù",
+     "c": [
+      "dai-thao-duong-typ-2:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Chức năng tế bào beta giảm dần",
+     "c": [
+      "dai-thao-duong-typ-2:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng đường huyết mạn",
+     "c": [
+      "dai-thao-duong-typ-2:ab06250"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Thường không triệu chứng; đái nhiều, uống nhiều, sụt cân",
+     "c": [
+      "dai-thao-duong-typ-2:a3",
+      "dai-thao-duong-typ-2:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Nhiễm toan ceton, tăng áp lực thẩm thấu",
+     "c": [
+      "dai-thao-duong-typ-2:a12"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Biến chứng mạch nhỏ, mạch lớn, sớm hơn người lớn",
+     "c": [
+      "dai-thao-duong-typ-2:ab06259",
+      "dai-thao-duong-typ-2:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Sàng lọc và chẩn đoán đái tháo đường typ 2",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sàng lọc mỗi 3 năm từ 10 tuổi hoặc từ khi bắt đầu dậy thì ở trẻ béo phì",
+     "c": [
+      "dai-thao-duong-typ-2:a6"
+     ]
+    },
+    {
+     "t": "Đường huyết lúc đói từ 126 mg/dL, hoặc bất kỳ từ 200 mg/dL kèm triệu chứng?",
+     "c": [
+      "dai-thao-duong-typ-2:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đái tháo đường",
+         "c": [
+          "dai-thao-duong-typ-2:a5"
+         ]
+        },
+        {
+         "t": "Phân biệt typ 1, MODY, đái tháo đường sau bệnh tụy",
+         "c": [
+          "dai-thao-duong-typ-2:a7",
+          "dai-thao-duong-typ-2:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nhiều người không triệu chứng: tiếp tục sàng lọc",
+         "c": [
+          "dai-thao-duong-typ-2:ab06257",
+          "dai-thao-duong-typ-2:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị đái tháo đường typ 2",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thay đổi lối sống cùng metformin là điều trị đầu tay",
+     "c": [
+      "dai-thao-duong-typ-2:a9"
+     ]
+    },
+    {
+     "t": "HbA1c 3 tháng một lần",
+     "c": [
+      "dai-thao-duong-typ-2:vc60"
+     ]
+    },
+    {
+     "t": "HbA1c dưới 7%?",
+     "c": [
+      "dai-thao-duong-typ-2:vc59"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Lý tưởng dưới 6,5% nếu không hạ đường huyết",
+         "c": [
+          "dai-thao-duong-typ-2:vc59"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Insulin do bác sĩ nội tiết nhi khởi đầu và theo dõi",
+         "c": [
+          "dai-thao-duong-typ-2:a10"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

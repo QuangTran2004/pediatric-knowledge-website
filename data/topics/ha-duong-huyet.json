@@ -267,6 +267,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-duong-huyet:f5",
+   "section": "pathophysiology",
+   "text": "Đường huyết giảm",
+   "doc": "pmid-30521262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-duong-huyet:f6",
+   "section": "pathophysiology",
+   "text": "Tế bào beta giảm tiết insulin",
+   "doc": "pmid-30521262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-duong-huyet:f7",
+   "section": "pathophysiology",
+   "text": "Tế bào alpha tăng tiết glucagon",
+   "doc": "pmid-30521262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-duong-huyet:f8",
+   "section": "pathophysiology",
+   "text": "Gan phân hủy glycogen, 8–12 giờ thì cạn",
+   "doc": "pmid-30521262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-duong-huyet:f9",
+   "section": "pathophysiology",
+   "text": "Tân tạo glucose ở gan, thận",
+   "doc": "pmid-30521262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-duong-huyet:a4",
    "section": "pathophysiology",
    "text": "Bình thường cơ thể giảm tiết insulin, tăng tạo glucose ở gan và giảm sử dụng glucose ở ngoại vi để chống hạ đường huyết.",
@@ -533,7 +573,279 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ thể chống hạ đường huyết và hậu quả khi thất bại",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Sau kẹp dây rốn, nguồn glucose từ mẹ ngừng",
+     "c": [
+      "ha-duong-huyet:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thuốc, bệnh nặng, thiếu hormon đối kháng, u",
+     "c": [
+      "ha-duong-huyet:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Đường huyết giảm",
+     "c": [
+      "ha-duong-huyet:f5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào beta giảm tiết insulin",
+     "c": [
+      "ha-duong-huyet:f6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tế bào alpha tăng tiết glucagon",
+     "c": [
+      "ha-duong-huyet:f7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Gan phân hủy glycogen, 8–12 giờ thì cạn",
+     "c": [
+      "ha-duong-huyet:f8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tân tạo glucose ở gan, thận",
+     "c": [
+      "ha-duong-huyet:f9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Phản ứng giao cảm: run, hồi hộp, vã mồ hôi, đói",
+     "c": [
+      "ha-duong-huyet:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Não thiếu glucose: thay đổi hành vi, lú lẫn, co giật",
+     "c": [
+      "ha-duong-huyet:a5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Hôn mê, tổn thương phát triển thần kinh, tử vong",
+     "c": [
+      "ha-duong-huyet:a5",
+      "ha-duong-huyet:a12"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "Trẻ sơ sinh thường không có triệu chứng",
+     "c": [
+      "ha-duong-huyet:vn25a_55_56"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "c",
+     "how": "down",
+     "back": true
+    },
+    {
+     "from": "g",
+     "to": "c",
+     "how": "down",
+     "back": true
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Xác định và tìm nguyên nhân hạ đường huyết",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "ha-duong-huyet:vn25a_8_9_10",
+      "ha-duong-huyet:rkhyp1"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh",
+       "then": [
+        {
+         "t": "Đo cho mọi trẻ có triệu chứng hoặc có yếu tố nguy cơ, ngay trong giờ đầu",
+         "c": [
+          "ha-duong-huyet:vn25a_76",
+          "ha-duong-huyet:vn25a_77"
+         ],
+         "list": [
+          {
+           "t": "Trước 4 giờ tuổi: dưới 2,3 mmol/L",
+           "c": [
+            "ha-duong-huyet:vn25a_8_9_10"
+           ]
+          },
+          {
+           "t": "Từ 4–24 giờ: dưới 2,6 mmol/L",
+           "c": [
+            "ha-duong-huyet:vn25a_8_9_10"
+           ]
+          },
+          {
+           "t": "Sau 24 giờ tuổi: dưới 2,8 mmol/L",
+           "c": [
+            "ha-duong-huyet:vn25a_8_9_10"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Dễ nhầm với nhiễm khuẩn huyết, bệnh não thiếu oxy, hạ natri máu",
+         "c": [
+          "ha-duong-huyet:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ không đái tháo đường",
+       "then": [
+        {
+         "t": "Dưới 3,0 mmol/L kèm triệu chứng, hoặc dưới 2,6 mmol/L dù có triệu chứng hay không",
+         "c": [
+          "ha-duong-huyet:rkhyp1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không rõ nguyên nhân?",
+     "c": [
+      "ha-duong-huyet:rkhyp3"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Lấy insulin, proinsulin, C-peptid khi đang hạ, không làm chậm xử trí",
+         "c": [
+          "ha-duong-huyet:a8",
+          "ha-duong-huyet:rkhyp3"
+         ]
+        },
+        {
+         "t": "Insulin cao, C-peptid thấp: insulin từ ngoài đưa vào",
+         "c": [
+          "ha-duong-huyet:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đã rõ",
+       "then": [
+        {
+         "t": "Kéo dài hoặc nặng có thể gây tổn thương thần kinh vĩnh viễn",
+         "c": [
+          "ha-duong-huyet:rkhyp0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

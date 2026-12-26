@@ -109,6 +109,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-nap-thanh-quan-cap:f1",
+   "section": "pathophysiology",
+   "text": "Sụn trẻ em mềm: mỗi nhịp thở kéo nắp thanh quản sưng che đường thở",
+   "doc": "pmid-28613691",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-nap-thanh-quan-cap:a5",
    "section": "pathophysiology",
    "text": "Vi khuẩn qua niêm mạc gây nhiễm khuẩn huyết rồi lan tới mô xung quanh.",
@@ -348,7 +356,192 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao viêm nắp thanh quản gây tắc đường thở nhanh ở trẻ em",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn, trước đây chủ yếu là Hib",
+     "c": [
+      "viem-nap-thanh-quan-cap:ab36916"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bỏng, chấn thương khi móc dị vật, phù mạch",
+     "c": [
+      "viem-nap-thanh-quan-cap:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Vi khuẩn qua niêm mạc, vào máu, lan tới mô xung quanh",
+     "c": [
+      "viem-nap-thanh-quan-cap:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Mặt lưỡi nắp thanh quản dính lỏng, sưng rất nhanh",
+     "c": [
+      "viem-nap-thanh-quan-cap:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Sụn trẻ em mềm: mỗi nhịp thở kéo nắp thanh quản sưng che đường thở",
+     "c": [
+      "viem-nap-thanh-quan-cap:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Ứ dịch tiết, nút nhầy",
+     "c": [
+      "viem-nap-thanh-quan-cap:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt đột ngột, ngồi chống tay ra trước",
+     "c": [
+      "viem-nap-thanh-quan-cap:a8",
+      "viem-nap-thanh-quan-cap:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tắc nghẽn, ngừng thở",
+     "c": [
+      "viem-nap-thanh-quan-cap:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Viêm màng não, viêm phổi, nhiễm khuẩn huyết",
+     "c": [
+      "viem-nap-thanh-quan-cap:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "nhan-biet",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra viêm nắp thanh quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngồi chống tay ra trước, sốt đột ngột; tím là dấu hiệu xấu",
+     "c": [
+      "viem-nap-thanh-quan-cap:a9",
+      "viem-nap-thanh-quan-cap:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bảo đảm đường thở trước",
+     "c": [
+      "viem-nap-thanh-quan-cap:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đã kiểm soát được đường thở?",
+     "c": [
+      "viem-nap-thanh-quan-cap:a11",
+      "viem-nap-thanh-quan-cap:a12"
+     ],
+     "if": [
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Cấy máu, cấy bệnh phẩm nắp thanh quản",
+         "c": [
+          "viem-nap-thanh-quan-cap:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Không chụp X-quang cổ, không để trẻ một mình đi chụp phim",
+         "c": [
+          "viem-nap-thanh-quan-cap:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

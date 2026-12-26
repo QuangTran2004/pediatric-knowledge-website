@@ -337,7 +337,46 @@
      "tone": "ok"
     }
    ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận cơn ngừng thở",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơn ngừng thở thật?",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:a6"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thở chu kỳ hoặc cơn khóc lặng",
+         "c": [
+          "con-ngung-tho-o-tre-de-non:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Cân nhắc công thức máu, đường huyết, calci, điện giải",
+         "c": [
+          "con-ngung-tho-o-tre-de-non:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

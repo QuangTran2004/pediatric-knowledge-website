@@ -374,6 +374,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-nao:f3",
+   "section": "pathophysiology",
+   "text": "Viêm não Nhật Bản: muỗi Culex đốt",
+   "doc": "pmid-29262148",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:f4",
+   "section": "pathophysiology",
+   "text": "Virus trong máu",
+   "doc": "pmid-29262148",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:f6",
+   "section": "pathophysiology",
+   "text": "Vượt hàng rào máu não",
+   "doc": "pmid-29262148",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-nao:a4",
    "section": "pathophysiology",
    "text": "Với viêm não Nhật Bản, virus nhân lên tại chỗ muỗi đốt và hạch lân cận; phần lớn trường hợp virus bị loại trừ trước khi vào não nên không có triệu chứng.",
@@ -428,6 +452,30 @@
    "text": "Hỏi về tình trạng miễn dịch, tiêm chủng, tiếp xúc côn trùng hoặc động vật, nơi đã đến và mùa trong năm.",
    "doc": "pmid-29262035",
    "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:f5",
+   "section": "pathophysiology",
+   "text": "Đi ngược dòng từ đầu tận cùng thần kinh",
+   "doc": "pmid-29262035",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:f7",
+   "section": "pathophysiology",
+   "text": "Virus và phản ứng viêm phá rối chức năng neuron",
+   "doc": "pmid-29262035",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-nao:f8",
+   "section": "pathophysiology",
+   "text": "Phù não, sung huyết, chảy máu, hoại tử",
+   "doc": "pmid-29262035",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -858,7 +906,285 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường virus vào não và tổn thương trong viêm não",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus nhân lên ngoài hệ thần kinh trung ương",
+     "c": [
+      "viem-nao:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Viêm não Nhật Bản: muỗi Culex đốt",
+     "c": [
+      "viem-nao:f3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Nhân lên tại chỗ đốt và hạch lân cận",
+     "c": [
+      "viem-nao:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Virus trong máu",
+     "c": [
+      "viem-nao:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đa số bị loại trừ, không triệu chứng",
+     "c": [
+      "viem-nao:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "HSV, virus dại, virus thủy đậu – zona",
+     "c": [
+      "viem-nao:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Đi ngược dòng từ đầu tận cùng thần kinh",
+     "c": [
+      "viem-nao:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Vượt hàng rào máu não",
+     "c": [
+      "viem-nao:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cell",
+     "t": "Virus và phản ứng viêm phá rối chức năng neuron",
+     "c": [
+      "viem-nao:f7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Phù não, sung huyết, chảy máu, hoại tử",
+     "c": [
+      "viem-nao:f8"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "Sốt, đau đầu, co giật, rối loạn ý thức",
+     "c": [
+      "viem-nao:a5"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Giảm trí tuệ, liệt, rối loạn vận động",
+     "c": [
+      "viem-nao:a9",
+      "viem-nao:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán viêm não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Tiêu chuẩn chính và phụ theo Bệnh viện Nhi Trung ương.",
+   "flow": [
+    {
+     "t": "Sốt, đau đầu, co giật, rối loạn ý thức, thay đổi hành vi",
+     "c": [
+      "viem-nao:a5",
+      "viem-nao:a6"
+     ]
+    },
+    {
+     "t": "Hỏi miễn dịch, tiêm chủng, tiếp xúc côn trùng hoặc động vật, nơi đã đến, mùa",
+     "c": [
+      "viem-nao:a8"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu tăng áp lực trong sọ, sốc hoặc suy hô hấp nặng?",
+     "c": [
+      "viem-nao:lp.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chưa chọc dò tủy sống",
+         "c": [
+          "viem-nao:lp.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chọc dịch não tủy sớm: dịch trong, chủ yếu tế bào đơn nhân, glucose bình thường",
+         "c": [
+          "viem-nao:lp.byt",
+          "viem-nao:csf.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghĩ đến HSV ở mọi trẻ có bệnh não: điều trị bằng aciclovir",
+     "c": [
+      "viem-nao:hsv.rch"
+     ]
+    },
+    {
+     "t": "ELISA IgM viêm não Nhật Bản từ ngày thứ 3; cộng hưởng từ não",
+     "c": [
+      "viem-nao:je.nhitw",
+      "viem-nao:img.nhitw"
+     ]
+    },
+    {
+     "t": "Rối loạn tri giác trên 24 giờ không do nguyên nhân khác?",
+     "c": [
+      "viem-nao:crit.nhitw"
+     ],
+     "if": [
+      {
+       "a": "Có, kèm 2 tiêu chuẩn phụ",
+       "c": [
+        "viem-nao:crit2.nhitw"
+       ],
+       "then": [
+        {
+         "t": "Viêm não có thể",
+         "c": [
+          "viem-nao:crit2.nhitw"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có, kèm từ 3 tiêu chuẩn phụ",
+       "c": [
+        "viem-nao:crit2.nhitw"
+       ],
+       "then": [
+        {
+         "t": "Nhiều khả năng viêm não; chắc chắn khi xác định được căn nguyên",
+         "c": [
+          "viem-nao:crit2.nhitw"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Loại trừ co giật do sốt, viêm màng não mủ, lao màng não, ngộ độc, sốt rét thể não, chảy máu não",
+         "c": [
+          "viem-nao:ddx.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

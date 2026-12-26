@@ -417,6 +417,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-trung-tieu:f1",
+   "section": "pathophysiology",
+   "text": "Táo bón, nhịn tiểu, trào ngược, dị tật, sỏi",
+   "doc": "pmid-38261676",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:f2",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn ngược dòng: niệu đạo, bàng quang, niệu quản, thận",
+   "doc": "pmid-30137822",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:f3",
+   "section": "pathophysiology",
+   "text": "Tiết chemokin; bạch cầu trung tính kiềm chế vi khuẩn, đại thực bào gây viêm",
+   "doc": "pmid-30137822",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:f4",
+   "section": "pathophysiology",
+   "text": "Viêm nhu mô thận",
+   "doc": "pmid-30137822",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-tieu:f5",
+   "section": "pathophysiology",
+   "text": "Sẹo thận",
+   "doc": "pmid-30137822",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-trung-tieu:a3",
    "section": "pathophysiology",
    "text": "Dòng nước tiểu thường xuyên rửa trôi vi khuẩn là cơ chế bảo vệ chính.",
@@ -702,7 +742,298 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của nhiễm khuẩn tiết niệu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn từ đại tràng, chủ yếu E. coli",
+     "c": [
+      "nhiem-trung-tieu:a2",
+      "nhiem-trung-tieu:etio.byt"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Táo bón, nhịn tiểu, trào ngược, dị tật, sỏi",
+     "c": [
+      "nhiem-trung-tieu:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Dòng nước tiểu rửa trôi vi khuẩn",
+     "c": [
+      "nhiem-trung-tieu:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "P-fimbriae gắn vào tế bào biểu mô đường niệu",
+     "c": [
+      "nhiem-trung-tieu:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Vi khuẩn ngược dòng: niệu đạo, bàng quang, niệu quản, thận",
+     "c": [
+      "nhiem-trung-tieu:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Lan theo đường máu ở sơ sinh, trẻ suy giảm miễn dịch",
+     "c": [
+      "nhiem-trung-tieu:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Tiết chemokin; bạch cầu trung tính kiềm chế vi khuẩn, đại thực bào gây viêm",
+     "c": [
+      "nhiem-trung-tieu:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Viêm nhu mô thận",
+     "c": [
+      "nhiem-trung-tieu:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Sốt, đái buốt, đau hông lưng; trẻ nhỏ triệu chứng không đặc hiệu",
+     "c": [
+      "nhiem-trung-tieu:old.byt",
+      "nhiem-trung-tieu:a8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Sẹo thận",
+     "c": [
+      "nhiem-trung-tieu:f5"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn huyết, tăng huyết áp, suy thận",
+     "c": [
+      "nhiem-trung-tieu:comp.byt"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "down"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi nhiễm khuẩn tiết niệu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ bao nhiêu tuổi?",
+     "c": [
+      "nhiem-trung-tieu:young.nice",
+      "nhiem-trung-tieu:dip.nice",
+      "nhiem-trung-tieu:old.byt"
+     ],
+     "if": [
+      {
+       "a": "Dưới 3 tháng",
+       "c": [
+        "nhiem-trung-tieu:young.nice"
+       ],
+       "then": [
+        {
+         "t": "Chuyển ngay chuyên khoa nhi, dùng kháng sinh đường tiêm",
+         "c": [
+          "nhiem-trung-tieu:young.nice"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Từ 3 tháng đến 3 tuổi",
+       "c": [
+        "nhiem-trung-tieu:dip.nice"
+       ],
+       "then": [
+        {
+         "t": "Que thử: esterase bạch cầu và nitrit?",
+         "c": [
+          "nhiem-trung-tieu:dip.nice"
+         ],
+         "if": [
+          {
+           "a": "Cả hai âm tính",
+           "then": [
+            {
+             "t": "Không dùng kháng sinh",
+             "c": [
+              "nhiem-trung-tieu:dip.nice"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Một trong hai dương tính",
+           "then": [
+            {
+             "t": "Cấy nước tiểu",
+             "c": [
+              "nhiem-trung-tieu:crit.rch"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn",
+       "c": [
+        "nhiem-trung-tieu:old.byt"
+       ],
+       "then": [
+        {
+         "t": "Sốt cao, đái buốt, đái dắt, tiểu máu, đau thắt lưng",
+         "c": [
+          "nhiem-trung-tieu:old.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hứng nước tiểu giữa dòng sạch; không cấy nước tiểu lấy bằng túi",
+     "c": [
+      "nhiem-trung-tieu:coll.nice",
+      "nhiem-trung-tieu:bag.rch"
+     ]
+    },
+    {
+     "t": "Cấy dương tính kèm bạch cầu niệu: xác định chẩn đoán",
+     "c": [
+      "nhiem-trung-tieu:crit.rch"
+     ]
+    },
+    {
+     "t": "Sốt từ 38 °C, hoặc đau, ấn đau vùng thắt lưng?",
+     "c": [
+      "nhiem-trung-tieu:upper.nice"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Coi là nhiễm khuẩn tiết niệu trên",
+         "c": [
+          "nhiem-trung-tieu:upper.nice"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không chỉ dựa vào CRP để phân biệt trên và dưới",
+         "c": [
+          "nhiem-trung-tieu:crp.nice"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm để phát hiện dị tật",
+     "c": [
+      "nhiem-trung-tieu:us.byt"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

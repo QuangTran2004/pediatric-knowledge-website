@@ -45,5 +45,163 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ khó thở",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có dấu hiệu gần cuối: thở chậm, nhịp tim chậm, tím, rút lõm mất đi khi trẻ suy yếu?",
+     "c": [
+      "suy-ho-hap-cap:vn21",
+      "suy-ho-hap-cap:vn35",
+      "suy-ho-hap-cap:vn37",
+      "suy-ho-hap-cap:vn25"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Giai đoạn cuối của thiếu oxy máu",
+         "c": [
+          "suy-ho-hap-cap:vn35",
+          "suy-ho-hap-cap:vn37"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đếm nhịp thở, tìm co rút cơ liên sườn, hạ sườn, hõm ức",
+         "c": [
+          "suy-ho-hap-cap:vn23",
+          "viem-phoi:rr.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dấu hiệu nào nổi bật?",
+     "c": [
+      "kho-tho-thanh-quan:a6",
+      "kho-khe-o-tre-nho:a4",
+      "viem-phoi:crit.byt",
+      "suy-tim:vn32"
+     ],
+     "if": [
+      {
+       "a": "Thở rít",
+       "then": [
+        {
+         "t": "Viêm nắp thanh quản, phản vệ, viêm khí quản do vi khuẩn, áp xe, dị vật",
+         "c": [
+          "kho-tho-thanh-quan:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đột ngột, kèm ho, thở rít, khò khè hoặc nôn ọe",
+       "c": [
+        "di-vat-duong-tho:a6"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ ngay tới dị vật đường thở",
+         "c": [
+          "di-vat-duong-tho:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Khò khè",
+       "c": [
+        "kho-khe-o-tre-nho:a4"
+       ],
+       "then": [
+        {
+         "t": "Hen; cũng gặp khi có dị vật, suy tim",
+         "c": [
+          "kho-khe-o-tre-nho:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sốt, ho, thở nhanh theo tuổi, ran",
+       "c": [
+        "viem-phoi:crit.byt"
+       ],
+       "then": [
+        {
+         "t": "Viêm phổi",
+         "c": [
+          "viem-phoi:crit.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Gan to, phù, tĩnh mạch cổ nổi, phải ngồi thở",
+       "c": [
+        "suy-tim:vn32"
+       ],
+       "then": [
+        {
+         "t": "Suy tim",
+         "c": [
+          "suy-tim:vn32"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Tăng khi nằm, đau ngực, nói khàn",
+       "c": [
+        "kho-tho:gp1"
+       ],
+       "then": [
+        {
+         "t": "Tràn dịch màng tim lượng nhiều",
+         "c": [
+          "kho-tho:gp1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đau ngực, tím, ho khan",
+       "c": [
+        "tran-khi-mang-phoi:vn15"
+       ],
+       "then": [
+        {
+         "t": "Tràn khí màng phổi",
+         "c": [
+          "tran-khi-mang-phoi:vn15"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

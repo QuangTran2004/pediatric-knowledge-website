@@ -61,6 +61,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "say-nang-say-nong:f1",
+   "section": "pathophysiology",
+   "text": "Trời nóng, độ ẩm cao",
+   "doc": "pmid-31971756",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:f2",
+   "section": "pathophysiology",
+   "text": "Gắng sức sinh nhiệt nhiều",
+   "doc": "pmid-31971756",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:f3",
+   "section": "pathophysiology",
+   "text": "Thụ thể nhiệt báo về vùng trước thị của dưới đồi",
+   "doc": "pmid-31971756",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:f4",
+   "section": "pathophysiology",
+   "text": "Giãn mạch da để thải nhiệt",
+   "doc": "pmid-31971756",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:f5",
+   "section": "pathophysiology",
+   "text": "Độ ẩm 90%: mồ hôi không còn tác dụng làm mát",
+   "doc": "pmid-31971756",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:f6",
+   "section": "pathophysiology",
+   "text": "Tìm bóng mát, quạt, cởi bớt quần áo",
+   "doc": "pmid-31971756",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:f7",
+   "section": "pathophysiology",
+   "text": "Vượt khả năng điều hòa thân nhiệt",
+   "doc": "pmid-31971756",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "say-nang-say-nong:f8",
+   "section": "pathophysiology",
+   "text": "Bệnh do nóng, nhất là khi không tránh nóng được",
+   "doc": "pmid-31971756",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "say-nang-say-nong:a10",
    "section": "prognosis",
    "text": "Các thể nhẹ có tiên lượng rất tốt.",
@@ -238,7 +302,191 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ thể mất khả năng thải nhiệt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Trời nóng, độ ẩm cao",
+     "c": [
+      "say-nang-say-nong:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Gắng sức sinh nhiệt nhiều",
+     "c": [
+      "say-nang-say-nong:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thụ thể nhiệt báo về vùng trước thị của dưới đồi",
+     "c": [
+      "say-nang-say-nong:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Giãn mạch da để thải nhiệt",
+     "c": [
+      "say-nang-say-nong:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Độ ẩm 90%: mồ hôi không còn tác dụng làm mát",
+     "c": [
+      "say-nang-say-nong:f5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tìm bóng mát, quạt, cởi bớt quần áo",
+     "c": [
+      "say-nang-say-nong:f6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Vượt khả năng điều hòa thân nhiệt",
+     "c": [
+      "say-nang-say-nong:f7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bệnh do nóng, nhất là khi không tránh nóng được",
+     "c": [
+      "say-nang-say-nong:f8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "down"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "nhan-biet",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra say nóng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi hoạt động và môi trường trước đó",
+     "c": [
+      "say-nang-say-nong:a3"
+     ]
+    },
+    {
+     "t": "Đo nhiệt độ trung tâm ở trực tràng",
+     "c": [
+      "say-nang-say-nong:a4"
+     ]
+    },
+    {
+     "t": "Trên 40 °C kèm rối loạn thần kinh?",
+     "c": [
+      "say-nang-say-nong:ab17100"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Say nóng, đe dọa tính mạng",
+         "c": [
+          "say-nang-say-nong:ab17100",
+          "say-nang-say-nong:ab17561"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có thể tiến triển thành say nóng",
+         "c": [
+          "say-nang-say-nong:ab17563"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt nhiễm khuẩn huyết, viêm não – màng não",
+     "c": [
+      "say-nang-say-nong:a6"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

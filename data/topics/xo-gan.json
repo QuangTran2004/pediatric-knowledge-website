@@ -131,6 +131,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xo-gan:f1",
+   "section": "pathophysiology",
+   "text": "Tăng endothelin-1, giảm nitric oxid",
+   "doc": "pmid-29494026",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-gan:f2",
+   "section": "pathophysiology",
+   "text": "Co mạch trong gan, tăng sức cản",
+   "doc": "pmid-29494026",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-gan:f3",
+   "section": "pathophysiology",
+   "text": "Tăng áp lực tĩnh mạch cửa",
+   "doc": "pmid-29494026",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xo-gan:a2",
    "section": "pathophysiology",
    "text": "Tế bào hình sao ở gan bị cytokin viêm hoạt hóa, chuyển thành nguyên bào sợi cơ và lắng đọng collagen.",
@@ -237,5 +261,266 @@
    "to": 101
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào hình sao, xơ hóa và tăng áp lực tĩnh mạch cửa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Viêm gan B, C, tự miễn, bệnh Wilson, độc chất",
+     "c": [
+      "xo-gan:a1",
+      "xo-gan:ab40261"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Cytokin viêm hoạt hóa tế bào hình sao",
+     "c": [
+      "xo-gan:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thành nguyên bào sợi cơ, lắng đọng collagen",
+     "c": [
+      "xo-gan:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Gan tạo sẹo, ban đầu chưa mất chức năng",
+     "c": [
+      "xo-gan:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tăng endothelin-1, giảm nitric oxid",
+     "c": [
+      "xo-gan:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Co mạch trong gan, tăng sức cản",
+     "c": [
+      "xo-gan:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng áp lực tĩnh mạch cửa",
+     "c": [
+      "xo-gan:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Còn bù: thường không triệu chứng",
+     "c": [
+      "xo-gan:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Mất bù: cổ trướng, vàng da",
+     "c": [
+      "xo-gan:a5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Bệnh não gan, chảy máu do vỡ giãn tĩnh mạch, nhiễm trùng",
+     "c": [
+      "xo-gan:a5",
+      "xo-gan:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ xơ gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Aminotransferase bình thường không loại trừ xơ gan",
+     "c": [
+      "xo-gan:a6"
+     ]
+    },
+    {
+     "t": "Albumin giảm, thời gian prothrombin kéo dài: phản ánh chức năng tổng hợp",
+     "c": [
+      "xo-gan:a7"
+     ]
+    },
+    {
+     "t": "Có cổ trướng, vàng da, bệnh não gan hoặc chảy máu do giãn vỡ tĩnh mạch?",
+     "c": [
+      "xo-gan:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Giai đoạn mất bù",
+         "c": [
+          "xo-gan:a5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Còn bù, thường không có triệu chứng",
+         "c": [
+          "xo-gan:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cham-soc",
+   "kind": "TREATMENT",
+   "title": "Chăm sóc và dinh dưỡng cho trẻ xơ gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị nguyên nhân, tránh tổn thương gan thêm",
+     "c": [
+      "xo-gan:a9"
+     ]
+    },
+    {
+     "t": "Năng lượng khoảng 130% so với nhu cầu",
+     "c": [
+      "xo-gan:vnv1_20"
+     ]
+    },
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "xo-gan:vnv1_35"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh",
+       "then": [
+        {
+         "t": "Cho ăn mỗi 1–2 giờ, kể cả ban đêm",
+         "c": [
+          "xo-gan:vnv1_35"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn hơn",
+       "then": [
+        {
+         "t": "Cho ăn mỗi 3–4 giờ, kể cả ban đêm",
+         "c": [
+          "xo-gan:vnv1_35"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ứ mật: dùng MCT, dưới 80% tổng lượng chất béo",
+     "c": [
+      "xo-gan:vnv1_33",
+      "xo-gan:vnv1_40"
+     ]
+    },
+    {
+     "t": "Theo dõi dịch, chức năng thận, giãn tĩnh mạch, ung thư gan",
+     "c": [
+      "xo-gan:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

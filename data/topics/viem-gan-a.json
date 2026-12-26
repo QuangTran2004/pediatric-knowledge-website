@@ -100,6 +100,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-gan-a:f1",
+   "section": "pathophysiology",
+   "text": "Virus vào tế bào gan qua thụ thể ở khoang Disse",
+   "doc": "pmid-29083664",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-gan-a:f2",
+   "section": "pathophysiology",
+   "text": "Tế bào T loại bỏ virus, có thể làm tổn thương tế bào gan",
+   "doc": "pmid-29083664",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-gan-a:a3",
    "section": "pathophysiology",
    "text": "Virus từ đường tiêu hóa vào máu, theo tĩnh mạch cửa tới tế bào gan.",
@@ -197,5 +213,169 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường đi của virus viêm gan A",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thức ăn, nước nhiễm bẩn, tiếp xúc gần",
+     "c": [
+      "viem-gan-a:ab36641"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Từ ruột vào máu, theo tĩnh mạch cửa tới gan",
+     "c": [
+      "viem-gan-a:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Virus vào tế bào gan qua thụ thể ở khoang Disse",
+     "c": [
+      "viem-gan-a:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Virus thải qua phân",
+     "c": [
+      "viem-gan-a:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tế bào T loại bỏ virus, có thể làm tổn thương tế bào gan",
+     "c": [
+      "viem-gan-a:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Dưới 6 tuổi: thường không hoặc ít triệu chứng",
+     "c": [
+      "viem-gan-a:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt, mệt, chán ăn, đau bụng, vàng da",
+     "c": [
+      "viem-gan-a:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Suy gan cấp, ứ mật kéo dài",
+     "c": [
+      "viem-gan-a:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm gan A",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "viem-gan-a:a7"
+     ],
+     "if": [
+      {
+       "a": "Dưới 6 tuổi",
+       "then": [
+        {
+         "t": "Thường không có hoặc chỉ có triệu chứng nhẹ",
+         "c": [
+          "viem-gan-a:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lớn hơn",
+       "then": [
+        {
+         "t": "Trên 70% có vàng da",
+         "c": [
+          "viem-gan-a:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "ALT có thể tăng 10–100 lần, bilirubin tăng",
+     "c": [
+      "viem-gan-a:a9",
+      "viem-gan-a:a8"
+     ]
+    },
+    {
+     "t": "Phân biệt viêm gan B, E, Dengue, cytomegalovirus",
+     "c": [
+      "viem-gan-a:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

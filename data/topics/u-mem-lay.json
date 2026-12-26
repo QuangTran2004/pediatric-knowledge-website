@@ -120,6 +120,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-mem-lay:f1",
+   "section": "pathophysiology",
+   "text": "Da chạm da, tự lây, khăn, đồ chơi khi tắm",
+   "doc": "pmid-28722927",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mem-lay:f2",
+   "section": "pathophysiology",
+   "text": "Nhân lên trong bào tương tế bào sừng",
+   "doc": "pmid-28722927",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mem-lay:f3",
+   "section": "pathophysiology",
+   "text": "Tế bào sừng tăng sinh tại chỗ",
+   "doc": "pmid-28722927",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mem-lay:f4",
+   "section": "pathophysiology",
+   "text": "Virus chỉ ở da, không vào máu",
+   "doc": "pmid-28722927",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mem-lay:f5",
+   "section": "pathophysiology",
+   "text": "Viêm da cơ địa, suy giảm miễn dịch: tổn thương nhiều, kéo dài",
+   "doc": "pmid-28722927",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-mem-lay:a3",
    "section": "pathophysiology",
    "text": "Virus vào da qua vết xước nhỏ hoặc hàng rào da bị tổn thương.",
@@ -232,5 +272,173 @@
    "to": 116
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus u mềm lây ở trong thượng bì",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Da chạm da, tự lây, khăn, đồ chơi khi tắm",
+     "c": [
+      "u-mem-lay:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Virus vào da qua vết xước hoặc hàng rào da hỏng",
+     "c": [
+      "u-mem-lay:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Nhân lên trong bào tương tế bào sừng",
+     "c": [
+      "u-mem-lay:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tế bào sừng tăng sinh tại chỗ",
+     "c": [
+      "u-mem-lay:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Virus chỉ ở da, không vào máu",
+     "c": [
+      "u-mem-lay:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sau 2–7 tuần: nốt nhỏ không triệu chứng ở mặt, cổ, nếp gấp",
+     "c": [
+      "u-mem-lay:a4",
+      "u-mem-lay:a6",
+      "u-mem-lay:vne9_9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Viêm da cơ địa, suy giảm miễn dịch: tổn thương nhiều, kéo dài",
+     "c": [
+      "u-mem-lay:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bội nhiễm khi gãi",
+     "c": [
+      "u-mem-lay:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào cần điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đa số tự khỏi, không cần xét nghiệm và điều trị",
+     "c": [
+      "u-mem-lay:rkmol01"
+     ],
+     "tone": "ok"
+    },
+    {
+     "t": "Kéo dài, có triệu chứng, ảnh hưởng thẩm mỹ hoặc cần giảm lây?",
+     "c": [
+      "u-mem-lay:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nạo được ưa dùng hơn đốt điện ở trẻ em",
+         "c": [
+          "u-mem-lay:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không điều trị",
+         "c": [
+          "u-mem-lay:rkmol01"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Imiquimod 5% không dùng cho trẻ dưới 12 tuổi",
+     "c": [
+      "u-mem-lay:vne9_31_34"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

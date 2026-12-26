@@ -184,5 +184,74 @@
    "to": 65
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí trẻ uống thuốc diệt chuột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ổn định: thể tích tuần hoàn, toan máu, hô hấp",
+     "c": [
+      "ngo-doc-thuoc-diet-chuot:vn64"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Xác định nhanh loại thuốc: hỏi, khám, tìm vỏ bao",
+     "c": [
+      "ngo-doc-thuoc-diet-chuot:ab931545",
+      "ngo-doc-thuoc-diet-chuot:a4"
+     ]
+    },
+    {
+     "t": "Chảy máu, bầm tím, đái máu?",
+     "c": [
+      "ngo-doc-thuoc-diet-chuot:a3"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới chất chống đông",
+         "c": [
+          "ngo-doc-thuoc-diet-chuot:a3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có thể có rối loạn thần kinh, chuyển hóa",
+         "c": [
+          "ngo-doc-thuoc-diet-chuot:ab93153"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hội chẩn trung tâm chống độc trước khi rửa dạ dày hoặc dùng than hoạt",
+     "c": [
+      "ngo-doc-thuoc-diet-chuot:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Khi đã ổn định: cởi quần áo, rửa da",
+     "c": [
+      "ngo-doc-thuoc-diet-chuot:a6"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

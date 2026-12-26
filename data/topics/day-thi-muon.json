@@ -102,6 +102,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "day-thi-muon:f1",
+   "section": "pathophysiology",
+   "text": "Trục dưới đồi – tuyến yên – tuyến sinh dục bị ức chế, có thể hồi phục",
+   "doc": "pmid-31335042",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "day-thi-muon:f2",
+   "section": "pathophysiology",
+   "text": "Thiếu gonadotropin",
+   "doc": "pmid-31335042",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "day-thi-muon:f3",
+   "section": "pathophysiology",
+   "text": "Lớn chậm, 2–4 cm mỗi năm, tuổi xương chậm từ 2 năm",
+   "doc": "pmid-31335042",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "day-thi-muon:f4",
+   "section": "pathophysiology",
+   "text": "Tăng trưởng vọt muộn, thường 15–17 tuổi",
+   "doc": "pmid-31335042",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "day-thi-muon:a5",
    "section": "pathophysiology",
    "text": "Dậy thì bình thường khởi đầu khi vùng dưới đồi tiết lại GnRH theo nhịp.",
@@ -241,5 +273,260 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục dưới đồi – tuyến yên – tuyến sinh dục và các nguyên nhân dậy thì muộn",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Dưới đồi tiết lại GnRH theo nhịp",
+     "c": [
+      "day-thi-muon:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Dậy thì thể tạng: thường gặp nhất",
+     "c": [
+      "day-thi-muon:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Bệnh mạn tính, suy dinh dưỡng",
+     "c": [
+      "day-thi-muon:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "U sọ hầu",
+     "c": [
+      "day-thi-muon:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Trục dưới đồi – tuyến yên – tuyến sinh dục bị ức chế, có thể hồi phục",
+     "c": [
+      "day-thi-muon:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Thiếu gonadotropin",
+     "c": [
+      "day-thi-muon:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Lớn chậm, 2–4 cm mỗi năm, tuổi xương chậm từ 2 năm",
+     "c": [
+      "day-thi-muon:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tăng trưởng vọt muộn, thường 15–17 tuổi",
+     "c": [
+      "day-thi-muon:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tự ti, lo âu, trầm cảm",
+     "c": [
+      "day-thi-muon:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "a",
+     "how": "down"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ dậy thì muộn",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mốc tuổi: 13 ở nữ, 14 ở nam",
+     "c": [
+      "day-thi-muon:ab50427"
+     ]
+    },
+    {
+     "t": "Đau đầu, nhìn mờ, khuyết thị trường?",
+     "c": [
+      "day-thi-muon:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm khối u não",
+         "c": [
+          "day-thi-muon:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hỏi hạ đường huyết, vàng da kéo dài sau sinh: gợi ý thiếu nhiều hormon tuyến yên",
+         "c": [
+          "day-thi-muon:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "LH, FSH, testosteron hoặc estradiol buổi sáng",
+     "c": [
+      "day-thi-muon:a10"
+     ]
+    },
+    {
+     "t": "Kết luận được?",
+     "c": [
+      "day-thi-muon:a12",
+      "day-thi-muon:a10"
+     ],
+     "if": [
+      {
+       "a": "Được",
+       "then": [
+        {
+         "t": "Nguyên nhân trung ương hoặc tại tuyến sinh dục",
+         "c": [
+          "day-thi-muon:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Nghiệm pháp kích thích GnRH",
+         "c": [
+          "day-thi-muon:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thêm công thức máu, FT4, TSH, kháng thể kháng transglutaminase",
+     "c": [
+      "day-thi-muon:a11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng xử trí thể tạng",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ảnh hưởng tâm lý rõ?",
+     "c": [
+      "day-thi-muon:a13",
+      "day-thi-muon:a14"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi và trấn an",
+         "c": [
+          "day-thi-muon:a13"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có thể dùng testosteron hoặc estrogen liều thấp, ngắn hạn",
+         "c": [
+          "day-thi-muon:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

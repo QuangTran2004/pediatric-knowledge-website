@@ -147,6 +147,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-than-da-nang:f1",
+   "section": "pathophysiology",
+   "text": "Polycystin ở lông chuyển tế bào thận bất thường",
+   "doc": "pmid-30422529",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-than-da-nang:f2",
+   "section": "pathophysiology",
+   "text": "Nang to dần, cả khi đã tách khỏi nephron",
+   "doc": "pmid-30422529",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-than-da-nang:a5",
    "section": "pathophysiology",
    "text": "Tế bào biểu mô nang tăng sinh, tiết dịch bất thường và lắng đọng chất nền ngoại bào bất thường.",
@@ -272,5 +288,174 @@
    "to": 186
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Phân biệt thể trội và thể lặn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm là phương tiện được lựa chọn",
+     "c": [
+      "benh-than-da-nang:a9"
+     ]
+    },
+    {
+     "t": "Biểu hiện khi nào?",
+     "c": [
+      "benh-than-da-nang:a8",
+      "benh-than-da-nang:a6"
+     ],
+     "if": [
+      {
+       "a": "Chu sinh hoặc 4 tuần đến 1 tuổi",
+       "c": [
+        "benh-than-da-nang:a8"
+       ],
+       "then": [
+        {
+         "t": "Thể lặn: ảnh hưởng thận và gan",
+         "c": [
+          "benh-than-da-nang:a8"
+         ]
+        },
+        {
+         "t": "Hỗ trợ dinh dưỡng tích cực trong 2 năm đầu",
+         "c": [
+          "benh-than-da-nang:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Muộn hơn",
+       "c": [
+        "benh-than-da-nang:a6"
+       ],
+       "then": [
+        {
+         "t": "Thể trội: dễ tăng huyết áp, protein niệu",
+         "c": [
+          "benh-than-da-nang:a7"
+         ]
+        },
+        {
+         "t": "Tiêu chuẩn hình ảnh theo tuổi kèm người thân bậc một",
+         "c": [
+          "benh-than-da-nang:ab14247"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ trên 2 tuổi có nguy cơ thể trội: đo huyết áp mỗi 2 năm",
+     "c": [
+      "benh-than-da-nang:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nang thận hình thành và lớn dần",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thể trội: đột biến PKD1 (85%) hoặc PKD2 (15%)",
+     "c": [
+      "benh-than-da-nang:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Polycystin ở lông chuyển tế bào thận bất thường",
+     "c": [
+      "benh-than-da-nang:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào biểu mô nang tăng sinh, tiết dịch",
+     "c": [
+      "benh-than-da-nang:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nang to dần, cả khi đã tách khỏi nephron",
+     "c": [
+      "benh-than-da-nang:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tăng huyết áp, protein niệu",
+     "c": [
+      "benh-than-da-nang:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Bệnh thận giai đoạn cuối",
+     "c": [
+      "benh-than-da-nang:a12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Vỡ phình mạch não",
+     "c": [
+      "benh-than-da-nang:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -306,6 +306,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-thanh-khi-phe-quan:f1",
+   "section": "pathophysiology",
+   "text": "Virus: á cúm typ 1 và 3, cúm, RSV",
+   "doc": "pmid-30137816",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:f2",
+   "section": "pathophysiology",
+   "text": "Phù niêm mạc, thâm nhiễm tế bào viêm, tăng tiết",
+   "doc": "pmid-30137816",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:f4",
+   "section": "pathophysiology",
+   "text": "Đường thở trẻ nhỏ hẹp",
+   "doc": "pmid-30137816",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:f5",
+   "section": "pathophysiology",
+   "text": "Sụn nhẫn là vòng kín, ít giãn",
+   "doc": "pmid-30137816",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-thanh-khi-phe-quan:f7",
+   "section": "pathophysiology",
+   "text": "Chỉ sưng nhẹ cũng làm hẹp đáng kể lòng đường thở và tăng công thở",
+   "doc": "pmid-30137816",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-thanh-khi-phe-quan:a2",
    "section": "pathophysiology",
    "text": "Virus nhiễm vào biểu mô mũi họng trước, sau đó lan xuống thanh quản và khí quản.",
@@ -655,7 +695,248 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế khó thở trong viêm thanh khí phế quản",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus: á cúm typ 1 và 3, cúm, RSV",
+     "c": [
+      "viem-thanh-khi-phe-quan:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nhiễm biểu mô mũi họng rồi lan xuống thanh quản, khí quản",
+     "c": [
+      "viem-thanh-khi-phe-quan:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phù niêm mạc, thâm nhiễm tế bào viêm, tăng tiết",
+     "c": [
+      "viem-thanh-khi-phe-quan:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hẹp vùng hạ thanh môn",
+     "c": [
+      "viem-thanh-khi-phe-quan:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Đường thở trẻ nhỏ hẹp",
+     "c": [
+      "viem-thanh-khi-phe-quan:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Sụn nhẫn là vòng kín, ít giãn",
+     "c": [
+      "viem-thanh-khi-phe-quan:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng sức cản dòng khí, tăng công thở",
+     "c": [
+      "viem-thanh-khi-phe-quan:a3",
+      "viem-thanh-khi-phe-quan:f7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Chảy mũi, sốt nhẹ",
+     "c": [
+      "viem-thanh-khi-phe-quan:vb6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Khàn tiếng, ho ông ổng, thở rít",
+     "c": [
+      "viem-thanh-khi-phe-quan:signs.rch"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Rút lõm",
+     "c": [
+      "viem-thanh-khi-phe-quan:a3"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Tắc nghẽn nặng",
+     "c": [
+      "viem-thanh-khi-phe-quan:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "f",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ thở rít, nghi viêm thanh khí phế quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Giảm oxy máu là dấu hiệu muộn; SpO₂ có thể vẫn bình thường dù tắc nghẽn nhiều.",
+   "flow": [
+    {
+     "t": "Sốt nhẹ, ho, chảy mũi; sau 1–3 ngày khàn tiếng, khó thở thanh quản",
+     "c": [
+      "viem-thanh-khi-phe-quan:vb6",
+      "viem-thanh-khi-phe-quan:vb7"
+     ]
+    },
+    {
+     "t": "Ho ông ổng, thở rít, khàn tiếng, không có dấu hiệu nhiễm độc?",
+     "c": [
+      "viem-thanh-khi-phe-quan:signs.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chẩn đoán lâm sàng; không chỉ định X-quang, xét nghiệm máu ở thể điển hình",
+         "c": [
+          "viem-thanh-khi-phe-quan:inv.rch"
+         ]
+        },
+        {
+         "t": "Nghe tiếng rít khi trẻ nằm yên",
+         "c": [
+          "viem-thanh-khi-phe-quan:a5"
+         ]
+        },
+        {
+         "t": "Mức độ?",
+         "c": [
+          "viem-thanh-khi-phe-quan:sev.byt"
+         ],
+         "if": [
+          {
+           "a": "Độ 1",
+           "then": [
+            {
+             "t": "Khàn, rè tiếng; tiếng rít nhẹ; toàn thân chưa ảnh hưởng",
+             "c": [
+              "viem-thanh-khi-phe-quan:sev.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Độ 2",
+           "then": [
+            {
+             "t": "Mất tiếng, ho ông ổng, tiếng rít rõ, co kéo mạnh, vật vã",
+             "c": [
+              "viem-thanh-khi-phe-quan:sev.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Tiếng rít nhỏ đi trong khi lâm sàng xấu đi: có thể sắp tắc đường thở",
+         "c": [
+          "viem-thanh-khi-phe-quan:warn.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghĩ tới phản vệ, dị vật, áp xe sau họng, viêm nắp thanh quản, viêm khí quản do vi khuẩn",
+         "c": [
+          "viem-thanh-khi-phe-quan:ddx.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

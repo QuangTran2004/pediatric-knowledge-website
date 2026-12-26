@@ -245,6 +245,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "loan-san-phe-quan-phoi:f1",
+   "section": "pathophysiology",
+   "text": "Rối loạn yếu tố tăng trưởng, yếu tố tạo mạch",
+   "doc": "pmid-30969701",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "loan-san-phe-quan-phoi:a3",
    "section": "pathophysiology",
    "text": "Tổn thương do thở máy và gốc oxy tự do trên phổi non, vốn đã bị ảnh hưởng bởi các yếu tố trước sinh, là cơ sở của bệnh.",
@@ -676,7 +684,209 @@
      "tone": "refer"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của loạn sản phế quản phổi",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Trước sinh: mẹ hút thuốc, tiền sản giật, viêm màng ối, không có corticosteroid",
+     "c": [
+      "loan-san-phe-quan-phoi:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Phổi non",
+     "c": [
+      "loan-san-phe-quan-phoi:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Thở máy",
+     "c": [
+      "loan-san-phe-quan-phoi:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Gốc oxy tự do",
+     "c": [
+      "loan-san-phe-quan-phoi:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Viêm quá mức: IL-6, IL-8, TNF-alpha",
+     "c": [
+      "loan-san-phe-quan-phoi:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Rối loạn yếu tố tăng trưởng, yếu tố tạo mạch",
+     "c": [
+      "loan-san-phe-quan-phoi:f1"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Phế nang ngừng phát triển",
+     "c": [
+      "loan-san-phe-quan-phoi:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Mạch máu phổi phát triển bất thường",
+     "c": [
+      "loan-san-phe-quan-phoi:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Thở nhanh, rút lõm, cần hỗ trợ hô hấp",
+     "c": [
+      "loan-san-phe-quan-phoi:a7",
+      "loan-san-phe-quan-phoi:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tăng áp phổi, chậm phát triển thần kinh",
+     "c": [
+      "loan-san-phe-quan-phoi:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Dùng thuốc có chọn lọc",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Năng lượng tới 140–150 kcal/kg/ngày",
+     "c": [
+      "loan-san-phe-quan-phoi:a11"
+     ]
+    },
+    {
+     "t": "Phụ thuộc máy thở thông số cao?",
+     "c": [
+      "loan-san-phe-quan-phoi:vn20_92",
+      "loan-san-phe-quan-phoi:vn20_101"
+     ],
+     "if": [
+      {
+       "a": "Có, không nhiễm trùng, không nguy cơ thủng ruột",
+       "then": [
+        {
+         "t": "Có thể dùng hydrocortison liều thấp",
+         "c": [
+          "loan-san-phe-quan-phoi:vn20_92",
+          "loan-san-phe-quan-phoi:vn20_101"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đang nhiễm trùng, viêm ruột hoại tử hoặc dùng ibuprofen",
+       "then": [
+        {
+         "t": "Không dùng corticosteroid",
+         "c": [
+          "loan-san-phe-quan-phoi:vn20_101"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Lợi tiểu: ngừng nếu không cải thiện sau 2–3 ngày",
+     "c": [
+      "loan-san-phe-quan-phoi:vn20_104"
+     ]
+    },
+    {
+     "t": "Giãn phế quản chỉ cho nhóm chọn lọc",
+     "c": [
+      "loan-san-phe-quan-phoi:ab86635"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

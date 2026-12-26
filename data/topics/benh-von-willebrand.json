@@ -178,6 +178,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-von-willebrand:f1",
+   "section": "pathophysiology",
+   "text": "Đa phân tử lớn gắn với tiểu cầu và nội mô",
+   "doc": "pmid-29083708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-von-willebrand:f2",
+   "section": "pathophysiology",
+   "text": "Bảo vệ yếu tố VIII khỏi bị phân hủy",
+   "doc": "pmid-29083708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-von-willebrand:f4",
+   "section": "pathophysiology",
+   "text": "Typ 2: sai chất lượng",
+   "doc": "pmid-29083708",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-von-willebrand:f5",
+   "section": "pathophysiology",
+   "text": "Typ 3: thiếu hoàn toàn",
+   "doc": "pmid-29083708",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-von-willebrand:f6",
+   "section": "pathophysiology",
+   "text": "Thể nhẹ: giảm nhẹ số lượng",
+   "doc": "pmid-29083708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-von-willebrand:a5",
    "section": "pathophysiology",
    "text": "Yếu tố von Willebrand là glycoprotein cần cho cầm máu, do tế bào nội mô và mẫu tiểu cầu tạo ra.",
@@ -446,5 +486,277 @@
    "to": 109
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vai trò của yếu tố von Willebrand và ba thể bệnh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cell",
+     "t": "Tế bào nội mô và mẫu tiểu cầu tạo yếu tố von Willebrand",
+     "c": [
+      "benh-von-willebrand:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Đa phân tử lớn gắn với tiểu cầu và nội mô",
+     "c": [
+      "benh-von-willebrand:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Bảo vệ yếu tố VIII khỏi bị phân hủy",
+     "c": [
+      "benh-von-willebrand:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Thể nhẹ: giảm nhẹ số lượng",
+     "c": [
+      "benh-von-willebrand:f6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Typ 2: sai chất lượng",
+     "c": [
+      "benh-von-willebrand:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Typ 3: thiếu hoàn toàn",
+     "c": [
+      "benh-von-willebrand:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Cầm máu ban đầu kém",
+     "c": [
+      "benh-von-willebrand:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Chảy máu mũi, răng miệng, tiêu hóa",
+     "c": [
+      "benh-von-willebrand:vn6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Có thể chỉ chảy máu sau chấn thương, thủ thuật",
+     "c": [
+      "benh-von-willebrand:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "f",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "f",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "down"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ chảy máu niêm mạc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chảy máu mũi, răng miệng, rong kinh, hoặc sau thủ thuật",
+     "c": [
+      "benh-von-willebrand:vn6",
+      "benh-von-willebrand:a7"
+     ]
+    },
+    {
+     "t": "Tiểu cầu thường bình thường; aPTT có thể kéo dài",
+     "c": [
+      "benh-von-willebrand:a8"
+     ]
+    },
+    {
+     "t": "Kết quả định lượng kháng nguyên và đo hoạt tính yếu tố?",
+     "c": [
+      "benh-von-willebrand:a9"
+     ],
+     "if": [
+      {
+       "a": "Thiếu về lượng",
+       "then": [
+        {
+         "t": "Typ 1 (thiếu một phần) hoặc typ 3 (thiếu hoàn toàn)",
+         "c": [
+          "benh-von-willebrand:a4",
+          "benh-von-willebrand:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bất thường về chất",
+       "then": [
+        {
+         "t": "Typ 2",
+         "c": [
+          "benh-von-willebrand:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Yếu tố VIII giảm: dễ nhầm với hemophilia A",
+     "c": [
+      "benh-von-willebrand:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Phân biệt hemophilia, hội chứng Bernard-Soulier, rối loạn chức năng tiểu cầu",
+     "c": [
+      "benh-von-willebrand:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi trẻ chảy máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hội chẩn huyết học; không để xét nghiệm làm chậm điều trị",
+     "c": [
+      "benh-von-willebrand:rkvon12",
+      "benh-von-willebrand:rkvon0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Typ bệnh?",
+     "c": [
+      "benh-von-willebrand:a12",
+      "benh-von-willebrand:a13"
+     ],
+     "if": [
+      {
+       "a": "Typ 1 và một số typ 2, trừ 2B",
+       "c": [
+        "benh-von-willebrand:a12"
+       ],
+       "then": [
+        {
+         "t": "Dùng thử desmopressin khi ổn định; typ 1 thường đáp ứng tốt",
+         "c": [
+          "benh-von-willebrand:a12",
+          "benh-von-willebrand:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Typ 2B",
+       "c": [
+        "benh-von-willebrand:a12"
+       ],
+       "then": [
+        {
+         "t": "Không dùng thử desmopressin",
+         "c": [
+          "benh-von-willebrand:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Typ 3",
+       "c": [
+        "benh-von-willebrand:a13"
+       ],
+       "then": [
+        {
+         "t": "Không đáp ứng desmopressin: bù yếu tố đông máu",
+         "c": [
+          "benh-von-willebrand:a13",
+          "benh-von-willebrand:rkvon0"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

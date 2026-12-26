@@ -663,6 +663,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xo-nang:f1",
+   "section": "pathophysiology",
+   "text": "Không tạo được CFTR",
+   "doc": "pmid-29630258",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-nang:f2",
+   "section": "pathophysiology",
+   "text": "CFTR ở màng nhưng kênh hoạt động kém",
+   "doc": "pmid-29630258",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xo-nang:f3",
+   "section": "pathophysiology",
+   "text": "Tốc độ dòng clorid và thời gian mở kênh giảm so với bình thường",
+   "doc": "pmid-29630258",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xo-nang:a3",
    "section": "pathophysiology",
    "text": "CFTR là kênh clorid trên màng tế bào, được hoạt hóa bởi cAMP.",
@@ -1188,5 +1212,257 @@
    "en": "CFTR"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ đột biến CFTR tới tổn thương phổi và tụy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến cả hai bản sao gen CFTR",
+     "c": [
+      "xo-nang:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "CFTR gấp cuộn sai, bị phá hủy trước khi tới màng",
+     "c": [
+      "xo-nang:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Không tạo được CFTR",
+     "c": [
+      "xo-nang:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "CFTR ở màng nhưng kênh hoạt động kém",
+     "c": [
+      "xo-nang:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Giảm vận chuyển clorid qua màng tế bào",
+     "c": [
+      "xo-nang:a3",
+      "xo-nang:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sơ sinh: tắc ruột phân su",
+     "c": [
+      "xo-nang:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Viêm phế quản mạn, giãn phế quản, nhiễm Pseudomonas",
+     "c": [
+      "xo-nang:a10"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bệnh phổi tắc nghẽn tiến triển, suy tụy ngoại tiết, suy dinh dưỡng",
+     "c": [
+      "xo-nang:ab14281"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "up"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán xơ nang",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sàng lọc dương tính, có anh chị em mắc bệnh hoặc biểu hiện phù hợp",
+     "c": [
+      "xo-nang:a11"
+     ],
+     "list": [
+      {
+       "t": "Tắc ruột phân su, vàng da kéo dài ở sơ sinh",
+       "c": [
+        "xo-nang:a8"
+       ]
+      },
+      {
+       "t": "Viêm phế quản mạn, giãn phế quản, nhiễm Pseudomonas mạn tính",
+       "c": [
+        "xo-nang:a10"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Clorid mồ hôi?",
+     "c": [
+      "xo-nang:a12"
+     ],
+     "if": [
+      {
+       "a": "Trên 60 mEq/L",
+       "then": [
+        {
+         "t": "Có giá trị chẩn đoán",
+         "c": [
+          "xo-nang:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "30–59 mEq/L",
+       "then": [
+        {
+         "t": "Mức trung gian: đánh giá thêm",
+         "c": [
+          "xo-nang:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thấp hơn",
+       "then": [
+        {
+         "t": "Phân biệt hen, bệnh celiac, rối loạn vận động lông chuyển",
+         "c": [
+          "xo-nang:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị lâu dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kiểm soát nhiễm khuẩn, làm sạch đờm, tối ưu dinh dưỡng",
+     "c": [
+      "xo-nang:a14"
+     ]
+    },
+    {
+     "t": "Biến thể CFTR có đáp ứng với thuốc điều biến?",
+     "c": [
+      "xo-nang:ab14287",
+      "xo-nang:a15"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dùng thuốc điều biến CFTR",
+         "c": [
+          "xo-nang:ab14287"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục kiểm soát nhiễm khuẩn, làm sạch đờm",
+         "c": [
+          "xo-nang:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Men tụy: không vượt quá 2 500 UI lipase/kg/bữa hoặc 10 000 UI lipase/kg/ngày",
+     "c": [
+      "xo-nang:vnv2_24"
+     ]
+    },
+    {
+     "t": "Khám thường xuyên; đo chức năng hô hấp sau năm tuổi",
+     "c": [
+      "xo-nang:ab142811"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -373,6 +373,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "leptospirosis:f1",
+   "section": "pathophysiology",
+   "text": "Theo bạch huyết vào máu",
+   "doc": "pmid-28722888",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "leptospirosis:f2",
+   "section": "pathophysiology",
+   "text": "Lan khắp cơ thể, tập trung ở gan và thận",
+   "doc": "pmid-28722888",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "leptospirosis:a4",
    "section": "pathophysiology",
    "text": "Xoắn khuẩn xâm nhập qua da tổn thương và niêm mạc.",
@@ -786,5 +802,180 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt, đau cơ nghi leptospirosis",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau cơ và suy thận gợi ý, để phân biệt với sốt mò",
+     "c": [
+      "leptospirosis:a18"
+     ]
+    },
+    {
+     "t": "Nuôi cấy hoặc vi ngưng kết; chức năng thận, gan, đông máu",
+     "c": [
+      "leptospirosis:a9",
+      "leptospirosis:a10"
+     ]
+    },
+    {
+     "t": "Không trì hoãn điều trị khi đã nghi ngờ",
+     "c": [
+      "leptospirosis:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có vàng da?",
+     "c": [
+      "leptospirosis:a5",
+      "leptospirosis:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bệnh Weil: diễn biến nhanh, thường cần hồi sức",
+         "c": [
+          "leptospirosis:a8",
+          "leptospirosis:a14"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Penicillin G, cephalosporin thế hệ ba hoặc erythromycin tĩnh mạch",
+         "c": [
+          "leptospirosis:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khoảng 90%, thường tự khỏi: bù dịch, giảm đau, hạ sốt",
+         "c": [
+          "leptospirosis:a6",
+          "leptospirosis:a13"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt Dengue, viêm gan A, sốt rét",
+     "c": [
+      "leptospirosis:a12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ nước nhiễm khuẩn tới gan và thận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nước tiểu động vật nhiễm bệnh, đất, nước",
+     "c": [
+      "leptospirosis:ab28881"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Xoắn khuẩn vào qua da tổn thương, niêm mạc",
+     "c": [
+      "leptospirosis:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Theo bạch huyết vào máu",
+     "c": [
+      "leptospirosis:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Lan khắp cơ thể, tập trung ở gan và thận",
+     "c": [
+      "leptospirosis:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau đầu, sốt, rét run, đau cơ",
+     "c": [
+      "leptospirosis:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thể không vàng da, khoảng 90%, tự khỏi",
+     "c": [
+      "leptospirosis:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bệnh Weil: vàng da, suy đa tạng",
+     "c": [
+      "leptospirosis:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -223,5 +223,62 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt cao rồi phát ban",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ban xuất hiện khi nào?",
+     "c": [
+      "ban-dao-o-tre-nho:ab63074",
+      "ban-dao-o-tre-nho:a6"
+     ],
+     "if": [
+      {
+       "a": "Khi hết sốt, sau 3–5 ngày sốt cao",
+       "then": [
+        {
+         "t": "Ban đào: chẩn đoán lâm sàng",
+         "c": [
+          "ban-dao-o-tre-nho:ab63074",
+          "ban-dao-o-tre-nho:a6"
+         ]
+        },
+        {
+         "t": "Điều trị hỗ trợ, không cần thuốc kháng virus",
+         "c": [
+          "ban-dao-o-tre-nho:a8",
+          "ban-dao-o-tre-nho:a9"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Khác",
+       "then": [
+        {
+         "t": "Phân biệt bệnh phát ban do virus và nhiễm khuẩn quan trọng",
+         "c": [
+          "ban-dao-o-tre-nho:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bạch cầu niệu vô khuẩn ở khoảng 13%: dễ nhầm nhiễm khuẩn tiết niệu",
+     "c": [
+      "ban-dao-o-tre-nho:a5"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

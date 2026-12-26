@@ -559,7 +559,100 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ chấn thương mắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi cơ chế, thời điểm; đo thị lực từng mắt",
+     "c": [
+      "chan-thuong-mat:a15",
+      "chan-thuong-mat:a16"
+     ]
+    },
+    {
+     "t": "Đồng tử méo, nhọn về phía vết rách?",
+     "c": [
+      "chan-thuong-mat:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tổ chức trong mắt đang thoát ra: không làm nghiệm pháp Seidel, không đè lên mắt",
+         "c": [
+          "chan-thuong-mat:a13",
+          "chan-thuong-mat:a17",
+          "chan-thuong-mat:a19"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Cắt lớp vi tính",
+         "c": [
+          "chan-thuong-mat:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Lồi mắt, đau dữ dội?",
+         "c": [
+          "chan-thuong-mat:a14"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nghĩ tới tụ máu sau nhãn cầu",
+             "c": [
+              "chan-thuong-mat:a14"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Đau dai dẳng, giảm thị lực: vẫn nghĩ tới tổn thương nhãn cầu",
+             "c": [
+              "chan-thuong-mat:a12"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bỏng hóa chất là cấp cứu đặc biệt",
+     "c": [
+      "chan-thuong-mat:vb0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tổn thương không phù hợp lời kể: tìm dấu hiệu bạo hành",
+     "c": [
+      "chan-thuong-mat:a32"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

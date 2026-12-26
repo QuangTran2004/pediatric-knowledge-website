@@ -113,6 +113,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-rsv:f1",
+   "section": "pathophysiology",
+   "text": "Khò khè, bẫy khí",
+   "doc": "pmid-29083623",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-rsv:a3",
    "section": "pathophysiology",
    "text": "Virus lây qua giọt bắn, thời gian ủ bệnh 2–8 ngày.",
@@ -244,5 +252,208 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "RSV làm tắc đường thở nhỏ",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Giọt bắn có RSV, vào qua mũi họng hoặc kết mạc",
+     "c": [
+      "nhiem-rsv:a3",
+      "nhiem-rsv:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Virus nhiễm vào tế bào biểu mô có lông chuyển",
+     "c": [
+      "nhiem-rsv:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Biểu mô hoại tử",
+     "c": [
+      "nhiem-rsv:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Chất nhầy, mảnh vụn tế bào, phù nề làm tắc đường thở nhỏ",
+     "c": [
+      "nhiem-rsv:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Khò khè, bẫy khí",
+     "c": [
+      "nhiem-rsv:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chảy mũi, ngạt mũi, ho",
+     "c": [
+      "nhiem-rsv:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Viêm tiểu phế quản ở trẻ dưới 2 tuổi",
+     "c": [
+      "nhiem-rsv:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Ngừng thở ở nhũ nhi nhỏ, suy hô hấp cấp",
+     "c": [
+      "nhiem-rsv:a14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cell",
+     "t": "Đáp ứng viêm thiên về Th2",
+     "c": [
+      "nhiem-rsv:a6"
+     ],
+     "guess": true
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Khò khè tái diễn, hen về sau",
+     "c": [
+      "nhiem-rsv:a6"
+     ],
+     "guess": true
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "i",
+     "how": "maybe"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "maybe"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận nhũ nhi nhiễm RSV",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chẩn đoán chủ yếu dựa vào lâm sàng",
+     "c": [
+      "nhiem-rsv:a9"
+     ]
+    },
+    {
+     "t": "RT-PCR nhạy nhất; test nhanh kháng nguyên nhạy 80–90% ở nhũ nhi",
+     "c": [
+      "nhiem-rsv:a10"
+     ]
+    },
+    {
+     "t": "Đẻ non hoặc có bệnh tim phổi mạn tính?",
+     "c": [
+      "nhiem-rsv:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hay tiến triển thành viêm tiểu phế quản",
+         "c": [
+          "nhiem-rsv:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, trẻ nhẹ",
+       "c": [
+        "nhiem-rsv:a12"
+       ],
+       "then": [
+        {
+         "t": "Theo dõi và chăm sóc tại nhà",
+         "c": [
+          "nhiem-rsv:a12"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng thường quy giãn phế quản, muối ưu trương, kháng sinh",
+     "c": [
+      "nhiem-rsv:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

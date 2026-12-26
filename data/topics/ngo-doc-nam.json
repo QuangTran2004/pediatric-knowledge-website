@@ -168,6 +168,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-nam:f1",
+   "section": "pathophysiology",
+   "text": "Nấm chứa muscarin",
+   "doc": "pmid-30725796",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-nam:f2",
+   "section": "pathophysiology",
+   "text": "Trong 30 phút: đau bụng, tiết nước bọt, co thắt phế quản, nhịp chậm",
+   "doc": "pmid-30725796",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-nam:f3",
+   "section": "pathophysiology",
+   "text": "Nấm chứa psilocybin",
+   "doc": "pmid-30725796",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-nam:f4",
+   "section": "pathophysiology",
+   "text": "Kích thích thụ thể serotonin",
+   "doc": "pmid-30725796",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-nam:f5",
+   "section": "pathophysiology",
+   "text": "Ảo giác",
+   "doc": "pmid-30725796",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-nam:a2",
    "section": "pathophysiology",
    "text": "Biểu hiện khác nhau tùy loài nấm và độc tố.",
@@ -281,5 +321,253 @@
    "to": 150
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mỗi loại độc tố nấm gây một bệnh cảnh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nấm tán trắng, nấm trắng hình nón có amatoxin",
+     "c": [
+      "ngo-doc-nam:vn21"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Amatoxin bền với nhiệt, nấu chín vẫn độc",
+     "c": [
+      "ngo-doc-nam:a4",
+      "ngo-doc-nam:vn22"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Ức chế RNA polymerase II, ngừng tổng hợp protein",
+     "c": [
+      "ngo-doc-nam:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hoại tử trung tâm tiểu thùy gan",
+     "c": [
+      "ngo-doc-nam:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Suy gan cấp, tổn thương thận cấp, hạ đường huyết, rối loạn đông máu",
+     "c": [
+      "ngo-doc-nam:a14"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Nấm chứa muscarin",
+     "c": [
+      "ngo-doc-nam:f1"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Trong 30 phút: đau bụng, tiết nước bọt, co thắt phế quản, nhịp chậm",
+     "c": [
+      "ngo-doc-nam:f2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cause",
+     "t": "Nấm chứa psilocybin",
+     "c": [
+      "ngo-doc-nam:f3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cell",
+     "t": "Kích thích thụ thể serotonin",
+     "c": [
+      "ngo-doc-nam:f4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Ảo giác",
+     "c": [
+      "ngo-doc-nam:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ ăn phải nấm lạ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi đặc điểm nấm, lượng ăn, thời điểm có triệu chứng, người cùng ăn",
+     "c": [
+      "ngo-doc-nam:a5"
+     ]
+    },
+    {
+     "t": "Chỉ cần ăn một mũ nấm cũng có thể chết người",
+     "c": [
+      "ngo-doc-nam:vn23"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nghi nấm độc với gan?",
+     "c": [
+      "ngo-doc-nam:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "AST, ALT, bilirubin, INR; amatoxin diễn biến qua ba giai đoạn",
+         "c": [
+          "ngo-doc-nam:a8",
+          "ngo-doc-nam:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đa số chỉ buồn nôn, nôn, đau quặn bụng",
+         "c": [
+          "ngo-doc-nam:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt viêm dạ dày – ruột, viêm gan virus, quá liều paracetamol",
+     "c": [
+      "ngo-doc-nam:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí ngộ độc nấm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bù dịch, chống nôn, điều chỉnh điện giải",
+     "c": [
+      "ngo-doc-nam:a11"
+     ]
+    },
+    {
+     "t": "Nghi amatoxin?",
+     "c": [
+      "ngo-doc-nam:a12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hai đường truyền lớn, đưa đường huyết về bình thường",
+         "c": [
+          "ngo-doc-nam:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị chủ yếu là hỗ trợ",
+         "c": [
+          "ngo-doc-nam:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Than hoạt có thể có ích, tùy thời điểm ăn nấm",
+     "c": [
+      "ngo-doc-nam:a13"
+     ]
+    },
+    {
+     "t": "Chỉ một mũ nấm cũng có thể chết người",
+     "c": [
+      "ngo-doc-nam:vn23"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

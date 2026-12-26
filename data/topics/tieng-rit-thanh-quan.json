@@ -31,6 +31,62 @@
    "doc": "pmid-30252251",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieng-rit-thanh-quan:f1",
+   "section": "workup",
+   "text": "Tắc nghẽn ở ngoài lồng ngực gây thở rít thì hít vào",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieng-rit-thanh-quan:f2",
+   "section": "workup",
+   "text": "Tắc nghẽn trong lồng ngực gây thở rít thì thở ra",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieng-rit-thanh-quan:f3",
+   "section": "workup",
+   "text": "Triệu chứng của nguyên nhân cấp tính thường xuất hiện trong vài phút đến vài giờ, cũng có thể trong vài ngày",
+   "doc": "pmid-30252251",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieng-rit-thanh-quan:f4",
+   "section": "workup",
+   "text": "Thở rít mạn tính do bất thường bẩm sinh hoặc mắc phải, có thể kéo dài nhiều tuần",
+   "doc": "pmid-30252251",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieng-rit-thanh-quan:f5",
+   "section": "workup",
+   "text": "Mềm sụn thanh quản, viêm thanh khí phế quản, áp xe thành sau họng, viêm nắp thanh quản",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieng-rit-thanh-quan:f6",
+   "section": "workup",
+   "text": "Hay do bệnh bẩm sinh",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieng-rit-thanh-quan:f7",
+   "section": "workup",
+   "text": "Cấp tính: có thể tiến triển rất nhanh",
+   "doc": "pmid-30252251",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "relations": [
@@ -53,5 +109,116 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ thở rít",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá nhanh đường thở và gắng sức hô hấp trước",
+     "c": [
+      "kho-tho-thanh-quan:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thở rít ở thì nào?",
+     "c": [
+      "tieng-rit-thanh-quan:f1",
+      "tieng-rit-thanh-quan:f2"
+     ],
+     "if": [
+      {
+       "a": "Hít vào",
+       "c": [
+        "tieng-rit-thanh-quan:f1"
+       ],
+       "then": [
+        {
+         "t": "Hẹp ở ngoài lồng ngực",
+         "c": [
+          "tieng-rit-thanh-quan:f1"
+         ]
+        },
+        {
+         "t": "Mềm sụn thanh quản, viêm thanh khí phế quản, áp xe thành sau họng, viêm nắp thanh quản",
+         "c": [
+          "tieng-rit-thanh-quan:f5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thở ra",
+       "c": [
+        "tieng-rit-thanh-quan:f2"
+       ],
+       "then": [
+        {
+         "t": "Hẹp trong lồng ngực",
+         "c": [
+          "tieng-rit-thanh-quan:f2"
+         ]
+        },
+        {
+         "t": "Hay do bệnh bẩm sinh",
+         "c": [
+          "tieng-rit-thanh-quan:f6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mới xuất hiện hay kéo dài?",
+     "c": [
+      "tieng-rit-thanh-quan:f3",
+      "tieng-rit-thanh-quan:f4"
+     ],
+     "if": [
+      {
+       "a": "Trong vài phút đến vài giờ, có khi vài ngày",
+       "c": [
+        "tieng-rit-thanh-quan:f3"
+       ],
+       "then": [
+        {
+         "t": "Cấp tính: có thể tiến triển rất nhanh",
+         "c": [
+          "tieng-rit-thanh-quan:f7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Kéo dài nhiều tuần",
+       "c": [
+        "tieng-rit-thanh-quan:f4"
+       ],
+       "then": [
+        {
+         "t": "Bất thường bẩm sinh hoặc mắc phải",
+         "c": [
+          "tieng-rit-thanh-quan:f4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tiếng rít nhỏ đi trong khi lâm sàng xấu đi: có thể sắp tắc đường thở",
+     "c": [
+      "viem-thanh-khi-phe-quan:warn.rch"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

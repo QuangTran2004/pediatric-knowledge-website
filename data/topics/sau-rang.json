@@ -115,6 +115,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "sau-rang:f1",
+   "section": "pathophysiology",
+   "text": "Ăn đường thường xuyên",
+   "doc": "pmid-31869163",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sau-rang:f2",
+   "section": "pathophysiology",
+   "text": "Ăn đường thường xuyên làm hệ vi khuẩn mảng bám chuyển sang nhóm sinh acid và chịu acid",
+   "doc": "pmid-31869163",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sau-rang:f3",
+   "section": "pathophysiology",
+   "text": "Acid tích tụ, pH giảm",
+   "doc": "pmid-31869163",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sau-rang:f4",
+   "section": "pathophysiology",
+   "text": "pH giảm làm lớp bề mặt của răng mất khoáng",
+   "doc": "pmid-31869163",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sau-rang:f5",
+   "section": "pathophysiology",
+   "text": "Men răng xốp dần, acid đi sâu vào trong",
+   "doc": "pmid-31869163",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sau-rang:f6",
+   "section": "pathophysiology",
+   "text": "Đốm trắng có thể dừng lại hoặc hồi phục nếu thay đổi thói quen và phòng bệnh",
+   "doc": "pmid-31869163",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sau-rang:f7",
+   "section": "pathophysiology",
+   "text": "Lỗ nhỏ trên men răng",
+   "doc": "pmid-31869163",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sau-rang:f8",
+   "section": "pathophysiology",
+   "text": "Thiếu fluorid",
+   "doc": "pmid-31869163",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "sau-rang:a3",
    "section": "pathophysiology",
    "text": "Vi khuẩn thường gặp là Streptococcus mutans, Streptococcus sobrinus và Lactobacillus.",
@@ -251,5 +315,200 @@
    "to": 27
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mảng bám, acid và quá trình mất khoáng của răng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn đường thường xuyên",
+     "c": [
+      "sau-rang:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Mảng bám nhiều vi khuẩn sinh acid, như Streptococcus mutans",
+     "c": [
+      "sau-rang:a3",
+      "sau-rang:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Acid tích tụ, pH giảm",
+     "c": [
+      "sau-rang:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Men răng mất khoáng, xốp dần",
+     "c": [
+      "sau-rang:f4",
+      "sau-rang:f5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đốm trắng: còn có thể dừng hoặc hồi phục",
+     "c": [
+      "sau-rang:a4",
+      "sau-rang:f6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Lỗ nhỏ trên men răng",
+     "c": [
+      "sau-rang:f7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đau, khó ăn",
+     "c": [
+      "sau-rang:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm quanh cuống, áp xe, viêm mô tế bào",
+     "c": [
+      "sau-rang:a12"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cause",
+     "t": "Thiếu fluorid",
+     "c": [
+      "sau-rang:f8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "d",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo giai đoạn sâu răng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khám bằng mắt và thám châm; X-quang trong miệng giúp phát hiện",
+     "c": [
+      "sau-rang:a7",
+      "sau-rang:a8"
+     ]
+    },
+    {
+     "t": "Đã có lỗ sâu?",
+     "c": [
+      "sau-rang:vb58",
+      "sau-rang:vb59"
+     ],
+     "if": [
+      {
+       "a": "Chưa, chỉ đốm trắng",
+       "c": [
+        "sau-rang:a4"
+       ],
+       "then": [
+        {
+         "t": "Tái khoáng, loại mảng bám, trám bít",
+         "c": [
+          "sau-rang:a10",
+          "sau-rang:vb58"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Đã có lỗ sâu",
+       "c": [
+        "sau-rang:vb59"
+       ],
+       "then": [
+        {
+         "t": "Lấy bỏ mô nhiễm khuẩn, bảo vệ tủy, hàn phục hồi",
+         "c": [
+          "sau-rang:vb59"
+         ]
+        },
+        {
+         "t": "Ưu tiên chụp thép không gỉ làm sẵn",
+         "c": [
+          "sau-rang:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt nhiễm fluor, sinh men bất toàn, sinh ngà bất toàn",
+     "c": [
+      "sau-rang:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

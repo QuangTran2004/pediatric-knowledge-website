@@ -637,5 +637,94 @@
    "to": 155
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ yếu cơ kèm ban da",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khó mặc quần áo, chải tóc, leo cầu thang",
+     "c": [
+      "viem-da-co:a6"
+     ]
+    },
+    {
+     "t": "Sẩn Gottron, ban tím quanh mắt",
+     "c": [
+      "viem-da-co:vnd14_15",
+      "viem-da-co:ab09692"
+     ]
+    },
+    {
+     "t": "CK tăng?",
+     "c": [
+      "viem-da-co:a8"
+     ],
+     "if": [
+      {
+       "a": "Có (75–85%)",
+       "then": [
+        {
+         "t": "Có thể tăng trước khi yếu cơ",
+         "c": [
+          "viem-da-co:a8",
+          "viem-da-co:vnd14_50"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không loại trừ bệnh: có thể bình thường lúc đầu",
+         "c": [
+          "viem-da-co:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt lupus, loạn dưỡng cơ, vảy nến",
+     "c": [
+      "viem-da-co:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Corticosteroid toàn thân là điều trị chính",
+     "c": [
+      "viem-da-co:a10"
+     ]
+    },
+    {
+     "t": "Có tổn thương tiêu hóa: ưu tiên đường tĩnh mạch",
+     "c": [
+      "viem-da-co:a11"
+     ]
+    },
+    {
+     "t": "Nguy cơ loãng xương cao",
+     "c": [
+      "viem-da-co:a12"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

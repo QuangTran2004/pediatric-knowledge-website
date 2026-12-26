@@ -252,5 +252,108 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có bộ phận sinh dục không điển hình",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi gia đình: vô kinh, vô sinh, tử vong sơ sinh",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:a4"
+     ]
+    },
+    {
+     "t": "Không sờ thấy khối ở bẹn?",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:a7"
+     ],
+     "if": [
+      {
+       "a": "Đúng",
+       "then": [
+        {
+         "t": "Đo 17-hydroxyprogesteron: nghĩ tới tăng sản thượng thận bẩm sinh",
+         "c": [
+          "roi-loan-phat-trien-gioi-tinh:a7",
+          "roi-loan-phat-trien-gioi-tinh:a15"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Có thể vào cơn suy thượng thận cấp kèm mất muối",
+         "c": [
+          "roi-loan-phat-trien-gioi-tinh:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Sờ thấy",
+       "then": [
+        {
+         "t": "Nhiễm sắc thể đồ",
+         "c": [
+          "roi-loan-phat-trien-gioi-tinh:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhiễm sắc thể đồ?",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:a8"
+     ],
+     "if": [
+      {
+       "a": "46,XX",
+       "then": [
+        {
+         "t": "Nhóm 46,XX",
+         "c": [
+          "roi-loan-phat-trien-gioi-tinh:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "46,XY",
+       "then": [
+        {
+         "t": "Nhóm 46,XY",
+         "c": [
+          "roi-loan-phat-trien-gioi-tinh:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hỗn hợp",
+       "then": [
+        {
+         "t": "Nhóm nhiễm sắc thể hỗn hợp",
+         "c": [
+          "roi-loan-phat-trien-gioi-tinh:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thường khuyên hoãn phẫu thuật tới khi trẻ đủ lớn",
+     "c": [
+      "roi-loan-phat-trien-gioi-tinh:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -304,5 +304,270 @@
    "to": 132
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận còi xương không đáp ứng vitamin D",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chân cong, vòng cổ tay, chuỗi hạt sườn, chậm vận động",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a11",
+      "coi-xuong-khang-vitamin-d:a12",
+      "coi-xuong-khang-vitamin-d:a13"
+     ]
+    },
+    {
+     "t": "Calci, phosphat máu và niệu, PTH, 25-hydroxyvitamin D, phosphatase kiềm",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a6"
+     ]
+    },
+    {
+     "t": "X-quang không phân biệt được với còi xương dinh dưỡng",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a7"
+     ]
+    },
+    {
+     "t": "Calci và PTH bình thường, phospho giảm?",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a17"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thể hạ phosphat máu liên kết X",
+         "c": [
+          "coi-xuong-khang-vitamin-d:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Calcitriol máu?",
+         "c": [
+          "coi-xuong-khang-vitamin-d:a16"
+         ],
+         "if": [
+          {
+           "a": "Giảm",
+           "then": [
+            {
+             "t": "Typ 1A hoặc 1B",
+             "c": [
+              "coi-xuong-khang-vitamin-d:a16"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Tăng",
+           "then": [
+            {
+             "t": "Typ 2",
+             "c": [
+              "coi-xuong-khang-vitamin-d:a16"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a18",
+      "coi-xuong-khang-vitamin-d:a19",
+      "coi-xuong-khang-vitamin-d:a20"
+     ],
+     "if": [
+      {
+       "a": "Typ 1A",
+       "c": [
+        "coi-xuong-khang-vitamin-d:a18"
+       ],
+       "then": [
+        {
+         "t": "Calcitriol kèm calci nguyên tố",
+         "c": [
+          "coi-xuong-khang-vitamin-d:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Typ 2",
+       "c": [
+        "coi-xuong-khang-vitamin-d:a19"
+       ],
+       "then": [
+        {
+         "t": "Không có điều trị đặc hiệu; calcitriol và calci liều cao",
+         "c": [
+          "coi-xuong-khang-vitamin-d:a19"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hạ phosphat máu liên kết X",
+       "c": [
+        "coi-xuong-khang-vitamin-d:a20"
+       ],
+       "then": [
+        {
+         "t": "Burosumab đã được phê duyệt ở Hoa Kỳ",
+         "c": [
+          "coi-xuong-khang-vitamin-d:a20"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi tăng calci máu, tăng calci niệu, vôi hóa thận",
+     "c": [
+      "coi-xuong-khang-vitamin-d:vc64"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao vitamin D thông thường không đủ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Gen CYP27B1, CYP2R1 (typ 1) hoặc VDR (typ 2)",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a9"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Gen PHEX (thể liên kết X)",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a10"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phụ thuộc vitamin D",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Hạ phosphat máu",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a2",
+      "coi-xuong-khang-vitamin-d:a17"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Khoáng hóa xương kém",
+     "c": [
+      "coi-xuong-khang-vitamin-d:ab59561"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chân cong, vòng cổ tay, chuỗi hạt sườn",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a11",
+      "coi-xuong-khang-vitamin-d:a12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Giảm trương lực cơ, chậm vận động",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a13"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Thấp lùn ở 50–85% trẻ",
+     "c": [
+      "coi-xuong-khang-vitamin-d:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

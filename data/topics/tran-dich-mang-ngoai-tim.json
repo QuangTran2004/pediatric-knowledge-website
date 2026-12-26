@@ -136,6 +136,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tran-dich-mang-ngoai-tim:f1",
+   "section": "pathophysiology",
+   "text": "Dịch tích trong khoang màng ngoài tim",
+   "doc": "pmid-28613741",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:f2",
+   "section": "pathophysiology",
+   "text": "Dịch làm tăng áp lực trong túi màng ngoài tim, ép tim, nhất là tim phải",
+   "doc": "pmid-28613741",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:f3",
+   "section": "pathophysiology",
+   "text": "Tim phải kém đổ đầy, ứ máu tĩnh mạch",
+   "doc": "pmid-28613741",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:f4",
+   "section": "pathophysiology",
+   "text": "Thất trái kém đổ đầy, giảm thể tích tống máu",
+   "doc": "pmid-28613741",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:f5",
+   "section": "pathophysiology",
+   "text": "Giao cảm bù: tim nhanh, tăng co bóp",
+   "doc": "pmid-28613741",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-dich-mang-ngoai-tim:f6",
+   "section": "pathophysiology",
+   "text": "Huyết áp và cung lượng tim giảm",
+   "doc": "pmid-28613741",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tran-dich-mang-ngoai-tim:a3",
    "section": "pathophysiology",
    "text": "Màng ngoài tim ít giãn; tích dịch nhanh có thể gây ép tim.",
@@ -457,7 +505,201 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ tràn dịch màng ngoài tim tới ép tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Tích dịch chậm: màng ngoài tim có thời gian giãn ra nên ép tim xuất hiện muộn hơn.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Sau mổ tim, u, bệnh thận, nhiễm trùng, tự miễn",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a11",
+      "tran-dich-mang-ngoai-tim:a1",
+      "tran-dich-mang-ngoai-tim:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Dịch tích trong khoang màng ngoài tim",
+     "c": [
+      "tran-dich-mang-ngoai-tim:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Màng ngoài tim ít giãn: áp lực tăng, tim bị ép",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a3",
+      "tran-dich-mang-ngoai-tim:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tim phải kém đổ đầy, ứ máu tĩnh mạch",
+     "c": [
+      "tran-dich-mang-ngoai-tim:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thất trái kém đổ đầy, giảm thể tích tống máu",
+     "c": [
+      "tran-dich-mang-ngoai-tim:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Giao cảm bù: tim nhanh, tăng co bóp",
+     "c": [
+      "tran-dich-mang-ngoai-tim:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tĩnh mạch cổ nổi, tiếng tim mờ",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a14"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Mạch đảo",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a15"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Huyết áp và cung lượng tim giảm",
+     "c": [
+      "tran-dich-mang-ngoai-tim:f6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi tràn dịch màng ngoài tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ em hay biểu hiện hô hấp, sốt, phù; đau ngực chỉ 3,3%",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a13"
+     ]
+    },
+    {
+     "t": "Ngừng tim, tụt huyết áp hoặc nhịp nhanh không rõ nguyên nhân?",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a16"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới ép tim",
+         "c": [
+          "tran-dich-mang-ngoai-tim:a16"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Tìm mạch đảo; tam chứng Beck chỉ gặp ở số ít",
+         "c": [
+          "tran-dich-mang-ngoai-tim:a15",
+          "tran-dich-mang-ngoai-tim:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "X-quang và điện tim có thể bình thường",
+         "c": [
+          "tran-dich-mang-ngoai-tim:a5",
+          "tran-dich-mang-ngoai-tim:a18"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm tim là phương pháp chính",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a17"
+     ]
+    },
+    {
+     "t": "Sơ sinh có ống thông trung tâm đột ngột xấu đi: siêu âm tim",
+     "c": [
+      "tran-dich-mang-ngoai-tim:a10"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -271,6 +271,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-hau:f7",
+   "section": "pathophysiology",
+   "text": "Tiểu phần B gắn thụ thể, đưa độc tố vào tế bào",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f8",
+   "section": "pathophysiology",
+   "text": "Tiểu phần A bất hoạt yếu tố kéo dài 2, ngừng tổng hợp protein",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f9",
+   "section": "pathophysiology",
+   "text": "Hoại tử tại chỗ",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f10",
+   "section": "pathophysiology",
+   "text": "Tắc đường thở",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f11",
+   "section": "pathophysiology",
+   "text": "Độc tố theo bạch huyết và máu",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f12",
+   "section": "pathophysiology",
+   "text": "Viêm cơ tim, rối loạn dẫn truyền",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f13",
+   "section": "pathophysiology",
+   "text": "Liệt thần kinh sọ, thần kinh ngoại biên",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-hau:f14",
+   "section": "pathophysiology",
+   "text": "Tổn thương thận",
+   "doc": "pmid-32809746",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-hau:a2",
    "section": "pathophysiology",
    "text": "Biểu hiện do nhiễm trùng tại chỗ và do ngoại độc tố.",
@@ -512,7 +576,210 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế tác dụng của độc tố bạch hầu",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Corynebacterium diphtheriae lây qua giọt bắn",
+     "c": [
+      "bach-hau:ab97460",
+      "bach-hau:ab974657"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thể thực khuẩn mang gen tox làm vi khuẩn tiết độc tố",
+     "c": [
+      "bach-hau:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tiểu phần B gắn thụ thể, đưa độc tố vào tế bào",
+     "c": [
+      "bach-hau:f7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tiểu phần A bất hoạt yếu tố kéo dài 2, ngừng tổng hợp protein",
+     "c": [
+      "bach-hau:f8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hoại tử tại chỗ",
+     "c": [
+      "bach-hau:f9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Giả mạc dày, xám, dính chặt",
+     "c": [
+      "bach-hau:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tắc đường thở",
+     "c": [
+      "bach-hau:f10"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Độc tố theo bạch huyết và máu",
+     "c": [
+      "bach-hau:f11"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Viêm cơ tim, rối loạn dẫn truyền",
+     "c": [
+      "bach-hau:f12"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Liệt thần kinh sọ, thần kinh ngoại biên",
+     "c": [
+      "bach-hau:f13"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Tổn thương thận",
+     "c": [
+      "bach-hau:f14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau họng có giả mạc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi tiêm chủng, đi tới vùng lưu hành",
+     "c": [
+      "bach-hau:a6"
+     ]
+    },
+    {
+     "t": "Giả mạc trắng ngà hoặc xám, dày, dính chặt?",
+     "c": [
+      "bach-hau:case.byt",
+      "bach-hau:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ca nghi ngờ bạch hầu",
+         "c": [
+          "bach-hau:case.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Lấy mẫu trước khi dùng kháng sinh",
+         "c": [
+          "bach-hau:sample.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt nhiễm khuẩn hô hấp trên khác",
+         "c": [
+          "bach-hau:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

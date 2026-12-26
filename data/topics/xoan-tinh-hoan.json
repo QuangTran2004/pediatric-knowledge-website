@@ -117,6 +117,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xoan-tinh-hoan:f1",
+   "section": "pathophysiology",
+   "text": "Dưới 8 giờ còn có thể cứu, sau 24 giờ hiếm khi",
+   "doc": "pmid-28846325",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xoan-tinh-hoan:a5",
    "section": "pathophysiology",
    "text": "Khi tinh hoàn xoắn quanh thừng tinh, máu tĩnh mạch bị ngừng trước, gây ứ máu và thiếu máu.",
@@ -313,7 +321,199 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Xoắn thừng tinh cắt máu nuôi tinh hoàn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bất thường bẩm sinh của ống phúc tinh mạc",
+     "c": [
+      "xoan-tinh-hoan:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Sơ sinh: xoắn ngoài tinh mạc",
+     "c": [
+      "xoan-tinh-hoan:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tinh hoàn xoắn quanh thừng tinh",
+     "c": [
+      "xoan-tinh-hoan:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tĩnh mạch ngừng trước: ứ máu, thiếu máu",
+     "c": [
+      "xoan-tinh-hoan:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Xoắn thêm: động mạch tắc",
+     "c": [
+      "xoan-tinh-hoan:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau bìu một bên đột ngột, nôn",
+     "c": [
+      "xoan-tinh-hoan:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Có thể chỉ đau bụng dưới, đau bẹn",
+     "c": [
+      "xoan-tinh-hoan:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Dưới 8 giờ còn có thể cứu, sau 24 giờ hiếm khi",
+     "c": [
+      "xoan-tinh-hoan:f1"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Hoại tử, mất tinh hoàn",
+     "c": [
+      "xoan-tinh-hoan:a6",
+      "xoan-tinh-hoan:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau bìu cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghi ngờ là hội chẩn ngoại ngay",
+     "c": [
+      "xoan-tinh-hoan:rkacu0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Trẻ có thể chỉ kêu đau bụng dưới hoặc bẹn",
+     "c": [
+      "xoan-tinh-hoan:a8"
+     ]
+    },
+    {
+     "t": "Điểm TWIST?",
+     "c": [
+      "xoan-tinh-hoan:a10",
+      "xoan-tinh-hoan:a11"
+     ],
+     "if": [
+      {
+       "a": "Cao",
+       "then": [
+        {
+         "t": "Có thể mổ ngay, không cần siêu âm",
+         "c": [
+          "xoan-tinh-hoan:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Thấp",
+       "then": [
+        {
+         "t": "Siêu âm, sau khi đã khám ngoại",
+         "c": [
+          "xoan-tinh-hoan:a11",
+          "xoan-tinh-hoan:rkacu1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm không hoàn hảo, nhất là ở trẻ rất nhỏ",
+     "c": [
+      "xoan-tinh-hoan:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bầm tím bìu ở nhũ nhi: nghĩ đến bạo hành",
+     "c": [
+      "xoan-tinh-hoan:rkacu2"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

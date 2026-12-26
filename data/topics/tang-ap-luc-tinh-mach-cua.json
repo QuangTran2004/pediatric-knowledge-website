@@ -121,6 +121,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-ap-luc-tinh-mach-cua:f1",
+   "section": "pathophysiology",
+   "text": "Trong gan: tế bào sao hoạt hóa, xơ hóa, nốt tân tạo",
+   "doc": "pmid-29939540",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-tinh-mach-cua:f2",
+   "section": "pathophysiology",
+   "text": "Tăng sức cản, tăng áp lực tĩnh mạch cửa",
+   "doc": "pmid-29939540",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-ap-luc-tinh-mach-cua:a2",
    "section": "pathophysiology",
    "text": "Tĩnh mạch cửa do tĩnh mạch mạc treo tràng trên và tĩnh mạch lách hợp thành, dẫn máu từ lách, tụy và ống tiêu hóa về gan.",
@@ -230,5 +246,192 @@
    "to": 309
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cản trở dòng máu tĩnh mạch cửa và các hậu quả",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Trước gan: huyết khối tĩnh mạch cửa",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:ab95409"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Trong gan: tế bào sao hoạt hóa, xơ hóa, nốt tân tạo",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Sau gan: viêm màng ngoài tim co thắt",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:ab95409"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng sức cản, tăng áp lực tĩnh mạch cửa",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Máu đi tắt qua tĩnh mạch quanh rốn",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Nổi tĩnh mạch thành bụng, cổ chướng",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:a3",
+      "tang-ap-luc-tinh-mach-cua:vc37"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Lách to, giảm tiểu cầu",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:vc37"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Giãn tĩnh mạch",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Vỡ giãn tĩnh mạch: nôn ra máu",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận và xử trí tăng áp lực tĩnh mạch cửa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lách to, tuần hoàn bàng hệ, cổ chướng, giảm tiểu cầu",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:vc37"
+     ]
+    },
+    {
+     "t": "Công thức máu, thời gian prothrombin, albumin",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:a6",
+      "tang-ap-luc-tinh-mach-cua:a7"
+     ]
+    },
+    {
+     "t": "Nôn ra máu?",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Vỡ giãn tĩnh mạch: tiêm xơ hoặc thắt qua nội soi khi huyết động ổn định",
+         "c": [
+          "tang-ap-luc-tinh-mach-cua:a5",
+          "tang-ap-luc-tinh-mach-cua:vc49"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thuốc chẹn beta không chọn lọc giúp phòng chảy máu",
+         "c": [
+          "tang-ap-luc-tinh-mach-cua:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm nguyên nhân có thể hồi phục; phân biệt Budd-Chiari, viêm màng ngoài tim co thắt",
+     "c": [
+      "tang-ap-luc-tinh-mach-cua:a9",
+      "tang-ap-luc-tinh-mach-cua:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -641,7 +641,70 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá đau ở trẻ sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trong vòng 1 giờ sau nhập viện và mỗi khi nghi trẻ đau",
+     "c": [
+      "dau-o-tre-em:a4"
+     ]
+    },
+    {
+     "t": "Dùng NIPS, PIPP-R hoặc N-PASS",
+     "c": [
+      "dau-o-tre-em:vn42_14_15"
+     ]
+    },
+    {
+     "t": "Điểm NIPS?",
+     "c": [
+      "dau-o-tre-em:a5"
+     ],
+     "if": [
+      {
+       "a": "0–2",
+       "then": [
+        {
+         "t": "Không đau hoặc đau nhẹ",
+         "c": [
+          "dau-o-tre-em:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "3–4",
+       "then": [
+        {
+         "t": "Đau vừa",
+         "c": [
+          "dau-o-tre-em:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 4",
+       "then": [
+        {
+         "t": "Đau nặng",
+         "c": [
+          "dau-o-tre-em:a5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

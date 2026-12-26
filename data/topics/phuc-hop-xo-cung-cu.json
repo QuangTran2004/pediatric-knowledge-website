@@ -866,7 +866,233 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có dát giảm sắc tố và co giật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Co giật tới 90%, thường trước 3 tuổi; dát giảm sắc tố khoảng 90%",
+     "c": [
+      "phuc-hop-xo-cung-cu:a8",
+      "phuc-hop-xo-cung-cu:a9"
+     ]
+    },
+    {
+     "t": "Hai tiêu chuẩn chính, hoặc một chính và từ hai phụ?",
+     "c": [
+      "phuc-hop-xo-cung-cu:ab13992"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đủ chẩn đoán; không bắt buộc xét nghiệm gen",
+         "c": [
+          "phuc-hop-xo-cung-cu:ab13992",
+          "phuc-hop-xo-cung-cu:a11"
+         ]
+        },
+        {
+         "t": "Theo dõi suốt đời, chụp định kỳ mỗi 1–3 năm",
+         "c": [
+          "phuc-hop-xo-cung-cu:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt u xơ thần kinh typ 1",
+         "c": [
+          "phuc-hop-xo-cung-cu:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo biểu hiện",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vấn đề chính?",
+     "c": [
+      "phuc-hop-xo-cung-cu:a13",
+      "phuc-hop-xo-cung-cu:a17",
+      "phuc-hop-xo-cung-cu:ab13996"
+     ],
+     "if": [
+      {
+       "a": "Cơn co thắt ở nhũ nhi",
+       "c": [
+        "phuc-hop-xo-cung-cu:a13"
+       ],
+       "then": [
+        {
+         "t": "Vigabatrin",
+         "c": [
+          "phuc-hop-xo-cung-cu:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Động kinh kháng thuốc",
+       "c": [
+        "phuc-hop-xo-cung-cu:a17"
+       ],
+       "then": [
+        {
+         "t": "Thêm thuốc ức chế mTOR; có thể cần phẫu thuật",
+         "c": [
+          "phuc-hop-xo-cung-cu:a17",
+          "phuc-hop-xo-cung-cu:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "U dưới màng não thất đang lớn, đe dọa tính mạng",
+       "c": [
+        "phuc-hop-xo-cung-cu:ab13996"
+       ],
+       "then": [
+        {
+         "t": "Phẫu thuật thần kinh",
+         "c": [
+          "phuc-hop-xo-cung-cu:ab13996"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ đột biến TSC tới hamartoma",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen TSC1 hoặc TSC2",
+     "c": [
+      "phuc-hop-xo-cung-cu:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu hamartin hoặc tuberin",
+     "c": [
+      "phuc-hop-xo-cung-cu:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đường mTOR không còn bị ức chế",
+     "c": [
+      "phuc-hop-xo-cung-cu:a6b"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Rối loạn phân chia và phát triển tế bào",
+     "c": [
+      "phuc-hop-xo-cung-cu:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hamartoma ở não, da, tim, thận, gan, phổi",
+     "c": [
+      "phuc-hop-xo-cung-cu:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Co giật tới 90%, thường trước 3 tuổi",
+     "c": [
+      "phuc-hop-xo-cung-cu:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Dát giảm sắc tố, u xơ mạch ở mặt, mảng da sần",
+     "c": [
+      "phuc-hop-xo-cung-cu:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "U cơ vân tim, thường tự thoái lui",
+     "c": [
+      "phuc-hop-xo-cung-cu:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

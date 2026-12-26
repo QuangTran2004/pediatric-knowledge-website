@@ -276,6 +276,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thuong-han:f10",
+   "section": "pathophysiology",
+   "text": "Vượt acid dạ dày, qua biểu mô ruột non",
+   "doc": "pmid-32491445",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thuong-han:f11",
+   "section": "pathophysiology",
+   "text": "Vào tế bào ruột, tế bào M trên mảng Peyer; ít gây viêm",
+   "doc": "pmid-32491445",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thuong-han:f12",
+   "section": "pathophysiology",
+   "text": "Vào máu lần đầu, trong 24 giờ, chưa có triệu chứng",
+   "doc": "pmid-32491445",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thuong-han:f13",
+   "section": "pathophysiology",
+   "text": "Sống trong đại thực bào, tế bào tua, bạch cầu",
+   "doc": "pmid-32491445",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thuong-han:f14",
+   "section": "pathophysiology",
+   "text": "Nằm trong tế bào nên tránh được kháng sinh ngoài tế bào",
+   "doc": "pmid-32491445",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thuong-han:f15",
+   "section": "pathophysiology",
+   "text": "Vào máu lần hai, kéo dài",
+   "doc": "pmid-32491445",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thuong-han:a3",
    "section": "pathophysiology",
    "text": "Cơ chế chưa được hiểu đầy đủ vì bệnh chỉ gặp ở người.",
@@ -479,7 +527,212 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường đi của vi khuẩn trong bệnh thương hàn",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "note": "Cơ chế chưa được hiểu đầy đủ vì bệnh chỉ gặp ở người.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thức ăn, nước nhiễm Salmonella Typhi, Paratyphi",
+     "c": [
+      "thuong-han:a2",
+      "thuong-han:ab14450"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vượt acid dạ dày, qua biểu mô ruột non",
+     "c": [
+      "thuong-han:f10"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Vào tế bào ruột, tế bào M trên mảng Peyer; ít gây viêm",
+     "c": [
+      "thuong-han:f11"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Vào máu lần đầu, trong 24 giờ, chưa có triệu chứng",
+     "c": [
+      "thuong-han:f12"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Sống trong đại thực bào, tế bào tua, bạch cầu",
+     "c": [
+      "thuong-han:f13"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Nằm trong tế bào nên tránh được kháng sinh ngoài tế bào",
+     "c": [
+      "thuong-han:f14"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Vào máu lần hai, kéo dài",
+     "c": [
+      "thuong-han:f15"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Sốt tăng dần theo bậc thang",
+     "c": [
+      "thuong-han:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Thực bào đơn nhân tăng sinh mạnh",
+     "c": [
+      "thuong-han:a4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Thủng ruột, xuất huyết tiêu hóa, sau 2–3 tuần",
+     "c": [
+      "thuong-han:vn65",
+      "thuong-han:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt tăng dần nghi thương hàn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt tăng dần theo bậc thang, cao về chiều tối",
+     "c": [
+      "thuong-han:a5"
+     ]
+    },
+    {
+     "t": "Bụng chướng, lách to, phân lỏng; trẻ em hay tiêu chảy, nôn",
+     "c": [
+      "thuong-han:vn43",
+      "thuong-han:a6"
+     ]
+    },
+    {
+     "t": "Đang trong tuần đầu?",
+     "c": [
+      "thuong-han:a7"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Khó khẳng định vì xét nghiệm kém nhạy",
+         "c": [
+          "thuong-han:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Dựa vào sốt hình cao nguyên và dấu hiệu tiêu hóa",
+         "c": [
+          "thuong-han:vn42",
+          "thuong-han:vn43"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dễ nhầm nhất với sốt rét",
+     "c": [
+      "thuong-han:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Dưới 5 tuổi: 41% tăng bạch cầu, 71% thiếu máu",
+     "c": [
+      "thuong-han:a8"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

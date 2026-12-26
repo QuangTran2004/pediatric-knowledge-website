@@ -100,6 +100,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "kho-khe-o-tre-nho:f1",
+   "section": "pathophysiology",
+   "text": "Hen: hẹp đường thở dưới",
+   "doc": "pmid-29494061",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-khe-o-tre-nho:f2",
+   "section": "pathophysiology",
+   "text": "Tắc rất nặng: gần như không có luồng khí, không còn khò khè",
+   "doc": "pmid-29494061",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "kho-khe-o-tre-nho:a5",
    "section": "pathophysiology",
    "text": "Tiếng khò khè sinh ra do thành đường thở hẹp rung lên khi luồng khí giảm tốc.",
@@ -252,5 +268,283 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tiếng khò khè sinh ra ở đâu và nói lên điều gì",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hen: hẹp đường thở dưới",
+     "c": [
+      "kho-khe-o-tre-nho:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Dị vật, suy tim, tổn thương làm hẹp đường thở",
+     "c": [
+      "kho-khe-o-tre-nho:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Từng đặt nội khí quản: hẹp khí quản, hạ thanh môn",
+     "c": [
+      "kho-khe-o-tre-nho:a10"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Lòng đường thở hẹp, luồng khí giảm tốc",
+     "c": [
+      "kho-khe-o-tre-nho:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thành đường thở rung",
+     "c": [
+      "kho-khe-o-tre-nho:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tiếng khò khè: cao độ và thời gian tương quan với mức tắc",
+     "c": [
+      "kho-khe-o-tre-nho:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Âm lượng không phản ánh mức nặng",
+     "c": [
+      "kho-khe-o-tre-nho:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tắc rất nặng: gần như không có luồng khí, không còn khò khè",
+     "c": [
+      "kho-khe-o-tre-nho:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhỏ khò khè",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ổn định đường thở, hô hấp, tuần hoàn trước",
+     "c": [
+      "kho-khe-o-tre-nho:a16"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Dấu hiệu dọa suy hô hấp?",
+     "c": [
+      "kho-khe-o-tre-nho:a17",
+      "kho-khe-o-tre-nho:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thông khí không xâm nhập hoặc đặt nội khí quản; tắc rất nặng thì không còn nghe khò khè",
+         "c": [
+          "kho-khe-o-tre-nho:a17",
+          "kho-khe-o-tre-nho:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt với thở rít, ran ngáy",
+         "c": [
+          "kho-khe-o-tre-nho:a13",
+          "kho-khe-o-tre-nho:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Gợi ý nguyên nhân?",
+     "c": [
+      "kho-khe-o-tre-nho:a19",
+      "kho-khe-o-tre-nho:a10",
+      "kho-khe-o-tre-nho:a12"
+     ],
+     "if": [
+      {
+       "a": "Phản vệ",
+       "c": [
+        "kho-khe-o-tre-nho:a19"
+       ],
+       "then": [
+        {
+         "t": "Adrenalin",
+         "c": [
+          "kho-khe-o-tre-nho:a19"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Từng đặt nội khí quản",
+       "c": [
+        "kho-khe-o-tre-nho:a10"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới hẹp khí quản, hẹp hạ thanh môn",
+         "c": [
+          "kho-khe-o-tre-nho:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nghi hen",
+       "c": [
+        "kho-khe-o-tre-nho:a12"
+       ],
+       "then": [
+        {
+         "t": "Đo chức năng hô hấp có dùng thuốc giãn phế quản",
+         "c": [
+          "kho-khe-o-tre-nho:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nghi dị vật",
+       "c": [
+        "kho-khe-o-tre-nho:a11"
+       ],
+       "then": [
+        {
+         "t": "X-quang ngực là thăm dò hình ảnh đầu tiên",
+         "c": [
+          "kho-khe-o-tre-nho:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "du-phong",
+   "kind": "TREATMENT",
+   "title": "Khi nào cần thuốc dự phòng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trong khi thăm dò: khí dung cường beta 2 tác dụng ngắn",
+     "c": [
+      "kho-khe-o-tre-nho:a18"
+     ]
+    },
+    {
+     "t": "Khò khè nhẹ, không thường xuyên, do virus?",
+     "c": [
+      "kho-khe-o-tre-nho:rkpre1"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Không cần thuốc dự phòng",
+         "c": [
+          "kho-khe-o-tre-nho:rkpre1"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Bị hen",
+       "c": [
+        "kho-khe-o-tre-nho:rkpre3"
+       ],
+       "then": [
+        {
+         "t": "Corticosteroid hít liều thấp qua buồng đệm, chỉnh theo đáp ứng",
+         "c": [
+          "kho-khe-o-tre-nho:rkpre3"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

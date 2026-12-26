@@ -237,6 +237,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-co-tim:f2",
+   "section": "pathophysiology",
+   "text": "Hồi phục hoàn toàn",
+   "doc": "pmid-28722877",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-co-tim:f3",
+   "section": "pathophysiology",
+   "text": "Viêm mạn, xơ hóa, tái cấu trúc",
+   "doc": "pmid-28722877",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-co-tim:f4",
+   "section": "pathophysiology",
+   "text": "Bệnh cơ tim giãn",
+   "doc": "pmid-28722877",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-co-tim:f5",
+   "section": "pathophysiology",
+   "text": "Pha ba: khỏi hoặc chuyển mạn",
+   "doc": "pmid-28722877",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-co-tim:a3",
    "section": "pathophysiology",
    "text": "Bệnh diễn biến theo ba pha.",
@@ -513,7 +545,225 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ba pha của viêm cơ tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus: coxsackie, echo, adeno; thuốc, độc chất",
+     "c": [
+      "viem-co-tim:etio.byt",
+      "viem-co-tim:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Biến thể gen liên quan bệnh cơ tim",
+     "c": [
+      "viem-co-tim:gene.rev"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Pha đầu: tổn thương cơ tim trực tiếp",
+     "c": [
+      "viem-co-tim:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Pha hai: cytokin, thâm nhiễm tế bào viêm",
+     "c": [
+      "viem-co-tim:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Kháng thể kháng tế bào cơ tim, tế bào T nhận nhầm kháng nguyên tim",
+     "c": [
+      "viem-co-tim:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Pha ba: khỏi hoặc chuyển mạn",
+     "c": [
+      "viem-co-tim:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Hồi phục hoàn toàn",
+     "c": [
+      "viem-co-tim:f2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Viêm mạn, xơ hóa, tái cấu trúc",
+     "c": [
+      "viem-co-tim:f3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Bệnh cơ tim giãn",
+     "c": [
+      "viem-co-tim:f4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Đau ngực, rối loạn nhịp, dấu hiệu suy tim",
+     "c": [
+      "viem-co-tim:a7"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Sốc tim, nhịp nhanh thất, rung thất",
+     "c": [
+      "viem-co-tim:pres.aha",
+      "viem-co-tim:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm cơ tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sau nhiễm virus: khó thở, vã mồ hôi, nôn, tiểu ít; nhịp nhanh, gan to",
+     "c": [
+      "viem-co-tim:sym.byt",
+      "viem-co-tim:sign.byt"
+     ]
+    },
+    {
+     "t": "Công thức máu, dấu ấn sinh học tim, điện tâm đồ, siêu âm tim",
+     "c": [
+      "viem-co-tim:a8"
+     ]
+    },
+    {
+     "t": "Huyết động ổn định?",
+     "c": [
+      "viem-co-tim:a9",
+      "viem-co-tim:warn.byt"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thể tối cấp: sốc tim, rối loạn nhịp nặng",
+         "c": [
+          "viem-co-tim:warn.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Trung tâm suy tim chuyên sâu",
+         "c": [
+          "viem-co-tim:a9"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Ổn định",
+       "then": [
+        {
+         "t": "Cộng hưởng từ tim giúp chẩn đoán, sinh thiết xâm lấn và kém nhạy",
+         "c": [
+          "viem-co-tim:crit.aha"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt viêm màng ngoài tim, hội chứng vành cấp",
+     "c": [
+      "viem-co-tim:a10"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

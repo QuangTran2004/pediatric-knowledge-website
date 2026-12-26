@@ -221,5 +221,112 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ suy thận không rõ nguyên nhân",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi thời gian bệnh và thuốc đã dùng",
+     "c": [
+      "viem-ong-than-mo-ke:a4"
+     ]
+    },
+    {
+     "t": "Tam chứng sốt, phát ban, bạch cầu ái toan hiếm khi đủ",
+     "c": [
+      "viem-ong-than-mo-ke:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có triệu chứng ở mắt?",
+     "c": [
+      "viem-ong-than-mo-ke:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Viêm thận mô kẽ kèm viêm màng bồ đào",
+         "c": [
+          "viem-ong-than-mo-ke:a6",
+          "viem-ong-than-mo-ke:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt viêm cầu thận, hoại tử ống thận cấp",
+         "c": [
+          "viem-ong-than-mo-ke:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sinh thiết thận: tiêu chuẩn vàng",
+     "c": [
+      "viem-ong-than-mo-ke:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại bỏ tác nhân gây bệnh",
+     "c": [
+      "viem-ong-than-mo-ke:a10"
+     ]
+    },
+    {
+     "t": "Do nhiễm trùng?",
+     "c": [
+      "viem-ong-than-mo-ke:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị nhiễm trùng trước khi dùng corticosteroid",
+         "c": [
+          "viem-ong-than-mo-ke:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Corticosteroid; lợi ích chưa được chứng minh nhất quán",
+         "c": [
+          "viem-ong-than-mo-ke:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

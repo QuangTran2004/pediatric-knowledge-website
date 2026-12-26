@@ -84,6 +84,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f1",
+   "section": "pathophysiology",
+   "text": "Dòng máu não dao động, thiếu oxy",
+   "doc": "pmid-30855894",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f2",
+   "section": "pathophysiology",
+   "text": "Vỡ mạch chất mầm, nhất là 48–72 giờ đầu",
+   "doc": "pmid-30855894",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f3",
+   "section": "pathophysiology",
+   "text": "Tắc tĩnh mạch tận quanh não thất",
+   "doc": "pmid-30855894",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f4",
+   "section": "pathophysiology",
+   "text": "Nhồi máu chảy máu quanh não thất",
+   "doc": "pmid-30855894",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xuat-huyet-nao-that-o-tre-de-non:a2",
    "section": "pathophysiology",
    "text": "Chất mầm là mạng mao mạch non, thành mỏng ở đầu nhân đuôi, có ở thai 24–32 tuần.",
@@ -270,7 +302,189 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chất mầm dễ vỡ và hậu quả của xuất huyết",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chất mầm ở thai 24–32 tuần: mao mạch non, thành mỏng",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Dòng máu não dao động, thiếu oxy",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Tự điều hòa tuần hoàn não chưa trưởng thành",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Vỡ mạch chất mầm, nhất là 48–72 giờ đầu",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Máu lan vào não thất",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:ab58941"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tắc tĩnh mạch tận quanh não thất",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Nhồi máu chảy máu quanh não thất",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Giãn não thất sau xuất huyết, não úng thủy",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Đa số không triệu chứng; có thể ngừng thở, thóp phồng, co giật",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a5",
+      "xuat-huyet-nao-that-o-tre-de-non:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "sang-loc",
+   "kind": "DIAGNOSIS",
+   "title": "Sàng lọc xuất huyết não thất",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ có triệu chứng?",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a6"
+     ],
+     "if": [
+      {
+       "a": "Ngừng thở, thóp phồng, co giật, giảm đáp ứng",
+       "c": [
+        "xuat-huyet-nao-that-o-tre-de-non:a6"
+       ],
+       "then": [
+        {
+         "t": "Phân biệt hạ đường huyết, rối loạn điện giải, viêm màng não",
+         "c": [
+          "xuat-huyet-nao-that-o-tre-de-non:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, sinh từ 30 tuần trở xuống",
+       "c": [
+        "xuat-huyet-nao-that-o-tre-de-non:a8"
+       ],
+       "then": [
+        {
+         "t": "Siêu âm lúc 7–10 ngày tuổi",
+         "c": [
+          "xuat-huyet-nao-that-o-tre-de-non:a8"
+         ]
+        },
+        {
+         "t": "Làm lại lúc 4–6 tuần và 36 tuần hoặc trước khi ra viện",
+         "c": [
+          "xuat-huyet-nao-that-o-tre-de-non:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng cắt lớp vi tính để sàng lọc",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

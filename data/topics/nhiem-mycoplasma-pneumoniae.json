@@ -121,6 +121,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-mycoplasma-pneumoniae:f1",
+   "section": "pathophysiology",
+   "text": "Tiết gốc oxy, làm hỏng lông chuyển",
+   "doc": "pmid-28613531",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-mycoplasma-pneumoniae:f2",
+   "section": "pathophysiology",
+   "text": "Đáp ứng miễn dịch: cytokin, chemokin",
+   "doc": "pmid-28613531",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-mycoplasma-pneumoniae:f3",
+   "section": "pathophysiology",
+   "text": "Kháng thể phản ứng chéo với mô người",
+   "doc": "pmid-28613531",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-mycoplasma-pneumoniae:f4",
+   "section": "pathophysiology",
+   "text": "Viêm đường thở",
+   "doc": "pmid-28613531",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-mycoplasma-pneumoniae:f5",
+   "section": "pathophysiology",
+   "text": "Ngoài phổi: thiếu máu tan máu tự miễn, biến chứng thần kinh",
+   "doc": "pmid-28613531",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-mycoplasma-pneumoniae:a1",
    "section": "pathophysiology",
    "text": "Vi khuẩn bám vào tế bào biểu mô có lông chuyển nhờ protein P1, gây tổn thương trực tiếp và qua đáp ứng miễn dịch.",
@@ -207,5 +247,195 @@
    "to": 32
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mycoplasma bám vào biểu mô có lông chuyển",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mycoplasma pneumoniae",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:ab35310"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Bám vào tế bào có lông chuyển nhờ protein P1",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tiết gốc oxy, làm hỏng lông chuyển",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Đáp ứng miễn dịch: cytokin, chemokin",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Kháng thể phản ứng chéo với mô người",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau đầu, mệt, đau họng, sốt nhẹ, khởi phát từ từ",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Ho khan dai dẳng nhiều tuần",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Viêm đường thở",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Ngoài phổi: thiếu máu tan máu tự miễn, biến chứng thần kinh",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ ho khan dai dẳng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khởi phát từ từ, đau đầu, mệt, sốt nhẹ, ho kéo dài nhiều tuần",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:a3",
+      "nhiem-mycoplasma-pneumoniae:a4"
+     ]
+    },
+    {
+     "t": "Trẻ khỏe mạnh, điều trị ngoại trú?",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:a5"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Thường không cần xét nghiệm vi sinh",
+         "c": [
+          "nhiem-mycoplasma-pneumoniae:a5"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "PCR dương tính phải xét cùng lâm sàng",
+         "c": [
+          "nhiem-mycoplasma-pneumoniae:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kháng tự nhiên với beta-lactam",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thuốc: macrolid, doxycyclin, fluoroquinolon hô hấp",
+     "c": [
+      "nhiem-mycoplasma-pneumoniae:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

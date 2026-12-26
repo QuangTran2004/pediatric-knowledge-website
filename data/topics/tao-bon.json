@@ -196,6 +196,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tao-bon:f7",
+   "section": "pathophysiology",
+   "text": "Phân ứ lại trong đại tràng",
+   "doc": "pmid-30725722",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:f8",
+   "section": "pathophysiology",
+   "text": "Đại tràng hút nước, phân cứng thêm",
+   "doc": "pmid-30725722",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:f9",
+   "section": "pathophysiology",
+   "text": "Trực tràng luôn đầy, mất cảm giác muốn đi ngoài",
+   "doc": "pmid-30725722",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:f10",
+   "section": "pathophysiology",
+   "text": "Cha mẹ ép quá mức và trẻ lo sợ khi tập đi vệ sinh có thể dẫn tới táo bón",
+   "doc": "pmid-30725722",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tao-bon:f11",
+   "section": "pathophysiology",
+   "text": "Một lần đi ngoài đau hoặc sợ có thể khởi động vòng nhịn đi ngoài",
+   "doc": "pmid-30725722",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tao-bon:a5",
    "section": "pathophysiology",
    "text": "Phân tích lại làm giãn cơ trơn thành ruột, cơ co bóp kém hiệu quả.",
@@ -447,7 +487,228 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng luẩn quẩn của táo bón chức năng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đổi sữa, phân khô cứng, nứt hậu môn",
+     "c": [
+      "tao-bon:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tập đi vệ sinh, bị ép, sợ",
+     "c": [
+      "tao-bon:a3",
+      "tao-bon:f10"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Đau khi đi ngoài, trẻ nhịn",
+     "c": [
+      "tao-bon:a6",
+      "tao-bon:f11"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Phân ứ lại trong đại tràng",
+     "c": [
+      "tao-bon:f7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Đại tràng hút nước, phân cứng thêm",
+     "c": [
+      "tao-bon:f8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thành ruột giãn, cơ trơn co bóp kém",
+     "c": [
+      "tao-bon:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Phân to, cứng, đau",
+     "c": [
+      "tao-bon:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Trực tràng luôn đầy, mất cảm giác muốn đi ngoài",
+     "c": [
+      "tao-bon:f9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Són phân",
+     "c": [
+      "tao-bon:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "c",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Phân biệt táo bón chức năng và táo bón do bệnh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi số lần đi ngoài, độ cứng của phân, thời gian mắc",
+     "c": [
+      "tao-bon:a8"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu gợi ý bệnh thực thể?",
+     "c": [
+      "tao-bon:a9",
+      "tao-bon:a10"
+     ],
+     "if": [
+      {
+       "a": "Yếu chân",
+       "then": [
+        {
+         "t": "Nghĩ tới nguyên nhân thần kinh",
+         "c": [
+          "tao-bon:a9"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Sốt, chướng bụng, sụt cân, đi ngoài ra máu",
+       "then": [
+        {
+         "t": "Gợi ý bệnh thực thể: hẹp hậu môn, suy giáp, xơ nang, ngộ độc chì",
+         "c": [
+          "tao-bon:a10",
+          "tao-bon:a11"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có ít nhất 2 triệu chứng trong 1 tháng (dưới 4 tuổi) hoặc 2 tháng (trên 4 tuổi)?",
+         "c": [
+          "tao-bon:vn64"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Táo bón chức năng; không cần thăm trực tràng hay chụp X-quang",
+             "c": [
+              "tao-bon:vn64",
+              "tao-bon:rkcon01"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Chưa đủ tiêu chuẩn",
+             "c": [
+              "tao-bon:vn64"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

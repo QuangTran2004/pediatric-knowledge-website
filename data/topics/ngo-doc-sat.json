@@ -182,6 +182,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-sat:f1",
+   "section": "pathophysiology",
+   "text": "Sắt tự do vào tế bào, tập trung ở ty thể",
+   "doc": "pmid-29083637",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-sat:f2",
+   "section": "pathophysiology",
+   "text": "Hỏng phosphoryl oxy hóa, sinh gốc tự do, peroxy hóa lipid",
+   "doc": "pmid-29083637",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-sat:f3",
+   "section": "pathophysiology",
+   "text": "Tế bào gan, tim, não chết",
+   "doc": "pmid-29083637",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-sat:f4",
+   "section": "pathophysiology",
+   "text": "Thủng dạ dày ruột, viêm phúc mạc",
+   "doc": "pmid-29083637",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-sat:a7",
    "section": "pathophysiology",
    "text": "Sắt làm tổn thương trực tiếp niêm mạc đường tiêu hóa, gây nôn, đau bụng, tiêu chảy.",
@@ -512,7 +544,231 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai cơ chế độc của sắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống quá liều sắt, nhất là chế phẩm của người lớn",
+     "c": [
+      "ngo-doc-sat:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Ăn mòn trực tiếp niêm mạc tiêu hóa",
+     "c": [
+      "ngo-doc-sat:a7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Nôn, đau bụng, tiêu chảy, nôn máu",
+     "c": [
+      "ngo-doc-sat:a11"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Mất dịch, mất máu, giảm thể tích tuần hoàn",
+     "c": [
+      "ngo-doc-sat:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Sắt tự do vào tế bào, tập trung ở ty thể",
+     "c": [
+      "ngo-doc-sat:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Hỏng phosphoryl oxy hóa, sinh gốc tự do, peroxy hóa lipid",
+     "c": [
+      "ngo-doc-sat:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Tế bào gan, tim, não chết",
+     "c": [
+      "ngo-doc-sat:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Toan chuyển hóa",
+     "c": [
+      "ngo-doc-sat:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Thủng dạ dày ruột, viêm phúc mạc",
+     "c": [
+      "ngo-doc-sat:f4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Sốc, hoại tử gan, rối loạn đông máu, hôn mê",
+     "c": [
+      "ngo-doc-sat:a30"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá mức độ ngộ độc sắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có giai đoạn yên lặng dễ nhầm là đã khỏi",
+     "c": [
+      "ngo-doc-sat:rkiro1",
+      "ngo-doc-sat:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Sắt huyết thanh lúc 4–6 giờ; dạng chậm hoặc bao tan trong ruột: đo lại lúc 6–8 giờ",
+     "c": [
+      "ngo-doc-sat:a17",
+      "ngo-doc-sat:a18"
+     ]
+    },
+    {
+     "t": "Đỉnh sắt huyết thanh?",
+     "c": [
+      "ngo-doc-sat:a19"
+     ],
+     "if": [
+      {
+       "a": "Dưới 350 µg/dL",
+       "then": [
+        {
+         "t": "Ít độc",
+         "c": [
+          "ngo-doc-sat:a19"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "350–500 µg/dL",
+       "then": [
+        {
+         "t": "Ngộ độc vừa",
+         "c": [
+          "ngo-doc-sat:a19"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 500 µg/dL",
+       "then": [
+        {
+         "t": "Ngộ độc toàn thân nặng",
+         "c": [
+          "ngo-doc-sat:a19"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đo muộn có thể thấp giả",
+     "c": [
+      "ngo-doc-sat:a20"
+     ]
+    },
+    {
+     "t": "Uống dạng viên: X-quang bụng có thể có ích",
+     "c": [
+      "ngo-doc-sat:rkiro2"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

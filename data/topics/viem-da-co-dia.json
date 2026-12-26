@@ -425,6 +425,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-da-co-dia:f1",
+   "section": "etiology",
+   "text": "Yếu tố di truyền và môi trường",
+   "doc": "pmid-28846349",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:f3",
+   "section": "pathophysiology",
+   "text": "Giảm peptid kháng khuẩn ở thượng bì",
+   "doc": "pmid-28846349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:f5",
+   "section": "pathophysiology",
+   "text": "Gãi",
+   "doc": "pmid-28846349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:f6",
+   "section": "pathophysiology",
+   "text": "Tế bào sừng tiết TNF-α, IL-1, IL-6",
+   "doc": "pmid-28846349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:f7",
+   "section": "pathophysiology",
+   "text": "Tụ cầu vàng cư trú trên da",
+   "doc": "pmid-28846349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:f8",
+   "section": "pathophysiology",
+   "text": "Bội nhiễm, chốc hóa",
+   "doc": "pmid-28846349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:f9",
+   "section": "pathophysiology",
+   "text": "Filaggrin, protein giữ sự toàn vẹn của thượng bì, thường thiếu hoặc giảm chức năng",
+   "doc": "pmid-28846349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-co-dia:f10",
+   "section": "pathophysiology",
+   "text": "Hàng rào da suy yếu làm da khô, viêm và ngứa",
+   "doc": "pmid-28846349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-da-co-dia:a3",
    "section": "pathophysiology",
    "text": "Hàng rào thượng bì suy yếu, một phần do giảm ceramid ở lớp sừng, làm da khô và mất nước.",
@@ -718,7 +782,249 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng xoắn bệnh lý trong viêm da cơ địa",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Yếu tố di truyền và môi trường",
+     "c": [
+      "viem-da-co-dia:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu hoặc giảm chức năng filaggrin, giảm ceramid",
+     "c": [
+      "viem-da-co-dia:a3",
+      "viem-da-co-dia:f9"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hàng rào da suy yếu, mất nước qua da",
+     "c": [
+      "viem-da-co-dia:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Dị nguyên, chất kích ứng xâm nhập",
+     "c": [
+      "viem-da-co-dia:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Đáp ứng Th2 quá mức: IL-4, IL-5 tăng",
+     "c": [
+      "viem-da-co-dia:a4",
+      "viem-da-co-dia:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Giảm peptid kháng khuẩn ở thượng bì",
+     "c": [
+      "viem-da-co-dia:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Ngứa, da khô, sẩn và mảng phù nề",
+     "c": [
+      "viem-da-co-dia:a6",
+      "viem-da-co-dia:f10"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Gãi",
+     "c": [
+      "viem-da-co-dia:f5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cell",
+     "t": "Tế bào sừng tiết TNF-α, IL-1, IL-6",
+     "c": [
+      "viem-da-co-dia:f6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Tụ cầu vàng cư trú trên da",
+     "c": [
+      "viem-da-co-dia:f7"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Bội nhiễm, chốc hóa",
+     "c": [
+      "viem-da-co-dia:f8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "e",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "e",
+     "how": "up",
+     "back": true
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán viêm da cơ địa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Tiêu chuẩn chính: ngứa; viêm da mạn tính, tái phát; hình thái và vị trí điển hình; tiền sử cá nhân hoặc gia đình có bệnh cơ địa.",
+   "flow": [
+    {
+     "t": "Có ít nhất 3 tiêu chuẩn chính và 3 tiêu chuẩn phụ?",
+     "c": [
+      "viem-da-co-dia:crit.nhitw"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Viêm da cơ địa; thường không cần xét nghiệm",
+         "c": [
+          "viem-da-co-dia:crit.nhitw",
+          "viem-da-co-dia:test.rch"
+         ]
+        },
+        {
+         "t": "Vùng chàm đau, nặng nhanh, cụm bọng nước, vết trợt lõm?",
+         "c": [
+          "viem-da-co-dia:hsv.nice"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nghi chàm dạng herpes: aciclovir toàn thân ngay, chuyển da liễu trong ngày",
+             "c": [
+              "viem-da-co-dia:hsv.nice"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Đánh giá mức độ theo SCORAD: dưới 25 nhẹ, 25–50 trung bình, trên 50 nặng",
+             "c": [
+              "viem-da-co-dia:sev.nhitw"
+             ]
+            },
+            {
+             "t": "Đánh giá cả ảnh hưởng đến chất lượng sống",
+             "c": [
+              "viem-da-co-dia:qol.nice"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt viêm da tiếp xúc dị ứng, vảy nến, ghẻ, nấm da, viêm da tiết bã",
+         "c": [
+          "viem-da-co-dia:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

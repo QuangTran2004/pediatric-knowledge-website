@@ -174,5 +174,73 @@
    "to": 265
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có hạch cổ to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Toàn trạng tốt?",
+     "c": [
+      "hach-co-to:rkcer1"
+     ],
+     "if": [
+      {
+       "a": "Tốt",
+       "then": [
+        {
+         "t": "Theo dõi và giải thích, không cần xét nghiệm; đa số lành tính, tự khỏi",
+         "c": [
+          "hach-co-to:rkcer1",
+          "hach-co-to:a2"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không tốt, hoặc có hạch thượng đòn",
+       "then": [
+        {
+         "t": "Hạch thượng đòn phần lớn liên quan tới ung thư",
+         "c": [
+          "hach-co-to:a4"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Công thức máu có công thức bạch cầu",
+         "c": [
+          "hach-co-to:a6"
+         ]
+        },
+        {
+         "t": "Tìm nguyên nhân: sinh hóa máu, HIV, monospot, phản ứng lao",
+         "c": [
+          "hach-co-to:vb20"
+         ]
+        },
+        {
+         "t": "Nghĩ tới bạch cầu cấp dòng lympho, u lympho, u nguyên bào thần kinh",
+         "c": [
+          "hach-co-to:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị nguyên nhân, không điều trị bản thân hạch",
+     "c": [
+      "hach-co-to:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

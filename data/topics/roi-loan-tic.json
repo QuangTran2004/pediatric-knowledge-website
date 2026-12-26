@@ -263,5 +263,86 @@
    "to": 346
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có tic",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đột ngột, nhanh, lặp lại, không nhịp điệu, kìm nén được tạm thời",
+     "c": [
+      "roi-loan-tic:a5",
+      "roi-loan-tic:a6"
+     ]
+    },
+    {
+     "t": "Thay đổi nhận thức, tic khi ngủ hoặc vận động liên tục?",
+     "c": [
+      "roi-loan-tic:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới bệnh khác",
+         "c": [
+          "roi-loan-tic:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khám thần kinh bình thường ngoài tic; không cần điện não đồ thường quy",
+         "c": [
+          "roi-loan-tic:a8",
+          "roi-loan-tic:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ảnh hưởng sinh hoạt?",
+     "c": [
+      "roi-loan-tic:ab31335"
+     ],
+     "if": [
+      {
+       "a": "Ít",
+       "then": [
+        {
+         "t": "Không cần điều trị",
+         "c": [
+          "roi-loan-tic:ab31335"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Nhiều",
+       "then": [
+        {
+         "t": "Can thiệp hành vi toàn diện, thuốc",
+         "c": [
+          "roi-loan-tic:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

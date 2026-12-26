@@ -149,6 +149,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "suy-thuong-than:f1",
+   "section": "pathophysiology",
+   "text": "Nguyên nhân khác của suy thượng thận tiên phát là xuất huyết thượng thận, ung thư và nhiễm trùng",
+   "doc": "pmid-28722862",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-thuong-than:f2",
+   "section": "pathophysiology",
+   "text": "Thứ phát: chấn thương sọ não, suy toàn bộ tuyến yên",
+   "doc": "pmid-28722862",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-thuong-than:f3",
+   "section": "pathophysiology",
+   "text": "Tam phát: thường do dùng steroid",
+   "doc": "pmid-28722862",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "suy-thuong-than:a4",
    "section": "pathophysiology",
    "text": "Trong viêm thượng thận tự miễn, kháng thể tấn công các enzym của vỏ thượng thận.",
@@ -234,5 +258,227 @@
    "to": 620
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ba mức tổn thương của trục dưới đồi – tuyến yên – thượng thận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiên phát: tự miễn, xuất huyết, nhiễm trùng phá hủy vỏ thượng thận",
+     "c": [
+      "suy-thuong-than:a3",
+      "suy-thuong-than:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thứ phát: chấn thương sọ não, suy toàn bộ tuyến yên",
+     "c": [
+      "suy-thuong-than:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Tam phát: thường do dùng steroid",
+     "c": [
+      "suy-thuong-than:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu ACTH",
+     "c": [
+      "suy-thuong-than:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thiếu cortisol",
+     "c": [
+      "suy-thuong-than:a2",
+      "suy-thuong-than:vn2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thiếu aldosteron, chỉ ở thể tiên phát",
+     "c": [
+      "suy-thuong-than:vn2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Mệt mỏi, chán ăn, nôn, sụt cân, đau bụng",
+     "c": [
+      "suy-thuong-than:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Thèm muối, hạ huyết áp tư thế, sạm da",
+     "c": [
+      "suy-thuong-than:a7",
+      "suy-thuong-than:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Cơn suy thượng thận cấp",
+     "c": [
+      "suy-thuong-than:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "EMERGENCY",
+   "title": "Tiếp cận trẻ nghi suy thượng thận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mất nước nặng hoặc sốc không rõ nguyên nhân?",
+     "c": [
+      "suy-thuong-than:rkadr1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ đến suy thượng thận: bù dịch, thay thế steroid, xử trí glucose và kali",
+         "c": [
+          "suy-thuong-than:rkadr1",
+          "suy-thuong-than:rkadr3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Mệt mỏi, nôn, sụt cân, đau bụng tái diễn; hỏi dùng corticosteroid",
+         "c": [
+          "suy-thuong-than:a6",
+          "suy-thuong-than:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Natri thấp, kali cao, glucose thấp: bộ ba của cơn tiên phát",
+     "c": [
+      "suy-thuong-than:rkadr2"
+     ]
+    },
+    {
+     "t": "Cortisol, ACTH, renin, aldosteron, sinh hóa máu",
+     "c": [
+      "suy-thuong-than:a10"
+     ]
+    },
+    {
+     "t": "Trung ương hay ngoại biên?",
+     "c": [
+      "suy-thuong-than:a11",
+      "suy-thuong-than:a7"
+     ],
+     "if": [
+      {
+       "a": "Thèm muối, hạ huyết áp tư thế, sạm da",
+       "c": [
+        "suy-thuong-than:a7",
+        "suy-thuong-than:a8"
+       ],
+       "then": [
+        {
+         "t": "Gợi ý thể tiên phát",
+         "c": [
+          "suy-thuong-than:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Nghiệm pháp kích thích ACTH",
+         "c": [
+          "suy-thuong-than:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

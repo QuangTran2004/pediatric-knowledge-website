@@ -145,6 +145,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-than-iga:f2",
+   "section": "pathophysiology",
+   "text": "Tăng huyết áp, hút thuốc",
+   "doc": "pmid-30855802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-than-iga:f3",
+   "section": "pathophysiology",
+   "text": "Ở người có cơ địa, nhiễm trùng có thể kích thích tế bào B tạo IgA bất thường",
+   "doc": "pmid-30855802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-than-iga:a6",
    "section": "pathophysiology",
    "text": "Mô hình nhiều bước hiện được chấp nhận cho rằng rối loạn điều hòa miễn dịch là trung tâm của bệnh, chịu ảnh hưởng của cả yếu tố di truyền và môi trường.",
@@ -322,5 +338,264 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mô hình nhiều bước của bệnh thận IgA",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền",
+     "c": [
+      "benh-than-iga:a5",
+      "benh-than-iga:a6"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm trùng niêm mạc như viêm họng",
+     "c": [
+      "benh-than-iga:a13",
+      "benh-than-iga:f3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "IgA1 thiếu galactose tăng trong máu",
+     "c": [
+      "benh-than-iga:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tạo tự kháng thể",
+     "c": [
+      "benh-than-iga:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Phức hợp miễn dịch lưu hành, lắng ở cầu thận",
+     "c": [
+      "benh-than-iga:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Viêm cầu thận, tăng sinh gian mạch",
+     "c": [
+      "benh-than-iga:a9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Hoạt hóa bổ thể và hệ renin – angiotensin",
+     "c": [
+      "benh-than-iga:a10"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đái máu đại thể",
+     "c": [
+      "benh-than-iga:a12"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Xơ hóa cầu thận, xơ hóa ống kẽ thận",
+     "c": [
+      "benh-than-iga:a10"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Suy giảm chức năng thận",
+     "c": [
+      "benh-than-iga:a10"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "cause",
+     "t": "Tăng huyết áp, hút thuốc",
+     "c": [
+      "benh-than-iga:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "l",
+     "to": "i",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đái máu nghi bệnh thận IgA",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đái máu đại thể sau viêm họng hoặc gắng sức",
+     "c": [
+      "benh-than-iga:a12",
+      "benh-than-iga:a13"
+     ]
+    },
+    {
+     "t": "Nước tiểu: hồng cầu, trụ hồng cầu; tỷ số protein/creatinin; creatinin máu",
+     "c": [
+      "benh-than-iga:a15",
+      "benh-than-iga:a16"
+     ]
+    },
+    {
+     "t": "Có tổn thương nhiều cơ quan?",
+     "c": [
+      "benh-than-iga:a17"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm mao mạch IgA",
+         "c": [
+          "benh-than-iga:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Mô bệnh học: lắng đọng IgA ưu thế ở gian mạch",
+         "c": [
+          "benh-than-iga:vnk2_11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phù mặt, tăng huyết áp: có thể suy thận cấp",
+     "c": [
+      "benh-than-iga:a14"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Nguyên tắc điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Dựa vào protein niệu, mức lọc cầu thận, huyết áp, mô bệnh học",
+     "c": [
+      "benh-than-iga:a19"
+     ]
+    },
+    {
+     "t": "Có protein niệu hoặc tăng huyết áp?",
+     "c": [
+      "benh-than-iga:a20",
+      "benh-than-iga:a21"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thuốc ức chế enzym chuyển angiotensin là lựa chọn đầu tiên",
+         "c": [
+          "benh-than-iga:a21"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Mục tiêu là lui bệnh và ngăn biến chứng",
+         "c": [
+          "benh-than-iga:a18"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

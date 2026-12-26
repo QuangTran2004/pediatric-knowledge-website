@@ -146,6 +146,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-mui-di-ung:f1",
+   "section": "pathophysiology",
+   "text": "Hít phải dị nguyên",
+   "doc": "pmid-30844213",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-di-ung:f2",
+   "section": "pathophysiology",
+   "text": "Kích thích dây thần kinh sinh ba và tuyến nhầy",
+   "doc": "pmid-30844213",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-di-ung:f3",
+   "section": "pathophysiology",
+   "text": "Leukotrien, prostaglandin tác động lên mạch máu",
+   "doc": "pmid-30844213",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-di-ung:f4",
+   "section": "pathophysiology",
+   "text": "Pha muộn sau 4–6 giờ: IL-4, IL-13, bạch cầu ái toan",
+   "doc": "pmid-30844213",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-di-ung:f5",
+   "section": "pathophysiology",
+   "text": "Nghẹt mũi",
+   "doc": "pmid-30844213",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-di-ung:f6",
+   "section": "pathophysiology",
+   "text": "Niêm mạc phù nề, tăng phản ứng với khói thuốc, khí lạnh",
+   "doc": "pmid-30844213",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mui-di-ung:a3",
    "section": "pathophysiology",
    "text": "Pha sớm qua IgE, xuất hiện 5–15 phút sau tiếp xúc, giải phóng histamin.",
@@ -384,7 +432,212 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai pha của phản ứng dị ứng ở niêm mạc mũi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hít phải dị nguyên",
+     "c": [
+      "viem-mui-di-ung:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Pha sớm sau 5–15 phút, qua IgE: giải phóng histamin",
+     "c": [
+      "viem-mui-di-ung:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Kích thích dây thần kinh sinh ba và tuyến nhầy",
+     "c": [
+      "viem-mui-di-ung:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Leukotrien, prostaglandin tác động lên mạch máu",
+     "c": [
+      "viem-mui-di-ung:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Pha muộn sau 4–6 giờ: IL-4, IL-13, bạch cầu ái toan",
+     "c": [
+      "viem-mui-di-ung:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Hắt hơi, chảy mũi trong",
+     "c": [
+      "viem-mui-di-ung:ab42130"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Nghẹt mũi",
+     "c": [
+      "viem-mui-di-ung:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Niêm mạc phù nề, tăng phản ứng với khói thuốc, khí lạnh",
+     "c": [
+      "viem-mui-di-ung:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Viêm mũi xoang mạn tính",
+     "c": [
+      "viem-mui-di-ung:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ hắt hơi, chảy mũi trong",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi phấn hoa, lông động vật, nấm mốc, khói thuốc",
+     "c": [
+      "viem-mui-di-ung:a7"
+     ]
+    },
+    {
+     "t": "Trẻ dưới 2 tuổi?",
+     "c": [
+      "viem-mui-di-ung:a9"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Tìm hẹp lỗ mũi sau, suy giảm miễn dịch",
+         "c": [
+          "viem-mui-di-ung:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hỏi bệnh và khám là đủ ở đa số",
+         "c": [
+          "viem-mui-di-ung:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đáp ứng điều trị?",
+     "c": [
+      "viem-mui-di-ung:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không cần test dị ứng",
+         "c": [
+          "viem-mui-di-ung:a8"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Test dị ứng",
+         "c": [
+          "viem-mui-di-ung:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -186,6 +186,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-lympho-khong-hodgkin:f1",
+   "section": "pathophysiology",
+   "text": "Burkitt: t(8;14), c-myc cạnh gen chuỗi nặng",
+   "doc": "pmid-32644754",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-lympho-khong-hodgkin:f2",
+   "section": "pathophysiology",
+   "text": "U lympho không Hodgkin phát sinh từ tế bào B, T hoặc NK do chuyển đoạn, đột biến hoặc mất đoạn",
+   "doc": "pmid-32644754",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-lympho-khong-hodgkin:a5",
    "section": "pathophysiology",
    "text": "Chuyển đoạn nhiễm sắc thể hoạt hóa gen tiền ung thư; mất đoạn hoặc đột biến làm bất hoạt gen ức chế u.",
@@ -314,5 +330,274 @@
    "to": 646
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Biến đổi nhiễm sắc thể và sự hình thành u lympho không Hodgkin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus Epstein-Barr",
+     "c": [
+      "u-lympho-khong-hodgkin:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Suy giảm miễn dịch, viêm mạn tính, môi trường",
+     "c": [
+      "u-lympho-khong-hodgkin:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Chuyển đoạn: hoạt hóa gen tiền ung thư",
+     "c": [
+      "u-lympho-khong-hodgkin:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Mất đoạn, đột biến: bất hoạt gen ức chế u",
+     "c": [
+      "u-lympho-khong-hodgkin:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Burkitt: t(8;14), c-myc cạnh gen chuỗi nặng",
+     "c": [
+      "u-lympho-khong-hodgkin:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tế bào B, T hoặc NK tăng sinh ác tính",
+     "c": [
+      "u-lympho-khong-hodgkin:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Hạch to, không đau",
+     "c": [
+      "u-lympho-khong-hodgkin:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Sốt, sụt cân, vã mồ hôi đêm",
+     "c": [
+      "u-lympho-khong-hodgkin:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Ngoài hạch: tiêu hóa, tủy xương",
+     "c": [
+      "u-lympho-khong-hodgkin:vn20"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi u lympho",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hạch to không đau, sốt, sụt cân, vã mồ hôi đêm",
+     "c": [
+      "u-lympho-khong-hodgkin:a6",
+      "u-lympho-khong-hodgkin:a7"
+     ]
+    },
+    {
+     "t": "Có khối trung thất: khó thở, đau ngực, chèn ép tĩnh mạch chủ trên?",
+     "c": [
+      "u-lympho-khong-hodgkin:vngm_16",
+      "u-lympho-khong-hodgkin:rkonc0"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chuyển khẩn bệnh viện nhi tuyến cuối, hội chẩn ung thư",
+         "c": [
+          "u-lympho-khong-hodgkin:rkonc0"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "An thần, gây mê, thủ thuật phải lên kế hoạch kỹ",
+         "c": [
+          "u-lympho-khong-hodgkin:rkonc1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khối ở bụng: hay gặp ở u lympho Burkitt và tế bào B lớn lan tỏa",
+         "c": [
+          "u-lympho-khong-hodgkin:vn22"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sinh thiết u hoặc hạch: tiêu chuẩn vàng",
+     "c": [
+      "u-lympho-khong-hodgkin:vngm_23_24"
+     ]
+    },
+    {
+     "t": "Công thức máu, LDH, cắt lớp vi tính cổ, ngực, bụng, chậu hoặc PET",
+     "c": [
+      "u-lympho-khong-hodgkin:a8",
+      "u-lympho-khong-hodgkin:a9",
+      "u-lympho-khong-hodgkin:a10"
+     ]
+    },
+    {
+     "t": "Chọc dò tủy sống cả khi không có triệu chứng thần kinh",
+     "c": [
+      "u-lympho-khong-hodgkin:vngm_90"
+     ]
+    },
+    {
+     "t": "Phân biệt Hodgkin, Epstein-Barr, lao, lồng ruột, viêm ruột thừa",
+     "c": [
+      "u-lympho-khong-hodgkin:a11",
+      "u-lympho-khong-hodgkin:a12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi có khối trung thất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khối trung thất trên X-quang?",
+     "c": [
+      "u-lympho-khong-hodgkin:rkonc0"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chuyển khẩn tuyến cuối, hội chẩn ung thư ngay",
+         "c": [
+          "u-lympho-khong-hodgkin:rkonc0"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "An thần, gây mê phải lên kế hoạch kỹ: nguy cơ chèn ép đường thở",
+         "c": [
+          "u-lympho-khong-hodgkin:rkonc1"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Tìm hội chứng tĩnh mạch chủ trên",
+         "c": [
+          "u-lympho-khong-hodgkin:vn95",
+          "u-lympho-khong-hodgkin:vngm_16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị theo thể bệnh, giai đoạn, mô bệnh học",
+         "c": [
+          "u-lympho-khong-hodgkin:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hóa trị, xạ trị, miễn dịch trị liệu, ghép tế bào gốc",
+     "c": [
+      "u-lympho-khong-hodgkin:a14"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -93,6 +93,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-cau-cap-dong-tuy:f1",
+   "section": "pathophysiology",
+   "text": "Từng hóa trị vì bệnh ác tính khác",
+   "doc": "pmid-29939652",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-cau-cap-dong-tuy:a1",
    "section": "pathophysiology",
    "text": "Tế bào non dòng tủy tích lũy bất thường gen và nhiễm sắc thể, tăng sinh đơn dòng trong tủy xương.",
@@ -209,5 +217,199 @@
    "to": 212
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào non dòng tủy lấn át tủy xương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tích lũy bất thường gen và nhiễm sắc thể",
+     "c": [
+      "bach-cau-cap-dong-tuy:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Từng hóa trị vì bệnh ác tính khác",
+     "c": [
+      "bach-cau-cap-dong-tuy:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào non dòng tủy tăng sinh đơn dòng trong tủy",
+     "c": [
+      "bach-cau-cap-dong-tuy:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Suy tủy xương",
+     "c": [
+      "bach-cau-cap-dong-tuy:ab96521"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tạo hồng cầu, tiểu cầu không hiệu quả",
+     "c": [
+      "bach-cau-cap-dong-tuy:ab96521"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Da xanh, bầm tím, chảy máu",
+     "c": [
+      "bach-cau-cap-dong-tuy:a2",
+      "bach-cau-cap-dong-tuy:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt, viêm loét miệng họng, viêm phổi",
+     "c": [
+      "bach-cau-cap-dong-tuy:vn9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau xương, gan lách to",
+     "c": [
+      "bach-cau-cap-dong-tuy:a2",
+      "bach-cau-cap-dong-tuy:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Đông máu rải rác trong lòng mạch",
+     "c": [
+      "bach-cau-cap-dong-tuy:vn8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "a",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới bạch cầu cấp dòng tủy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Da xanh, bầm tím, gan lách to, sốt, loét miệng họng",
+     "c": [
+      "bach-cau-cap-dong-tuy:a4",
+      "bach-cau-cap-dong-tuy:vn9"
+     ]
+    },
+    {
+     "t": "Giảm tế bào máu xuất hiện nhanh hoặc có tế bào non trong máu?",
+     "c": [
+      "bach-cau-cap-dong-tuy:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới bệnh; chẩn đoán bằng lâm sàng và xét nghiệm",
+         "c": [
+          "bach-cau-cap-dong-tuy:a5",
+          "bach-cau-cap-dong-tuy:vn38"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Phân biệt bạch cầu cấp dòng lympho, suy tủy xương, rối loạn sinh tủy",
+         "c": [
+          "bach-cau-cap-dong-tuy:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bệnh thường tiến triển nhanh trong vài ngày đến vài tuần",
+         "c": [
+          "bach-cau-cap-dong-tuy:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có thể suy thận do hội chứng ly giải u trước cả khi hóa trị",
+     "c": [
+      "bach-cau-cap-dong-tuy:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Trong tấn công: theo dõi sát thân nhiệt vì dễ sốt giảm bạch cầu hạt",
+     "c": [
+      "bach-cau-cap-dong-tuy:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

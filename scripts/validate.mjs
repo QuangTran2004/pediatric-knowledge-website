@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { PARTS, figureKeys, visualType } from "../site/lib/parts.mjs";
+import { GROUPS, PARTS, figureKeys, permission, visualType } from "../site/lib/parts.mjs";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url))), arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return path.resolve(i > 0 ? process.argv[i + 1] : path.join(ROOT, d)); };
 const DATA = arg("data", "data"), IMAGES = arg("images", "images"), DIST = arg("dist", "dist"), DEDICATION = "Dành tặng em yêu ĐTL 🖤", MB = 1024 * 1024, LIMIT = 900 * MB, WISH = 500 * MB;
@@ -58,7 +58,7 @@ for (const t of topics) { const ids = new Set(); for (const f of t.figures ?? []
   const at = `${t.slug}/${f.id}`, targets = new Set(), jumps = []; drawings++; if (ids.has(f.id)) bad("hai lưu đồ cùng tên", at); ids.add(f.id); if (!KINDS[f.kind] || !f.title || !f.for || !/^\d{4}-\d{2}-\d{2}$/.test(f.updated ?? "")) bad("lưu đồ thiếu loại, tên, đối tượng hoặc ngày", at);
   const piece = (text, keys, own = true) => { boxes++; const cs = (keys ?? []).map((k) => said.get(k)); if (own && !cs.length) bad("ô lưu đồ không có nguồn", `${at}: ${text}`); if (cs.some((c) => !c)) return bad("ô lưu đồ dựa vào phát biểu không có", `${at}: ${text}`); const have = new Set(cs.flatMap((c) => nums(c.text))); for (const n of nums(text)) if (!have.has(n)) bad("số trong lưu đồ không có trong phát biểu", `${at}: ${n} (${text})`); };
   const walk = (xs) => xs.forEach((s) => { if (s.go) return void jumps.push(s.go); if (s.id) targets.add(s.id); piece(s.t, s.c); for (const i of s.list ?? []) piece(i.t, i.c); if (s.if && s.if.length < 2) bad("câu hỏi trong lưu đồ chỉ có một nhánh", at); for (const b of s.if ?? []) { piece(b.a, [...(b.c ?? []), ...(s.c ?? [])]); if (!b.then?.length) bad("nhánh lưu đồ trống", `${at}: ${b.a}`); else walk(b.then); } });
-  if (f.flow) walk(f.flow); else if (f.rows?.length) for (const r of f.rows) { if (r.length !== f.cols.length) bad("bảng phác đồ lệch cột", at); for (const c of r) for (const i of c) piece(i.t, i.c); } else if (f.bars?.length > 2 && f.unit) for (const b of f.bars) piece(`${b.t}: ${b.v} ${f.unit}`, b.c); else bad("lưu đồ trống", at);
+  if (f.flow) walk(f.flow); else if (f.rows?.length) for (const r of f.rows) { if (r.length !== f.cols.length) bad("bảng phác đồ lệch cột", at); for (const c of r) for (const i of c) piece(i.t, i.c); } else if (f.bars?.length > 2 && f.unit) for (const b of f.bars) piece(`${b.t}: ${b.v} ${f.unit}`, b.c); else if (f.nodes?.length > 4 && f.links?.length > 3) { const ids = new Set(f.nodes.map((n) => n.id)); for (const n of f.nodes) { piece(n.t, n.c); if (!f.links.some((l) => l.from === n.id || l.to === n.id)) bad("ô của sơ đồ cơ chế đứng rời", `${at}: ${n.t}`); } for (const l of f.links) if (!ids.has(l.from) || !ids.has(l.to)) bad("mũi tên của sơ đồ cơ chế trỏ vào chỗ trống", at); } else bad("lưu đồ trống", at);
   for (const j of jumps) if (!targets.has(j)) bad("lưu đồ chuyển tới ô không có", `${at} → ${j}`);
 } }
 if ((manifest.counts.figures ?? 0) !== drawings) bad("số bản ghi lệch manifest", `lưu đồ: ${drawings} ≠ ${manifest.counts.figures}`); if (manifest.counts.figures_withheld) warnings.push(`${manifest.counts.figures_withheld} lưu đồ bị giữ lại vì phát biểu mà nó dựa vào không còn được đăng`);
@@ -71,6 +71,10 @@ for (const v of visuals) {
   const have = new Set((t.claims ?? []).map((c) => c.section)), part = PARTS.find(([id]) => id === v.section_id); if (!(part ? v.type !== "IMAGE" || part[2].some((k) => have.has(k)) : have.has(v.section_id) && PARTS.some(([, , ks]) => ks.includes(v.section_id)))) bad("hình gắn mục không có", `${at} → ${v.section_id}`);
   if (v.after && !(t.claims ?? []).some((c) => c.key === v.after && c.section === v.section_id)) bad("hình đứng cạnh câu không có", `${at} → ${v.after}`);
   if (!v.title || !v.type || !/^\d{4}-\d{2}-\d{2}$/.test(v.updated ?? "")) bad("hình thiếu tên, loại hoặc ngày", at); for (const d of v.sources ?? []) if (!doc.has(d)) bad("hình dẫn tài liệu không có", `${at} → ${d}`);
+  for (const k of ["figure_id", "specialty_ids", "image_type", "title", "alt_text", "clinical_relevance", "review_status", "permission_status", "attribution_text"]) if (!v[k] || (Array.isArray(v[k]) && !v[k].length)) bad("hình thiếu thông tin", `${at}: ${k}`);
+  if (!GROUPS[v.image_type]) bad("loại hình lạ", `${at}: ${v.image_type}`); if (v.review_status !== "CLINICAL_REVIEW_PENDING") bad("hình tự nhận đã được chuyên gia duyệt", at); // no clinician has signed any figure; change this rule together with the record of the review
+  if (v.type === "IMAGE") for (const k of ["image_id", "source_name", "source_url", "license", "access_date", "asset"]) if (!v[k]) bad("hình thiếu thông tin", `${at}: ${k}`);
+  if (v.permission_status !== (v.type === "IMAGE" ? permission(v.license ?? "") : "OWN_WORK") || v.permission_status === "UNKNOWN_LICENSE") bad("quyền dùng hình chưa xác minh", `${at}: ${v.permission_status}`);
   if (v.type === "IMAGE") { const i = byImage.get(v.image), l = licenses.get(v.license); if (!i) bad("hình không có trong thư viện", `${at} → ${v.image}`); else if (!i.hosted || !l?.figure || i.license !== v.license) bad("hình trong bài chưa rõ quyền đăng lại", `${at} (${v.license ?? "không ghi"})`); if (!v.source_url || !v.author) bad("hình không có nguồn", at); if (!v.caption) bad("hình thiếu chú thích", at); if (existsSync(IMAGES) && !existsSync(path.join(IMAGES, `${v.image}.webp`))) bad("hình trong bài thiếu tệp", `${at} → ${v.image}.webp`); }
   else { const f = (t.figures ?? []).find((x) => `${t.slug}/${x.id}` === at); if (!f) bad("danh mục có lưu đồ mà bài không có", at); else { if (visualType(f) !== v.type) bad("loại hình không khớp", at); if (!figureKeys(f).size || !v.sources?.length) bad("hình không có nguồn", at); } }
 }
@@ -107,7 +111,7 @@ if (!process.argv.includes("--skip-dist")) {
     const f = ["benh", "chu-de"].map((k) => path.join(DIST, k, t.slug, "index.html")).find(existsSync); if (!f) { bad("chủ đề không có trang", t.slug); continue; }
     if (!t.claims?.length) continue; const h = readFileSync(f, "utf8"), text = plain(h), refs = (h.match(/<ol class="refs">[\s\S]*?<\/ol>/) ?? [""])[0];
     for (const c of t.claims) if (text.includes(c.text.trim())) shown++; else bad("phát biểu không có trên trang", c.key);
-    for (const g of t.figures ?? []) if (!h.includes(`<figure class="algo" id="hinh-${g.id}" data-kind="`) || !listed.includes(`/${t.slug}/#hinh-${g.id}"`)) bad("lưu đồ không có trên trang bài hoặc trong danh mục", `${t.slug}/${g.id}`);
+    for (const g of t.figures ?? []) if (!h.includes(`<figure class="algo${g.kind === "MECHANISM" ? " mech" : ""}" id="hinh-${g.id}" data-kind="`) || !listed.includes(`/${t.slug}/#hinh-${g.id}"`)) bad("lưu đồ không có trên trang bài hoặc trong danh mục", `${t.slug}/${g.id}`);
     const n = new Set(t.claims.map((c) => c.doc)).size, m = (refs.match(/<li id="tl-/g) ?? []).length; if (m < n) bad("danh mục tài liệu tham khảo thiếu", `${t.slug}: ${m}/${n}`);
   }
   count.shown = shown;

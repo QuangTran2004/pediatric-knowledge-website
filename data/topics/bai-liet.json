@@ -683,5 +683,60 @@
    "frequency": "Very rare (<4-1%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tra",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ liệt mềm nghi bại liệt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Liệt nhanh sau đợt giống cúm, cảm giác và nhận thức bình thường?",
+     "c": [
+      "bai-liet:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Gợi ý bại liệt",
+         "c": [
+          "bai-liet:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nguyên nhân khác của liệt mềm cấp",
+         "c": [
+          "bai-liet:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mọi trường hợp liệt mềm cấp phải được điều tra nhanh",
+     "c": [
+      "bai-liet:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hai mẫu bệnh phẩm cách ít nhất 24 giờ, trong 14 ngày đầu",
+     "c": [
+      "bai-liet:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

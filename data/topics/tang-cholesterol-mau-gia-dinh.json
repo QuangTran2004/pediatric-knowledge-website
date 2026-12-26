@@ -228,5 +228,110 @@
    "to": 87
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có LDL-C cao",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sàng lọc từ 2 tuổi khi gia đình có tăng cholesterol máu hoặc bệnh mạch vành sớm",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:a6"
+     ]
+    },
+    {
+     "t": "LDL-C?",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:rkhyp1",
+      "tang-cholesterol-mau-gia-dinh:rkhyp3"
+     ],
+     "if": [
+      {
+       "a": "Trên 4 mmol/L",
+       "then": [
+        {
+         "t": "Nghĩ đến tăng cholesterol máu gia đình",
+         "c": [
+          "tang-cholesterol-mau-gia-dinh:rkhyp1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 13 mmol/L, hoặc u vàng xuất hiện sớm",
+       "then": [
+        {
+         "t": "Nghĩ đến thể đồng hợp tử: hội chẩn khẩn",
+         "c": [
+          "tang-cholesterol-mau-gia-dinh:rkhyp3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Đích điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ăn uống lành mạnh, không hút thuốc, vận động",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:a7"
+     ]
+    },
+    {
+     "t": "Điều trị sớm, gồm cả statin",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:rkhyp2"
+     ]
+    },
+    {
+     "t": "LDL dưới 135 mg/dL?",
+     "c": [
+      "tang-cholesterol-mau-gia-dinh:a8"
+     ],
+     "if": [
+      {
+       "a": "Đạt",
+       "then": [
+        {
+         "t": "Tiếp tục theo dõi lipid máu",
+         "c": [
+          "tang-cholesterol-mau-gia-dinh:ab462911"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Nặng, không đáp ứng thuốc",
+       "c": [
+        "tang-cholesterol-mau-gia-dinh:vc51"
+       ],
+       "then": [
+        {
+         "t": "Cân nhắc lọc huyết tương, ghép gan",
+         "c": [
+          "tang-cholesterol-mau-gia-dinh:vc51"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

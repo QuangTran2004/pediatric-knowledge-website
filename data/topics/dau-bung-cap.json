@@ -338,7 +338,67 @@
      ]
     }
    ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí song song với chẩn đoán",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hồi sức, không chờ kết quả chụp phim mới mời hội chẩn",
+     "c": [
+      "dau-bung-cap:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Giảm đau thích hợp, không che lấp nguyên nhân nặng",
+     "c": [
+      "dau-bung-cap:rkabd1"
+     ]
+    },
+    {
+     "t": "Nghi viêm phúc mạc hoặc nhiễm khuẩn huyết?",
+     "c": [
+      "dau-bung-cap:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng sinh phổ rộng chống Gram âm và kỵ khí",
+         "c": [
+          "dau-bung-cap:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tái khám nhiều lần",
+         "c": [
+          "dau-bung-cap:rkabd0"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Viêm ruột thừa ở trẻ nhỏ có thể không điển hình",
+     "c": [
+      "dau-bung-cap:rkabd3"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

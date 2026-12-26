@@ -83,6 +83,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-mui-hong-cap:f1",
+   "section": "pathophysiology",
+   "text": "Sau khi vào niêm mạc mũi hoặc kết mạc, virus có mặt ở vòm mũi họng",
+   "doc": "pmid-30422556",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-hong-cap:f2",
+   "section": "pathophysiology",
+   "text": "Rhinovirus không trực tiếp hủy tế bào",
+   "doc": "pmid-30422556",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-hong-cap:f3",
+   "section": "pathophysiology",
+   "text": "Tăng chất gây viêm, cytokin",
+   "doc": "pmid-30422556",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-hong-cap:f4",
+   "section": "pathophysiology",
+   "text": "Bradykinin",
+   "doc": "pmid-30422556",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-hong-cap:f5",
+   "section": "pathophysiology",
+   "text": "Giãn tĩnh mạch ở cuốn mũi",
+   "doc": "pmid-30422556",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mui-hong-cap:f6",
+   "section": "pathophysiology",
+   "text": "Mệt, đau cơ, đau đầu",
+   "doc": "pmid-30422556",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mui-hong-cap:a3",
    "section": "pathophysiology",
    "text": "Rhinovirus ủ bệnh 1–4 ngày.",
@@ -194,5 +242,190 @@
    "to": 136
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Triệu chứng cảm lạnh do đáp ứng miễn dịch",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rhinovirus: 50–80% ca",
+     "c": [
+      "viem-mui-hong-cap:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vào niêm mạc mũi hoặc kết mạc, ủ bệnh 1–4 ngày",
+     "c": [
+      "viem-mui-hong-cap:a3",
+      "viem-mui-hong-cap:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Rhinovirus không trực tiếp hủy tế bào",
+     "c": [
+      "viem-mui-hong-cap:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tăng chất gây viêm, cytokin",
+     "c": [
+      "viem-mui-hong-cap:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Bradykinin",
+     "c": [
+      "viem-mui-hong-cap:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giãn tĩnh mạch ở cuốn mũi",
+     "c": [
+      "viem-mui-hong-cap:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Nghẹt mũi, chảy mũi, đau họng",
+     "c": [
+      "viem-mui-hong-cap:ab25564"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Mệt, đau cơ, đau đầu",
+     "c": [
+      "viem-mui-hong-cap:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Viêm tai giữa, viêm xoang, viêm phổi, cơn hen",
+     "c": [
+      "viem-mui-hong-cap:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ cảm lạnh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi tiếp xúc, nhà trẻ, tiêm chủng, bệnh kèm theo",
+     "c": [
+      "viem-mui-hong-cap:a4"
+     ]
+    },
+    {
+     "t": "Có viêm họng nghi liên cầu?",
+     "c": [
+      "viem-mui-hong-cap:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Liên cầu nhóm A chiếm 15–30% trẻ viêm họng",
+         "c": [
+          "viem-mui-hong-cap:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nhẹ đến vừa, tự khỏi",
+         "c": [
+          "viem-mui-hong-cap:ab25564"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm thêm hay không tùy tuổi, mùa dịch, mức độ nặng",
+     "c": [
+      "viem-mui-hong-cap:a6"
+     ]
+    },
+    {
+     "t": "Không dùng thuốc cảm lạnh không kê đơn cho trẻ dưới 4 tuổi",
+     "c": [
+      "viem-mui-hong-cap:a8"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

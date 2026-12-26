@@ -206,6 +206,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "phu-mach-di-truyen:f1",
+   "section": "pathophysiology",
+   "text": "C1-inhibitor thiếu (type 1) hoặc hỏng chức năng (type 2)",
+   "doc": "pmid-29489144",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "phu-mach-di-truyen:a3",
    "section": "pathophysiology",
    "text": "C1-inhibitor ức chế kallikrein, yếu tố Hageman hoạt hóa và các protease bổ thể.",
@@ -403,7 +411,118 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Bradykinin không được kìm hãm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen SERPING1",
+     "c": [
+      "phu-mach-di-truyen:vnd11_7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "C1-inhibitor thiếu (type 1) hoặc hỏng chức năng (type 2)",
+     "c": [
+      "phu-mach-di-truyen:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Kallikrein và yếu tố Hageman không bị ức chế",
+     "c": [
+      "phu-mach-di-truyen:a3",
+      "phu-mach-di-truyen:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Bradykinin được tạo quá mức",
+     "c": [
+      "phu-mach-di-truyen:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Phù",
+     "c": [
+      "phu-mach-di-truyen:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Phù không ngứa, không mày đay",
+     "c": [
+      "phu-mach-di-truyen:rkher0"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Phù ruột: triệu chứng tắc ruột",
+     "c": [
+      "phu-mach-di-truyen:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Phù đường thở trên, có thể gây ngạt",
+     "c": [
+      "phu-mach-di-truyen:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

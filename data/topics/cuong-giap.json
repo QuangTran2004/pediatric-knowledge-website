@@ -127,6 +127,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "cuong-giap:f1",
+   "section": "pathophysiology",
+   "text": "Tăng tổng hợp hormon giáp, tuyến giáp to",
+   "doc": "pmid-28846288",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cuong-giap:f2",
+   "section": "pathophysiology",
+   "text": "Hoạt hóa nguyên bào sợi quanh hốc mắt, tạo glycosaminoglycan",
+   "doc": "pmid-28846288",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cuong-giap:f3",
+   "section": "pathophysiology",
+   "text": "Cơ vận nhãn sưng do giữ nước",
+   "doc": "pmid-28846288",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cuong-giap:f4",
+   "section": "pathophysiology",
+   "text": "Lồi mắt, nhìn đôi, phù quanh mắt",
+   "doc": "pmid-28846288",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cuong-giap:f5",
+   "section": "pathophysiology",
+   "text": "Xơ hóa cơ không hồi phục",
+   "doc": "pmid-28846288",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "cuong-giap:a5",
    "section": "pathophysiology",
    "text": "Tế bào lympho T nhạy cảm với kháng nguyên tuyến giáp kích thích tế bào lympho B tạo kháng thể kích thích tuyến giáp.",
@@ -228,5 +268,233 @@
    "to": 70
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kháng thể kích thích tuyến giáp trong bệnh Graves",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiền sử gia đình; căng thẳng, hút thuốc, nhiễm trùng, iod",
+     "c": [
+      "cuong-giap:a3",
+      "cuong-giap:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào T kích thích tế bào B tạo kháng thể",
+     "c": [
+      "cuong-giap:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Kháng thể gắn thụ thể TSH, tác động giống TSH",
+     "c": [
+      "cuong-giap:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng tổng hợp hormon giáp, tuyến giáp to",
+     "c": [
+      "cuong-giap:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nóng, vã mồ hôi, ăn nhiều mà sút cân, dễ cáu gắt",
+     "c": [
+      "cuong-giap:vnic_159_160"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Hoạt hóa nguyên bào sợi quanh hốc mắt, tạo glycosaminoglycan",
+     "c": [
+      "cuong-giap:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Cơ vận nhãn sưng do giữ nước",
+     "c": [
+      "cuong-giap:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Lồi mắt, nhìn đôi, phù quanh mắt",
+     "c": [
+      "cuong-giap:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Xơ hóa cơ không hồi phục",
+     "c": [
+      "cuong-giap:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi cường giáp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nóng bức, ra mồ hôi, ăn nhiều, sút cân, cáu gắt, run tay",
+     "c": [
+      "cuong-giap:vnic_159_160"
+     ]
+    },
+    {
+     "t": "TSH?",
+     "c": [
+      "cuong-giap:a8"
+     ],
+     "if": [
+      {
+       "a": "Giảm",
+       "then": [
+        {
+         "t": "Đo FT4 và FT3",
+         "c": [
+          "cuong-giap:a8"
+         ]
+        },
+        {
+         "t": "TRAb dương tính ở 80–90% người bệnh Basedow",
+         "c": [
+          "cuong-giap:vnic_150"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không giảm",
+       "then": [
+        {
+         "t": "Phân biệt kháng hormon tuyến giáp, u tủy thượng thận",
+         "c": [
+          "cuong-giap:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt dùng hormon ngoại sinh, viêm tuyến giáp Hashimoto",
+     "c": [
+      "cuong-giap:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Mục tiêu điều trị cường giáp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kiểm soát nhanh triệu chứng và giảm tiết hormon tuyến giáp",
+     "c": [
+      "cuong-giap:a10"
+     ]
+    },
+    {
+     "t": "Có triệu chứng?",
+     "c": [
+      "cuong-giap:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thuốc chẹn beta giao cảm",
+         "c": [
+          "cuong-giap:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Giảm tiết hormon tuyến giáp",
+         "c": [
+          "cuong-giap:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

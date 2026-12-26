@@ -143,6 +143,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "chan-an-tam-than:f1",
+   "section": "pathophysiology",
+   "text": "Áp lực giữ cân nặng thấp trong thể thao, nghề nghiệp, truyền thông",
+   "doc": "pmid-29083743",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "chan-an-tam-than:a2",
    "section": "pathophysiology",
    "text": "Có thay đổi chức năng và cấu trúc não, thiếu hụt dopamin (hành vi ăn và phần thưởng) và serotonin (kiểm soát xung động).",
@@ -248,5 +256,184 @@
    "to": 151
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Yếu tố sinh học, xã hội và hậu quả của nhịn ăn",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu hụt dopamin, serotonin, thay đổi chức năng não",
+     "c": [
+      "chan-an-tam-than:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Áp lực giữ cân nặng thấp trong thể thao, nghề nghiệp, truyền thông",
+     "c": [
+      "chan-an-tam-than:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Sợ tăng cân, hình ảnh cơ thể sai lệch",
+     "c": [
+      "chan-an-tam-than:ab37431"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nhịn ăn, tự gây nôn, dùng thuốc nhuận tràng, tập quá mức",
+     "c": [
+      "chan-an-tam-than:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Vô kinh, chịu lạnh kém, táo bón, phù chi",
+     "c": [
+      "chan-an-tam-than:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Nhịp chậm, rối loạn nhịp do điện giải, hạ huyết áp",
+     "c": [
+      "chan-an-tam-than:a11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Dậy thì muộn, loãng xương, hạ đường huyết",
+     "c": [
+      "chan-an-tam-than:a12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Hội chứng nuôi ăn lại",
+     "c": [
+      "chan-an-tam-than:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sụt cân nghi chán ăn tâm thần",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sợ tăng cân dữ dội, hình ảnh cơ thể sai lệch",
+     "c": [
+      "chan-an-tam-than:ab37431"
+     ]
+    },
+    {
+     "t": "Hỏi tự gây nôn, thuốc lợi tiểu, nhuận tràng, tập quá mức",
+     "c": [
+      "chan-an-tam-than:a4"
+     ]
+    },
+    {
+     "t": "Công thức máu, đông máu, sinh hóa, vitamin D, TSH; điện tâm đồ",
+     "c": [
+      "chan-an-tam-than:a5"
+     ]
+    },
+    {
+     "t": "Cân nặng dưới 70% lý tưởng, sụt cân cấp kèm từ chối ăn, nguy cơ tự sát cao?",
+     "c": [
+      "chan-an-tam-than:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nhập viện",
+         "c": [
+          "chan-an-tam-than:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt cường giáp, celiac, kém hấp thu, co thắt tâm vị, ung thư",
+         "c": [
+          "chan-an-tam-than:a6"
+         ]
+        },
+        {
+         "t": "Phục hồi dinh dưỡng, trị liệu tâm lý; trẻ em có lợi từ trị liệu dựa vào gia đình",
+         "c": [
+          "chan-an-tam-than:a7",
+          "chan-an-tam-than:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -515,7 +515,84 @@
      ]
     }
    ]
+  },
+  {
+   "id": "can-thiep",
+   "kind": "TREATMENT",
+   "title": "Các mốc phát hiện và can thiệp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chẩn đoán trước 3 tháng, can thiệp trước 6 tháng tuổi",
+     "c": [
+      "nghe-kem:vnl1_73_74"
+     ]
+    },
+    {
+     "t": "Sàng lọc lần 2 đạt?",
+     "c": [
+      "nghe-kem:vnl1_71_72"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tai mũi họng đo ABR, ASSR",
+         "c": [
+          "nghe-kem:vnl1_71_72"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Đạt",
+       "then": [
+        {
+         "t": "Tuổi vàng phát triển ngôn ngữ là dưới 3 tuổi",
+         "c": [
+          "nghe-kem:vnu198_13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại nghe kém?",
+     "c": [
+      "nghe-kem:a14",
+      "nghe-kem:a13"
+     ],
+     "if": [
+      {
+       "a": "Dẫn truyền",
+       "then": [
+        {
+         "t": "Điều trị bệnh gây ra",
+         "c": [
+          "nghe-kem:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Khác",
+       "then": [
+        {
+         "t": "Theo nguyên nhân và lựa chọn của gia đình",
+         "c": [
+          "nghe-kem:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

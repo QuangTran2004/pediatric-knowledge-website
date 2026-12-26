@@ -333,7 +333,57 @@
      ]
     }
    ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Thoát vị bẹn: khi nào là cấp cứu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khối đẩy lên được?",
+     "c": [
+      "thoat-vi-ben:ab38303",
+      "thoat-vi-ben:a8"
+     ],
+     "if": [
+      {
+       "a": "Không, chắc, đau, nôn, bí đại tiện",
+       "then": [
+        {
+         "t": "Thoát vị nghẹt: cấp cứu ngoại khoa",
+         "c": [
+          "thoat-vi-ben:ab38303",
+          "thoat-vi-ben:a8"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Có thể hoại tử ruột; ở trẻ gái có thể hoại tử buồng trứng",
+         "c": [
+          "thoat-vi-ben:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Được",
+       "then": [
+        {
+         "t": "Khâu kín ống phúc tinh mạc ở lỗ bẹn sâu",
+         "c": [
+          "thoat-vi-ben:a13"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

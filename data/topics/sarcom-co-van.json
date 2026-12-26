@@ -302,5 +302,85 @@
    "to": 629
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có khối u phần mềm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vị trí?",
+     "c": [
+      "sarcom-co-van:a7",
+      "sarcom-co-van:a8",
+      "sarcom-co-van:a9"
+     ],
+     "if": [
+      {
+       "a": "Hốc mắt, mũi họng",
+       "then": [
+        {
+         "t": "Chảy mũi mủ, lồi mắt, liệt thần kinh sọ",
+         "c": [
+          "sarcom-co-van:a7",
+          "sarcom-co-van:vngl_18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tiết niệu – sinh dục",
+       "then": [
+        {
+         "t": "Đái máu, chảy máu âm đạo",
+         "c": [
+          "sarcom-co-van:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chi",
+       "then": [
+        {
+         "t": "Thường không đau",
+         "c": [
+          "sarcom-co-van:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ, phải chụp trước khi sinh thiết",
+     "c": [
+      "sarcom-co-van:a11",
+      "sarcom-co-van:a12"
+     ]
+    },
+    {
+     "t": "Sinh thiết quyết định chẩn đoán",
+     "c": [
+      "sarcom-co-van:vngl_39"
+     ]
+    },
+    {
+     "t": "Phân biệt sarcom Ewing, sarcom xương",
+     "c": [
+      "sarcom-co-van:a13"
+     ]
+    },
+    {
+     "t": "Phẫu thuật khi có thể và hóa trị theo nhóm nguy cơ",
+     "c": [
+      "sarcom-co-van:a14"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

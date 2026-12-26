@@ -88,6 +88,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "than-u-nuoc:f1",
+   "section": "pathophysiology",
+   "text": "Van niệu đạo, hẹp chỗ nối bể thận – niệu quản, niệu quản – bàng quang",
+   "doc": "pmid-33085364",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "than-u-nuoc:f2",
+   "section": "pathophysiology",
+   "text": "Tăng áp lực trong cầu thận, giảm mức lọc",
+   "doc": "pmid-33085364",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "than-u-nuoc:f3",
+   "section": "pathophysiology",
+   "text": "Hệ thống góp giãn, nhu mô mỏng",
+   "doc": "pmid-33085364",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "than-u-nuoc:f4",
+   "section": "pathophysiology",
+   "text": "Giảm tái hấp thu natri, giảm toan hóa, giảm cô đặc nước tiểu",
+   "doc": "pmid-33085364",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "than-u-nuoc:f5",
+   "section": "pathophysiology",
+   "text": "Teo vỏ thận, xơ ống – kẽ thận",
+   "doc": "pmid-33085364",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "than-u-nuoc:f6",
+   "section": "pathophysiology",
+   "text": "Nhiễm toan chuyển hóa",
+   "doc": "pmid-33085364",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "than-u-nuoc:a3",
    "section": "pathophysiology",
    "text": "Tắc làm tăng áp lực trong hệ thống góp, từ đó ảnh hưởng mức lọc cầu thận.",
@@ -184,5 +232,180 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tắc đường niệu làm mất dần chức năng thận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Van niệu đạo, hẹp chỗ nối bể thận – niệu quản, niệu quản – bàng quang",
+     "c": [
+      "than-u-nuoc:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tăng áp lực trong hệ thống góp",
+     "c": [
+      "than-u-nuoc:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tăng áp lực trong cầu thận, giảm mức lọc",
+     "c": [
+      "than-u-nuoc:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hệ thống góp giãn, nhu mô mỏng",
+     "c": [
+      "than-u-nuoc:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm tái hấp thu natri, giảm toan hóa, giảm cô đặc nước tiểu",
+     "c": [
+      "than-u-nuoc:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chán ăn, nhiễm khuẩn tiết niệu tái diễn",
+     "c": [
+      "than-u-nuoc:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Teo vỏ thận, xơ ống – kẽ thận",
+     "c": [
+      "than-u-nuoc:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nhiễm toan chuyển hóa",
+     "c": [
+      "than-u-nuoc:f6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "theo-doi",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ thận ứ nước",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường kính trước sau bể thận trên 10 mm?",
+     "c": [
+      "than-u-nuoc:rkant2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thăm dò thêm, chuyển chuyên khoa sớm",
+         "c": [
+          "than-u-nuoc:rkant2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hướng xử trí theo một hay hai bên và mức độ",
+         "c": [
+          "than-u-nuoc:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chụp bàng quang – niệu đạo khi tiểu tìm trào ngược",
+     "c": [
+      "than-u-nuoc:a6"
+     ]
+    },
+    {
+     "t": "Đo chức năng thận ban đầu",
+     "c": [
+      "than-u-nuoc:a7"
+     ]
+    },
+    {
+     "t": "Phân biệt nang quanh bể thận, đài thận to bẩm sinh",
+     "c": [
+      "than-u-nuoc:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

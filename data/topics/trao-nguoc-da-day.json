@@ -166,6 +166,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "trao-nguoc-da-day:f5",
+   "section": "pathophysiology",
+   "text": "Tăng áp lực trong ổ bụng",
+   "doc": "pmid-32119349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:f6",
+   "section": "pathophysiology",
+   "text": "Dịch dạ dày trào lên thực quản",
+   "doc": "pmid-32119349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-da-day:f7",
+   "section": "pathophysiology",
+   "text": "Nhu động thực quản kém, nước bọt ít: chậm làm sạch acid",
+   "doc": "pmid-32119349",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "trao-nguoc-da-day:a2",
    "section": "pathophysiology",
    "text": "Cơ chế van ở chỗ nối thực quản – dạ dày chống lại chênh lệch áp lực giữa ổ bụng và lồng ngực.",
@@ -416,7 +440,207 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hàng rào chống trào ngược và các chỗ bị suy yếu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Van ở chỗ nối thực quản – dạ dày chống chênh lệch áp lực",
+     "c": [
+      "trao-nguoc-da-day:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Cơ thắt thực quản dưới giãn thoáng qua",
+     "c": [
+      "trao-nguoc-da-day:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Thoát vị hoành",
+     "c": [
+      "trao-nguoc-da-day:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Tăng áp lực trong ổ bụng",
+     "c": [
+      "trao-nguoc-da-day:f5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Dịch dạ dày trào lên thực quản",
+     "c": [
+      "trao-nguoc-da-day:f6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Nhu động thực quản kém, nước bọt ít: chậm làm sạch acid",
+     "c": [
+      "trao-nguoc-da-day:f7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Acid, pepsin, muối mật gây viêm thực quản",
+     "c": [
+      "trao-nguoc-da-day:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Nóng rát sau xương ức, ợ trớ, đau ngực",
+     "c": [
+      "trao-nguoc-da-day:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Hẹp thực quản, hít sặc",
+     "c": [
+      "trao-nguoc-da-day:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Các bước điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhũ nhi chỉ quấy khóc?",
+     "c": [
+      "trao-nguoc-da-day:rkgas3"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Không dùng thuốc ức chế acid để thử chẩn đoán",
+         "c": [
+          "trao-nguoc-da-day:rkgas3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thuốc kháng bài tiết acid là thuốc chủ đạo",
+         "c": [
+          "trao-nguoc-da-day:vn49"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tăng độ quánh thức ăn; không dùng cho trẻ đẻ non dưới 37 tuần",
+     "c": [
+      "trao-nguoc-da-day:f2"
+     ]
+    },
+    {
+     "t": "Đáp ứng?",
+     "c": [
+      "trao-nguoc-da-day:f4"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đạt cân nặng và tăng trưởng bình thường",
+         "c": [
+          "trao-nguoc-da-day:vn41"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không, hoặc nguy cơ hít sặc",
+       "then": [
+        {
+         "t": "Điều trị ngoại khoa",
+         "c": [
+          "trao-nguoc-da-day:f4"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

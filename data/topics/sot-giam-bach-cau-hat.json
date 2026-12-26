@@ -462,7 +462,78 @@
      ]
     }
    ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ sốt sau hóa trị",
+   "for": "Trẻ em đang điều trị ung thư",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt kèm giảm bạch cầu hạt, dù mới nghi ngờ, là cấp cứu",
+     "c": [
+      "sot-giam-bach-cau-hat:rkfev0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi đợt hóa trị, thuốc đang dùng, nhiễm trùng trước đây, vi khuẩn kháng thuốc, dị ứng",
+     "c": [
+      "sot-giam-bach-cau-hat:a5"
+     ]
+    },
+    {
+     "t": "Tìm ổ nhiễm: đau có thể là dấu hiệu duy nhất",
+     "c": [
+      "sot-giam-bach-cau-hat:a4"
+     ]
+    },
+    {
+     "t": "Hai bộ cấy máu, ngoại vi và đường truyền trung tâm, trước kháng sinh",
+     "c": [
+      "sot-giam-bach-cau-hat:a6"
+     ]
+    },
+    {
+     "t": "Bạch cầu hạt?",
+     "c": [
+      "sot-giam-bach-cau-hat:a1"
+     ],
+     "if": [
+      {
+       "a": "Dưới 100 tế bào/µL",
+       "then": [
+        {
+         "t": "Giảm rất nặng: nguy cơ vi khuẩn vào máu tăng",
+         "c": [
+          "sot-giam-bach-cau-hat:a1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Từ 100 tế bào/µL trở lên",
+       "then": [
+        {
+         "t": "Vẫn dùng ngay kháng sinh phổ rộng",
+         "c": [
+          "sot-giam-bach-cau-hat:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nguyên nhân sốt khác: truyền máu, thuốc, khối u, virus, nấm",
+     "c": [
+      "sot-giam-bach-cau-hat:a7"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

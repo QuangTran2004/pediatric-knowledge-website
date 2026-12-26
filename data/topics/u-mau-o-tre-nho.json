@@ -218,6 +218,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-mau-o-tre-nho:f1",
+   "section": "pathophysiology",
+   "text": "Tế bào gốc từ nguyên bào nuôi của rau thai",
+   "doc": "pmid-30855820",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-mau-o-tre-nho:f2",
+   "section": "pathophysiology",
+   "text": "Tạo mạng lưới mao mạch",
+   "doc": "pmid-30855820",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-mau-o-tre-nho:a2",
    "section": "pathophysiology",
    "text": "Cơ chế chưa rõ; giả thuyết được ủng hộ nhiều nhất là thiếu oxy làm tăng GLUT1 và VEGF, huy động tế bào tiền thân nội mô.",
@@ -470,7 +486,214 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Giả thuyết về sự hình thành và diễn biến của u máu",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu oxy mô",
+     "c": [
+      "u-mau-o-tre-nho:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tăng GLUT1 và VEGF",
+     "c": [
+      "u-mau-o-tre-nho:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Huy động tế bào tiền thân nội mô",
+     "c": [
+      "u-mau-o-tre-nho:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào gốc từ nguyên bào nuôi của rau thai",
+     "c": [
+      "u-mau-o-tre-nho:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tạo mạng lưới mao mạch",
+     "c": [
+      "u-mau-o-tre-nho:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Khi sinh: da nhạt, dát đỏ, giãn mạch",
+     "c": [
+      "u-mau-o-tre-nho:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "U rõ trong 1–4 tuần, lớn nhanh 3 tháng đầu, rồi chậm lại",
+     "c": [
+      "u-mau-o-tre-nho:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Loét ở khoảng 10%",
+     "c": [
+      "u-mau-o-tre-nho:vne21_26"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá tổn thương nghi u máu",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "U xuất hiện khi nào?",
+     "c": [
+      "u-mau-o-tre-nho:a3",
+      "u-mau-o-tre-nho:a4",
+      "u-mau-o-tre-nho:a5"
+     ],
+     "if": [
+      {
+       "a": "Đã rõ ngay khi sinh",
+       "c": [
+        "u-mau-o-tre-nho:a5"
+       ],
+       "then": [
+        {
+         "t": "U máu bẩm sinh",
+         "c": [
+          "u-mau-o-tre-nho:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Rõ dần trong 1–4 tuần, lớn nhanh 3 tháng đầu",
+       "c": [
+        "u-mau-o-tre-nho:a4"
+       ],
+       "then": [
+        {
+         "t": "U máu trẻ nhỏ: chẩn đoán bằng lâm sàng",
+         "c": [
+          "u-mau-o-tre-nho:a4",
+          "u-mau-o-tre-nho:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có điểm cần tìm thêm?",
+     "c": [
+      "u-mau-o-tre-nho:vne21_34",
+      "u-mau-o-tre-nho:a7",
+      "u-mau-o-tre-nho:ab693123"
+     ],
+     "if": [
+      {
+       "a": "Trên 5 tổn thương da",
+       "then": [
+        {
+         "t": "Nguy cơ có u ở nội tạng",
+         "c": [
+          "u-mau-o-tre-nho:vne21_34"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "U sâu mà da không thay đổi",
+       "then": [
+        {
+         "t": "Siêu âm hoặc cộng hưởng từ",
+         "c": [
+          "u-mau-o-tre-nho:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có thể gây đau, giảm chức năng hoặc biến dạng",
+       "then": [
+        {
+         "t": "Cần chuyên khoa sớm",
+         "c": [
+          "u-mau-o-tre-nho:ab693123"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

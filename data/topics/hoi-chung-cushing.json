@@ -254,5 +254,109 @@
    "to": 160
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ tăng cân nhưng chậm cao",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tăng cân nhiều trong khi chiều cao tăng chậm gợi ý bệnh",
+     "c": [
+      "hoi-chung-cushing:a3"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cortisol nước bọt, cortisol tự do niệu 24 giờ",
+     "c": [
+      "hoi-chung-cushing:a7"
+     ]
+    },
+    {
+     "t": "Ít nhất hai xét nghiệm sàng lọc khác nhau tăng rõ?",
+     "c": [
+      "hoi-chung-cushing:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xác định, rồi định khu nguyên nhân",
+         "c": [
+          "hoi-chung-cushing:a6",
+          "hoi-chung-cushing:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt thiếu leptin, POMC, hội chứng Sotos, stress nặng",
+         "c": [
+          "hoi-chung-cushing:a8",
+          "hoi-chung-cushing:ab53703"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo nguyên nhân",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nguyên nhân?",
+     "c": [
+      "hoi-chung-cushing:a9",
+      "hoi-chung-cushing:a10"
+     ],
+     "if": [
+      {
+       "a": "Do thuốc",
+       "then": [
+        {
+         "t": "Giảm liều glucocorticoid có theo dõi",
+         "c": [
+          "hoi-chung-cushing:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "U tiết ACTH",
+       "then": [
+        {
+         "t": "Cắt u qua xương bướm",
+         "c": [
+          "hoi-chung-cushing:a10"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Xạ trị tuyến yên hiệu quả nhất ở trẻ em",
+         "c": [
+          "hoi-chung-cushing:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

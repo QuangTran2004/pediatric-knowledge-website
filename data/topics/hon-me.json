@@ -411,7 +411,95 @@
      ]
     }
    ]
+  },
+  {
+   "id": "tim-nguyen-nhan",
+   "kind": "DIAGNOSIS",
+   "title": "Tìm nguyên nhân hôn mê",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường huyết, điện giải, sàng lọc độc chất ngay",
+     "c": [
+      "hon-me:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi người nhà, người chứng kiến: đau đầu, chấn thương, co giật, tiếp xúc thuốc",
+     "c": [
+      "hon-me:a4",
+      "hon-me:a6"
+     ]
+    },
+    {
+     "t": "Có gợi ý gì?",
+     "c": [
+      "hon-me:a5",
+      "hon-me:vn152",
+      "hon-me:rkalt2",
+      "hon-me:vn79"
+     ],
+     "if": [
+      {
+       "a": "Khởi phát đột ngột",
+       "then": [
+        {
+         "t": "Chảy máu dưới nhện, chảy máu não, ngộ độc thuốc",
+         "c": [
+          "hon-me:a5"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đồng tử co nhỏ",
+       "then": [
+        {
+         "t": "Nghĩ đến ngộ độc opiat, có thể dùng thử naloxon",
+         "c": [
+          "hon-me:vn152"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Dấu chấn thương ở trẻ nhỏ",
+       "then": [
+        {
+         "t": "Nghĩ đến bạo hành trẻ em",
+         "c": [
+          "hon-me:rkalt2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Kiểu thở bất thường",
+       "then": [
+        {
+         "t": "Tổn thương não giữa và não sau",
+         "c": [
+          "hon-me:vn79"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt với các trạng thái rối loạn ý thức khác",
+     "c": [
+      "hon-me:a9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

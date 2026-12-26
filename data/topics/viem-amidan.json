@@ -182,6 +182,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-amidan:f1",
+   "section": "pathophysiology",
+   "text": "Protein M giúp tránh thực bào và bổ thể",
+   "doc": "pmid-32644433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-amidan:f2",
+   "section": "pathophysiology",
+   "text": "Ngoại độc tố sinh sốt, hoạt động như siêu kháng nguyên",
+   "doc": "pmid-32644433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-amidan:f3",
+   "section": "pathophysiology",
+   "text": "Hyaluronidase, streptokinase giúp lan vào mô sâu",
+   "doc": "pmid-32644433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-amidan:f4",
+   "section": "pathophysiology",
+   "text": "Streptolysin O làm nặng thêm tổn thương mô do tác động lên tiểu cầu và tế bào nội mô",
+   "doc": "pmid-32644433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-amidan:a5",
    "section": "pathophysiology",
    "text": "Vi khuẩn xâm nhập trực tiếp niêm mạc họng.",
@@ -306,5 +338,270 @@
    "to": 158
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Liên cầu nhóm A gây bệnh ở họng và biến chứng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Liên cầu nhóm A bám và xâm nhập niêm mạc họng",
+     "c": [
+      "viem-amidan:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Protein M giúp tránh thực bào và bổ thể",
+     "c": [
+      "viem-amidan:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Độc tố tan máu",
+     "c": [
+      "viem-amidan:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Ngoại độc tố sinh sốt, hoạt động như siêu kháng nguyên",
+     "c": [
+      "viem-amidan:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Hyaluronidase, streptokinase giúp lan vào mô sâu",
+     "c": [
+      "viem-amidan:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tổn thương mô họng, amidan",
+     "c": [
+      "viem-amidan:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt đột ngột, đau đầu, đau bụng",
+     "c": [
+      "viem-amidan:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Chấm xuất huyết ở vòm miệng, phù lưỡi gà",
+     "c": [
+      "viem-amidan:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Áp xe quanh amidan, áp xe thành sau họng, viêm xoang",
+     "c": [
+      "viem-amidan:a18"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Thấp tim, viêm cầu thận cấp, tinh hồng nhiệt",
+     "c": [
+      "viem-amidan:a19"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau họng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ có nguy cơ cao thấp tim?",
+     "c": [
+      "viem-amidan:rksor2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nên dùng kháng sinh, bất kể các dấu hiệu khác",
+         "c": [
+          "viem-amidan:rksor2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ho, chảy mũi, khàn tiếng?",
+         "c": [
+          "viem-amidan:a10"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Ít nghĩ tới liên cầu, nhưng không loại trừ được",
+             "c": [
+              "viem-amidan:a10"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Không, có chấm xuất huyết ở vòm miệng, phù lưỡi gà",
+           "c": [
+            "viem-amidan:a9"
+           ],
+           "then": [
+            {
+             "t": "Gợi ý liên cầu: test nhanh kháng nguyên khi nguy cơ trung bình hoặc cao",
+             "c": [
+              "viem-amidan:a9",
+              "viem-amidan:a12"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng Lemierre, viêm miệng do herpes, PFAPA",
+     "c": [
+      "viem-amidan:a13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm họng – amidan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghỉ ngơi, uống đủ nước, ăn mềm, giảm đau",
+     "c": [
+      "viem-amidan:a15"
+     ]
+    },
+    {
+     "t": "Xác định do liên cầu nhóm A?",
+     "c": [
+      "viem-amidan:a16"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Penicillin V uống; amoxicillin là lựa chọn thay thế",
+         "c": [
+          "viem-amidan:a16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chủ yếu điều trị triệu chứng",
+         "c": [
+          "viem-amidan:vb53"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng corticosteroid thường quy",
+     "c": [
+      "viem-amidan:a17"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -113,6 +113,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "giam-bach-cau-hat:f1",
+   "section": "pathophysiology",
+   "text": "Bạch cầu ngừng trưởng thành trong tủy, ở giai đoạn tiền tủy bào",
+   "doc": "pmid-29939524",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-bach-cau-hat:f3",
+   "section": "pathophysiology",
+   "text": "Dưới 1,5 G/L: nhiễm trùng tái diễn hay gặp hơn",
+   "doc": "pmid-29939524",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "giam-bach-cau-hat:ab95241",
    "section": "pathophysiology",
    "text": "Bạch cầu trung tính thực bào và tiêu diệt vi khuẩn, nấm, nên giữ vai trò thiết yếu trong bảo vệ cơ thể.",
@@ -221,5 +237,251 @@
    "to": 616
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao thiếu bạch cầu trung tính thì dễ nhiễm trùng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bẩm sinh: đột biến gen ELANE",
+     "c": [
+      "giam-bach-cau-hat:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thứ phát: tự miễn, hóa trị, nhiễm trùng, thuốc",
+     "c": [
+      "giam-bach-cau-hat:ab952413"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Bạch cầu ngừng trưởng thành trong tủy, ở giai đoạn tiền tủy bào",
+     "c": [
+      "giam-bach-cau-hat:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Giảm bạch cầu trung tính trong máu",
+     "c": [
+      "giam-bach-cau-hat:ab952413"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Giảm thực bào và tiêu diệt vi khuẩn, nấm",
+     "c": [
+      "giam-bach-cau-hat:ab95241"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Dưới 1,5 G/L: nhiễm trùng tái diễn hay gặp hơn",
+     "c": [
+      "giam-bach-cau-hat:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thể tự miễn: gan lách to",
+     "c": [
+      "giam-bach-cau-hat:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nhiễm trùng nặng, có thể tử vong",
+     "c": [
+      "giam-bach-cau-hat:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ giảm bạch cầu trung tính",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có sốt?",
+     "c": [
+      "giam-bach-cau-hat:vnf5_2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cấp cứu: kháng sinh kinh nghiệm ngay",
+         "c": [
+          "giam-bach-cau-hat:vnf5_2",
+          "giam-bach-cau-hat:vnf5_3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hỏi nhiễm trùng tái diễn, nhiễm vi khuẩn hoặc nấm hiếm gặp",
+         "c": [
+          "giam-bach-cau-hat:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "giam-bach-cau-hat:a6",
+      "giam-bach-cau-hat:a7"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh",
+       "c": [
+        "giam-bach-cau-hat:a6"
+       ],
+       "then": [
+        {
+         "t": "Kháng thể IgG của mẹ kháng bạch cầu trung tính của con",
+         "c": [
+          "giam-bach-cau-hat:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dưới 3 tuổi, nghi tự miễn",
+       "c": [
+        "giam-bach-cau-hat:a7"
+       ],
+       "then": [
+        {
+         "t": "Kháng thể kháng bạch cầu trung tính; âm tính không loại trừ bệnh",
+         "c": [
+          "giam-bach-cau-hat:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lớn hơn",
+       "then": [
+        {
+         "t": "Phân biệt với các bệnh thiếu kháng thể",
+         "c": [
+          "giam-bach-cau-hat:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Dùng G-CSF",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có phải thể tự miễn?",
+     "c": [
+      "giam-bach-cau-hat:a10"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "G-CSF chỉ khi có nhiễm trùng hoặc viêm miệng",
+         "c": [
+          "giam-bach-cau-hat:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "G-CSF là điều trị chủ yếu",
+         "c": [
+          "giam-bach-cau-hat:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nguy cơ thấp: ngừng kháng sinh khi bạch cầu hạt đạt 500/mm³ trong 2 ngày liên tiếp",
+     "c": [
+      "giam-bach-cau-hat:vnf5_50"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

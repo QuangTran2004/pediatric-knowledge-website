@@ -270,5 +270,141 @@
    "to": 122
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ vẹo cổ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bẩm sinh hay mắc phải?",
+     "c": [
+      "veo-co-do-co:rkcon1",
+      "veo-co-do-co:rkacq01"
+     ],
+     "if": [
+      {
+       "a": "Bẩm sinh, khối ở cơ ức đòn chũm",
+       "c": [
+        "veo-co-do-co:a6"
+       ],
+       "then": [
+        {
+         "t": "Khám phù hợp thì không cần thăm dò thêm",
+         "c": [
+          "veo-co-do-co:rkcon1"
+         ]
+        },
+        {
+         "t": "Khám khớp háng tìm loạn sản",
+         "c": [
+          "veo-co-do-co:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mắc phải sau chấn thương",
+       "c": [
+        "veo-co-do-co:rkacq01"
+       ],
+       "then": [
+        {
+         "t": "Xử trí như chấn thương cột sống cổ",
+         "c": [
+          "veo-co-do-co:rkacq01"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Mắc phải do cơ",
+       "c": [
+        "veo-co-do-co:rkacq2"
+       ],
+       "then": [
+        {
+         "t": "Giảm đau đơn giản",
+         "c": [
+          "veo-co-do-co:rkacq2"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt dị dạng đốt sống, hội chứng Klippel-Feil",
+     "c": [
+      "veo-co-do-co:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Tập cho trẻ vẹo cổ bẩm sinh",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Can thiệp ngay khi thấy khối xơ",
+     "c": [
+      "veo-co-do-co:vnu117_47"
+     ]
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "veo-co-do-co:rkcon23"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ",
+       "then": [
+        {
+         "t": "Người chăm sóc tập kéo giãn tại nhà",
+         "c": [
+          "veo-co-do-co:rkcon23"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Nặng hơn",
+       "then": [
+        {
+         "t": "Vật lý trị liệu",
+         "c": [
+          "veo-co-do-co:rkcon23"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cho nằm sấp khi thức, có người trông",
+     "c": [
+      "veo-co-do-co:a11"
+     ]
+    },
+    {
+     "t": "Khó thở, tím tái khi tập: ngừng ngay",
+     "c": [
+      "veo-co-do-co:vnu117_80"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

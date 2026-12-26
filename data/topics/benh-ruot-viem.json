@@ -146,6 +146,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-ruot-viem:f1",
+   "section": "pathophysiology",
+   "text": "Kháng nguyên môi trường, vi khuẩn ruột",
+   "doc": "pmid-28613792",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-ruot-viem:f2",
+   "section": "pathophysiology",
+   "text": "Crohn: viêm xuyên thành, tổn thương ruột",
+   "doc": "pmid-28613792",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-ruot-viem:f3",
+   "section": "pathophysiology",
+   "text": "Kém hấp thu, thiếu vitamin, thiếu máu",
+   "doc": "pmid-28613792",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-ruot-viem:a7",
    "section": "pathophysiology",
    "text": "Trong bệnh Crohn, đại thực bào, bạch cầu trung tính và tế bào T hỗ trợ tăng tiết chất gây viêm như TNF-alpha.",
@@ -424,7 +448,220 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh Crohn và viêm loét đại tràng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền",
+     "c": [
+      "benh-ruot-viem:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Kháng nguyên môi trường, vi khuẩn ruột",
+     "c": [
+      "benh-ruot-viem:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đáp ứng miễn dịch không phù hợp",
+     "c": [
+      "benh-ruot-viem:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Viêm loét đại tràng: hàng rào biểu mô khiếm khuyết",
+     "c": [
+      "benh-ruot-viem:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Crohn: đại thực bào, bạch cầu trung tính, tế bào T tăng tiết TNF-alpha",
+     "c": [
+      "benh-ruot-viem:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Crohn: viêm xuyên thành, tổn thương ruột",
+     "c": [
+      "benh-ruot-viem:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đau bụng tái diễn, tiêu chảy, sốt nhẹ",
+     "c": [
+      "benh-ruot-viem:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tiêu chảy ra máu, nhầy, mót rặn",
+     "c": [
+      "benh-ruot-viem:a10"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Hẹp ruột, rò, áp xe",
+     "c": [
+      "benh-ruot-viem:a16"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Kém hấp thu, thiếu vitamin, thiếu máu",
+     "c": [
+      "benh-ruot-viem:f3"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Tăng nguy cơ ung thư đại trực tràng",
+     "c": [
+      "benh-ruot-viem:a16",
+      "benh-ruot-viem:a17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị tấn công bệnh Crohn bằng dinh dưỡng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tấn công, lý tưởng trong 3 tháng, rồi duy trì",
+     "c": [
+      "benh-ruot-viem:a15"
+     ]
+    },
+    {
+     "t": "Dinh dưỡng đường ruột hoàn toàn (EEN) 6–8 tuần, có thể 12 tuần",
+     "c": [
+      "benh-ruot-viem:vnv3_32",
+      "benh-ruot-viem:vnv3_39"
+     ]
+    },
+    {
+     "t": "Hiệu quả sau 2–4 tuần tuân thủ tốt?",
+     "c": [
+      "benh-ruot-viem:vnv3_36"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tiếp tục đủ thời gian",
+         "c": [
+          "benh-ruot-viem:vnv3_39"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Xem xét corticosteroid toàn thân",
+         "c": [
+          "benh-ruot-viem:vnv3_36"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thuốc sinh học: đo nồng độ đáy để tối ưu liều",
+     "c": [
+      "benh-ruot-viem:ab21845"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

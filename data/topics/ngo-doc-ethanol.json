@@ -114,6 +114,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-ethanol:f1",
+   "section": "pathophysiology",
+   "text": "Uống nhầm rượu, nước súc miệng, dung dịch rửa tay, si rô ho",
+   "doc": "pmid-32491313",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:f2",
+   "section": "pathophysiology",
+   "text": "Thất điều, nói khó, giảm ý thức",
+   "doc": "pmid-32491313",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:f3",
+   "section": "pathophysiology",
+   "text": "Oxy hóa ethanol làm tăng tỷ số NADH/NAD⁺",
+   "doc": "pmid-32491313",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:f4",
+   "section": "pathophysiology",
+   "text": "Pyruvat chuyển thành lactat",
+   "doc": "pmid-32491313",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-ethanol:f5",
+   "section": "pathophysiology",
+   "text": "Nhiễm toan lactic",
+   "doc": "pmid-32491313",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-ethanol:a2",
    "section": "pathophysiology",
    "text": "Ethanol tăng tác dụng ức chế qua thụ thể GABA typ A và ức chế thụ thể NMDA.",
@@ -209,5 +249,214 @@
    "to": 182
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ethanol tác động lên não và chuyển hóa glucose",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống nhầm rượu, nước súc miệng, dung dịch rửa tay, si rô ho",
+     "c": [
+      "ngo-doc-ethanol:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tăng tác dụng ức chế của GABA typ A, ức chế thụ thể NMDA",
+     "c": [
+      "ngo-doc-ethanol:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Thất điều, nói khó, giảm ý thức",
+     "c": [
+      "ngo-doc-ethanol:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Oxy hóa ethanol làm tăng tỷ số NADH/NAD⁺",
+     "c": [
+      "ngo-doc-ethanol:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Ức chế tân tạo glucose",
+     "c": [
+      "ngo-doc-ethanol:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Hạ đường huyết, nhất là ở trẻ em",
+     "c": [
+      "ngo-doc-ethanol:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Pyruvat chuyển thành lactat",
+     "c": [
+      "ngo-doc-ethanol:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nhiễm toan lactic",
+     "c": [
+      "ngo-doc-ethanol:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá và xử trí trẻ ngộ độc ethanol",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường thở, hô hấp, tuần hoàn",
+     "c": [
+      "ngo-doc-ethanol:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đường huyết mao mạch sớm khi rối loạn ý thức",
+     "c": [
+      "ngo-doc-ethanol:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi số lượng, loại, thời điểm, chất dùng kèm",
+     "c": [
+      "ngo-doc-ethanol:a4"
+     ]
+    },
+    {
+     "t": "Là ethanol hay rượu độc?",
+     "c": [
+      "ngo-doc-ethanol:rketh0"
+     ],
+     "if": [
+      {
+       "a": "Methanol, ethylen glycol",
+       "then": [
+        {
+         "t": "Gây độc nặng chỉ với liều nhỏ",
+         "c": [
+          "ngo-doc-ethanol:rketh0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Ethanol",
+       "then": [
+        {
+         "t": "Trẻ nhỏ dễ hạ đường huyết nặng, hôn mê, hạ thân nhiệt",
+         "c": [
+          "ngo-doc-ethanol:rketh2"
+         ]
+        },
+        {
+         "t": "Giảm ý thức nhiều, nôn nhiều hoặc mất phản xạ bảo vệ?",
+         "c": [
+          "ngo-doc-ethanol:a9"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Bảo vệ đường thở",
+             "c": [
+              "ngo-doc-ethanol:a9"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Theo dõi đường huyết sát",
+             "c": [
+              "ngo-doc-ethanol:a10"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Vẫn phải tìm chấn thương đầu hoặc ngộ độc thuốc khác",
+     "c": [
+      "ngo-doc-ethanol:rketh3"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

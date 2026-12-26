@@ -142,6 +142,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "khe-ho-moi-vom:f2",
+   "section": "pathophysiology",
+   "text": "Khe hở môi, có thể lan tới xương hàm trên và vòm miệng",
+   "doc": "pmid-29489249",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khe-ho-moi-vom:f3",
+   "section": "pathophysiology",
+   "text": "Khe hở cung răng, xẹp cung hàm trên",
+   "doc": "pmid-29489249",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khe-ho-moi-vom:f4",
+   "section": "pathophysiology",
+   "text": "Ảnh hưởng khuôn mặt, phát âm, nuốt",
+   "doc": "pmid-29489249",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "khe-ho-moi-vom:f5",
+   "section": "pathophysiology",
+   "text": "Thời kỳ phôi thai: nụ mũi giữa không hòa nhập với nụ hàm trên",
+   "doc": "pmid-29489249",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "khe-ho-moi-vom:a4",
    "section": "pathophysiology",
    "text": "Cơ vòng môi bám bất thường vào bờ khe hở, nhân trung ngắn.",
@@ -233,5 +265,178 @@
    "to": 267
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Khe hở môi làm thay đổi giải phẫu và chức năng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thời kỳ phôi thai: nụ mũi giữa không hòa nhập với nụ hàm trên",
+     "c": [
+      "khe-ho-moi-vom:f5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Khe hở môi, có thể lan tới xương hàm trên và vòm miệng",
+     "c": [
+      "khe-ho-moi-vom:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Cơ vòng môi bám bất thường, nhân trung ngắn",
+     "c": [
+      "khe-ho-moi-vom:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Vách ngăn mũi, trụ mũi lệch",
+     "c": [
+      "khe-ho-moi-vom:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Khe hở cung răng, xẹp cung hàm trên",
+     "c": [
+      "khe-ho-moi-vom:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Khó bú, không ngậm được vú",
+     "c": [
+      "khe-ho-moi-vom:vnu256_48"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Hít sặc, tắc nghẽn đường thở",
+     "c": [
+      "khe-ho-moi-vom:a12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Ảnh hưởng khuôn mặt, phát âm, nuốt",
+     "c": [
+      "khe-ho-moi-vom:f4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Thứ tự can thiệp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hướng dẫn kỹ thuật cho ăn riêng; có thể cần đường nuôi ăn",
+     "c": [
+      "khe-ho-moi-vom:a9"
+     ]
+    },
+    {
+     "t": "Loại khe hở?",
+     "c": [
+      "khe-ho-moi-vom:a11",
+      "khe-ho-moi-vom:vnu256_113",
+      "khe-ho-moi-vom:a10"
+     ],
+     "if": [
+      {
+       "a": "Môi, có hoặc không kèm vòm",
+       "then": [
+        {
+         "t": "Mổ môi trước, lúc 4–6 tháng tuổi",
+         "c": [
+          "khe-ho-moi-vom:a11",
+          "khe-ho-moi-vom:vnu256_113"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Vòm",
+       "then": [
+        {
+         "t": "Tạo hình vòm",
+         "c": [
+          "khe-ho-moi-vom:a10"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phối hợp nhiều chuyên khoa, nhiều bước",
+     "c": [
+      "khe-ho-moi-vom:ab22002"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

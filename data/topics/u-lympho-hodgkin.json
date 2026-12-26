@@ -143,6 +143,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-lympho-hodgkin:f1",
+   "section": "pathophysiology",
+   "text": "Tế bào B trung tâm mầm đột biến",
+   "doc": "pmid-29763144",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-lympho-hodgkin:f2",
+   "section": "pathophysiology",
+   "text": "Hạch to: ít tế bào u giữa nhiều tế bào phản ứng",
+   "doc": "pmid-29763144",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-lympho-hodgkin:a4",
    "section": "pathophysiology",
    "text": "Tế bào Reed-Sternberg là đặc trưng của thể kinh điển, có nguồn gốc từ tế bào B trung tâm mầm.",
@@ -261,5 +277,185 @@
    "to": 656
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào Reed-Sternberg và mô xung quanh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm EBV, HIV, bệnh tự miễn, suy giảm miễn dịch",
+     "c": [
+      "u-lympho-hodgkin:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào B trung tâm mầm đột biến",
+     "c": [
+      "u-lympho-hodgkin:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào Reed-Sternberg",
+     "c": [
+      "u-lympho-hodgkin:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tiết IL-5, TGF-beta, kéo tế bào phản ứng tới",
+     "c": [
+      "u-lympho-hodgkin:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hạch to: ít tế bào u giữa nhiều tế bào phản ứng",
+     "c": [
+      "u-lympho-hodgkin:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Hạch cổ to dần, cứng, không đau",
+     "c": [
+      "u-lympho-hodgkin:vngn_10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt, vã mồ hôi đêm, sụt cân tới 30%; ngứa",
+     "c": [
+      "u-lympho-hodgkin:a6",
+      "u-lympho-hodgkin:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Lan tới trung thất, hạch ổ bụng",
+     "c": [
+      "u-lympho-hodgkin:vn12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi u lympho Hodgkin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hạch cổ to dần, cứng, không đau, kém di động; sốt, vã mồ hôi đêm, sụt cân, ngứa",
+     "c": [
+      "u-lympho-hodgkin:vngn_10",
+      "u-lympho-hodgkin:a6",
+      "u-lympho-hodgkin:a7"
+     ]
+    },
+    {
+     "t": "Ho, khó thở, đau ngực, phù áo khoác?",
+     "c": [
+      "u-lympho-hodgkin:vngn_12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hạch trung thất có thể chèn ép",
+         "c": [
+          "u-lympho-hodgkin:vngn_12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt tăng bạch cầu đơn nhân nhiễm khuẩn, u lympho không Hodgkin",
+         "c": [
+          "u-lympho-hodgkin:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chọc hút hạch chỉ định hướng",
+     "c": [
+      "u-lympho-hodgkin:vngn_19_31"
+     ]
+    },
+    {
+     "t": "Sinh thiết hạch lấy gọn cả vỏ: chẩn đoán xác định",
+     "c": [
+      "u-lympho-hodgkin:vngn_19_31"
+     ]
+    },
+    {
+     "t": "Hai nhóm: kinh điển và thể nốt ưu thế lympho bào",
+     "c": [
+      "u-lympho-hodgkin:ab31441"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -159,6 +159,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "covid-19:f1",
+   "section": "pathophysiology",
+   "text": "SARS-CoV-2 gắn thụ thể ACE2 bằng protein S",
+   "doc": "pmid-32150360",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:f2",
+   "section": "pathophysiology",
+   "text": "Giai đoạn muộn: tế bào T, bạch cầu đơn nhân, bạch cầu trung tính kéo tới",
+   "doc": "pmid-32150360",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:f3",
+   "section": "pathophysiology",
+   "text": "Cytokin: TNF, IL-1, IL-6",
+   "doc": "pmid-32150360",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:f4",
+   "section": "pathophysiology",
+   "text": "Ca nặng: cơn bão cytokin",
+   "doc": "pmid-32150360",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "covid-19:f5",
+   "section": "pathophysiology",
+   "text": "ACE2 có cả ở thực quản, ruột, cơ tim, ống thận",
+   "doc": "pmid-32150360",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "covid-19:a2",
    "section": "pathophysiology",
    "text": "Protein S trên bề mặt virus bị cắt thành tiểu đơn vị S1, giúp virus vào tế bào.",
@@ -218,5 +258,254 @@
    "to": 42
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai giai đoạn của COVID-19",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "SARS-CoV-2 gắn thụ thể ACE2 bằng protein S",
+     "c": [
+      "covid-19:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Virus vào tế bào và nhân lên",
+     "c": [
+      "covid-19:a2",
+      "covid-19:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Ủ bệnh trung bình 4–5 ngày",
+     "c": [
+      "covid-19:vnc1_24"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Giai đoạn muộn: tế bào T, bạch cầu đơn nhân, bạch cầu trung tính kéo tới",
+     "c": [
+      "covid-19:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Cytokin: TNF, IL-1, IL-6",
+     "c": [
+      "covid-19:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Viêm gây tổn thương mô toàn thân",
+     "c": [
+      "covid-19:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt, mệt, đau đầu, đau cơ, ho khan, khó thở",
+     "c": [
+      "covid-19:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Ca nặng: cơn bão cytokin",
+     "c": [
+      "covid-19:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "ACE2 có cả ở thực quản, ruột, cơ tim, ống thận",
+     "c": [
+      "covid-19:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Xét nghiệm khi nghi COVID-19",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, mệt, ho khan, đau cơ, khó thở; ủ bệnh trung bình 4–5 ngày",
+     "c": [
+      "covid-19:a4",
+      "covid-19:vnc1_24"
+     ]
+    },
+    {
+     "t": "Cần kết quả thế nào?",
+     "c": [
+      "covid-19:a5",
+      "covid-19:a6"
+     ],
+     "if": [
+      {
+       "a": "Xét nghiệm chuẩn",
+       "c": [
+        "covid-19:a5"
+       ],
+       "then": [
+        {
+         "t": "PCR bệnh phẩm mũi họng: tiêu chuẩn",
+         "c": [
+          "covid-19:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Kết quả nhanh",
+       "c": [
+        "covid-19:a6"
+       ],
+       "then": [
+        {
+         "t": "Test kháng nguyên, kém nhạy hơn",
+         "c": [
+          "covid-19:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng huyết thanh học để chẩn đoán nhiễm cấp",
+     "c": [
+      "covid-19:a7"
+     ]
+    },
+    {
+     "t": "Phân biệt viêm phổi do vi khuẩn, virus khác, cúm, viêm phổi hít",
+     "c": [
+      "covid-19:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí trẻ mắc COVID-19",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có cần hỗ trợ hô hấp?",
+     "c": [
+      "covid-19:rkcov1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hỗ trợ hô hấp phù hợp",
+         "c": [
+          "covid-19:rkcov1"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Remdesivir chỉ trong 7 ngày đầu, cho người bệnh nội trú; nên phối hợp dexamethason",
+         "c": [
+          "covid-19:vnc2_64_65"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi: khoảng 5% diễn tiến nặng, thường vào ngày thứ 5–8",
+         "c": [
+          "covid-19:vnc1_40"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chỉ dùng kháng sinh khi có bằng chứng bội nhiễm vi khuẩn",
+     "c": [
+      "covid-19:vnc2_98"
+     ]
+    },
+    {
+     "t": "Mẹ mắc bệnh không nặng: mẹ và trẻ chung phòng, tiếp tục bú",
+     "c": [
+      "covid-19:vnc3_33"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

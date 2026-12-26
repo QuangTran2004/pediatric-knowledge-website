@@ -199,6 +199,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-stevens-johnson:f1",
+   "section": "pathophysiology",
+   "text": "Fas ligand, perforin, granzym, granulysin làm chết tế bào sừng",
+   "doc": "pmid-29083827",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-stevens-johnson:a4",
    "section": "pathophysiology",
    "text": "Bệnh là phản ứng quá mẫn muộn typ IV qua trung gian tế bào T.",
@@ -636,5 +644,232 @@
    "to": 33
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tế bào T gây chết tế bào thượng bì trong hội chứng Stevens-Johnson",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Kháng sinh, thuốc chống động kinh, allopurinol, NSAID",
+     "c": [
+      "hoi-chung-stevens-johnson:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm trùng, nguyên nhân chính ở trẻ em",
+     "c": [
+      "hoi-chung-stevens-johnson:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thuốc gắn với phức hợp hòa hợp mô",
+     "c": [
+      "hoi-chung-stevens-johnson:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Hoạt hóa tế bào T CD8+ gây độc",
+     "c": [
+      "hoi-chung-stevens-johnson:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Fas ligand, perforin, granzym, granulysin làm chết tế bào sừng",
+     "c": [
+      "hoi-chung-stevens-johnson:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Hoại tử toàn bộ thượng bì, bọng nước dưới thượng bì",
+     "c": [
+      "hoi-chung-stevens-johnson:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Ban, bọng nước, loét niêm mạc, Nikolsky dương tính",
+     "c": [
+      "hoi-chung-stevens-johnson:vnd1_66",
+      "hoi-chung-stevens-johnson:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn huyết, loét giác mạc, mù lòa, xuất huyết tiêu hóa",
+     "c": [
+      "hoi-chung-stevens-johnson:vne14_46"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hội chứng Stevens-Johnson",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ban dát sẩn thành bọng nước, loét niêm mạc, viêm kết mạc, sốt",
+     "c": [
+      "hoi-chung-stevens-johnson:vnd1_66"
+     ]
+    },
+    {
+     "t": "Dấu hiệu Nikolsky dương tính; sinh thiết da sớm",
+     "c": [
+      "hoi-chung-stevens-johnson:a7",
+      "hoi-chung-stevens-johnson:a8"
+     ]
+    },
+    {
+     "t": "Diện tích da tổn thương?",
+     "c": [
+      "hoi-chung-stevens-johnson:ab38278"
+     ],
+     "if": [
+      {
+       "a": "Dưới 10%",
+       "then": [
+        {
+         "t": "Stevens-Johnson",
+         "c": [
+          "hoi-chung-stevens-johnson:ab38278"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "10–30%",
+       "then": [
+        {
+         "t": "Thể chồng lấp",
+         "c": [
+          "hoi-chung-stevens-johnson:ab38278"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 30%",
+       "then": [
+        {
+         "t": "Hoại tử thượng bì nhiễm độc: đe dọa tính mạng",
+         "c": [
+          "hoi-chung-stevens-johnson:ab38278",
+          "hoi-chung-stevens-johnson:vnd1_89_90"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí hội chứng Stevens-Johnson",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngừng thuốc nghi ngờ",
+     "c": [
+      "hoi-chung-stevens-johnson:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chuyển sớm tới đơn vị bỏng hoặc hồi sức, trong 24 giờ đầu",
+     "c": [
+      "hoi-chung-stevens-johnson:a10",
+      "hoi-chung-stevens-johnson:a11"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Đánh giá đường thở thường xuyên",
+     "c": [
+      "hoi-chung-stevens-johnson:a13"
+     ]
+    },
+    {
+     "t": "Bù dịch, giảm đau, chăm sóc vết thương, dinh dưỡng",
+     "c": [
+      "hoi-chung-stevens-johnson:a12"
+     ]
+    },
+    {
+     "t": "Tuyệt đối tránh dùng lại các thuốc nghi gây bệnh",
+     "c": [
+      "hoi-chung-stevens-johnson:vnd1_69"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Ở trẻ em, nhiễm trùng là nguyên nhân chính",
+     "c": [
+      "hoi-chung-stevens-johnson:a3"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

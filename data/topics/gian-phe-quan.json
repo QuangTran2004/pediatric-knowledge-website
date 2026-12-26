@@ -232,5 +232,77 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ ho đờm mủ kéo dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhiều đợt nhiễm khuẩn hô hấp phải dùng kháng sinh",
+     "c": [
+      "gian-phe-quan:a6"
+     ]
+    },
+    {
+     "t": "X-quang: hình đường ray, hình nhẫn",
+     "c": [
+      "gian-phe-quan:a11"
+     ]
+    },
+    {
+     "t": "Tìm bệnh nền: globulin miễn dịch, bệnh nấm Aspergillus phế quản phổi",
+     "c": [
+      "gian-phe-quan:a9"
+     ]
+    },
+    {
+     "t": "Test mồ hôi, gen CFTR để loại trừ xơ nang",
+     "c": [
+      "gian-phe-quan:a10"
+     ]
+    },
+    {
+     "t": "Ho ra máu?",
+     "c": [
+      "gian-phe-quan:a8"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ, lẫn trong đờm",
+       "then": [
+        {
+         "t": "Thường gặp",
+         "c": [
+          "gian-phe-quan:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nhiều",
+       "then": [
+        {
+         "t": "Có thể đe dọa tính mạng",
+         "c": [
+          "gian-phe-quan:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Làm sạch chất nhầy là nền tảng điều trị",
+     "c": [
+      "gian-phe-quan:a15"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

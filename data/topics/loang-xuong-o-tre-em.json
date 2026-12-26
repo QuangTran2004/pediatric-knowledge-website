@@ -461,7 +461,71 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi loãng xương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi gãy xương khi chấn thương nhẹ, dùng corticosteroid lâu ngày",
+     "c": [
+      "loang-xuong-o-tre-em:a6"
+     ]
+    },
+    {
+     "t": "Rất nhiều ca xẹp đốt sống không gây đau",
+     "c": [
+      "loang-xuong-o-tre-em:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "DEXA cổ xương đùi, cột sống thắt lưng và toàn thân",
+     "c": [
+      "loang-xuong-o-tre-em:a10"
+     ]
+    },
+    {
+     "t": "Có gãy xương đặc trưng kèm Z-score từ -2 trở xuống?",
+     "c": [
+      "loang-xuong-o-tre-em:a1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đủ tiêu chuẩn loãng xương ở trẻ em",
+         "c": [
+          "loang-xuong-o-tre-em:a1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa gãy xương",
+       "then": [
+        {
+         "t": "Tài liệu Việt Nam: lâm sàng gợi ý và Z-score ≤ -2",
+         "c": [
+          "loang-xuong-o-tre-em:vn54"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm nguyên nhân: calci, phosphat, phosphatase kiềm, vitamin D, PTH",
+     "c": [
+      "loang-xuong-o-tre-em:f4"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

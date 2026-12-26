@@ -402,6 +402,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thalassemia:f1",
+   "section": "pathophysiology",
+   "text": "Giảm hoặc không tạo chuỗi beta globin",
+   "doc": "pmid-30285376",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:f2",
+   "section": "pathophysiology",
+   "text": "Thừa chuỗi alpha tự do, kết tủa trong hồng cầu non",
+   "doc": "pmid-30285376",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:f3",
+   "section": "pathophysiology",
+   "text": "Stress oxy hóa, hỏng màng, hồng cầu non chết sớm trong tủy",
+   "doc": "pmid-30285376",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:f4",
+   "section": "pathophysiology",
+   "text": "Sinh hồng cầu không hiệu quả, tan máu",
+   "doc": "pmid-30285376",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thalassemia:f6",
+   "section": "pathophysiology",
+   "text": "Điều hòa sắt bị rối loạn",
+   "doc": "pmid-30285376",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thalassemia:a5",
    "section": "pathophysiology",
    "text": "Hemoglobin gồm hai chuỗi alpha và hai chuỗi không phải alpha.",
@@ -782,7 +822,264 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của beta thalassemia",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến thể gen HBB trên nhiễm sắc thể 11, di truyền lặn",
+     "c": [
+      "thalassemia:a4",
+      "thalassemia:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giảm hoặc không tạo chuỗi beta globin",
+     "c": [
+      "thalassemia:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thừa chuỗi alpha tự do, kết tủa trong hồng cầu non",
+     "c": [
+      "thalassemia:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Stress oxy hóa, hỏng màng, hồng cầu non chết sớm trong tủy",
+     "c": [
+      "thalassemia:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Sinh hồng cầu không hiệu quả, tan máu",
+     "c": [
+      "thalassemia:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "HbF thay dần bằng hemoglobin người lớn sau 6 tháng tuổi",
+     "c": [
+      "thalassemia:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thiếu máu mạn, vàng da, gan lách to",
+     "c": [
+      "thalassemia:a9",
+      "thalassemia:sign.byt"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Sinh máu ngoài tủy",
+     "c": [
+      "thalassemia:a12"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Biến dạng xương sọ mặt, suy tim cung lượng cao",
+     "c": [
+      "thalassemia:a12",
+      "thalassemia:sign.byt"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Rối loạn điều hòa sắt, quá tải sắt",
+     "c": [
+      "thalassemia:a13",
+      "thalassemia:f6"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Suy tuyến nội tiết, suy gan, suy tim",
+     "c": [
+      "thalassemia:comp.byt"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán thalassemia",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Tan máu tự miễn khác ở chỗ diễn biến cấp, không biến dạng xương, Coombs dương tính.",
+   "flow": [
+    {
+     "t": "Thiếu máu mạn, vàng da, gan lách to, biến dạng xương mặt",
+     "c": [
+      "thalassemia:sign.byt"
+     ]
+    },
+    {
+     "t": "Hemoglobin thấp, MCV thấp",
+     "c": [
+      "thalassemia:a11"
+     ]
+    },
+    {
+     "t": "Ferritin giảm?",
+     "c": [
+      "thalassemia:ddx.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới thiếu máu thiếu sắt: thành phần huyết sắc tố bình thường",
+         "c": [
+          "thalassemia:ddx.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thành phần huyết sắc tố bất thường và/hoặc có đột biến gen globin: thalassemia",
+         "c": [
+          "thalassemia:crit.byt"
+         ]
+        },
+        {
+         "t": "Mức độ của beta thalassemia?",
+         "c": [
+          "thalassemia:sev.byt"
+         ],
+         "if": [
+          {
+           "a": "Triệu chứng trước 2 tuổi, Hb thường dưới 70 g/L",
+           "then": [
+            {
+             "t": "Thể nặng",
+             "c": [
+              "thalassemia:sev.byt"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Triệu chứng sau 2 tuổi, Hb khoảng 70–100 g/L",
+           "then": [
+            {
+             "t": "Thể trung bình",
+             "c": [
+              "thalassemia:sev.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không triệu chứng, hồng cầu nhỏ, RDW trên 14%",
+           "c": [
+            "thalassemia:carrier.byt"
+           ],
+           "then": [
+            {
+             "t": "Người mang gen",
+             "c": [
+              "thalassemia:carrier.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đánh giá quá tải sắt: ferritin, cộng hưởng từ gan và tim",
+     "c": [
+      "thalassemia:iron.byt",
+      "thalassemia:t2.byt"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

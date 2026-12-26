@@ -514,6 +514,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "sot-xuat-huyet-dengue:f21",
+   "section": "pathophysiology",
+   "text": "Virus nhiễm tế bào miễn dịch tại da, tới hạch rồi vào máu",
+   "doc": "pmid-28613483",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-xuat-huyet-dengue:f22",
+   "section": "pathophysiology",
+   "text": "Đã nhiễm typ khác trước đó",
+   "doc": "pmid-28613483",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-xuat-huyet-dengue:f23",
+   "section": "pathophysiology",
+   "text": "Kháng thể không đủ trung hòa giúp virus vào tế bào dễ hơn",
+   "doc": "pmid-28613483",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-xuat-huyet-dengue:f24",
+   "section": "pathophysiology",
+   "text": "Tiết TNF-α, interferon-γ, IL-2, IL-8; hoạt hóa bổ thể",
+   "doc": "pmid-28613483",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-xuat-huyet-dengue:f25",
+   "section": "pathophysiology",
+   "text": "Protein NS1 phá lớp glycocalyx nội mô",
+   "doc": "pmid-28613483",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-xuat-huyet-dengue:f26",
+   "section": "pathophysiology",
+   "text": "Thoát huyết tương, đỉnh vào lúc hết sốt",
+   "doc": "pmid-28613483",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-xuat-huyet-dengue:f27",
+   "section": "pathophysiology",
+   "text": "Tủy xương bị ức chế, tiểu cầu bị phá hủy",
+   "doc": "pmid-28613483",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-xuat-huyet-dengue:f28",
+   "section": "pathophysiology",
+   "text": "Giảm tiểu cầu, xuất huyết",
+   "doc": "pmid-28613483",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "sot-xuat-huyet-dengue:a4",
    "section": "pathophysiology",
    "text": "Sau khi muỗi đốt, virus nhiễm vào tế bào miễn dịch tại da rồi tới hạch và lan toàn thân.",
@@ -1258,7 +1322,188 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của sốt xuất huyết Dengue",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Muỗi Aedes truyền virus Dengue",
+     "c": [
+      "sot-xuat-huyet-dengue:etio",
+      "sot-xuat-huyet-dengue:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Virus nhiễm tế bào miễn dịch tại da, tới hạch rồi vào máu",
+     "c": [
+      "sot-xuat-huyet-dengue:f21"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Đã nhiễm typ khác trước đó",
+     "c": [
+      "sot-xuat-huyet-dengue:f22"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Kháng thể không đủ trung hòa giúp virus vào tế bào dễ hơn",
+     "c": [
+      "sot-xuat-huyet-dengue:f23"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tải lượng virus cao",
+     "c": [
+      "sot-xuat-huyet-dengue:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Tiết TNF-α, interferon-γ, IL-2, IL-8; hoạt hóa bổ thể",
+     "c": [
+      "sot-xuat-huyet-dengue:f24"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Protein NS1 phá lớp glycocalyx nội mô",
+     "c": [
+      "sot-xuat-huyet-dengue:f25"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Tăng tính thấm thành mạch",
+     "c": [
+      "sot-xuat-huyet-dengue:patho"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Thoát huyết tương, đỉnh vào lúc hết sốt",
+     "c": [
+      "sot-xuat-huyet-dengue:f26"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Tủy xương bị ức chế, tiểu cầu bị phá hủy",
+     "c": [
+      "sot-xuat-huyet-dengue:f27"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "Giảm tiểu cầu, xuất huyết",
+     "c": [
+      "sot-xuat-huyet-dengue:f28"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "sign",
+     "t": "Tràn dịch màng phổi, màng bụng",
+     "c": [
+      "sot-xuat-huyet-dengue:patho"
+     ]
+    },
+    {
+     "id": "n",
+     "role": "outcome",
+     "t": "Sốc",
+     "c": [
+      "sot-xuat-huyet-dengue:patho"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "n",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "up"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

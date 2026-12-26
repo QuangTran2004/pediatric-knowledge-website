@@ -237,5 +237,73 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận thiếu máu hồng cầu to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xanh xao, viêm lưỡi, bệnh thần kinh ngoại vi",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a5",
+      "thieu-vitamin-b12-va-folat:a6"
+     ]
+    },
+    {
+     "t": "Công thức máu, tiêu bản, nồng độ B12 và folat",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a7"
+     ]
+    },
+    {
+     "t": "Kết quả rõ?",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a9",
+      "thieu-vitamin-b12-va-folat:a13"
+     ],
+     "if": [
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Đo acid methylmalonic và homocystein",
+         "c": [
+          "thieu-vitamin-b12-va-folat:a9"
+         ]
+        },
+        {
+         "t": "Tủy đồ phân biệt bạch cầu cấp, rối loạn sinh tủy",
+         "c": [
+          "thieu-vitamin-b12-va-folat:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Rõ",
+       "then": [
+        {
+         "t": "Bù vitamin B12 hoặc acid folic, tìm nguyên nhân",
+         "c": [
+          "thieu-vitamin-b12-va-folat:a14",
+          "thieu-vitamin-b12-va-folat:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xét nghiệm máu hằng tháng",
+     "c": [
+      "thieu-vitamin-b12-va-folat:a16"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -421,6 +421,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "uon-van:f11",
+   "section": "pathophysiology",
+   "text": "Chặn giải phóng GABA và glycin từ neuron ức chế",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van:f12",
+   "section": "pathophysiology",
+   "text": "Neuron vận động bị kích thích không kiểm soát",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van:f13",
+   "section": "pathophysiology",
+   "text": "Thượng thận giải phóng catecholamin không bị ức chế",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van:f14",
+   "section": "pathophysiology",
+   "text": "Trong tủy sống và thân não, độc tố tác động lên neuron trung gian ức chế",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "uon-van:a5",
    "section": "pathophysiology",
    "text": "Nha bào vào vết thương nảy mầm thành vi khuẩn, tiết tetanospasmin và tetanolysin.",
@@ -876,7 +908,205 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che-doc-to",
+   "kind": "MECHANISM",
+   "title": "Cơ chế co cứng cơ trong uốn ván",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nha bào Clostridium tetani vào vết thương, rốn",
+     "c": [
+      "uon-van:a5",
+      "uon-van:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nảy mầm, tiết tetanospasmin",
+     "c": [
+      "uon-van:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Gắn vào tận cùng thần kinh cơ",
+     "c": [
+      "uon-van:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vận chuyển ngược theo sợi trục tới tủy sống, thân não",
+     "c": [
+      "uon-van:a6",
+      "uon-van:f14"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Chặn giải phóng GABA và glycin từ neuron ức chế",
+     "c": [
+      "uon-van:f11"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Neuron vận động bị kích thích không kiểm soát",
+     "c": [
+      "uon-van:f12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Khít hàm, co cứng cơ đau, vẫn tỉnh",
+     "c": [
+      "uon-van:f6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Thượng thận giải phóng catecholamin không bị ức chế",
+     "c": [
+      "uon-van:f13"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Cường giao cảm: rối loạn nhịp, huyết áp dao động",
+     "c": [
+      "uon-van:a12"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Suy hô hấp",
+     "c": [
+      "uon-van:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "nhan-biet",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra uốn ván",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "uon-van:a7",
+      "uon-van:vn46"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh",
+       "then": [
+        {
+         "t": "Bỏ bú, rồi co cứng toàn thân, ưỡn cong người",
+         "c": [
+          "uon-van:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn hơn",
+       "then": [
+        {
+         "t": "Khít hàm là dấu hiệu sớm nhất",
+         "c": [
+          "uon-van:vn46"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Co cứng cơ đau, tăng khi kích thích, vẫn tỉnh",
+     "c": [
+      "uon-van:f6"
+     ]
+    },
+    {
+     "t": "Thứ tự: mặt, gáy, cổ, lưng, bụng, chi, ngực",
+     "c": [
+      "uon-van:vn48"
+     ]
+    },
+    {
+     "t": "Ủ bệnh hai ngày đến hai tháng, đa số trong 8 ngày",
+     "c": [
+      "uon-van:vn9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -410,6 +410,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-soi:f1",
+   "section": "pathophysiology",
+   "text": "Hít giọt khí dung có virus sởi",
+   "doc": "pmid-28846330",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-soi:f2",
+   "section": "pathophysiology",
+   "text": "Virus chuyển sang tế bào biểu mô hô hấp",
+   "doc": "pmid-28846330",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-soi:f4",
+   "section": "pathophysiology",
+   "text": "Protein V và C ức chế tạo interferon",
+   "doc": "pmid-28846330",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-soi:f5",
+   "section": "pathophysiology",
+   "text": "Tế bào lympho thâm nhiễm quanh mạch ở da",
+   "doc": "pmid-28846330",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-soi:f6",
+   "section": "pathophysiology",
+   "text": "Suy giảm miễn dịch kéo dài nhiều tuần đến nhiều năm",
+   "doc": "pmid-28846330",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-soi:f7",
+   "section": "pathophysiology",
+   "text": "Tế bào nhớ cũ bị thay bằng lympho đặc hiệu sởi",
+   "doc": "pmid-28846330",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-soi:f9",
+   "section": "pathophysiology",
+   "text": "Phản ứng viêm ban đầu gây chảy mũi, viêm kết mạc và ho",
+   "doc": "pmid-28846330",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-soi:f10",
+   "section": "pathophysiology",
+   "text": "Ức chế miễn dịch làm trẻ dễ bị nhiễm khuẩn thứ phát",
+   "doc": "pmid-28846330",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-soi:a1",
    "section": "pathophysiology",
    "text": "Virus vào đường hô hấp, nhiễm tế bào lympho, tế bào tua và đại thực bào phế nang.",
@@ -840,7 +904,288 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của sởi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hít giọt khí dung có virus sởi",
+     "c": [
+      "benh-soi:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nhiễm lympho bào, tế bào tua, đại thực bào phế nang",
+     "c": [
+      "benh-soi:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Lan tới mô bạch huyết rồi vào máu",
+     "c": [
+      "benh-soi:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Virus chuyển sang tế bào biểu mô hô hấp",
+     "c": [
+      "benh-soi:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sốt, ho, chảy mũi, viêm kết mạc",
+     "c": [
+      "benh-soi:a2",
+      "benh-soi:f9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Bong tế bào khi ho, hắt hơi: lây cho người khác",
+     "c": [
+      "benh-soi:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Protein V và C ức chế tạo interferon",
+     "c": [
+      "benh-soi:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Tế bào lympho thâm nhiễm quanh mạch ở da",
+     "c": [
+      "benh-soi:f5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Ban dát sẩn từ mặt lan xuống",
+     "c": [
+      "benh-soi:a6",
+      "benh-soi:rash.byt"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Suy giảm miễn dịch kéo dài nhiều tuần đến nhiều năm",
+     "c": [
+      "benh-soi:f6"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "cell",
+     "t": "Tế bào nhớ cũ bị thay bằng lympho đặc hiệu sởi",
+     "c": [
+      "benh-soi:f7"
+     ],
+     "guess": true
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Bội nhiễm: viêm phổi, viêm tai giữa",
+     "c": [
+      "benh-soi:comp.byt",
+      "benh-soi:f10"
+     ]
+    },
+    {
+     "id": "n",
+     "role": "outcome",
+     "t": "Viêm não",
+     "c": [
+      "benh-soi:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "l",
+     "to": "k",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "n",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi mắc sởi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt cao, ho, chảy mũi, viêm kết mạc 2–4 ngày",
+     "c": [
+      "benh-soi:prod.byt"
+     ]
+    },
+    {
+     "t": "Hạt Koplik, hoặc ban dát sẩn từ sau tai, mặt lan xuống thân?",
+     "c": [
+      "benh-soi:rash.byt",
+      "benh-soi:prod.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ca lâm sàng",
+         "c": [
+          "benh-soi:crit.byt"
+         ]
+        },
+        {
+         "t": "Thời điểm lấy mẫu?",
+         "c": [
+          "benh-soi:lab.byt"
+         ],
+         "if": [
+          {
+           "a": "Viêm long hoặc 72 giờ đầu của ban",
+           "then": [
+            {
+             "t": "PCR",
+             "c": [
+              "benh-soi:lab.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Từ ngày thứ 3 sau phát ban",
+           "then": [
+            {
+             "t": "IgM; âm tính mà vẫn nghi thì làm lại sau 72 giờ hoặc làm PCR",
+             "c": [
+              "benh-soi:lab.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "IgM hoặc PCR dương tính: ca xác định",
+         "c": [
+          "benh-soi:crit.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt rubella, đào ban, Kawasaki, sốt mò",
+         "c": [
+          "benh-soi:a7",
+          "benh-soi:a8",
+          "benh-soi:ddx.byt"
+         ]
+        },
+        {
+         "t": "Thể không điển hình: sốt nhẹ, ít ban, dễ bỏ qua",
+         "c": [
+          "benh-soi:atyp.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bỏ bú, nôn mọi thứ, tím tái, thở nhanh, rối loạn tri giác: tái khám ngay",
+     "c": [
+      "benh-soi:warn.byt"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

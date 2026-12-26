@@ -173,6 +173,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dai-dam:f1",
+   "section": "pathophysiology",
+   "text": "Bàng quang chậm trưởng thành",
+   "doc": "pmid-31424765",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dai-dam:a5",
    "section": "pathophysiology",
    "text": "Thể ban đêm đơn thuần do mất cân bằng giữa sức chứa bàng quang và lượng nước tiểu ban đêm, cùng với việc trẻ không thức dậy khi bàng quang đầy.",
@@ -379,7 +387,194 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ba yếu tố gây đái dầm đơn thuần",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền: một bố hoặc mẹ từng bị 44%, cả hai 77%",
+     "c": [
+      "dai-dam:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Bàng quang chậm trưởng thành",
+     "c": [
+      "dai-dam:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Sức chứa bàng quang không đủ",
+     "c": [
+      "dai-dam:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Lượng nước tiểu ban đêm nhiều",
+     "c": [
+      "dai-dam:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Không thức dậy khi bàng quang đầy",
+     "c": [
+      "dai-dam:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đái dầm ban đêm, không có triệu chứng ban ngày",
+     "c": [
+      "dai-dam:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thể không đơn thuần: đái gấp, són tiểu ban ngày",
+     "c": [
+      "dai-dam:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Buồn khổ, giảm tự trọng, ảnh hưởng cả gia đình",
+     "c": [
+      "dai-dam:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào điều trị đái dầm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ trên 6 tuổi?",
+     "c": [
+      "dai-dam:rkenu1",
+      "dai-dam:rkenu3"
+     ],
+     "if": [
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Thường không bắt đầu điều trị: tỷ lệ tự khỏi cao",
+         "c": [
+          "dai-dam:rkenu1"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Trẻ có động lực và hợp tác?",
+         "c": [
+          "dai-dam:a10",
+          "dai-dam:a11"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Chuông báo là biện pháp hiệu quả nhất",
+             "c": [
+              "dai-dam:rkenu3"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không khó chịu",
+           "then": [
+            {
+             "t": "Có thể hoãn",
+             "c": [
+              "dai-dam:a11"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị tăng động giảm chú ý và táo bón kèm theo",
+     "c": [
+      "dai-dam:vb37"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

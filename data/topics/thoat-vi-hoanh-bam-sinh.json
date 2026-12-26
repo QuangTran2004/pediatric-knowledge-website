@@ -476,6 +476,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thoat-vi-hoanh-bam-sinh:f9",
+   "section": "pathophysiology",
+   "text": "Tiểu động mạch phổi dày lớp áo giữa và áo ngoài",
+   "doc": "pmid-32310536",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoat-vi-hoanh-bam-sinh:f10",
+   "section": "pathophysiology",
+   "text": "Tăng sức cản mạch phổi",
+   "doc": "pmid-32310536",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoat-vi-hoanh-bam-sinh:f11",
+   "section": "pathophysiology",
+   "text": "Tăng áp phổi dai dẳng",
+   "doc": "pmid-32310536",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thoat-vi-hoanh-bam-sinh:a4",
    "section": "pathophysiology",
    "text": "Tạng bụng chèn ép phổi đang phát triển, làm giảm phân nhánh phế nang, mật độ mao mạch và thể tích phổi.",
@@ -807,7 +831,206 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Sinh lý bệnh của thoát vị hoành bẩm sinh",
+   "for": "Thai và trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ hoành không khép kín ở tuần 8–12 thai kỳ",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tạng bụng lên lồng ngực, chèn ép phổi đang phát triển",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ít nhánh phế nang, ít mao mạch, phổi nhỏ",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thiểu sản phổi hai bên, nặng hơn ở bên thoát vị",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tiểu động mạch phổi dày lớp áo giữa và áo ngoài",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:f9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tăng sức cản mạch phổi",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:f10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Bụng lõm lòng thuyền, giảm thông khí bên tổn thương",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:vn21_17",
+      "thoat-vi-hoanh-bam-sinh:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tím",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tăng áp phổi dai dẳng",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:f11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh suy hô hấp, bụng lõm",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ tím, bụng lõm, giảm thông khí một bên",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a6"
+     ]
+    },
+    {
+     "t": "X-quang: quai ruột trong lồng ngực, trung thất bị đẩy",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a8"
+     ]
+    },
+    {
+     "t": "Siêu âm tim đánh giá tăng áp phổi",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a9"
+     ]
+    },
+    {
+     "t": "Gan có thoát vị?",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tiên lượng xấu",
+         "c": [
+          "thoat-vi-hoanh-bam-sinh:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Mức độ tùy thiểu sản phổi và tăng áp phổi",
+         "c": [
+          "thoat-vi-hoanh-bam-sinh:vn21_13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thể nhẹ biểu hiện muộn: khó bú, nhiễm khuẩn hô hấp tái diễn",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a7"
+     ]
+    },
+    {
+     "t": "Phân biệt dị dạng nang tuyến phổi, nhão cơ hoành",
+     "c": [
+      "thoat-vi-hoanh-bam-sinh:a11"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -293,7 +293,79 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau xương về đêm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau từng lúc, nặng về đêm, có thể sốt dai dẳng",
+     "c": [
+      "sarcom-ewing:a6",
+      "sarcom-ewing:vngj_15"
+     ]
+    },
+    {
+     "t": "X-quang: tiêu xương gặm nhấm, tam giác Codman, dạng vỏ hành",
+     "c": [
+      "sarcom-ewing:a8"
+     ]
+    },
+    {
+     "t": "Có di căn?",
+     "c": [
+      "sarcom-ewing:vngj_16_17",
+      "sarcom-ewing:vngj_27"
+     ],
+     "if": [
+      {
+       "a": "X-quang phổi không rõ",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính phổi",
+         "c": [
+          "sarcom-ewing:vngj_27"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "10–30% đã di căn lúc chẩn đoán",
+       "then": [
+        {
+         "t": "Hay gặp nhất ở phổi, xương, tủy xương",
+         "c": [
+          "sarcom-ewing:vngj_16_17"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ xác định mức lan và khả năng phẫu thuật",
+     "c": [
+      "sarcom-ewing:a9"
+     ]
+    },
+    {
+     "t": "Phân biệt viêm xương tủy, sarcom xương",
+     "c": [
+      "sarcom-ewing:a10"
+     ]
+    },
+    {
+     "t": "Hóa trị tấn công, rồi xạ trị, phẫu thuật hoặc cả hai",
+     "c": [
+      "sarcom-ewing:a11"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

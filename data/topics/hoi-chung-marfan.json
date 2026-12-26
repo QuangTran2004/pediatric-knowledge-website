@@ -833,5 +833,72 @@
    "to": 169
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hội chứng Marfan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chi dài, ngón tay dài, vẹo cột sống, biến dạng lồng ngực",
+     "c": [
+      "hoi-chung-marfan:a6"
+     ]
+    },
+    {
+     "t": "Giãn gốc động mạch chủ hoặc lệch thủy tinh thể?",
+     "c": [
+      "hoi-chung-marfan:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dấu hiệu chủ yếu của tiêu chuẩn Ghent",
+         "c": [
+          "hoi-chung-marfan:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt Loeys-Dietz, Weill-Marchesani",
+         "c": [
+          "hoi-chung-marfan:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ nhỏ thể tiến triển nhanh: suy tim do hở van hai lá",
+     "c": [
+      "hoi-chung-marfan:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chẹn beta, theo dõi, sửa động mạch chủ có kế hoạch",
+     "c": [
+      "hoi-chung-marfan:a11"
+     ]
+    },
+    {
+     "t": "Tránh thể thao va chạm, thi đấu, gắng sức tĩnh",
+     "c": [
+      "hoi-chung-marfan:ab151031"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

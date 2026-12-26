@@ -113,6 +113,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-gan-nhiem-mo-khong-do-ruou:f1",
+   "section": "pathophysiology",
+   "text": "Béo phì, đái tháo đường typ 2, rối loạn lipid máu",
+   "doc": "pmid-37603664",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gan-nhiem-mo-khong-do-ruou:f2",
+   "section": "pathophysiology",
+   "text": "Biến thể gen",
+   "doc": "pmid-37603664",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gan-nhiem-mo-khong-do-ruou:f3",
+   "section": "pathophysiology",
+   "text": "Kháng insulin, đòn thứ nhất, làm triglycerid tích tụ trong tế bào gan",
+   "doc": "pmid-37603664",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gan-nhiem-mo-khong-do-ruou:f4",
+   "section": "pathophysiology",
+   "text": "Đòn thứ hai: stress oxy hóa, cytokin",
+   "doc": "pmid-37603664",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-gan-nhiem-mo-khong-do-ruou:f5",
+   "section": "pathophysiology",
+   "text": "Viêm gan nhiễm mỡ",
+   "doc": "pmid-37603664",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-gan-nhiem-mo-khong-do-ruou:a4",
    "section": "pathophysiology",
    "text": "Kháng insulin làm triglycerid tích tụ trong tế bào gan, khiến gan dễ bị tổn thương.",
@@ -197,5 +237,177 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thuyết hai đòn trong bệnh gan nhiễm mỡ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Nguồn lưu ý cơ chế thật phức tạp hơn thuyết hai đòn.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Béo phì, đái tháo đường typ 2, rối loạn lipid máu",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Biến thể gen",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đòn thứ nhất: kháng insulin, triglycerid tích trong tế bào gan",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:a4",
+      "benh-gan-nhiem-mo-khong-do-ruou:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Đòn thứ hai: stress oxy hóa, cytokin",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Viêm gan nhiễm mỡ",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:f5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Phần lớn không triệu chứng; hay gặp mệt mỏi",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bệnh gan giai đoạn cuối, ung thư biểu mô tế bào gan",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bệnh tim mạch",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi gan nhiễm mỡ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đa số không triệu chứng; men gan bình thường không loại trừ",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:a5",
+      "benh-gan-nhiem-mo-khong-do-ruou:a6"
+     ]
+    },
+    {
+     "t": "Phân biệt bệnh Wilson, viêm gan C, thuốc",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:a9"
+     ]
+    },
+    {
+     "t": "Cần xác định viêm gan nhiễm mỡ và mức xơ hóa?",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:a8"
+     ],
+     "if": [
+      {
+       "a": "Cần",
+       "then": [
+        {
+         "t": "Sinh thiết gan: tiêu chuẩn vàng, xâm lấn",
+         "c": [
+          "benh-gan-nhiem-mo-khong-do-ruou:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tỷ lệ AST/ALT dưới 1",
+         "c": [
+          "benh-gan-nhiem-mo-khong-do-ruou:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thay đổi lối sống, giảm cân cho mọi trường hợp",
+     "c": [
+      "benh-gan-nhiem-mo-khong-do-ruou:ab36646"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -312,7 +312,111 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai vòng tuần hoàn song song trong chuyển gốc động mạch",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vách thân – nón động mạch đi thẳng, không xoắn ốc",
+     "c": [
+      "chuyen-goc-dong-mach:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Động mạch chủ xuất phát phía trước, bên phải động mạch phổi",
+     "c": [
+      "chuyen-goc-dong-mach:ab07043"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hai vòng tuần hoàn chạy song song",
+     "c": [
+      "chuyen-goc-dong-mach:ab07043"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Máu trộn qua thông liên nhĩ, thông liên thất, ống động mạch",
+     "c": [
+      "chuyen-goc-dong-mach:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Mức độ tím tùy kích thước lỗ thông",
+     "c": [
+      "chuyen-goc-dong-mach:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Lỗ thông nhỏ: máu trộn ít",
+     "c": [
+      "chuyen-goc-dong-mach:a4",
+      "chuyen-goc-dong-mach:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy tim, rối loạn nhịp, tử vong nếu không điều trị",
+     "c": [
+      "chuyen-goc-dong-mach:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

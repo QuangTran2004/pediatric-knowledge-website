@@ -565,5 +565,229 @@
    "en": "SPTA1"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ thiếu máu, vàng da, lách to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tiêu bản máu, hồng cầu lưới, công thức máu, bilirubin",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a10"
+     ]
+    },
+    {
+     "t": "Tan máu Coombs âm tính, MCHC tăng, tiền sử gia đình?",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chẩn đoán được; xét nghiệm gen hiếm khi cần",
+         "c": [
+          "hong-cau-hinh-cau-di-truyen:a11",
+          "hong-cau-hinh-cau-di-truyen:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không điển hình",
+       "then": [
+        {
+         "t": "Test gắn eosin-5-maleimid, phân tích gen",
+         "c": [
+          "hong-cau-hinh-cau-di-truyen:a19",
+          "hong-cau-hinh-cau-di-truyen:a18"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt thiếu G6PD, thiếu pyruvat kinase, tan máu tự miễn",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a14",
+      "hong-cau-hinh-cau-di-truyen:a15"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh tăng bilirubin",
+       "c": [
+        "hong-cau-hinh-cau-di-truyen:a14"
+       ],
+       "then": [
+        {
+         "t": "Điều trị ngay để tránh vàng da nhân",
+         "c": [
+          "hong-cau-hinh-cau-di-truyen:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn hơn",
+       "then": [
+        {
+         "t": "Acid folic, truyền hồng cầu khi có cơn",
+         "c": [
+          "hong-cau-hinh-cau-di-truyen:ab44605"
+         ]
+        },
+        {
+         "t": "Cắt lách cải thiện triệu chứng nhưng có nguy cơ lâu dài",
+         "c": [
+          "hong-cau-hinh-cau-di-truyen:a15",
+          "hong-cau-hinh-cau-di-truyen:a20"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không bổ sung sắt trừ khi xác nhận thiếu sắt",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:ab446014"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ màng hồng cầu yếu tới tan máu ở lách",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu spectrin, ankyrin, băng 3 hoặc băng 4.2",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Màng mất ổn định, mất dần lớp lipid",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hồng cầu thành hình cầu, sức bền thẩm thấu giảm",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hồng cầu bị phá hủy khi qua lách",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Lách to, thiếu máu, tăng bilirubin máu",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Sỏi mật sắc tố, vàng da tắc mật",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a16"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cause",
+     "t": "Nhiễm parvovirus B19",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a16"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Cơn bất sản",
+     "c": [
+      "hong-cau-hinh-cau-di-truyen:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

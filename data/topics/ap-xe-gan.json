@@ -217,5 +217,83 @@
    "to": 357
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọc hút, dẫn lưu hay phẫu thuật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm, cộng hưởng từ hoặc cắt lớp vi tính",
+     "c": [
+      "ap-xe-gan:vc27"
+     ]
+    },
+    {
+     "t": "Nghi amip: tìm Entamoeba histolytica trong phân, huyết thanh",
+     "c": [
+      "ap-xe-gan:a5"
+     ]
+    },
+    {
+     "t": "Viêm phúc mạc, vỡ, nhiều ổ lớn hoặc dẫn lưu thất bại?",
+     "c": [
+      "ap-xe-gan:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phẫu thuật",
+         "c": [
+          "ap-xe-gan:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kích thước?",
+         "c": [
+          "ap-xe-gan:a8"
+         ],
+         "if": [
+          {
+           "a": "Dưới 5 cm",
+           "then": [
+            {
+             "t": "Có thể chỉ cần chọc hút",
+             "c": [
+              "ap-xe-gan:a8"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Lớn hơn",
+           "then": [
+            {
+             "t": "Có thể cần đặt ống dẫn lưu",
+             "c": [
+              "ap-xe-gan:a8"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

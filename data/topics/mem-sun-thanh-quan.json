@@ -121,6 +121,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "mem-sun-thanh-quan:f1",
+   "section": "pathophysiology",
+   "text": "Thở rít thì hít vào",
+   "doc": "pmid-31334986",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mem-sun-thanh-quan:f2",
+   "section": "pathophysiology",
+   "text": "Tự đỡ dần khi thanh quản trưởng thành",
+   "doc": "pmid-31334986",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "mem-sun-thanh-quan:a6",
    "section": "pathophysiology",
    "text": "Tổn thương cốt lõi là sự yếu về cấu trúc của mô thanh quản, chủ yếu ở vùng thượng thanh môn.",
@@ -350,5 +366,288 @@
    "to": 209
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế thở rít trong mềm sụn thanh quản",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Trương lực thanh quản giảm do thần kinh phối hợp bất thường",
+     "c": [
+      "mem-sun-thanh-quan:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Sụn thanh quản mềm và non",
+     "c": [
+      "mem-sun-thanh-quan:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Bệnh thần kinh – cơ, giảm trương lực toàn thân",
+     "c": [
+      "mem-sun-thanh-quan:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nắp thanh quản, nếp phễu – nắp mềm hoặc thừa mô",
+     "c": [
+      "mem-sun-thanh-quan:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Mô thượng thanh môn bị hút vào lòng đường thở khi hít vào",
+     "c": [
+      "mem-sun-thanh-quan:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thở rít thì hít vào",
+     "c": [
+      "mem-sun-thanh-quan:f1"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tắc nghẽn từng lúc, nặng khi gắng sức",
+     "c": [
+      "mem-sun-thanh-quan:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Tăng công thở, tiêu hao năng lượng",
+     "c": [
+      "mem-sun-thanh-quan:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Chậm tăng trưởng",
+     "c": [
+      "mem-sun-thanh-quan:a9"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Tự đỡ dần khi thanh quản trưởng thành",
+     "c": [
+      "mem-sun-thanh-quan:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "up"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận nhũ nhi thở rít nghi mềm sụn thanh quản",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi tiền sử sinh, đặt nội khí quản, cơn ngừng thở, thở ồn ở nhà",
+     "c": [
+      "mem-sun-thanh-quan:a11"
+     ]
+    },
+    {
+     "t": "Thở rít có ngay sau sinh?",
+     "c": [
+      "mem-sun-thanh-quan:vb15"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới liệt dây thanh, hẹp hạ thanh môn bẩm sinh",
+         "c": [
+          "mem-sun-thanh-quan:vb15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nội soi thanh quản ống mềm khi trẻ thức",
+         "c": [
+          "mem-sun-thanh-quan:a12"
+         ]
+        },
+        {
+         "t": "Triệu chứng nặng?",
+         "c": [
+          "mem-sun-thanh-quan:a13"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Soi thanh quản và phế quản tại phòng mổ",
+             "c": [
+              "mem-sun-thanh-quan:a13"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Theo dõi cân nặng, không chỉ nghe tiếng thở",
+             "c": [
+              "mem-sun-thanh-quan:a10"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghi hít sặc: chụp nuốt có cản quang",
+     "c": [
+      "mem-sun-thanh-quan:a15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị mềm sụn thanh quản",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ?",
+     "c": [
+      "mem-sun-thanh-quan:a18",
+      "mem-sun-thanh-quan:a20"
+     ],
+     "if": [
+      {
+       "a": "Thở rít nhẹ hoặc vừa, không khó bú",
+       "c": [
+        "mem-sun-thanh-quan:a18"
+       ],
+       "then": [
+        {
+         "t": "Theo dõi, chú ý tăng cân và triệu chứng nặng",
+         "c": [
+          "mem-sun-thanh-quan:a18"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Bú khó",
+       "c": [
+        "mem-sun-thanh-quan:a19"
+       ],
+       "then": [
+        {
+         "t": "Cho bú đúng tư thế, làm đặc thức ăn",
+         "c": [
+          "mem-sun-thanh-quan:a19"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Triệu chứng nặng dần hoặc chậm tăng trưởng",
+       "c": [
+        "mem-sun-thanh-quan:a21"
+       ],
+       "then": [
+        {
+         "t": "Phẫu thuật: tạo hình thượng thanh môn là lựa chọn đầu tiên",
+         "c": [
+          "mem-sun-thanh-quan:a20"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

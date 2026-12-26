@@ -238,5 +238,58 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nôn từng đợt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Công thức máu, điện giải, đường huyết, chức năng gan, lipase, nước tiểu",
+     "c": [
+      "non-chu-ky:a8"
+     ]
+    },
+    {
+     "t": "Đã loại trừ bệnh cấu trúc, chuyển hóa, thần kinh?",
+     "c": [
+      "non-chu-ky:a7"
+     ],
+     "if": [
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Tiêu chuẩn Rome V (2026)",
+         "c": [
+          "non-chu-ky:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Chụp X-quang đường tiêu hóa trên có cản quang",
+         "c": [
+          "non-chu-ky:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Vị thành niên: hỏi sử dụng cần sa",
+     "c": [
+      "non-chu-ky:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

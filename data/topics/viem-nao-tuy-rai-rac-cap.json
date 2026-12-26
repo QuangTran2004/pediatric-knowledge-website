@@ -742,5 +742,257 @@
    "frequency": "Very rare (<4-1%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Phản ứng miễn dịch nhầm vào myelin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm trùng hoặc tiêm chủng trước đó: 50–85%",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Cơ địa di truyền",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào miễn dịch, kháng thể phản ứng chéo với myelin",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào đơn nhân thâm nhiễm quanh mạch",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Phù, đôi khi chảy máu",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Mất myelin, hoại tử mô lân cận",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Trung bình 26 ngày sau: sốt, đau đầu, nôn",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a6",
+      "viem-nao-tuy-rai-rac-cap:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Triệu chứng thần kinh đa ổ, tiến triển nhanh trong vài ngày",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Động kinh sau bệnh",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a19"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có bệnh não và dấu thần kinh nhiều ổ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trung bình 26 ngày sau nhiễm trùng; 25% không có đợt bệnh trước",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a6",
+      "viem-nao-tuy-rai-rac-cap:a7"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ: tăng tín hiệu T2, FLAIR",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a10",
+      "viem-nao-tuy-rai-rac-cap:a11"
+     ]
+    },
+    {
+     "t": "Có bệnh não và dấu hiệu nhiều ổ?",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:ab36844"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đúng tiêu chuẩn quốc tế; tìm kháng thể kháng MOG",
+         "c": [
+          "viem-nao-tuy-rai-rac-cap:ab36844",
+          "viem-nao-tuy-rai-rac-cap:a24"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không đủ",
+       "then": [
+        {
+         "t": "Chỉ 35% trẻ chẩn đoán lâm sàng đáp ứng đủ tiêu chuẩn",
+         "c": [
+          "viem-nao-tuy-rai-rac-cap:a22"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt viêm não virus, huyết khối tĩnh mạch não, xơ cứng rải rác",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, dấu hiệu màng não hoặc bệnh não cấp?",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a14"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có thể bắt đầu aciclovir và kháng sinh trong lúc chờ",
+         "c": [
+          "viem-nao-tuy-rai-rac-cap:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Corticosteroid liều cao tĩnh mạch",
+         "c": [
+          "viem-nao-tuy-rai-rac-cap:a15"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Methylprednisolon 30 mg/kg/ngày, tối đa 1 000 mg/ngày, 3–5 ngày",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a16"
+     ]
+    },
+    {
+     "t": "Ngừng sớm có thể tăng nguy cơ tái phát",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a17"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Kháng trị: trao đổi huyết tương hoặc cyclophosphamid",
+     "c": [
+      "viem-nao-tuy-rai-rac-cap:a18"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

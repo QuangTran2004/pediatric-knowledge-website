@@ -132,6 +132,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-dai:f1",
+   "section": "pathophysiology",
+   "text": "Hệ thần kinh trung ương: virus nhân lên rất nhanh",
+   "doc": "pmid-28846292",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-dai:f2",
+   "section": "pathophysiology",
+   "text": "Từ não lan ra các mô theo sợi trục",
+   "doc": "pmid-28846292",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-dai:f3",
+   "section": "pathophysiology",
+   "text": "Tuyến nước bọt",
+   "doc": "pmid-28846292",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-dai:f4",
+   "section": "pathophysiology",
+   "text": "Tăng tiết nước bọt",
+   "doc": "pmid-28846292",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-dai:a6",
    "section": "pathophysiology",
    "text": "Virus nhân lên tại chỗ rồi tới tận cùng thần kinh cơ.",
@@ -393,5 +425,130 @@
    "frequency": "Very frequent (99-80%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus dại đi từ vết cắn tới não rồi tới tuyến nước bọt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vết cắn, vết thương hở, niêm mạc dính nước bọt có virus",
+     "c": [
+      "benh-dai:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nhân lên tại chỗ, tới tận cùng thần kinh – cơ",
+     "c": [
+      "benh-dai:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đi ngược theo sợi trục về hạch rễ sau",
+     "c": [
+      "benh-dai:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hệ thần kinh trung ương: virus nhân lên rất nhanh",
+     "c": [
+      "benh-dai:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Từ não lan ra các mô theo sợi trục",
+     "c": [
+      "benh-dai:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tuyến nước bọt",
+     "c": [
+      "benh-dai:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tăng tiết nước bọt",
+     "c": [
+      "benh-dai:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Co giật, loạn thần, liệt, hôn mê, tử vong",
+     "c": [
+      "benh-dai:a14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Vết thương ở đầu, cổ: ủ bệnh ngắn hơn",
+     "c": [
+      "benh-dai:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

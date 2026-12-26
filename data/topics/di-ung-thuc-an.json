@@ -213,6 +213,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "di-ung-thuc-an:f1",
+   "section": "pathophysiology",
+   "text": "Hàng rào da hỏng, dị nguyên thức ăn vào qua da",
+   "doc": "pmid-29489188",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuc-an:f2",
+   "section": "pathophysiology",
+   "text": "IgE gắn lên dưỡng bào và bạch cầu ái kiềm",
+   "doc": "pmid-29489188",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuc-an:f3",
+   "section": "pathophysiology",
+   "text": "Giải phóng histamin và chất gây viêm",
+   "doc": "pmid-29489188",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuc-an:f4",
+   "section": "pathophysiology",
+   "text": "Co cơ trơn, giãn mạch, tăng tiết nhầy",
+   "doc": "pmid-29489188",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuc-an:f5",
+   "section": "pathophysiology",
+   "text": "Phản vệ: từ hai cơ quan trở lên, hoặc tụt huyết áp",
+   "doc": "pmid-29489188",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "di-ung-thuc-an:a4",
    "section": "pathophysiology",
    "text": "Khi mẫn cảm, tế bào tua trình diện kháng nguyên, hoạt hóa tế bào Th2, rồi tế bào B tạo IgE đặc hiệu.",
@@ -426,7 +466,197 @@
      "tone": "ok"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mẫn cảm và phản ứng trong dị ứng thức ăn qua IgE",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Gia đình có bệnh cơ địa, trẻ bị viêm da cơ địa",
+     "c": [
+      "di-ung-thuc-an:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hàng rào da hỏng, dị nguyên thức ăn vào qua da",
+     "c": [
+      "di-ung-thuc-an:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào tua trình diện kháng nguyên, hoạt hóa Th2",
+     "c": [
+      "di-ung-thuc-an:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào B tạo IgE đặc hiệu",
+     "c": [
+      "di-ung-thuc-an:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "IgE gắn lên dưỡng bào và bạch cầu ái kiềm",
+     "c": [
+      "di-ung-thuc-an:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Ăn lại thức ăn đó",
+     "c": [
+      "di-ung-thuc-an:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Giải phóng histamin và chất gây viêm",
+     "c": [
+      "di-ung-thuc-an:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Co cơ trơn, giãn mạch, tăng tiết nhầy",
+     "c": [
+      "di-ung-thuc-an:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Mày đay, phù mạch sau vài phút tới 1 giờ",
+     "c": [
+      "di-ung-thuc-an:vnd5_20"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Phản vệ: từ hai cơ quan trở lên, hoặc tụt huyết áp",
+     "c": [
+      "di-ung-thuc-an:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí dị ứng thức ăn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghi phản vệ?",
+     "c": [
+      "di-ung-thuc-an:vn39",
+      "di-ung-thuc-an:rkfoo0"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tiêm adrenalin ngay",
+         "c": [
+          "di-ung-thuc-an:vn39",
+          "di-ung-thuc-an:vnd5_73"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tránh thức ăn nghi gây phản ứng qua IgE",
+         "c": [
+          "di-ung-thuc-an:rkfoo2"
+         ]
+        },
+        {
+         "t": "Không cần tránh thức ăn tương tự đã dung nạp",
+         "c": [
+          "di-ung-thuc-an:rkfoo2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khi về: kế hoạch xử trí dị ứng, lịch theo dõi",
+     "c": [
+      "di-ung-thuc-an:rkfoo3"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

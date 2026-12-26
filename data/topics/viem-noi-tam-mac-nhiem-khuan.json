@@ -234,6 +234,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-noi-tam-mac-nhiem-khuan:f9",
+   "section": "pathophysiology",
+   "text": "Tiểu cầu kết tụ, hoạt hóa đông máu",
+   "doc": "pmid-32491573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-noi-tam-mac-nhiem-khuan:f10",
+   "section": "pathophysiology",
+   "text": "Mảnh sùi vô khuẩn",
+   "doc": "pmid-32491573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-noi-tam-mac-nhiem-khuan:f11",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn vào máu từ ổ nhiễm hoặc sau thủ thuật răng lợi",
+   "doc": "pmid-32491573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-noi-tam-mac-nhiem-khuan:f12",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn độc lực bám dính, kéo thêm tiểu cầu và fibrin",
+   "doc": "pmid-32491573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-noi-tam-mac-nhiem-khuan:f13",
+   "section": "pathophysiology",
+   "text": "Bệnh hay gặp ở tổn thương có dòng xoáy mạnh như thông liên thất nhỏ, van hẹp",
+   "doc": "pmid-32491573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-noi-tam-mac-nhiem-khuan:a5",
    "section": "pathophysiology",
    "text": "Nội tâm mạc lành lặn thường đề kháng với vi khuẩn.",
@@ -493,7 +533,210 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế hình thành mảnh sùi",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dòng xoáy qua van bệnh, thông liên thất nhỏ",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:a7",
+      "viem-noi-tam-mac-nhiem-khuan:f13"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Catheter, điện cực",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:a7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Nội tâm mạc tổn thương",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tiểu cầu kết tụ, hoạt hóa đông máu",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:f9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Mảnh sùi vô khuẩn",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:f10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Vi khuẩn vào máu từ ổ nhiễm hoặc sau thủ thuật răng lợi",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:f11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Vi khuẩn độc lực bám dính, kéo thêm tiểu cầu và fibrin",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:f12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Mảnh sùi nhiễm khuẩn: tế bào viêm, tơ huyết, tiểu cầu",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Sốt, vã mồ hôi đêm, mệt",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:a10",
+      "viem-noi-tam-mac-nhiem-khuan:a11"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Suy van cấp, suy tim",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:a17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "d",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt có nguy cơ viêm nội tâm mạc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghĩ tới khi có yếu tố nguy cơ và sốt không rõ nguyên nhân",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cấy máu nhiều lần trước kháng sinh, siêu âm tim tìm sùi",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:f5"
+     ]
+    },
+    {
+     "t": "2 tiêu chuẩn chính, hoặc 1 chính và 3 phụ?",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:f1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chắc chắn trên lâm sàng",
+         "c": [
+          "viem-noi-tam-mac-nhiem-khuan:f1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có thể không sốt nếu suy giảm miễn dịch hoặc đã dùng kháng sinh",
+         "c": [
+          "viem-noi-tam-mac-nhiem-khuan:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điện tâm đồ thường bình thường",
+     "c": [
+      "viem-noi-tam-mac-nhiem-khuan:a12"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -72,5 +72,128 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ xuất huyết",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có sốt, rối loạn ý thức hoặc sốc?",
+     "c": [
+      "nhiem-nao-mo-cau:a8",
+      "nhiem-nao-mo-cau:a7"
+     ],
+     "if": [
+      {
+       "a": "Có, ban xuất huyết",
+       "then": [
+        {
+         "t": "Nghĩ tới nhiễm não mô cầu",
+         "c": [
+          "nhiem-nao-mo-cau:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kiểu xuất huyết?",
+         "c": [
+          "giam-tieu-cau-mien-dich:sign.byt",
+          "hemophilia:clin.byt",
+          "xuat-huyet:gp1",
+          "viem-mao-mach-iga:a8",
+          "xuat-huyet:gp2"
+         ],
+         "if": [
+          {
+           "a": "Chấm, nốt, mảng nhiều lứa tuổi, trẻ trông khỏe",
+           "c": [
+            "giam-tieu-cau-mien-dich:sign.byt",
+            "giam-tieu-cau-mien-dich:a7"
+           ],
+           "then": [
+            {
+             "t": "Công thức máu và phết máu: giảm tiểu cầu miễn dịch",
+             "c": [
+              "giam-tieu-cau-mien-dich:lab.rch"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Sờ thấy được, ở mông và chi dưới",
+           "c": [
+            "viem-mao-mach-iga:a8"
+           ],
+           "then": [
+            {
+             "t": "Viêm mao mạch IgA",
+             "c": [
+              "viem-mao-mach-iga:a8"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Khớp, cơ, tái phát, ở trẻ trai",
+           "c": [
+            "hemophilia:clin.byt",
+            "hemophilia:a10"
+           ],
+           "then": [
+            {
+             "t": "Hemophilia: APTT, yếu tố VIII, IX",
+             "c": [
+              "hemophilia:lab.byt"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Mũi, răng miệng, rong kinh, sau can thiệp",
+           "c": [
+            "xuat-huyet:gp1"
+           ],
+           "then": [
+            {
+             "t": "Bệnh von Willebrand",
+             "c": [
+              "xuat-huyet:gp1"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Kèm mệt, sút cân, đau xương, hạch to, gan lách to",
+           "c": [
+            "bach-cau-cap-lympho:sym.byt",
+            "bach-cau-cap-lympho:sign.byt"
+           ],
+           "then": [
+            {
+             "t": "Bạch cầu cấp",
+             "c": [
+              "xuat-huyet:gp2"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

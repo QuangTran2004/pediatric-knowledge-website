@@ -152,6 +152,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-opioid:f8",
+   "section": "pathophysiology",
+   "text": "Quá liều opioid",
+   "doc": "pmid-29262202",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f9",
+   "section": "pathophysiology",
+   "text": "Thụ thể κ",
+   "doc": "pmid-29262202",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f10",
+   "section": "pathophysiology",
+   "text": "Hành não kém đáp ứng với tăng CO₂ và thiếu oxy",
+   "doc": "pmid-29262202",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f11",
+   "section": "pathophysiology",
+   "text": "Ba dấu hiệu quá liều là đồng tử co nhỏ như đầu đinh ghim, ức chế hô hấp và giảm ý thức",
+   "doc": "pmid-29262202",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f12",
+   "section": "pathophysiology",
+   "text": "Đồng tử co nhỏ",
+   "doc": "pmid-29262202",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-opioid:f13",
+   "section": "pathophysiology",
+   "text": "Ngừng thở, tử vong",
+   "doc": "pmid-29262202",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-opioid:a1",
    "section": "pathophysiology",
    "text": "Opioid tác dụng qua các thụ thể µ, κ và δ.",
@@ -332,7 +380,197 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thụ thể opioid và ngừng thở khi quá liều",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Quá liều opioid",
+     "c": [
+      "ngo-doc-opioid:f8"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thụ thể µ",
+     "c": [
+      "ngo-doc-opioid:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thụ thể κ",
+     "c": [
+      "ngo-doc-opioid:f9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hành não kém đáp ứng với tăng CO₂ và thiếu oxy",
+     "c": [
+      "ngo-doc-opioid:f10"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "An thần, giảm ý thức",
+     "c": [
+      "ngo-doc-opioid:a2",
+      "ngo-doc-opioid:f11"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đồng tử co nhỏ",
+     "c": [
+      "ngo-doc-opioid:f12"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Giảm nhu động ruột",
+     "c": [
+      "ngo-doc-opioid:a2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Ngừng thở, tử vong",
+     "c": [
+      "ngo-doc-opioid:f13"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Co giật, nhất là ở trẻ nhỏ",
+     "c": [
+      "ngo-doc-opioid:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "nhan-biet",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra ngộ độc opioid",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghĩ đến ở trẻ lơ mơ chưa rõ nguyên nhân",
+     "c": [
+      "ngo-doc-opioid:ab220212"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi người chứng kiến, tìm vỉ thuốc, bơm kim tiêm",
+     "c": [
+      "ngo-doc-opioid:a3",
+      "ngo-doc-opioid:a4"
+     ]
+    },
+    {
+     "t": "Tam chứng: ức chế thần kinh, đồng tử co nhỏ, ức chế hô hấp",
+     "c": [
+      "ngo-doc-opioid:vn63"
+     ]
+    },
+    {
+     "t": "Đáp ứng naloxon?",
+     "c": [
+      "ngo-doc-opioid:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phù hợp với ngộ độc opioid",
+         "c": [
+          "ngo-doc-opioid:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghĩ tới dùng kèm chất khác",
+         "c": [
+          "ngo-doc-opioid:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ nhỏ có thể co giật",
+     "c": [
+      "ngo-doc-opioid:a5"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

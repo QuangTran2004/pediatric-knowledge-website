@@ -252,5 +252,73 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Phân loại để chọn điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hội chứng thận hư: phù, protein niệu nhiều",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a6"
+     ]
+    },
+    {
+     "t": "Đau bụng có thể là viêm phúc mạc",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "xo-hoa-cau-than-o-cuc-bo:a16",
+      "xo-hoa-cau-than-o-cuc-bo:a11"
+     ],
+     "if": [
+      {
+       "a": "Nguyên phát",
+       "then": [
+        {
+         "t": "Corticosteroid đầu tay; có thể dùng ức chế calcineurin",
+         "c": [
+          "xo-hoa-cau-than-o-cuc-bo:a12",
+          "xo-hoa-cau-than-o-cuc-bo:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thứ phát",
+       "then": [
+        {
+         "t": "Không có lợi từ thuốc ức chế miễn dịch",
+         "c": [
+          "xo-hoa-cau-than-o-cuc-bo:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Di truyền",
+       "then": [
+        {
+         "t": "Xét nghiệm gen khi mắc từ lúc sinh hoặc nhũ nhi",
+         "c": [
+          "xo-hoa-cau-than-o-cuc-bo:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

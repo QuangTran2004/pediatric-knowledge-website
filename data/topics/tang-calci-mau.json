@@ -236,5 +236,81 @@
    "to": 142
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ tăng calci máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Làm lại xét nghiệm; hiệu chỉnh calci theo albumin",
+     "c": [
+      "tang-calci-mau:a6",
+      "tang-calci-mau:ab34759"
+     ]
+    },
+    {
+     "t": "Mức calci máu?",
+     "c": [
+      "tang-calci-mau:a1"
+     ],
+     "if": [
+      {
+       "a": "10,5–11,9 mg/dL",
+       "then": [
+        {
+         "t": "Nhẹ, thường không triệu chứng",
+         "c": [
+          "tang-calci-mau:a1",
+          "tang-calci-mau:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "12,0–13,9 mg/dL",
+       "then": [
+        {
+         "t": "Vừa: đái nhiều, táo bón, yếu cơ",
+         "c": [
+          "tang-calci-mau:a1",
+          "tang-calci-mau:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "14,0–16,0 mg/dL",
+       "then": [
+        {
+         "t": "Cơn tăng calci máu, có thể đe dọa tính mạng",
+         "c": [
+          "tang-calci-mau:a1",
+          "tang-calci-mau:vn41"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bù đủ dịch ở mọi ca nặng",
+     "c": [
+      "tang-calci-mau:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hình thái bất thường ở nhũ nhi: tìm hội chứng Williams",
+     "c": [
+      "tang-calci-mau:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

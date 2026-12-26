@@ -244,6 +244,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "long-ruot:f1",
+   "section": "pathophysiology",
+   "text": "Nhu động kéo đoạn ruột phía trên chui vào đoạn dưới",
+   "doc": "pmid-28613732",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "long-ruot:f2",
+   "section": "pathophysiology",
+   "text": "Mạch máu của đoạn bị lồng bị chặn",
+   "doc": "pmid-28613732",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "long-ruot:f3",
+   "section": "pathophysiology",
+   "text": "Niêm mạc thiếu máu, bong ra",
+   "doc": "pmid-28613732",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "long-ruot:a4",
    "section": "pathophysiology",
    "text": "Thường gặp nhất là hồi tràng chui vào manh tràng; đoạn ruột bị lồng gần như luôn nằm phía trên đoạn ruột nhận.",
@@ -527,7 +551,204 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của lồng ruột",
+   "for": "Nhũ nhi và trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Khoảng 90% không tìm được nguyên nhân; một phần ba mới mắc bệnh virus",
+     "c": [
+      "long-ruot:a1",
+      "long-ruot:etio.rch"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Điểm khởi đầu: túi thừa Meckel, polyp, ruột đôi, quá sản mảng Peyer",
+     "c": [
+      "long-ruot:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Nhu động kéo đoạn ruột phía trên chui vào đoạn dưới",
+     "c": [
+      "long-ruot:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Mạch máu của đoạn bị lồng bị chặn",
+     "c": [
+      "long-ruot:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Niêm mạc thiếu máu, bong ra",
+     "c": [
+      "long-ruot:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau từng cơn, trẻ khóc và co chân",
+     "c": [
+      "long-ruot:a5",
+      "long-ruot:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Phân nhầy máu như thạch nho, chỉ ở một số ít",
+     "c": [
+      "long-ruot:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Khối hình xúc xích ở bụng phải",
+     "c": [
+      "long-ruot:sign.rch"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Hoại tử, thủng ruột",
+     "c": [
+      "long-ruot:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi lồng ruột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau bụng từng cơn, nôn; li bì có thể là triệu chứng duy nhất",
+     "c": [
+      "long-ruot:sym.rch",
+      "long-ruot:leth.rch"
+     ]
+    },
+    {
+     "t": "Tắc ruột, viêm phúc mạc hoặc sốc?",
+     "c": [
+      "long-ruot:warn.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Biểu hiện của trường hợp đến muộn",
+         "c": [
+          "long-ruot:warn.rch"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "X-quang bụng tìm tắc ruột, thủng",
+         "c": [
+          "long-ruot:xr.rch"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Siêu âm là thăm dò đầu tiên",
+         "c": [
+          "long-ruot:us.rch"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "X-quang bình thường không loại trừ lồng ruột",
+     "c": [
+      "long-ruot:xr.rch"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Lồng hồi – hồi tràng: triệu chứng nhẹ, hay tự hết",
+     "c": [
+      "long-ruot:ddx.rch"
+     ]
+    },
+    {
+     "t": "Phân biệt thoát vị nghẹt, viêm ruột thừa, viêm dạ dày ruột",
+     "c": [
+      "long-ruot:a9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

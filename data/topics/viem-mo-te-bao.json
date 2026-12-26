@@ -111,6 +111,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-mo-te-bao:f1",
+   "section": "pathophysiology",
+   "text": "Da hở: vết thương, vết mổ, nứt kẽ ngón chân, côn trùng đốt",
+   "doc": "pmid-31747177",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mo-te-bao:f2",
+   "section": "pathophysiology",
+   "text": "Viêm mô tế bào thường gặp nhất do liên cầu tan huyết beta nhóm A",
+   "doc": "pmid-31747177",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mo-te-bao:a3",
    "section": "pathophysiology",
    "text": "Vi khuẩn vượt qua thượng bì, kích hoạt cytokin và bạch cầu trung tính, gây đỏ, nóng, phù và đau.",
@@ -186,5 +202,189 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vi khuẩn qua chỗ da hở vào mô dưới da",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Da hở: vết thương, vết mổ, nứt kẽ ngón chân, côn trùng đốt",
+     "c": [
+      "viem-mo-te-bao:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Liên cầu nhóm A, tụ cầu vào trung bì, mô dưới da",
+     "c": [
+      "viem-mo-te-bao:a2",
+      "viem-mo-te-bao:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Cytokin, bạch cầu trung tính",
+     "c": [
+      "viem-mo-te-bao:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Da đỏ ranh giới không rõ, nóng, sưng, đau",
+     "c": [
+      "viem-mo-te-bao:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sốt, mệt: thể vừa đến nặng",
+     "c": [
+      "viem-mo-te-bao:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Vi khuẩn vào máu: nhiễm khuẩn huyết",
+     "c": [
+      "viem-mo-te-bao:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có vùng da đỏ, nóng, sưng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ít nhất hai trong bốn dấu hiệu: nóng, đỏ, phù, đau?",
+     "c": [
+      "viem-mo-te-bao:a8"
+     ],
+     "if": [
+      {
+       "a": "Có, một bên",
+       "then": [
+        {
+         "t": "Viêm mô tế bào",
+         "c": [
+          "viem-mo-te-bao:a8",
+          "viem-mo-te-bao:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Cả hai bên",
+       "c": [
+        "viem-mo-te-bao:a9"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới bệnh khác",
+         "c": [
+          "viem-mo-te-bao:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hay nhầm với phản ứng dị ứng tại chỗ rộng",
+     "c": [
+      "viem-mo-te-bao:rkcel0"
+     ]
+    },
+    {
+     "t": "Hỏi chấn thương, côn trùng đốt, nấm kẽ chân",
+     "c": [
+      "viem-mo-te-bao:a4",
+      "viem-mo-te-bao:a5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm mô tế bào",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Triệu chứng toàn thân rõ hoặc đau không tương xứng?",
+     "c": [
+      "viem-mo-te-bao:rkcel2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá khẩn",
+         "c": [
+          "viem-mo-te-bao:rkcel2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, nhẹ",
+       "then": [
+        {
+         "t": "Kháng sinh uống tác dụng với liên cầu, ít nhất 5 ngày",
+         "c": [
+          "viem-mo-te-bao:a10",
+          "viem-mo-te-bao:rkcel13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

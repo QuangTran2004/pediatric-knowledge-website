@@ -471,6 +471,78 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-phoi:f1",
+   "section": "pathophysiology",
+   "text": "Bảo vệ tại chỗ suy yếu: giảm ho, giảm nhầy lông chuyển, suy giảm miễn dịch",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:f2",
+   "section": "pathophysiology",
+   "text": "Vi sinh vật tồn tại ở phế nang",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:f3",
+   "section": "pathophysiology",
+   "text": "Đại thực bào, tế bào biểu mô khởi phát viêm, kéo bạch cầu trung tính tới",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:f4",
+   "section": "pathophysiology",
+   "text": "Tăng tính thấm mao mạch phế nang",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:f5",
+   "section": "pathophysiology",
+   "text": "Phế nang đầy dịch, bạch cầu, mảnh vụn: đông đặc",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:f6",
+   "section": "pathophysiology",
+   "text": "Mất cân xứng thông khí – tưới máu, shunt trong phổi",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:f7",
+   "section": "pathophysiology",
+   "text": "Phổi giảm đàn hồi, tăng công thở",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:f8",
+   "section": "pathophysiology",
+   "text": "Giảm oxy máu, suy hô hấp",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi:f10",
+   "section": "pathophysiology",
+   "text": "Nhiễm khuẩn huyết, suy đa tạng",
+   "doc": "pmid-28613500",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-phoi:a1",
    "section": "pathophysiology",
    "text": "Viêm phổi xảy ra khi vi sinh vật tới được đường hô hấp dưới và vượt qua cơ chế bảo vệ tại chỗ của phổi.",
@@ -1057,7 +1129,170 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của viêm phổi",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hít dịch tiết có vi khuẩn; hít giọt bắn có virus",
+     "c": [
+      "viem-phoi:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bảo vệ tại chỗ suy yếu: giảm ho, giảm nhầy lông chuyển, suy giảm miễn dịch",
+     "c": [
+      "viem-phoi:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Vi sinh vật tồn tại ở phế nang",
+     "c": [
+      "viem-phoi:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Đại thực bào, tế bào biểu mô khởi phát viêm, kéo bạch cầu trung tính tới",
+     "c": [
+      "viem-phoi:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tăng tính thấm mao mạch phế nang",
+     "c": [
+      "viem-phoi:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Phế nang đầy dịch, bạch cầu, mảnh vụn: đông đặc",
+     "c": [
+      "viem-phoi:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Mất cân xứng thông khí – tưới máu, shunt trong phổi",
+     "c": [
+      "viem-phoi:f6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Phổi giảm đàn hồi, tăng công thở",
+     "c": [
+      "viem-phoi:f7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Ho, sốt",
+     "c": [
+      "viem-phoi:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Thở nhanh, khó thở, thở rên",
+     "c": [
+      "viem-phoi:a6",
+      "viem-phoi:a7"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Giảm oxy máu, suy hô hấp",
+     "c": [
+      "viem-phoi:f8"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn huyết, suy đa tạng",
+     "c": [
+      "viem-phoi:f10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "m",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

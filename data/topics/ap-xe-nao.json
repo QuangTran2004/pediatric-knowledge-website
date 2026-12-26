@@ -257,5 +257,132 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi áp xe não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chưa tới một nửa có đủ sốt, đau đầu, dấu thần kinh khu trú",
+     "c": [
+      "ap-xe-nao:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cộng hưởng từ được khuyến cáo mạnh",
+     "c": [
+      "ap-xe-nao:a16"
+     ]
+    },
+    {
+     "t": "Công thức máu, CRP, ít nhất hai lần cấy máu",
+     "c": [
+      "ap-xe-nao:a7"
+     ]
+    },
+    {
+     "t": "Đã loại trừ tăng áp lực nội sọ trên hình ảnh?",
+     "c": [
+      "ap-xe-nao:a8"
+     ],
+     "if": [
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Có thể chọc dịch não tủy",
+         "c": [
+          "ap-xe-nao:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Không chọc dịch não tủy",
+         "c": [
+          "ap-xe-nao:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt viêm màng não, u não, viêm não",
+     "c": [
+      "ap-xe-nao:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn nội khoa hay phối hợp ngoại khoa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ổ áp xe?",
+     "c": [
+      "ap-xe-nao:a12",
+      "ap-xe-nao:a13"
+     ],
+     "if": [
+      {
+       "a": "Dưới 2 cm, ở sâu, nhiều ổ hoặc kèm viêm màng não",
+       "c": [
+        "ap-xe-nao:a12"
+       ],
+       "then": [
+        {
+         "t": "Có thể điều trị nội khoa đơn thuần",
+         "c": [
+          "ap-xe-nao:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 2 cm",
+       "c": [
+        "ap-xe-nao:a13"
+       ],
+       "then": [
+        {
+         "t": "Cân nhắc chọc hút hoặc cắt bỏ",
+         "c": [
+          "ap-xe-nao:a13"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phù nặng hoặc sắp thoát vị não: corticosteroid",
+     "c": [
+      "ap-xe-nao:a17"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Không dùng tiếp kháng sinh uống thường quy sau từ 6 tuần tiêm",
+     "c": [
+      "ap-xe-nao:a18"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

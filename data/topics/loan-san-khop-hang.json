@@ -119,6 +119,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "loan-san-khop-hang:f1",
+   "section": "pathophysiology",
+   "text": "Ngôi mông ở ba tháng cuối",
+   "doc": "pmid-33085304",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-khop-hang:f2",
+   "section": "pathophysiology",
+   "text": "Trẻ gái: dây chằng lỏng do hormon của mẹ",
+   "doc": "pmid-33085304",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-khop-hang:f3",
+   "section": "pathophysiology",
+   "text": "Quấn tã sai cách",
+   "doc": "pmid-33085304",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-san-khop-hang:f4",
+   "section": "pathophysiology",
+   "text": "Trong tử cung, chỏm lớn nhanh hơn ổ cối nên ít được che phủ",
+   "doc": "pmid-33085304",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "loan-san-khop-hang:a4",
    "section": "pathophysiology",
    "text": "Khớp háng phát triển bình thường cần chỏm xương đùi tiếp xúc đúng với ổ cối; mọi cản trở tiếp xúc này đều có thể gây loạn sản.",
@@ -384,7 +416,182 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chỏm xương đùi và ổ cối cần tiếp xúc để cùng phát triển",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ngôi mông ở ba tháng cuối",
+     "c": [
+      "loan-san-khop-hang:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Trẻ gái: dây chằng lỏng do hormon của mẹ",
+     "c": [
+      "loan-san-khop-hang:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Quấn tã sai cách",
+     "c": [
+      "loan-san-khop-hang:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Trong tử cung, chỏm lớn nhanh hơn ổ cối nên ít được che phủ",
+     "c": [
+      "loan-san-khop-hang:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Chỏm và ổ cối không tiếp xúc đúng",
+     "c": [
+      "loan-san-khop-hang:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Loạn sản khớp háng",
+     "c": [
+      "loan-san-khop-hang:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Nhũ nhi: khớp không vững, hạn chế dạng",
+     "c": [
+      "loan-san-khop-hang:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Chân bên trật ngắn hơn",
+     "c": [
+      "loan-san-khop-hang:vnu104_11"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Đau háng, giảm chức năng, thoái hóa khớp sớm",
+     "c": [
+      "loan-san-khop-hang:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Từ nẹp mềm đến phẫu thuật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Một số trường hợp tự hết",
+     "c": [
+      "loan-san-khop-hang:ab53048"
+     ]
+    },
+    {
+     "t": "Đai Pavlik được chỉ định rộng rãi nhất",
+     "c": [
+      "loan-san-khop-hang:vnu104_41"
+     ]
+    },
+    {
+     "t": "Nẹp, bó bột có kết quả?",
+     "c": [
+      "loan-san-khop-hang:vnu104_34"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chỏm xương đùi và ổ cối phát triển bình thường",
+         "c": [
+          "loan-san-khop-hang:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không, hoặc trên 6 tháng không còn bảo tồn được",
+       "then": [
+        {
+         "t": "Phẫu thuật",
+         "c": [
+          "loan-san-khop-hang:vnu104_34"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

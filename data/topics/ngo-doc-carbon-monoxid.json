@@ -243,6 +243,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-carbon-monoxid:f11",
+   "section": "pathophysiology",
+   "text": "Thiếu oxy mô, nhất là não và tim",
+   "doc": "pmid-32491811",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbon-monoxid:f12",
+   "section": "pathophysiology",
+   "text": "Gắn cytochrom c oxidase, chặn chuỗi vận chuyển điện tử",
+   "doc": "pmid-32491811",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbon-monoxid:f13",
+   "section": "pathophysiology",
+   "text": "Chuyển hóa yếm khí, toan lactic",
+   "doc": "pmid-32491811",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbon-monoxid:f14",
+   "section": "pathophysiology",
+   "text": "Bạch cầu trung tính hoạt hóa, stress oxy hóa, peroxy hóa lipid",
+   "doc": "pmid-32491811",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-carbon-monoxid:f15",
+   "section": "pathophysiology",
+   "text": "Mất myelin chất trắng muộn",
+   "doc": "pmid-32491811",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-carbon-monoxid:a3",
    "section": "pathophysiology",
    "text": "Khí CO làm giảm khả năng chở oxy của máu và làm đường cong phân ly oxy lệch trái, khiến mô khó nhận oxy.",
@@ -514,7 +554,269 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế gây độc của carbon monoxid",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Khí CO do cháy không hoàn toàn: lò sưởi, bếp, máy phát điện, đám cháy",
+     "c": [
+      "ngo-doc-carbon-monoxid:a1",
+      "ngo-doc-carbon-monoxid:vn0"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Gắn hemoglobin mạnh hơn oxy 200–250 lần",
+     "c": [
+      "ngo-doc-carbon-monoxid:ab18110"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đường cong phân ly oxy lệch trái",
+     "c": [
+      "ngo-doc-carbon-monoxid:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thiếu oxy mô, nhất là não và tim",
+     "c": [
+      "ngo-doc-carbon-monoxid:f11"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Gắn cytochrom c oxidase, chặn chuỗi vận chuyển điện tử",
+     "c": [
+      "ngo-doc-carbon-monoxid:f12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Chuyển hóa yếm khí, toan lactic",
+     "c": [
+      "ngo-doc-carbon-monoxid:f13"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Bạch cầu trung tính hoạt hóa, stress oxy hóa, peroxy hóa lipid",
+     "c": [
+      "ngo-doc-carbon-monoxid:f14"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Mất myelin chất trắng muộn",
+     "c": [
+      "ngo-doc-carbon-monoxid:f15"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Đau đầu, chóng mặt, buồn nôn, lú lẫn",
+     "c": [
+      "ngo-doc-carbon-monoxid:a5",
+      "ngo-doc-carbon-monoxid:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Mất ý thức",
+     "c": [
+      "ngo-doc-carbon-monoxid:a7"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Di chứng thần kinh muộn",
+     "c": [
+      "ngo-doc-carbon-monoxid:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi ngộ độc khí CO",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có tiếp xúc với bếp than, khói máy phát điện hoặc cháy nhà?",
+     "c": [
+      "ngo-doc-carbon-monoxid:vn36"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Định lượng HbCO ngay khi đến viện, đo bằng co-oximeter",
+         "c": [
+          "ngo-doc-carbon-monoxid:vn31",
+          "ngo-doc-carbon-monoxid:a8"
+         ]
+        },
+        {
+         "t": "Thiết bị đo qua da chưa đủ tin cậy",
+         "c": [
+          "ngo-doc-carbon-monoxid:a9"
+         ]
+        },
+        {
+         "t": "HbCO bao nhiêu?",
+         "c": [
+          "ngo-doc-carbon-monoxid:ab18113",
+          "ngo-doc-carbon-monoxid:ab181145"
+         ],
+         "if": [
+          {
+           "a": "10–20%",
+           "c": [
+            "ngo-doc-carbon-monoxid:ab18113"
+           ],
+           "then": [
+            {
+             "t": "Đau đầu, chóng mặt, buồn nôn",
+             "c": [
+              "ngo-doc-carbon-monoxid:ab18113"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Trên 30%",
+           "c": [
+            "ngo-doc-carbon-monoxid:ab181145"
+           ],
+           "then": [
+            {
+             "t": "Rối loạn thần kinh, ngất, loạn nhịp, thiếu máu cơ tim",
+             "c": [
+              "ngo-doc-carbon-monoxid:ab181145"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Từ 50–60%",
+           "c": [
+            "ngo-doc-carbon-monoxid:ab181145"
+           ],
+           "then": [
+            {
+             "t": "Thường đe dọa tính mạng",
+             "c": [
+              "ngo-doc-carbon-monoxid:ab181145"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Không bỏ sót ngộ độc cyanua kèm theo",
+         "c": [
+          "ngo-doc-carbon-monoxid:vn53"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không rõ",
+       "then": [
+        {
+         "t": "Đau đầu, chóng mặt, buồn nôn không đặc hiệu: nghĩ tới nhiều nguyên nhân khác",
+         "c": [
+          "ngo-doc-carbon-monoxid:a10",
+          "ngo-doc-carbon-monoxid:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

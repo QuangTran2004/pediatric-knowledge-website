@@ -239,6 +239,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "sarcom-xuong:f1",
+   "section": "pathophysiology",
+   "text": "Đột biến RB1, TP53 (hội chứng Li-Fraumeni)",
+   "doc": "pmid-33085324",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sarcom-xuong:f2",
+   "section": "pathophysiology",
+   "text": "Đột biến này làm tăng nguy cơ sarcom xương về sau, nhất là khi đã được tia xạ",
+   "doc": "pmid-33085324",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "sarcom-xuong:a5",
    "section": "pathophysiology",
    "text": "Bệnh hay gặp trong giai đoạn tăng trưởng nhanh ở tuổi dậy thì, gần sụn tăng trưởng.",
@@ -460,5 +476,181 @@
    "to": 619
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Yếu tố nguy cơ và diễn biến của sarcom xương",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "note": "Nguyên nhân chưa rõ; các yếu tố ở hàng đầu là yếu tố nguy cơ.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến RB1, TP53 (hội chứng Li-Fraumeni)",
+     "c": [
+      "sarcom-xuong:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Đã tia xạ",
+     "c": [
+      "sarcom-xuong:f2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Xương lớn nhanh ở tuổi dậy thì",
+     "c": [
+      "sarcom-xuong:a5"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "U ở hành xương, gần sụn tăng trưởng",
+     "c": [
+      "sarcom-xuong:a5",
+      "sarcom-xuong:vngk_13"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Xương đùi 42%, xương chày 19%, xương cánh tay 10%",
+     "c": [
+      "sarcom-xuong:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau khi vận động, sau đó đau cả khi nghỉ",
+     "c": [
+      "sarcom-xuong:ab53249"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Gãy xương bệnh lý",
+     "c": [
+      "sarcom-xuong:a8",
+      "sarcom-xuong:vngk_17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau xương nghi sarcom xương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau khi vận động, sau đó đau cả khi nghỉ, hay ở gần gối",
+     "c": [
+      "sarcom-xuong:ab53249",
+      "sarcom-xuong:vngk_13"
+     ]
+    },
+    {
+     "t": "X-quang, phosphatase kiềm",
+     "c": [
+      "sarcom-xuong:vngk_4",
+      "sarcom-xuong:a10"
+     ]
+    },
+    {
+     "t": "Mô bệnh học?",
+     "c": [
+      "sarcom-xuong:vngk_4"
+     ],
+     "if": [
+      {
+       "a": "Sarcom xương",
+       "c": [
+        "sarcom-xuong:vngk_4"
+       ],
+       "then": [
+        {
+         "t": "Mô bệnh học quyết định chẩn đoán",
+         "c": [
+          "sarcom-xuong:vngk_4"
+         ]
+        },
+        {
+         "t": "Hóa trị trước mổ, phẫu thuật, hóa trị bổ trợ",
+         "c": [
+          "sarcom-xuong:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bệnh khác",
+       "c": [
+        "sarcom-xuong:a11"
+       ],
+       "then": [
+        {
+         "t": "U nguyên bào xương, u xương dạng xương, viêm xương tủy, can xương",
+         "c": [
+          "sarcom-xuong:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phosphatase kiềm tăng trở lại sau điều trị: nghĩ đến tái phát, di căn",
+     "c": [
+      "sarcom-xuong:vngk_32"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

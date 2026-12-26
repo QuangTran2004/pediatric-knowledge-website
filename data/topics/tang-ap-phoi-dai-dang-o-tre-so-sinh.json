@@ -430,7 +430,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh tím nghi tăng áp phổi",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tím không đáp ứng dù thở oxy 100%?",
+     "c": [
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "So sánh PaO₂ hoặc SpO₂ trước ống và sau ống",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8"
+         ]
+        },
+        {
+         "t": "Bằng nhau không loại trừ bệnh",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:a4"
+         ]
+        },
+        {
+         "t": "Khí máu, X-quang ngực, siêu âm tim",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:a5"
+         ]
+        },
+        {
+         "t": "Siêu âm tim?",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_14",
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:a7"
+         ],
+         "if": [
+          {
+           "a": "Tim bình thường, áp lực động mạch phổi tăng",
+           "c": [
+            "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_14"
+           ],
+           "then": [
+            {
+             "t": "Tăng áp phổi dai dẳng",
+             "c": [
+              "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_14"
+             ],
+             "tone": "alert",
+             "list": [
+              {
+               "t": "OI 15 đến dưới 25: trung bình",
+               "c": [
+                "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_15_17_18_19"
+               ]
+              },
+              {
+               "t": "OI 25 đến dưới 40: nặng",
+               "c": [
+                "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_15_17_18_19"
+               ]
+              },
+              {
+               "t": "OI từ 40: rất nặng",
+               "c": [
+                "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_15_17_18_19"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Bệnh tim bẩm sinh tím",
+           "c": [
+            "tang-ap-phoi-dai-dang-o-tre-so-sinh:a7"
+           ],
+           "then": [
+            {
+             "t": "Tránh nitric oxid hít khi bất thường hồi lưu tĩnh mạch phổi hoàn toàn",
+             "c": [
+              "tang-ap-phoi-dai-dang-o-tre-so-sinh:a7"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bệnh thường biểu hiện trong vài ngày đầu",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

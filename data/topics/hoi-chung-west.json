@@ -328,5 +328,147 @@
    "curated": true
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi co thắt nhũ nhi",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơn co cơ đột ngột, ngắn, đối xứng ở cổ, thân, chi, thành chuỗi",
+     "c": [
+      "hoi-chung-west:rkinf1"
+     ]
+    },
+    {
+     "t": "Dễ nhầm với đau bụng quấy khóc, trào ngược; quan sát bằng mắt không đủ",
+     "c": [
+      "hoi-chung-west:a13",
+      "hoi-chung-west:a14"
+     ]
+    },
+    {
+     "t": "Ghi điện não đồ trọn chu kỳ thức – ngủ và ghi được cơn",
+     "c": [
+      "hoi-chung-west:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bản ghi đầu đã rõ?",
+     "c": [
+      "hoi-chung-west:a11"
+     ],
+     "if": [
+      {
+       "a": "Rõ",
+       "then": [
+        {
+         "t": "Chẩn đoán hình ảnh thần kinh",
+         "c": [
+          "hoi-chung-west:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Ghi lại hoặc theo dõi kéo dài sau 1–2 tuần",
+         "c": [
+          "hoi-chung-west:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị co thắt nhũ nhi",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị ngay khi nghi ngờ",
+     "c": [
+      "hoi-chung-west:a15"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chọn thuốc nào?",
+     "c": [
+      "hoi-chung-west:rkinf3",
+      "hoi-chung-west:a16",
+      "hoi-chung-west:a17"
+     ],
+     "if": [
+      {
+       "a": "Prednisolon liều cao",
+       "c": [
+        "hoi-chung-west:rkinf3"
+       ],
+       "then": [
+        {
+         "t": "Thường là điều trị đầu tay",
+         "c": [
+          "hoi-chung-west:rkinf3"
+         ]
+        },
+        {
+         "t": "Có thể che lấp nhiễm khuẩn huyết, tăng nguy cơ cơn suy thượng thận",
+         "c": [
+          "hoi-chung-west:rkinf4"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "ACTH",
+       "c": [
+        "hoi-chung-west:a16"
+       ],
+       "then": [
+        {
+         "t": "Lựa chọn đầu tiên theo tài liệu Hoa Kỳ; cắt cơn thường sau 7–12 ngày",
+         "c": [
+          "hoi-chung-west:a16"
+         ]
+        },
+        {
+         "t": "Theo dõi huyết áp, nhiễm trùng, điện giải, tim",
+         "c": [
+          "hoi-chung-west:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Vigabatrin",
+       "c": [
+        "hoi-chung-west:a17"
+       ],
+       "then": [
+        {
+         "t": "Lựa chọn thay thế ban đầu",
+         "c": [
+          "hoi-chung-west:a17"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

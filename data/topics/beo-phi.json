@@ -196,6 +196,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "beo-phi:f4",
+   "section": "pathophysiology",
+   "text": "Mô mỡ tiết leptin, adiponectin: tín hiệu no",
+   "doc": "pmid-34033388",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:f5",
+   "section": "pathophysiology",
+   "text": "Thiếu thụ thể melanocortin 4",
+   "doc": "pmid-34033388",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:f7",
+   "section": "pathophysiology",
+   "text": "Ăn vào nhiều hơn tiêu hao kéo dài",
+   "doc": "pmid-34033388",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:f8",
+   "section": "pathophysiology",
+   "text": "Thừa cân, béo phì",
+   "doc": "pmid-34033388",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "beo-phi:f9",
+   "section": "pathophysiology",
+   "text": "Thức ăn chế biến nhiều năng lượng và đồ uống có đường ngày càng sẵn",
+   "doc": "pmid-34033388",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "beo-phi:a5",
    "section": "pathophysiology",
    "text": "Cảm giác đói và no được điều hòa bằng cơ chế thần kinh – nội tiết.",
@@ -476,7 +516,210 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Điều hòa đói – no và cơ chế béo phì",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Ở ô vùng dưới đồi, dấu + nghĩa là tăng cảm giác đói, dấu − nghĩa là giảm.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cell",
+     "t": "Ghrelin kích thích ăn",
+     "c": [
+      "beo-phi:a6"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "GLP-1, PYY, cholecystokinin ức chế ăn",
+     "c": [
+      "beo-phi:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Mô mỡ tiết leptin, adiponectin: tín hiệu no",
+     "c": [
+      "beo-phi:f4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nhân cung ở vùng dưới đồi",
+     "c": [
+      "beo-phi:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Thiếu thụ thể melanocortin 4",
+     "c": [
+      "beo-phi:f5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Thức ăn nhiều năng lượng, ít vận động, nhiều giờ màn hình",
+     "c": [
+      "beo-phi:a4",
+      "beo-phi:f9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Ăn vào nhiều hơn tiêu hao kéo dài",
+     "c": [
+      "beo-phi:f7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Thừa cân, béo phì",
+     "c": [
+      "beo-phi:f8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Rối loạn lipid máu, tăng huyết áp, ngừng thở khi ngủ",
+     "c": [
+      "beo-phi:a16"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Trượt chỏm xương đùi",
+     "c": [
+      "beo-phi:a17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "c",
+     "how": "up",
+     "back": true
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị béo phì theo bước",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không chỉ chờ và theo dõi; dùng từ trung tính với trẻ",
+     "c": [
+      "beo-phi:a14",
+      "beo-phi:a15"
+     ]
+    },
+    {
+     "t": "Mục tiêu: giảm tốc độ tăng cân chứ không phải giảm cân",
+     "c": [
+      "beo-phi:vn75"
+     ]
+    },
+    {
+     "t": "Ăn đều bữa, nhiều rau; vận động ít nhất 60 phút/ngày",
+     "c": [
+      "beo-phi:f2",
+      "beo-phi:f1"
+     ]
+    },
+    {
+     "t": "Trên 12 tuổi và cần thuốc?",
+     "c": [
+      "beo-phi:vno2_18"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Orlistat hoặc liraglutid đã được phê duyệt cho lứa tuổi này",
+         "c": [
+          "beo-phi:vno2_18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục thay đổi lối sống",
+         "c": [
+          "beo-phi:vno2_17"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

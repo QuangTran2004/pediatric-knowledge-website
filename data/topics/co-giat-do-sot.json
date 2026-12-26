@@ -328,6 +328,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "co-giat-do-sot:f2",
+   "section": "pathophysiology",
+   "text": "Não chưa trưởng thành",
+   "doc": "pmid-28846243",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:f3",
+   "section": "pathophysiology",
+   "text": "Nhiễm virus, sốt cao",
+   "doc": "pmid-28846243",
+   "locator": "Introduction",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:f5",
+   "section": "pathophysiology",
+   "text": "Ngưỡng co giật thấp ở nhũ nhi",
+   "doc": "pmid-28846243",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:f6",
+   "section": "pathophysiology",
+   "text": "Neuron phóng điện khi có sốt",
+   "doc": "pmid-28846243",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:f7",
+   "section": "pathophysiology",
+   "text": "Sắt, kẽm huyết thanh thấp",
+   "doc": "pmid-28846243",
+   "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-do-sot:f8",
+   "section": "pathophysiology",
+   "text": "Tỷ lệ cùng mắc ở trẻ sinh đôi cùng trứng cao hơn khác trứng, gợi ý vai trò di truyền",
+   "doc": "pmid-28846243",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "co-giat-do-sot:a5",
    "section": "pathophysiology",
    "text": "Cơ chế chưa rõ hoàn toàn, có sự kết hợp giữa yếu tố di truyền, não chưa trưởng thành và môi trường.",
@@ -774,7 +822,215 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Các yếu tố góp phần gây co giật do sốt",
+   "for": "Trẻ 6 tháng đến 5 tuổi",
+   "updated": "2026-12-26",
+   "note": "Cơ chế chưa được hiểu đầy đủ; sơ đồ nêu những yếu tố mà nguồn ghi nhận.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Yếu tố di truyền, tiền sử gia đình",
+     "c": [
+      "co-giat-do-sot:gen.rch",
+      "co-giat-do-sot:f8"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Não chưa trưởng thành",
+     "c": [
+      "co-giat-do-sot:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Nhiễm virus, sốt cao",
+     "c": [
+      "co-giat-do-sot:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Sắt, kẽm huyết thanh thấp",
+     "c": [
+      "co-giat-do-sot:f7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Sốt làm neuron tăng hưng phấn",
+     "c": [
+      "co-giat-do-sot:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Ngưỡng co giật thấp ở nhũ nhi",
+     "c": [
+      "co-giat-do-sot:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Neuron phóng điện khi có sốt",
+     "c": [
+      "co-giat-do-sot:f6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Cơn co cứng – co giật toàn thể dưới 15 phút",
+     "c": [
+      "co-giat-do-sot:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "maybe"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí trẻ co giật do sốt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không giữ chặt trẻ, không đưa bất cứ thứ gì vào miệng",
+     "c": [
+      "co-giat-do-sot:aid.rch"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cơn giật còn tiếp diễn sau 5 phút?",
+     "c": [
+      "co-giat-do-sot:acute.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cắt cơn: diazepam hoặc midazolam",
+         "c": [
+          "co-giat-do-sot:acute.rch",
+          "co-giat-do-sot:acute.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chăm sóc hỗ trợ, tìm nguyên nhân gây sốt",
+         "c": [
+          "co-giat-do-sot:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Co giật phức tạp hoặc hội chứng màng não?",
+     "c": [
+      "co-giat-do-sot:red.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghi nhiễm khuẩn thần kinh trung ương",
+         "c": [
+          "co-giat-do-sot:red.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, thần kinh đã bình thường",
+       "c": [
+        "co-giat-do-sot:disc.rch"
+       ],
+       "then": [
+        {
+         "t": "Ra viện, gia đình được hướng dẫn",
+         "c": [
+          "co-giat-do-sot:disc.rch"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thuốc hạ sốt chưa được chứng minh làm giảm tái phát",
+     "c": [
+      "co-giat-do-sot:a15"
+     ]
+    },
+    {
+     "t": "Tại nhà: gọi cấp cứu khi giật quá 10 phút",
+     "c": [
+      "co-giat-do-sot:when.byt"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

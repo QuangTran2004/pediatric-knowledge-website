@@ -125,6 +125,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-tai-xuong-chum:f1",
+   "section": "pathophysiology",
+   "text": "Niêm mạc tai giữa liền với tế bào chũm",
+   "doc": "pmid-32809712",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-xuong-chum:f2",
+   "section": "pathophysiology",
+   "text": "Mủ phá các vách xương, tế bào chũm hợp thành hốc",
+   "doc": "pmid-32809712",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-xuong-chum:f3",
+   "section": "pathophysiology",
+   "text": "Mủ lan trực tiếp, qua viêm tắc tĩnh mạch, qua xương",
+   "doc": "pmid-32809712",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-xuong-chum:f4",
+   "section": "pathophysiology",
+   "text": "Áp xe dưới màng xương",
+   "doc": "pmid-32809712",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-xuong-chum:f5",
+   "section": "pathophysiology",
+   "text": "Huyết khối xoang sigma, viêm màng não, áp xe nội sọ",
+   "doc": "pmid-32809712",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-tai-xuong-chum:a3",
    "section": "pathophysiology",
    "text": "Đa số trường hợp do viêm tai giữa cấp tiến triển.",
@@ -261,5 +301,189 @@
    "to": 197
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm lan từ tai giữa sang xương chũm và các đường biến chứng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Viêm tai giữa cấp tiến triển",
+     "c": [
+      "viem-tai-xuong-chum:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Niêm mạc tai giữa liền với tế bào chũm",
+     "c": [
+      "viem-tai-xuong-chum:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Mủ phá các vách xương, tế bào chũm hợp thành hốc",
+     "c": [
+      "viem-tai-xuong-chum:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Sau tai đỏ, đau, phập phều, vành tai bị đẩy ra",
+     "c": [
+      "viem-tai-xuong-chum:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sốt, kích thích, kéo tai, đau tai",
+     "c": [
+      "viem-tai-xuong-chum:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Mủ lan trực tiếp, qua viêm tắc tĩnh mạch, qua xương",
+     "c": [
+      "viem-tai-xuong-chum:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Áp xe dưới màng xương",
+     "c": [
+      "viem-tai-xuong-chum:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Huyết khối xoang sigma, viêm màng não, áp xe nội sọ",
+     "c": [
+      "viem-tai-xuong-chum:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Tiếp cận và xử trí viêm tai xương chũm cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sau tai đỏ, đau, phập phều, vành tai bị đẩy ra: chẩn đoán lâm sàng",
+     "c": [
+      "viem-tai-xuong-chum:a5",
+      "viem-tai-xuong-chum:a6"
+     ]
+    },
+    {
+     "t": "Đa số được nhập viện",
+     "c": [
+      "viem-tai-xuong-chum:a10"
+     ]
+    },
+    {
+     "t": "Chưa chắc chắn hoặc nghi biến chứng?",
+     "c": [
+      "viem-tai-xuong-chum:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xét nghiệm và chẩn đoán hình ảnh",
+         "c": [
+          "viem-tai-xuong-chum:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Công thức máu, tốc độ máu lắng, CRP",
+         "c": [
+          "viem-tai-xuong-chum:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kháng sinh phổ rộng, liều cao ngay từ đầu",
+     "c": [
+      "viem-tai-xuong-chum:vb22"
+     ]
+    },
+    {
+     "t": "Tùy mức độ: chích rạch màng nhĩ, đặt ống thông khí hoặc mổ xương chũm",
+     "c": [
+      "viem-tai-xuong-chum:a11"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Phẫu thuật kịp thời nếu cần để tránh biến chứng",
+     "c": [
+      "viem-tai-xuong-chum:vb23"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

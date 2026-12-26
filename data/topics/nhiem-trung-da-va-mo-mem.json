@@ -262,6 +262,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-trung-da-va-mo-mem:f4",
+   "section": "pathophysiology",
+   "text": "Hàng rào da bị phá vỡ: vết thương, vết đốt, nơi đặt đường truyền",
+   "doc": "pmid-31747177",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-da-va-mo-mem:f5",
+   "section": "pathophysiology",
+   "text": "Tụ cầu vàng, liên cầu vào trung bì, mô dưới da",
+   "doc": "pmid-31747177",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-trung-da-va-mo-mem:f6",
+   "section": "pathophysiology",
+   "text": "Cytokin và bạch cầu trung tính kéo tới",
+   "doc": "pmid-31747177",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-trung-da-va-mo-mem:a1",
    "section": "pathophysiology",
    "text": "Da là hàng rào bảo vệ, ngăn vi khuẩn thường trú và tác nhân khác vào mô dưới da và hệ bạch huyết.",
@@ -469,7 +493,247 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vi khuẩn vào da ở mức nào thì gây bệnh đó",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hàng rào da bị phá vỡ: vết thương, vết đốt, nơi đặt đường truyền",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:f4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tụ cầu vàng, liên cầu vào trung bì, mô dưới da",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:f5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Cytokin và bạch cầu trung tính kéo tới",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:f6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Chốc: bóng nước vỡ, đóng vảy",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nhọt: nhiễm khuẩn nang lông",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Áp xe: ổ mủ trong trung bì và mô sâu",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Viêm mô tế bào: lan nhanh, sưng, nóng, đỏ",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Vi khuẩn vào máu",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "up"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "up"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "up"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra loại nhiễm khuẩn da và mô mềm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhiễm độc toàn thân nhanh, đau dữ dội, da màu đồng rồi tím hoặc có khí trong mô?",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:a10",
+      "nhiem-trung-da-va-mo-mem:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm cân hoại tử, hoại thư sinh hơi; phối hợp hồi sức",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:a10",
+          "nhiem-trung-da-va-mo-mem:a11",
+          "nhiem-trung-da-va-mo-mem:vn44"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tổn thương trông thế nào?",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:a6",
+          "nhiem-trung-da-va-mo-mem:a7",
+          "nhiem-trung-da-va-mo-mem:a8",
+          "nhiem-trung-da-va-mo-mem:a9"
+         ],
+         "if": [
+          {
+           "a": "Bóng nước vỡ, đóng vảy dày ở mặt, chi",
+           "then": [
+            {
+             "t": "Chốc",
+             "c": [
+              "nhiem-trung-da-va-mo-mem:a6",
+              "nhiem-trung-da-va-mo-mem:vn16"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Ở nang lông",
+           "then": [
+            {
+             "t": "Nhọt",
+             "c": [
+              "nhiem-trung-da-va-mo-mem:a8"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Ổ mủ đau, quanh có phù nề",
+           "then": [
+            {
+             "t": "Áp xe",
+             "c": [
+              "nhiem-trung-da-va-mo-mem:a7"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Mảng sưng, nóng, đỏ lan nhanh",
+           "then": [
+            {
+             "t": "Viêm mô tế bào; viêm quầng nông hơn",
+             "c": [
+              "nhiem-trung-da-va-mo-mem:a9",
+              "nhiem-trung-da-va-mo-mem:a2"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "nhiem-trung-da-va-mo-mem:vn34",
+      "nhiem-trung-da-va-mo-mem:a12"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ",
+       "then": [
+        {
+         "t": "Không bắt buộc xét nghiệm",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:vn34"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng hoặc có biến chứng",
+       "then": [
+        {
+         "t": "Cấy máu, cấy bệnh phẩm từ ổ nhiễm trùng",
+         "c": [
+          "nhiem-trung-da-va-mo-mem:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

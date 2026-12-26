@@ -34,10 +34,12 @@ export function composeArticle(t, data, S, { doseText, images }) {
 
   // pictures, charts, flowcharts and tables, each by the place the source gives it: the opening of a heading, or beside a statement
   const titles = new Map(), drawn = new Map((t.figures ?? []).map((f) => [f.id, f])), opening = new Map(), beside = new Map(), refsAt = new Map();
+  // the words of a box of a mechanism are read there, not a second time as loose sentences of the text
+  const inBox = new Set((t.figures ?? []).flatMap((f) => (f.nodes ?? []).flatMap((n) => n.c.filter((k) => byKey.get(k)?.text === n.t))));
   const markFig = (cs) => mark(cs, "Lưu đồ, bảng, biểu đồ"), put = (m, k, x) => m.set(k, [...(m.get(k) ?? []), x]);
   for (const v of data.visualsOf.get(t.slug) ?? []) {
     const id = v.visual_id.slice(t.slug.length + 1), anchor = visualAnchor(id), f = drawn.get(id); titles.set(anchor, v.title);
-    const draw = () => (v.type === "IMAGE" ? drawPicture(v, { data, S, images }) : drawFigure(f, { data, S, byKey: (k) => data.claim.get(k), mark: markFig, label: data.labels.figure_kind[f.kind] }));
+    const draw = () => (v.type === "IMAGE" ? drawPicture(v, { data, S, images }) : drawFigure(f, { data, S, byKey: (k) => data.claim.get(k), mark: markFig, label: data.labels.figure_kind[f.kind], own: t.slug }));
     if (PARTS.some(([p]) => p === v.section_id)) put(opening, v.section_id, { type: v.type, draw }); else put(beside, v.section_id, { after: v.after, draw, anchor });
     // the paragraph that rests on the same statement points to the figure
     const own = v.after ?? (f ? [...figureKeys(f)].find((k) => byKey.has(k) && PARTS.some(([p, , ks]) => p === v.section_id && ks.includes(byKey.get(k).section))) : null); if (own) put(refsAt, own, anchor);
@@ -45,7 +47,7 @@ export function composeArticle(t, data, S, { doseText, images }) {
   const point = (cs) => [...new Set(cs.flatMap((c) => refsAt.get(c.key) ?? []))].map(pointer).join("");
   const section = (key, part) => {
     const all = by.get(key) ?? []; if (!all.length) return "";
-    const placed = (t.article?.[key] ?? []).map((p) => p.map((k) => byKey.get(k)).filter((c) => c && c.section === key)).filter((p) => p.length), taken = new Set(placed.flat().map((c) => c.key)), rest = all.filter((c) => !taken.has(c.key));
+    const placed = (t.article?.[key] ?? []).map((p) => p.map((k) => byKey.get(k)).filter((c) => c && c.section === key)).filter((p) => p.length), taken = new Set(placed.flat().map((c) => c.key)), rest = all.filter((c) => !taken.has(c.key) && !inBox.has(c.key));
     const figs = [...(beside.get(key) ?? [])]; beside.delete(key);
     /** What stands next to these statements, straight after them. */
     const next = (cs) => { const ks = new Set(cs.map((c) => c.key)), here = figs.filter((f) => f.after && ks.has(f.after)); for (const f of here) figs.splice(figs.indexOf(f), 1); return here.map((f) => f.draw()).join(""); };

@@ -112,6 +112,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-giun-dua:f1",
+   "section": "pathophysiology",
+   "text": "Theo hệ cửa về gan rồi tới phổi sau 7–10 ngày",
+   "doc": "pmid-28613547",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:f2",
+   "section": "pathophysiology",
+   "text": "Lên cây phế quản, được nuốt trở lại",
+   "doc": "pmid-28613547",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-giun-dua:f3",
+   "section": "pathophysiology",
+   "text": "Thành giun trưởng thành ở ruột non sau 2–3 tuần",
+   "doc": "pmid-28613547",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-giun-dua:a2",
    "section": "pathophysiology",
    "text": "Trứng nở ở tá tràng, ấu trùng xuyên thành ruột rồi đến phổi trong khoảng 7–10 ngày.",
@@ -226,5 +250,192 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chu trình của giun đũa trong cơ thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nuốt trứng giun có phôi từ đất, thức ăn, nước",
+     "c": [
+      "nhiem-giun-dua:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Trứng nở ở tá tràng, ấu trùng xuyên thành ruột",
+     "c": [
+      "nhiem-giun-dua:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Theo hệ cửa về gan rồi tới phổi sau 7–10 ngày",
+     "c": [
+      "nhiem-giun-dua:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Phế nang: viêm tạm thời",
+     "c": [
+      "nhiem-giun-dua:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Lên cây phế quản, được nuốt trở lại",
+     "c": [
+      "nhiem-giun-dua:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Thành giun trưởng thành ở ruột non sau 2–3 tuần",
+     "c": [
+      "nhiem-giun-dua:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đa số không triệu chứng; đau bụng, đầy bụng, nôn",
+     "c": [
+      "nhiem-giun-dua:a4",
+      "nhiem-giun-dua:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Chậm tăng trưởng, suy dinh dưỡng",
+     "c": [
+      "nhiem-giun-dua:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Biến chứng khi nhiễm nhiều giun hoặc tái nhiễm",
+     "c": [
+      "nhiem-giun-dua:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào điều trị giun đũa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xét nghiệm Kato–Katz; chỉ phát hiện 54–64% ca trong một nghiên cứu",
+     "c": [
+      "nhiem-giun-dua:a7",
+      "nhiem-giun-dua:a8"
+     ]
+    },
+    {
+     "t": "Giun ở giai đoạn nào?",
+     "c": [
+      "nhiem-giun-dua:a11",
+      "nhiem-giun-dua:a12"
+     ],
+     "if": [
+      {
+       "a": "Ấu trùng ở phổi",
+       "c": [
+        "nhiem-giun-dua:a12"
+       ],
+       "then": [
+        {
+         "t": "Thường hoãn thuốc: có thể làm nặng viêm phổi",
+         "c": [
+          "nhiem-giun-dua:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trưởng thành ở ruột",
+       "c": [
+        "nhiem-giun-dua:a11"
+       ],
+       "then": [
+        {
+         "t": "Albendazol uống liều duy nhất; điều trị cả ca nhẹ",
+         "c": [
+          "nhiem-giun-dua:a11",
+          "nhiem-giun-dua:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tác dụng không mong muốn: buồn nôn, nôn, đau bụng, tiêu chảy",
+     "c": [
+      "nhiem-giun-dua:a16"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

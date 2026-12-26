@@ -73,5 +73,140 @@
    "curated": true
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ đau bụng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có dấu hiệu cần xử trí ngay?",
+     "c": [
+      "dau-bung-cap:a4",
+      "long-ruot:sym.rch",
+      "viem-ruot-thua:sym.rch",
+      "dau-bung:gp1"
+     ],
+     "if": [
+      {
+       "a": "Nôn dịch mật, đi ngoài ra máu, đau nhiều hơn mức khám thấy",
+       "c": [
+        "dau-bung-cap:a4"
+       ],
+       "then": [
+        {
+         "t": "Xoắn ruột",
+         "c": [
+          "dau-bung-cap:a4",
+          "xoan-ruot-do-ruot-quay-bat-toan:vn43_68"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trẻ nhỏ, đau từng cơn, giữa cơn trông khỏe, có thể li bì",
+       "c": [
+        "long-ruot:sym.rch",
+        "long-ruot:leth.rch"
+       ],
+       "then": [
+        {
+         "t": "Lồng ruột",
+         "c": [
+          "long-ruot:sym.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đau quanh rốn chuyển xuống hố chậu phải, chán ăn, nôn",
+       "c": [
+        "viem-ruot-thua:sym.rch"
+       ],
+       "then": [
+        {
+         "t": "Viêm ruột thừa; ở trẻ nhỏ có thể không điển hình",
+         "c": [
+          "viem-ruot-thua:sym.rch",
+          "dau-bung-cap:rkabd3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đau nhiều, liên tục vùng gan ở trẻ mắc Dengue",
+       "c": [
+        "dau-bung:gp1"
+       ],
+       "then": [
+        {
+         "t": "Dấu hiệu của giai đoạn toàn phát",
+         "c": [
+          "dau-bung:gp1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Ban xuất huyết, đau khớp",
+       "c": [
+        "viem-mao-mach-iga:vnd16_1"
+       ],
+       "then": [
+        {
+         "t": "Viêm mao mạch IgA; đau bụng có thể có trước ban và khớp",
+         "c": [
+          "dau-bung:gp3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ít nhất 1 lần/tuần trong ít nhất 2 tháng?",
+         "c": [
+          "dau-bung:gp2"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nghĩ tới đau bụng chức năng",
+             "c": [
+              "dau-bung:gp2"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Đa số không cần xét nghiệm",
+             "c": [
+              "dau-bung-cap:rkabd2"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

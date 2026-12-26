@@ -254,5 +254,110 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi xơ cứng rải rác",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giảm thị lực, tê, yếu khu trú, rối loạn bàng quang",
+     "c": [
+      "xo-cung-rai-rac:ab30241"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ, điện thế gợi, dịch não tủy",
+     "c": [
+      "xo-cung-rai-rac:a8"
+     ]
+    },
+    {
+     "t": "Đã loại trừ viêm não tủy rải rác cấp?",
+     "c": [
+      "xo-cung-rai-rac:a17"
+     ],
+     "if": [
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Tiêu chuẩn McDonald 2017 như người lớn",
+         "c": [
+          "xo-cung-rai-rac:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Chẩn đoán phân biệt rất rộng",
+         "c": [
+          "xo-cung-rai-rac:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị ngay khi chẩn đoán",
+     "c": [
+      "xo-cung-rai-rac:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đang có đợt tái phát?",
+     "c": [
+      "xo-cung-rai-rac:a12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm và xử lý yếu tố thúc đẩy như nhiễm trùng",
+         "c": [
+          "xo-cung-rai-rac:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Interferon, glatiramer acetat hoặc fingolimod",
+         "c": [
+          "xo-cung-rai-rac:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Fingolimod giảm số đợt tái phát, chưa thấy giảm tàn tật",
+     "c": [
+      "xo-cung-rai-rac:a19"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

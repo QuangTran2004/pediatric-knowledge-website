@@ -92,6 +92,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thong-lien-nhi:f1",
+   "section": "pathophysiology",
+   "text": "Quá trình chia vách nhĩ bắt đầu từ tuần thứ 4 của thai kỳ, gồm một chuỗi bước phát triển phức tạp",
+   "doc": "pmid-30571061",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thong-lien-nhi:f2",
+   "section": "pathophysiology",
+   "text": "Sau sinh, sức cản mạch phổi giảm, áp lực nhĩ phải giảm",
+   "doc": "pmid-30571061",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thong-lien-nhi:a3",
    "section": "pathophysiology",
    "text": "Vách liên nhĩ bắt đầu hình thành từ tuần thứ 4 của thai kỳ.",
@@ -228,5 +244,222 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Luồng thông trái – phải qua lỗ thông liên nhĩ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vách liên nhĩ hình thành bất thường từ tuần thứ 4",
+     "c": [
+      "thong-lien-nhi:a3",
+      "thong-lien-nhi:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Sau sinh, sức cản mạch phổi giảm, áp lực nhĩ phải giảm",
+     "c": [
+      "thong-lien-nhi:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lỗ lớn: luồng thông trái – phải kéo dài",
+     "c": [
+      "thong-lien-nhi:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Tiếng thổi tâm thu ở ổ van động mạch phổi",
+     "c": [
+      "thong-lien-nhi:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tái cấu trúc mạch phổi, sức cản tăng dần",
+     "c": [
+      "thong-lien-nhi:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Giảm gắng sức, đánh trống ngực, dễ viêm phổi",
+     "c": [
+      "thong-lien-nhi:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Nhiều trường hợp không được phát hiện tới tuổi trưởng thành",
+     "c": [
+      "thong-lien-nhi:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tăng áp động mạch phổi, suy tim phải, rối loạn nhịp nhĩ",
+     "c": [
+      "thong-lien-nhi:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi thông liên nhĩ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thổi tâm thu ổ van động mạch phổi, T2 tách đôi rộng, cố định",
+     "c": [
+      "thong-lien-nhi:a8"
+     ]
+    },
+    {
+     "t": "Siêu âm tim qua thành ngực: tiêu chuẩn vàng",
+     "c": [
+      "thong-lien-nhi:a9"
+     ]
+    },
+    {
+     "t": "Cần thêm thông tin?",
+     "c": [
+      "thong-lien-nhi:a10"
+     ],
+     "if": [
+      {
+       "a": "Cần",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính, cộng hưởng từ tim",
+         "c": [
+          "thong-lien-nhi:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kích thước lỗ, hướng dòng máu, bất thường đi kèm",
+         "c": [
+          "thong-lien-nhi:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt thông liên thất, bất thường hồi lưu tĩnh mạch phổi",
+     "c": [
+      "thong-lien-nhi:a11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào đóng lỗ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kích thước lỗ?",
+     "c": [
+      "thong-lien-nhi:a12"
+     ],
+     "if": [
+      {
+       "a": "Dưới 5 mm",
+       "then": [
+        {
+         "t": "Thường tự đóng trong năm đầu",
+         "c": [
+          "thong-lien-nhi:a12"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Trên 1 cm",
+       "then": [
+        {
+         "t": "Thường phải đóng bằng can thiệp hoặc phẫu thuật",
+         "c": [
+          "thong-lien-nhi:a12"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chỉ định đóng: đột quỵ, luồng thông trên 1,5:1, giảm bão hòa oxy",
+     "c": [
+      "thong-lien-nhi:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

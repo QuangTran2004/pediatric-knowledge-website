@@ -73,6 +73,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "chan-thuong-so-nao:f1",
+   "section": "pathophysiology",
+   "text": "Glutamat thoát ra ngoài tế bào",
+   "doc": "pmid-32491784",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-thuong-so-nao:f2",
+   "section": "pathophysiology",
+   "text": "Natri và calci tràn vào tế bào",
+   "doc": "pmid-32491784",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-thuong-so-nao:f3",
+   "section": "pathophysiology",
+   "text": "Gốc tự do, chết tế bào, phù",
+   "doc": "pmid-32491784",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chan-thuong-so-nao:f4",
+   "section": "pathophysiology",
+   "text": "Rối loạn tự điều hòa của não, giảm độ giãn nở",
+   "doc": "pmid-32491784",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "chan-thuong-so-nao:a6",
    "section": "pathophysiology",
    "text": "Tổn thương nguyên phát xảy ra ngay lúc va đập: vỡ xương sọ, dập não, máu tụ và tổn thương sợi trục lan tỏa.",
@@ -379,7 +411,216 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tổn thương não nguyên phát và thứ phát",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ngã, tai nạn giao thông, thể thao, bạo hành",
+     "c": [
+      "chan-thuong-so-nao:a4",
+      "chan-thuong-so-nao:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Nguyên phát: vỡ xương sọ, dập não, máu tụ, tổn thương sợi trục",
+     "c": [
+      "chan-thuong-so-nao:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Giảm oxy, tụt huyết áp",
+     "c": [
+      "chan-thuong-so-nao:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Glutamat thoát ra ngoài tế bào",
+     "c": [
+      "chan-thuong-so-nao:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Natri và calci tràn vào tế bào",
+     "c": [
+      "chan-thuong-so-nao:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Gốc tự do, chết tế bào, phù",
+     "c": [
+      "chan-thuong-so-nao:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng áp lực nội sọ",
+     "c": [
+      "chan-thuong-so-nao:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Rối loạn tự điều hòa của não, giảm độ giãn nở",
+     "c": [
+      "chan-thuong-so-nao:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tử vong",
+     "c": [
+      "chan-thuong-so-nao:a18"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Co giật, suy giảm nhận thức, di chứng thần kinh",
+     "c": [
+      "chan-thuong-so-nao:a18"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "maybe"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí theo mức độ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ?",
+     "c": [
+      "chan-thuong-so-nao:rkhea1",
+      "chan-thuong-so-nao:rkhea0"
+     ],
+     "if": [
+      {
+       "a": "Vừa đến nặng",
+       "then": [
+        {
+         "t": "Xử trí ngay, thăm dò khẩn, chuyển chuyên khoa",
+         "c": [
+          "chan-thuong-so-nao:rkhea1"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Giữ đường thở, áp lực tưới máu não; tránh giảm oxy, tụt huyết áp",
+         "c": [
+          "chan-thuong-so-nao:a15"
+         ]
+        },
+        {
+         "t": "Vỡ nền sọ, chấn thương mặt: không đặt nội khí quản đường mũi",
+         "c": [
+          "chan-thuong-so-nao:a16"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Nặng: phenytoin dự phòng 7 ngày",
+         "c": [
+          "chan-thuong-so-nao:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nguy cơ rất thấp",
+       "then": [
+        {
+         "t": "Có thể cho về ngay",
+         "c": [
+          "chan-thuong-so-nao:rkhea0"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mục tiêu: phòng tổn thương não thứ phát",
+     "c": [
+      "chan-thuong-so-nao:a14"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

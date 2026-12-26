@@ -248,5 +248,79 @@
    "to": 378
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "cham-soc",
+   "kind": "TREATMENT",
+   "title": "Tiếp cận và chăm sóc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bọng nước, da mong manh từ khi sinh",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a7"
+     ]
+    },
+    {
+     "t": "Gợi ý thể bệnh?",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a8",
+      "ly-thuong-bi-bong-nuoc:ab14810"
+     ],
+     "if": [
+      {
+       "a": "Khóc khàn, mô hạt quanh miệng",
+       "then": [
+        {
+         "t": "Thể tiếp nối",
+         "c": [
+          "ly-thuong-bi-bong-nuoc:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Loạn dưỡng hoặc mất móng",
+       "then": [
+        {
+         "t": "Thể loạn dưỡng",
+         "c": [
+          "ly-thuong-bi-bong-nuoc:ab14811"
+         ]
+        },
+        {
+         "t": "Hạn chế đặt ống thông dạ dày",
+         "c": [
+          "ly-thuong-bi-bong-nuoc:ab148130"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xác định thể: hiển vi điện tử, miễn dịch huỳnh quang",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a9"
+     ]
+    },
+    {
+     "t": "Chọc dẫn lưu bọng nước, giữ lại vòm; gạc không dính",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a11",
+      "ly-thuong-bi-bong-nuoc:a12"
+     ]
+    },
+    {
+     "t": "Tránh chấn thương từ kẹp rốn, mác quần áo, vòng tay",
+     "c": [
+      "ly-thuong-bi-bong-nuoc:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

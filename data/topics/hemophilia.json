@@ -329,6 +329,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hemophilia:f5",
+   "section": "pathophysiology",
+   "text": "Lắng đọng sắt, viêm màng hoạt dịch",
+   "doc": "pmid-29261993",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:f6",
+   "section": "pathophysiology",
+   "text": "Tổn thương khớp tăng dần",
+   "doc": "pmid-29261993",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hemophilia:a4",
    "section": "pathophysiology",
    "text": "Yếu tố VIII là đồng yếu tố của yếu tố IX hoạt hóa, giúp chuyển yếu tố X thành Xa.",
@@ -423,6 +439,30 @@
    "section": "etiology",
    "text": "Trên 1 000 đột biến ở gen mã hóa hai yếu tố đông máu này đã được xác định; khoảng 30% là đột biến tự phát, nên tiền sử gia đình âm tính không loại trừ được bệnh.",
    "warning": true,
+   "doc": "pmid-31869071",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:f3",
+   "section": "pathophysiology",
+   "text": "Yếu tố Xa biến prothrombin thành thrombin",
+   "doc": "pmid-31869071",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:f4",
+   "section": "pathophysiology",
+   "text": "Thrombin cắt fibrinogen thành fibrin",
+   "doc": "pmid-31869071",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hemophilia:f7",
+   "section": "pathophysiology",
+   "text": "Gen yếu tố VIII và IX nằm trên nhánh dài nhiễm sắc thể X",
    "doc": "pmid-31869071",
    "locator": "Etiology",
    "status": "SOURCE_CHECKED"
@@ -705,7 +745,254 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chỗ hỏng trong dòng thác đông máu ở hemophilia",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Khi yếu tố VIII hoặc IX thiếu, các bước từ Xa trở xuống yếu theo. Chức năng tiểu cầu vẫn bình thường.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen yếu tố VIII hoặc IX trên nhiễm sắc thể X",
+     "c": [
+      "hemophilia:a3",
+      "hemophilia:f7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu yếu tố VIII (thể A) hoặc yếu tố IX (thể B)",
+     "c": [
+      "hemophilia:vnu409_1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phức hợp VIIIa – IXa chuyển yếu tố X thành Xa",
+     "c": [
+      "hemophilia:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Yếu tố Xa biến prothrombin thành thrombin",
+     "c": [
+      "hemophilia:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Thrombin cắt fibrinogen thành fibrin",
+     "c": [
+      "hemophilia:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Cục máu đông không vững, cầm máu chậm",
+     "c": [
+      "hemophilia:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Chảy máu khớp, cơ, dưới da",
+     "c": [
+      "hemophilia:clin.byt"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Lắng đọng sắt, viêm màng hoạt dịch",
+     "c": [
+      "hemophilia:f5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tổn thương khớp tăng dần",
+     "c": [
+      "hemophilia:f6"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Xuất huyết nội sọ",
+     "c": [
+      "hemophilia:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hemophilia",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ trai chảy máu trong hoàn cảnh nào?",
+     "c": [
+      "hemophilia:a10",
+      "hemophilia:a9"
+     ],
+     "if": [
+      {
+       "a": "Không rõ nguyên nhân, hoặc quá mức so với chấn thương",
+       "c": [
+        "hemophilia:a10"
+       ],
+       "then": [
+        {
+         "t": "Xét nghiệm đông máu, định lượng yếu tố VIII, IX",
+         "c": [
+          "hemophilia:lab.byt"
+         ]
+        },
+        {
+         "t": "APTT kéo dài, yếu tố VIII hoặc IX dưới 40%, các xét nghiệm khác bình thường?",
+         "c": [
+          "hemophilia:lab.byt"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Hemophilia",
+             "c": [
+              "hemophilia:lab.byt"
+             ],
+             "list": [
+              {
+               "t": "Nặng: dưới 1%",
+               "c": [
+                "hemophilia:sev.byt"
+               ]
+              },
+              {
+               "t": "Trung bình: 1–5%",
+               "c": [
+                "hemophilia:sev.byt"
+               ]
+              },
+              {
+               "t": "Nhẹ: trên 5% đến dưới 40%",
+               "c": [
+                "hemophilia:sev.byt"
+               ]
+              }
+             ]
+            },
+            {
+             "t": "Không tiêm bắp, không dùng aspirin, ibuprofen",
+             "c": [
+              "hemophilia:im.rch"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Phân biệt bệnh von Willebrand, rối loạn tiểu cầu, thiếu yếu tố khác, scorbut",
+             "c": [
+              "hemophilia:a12"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lúc sơ sinh",
+       "c": [
+        "hemophilia:a9"
+       ],
+       "then": [
+        {
+         "t": "Xuất huyết nội sọ là biến chứng sớm và nặng nhất",
+         "c": [
+          "hemophilia:a9"
+         ]
+        },
+        {
+         "t": "Yếu tố IX có thể thấp sinh lý tới khoảng 6 tháng",
+         "c": [
+          "hemophilia:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

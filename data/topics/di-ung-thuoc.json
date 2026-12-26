@@ -578,7 +578,81 @@
      ]
     }
    ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí khi nghi dị ứng thuốc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị triệu chứng, chọn thuốc thay thế",
+     "c": [
+      "di-ung-thuoc:vn38"
+     ]
+    },
+    {
+     "t": "Phát ban lan rộng, sốt, hạch, rối loạn gan hoặc hoại tử thượng bì?",
+     "c": [
+      "di-ung-thuoc:vnd1_72",
+      "di-ung-thuoc:a15"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "DRESS hoặc Stevens-Johnson: tuyệt đối tránh thuốc nghi ngờ",
+         "c": [
+          "di-ung-thuoc:vnd1_72",
+          "di-ung-thuoc:a15"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Từng phản ứng với penicillin hay cephalosporin?",
+         "c": [
+          "di-ung-thuoc:rkant1",
+          "di-ung-thuoc:rkant2"
+         ],
+         "if": [
+          {
+           "a": "Tức thì hoặc nặng",
+           "then": [
+            {
+             "t": "Tránh cả hai nhóm beta-lactam này",
+             "c": [
+              "di-ung-thuoc:rkant1"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không tức thì và không nặng",
+           "then": [
+            {
+             "t": "Có thể dùng nhóm còn lại",
+             "c": [
+              "di-ung-thuoc:rkant2"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -392,6 +392,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "suy-ho-hap-so-sinh:f1",
+   "section": "pathophysiology",
+   "text": "Đẻ non",
+   "doc": "pmid-32809614",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-so-sinh:f2",
+   "section": "pathophysiology",
+   "text": "Xẹp phế nang lan tỏa",
+   "doc": "pmid-32809614",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-so-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Biểu mô hô hấp tổn thương, viêm qua cytokin",
+   "doc": "pmid-32809614",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-so-sinh:f4",
+   "section": "pathophysiology",
+   "text": "Thở máy, nồng độ oxy cao",
+   "doc": "pmid-32809614",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-so-sinh:f5",
+   "section": "pathophysiology",
+   "text": "Giảm oxy máu, giảm tưới máu mô",
+   "doc": "pmid-32809614",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-ho-hap-so-sinh:f6",
+   "section": "pathophysiology",
+   "text": "Toan lactic",
+   "doc": "pmid-32809614",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "suy-ho-hap-so-sinh:a1",
    "section": "pathophysiology",
    "text": "Surfactant làm giảm sức căng bề mặt ở đường thở nhỏ và phế nang, ngăn phế nang xẹp và hạn chế dịch kẽ tràn vào.",
@@ -744,7 +792,264 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của bệnh màng trong",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đẻ non",
+     "c": [
+      "suy-ho-hap-so-sinh:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu surfactant từ tế bào phế nang loại II",
+     "c": [
+      "suy-ho-hap-so-sinh:vn16_5_6_7_8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tăng sức căng bề mặt, phổi kém giãn nở",
+     "c": [
+      "suy-ho-hap-so-sinh:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Xẹp phế nang lan tỏa",
+     "c": [
+      "suy-ho-hap-so-sinh:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Biểu mô hô hấp tổn thương, viêm qua cytokin",
+     "c": [
+      "suy-ho-hap-so-sinh:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Phù phổi, dịch giàu protein vào phế nang",
+     "c": [
+      "suy-ho-hap-so-sinh:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cause",
+     "t": "Thở máy, nồng độ oxy cao",
+     "c": [
+      "suy-ho-hap-so-sinh:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Thở nhanh, thở rên, rút lõm, tím",
+     "c": [
+      "suy-ho-hap-so-sinh:a5",
+      "suy-ho-hap-so-sinh:vn14_12_13_14_15_16"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Giảm oxy máu, giảm tưới máu mô",
+     "c": [
+      "suy-ho-hap-so-sinh:f5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Toan lactic",
+     "c": [
+      "suy-ho-hap-so-sinh:f6"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Tràn khí màng phổi, loạn sản phế quản phổi",
+     "c": [
+      "suy-ho-hap-so-sinh:vn16_62_63_64_65"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "b",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh suy hô hấp",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thở trên 60 hoặc dưới 30 lần/phút, phập phồng cánh mũi, rút lõm, thở rên, tím, SpO₂ dưới 90%",
+     "c": [
+      "suy-ho-hap-so-sinh:vn14_9_10_11",
+      "suy-ho-hap-so-sinh:vn14_12_13_14_15_16"
+     ]
+    },
+    {
+     "t": "Ngừng thở trên 20 giây, hoặc dưới 20 giây kèm nhịp tim dưới 100 lần/phút?",
+     "c": [
+      "suy-ho-hap-so-sinh:vn14_9_10_11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có suy hô hấp",
+         "c": [
+          "suy-ho-hap-so-sinh:vn14_9_10_11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chấm điểm Silverman: 1–3 nhẹ, 4–6 trung bình, 7–10 nặng",
+         "c": [
+          "suy-ho-hap-so-sinh:vn14_42_43_44"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khí máu: PaO₂ dưới 60 mmHg và/hoặc PaCO₂ trên 40 mmHg",
+     "c": [
+      "suy-ho-hap-so-sinh:vn14_27"
+     ]
+    },
+    {
+     "t": "X-quang ngực",
+     "c": [
+      "suy-ho-hap-so-sinh:vn16_12_13_14_15_16"
+     ]
+    },
+    {
+     "t": "Trẻ non tháng, phổi nhỏ, hình kính mờ, phế quản đồ?",
+     "c": [
+      "suy-ho-hap-so-sinh:vn16_12_13_14_15_16",
+      "suy-ho-hap-so-sinh:vn16_9_11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bệnh màng trong: nhẹ hình lưới hạt, trung bình phế quản đồ, nặng mờ trắng hai phổi",
+         "c": [
+          "suy-ho-hap-so-sinh:vn16_20_21_22"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không, nghi do phổi",
+       "then": [
+        {
+         "t": "Chậm hấp thu dịch, viêm phổi, hít phân su, tăng áp phổi",
+         "c": [
+          "suy-ho-hap-so-sinh:vn14_5_6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không, nghi ngoài phổi",
+       "then": [
+        {
+         "t": "Nhiễm khuẩn huyết, tim bẩm sinh, dị dạng đường thở, chuyển hóa",
+         "c": [
+          "suy-ho-hap-so-sinh:vn14_5_6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

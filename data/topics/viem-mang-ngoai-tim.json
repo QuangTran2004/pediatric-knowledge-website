@@ -63,6 +63,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-mang-ngoai-tim:f1",
+   "section": "pathophysiology",
+   "text": "Lá thành nhiều thần kinh cảm giác",
+   "doc": "pmid-28613734",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-ngoai-tim:f3",
+   "section": "pathophysiology",
+   "text": "Rối loạn tự miễn kéo dài: viêm tái phát",
+   "doc": "pmid-28613734",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mang-ngoai-tim:a5",
    "section": "pathophysiology",
    "text": "Viêm bắt đầu khi một tác nhân gây tổn thương hoạt hóa thể viêm (inflammasome).",
@@ -159,6 +175,14 @@
    "text": "Nguyên nhân rất đa dạng: nhiễm trùng, tự miễn, ung thư và urê máu cao.",
    "doc": "pmid-30725605",
    "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mang-ngoai-tim:f2",
+   "section": "pathophysiology",
+   "text": "Hoạt hóa nguyên bào sợi, xơ hóa màng ngoài tim",
+   "doc": "pmid-30725605",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -259,5 +283,235 @@
    "to": 302
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thể viêm và cytokin trong viêm màng ngoài tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus: coxsackie, echovirus, adenovirus, cúm",
+     "c": [
+      "viem-mang-ngoai-tim:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Suy thận: chất chuyển hóa độc tích tụ",
+     "c": [
+      "viem-mang-ngoai-tim:a7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hoạt hóa thể viêm (inflammasome)",
+     "c": [
+      "viem-mang-ngoai-tim:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Giải phóng IL-1, IL-6, TNF",
+     "c": [
+      "viem-mang-ngoai-tim:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Lá thành nhiều thần kinh cảm giác",
+     "c": [
+      "viem-mang-ngoai-tim:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau ngực kiểu màng phổi, giảm khi cúi ra trước",
+     "c": [
+      "viem-mang-ngoai-tim:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tràn dịch: thanh dịch, tơ huyết, máu hoặc mủ",
+     "c": [
+      "viem-mang-ngoai-tim:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cell",
+     "t": "Hoạt hóa nguyên bào sợi, xơ hóa màng ngoài tim",
+     "c": [
+      "viem-mang-ngoai-tim:f2"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Chèn ép tim",
+     "c": [
+      "viem-mang-ngoai-tim:a16"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Rối loạn tự miễn kéo dài: viêm tái phát",
+     "c": [
+      "viem-mang-ngoai-tim:f3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau ngực nghi viêm màng ngoài tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại trừ nguyên nhân đau ngực đe dọa tính mạng trước",
+     "c": [
+      "viem-mang-ngoai-tim:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đau kiểu màng phổi, giảm khi cúi người ra trước",
+     "c": [
+      "viem-mang-ngoai-tim:a8"
+     ]
+    },
+    {
+     "t": "Điện tâm đồ, siêu âm tim, X-quang ngực",
+     "c": [
+      "viem-mang-ngoai-tim:a9"
+     ],
+     "list": [
+      {
+       "t": "Điển hình: ST chênh lên lõm lan tỏa, PR chênh xuống",
+       "c": [
+        "viem-mang-ngoai-tim:a10"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nguyên nhân?",
+     "c": [
+      "viem-mang-ngoai-tim:a13",
+      "viem-mang-ngoai-tim:a14",
+      "viem-mang-ngoai-tim:a15"
+     ],
+     "if": [
+      {
+       "a": "Lao",
+       "c": [
+        "viem-mang-ngoai-tim:a14"
+       ],
+       "then": [
+        {
+         "t": "Phác đồ bốn thuốc ít nhất 2 tháng, rồi isoniazid và rifampicin cho đủ 6 tháng",
+         "c": [
+          "viem-mang-ngoai-tim:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Urê máu cao",
+       "c": [
+        "viem-mang-ngoai-tim:a15"
+       ],
+       "then": [
+        {
+         "t": "Lọc máu khẩn cấp",
+         "c": [
+          "viem-mang-ngoai-tim:a15"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Khác",
+       "then": [
+        {
+         "t": "Điều trị nguyên nhân",
+         "c": [
+          "viem-mang-ngoai-tim:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt viêm phổi, nhồi máu cơ tim, viêm sụn sườn",
+     "c": [
+      "viem-mang-ngoai-tim:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

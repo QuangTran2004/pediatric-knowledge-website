@@ -297,6 +297,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-wilson:f1",
+   "section": "pathophysiology",
+   "text": "Đồng từ ruột tới tế bào gan",
+   "doc": "pmid-28723019",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-wilson:f2",
+   "section": "pathophysiology",
+   "text": "ATP7B thải đồng dư vào mật",
+   "doc": "pmid-28723019",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-wilson:f3",
+   "section": "pathophysiology",
+   "text": "ATP7B gắn đồng vào ceruloplasmin",
+   "doc": "pmid-28723019",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-wilson:f4",
+   "section": "pathophysiology",
+   "text": "Ceruloplasmin không có đồng, thoái giáng nhanh",
+   "doc": "pmid-28723019",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-wilson:f5",
+   "section": "pathophysiology",
+   "text": "Viêm gan, xơ hóa gan",
+   "doc": "pmid-28723019",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-wilson:a6",
    "section": "pathophysiology",
    "text": "Đồng là vi chất thiết yếu, tham gia cấu tạo của ceruloplasmin, cytochrom c oxidase, superoxide dismutase và nhiều enzym khác.",
@@ -940,5 +980,312 @@
    "to": 299
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường đi của đồng và chỗ hỏng trong bệnh Wilson",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Khi ATP7B hỏng, cả hai việc này của gan đều ngừng: thải đồng vào mật và gắn đồng vào ceruloplasmin.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen ATP7B, di truyền lặn",
+     "c": [
+      "benh-wilson:vc1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Đồng từ ruột tới tế bào gan",
+     "c": [
+      "benh-wilson:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "ATP7B thải đồng dư vào mật",
+     "c": [
+      "benh-wilson:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "ATP7B gắn đồng vào ceruloplasmin",
+     "c": [
+      "benh-wilson:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Ceruloplasmin không có đồng, thoái giáng nhanh",
+     "c": [
+      "benh-wilson:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Đồng ứ trong gan",
+     "c": [
+      "benh-wilson:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Đồng dư sinh gốc tự do, oxy hóa protein và lipid",
+     "c": [
+      "benh-wilson:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Viêm gan, xơ hóa gan",
+     "c": [
+      "benh-wilson:f5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Đồng tràn vào máu, lắng ở não, thận, mắt",
+     "c": [
+      "benh-wilson:a7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Vàng da, gan to, lách to",
+     "c": [
+      "benh-wilson:a11",
+      "benh-wilson:a16"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "Run, rối loạn vận động, tâm thần; vòng Kayser-Fleischer",
+     "c": [
+      "benh-wilson:a13",
+      "benh-wilson:a9"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Suy gan",
+     "c": [
+      "benh-wilson:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "down"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "m",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán bệnh Wilson",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghĩ tới ở mọi bệnh gan mạn tính người trẻ, hoặc bệnh gan kèm thần kinh – tâm thần",
+     "c": [
+      "benh-wilson:a17"
+     ]
+    },
+    {
+     "t": "Ceruloplasmin dưới 20 mg/dL?",
+     "c": [
+      "benh-wilson:a19"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Giá trị dự báo thấp: cần thêm đồng niệu, khám mắt",
+         "c": [
+          "benh-wilson:a20",
+          "benh-wilson:a18"
+         ]
+        },
+        {
+         "t": "Đồng niệu 24 giờ?",
+         "c": [
+          "benh-wilson:a21"
+         ],
+         "if": [
+          {
+           "a": "Trên 40 µg",
+           "then": [
+            {
+             "t": "Bất thường, điển hình trên 100 µg",
+             "c": [
+              "benh-wilson:a21"
+             ]
+            },
+            {
+             "t": "Phối hợp ceruloplasmin, đồng huyết thanh, đồng niệu và/hoặc xét nghiệm gen",
+             "c": [
+              "benh-wilson:ab16856"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không tăng",
+           "then": [
+            {
+             "t": "Ceruloplasmin cũng giảm trong nhiều bệnh gan mạn khác",
+             "c": [
+              "benh-wilson:a20"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Biểu hiện khác nhau ngay trong một gia đình",
+         "c": [
+          "benh-wilson:ab16851"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Nguyên tắc điều trị bệnh Wilson",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có suy gan cấp?",
+     "c": [
+      "benh-wilson:a23"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá khẩn tại trung tâm ghép gan",
+         "c": [
+          "benh-wilson:a23"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị sớm, suốt đời, kể cả khi chưa có triệu chứng",
+         "c": [
+          "benh-wilson:ab16857"
+         ]
+        },
+        {
+         "t": "Giảm đồng đưa vào, hạn chế hấp thu, tăng thải đồng",
+         "c": [
+          "benh-wilson:vc15"
+         ]
+        },
+        {
+         "t": "Tránh gan, óc, sô-cô-la, nấm, động vật có vỏ, các loại hạt; không nấu bằng đồ đồng",
+         "c": [
+          "benh-wilson:ab168517",
+          "benh-wilson:a22"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

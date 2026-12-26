@@ -116,6 +116,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "duoi-nuoc:f1",
+   "section": "pathophysiology",
+   "text": "Hoảng loạn, thở bất thường trong nước",
+   "doc": "pmid-28613600",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "duoi-nuoc:a4",
    "section": "pathophysiology",
    "text": "Phản xạ hít vào gây co thắt thanh quản hoặc hít nước, dẫn tới giảm oxy máu.",
@@ -328,7 +336,136 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đuối nước gây thiếu oxy cho các cơ quan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hoảng loạn, thở bất thường trong nước",
+     "c": [
+      "duoi-nuoc:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Co thắt thanh quản",
+     "c": [
+      "duoi-nuoc:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hít nước vào phổi",
+     "c": [
+      "duoi-nuoc:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Nước làm trôi surfactant",
+     "c": [
+      "duoi-nuoc:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Phổi giảm giãn nở, mất cân bằng thông khí – tưới máu, shunt",
+     "c": [
+      "duoi-nuoc:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm oxy máu",
+     "c": [
+      "duoi-nuoc:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Khó thở, ran ẩm, khò khè trong 7–8 giờ",
+     "c": [
+      "duoi-nuoc:a7",
+      "duoi-nuoc:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tổn thương thần kinh khoảng 20%",
+     "c": [
+      "duoi-nuoc:a14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Rối loạn nhịp tim khi kèm hạ thân nhiệt",
+     "c": [
+      "duoi-nuoc:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -708,5 +708,120 @@
    "to": 181
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm gan tự miễn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Từ tăng men gan không triệu chứng tới viêm gan tối cấp",
+     "c": [
+      "viem-gan-tu-mien:a6"
+     ]
+    },
+    {
+     "t": "Loại trừ bệnh Wilson, thuốc, viêm gan virus",
+     "c": [
+      "viem-gan-tu-mien:a11",
+      "viem-gan-tu-mien:vc2"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "IgG tăng; mô bệnh học: viêm gan giao diện",
+     "c": [
+      "viem-gan-tu-mien:a10",
+      "viem-gan-tu-mien:a12"
+     ]
+    },
+    {
+     "t": "Kháng thể nào dương tính?",
+     "c": [
+      "viem-gan-tu-mien:a2",
+      "viem-gan-tu-mien:a3"
+     ],
+     "if": [
+      {
+       "a": "Kháng cơ trơn",
+       "then": [
+        {
+         "t": "Typ 1",
+         "c": [
+          "viem-gan-tu-mien:a2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Anti-LKM1",
+       "then": [
+        {
+         "t": "Typ 2",
+         "c": [
+          "viem-gan-tu-mien:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bắt đầu bằng prednisolon",
+     "c": [
+      "viem-gan-tu-mien:vnd18_88"
+     ]
+    },
+    {
+     "t": "Sau khoảng 2 tuần: thêm azathioprin",
+     "c": [
+      "viem-gan-tu-mien:vnd18_88"
+     ]
+    },
+    {
+     "t": "Aminotransferase và IgG về bình thường?",
+     "c": [
+      "viem-gan-tu-mien:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Lui bệnh hoàn toàn về sinh hóa",
+         "c": [
+          "viem-gan-tu-mien:a13"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Chưa đạt mục tiêu điều trị",
+         "c": [
+          "viem-gan-tu-mien:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

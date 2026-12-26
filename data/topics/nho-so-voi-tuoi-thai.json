@@ -115,6 +115,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nho-so-voi-tuoi-thai:f1",
+   "section": "pathophysiology",
+   "text": "Bất thường nhiễm sắc thể, nhiễm trùng TORCH",
+   "doc": "pmid-32965939",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nho-so-voi-tuoi-thai:f2",
+   "section": "pathophysiology",
+   "text": "Các biến đổi bệnh lý làm giảm chức năng nhau thai nên thai chậm phát triển",
+   "doc": "pmid-32965939",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nho-so-voi-tuoi-thai:f3",
+   "section": "pathophysiology",
+   "text": "Không cân đối: vòng bụng nhỏ, các số đo khác còn giữ",
+   "doc": "pmid-32965939",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nho-so-voi-tuoi-thai:f4",
+   "section": "pathophysiology",
+   "text": "Cân đối: mọi số đo đều giảm",
+   "doc": "pmid-32965939",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nho-so-voi-tuoi-thai:a4",
    "section": "pathophysiology",
    "text": "Suy nhau thai xảy ra do động mạch xoắn tử cung biến đổi không đầy đủ.",
@@ -199,5 +231,189 @@
    "to": 139
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Các con đường dẫn tới trẻ nhỏ so với tuổi thai",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Động mạch xoắn tử cung biến đổi không đầy đủ",
+     "c": [
+      "nho-so-voi-tuoi-thai:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Rượu, thuốc lá, chất gây nghiện",
+     "c": [
+      "nho-so-voi-tuoi-thai:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Bất thường nhiễm sắc thể, nhiễm trùng TORCH",
+     "c": [
+      "nho-so-voi-tuoi-thai:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Suy nhau thai: giảm nuôi dưỡng thai",
+     "c": [
+      "nho-so-voi-tuoi-thai:a4",
+      "nho-so-voi-tuoi-thai:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Nhỏ do thể trạng, không có bệnh lý: khoảng 40%",
+     "c": [
+      "nho-so-voi-tuoi-thai:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Trẻ gầy, ít cơ, ít mỡ dưới da",
+     "c": [
+      "nho-so-voi-tuoi-thai:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Không cân đối: vòng bụng nhỏ, các số đo khác còn giữ",
+     "c": [
+      "nho-so-voi-tuoi-thai:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Cân đối: mọi số đo đều giảm",
+     "c": [
+      "nho-so-voi-tuoi-thai:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Nguy cơ ngạt khi chuyển dạ",
+     "c": [
+      "nho-so-voi-tuoi-thai:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "maybe"
+    }
+   ]
+  },
+  {
+   "id": "theo-doi",
+   "kind": "DIAGNOSIS",
+   "title": "Theo dõi trẻ nhỏ so với tuổi thai",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại trừ tính sai tuổi thai, thai nhỏ do di truyền",
+     "c": [
+      "nho-so-voi-tuoi-thai:a8"
+     ]
+    },
+    {
+     "t": "Tránh tăng cân quá mức sau sinh",
+     "c": [
+      "nho-so-voi-tuoi-thai:ab59117"
+     ]
+    },
+    {
+     "t": "Chiều cao dưới -2,5 SDS lúc 2 tuổi, hoặc dưới -2 SDS lúc 3–4 tuổi?",
+     "c": [
+      "nho-so-voi-tuoi-thai:ab59118"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chuyển chuyên khoa",
+         "c": [
+          "nho-so-voi-tuoi-thai:ab59118"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Còn thấp lúc 3–4 tuổi: hormon tăng trưởng",
+         "c": [
+          "nho-so-voi-tuoi-thai:ab591110"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục đo và đối chiếu biểu đồ tăng trưởng quốc gia",
+         "c": [
+          "nho-so-voi-tuoi-thai:ab59115"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -296,5 +296,81 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có đồng tử trắng nghi đục thủy tinh thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Soi phản xạ đỏ ở trẻ sơ sinh; hội chứng Down khám mắt không muộn hơn 6 tháng",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a19",
+      "duc-thuy-tinh-the-bam-sinh:a20"
+     ]
+    },
+    {
+     "t": "Đồng tử trắng, lác: phải chẩn đoán sớm vì nguy cơ nhược thị",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:ab34463",
+      "duc-thuy-tinh-the-bam-sinh:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Loại trừ u nguyên bào võng mạc, bệnh Coats, bệnh võng mạc trẻ đẻ non",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a6"
+     ]
+    },
+    {
+     "t": "Hỏi nhiễm trùng của mẹ khi mang thai, khám tìm bệnh toàn thân",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a3",
+      "duc-thuy-tinh-the-bam-sinh:a4"
+     ]
+    },
+    {
+     "t": "Đục ảnh hưởng đáng kể tới thị lực?",
+     "c": [
+      "duc-thuy-tinh-the-bam-sinh:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phẫu thuật sớm, lý tưởng trong vài tuần đầu",
+         "c": [
+          "duc-thuy-tinh-the-bam-sinh:a7"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Sau đó có thể cần kính hai tròng hoặc đa tròng",
+         "c": [
+          "duc-thuy-tinh-the-bam-sinh:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phòng nhược thị phụ thuộc vào phát hiện và can thiệp sớm",
+         "c": [
+          "duc-thuy-tinh-the-bam-sinh:ab34462"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

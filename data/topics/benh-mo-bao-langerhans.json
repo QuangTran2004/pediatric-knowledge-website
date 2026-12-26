@@ -476,5 +476,78 @@
    "to": 525
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi bệnh mô bào Langerhans",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Gợi ý ở đâu?",
+     "c": [
+      "benh-mo-bao-langerhans:a4",
+      "benh-mo-bao-langerhans:a5",
+      "benh-mo-bao-langerhans:vngc_8"
+     ],
+     "if": [
+      {
+       "a": "Da",
+       "then": [
+        {
+         "t": "Phát ban giống viêm da dầu, đáp ứng kém",
+         "c": [
+          "benh-mo-bao-langerhans:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Xương",
+       "then": [
+        {
+         "t": "Tổn thương xương tiêu, tới 50%",
+         "c": [
+          "benh-mo-bao-langerhans:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tai",
+       "then": [
+        {
+         "t": "Viêm tai giữa, viêm tai xương chũm tái diễn",
+         "c": [
+          "benh-mo-bao-langerhans:vngc_8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phải sinh thiết để khẳng định",
+     "c": [
+      "benh-mo-bao-langerhans:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Xác định đột biến BRAF/MAPK/ERK",
+     "c": [
+      "benh-mo-bao-langerhans:a7"
+     ]
+    },
+    {
+     "t": "Điều trị theo một hay nhiều cơ quan bị tổn thương",
+     "c": [
+      "benh-mo-bao-langerhans:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

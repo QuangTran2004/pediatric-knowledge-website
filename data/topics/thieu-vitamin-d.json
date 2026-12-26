@@ -108,6 +108,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-vitamin-d:f1",
+   "section": "pathophysiology",
+   "text": "Gan chuyển vitamin D₃ và D₂ thành dạng 25-hydroxy",
+   "doc": "pmid-30335299",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-d:f2",
+   "section": "pathophysiology",
+   "text": "Thận chuyển tiếp thành 1,25-dihydroxyvitamin D, dạng hoạt động nhất",
+   "doc": "pmid-30335299",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-d:f3",
+   "section": "pathophysiology",
+   "text": "Vỏ xương mỏng, xốp",
+   "doc": "pmid-30335299",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-vitamin-d:a3",
    "section": "pathophysiology",
    "text": "Thiếu nặng hoặc kéo dài làm giảm hấp thu calci và phosphat ở ruột, calci máu giảm và kích thích tiết hormon cận giáp.",
@@ -192,5 +216,179 @@
    "to": 383
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu vitamin D, hormon cận giáp và xương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ít ánh nắng, ít thực phẩm giàu vitamin D",
+     "c": [
+      "thieu-vitamin-d:a2",
+      "thieu-vitamin-d:rkvit1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Da tổng hợp vitamin D₃, gan và thận chuyển thành dạng hoạt động",
+     "c": [
+      "thieu-vitamin-d:f1",
+      "thieu-vitamin-d:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Giảm hấp thu calci, phosphat ở ruột",
+     "c": [
+      "thieu-vitamin-d:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Calci máu giảm",
+     "c": [
+      "thieu-vitamin-d:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tăng hormon cận giáp",
+     "c": [
+      "thieu-vitamin-d:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tiêu xương, tăng thải phosphat",
+     "c": [
+      "thieu-vitamin-d:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Vỏ xương mỏng, xốp",
+     "c": [
+      "thieu-vitamin-d:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Phần lớn không triệu chứng; kích thích, chậm phát triển",
+     "c": [
+      "thieu-vitamin-d:a5",
+      "thieu-vitamin-d:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Thay đổi ở xương, gãy xương, còi xương",
+     "c": [
+      "thieu-vitamin-d:a6",
+      "thieu-vitamin-d:rkvit0"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Phát hiện và điều trị thiếu vitamin D",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phần lớn không triệu chứng; trẻ có thể kích thích, thay đổi ở xương",
+     "c": [
+      "thieu-vitamin-d:a5",
+      "thieu-vitamin-d:a6"
+     ]
+    },
+    {
+     "t": "Đo 25-hydroxyvitamin D ở người có nguy cơ cao",
+     "c": [
+      "thieu-vitamin-d:a7"
+     ]
+    },
+    {
+     "t": "Phosphatase kiềm tăng là biểu hiện sớm",
+     "c": [
+      "thieu-vitamin-d:vn60"
+     ]
+    },
+    {
+     "t": "Tìm bệnh celiac, xơ nang, bệnh gan, thuốc chống co giật",
+     "c": [
+      "thieu-vitamin-d:a8"
+     ]
+    },
+    {
+     "t": "Trẻ thiếu vitamin D: vitamin D3 trong 6 tuần",
+     "c": [
+      "thieu-vitamin-d:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

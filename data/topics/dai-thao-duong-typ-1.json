@@ -398,6 +398,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dai-thao-duong-typ-1:f1",
+   "section": "pathophysiology",
+   "text": "Yếu tố khởi động: virus, hệ vi khuẩn chí, chế độ ăn",
+   "doc": "pmid-28722947",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:f2",
+   "section": "pathophysiology",
+   "text": "Tế bào trình diện kháng nguyên đưa tự kháng nguyên tới tế bào T",
+   "doc": "pmid-28722947",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:f3",
+   "section": "pathophysiology",
+   "text": "Mất dung nạp: tế bào T diệt tế bào beta",
+   "doc": "pmid-28722947",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-duong-typ-1:f4",
+   "section": "pathophysiology",
+   "text": "Thiếu insulin",
+   "doc": "pmid-28722947",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dai-thao-duong-typ-1:a5",
    "section": "pathophysiology",
    "text": "Thiếu insulin dẫn đến tăng đường huyết, tăng glucagon máu và glucose niệu; nếu không điều trị, trẻ bị nhiễm ceton, nhiễm toan, mất nước và tử vong.",
@@ -716,7 +748,137 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của đái tháo đường typ 1",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền, vùng HLA",
+     "c": [
+      "dai-thao-duong-typ-1:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Yếu tố khởi động: virus, hệ vi khuẩn chí, chế độ ăn",
+     "c": [
+      "dai-thao-duong-typ-1:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào trình diện kháng nguyên đưa tự kháng nguyên tới tế bào T",
+     "c": [
+      "dai-thao-duong-typ-1:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Mất dung nạp: tế bào T diệt tế bào beta",
+     "c": [
+      "dai-thao-duong-typ-1:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Có tự kháng thể, đường huyết còn bình thường",
+     "c": [
+      "dai-thao-duong-typ-1:stage.byt"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thiếu insulin",
+     "c": [
+      "dai-thao-duong-typ-1:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng đường huyết, tăng glucagon, glucose niệu",
+     "c": [
+      "dai-thao-duong-typ-1:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đái nhiều, uống nhiều, sụt cân",
+     "c": [
+      "dai-thao-duong-typ-1:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Nhiễm toan ceton, mất nước",
+     "c": [
+      "dai-thao-duong-typ-1:a5",
+      "dai-thao-duong-typ-1:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

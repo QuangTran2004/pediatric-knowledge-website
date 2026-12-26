@@ -310,6 +310,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ho-ga:f1",
+   "section": "pathophysiology",
+   "text": "Bám vào biểu mô có lông chuyển nhờ các phân tử bám dính",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:f2",
+   "section": "pathophysiology",
+   "text": "Độc tố tế bào khí quản phá hủy tế bào lông chuyển",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:f3",
+   "section": "pathophysiology",
+   "text": "Độc tố ho gà bất hoạt protein G",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:f4",
+   "section": "pathophysiology",
+   "text": "Độc tố adenylat cyclase làm hỏng thực bào",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:f5",
+   "section": "pathophysiology",
+   "text": "Ứ chất nhầy và mảnh tế bào",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:f6",
+   "section": "pathophysiology",
+   "text": "Lympho bào không ra khỏi mạch, tăng cao trong máu",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ho-ga:f7",
+   "section": "pathophysiology",
+   "text": "Lympho bào kết tụ trong mạch phổi",
+   "doc": "pmid-30085550",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ho-ga:a3",
    "section": "pathophysiology",
    "text": "Vi khuẩn bám vào biểu mô có lông chuyển của đường hô hấp, nhân lên tại chỗ và thường không vào máu.",
@@ -607,7 +663,251 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của ho gà",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bordetella pertussis qua giọt bắn",
+     "c": [
+      "ho-ga:a1",
+      "ho-ga:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Bám vào biểu mô có lông chuyển nhờ các phân tử bám dính",
+     "c": [
+      "ho-ga:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Độc tố tế bào khí quản phá hủy tế bào lông chuyển",
+     "c": [
+      "ho-ga:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Độc tố ho gà bất hoạt protein G",
+     "c": [
+      "ho-ga:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Độc tố adenylat cyclase làm hỏng thực bào",
+     "c": [
+      "ho-ga:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Ứ chất nhầy và mảnh tế bào",
+     "c": [
+      "ho-ga:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Lympho bào không ra khỏi mạch, tăng cao trong máu",
+     "c": [
+      "ho-ga:f6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Cơn ho dài, tiếng rít cuối cơn, nôn sau ho",
+     "c": [
+      "ho-ga:a6",
+      "ho-ga:par.nhitw"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Lympho bào kết tụ trong mạch phổi",
+     "c": [
+      "ho-ga:f7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tăng áp động mạch phổi, tử vong ở nhũ nhi",
+     "c": [
+      "ho-ga:a5"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Viêm phổi bội nhiễm",
+     "c": [
+      "ho-ga:comp.nhitw"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "l",
+     "how": "up"
+    },
+    {
+     "from": "f",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi ho gà",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Viêm long 3–14 ngày; dưới 3 tháng chỉ vài ngày hoặc không có",
+     "c": [
+      "ho-ga:cat.nhitw"
+     ]
+    },
+    {
+     "t": "Cơn ho rũ rượi, mặt đỏ, tiếng rít cuối cơn, đờm trắng quánh, ngừng thở hoặc tím?",
+     "c": [
+      "ho-ga:par.nhitw"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chẩn đoán chủ yếu dựa vào lâm sàng",
+         "c": [
+          "ho-ga:crit.rch"
+         ]
+        },
+        {
+         "t": "Thời gian ho?",
+         "c": [
+          "ho-ga:pcr.rch"
+         ],
+         "if": [
+          {
+           "a": "Trong 21 ngày",
+           "then": [
+            {
+             "t": "PCR phết tỵ hầu",
+             "c": [
+              "ho-ga:pcr.rch"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Sau 21 ngày, hoặc sau 5–7 ngày kháng sinh hiệu quả",
+           "then": [
+            {
+             "t": "PCR thường âm tính",
+             "c": [
+              "ho-ga:pcr.rch"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Dưới 3 tháng, bạch cầu trên 20 000/µL với trên 50% lympho: rất gợi ý ho gà",
+         "c": [
+          "ho-ga:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trẻ đã tiêm vắc xin có thể chỉ ho nhẹ, ngắn",
+         "c": [
+          "ho-ga:mild.nhitw"
+         ]
+        },
+        {
+         "t": "Phân biệt Bordetella parapertussis, Mycoplasma pneumoniae",
+         "c": [
+          "ho-ga:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

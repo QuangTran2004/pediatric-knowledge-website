@@ -235,5 +235,66 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "con-dau",
+   "kind": "EMERGENCY",
+   "title": "Xử trí cơn đau cấp và phòng biến chứng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đang có cơn đau cấp?",
+     "c": [
+      "benh-hong-cau-hinh-liem:rksic2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Giảm đau trong vòng 30 phút kể từ khi đến viện",
+         "c": [
+          "benh-hong-cau-hinh-liem:rksic2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hydroxyurea từ 9 tháng tuổi khi kiểu gen HbSS hoặc HbSβ⁰-thalassemia",
+         "c": [
+          "benh-hong-cau-hinh-liem:a12"
+         ]
+        },
+        {
+         "t": "Doppler xuyên sọ hằng năm từ 2 đến 16 tuổi",
+         "c": [
+          "benh-hong-cau-hinh-liem:a15"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hội chẩn huyết học trước khi an thần, gây mê, phẫu thuật",
+     "c": [
+      "benh-hong-cau-hinh-liem:rksic4"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Ghép tế bào gốc tốt nhất ở tuổi nhỏ",
+     "c": [
+      "benh-hong-cau-hinh-liem:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

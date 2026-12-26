@@ -187,5 +187,76 @@
    "to": 472
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Tiếp cận trẻ nghi chảy máu nội sọ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường thở, hô hấp, tuần hoàn",
+     "c": [
+      "xuat-huyet-noi-so:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Gợi ý nào?",
+     "c": [
+      "xuat-huyet-noi-so:a4",
+      "xuat-huyet-noi-so:vn16"
+     ],
+     "if": [
+      {
+       "a": "Khoảng tỉnh sau chấn thương",
+       "c": [
+        "xuat-huyet-noi-so:a4"
+       ],
+       "then": [
+        {
+         "t": "Máu tụ ngoài màng cứng: lấy khối máu tụ và cầm máu",
+         "c": [
+          "xuat-huyet-noi-so:a4",
+          "xuat-huyet-noi-so:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Sơ sinh rên, bỏ bú, thóp phồng, co giật",
+       "c": [
+        "xuat-huyet-noi-so:vn16"
+       ],
+       "then": [
+        {
+         "t": "Xử trí cấp cứu duy trì chức năng sống",
+         "c": [
+          "xuat-huyet-noi-so:vn46"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mọi trường hợp: hội chẩn ngoại thần kinh ngay",
+     "c": [
+      "xuat-huyet-noi-so:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tụ mủ dưới màng cứng có thể giống máu tụ",
+     "c": [
+      "xuat-huyet-noi-so:a6"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

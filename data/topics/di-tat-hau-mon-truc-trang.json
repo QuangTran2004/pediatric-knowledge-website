@@ -211,5 +211,79 @@
    "to": 416
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ không có lỗ hậu môn",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không có lỗ hậu môn hoặc lỗ ở vị trí bất thường",
+     "c": [
+      "di-tat-hau-mon-truc-trang:vn43_108"
+     ]
+    },
+    {
+     "t": "Khoảng 60% có dị tật kèm theo: khám toàn thân, nghe tim",
+     "c": [
+      "di-tat-hau-mon-truc-trang:a6"
+     ]
+    },
+    {
+     "t": "Đường rò ở đâu?",
+     "c": [
+      "di-tat-hau-mon-truc-trang:vn43_33",
+      "di-tat-hau-mon-truc-trang:a9"
+     ],
+     "if": [
+      {
+       "a": "Nước tiểu có phân su",
+       "c": [
+        "di-tat-hau-mon-truc-trang:vn43_33"
+       ],
+       "then": [
+        {
+         "t": "Gợi ý rò hậu môn – niệu đạo",
+         "c": [
+          "di-tat-hau-mon-truc-trang:vn43_33"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Rò tầng sinh môn",
+       "c": [
+        "di-tat-hau-mon-truc-trang:a9"
+       ],
+       "then": [
+        {
+         "t": "Có thể mổ ngay ở tuổi sơ sinh nếu không có dị tật khác",
+         "c": [
+          "di-tat-hau-mon-truc-trang:a9"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Nếu nong lỗ rò: phẫu thuật vào khoảng 3 tháng tuổi",
+         "c": [
+          "di-tat-hau-mon-truc-trang:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tỷ lệ xương cùng giúp tiên lượng tự chủ đại tiện",
+     "c": [
+      "di-tat-hau-mon-truc-trang:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

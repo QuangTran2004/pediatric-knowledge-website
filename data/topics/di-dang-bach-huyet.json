@@ -282,5 +282,75 @@
    "to": 148
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có khối dị dạng bạch huyết",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đa số chẩn đoán được bằng hỏi bệnh và khám",
+     "c": [
+      "di-dang-bach-huyet:a6"
+     ]
+    },
+    {
+     "t": "Bóp có xẹp?",
+     "c": [
+      "di-dang-bach-huyet:a10",
+      "di-dang-bach-huyet:a14"
+     ],
+     "if": [
+      {
+       "a": "Không xẹp, da gần bình thường",
+       "then": [
+        {
+         "t": "Dị dạng bạch huyết",
+         "c": [
+          "di-dang-bach-huyet:a10",
+          "di-dang-bach-huyet:vb6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Xẹp, da sẫm màu",
+       "then": [
+        {
+         "t": "Nghĩ tới u máu",
+         "c": [
+          "di-dang-bach-huyet:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khối vùng họng – miệng có thể gây khó thở",
+     "c": [
+      "di-dang-bach-huyet:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cộng hưởng từ xác định phạm vi lan",
+     "c": [
+      "di-dang-bach-huyet:a13"
+     ]
+    },
+    {
+     "t": "Cắt bỏ là lựa chọn ưu tiên; hoặc gây xơ",
+     "c": [
+      "di-dang-bach-huyet:a7",
+      "di-dang-bach-huyet:a15"
+     ],
+     "tone": "refer"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

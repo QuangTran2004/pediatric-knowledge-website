@@ -211,5 +211,76 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau họng một bên",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá và bảo đảm đường thở trước mọi thăm dò",
+     "c": [
+      "ap-xe-quanh-amidan:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nuốt đau nhiều, chảy nước dãi, đau tai cùng bên?",
+     "c": [
+      "ap-xe-quanh-amidan:a6",
+      "ap-xe-quanh-amidan:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới áp xe quanh amidan",
+         "c": [
+          "ap-xe-quanh-amidan:a5",
+          "ap-xe-quanh-amidan:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt viêm mô quanh amidan, viêm amidan",
+         "c": [
+          "ap-xe-quanh-amidan:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Công thức máu, xét nghiệm nhanh liên cầu nhóm A",
+     "c": [
+      "ap-xe-quanh-amidan:a8",
+      "ap-xe-quanh-amidan:a9"
+     ]
+    },
+    {
+     "t": "Động mạch cảnh trong chỉ cách hố amidan 8–9 mm ở trẻ em",
+     "c": [
+      "ap-xe-quanh-amidan:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nội khoa đơn thuần và phẫu thuật: không thấy khác biệt về thất bại",
+     "c": [
+      "ap-xe-quanh-amidan:a15"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

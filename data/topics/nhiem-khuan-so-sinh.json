@@ -494,6 +494,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-khuan-so-sinh:f1",
+   "section": "pathophysiology",
+   "text": "Môi trường, tay người chăm sóc sau đẻ",
+   "doc": "pmid-30285373",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:f2",
+   "section": "pathophysiology",
+   "text": "Đường truyền, nội khí quản, ống thông dạ dày",
+   "doc": "pmid-30285373",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Hàng rào da, niêm mạc trẻ đẻ non chưa trưởng thành",
+   "doc": "pmid-30285373",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:f4",
+   "section": "pathophysiology",
+   "text": "Nhiễm khuẩn muộn",
+   "doc": "pmid-30285373",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:f5",
+   "section": "pathophysiology",
+   "text": "Không tạo được đáp ứng viêm đầy đủ",
+   "doc": "pmid-30285373",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-so-sinh:f6",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn lan trong máu",
+   "doc": "pmid-30285373",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-khuan-so-sinh:a4",
    "section": "pathophysiology",
    "text": "Vi khuẩn từ đường sinh dục, tiết niệu của mẹ đi ngược lên nhiễm vào nước ối, hoặc trẻ nhiễm khi qua ống đẻ.",
@@ -848,7 +896,283 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao trẻ sơ sinh dễ nhiễm khuẩn huyết",
+   "for": "Trẻ sơ sinh, nhất là đẻ non",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn đường sinh dục mẹ đi ngược vào nước ối, hoặc qua ống đẻ",
+     "c": [
+      "nhiem-khuan-so-sinh:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Viêm màng ối, vỡ ối kéo dài, đẻ trước 37 tuần",
+     "c": [
+      "nhiem-khuan-so-sinh:a2",
+      "nhiem-khuan-so-sinh:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Môi trường, tay người chăm sóc sau đẻ",
+     "c": [
+      "nhiem-khuan-so-sinh:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Đường truyền, nội khí quản, ống thông dạ dày",
+     "c": [
+      "nhiem-khuan-so-sinh:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Bạch cầu trung tính, đại thực bào, lympho T chưa trưởng thành",
+     "c": [
+      "nhiem-khuan-so-sinh:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Ít globulin miễn dịch; trẻ đẻ non nhận ít kháng thể mẹ",
+     "c": [
+      "nhiem-khuan-so-sinh:a5",
+      "nhiem-khuan-so-sinh:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hàng rào da, niêm mạc trẻ đẻ non chưa trưởng thành",
+     "c": [
+      "nhiem-khuan-so-sinh:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Nhiễm khuẩn sớm",
+     "c": [
+      "nhiem-khuan-so-sinh:rkneo2"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Nhiễm khuẩn muộn",
+     "c": [
+      "nhiem-khuan-so-sinh:f4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "cell",
+     "t": "Không tạo được đáp ứng viêm đầy đủ",
+     "c": [
+      "nhiem-khuan-so-sinh:f5"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "organ",
+     "t": "Vi khuẩn lan trong máu",
+     "c": [
+      "nhiem-khuan-so-sinh:f6"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "sign",
+     "t": "Kích thích, li bì, bú kém, rối loạn thân nhiệt",
+     "c": [
+      "nhiem-khuan-so-sinh:a7",
+      "nhiem-khuan-so-sinh:vn50_26"
+     ]
+    },
+    {
+     "id": "n",
+     "role": "outcome",
+     "t": "Suy hô hấp, giảm tưới máu, viêm màng não",
+     "c": [
+      "nhiem-khuan-so-sinh:a8",
+      "nhiem-khuan-so-sinh:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "a",
+     "how": "up"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "up"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "up"
+    },
+    {
+     "from": "l",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "m",
+     "to": "n",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh nghi nhiễm khuẩn",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Li bì hoặc kích thích, bú kém, vàng da trong 24 giờ đầu, nhiệt độ dưới 36°C hoặc trên 38°C",
+     "c": [
+      "nhiem-khuan-so-sinh:a7",
+      "nhiem-khuan-so-sinh:vn50_26",
+      "nhiem-khuan-so-sinh:vn50_22_23_25_35"
+     ]
+    },
+    {
+     "t": "Ngừng thở, co giật, cần hồi sức, cần thở máy hoặc sốc?",
+     "c": [
+      "nhiem-khuan-so-sinh:red.nice"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dấu hiệu cảnh báo",
+         "c": [
+          "nhiem-khuan-so-sinh:red.nice"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Sốt từ 38°C trở lên: xét nghiệm ban đầu và cho kháng sinh tĩnh mạch",
+         "c": [
+          "nhiem-khuan-so-sinh:rkrec1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cấy máu trước liều kháng sinh đầu tiên, đo CRP",
+     "c": [
+      "nhiem-khuan-so-sinh:cult.nice"
+     ]
+    },
+    {
+     "t": "Co giật, thóp phồng, cấy máu dương tính hoặc kém đáp ứng kháng sinh?",
+     "c": [
+      "nhiem-khuan-so-sinh:a9",
+      "nhiem-khuan-so-sinh:vn50_45_46_47_48_49"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chọc dò tủy sống nếu an toàn",
+         "c": [
+          "nhiem-khuan-so-sinh:lp.nice"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "CRP âm tính sau 12 và 24 giờ giúp loại trừ",
+         "c": [
+          "nhiem-khuan-so-sinh:vn50_38_39"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cấy máu hoặc dịch não tủy dương tính: chẩn đoán xác định",
+     "c": [
+      "nhiem-khuan-so-sinh:vn50_55"
+     ]
+    },
+    {
+     "t": "Luôn nghĩ đến virus herpes simplex",
+     "c": [
+      "nhiem-khuan-so-sinh:hsv.rch"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

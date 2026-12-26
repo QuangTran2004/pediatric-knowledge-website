@@ -216,5 +216,72 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận nhũ nhi quấy khóc nhiều",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khám loại trừ bệnh thực thể, chấn thương do bạo hành",
+     "c": [
+      "dau-bung-quay-khoc-nhu-nhi:rkcry1"
+     ]
+    },
+    {
+     "t": "Xem biểu đồ tăng trưởng",
+     "c": [
+      "dau-bung-quay-khoc-nhu-nhi:a7"
+     ]
+    },
+    {
+     "t": "Khóc ít nhất 3 giờ mỗi ngày, 3 ngày mỗi tuần, hơn 3 tuần?",
+     "c": [
+      "dau-bung-quay-khoc-nhu-nhi:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phù hợp tiêu chuẩn Wessel",
+         "c": [
+          "dau-bung-quay-khoc-nhu-nhi:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Dưới 10% trẻ khóc quá mức có nguyên nhân thực thể",
+         "c": [
+          "dau-bung-quay-khoc-nhu-nhi:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Giải thích, trấn an, hỗ trợ người chăm sóc",
+     "c": [
+      "dau-bung-quay-khoc-nhu-nhi:rkcry2",
+      "dau-bung-quay-khoc-nhu-nhi:a9"
+     ]
+    },
+    {
+     "t": "Tránh dùng thuốc",
+     "c": [
+      "dau-bung-quay-khoc-nhu-nhi:rkcry3"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -147,6 +147,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-tai-giua-cap:f1",
+   "section": "pathophysiology",
+   "text": "Phì đại VA, dị ứng, khói thuốc, đi nhà trẻ",
+   "doc": "pmid-29262176",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-cap:f2",
+   "section": "pathophysiology",
+   "text": "Tắc vòi nhĩ",
+   "doc": "pmid-29262176",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-cap:f3",
+   "section": "pathophysiology",
+   "text": "Áp lực âm, tăng dịch tiết trong tai giữa",
+   "doc": "pmid-29262176",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-cap:f4",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn, virus phát triển trong dịch ứ đọng",
+   "doc": "pmid-29262176",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-tai-giua-cap:a3",
    "section": "pathophysiology",
    "text": "Đa số bắt đầu bằng viêm sau nhiễm virus đường hô hấp trên, lan tới niêm mạc mũi họng, vòi nhĩ và tai giữa.",
@@ -298,5 +330,275 @@
    "to": 214
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòi nhĩ bị tắc dẫn tới viêm tai giữa cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm virus đường hô hấp trên",
+     "c": [
+      "viem-tai-giua-cap:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Phì đại VA, dị ứng, khói thuốc, đi nhà trẻ",
+     "c": [
+      "viem-tai-giua-cap:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Viêm niêm mạc mũi họng, vòi nhĩ, tai giữa",
+     "c": [
+      "viem-tai-giua-cap:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tắc vòi nhĩ",
+     "c": [
+      "viem-tai-giua-cap:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Áp lực âm, tăng dịch tiết trong tai giữa",
+     "c": [
+      "viem-tai-giua-cap:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Vi khuẩn, virus phát triển trong dịch ứ đọng",
+     "c": [
+      "viem-tai-giua-cap:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đau tai, sốt, kéo tai",
+     "c": [
+      "viem-tai-giua-cap:a6",
+      "viem-tai-giua-cap:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Biến chứng trong xương thái dương hoặc nội sọ",
+     "c": [
+      "viem-tai-giua-cap:a14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Nghe kém ảnh hưởng tới phát triển ngôn ngữ",
+     "c": [
+      "viem-tai-giua-cap:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán viêm tai giữa cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau tai, kéo tai, kích thích, bú kém, có thể sốt",
+     "c": [
+      "viem-tai-giua-cap:a6",
+      "viem-tai-giua-cap:a7"
+     ]
+    },
+    {
+     "t": "Soi tai bơm hơi",
+     "c": [
+      "viem-tai-giua-cap:a9"
+     ]
+    },
+    {
+     "t": "Màng nhĩ phồng vừa đến nặng, hoặc chảy tai mới xuất hiện không do viêm ống tai ngoài?",
+     "c": [
+      "viem-tai-giua-cap:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Viêm tai giữa cấp",
+         "c": [
+          "viem-tai-giua-cap:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt nguyên nhân khác gây dịch tai giữa, đau tai",
+         "c": [
+          "viem-tai-giua-cap:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ nhỏ sốt, nặng?",
+     "c": [
+      "viem-tai-giua-cap:rkacu0",
+      "viem-tai-giua-cap:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Loại trừ nguyên nhân nghiêm trọng hơn",
+         "c": [
+          "viem-tai-giua-cap:rkacu0"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Dưới 12 tuần sốt không rõ ổ: cân nhắc đánh giá nhiễm khuẩn huyết",
+         "c": [
+          "viem-tai-giua-cap:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Giảm đau; tránh dùng kháng sinh thường quy",
+         "c": [
+          "viem-tai-giua-cap:a12",
+          "viem-tai-giua-cap:rkacu2"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Dùng kháng sinh hay chưa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ nhỏ sốt, trông nặng?",
+     "c": [
+      "viem-tai-giua-cap:rkacu0"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Loại trừ nguyên nhân nghiêm trọng hơn trước",
+         "c": [
+          "viem-tai-giua-cap:rkacu0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Giảm đau",
+         "c": [
+          "viem-tai-giua-cap:a12"
+         ]
+        },
+        {
+         "t": "Tránh dùng kháng sinh thường quy",
+         "c": [
+          "viem-tai-giua-cap:rkacu2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khuyến cáo dùng kháng sinh sớm khác nhau giữa các nước",
+     "c": [
+      "viem-tai-giua-cap:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

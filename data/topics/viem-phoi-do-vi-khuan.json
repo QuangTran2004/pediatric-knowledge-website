@@ -100,6 +100,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-phoi-do-vi-khuan:f1",
+   "section": "pathophysiology",
+   "text": "Lông mũi, chất nhầy, protein surfactant A, D",
+   "doc": "pmid-30020693",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-do-vi-khuan:f2",
+   "section": "pathophysiology",
+   "text": "Vỏ polysaccharid giúp né tránh miễn dịch",
+   "doc": "pmid-30020693",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-do-vi-khuan:f3",
+   "section": "pathophysiology",
+   "text": "IL-1, TNF",
+   "doc": "pmid-30020693",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-do-vi-khuan:f4",
+   "section": "pathophysiology",
+   "text": "IL-8, G-CSF kéo bạch cầu trung tính",
+   "doc": "pmid-30020693",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-do-vi-khuan:f5",
+   "section": "pathophysiology",
+   "text": "Sốt",
+   "doc": "pmid-30020693",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-do-vi-khuan:f6",
+   "section": "pathophysiology",
+   "text": "Viêm ở phế nang",
+   "doc": "pmid-30020693",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-phoi-do-vi-khuan:a3",
    "section": "pathophysiology",
    "text": "Vi khuẩn xâm nhập và phát triển trong nhu mô phổi ở phế nang.",
@@ -206,5 +254,216 @@
    "to": 265
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vi khuẩn vượt qua hàng rào bảo vệ của phổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Phế cầu, Haemophilus influenzae",
+     "c": [
+      "viem-phoi-do-vi-khuan:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Lông mũi, chất nhầy, protein surfactant A, D",
+     "c": [
+      "viem-phoi-do-vi-khuan:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Vỏ polysaccharid giúp né tránh miễn dịch",
+     "c": [
+      "viem-phoi-do-vi-khuan:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vi khuẩn phát triển trong phế nang",
+     "c": [
+      "viem-phoi-do-vi-khuan:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "IL-1, TNF",
+     "c": [
+      "viem-phoi-do-vi-khuan:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "IL-8, G-CSF kéo bạch cầu trung tính",
+     "c": [
+      "viem-phoi-do-vi-khuan:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt",
+     "c": [
+      "viem-phoi-do-vi-khuan:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Viêm ở phế nang",
+     "c": [
+      "viem-phoi-do-vi-khuan:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Ho, thở nhanh, rút lõm, bú kém",
+     "c": [
+      "viem-phoi-do-vi-khuan:ab06931",
+      "viem-phoi-do-vi-khuan:a4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Mủ màng phổi, suy hô hấp, nhiễm khuẩn huyết",
+     "c": [
+      "viem-phoi-do-vi-khuan:ab06931",
+      "viem-phoi-do-vi-khuan:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm phổi do vi khuẩn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thở nhanh, phập phồng cánh mũi, rút lõm, bú kém, li bì",
+     "c": [
+      "viem-phoi-do-vi-khuan:a4"
+     ]
+    },
+    {
+     "t": "Phân biệt đợt cấp hen, viêm tiểu phế quản, viêm thanh khí quản",
+     "c": [
+      "viem-phoi-do-vi-khuan:a6"
+     ]
+    },
+    {
+     "t": "Ca nặng?",
+     "c": [
+      "viem-phoi-do-vi-khuan:a7",
+      "viem-phoi-do-vi-khuan:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng sinh theo kinh nghiệm ngay",
+         "c": [
+          "viem-phoi-do-vi-khuan:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đánh giá nguy cơ để chọn ngoại trú hay nội trú",
+         "c": [
+          "viem-phoi-do-vi-khuan:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chọn kháng sinh theo dịch tễ tại địa phương",
+     "c": [
+      "viem-phoi-do-vi-khuan:a9"
+     ]
+    },
+    {
+     "t": "Đa số cải thiện trong 48–72 giờ; X-quang có thể 8 tuần hoặc lâu hơn mới bình thường",
+     "c": [
+      "viem-phoi-do-vi-khuan:a10"
+     ]
+    },
+    {
+     "t": "Biến chứng: viêm phổi hoại tử, mủ màng phổi, viêm màng não, nhiễm khuẩn huyết",
+     "c": [
+      "viem-phoi-do-vi-khuan:ab06931"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -101,6 +101,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-co-tim-phi-dai:f1",
+   "section": "pathophysiology",
+   "text": "Hẹp đường ra thất trái, van hai lá vận động bất thường",
+   "doc": "pmid-28613539",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-co-tim-phi-dai:f2",
+   "section": "pathophysiology",
+   "text": "Chênh áp từ 30 mmHg được coi là có ý nghĩa huyết động, liên quan với tử vong và tiến triển tới suy tim",
+   "doc": "pmid-28613539",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-co-tim-phi-dai:a5",
    "section": "pathophysiology",
    "text": "Thành thất trái dày lên có thể gây tắc nghẽn động đường ra thất trái, rối loạn chức năng tâm trương, thiếu máu cơ tim và rối loạn nhịp.",
@@ -247,5 +263,250 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hậu quả của phì đại vách liên thất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen protein sarcomer, hay gặp MYH7, MYBPC3",
+     "c": [
+      "benh-co-tim-phi-dai:a3",
+      "benh-co-tim-phi-dai:ab35390"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Cơ thất trái dày, vách liên thất hay bị nhất",
+     "c": [
+      "benh-co-tim-phi-dai:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hẹp đường ra thất trái, van hai lá vận động bất thường",
+     "c": [
+      "benh-co-tim-phi-dai:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Rối loạn chức năng tâm trương",
+     "c": [
+      "benh-co-tim-phi-dai:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thiếu máu cơ tim",
+     "c": [
+      "benh-co-tim-phi-dai:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Rối loạn nhịp",
+     "c": [
+      "benh-co-tim-phi-dai:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tới 50% không có hoặc ít triệu chứng",
+     "c": [
+      "benh-co-tim-phi-dai:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau ngực, chóng mặt, ngất khi gắng sức, hồi hộp",
+     "c": [
+      "benh-co-tim-phi-dai:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy tim tiến triển, tử vong khi chênh áp từ 30 mmHg",
+     "c": [
+      "benh-co-tim-phi-dai:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi bệnh cơ tim phì đại",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngất khi gắng sức, đau ngực, hồi hộp; tới 50% ít triệu chứng",
+     "c": [
+      "benh-co-tim-phi-dai:a8",
+      "benh-co-tim-phi-dai:a7"
+     ]
+    },
+    {
+     "t": "Tiền sử gia đình ba thế hệ; điện tâm đồ, hình ảnh tim",
+     "c": [
+      "benh-co-tim-phi-dai:a10",
+      "benh-co-tim-phi-dai:a11"
+     ]
+    },
+    {
+     "t": "Thành thất dày z-score từ 2 trở lên?",
+     "c": [
+      "benh-co-tim-phi-dai:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Loại trừ tăng huyết áp nặng, hẹp van động mạch chủ, bệnh Fabry",
+         "c": [
+          "benh-co-tim-phi-dai:a12"
+         ]
+        },
+        {
+         "t": "Sàng lọc người thân ruột thịt",
+         "c": [
+          "benh-co-tim-phi-dai:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chưa đủ tiêu chuẩn phì đại ở trẻ em",
+         "c": [
+          "benh-co-tim-phi-dai:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có triệu chứng?",
+     "c": [
+      "benh-co-tim-phi-dai:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chẹn beta là lựa chọn hàng đầu",
+         "c": [
+          "benh-co-tim-phi-dai:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khai thác kỹ gia đình để phân tầng nguy cơ",
+         "c": [
+          "benh-co-tim-phi-dai:ab35394"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Máy khử rung ở trẻ em: lợi ích ít hơn, biến chứng nhiều hơn người lớn",
+     "c": [
+      "benh-co-tim-phi-dai:a14"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

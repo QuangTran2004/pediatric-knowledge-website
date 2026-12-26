@@ -261,6 +261,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "soc-nhiem-khuan:f1",
+   "section": "pathophysiology",
+   "text": "Nội mô mất lớp glycocalyx, hoạt hóa bổ thể",
+   "doc": "pmid-28613689",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:f2",
+   "section": "pathophysiology",
+   "text": "Vi huyết khối, tăng tính thấm, thoát mạch",
+   "doc": "pmid-28613689",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:f3",
+   "section": "pathophysiology",
+   "text": "Dòng máu vi tuần hoàn bị rối loạn",
+   "doc": "pmid-28613689",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:f4",
+   "section": "pathophysiology",
+   "text": "Tế bào chuyển sang đường phân, chuyển hóa yếm khí",
+   "doc": "pmid-28613689",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:f5",
+   "section": "pathophysiology",
+   "text": "Tăng lactat, toan lactic",
+   "doc": "pmid-28613689",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:f7",
+   "section": "pathophysiology",
+   "text": "Cung cấp oxy không đủ, tế bào thiếu năng lượng",
+   "doc": "pmid-28613689",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-nhiem-khuan:f8",
+   "section": "pathophysiology",
+   "text": "Không điều trị kịp thời, tụt huyết áp xuất hiện và chuyển thành sốc nhiễm khuẩn",
+   "doc": "pmid-28613689",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "soc-nhiem-khuan:a4",
    "section": "pathophysiology",
    "text": "Rối loạn tuần hoàn, tế bào và chuyển hóa đủ nặng để làm tăng đáng kể tử vong.",
@@ -550,7 +606,213 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế giảm tưới máu trong sốc nhiễm khuẩn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ổ nhiễm: phổi, ổ bụng, tiết niệu, da",
+     "c": [
+      "soc-nhiem-khuan:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Đáp ứng viêm mất điều hòa",
+     "c": [
+      "soc-nhiem-khuan:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Nội mô mất lớp glycocalyx, hoạt hóa bổ thể",
+     "c": [
+      "soc-nhiem-khuan:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Vi huyết khối, tăng tính thấm, thoát mạch",
+     "c": [
+      "soc-nhiem-khuan:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Dòng máu vi tuần hoàn bị rối loạn",
+     "c": [
+      "soc-nhiem-khuan:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Tế bào chuyển sang đường phân, chuyển hóa yếm khí",
+     "c": [
+      "soc-nhiem-khuan:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng lactat, toan lactic",
+     "c": [
+      "soc-nhiem-khuan:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tụt huyết áp; trẻ em hay biểu hiện sốc lạnh",
+     "c": [
+      "soc-nhiem-khuan:a6",
+      "soc-nhiem-khuan:f8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Cung cấp oxy không đủ, tế bào thiếu năng lượng",
+     "c": [
+      "soc-nhiem-khuan:f7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Suy hô hấp cấp, tổn thương thận cấp",
+     "c": [
+      "soc-nhiem-khuan:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "nhan-biet",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra sốc nhiễm khuẩn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kích thích hoặc mệt, mạch nhanh, huyết áp còn bình thường: có thể đã sốc còn bù",
+     "c": [
+      "soc-nhiem-khuan:early.byt"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đo lactat máu",
+     "c": [
+      "soc-nhiem-khuan:a8"
+     ]
+    },
+    {
+     "t": "Có nhiễm khuẩn huyết và ít nhất 1 điểm tim mạch Phoenix?",
+     "c": [
+      "soc-nhiem-khuan:crit.phoenix"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Sốc nhiễm khuẩn",
+         "c": [
+          "soc-nhiem-khuan:crit.phoenix"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Trẻ em hay biểu hiện sốc lạnh",
+         "c": [
+          "soc-nhiem-khuan:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghĩ tới nguyên nhân không nhiễm trùng khi không thấy ổ nhiễm",
+         "c": [
+          "soc-nhiem-khuan:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

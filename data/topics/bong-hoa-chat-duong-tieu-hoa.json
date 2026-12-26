@@ -92,6 +92,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bong-hoa-chat-duong-tieu-hoa:f1",
+   "section": "pathophysiology",
+   "text": "Xà phòng hóa, phá màng tế bào giàu lipid",
+   "doc": "pmid-32491374",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong-hoa-chat-duong-tieu-hoa:f2",
+   "section": "pathophysiology",
+   "text": "Hoại tử hóa lỏng, đi sâu hơn acid",
+   "doc": "pmid-32491374",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong-hoa-chat-duong-tieu-hoa:f3",
+   "section": "pathophysiology",
+   "text": "Hoại tử đông, vảy hạn chế acid ngấm sâu",
+   "doc": "pmid-32491374",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bong-hoa-chat-duong-tieu-hoa:a3",
    "section": "pathophysiology",
    "text": "Mức tổn thương phụ thuộc pH.",
@@ -202,5 +226,210 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kiềm và acid phá hủy mô theo hai cách",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nuốt nhầm chất tẩy rửa gia dụng",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "pH trên 11",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "pH dưới 3",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Xà phòng hóa, phá màng tế bào giàu lipid",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hoại tử hóa lỏng, đi sâu hơn acid",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Hoại tử đông, vảy hạn chế acid ngấm sâu",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Viêm trung thất",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Chảy máu, rối loạn huyết động",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí trẻ uống hóa chất ăn mòn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường thở, hô hấp, tuần hoàn trước",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chảy nước dãi, giảm oxy máu, thay đổi giọng?",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kiểm soát đường thở; cân nhắc đặt nội khí quản sớm",
+         "c": [
+          "bong-hoa-chat-duong-tieu-hoa:a6",
+          "bong-hoa-chat-duong-tieu-hoa:rkcor3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không loét miệng họng cũng không loại trừ tổn thương thực quản",
+         "c": [
+          "bong-hoa-chat-duong-tieu-hoa:rkcor01"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có sốc?",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:a7",
+      "bong-hoa-chat-duong-tieu-hoa:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nhiều đường truyền lớn, bù dịch; đủ dịch mà vẫn tụt huyết áp thì dùng thuốc vận mạch",
+         "c": [
+          "bong-hoa-chat-duong-tieu-hoa:a7",
+          "bong-hoa-chat-duong-tieu-hoa:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Công thức máu, đông máu, sinh hóa, khí máu",
+         "c": [
+          "bong-hoa-chat-duong-tieu-hoa:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chỉ bác sĩ nội soi mới được đặt ống thông dạ dày",
+     "c": [
+      "bong-hoa-chat-duong-tieu-hoa:rkcor2"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

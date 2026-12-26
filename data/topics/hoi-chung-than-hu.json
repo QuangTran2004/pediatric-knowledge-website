@@ -891,7 +891,125 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán hội chứng thận hư",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Ngưỡng albumin theo Bệnh viện Nhi Trung ương; tài liệu của Bộ Y tế ghi dưới 25 g/l.",
+   "flow": [
+    {
+     "t": "Phù mặt rồi phù toàn thân, nước tiểu nhiều bọt",
+     "c": [
+      "hoi-chung-than-hu:a9",
+      "hoi-chung-than-hu:a10"
+     ]
+    },
+    {
+     "t": "Que thử nước tiểu, protein/creatinin niệu, albumin máu",
+     "c": [
+      "hoi-chung-than-hu:crit.nhitw"
+     ]
+    },
+    {
+     "t": "Protein niệu ở mức thận hư và albumin máu < 30 g/l?",
+     "c": [
+      "hoi-chung-than-hu:crit.nhitw"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân khác của phù và giảm albumin: suy gan, bệnh ruột mất protein, suy dinh dưỡng",
+         "c": [
+          "hoi-chung-than-hu:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hội chứng thận hư",
+         "c": [
+          "hoi-chung-than-hu:crit.nhitw"
+         ]
+        },
+        {
+         "t": "Bẩm sinh, dưới 1 tuổi, tăng huyết áp hoặc đái máu đại thể?",
+         "c": [
+          "hoi-chung-than-hu:bx.byt",
+          "hoi-chung-than-hu:a14"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Chỉ định sinh thiết thận",
+             "c": [
+              "hoi-chung-than-hu:bx.byt"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Điều trị corticosteroid và theo dõi đáp ứng",
+             "c": [
+              "hoi-chung-than-hu:srns.nhitw"
+             ]
+            },
+            {
+             "t": "Thuyên giảm sau 4 tuần prednison 2 mg/kg/ngày?",
+             "c": [
+              "hoi-chung-than-hu:srns.nhitw"
+             ],
+             "if": [
+              {
+               "a": "Có",
+               "then": [
+                {
+                 "t": "Hết phù, que thử âm tính hay vết 3 ngày liên tiếp",
+                 "c": [
+                  "hoi-chung-than-hu:rem.nhitw"
+                 ],
+                 "tone": "ok"
+                }
+               ]
+              },
+              {
+               "a": "Không",
+               "then": [
+                {
+                 "t": "Kháng steroid: sinh thiết thận",
+                 "c": [
+                  "hoi-chung-than-hu:srns.nhitw",
+                  "hoi-chung-than-hu:bx.byt"
+                 ],
+                 "tone": "refer"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

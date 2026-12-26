@@ -733,6 +733,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hen-phe-quan:f10",
+   "section": "etiology",
+   "text": "Gặp lại dị nguyên",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hen-phe-quan:a1",
    "section": "etiology",
    "text": "Hen là kết quả tương tác giữa yếu tố di truyền và môi trường.",
@@ -746,6 +754,78 @@
    "text": "Hen khởi phát ở tuổi nhỏ liên quan tới các dấu ấn di truyền gần gen ORMDL3 và GSDMB trên nhiễm sắc thể 17q21.",
    "doc": "pmid-31869095",
    "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f8",
+   "section": "pathophysiology",
+   "text": "Lympho Th2 ưu thế, tiết IL-4, IL-5, IL-13",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f9",
+   "section": "pathophysiology",
+   "text": "IgE đặc hiệu gắn lên dưỡng bào và bạch cầu ái kiềm",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f11",
+   "section": "pathophysiology",
+   "text": "Dưỡng bào vỡ hạt, tiết histamin, leukotrien, prostaglandin D2",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f12",
+   "section": "pathophysiology",
+   "text": "Bạch cầu ái toan, lympho T và bạch cầu khác tới sau vài giờ",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f14",
+   "section": "pathophysiology",
+   "text": "Phù thành phế quản, nút nhầy",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f15",
+   "section": "pathophysiology",
+   "text": "Tái cấu trúc: dày màng đáy, lắng đọng collagen",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f17",
+   "section": "pathophysiology",
+   "text": "Chức năng phổi giảm dần",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f18",
+   "section": "pathophysiology",
+   "text": "Co cơ trơn phế quản",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hen-phe-quan:f19",
+   "section": "pathophysiology",
+   "text": "Tái cấu trúc đường thở làm phế quản nhạy cảm hơn",
+   "doc": "pmid-28613651",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -1350,7 +1430,194 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của hen dị ứng",
+   "for": "Trẻ có cơ địa dị ứng",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền và yếu tố môi trường",
+     "c": [
+      "hen-phe-quan:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Hít dị nguyên lần đầu",
+     "c": [
+      "hen-phe-quan:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Lympho Th2 ưu thế, tiết IL-4, IL-5, IL-13",
+     "c": [
+      "hen-phe-quan:f8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "IgE đặc hiệu gắn lên dưỡng bào và bạch cầu ái kiềm",
+     "c": [
+      "hen-phe-quan:f9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Gặp lại dị nguyên",
+     "c": [
+      "hen-phe-quan:f10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Dưỡng bào vỡ hạt, tiết histamin, leukotrien, prostaglandin D2",
+     "c": [
+      "hen-phe-quan:f11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Bạch cầu ái toan, lympho T và bạch cầu khác tới sau vài giờ",
+     "c": [
+      "hen-phe-quan:f12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Co cơ trơn phế quản",
+     "c": [
+      "hen-phe-quan:f18"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Phù thành phế quản, nút nhầy",
+     "c": [
+      "hen-phe-quan:f14"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Tái cấu trúc: dày màng đáy, lắng đọng collagen",
+     "c": [
+      "hen-phe-quan:f15"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "organ",
+     "t": "Tăng đáp ứng phế quản",
+     "c": [
+      "hen-phe-quan:a3",
+      "hen-phe-quan:f19"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "sign",
+     "t": "Tắc nghẽn từng đợt: khò khè, ho, khó thở, nặng ngực",
+     "c": [
+      "hen-phe-quan:a3",
+      "hen-phe-quan:a6"
+     ]
+    },
+    {
+     "id": "n",
+     "role": "outcome",
+     "t": "Chức năng phổi giảm dần",
+     "c": [
+      "hen-phe-quan:f17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "up"
+    },
+    {
+     "from": "h",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "up"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "n",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "up"
+    },
+    {
+     "from": "l",
+     "to": "h",
+     "how": "up"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

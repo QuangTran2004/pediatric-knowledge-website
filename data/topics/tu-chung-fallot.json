@@ -401,6 +401,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tu-chung-fallot:f1",
+   "section": "pathophysiology",
+   "text": "Hẹp đường ra thất phải",
+   "doc": "pmid-30020660",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-chung-fallot:f2",
+   "section": "pathophysiology",
+   "text": "Kích thích, đau, sốt, thiếu máu, giảm thể tích, giãn mạch ngoại vi",
+   "doc": "pmid-30020660",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-chung-fallot:f3",
+   "section": "pathophysiology",
+   "text": "Giảm sức cản mạch hệ thống hoặc co thắt đường ra thất phải",
+   "doc": "pmid-30020660",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-chung-fallot:f4",
+   "section": "pathophysiology",
+   "text": "Tăng luồng thông phải – trái",
+   "doc": "pmid-30020660",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tu-chung-fallot:a6",
    "section": "pathophysiology",
    "text": "Lỗ thông liên thất rộng làm áp lực hai tâm thất cân bằng, nên chiều và lượng của luồng thông phụ thuộc vào sức cản phía sau mỗi tâm thất.",
@@ -822,7 +854,227 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Huyết động và cơn tím trong tứ chứng Fallot",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rối loạn phát triển vùng thân – nón động mạch",
+     "c": [
+      "tu-chung-fallot:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Lỗ thông liên thất rộng, áp lực hai thất cân bằng",
+     "c": [
+      "tu-chung-fallot:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hẹp đường ra thất phải",
+     "c": [
+      "tu-chung-fallot:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Chiều luồng thông tùy sức cản phía sau mỗi thất",
+     "c": [
+      "tu-chung-fallot:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hẹp nhiều: máu đi vào động mạch chủ, không qua phổi",
+     "c": [
+      "tu-chung-fallot:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tím",
+     "c": [
+      "tu-chung-fallot:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cause",
+     "t": "Kích thích, đau, sốt, thiếu máu, giảm thể tích, giãn mạch ngoại vi",
+     "c": [
+      "tu-chung-fallot:f2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Giảm sức cản mạch hệ thống hoặc co thắt đường ra thất phải",
+     "c": [
+      "tu-chung-fallot:f3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Tăng luồng thông phải – trái",
+     "c": [
+      "tu-chung-fallot:f4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Cơn tím: thở nhanh sâu, tím đậm",
+     "c": [
+      "tu-chung-fallot:a10",
+      "tu-chung-fallot:spellsign.rch"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Li bì, rối loạn ý thức",
+     "c": [
+      "tu-chung-fallot:spellsign.rch"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "cause",
+     "t": "Teo van động mạch phổi: tím nặng khi ống động mạch đóng",
+     "c": [
+      "tu-chung-fallot:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "m",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ tím nghi tứ chứng Fallot",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tím nặng lên, thở sâu nhanh, li bì?",
+     "c": [
+      "tu-chung-fallot:spellsign.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cơn tím, thường ở trẻ 2–6 tháng",
+         "c": [
+          "tu-chung-fallot:spell.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "X-quang ngực, điện tâm đồ, siêu âm tim",
+         "c": [
+          "tu-chung-fallot:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Siêu âm: mức hẹp đường ra thất phải, lỗ thông, dị tật kèm theo",
+     "c": [
+      "tu-chung-fallot:a12"
+     ]
+    },
+    {
+     "t": "Phân biệt chuyển gốc động mạch và dị tật có luồng thông phải – trái",
+     "c": [
+      "tu-chung-fallot:a14"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

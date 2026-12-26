@@ -345,6 +345,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-bong-vay-da-tu-cau:f11",
+   "section": "pathophysiology",
+   "text": "Ổ tụ cầu vàng ở mũi họng, kết mạc",
+   "doc": "pmid-28846262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-bong-vay-da-tu-cau:f12",
+   "section": "pathophysiology",
+   "text": "Tiết độc tố bong da, là serin protease",
+   "doc": "pmid-28846262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-bong-vay-da-tu-cau:f13",
+   "section": "pathophysiology",
+   "text": "Độc tố theo máu tới da xa ổ nhiễm",
+   "doc": "pmid-28846262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-bong-vay-da-tu-cau:f14",
+   "section": "pathophysiology",
+   "text": "Độc tố cắt desmoglein-1, tách cầu nối desmosom",
+   "doc": "pmid-28846262",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-bong-vay-da-tu-cau:a2",
    "section": "pathophysiology",
    "text": "Tụ cầu tiết độc tố gây bong thượng bì, tác động từ xa chứ không phải nhiễm trùng tại chỗ.",
@@ -550,7 +582,179 @@
      "tone": "ok"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bong thượng bì do độc tố tụ cầu",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ổ tụ cầu vàng ở mũi họng, kết mạc",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:f11"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tiết độc tố bong da, là serin protease",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:f12"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Độc tố theo máu tới da xa ổ nhiễm",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:f13"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Trẻ nhỏ ít desmoglein-1, thận thải độc tố kém",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Độc tố cắt desmoglein-1, tách cầu nối desmosom",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:f14"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đỏ da, da đau khi chạm",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:a4",
+      "hoi-chung-bong-vay-da-tu-cau:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Bọng nước nhẽo, bong lớp thượng bì",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:a5",
+      "hoi-chung-bong-vay-da-tu-cau:ab62622"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Mất nước, rối loạn điện giải, nhiễm khuẩn huyết",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt, đỏ da và đau da",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mệt, sốt, kích thích, da đau khi chạm",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:a4"
+     ]
+    },
+    {
+     "t": "Đỏ da từ đầu và nếp gấp lan trong 48 giờ, bọng nước nhẽo, niêm mạc ít tổn thương?",
+     "c": [
+      "hoi-chung-bong-vay-da-tu-cau:a5",
+      "hoi-chung-bong-vay-da-tu-cau:f1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới hội chứng bong vảy da do tụ cầu, thể khu trú hoặc lan tỏa",
+         "c": [
+          "hoi-chung-bong-vay-da-tu-cau:f1",
+          "hoi-chung-bong-vay-da-tu-cau:vc6"
+         ]
+        },
+        {
+         "t": "Tìm vi khuẩn ở kết mạc hoặc mũi họng; cấy máu và dịch bọng nước thường âm tính",
+         "c": [
+          "hoi-chung-bong-vay-da-tu-cau:a6"
+         ]
+        },
+        {
+         "t": "Ca nặng có thể tử vong, nhất là trẻ suy dinh dưỡng",
+         "c": [
+          "hoi-chung-bong-vay-da-tu-cau:vne2_22"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt phản ứng thuốc, ban do virus, chốc bọng nước, bệnh mảnh ghép chống vật chủ",
+         "c": [
+          "hoi-chung-bong-vay-da-tu-cau:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

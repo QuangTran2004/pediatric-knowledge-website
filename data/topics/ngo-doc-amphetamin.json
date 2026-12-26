@@ -288,6 +288,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-amphetamin:f5",
+   "section": "pathophysiology",
+   "text": "Dùng amphetamin",
+   "doc": "pmid-29262049",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:f6",
+   "section": "pathophysiology",
+   "text": "Gốc oxy, rối loạn ty thể, calci nội bào thay đổi",
+   "doc": "pmid-29262049",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-amphetamin:f7",
+   "section": "pathophysiology",
+   "text": "Viêm mạch hoại tử mạch nhỏ và vừa",
+   "doc": "pmid-29262049",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-amphetamin:a1",
    "section": "pathophysiology",
    "text": "Amphetamin làm thay đổi dẫn truyền monoamin qua thụ thể TAAR1 và ức chế chất vận chuyển VMAT2.",
@@ -547,7 +571,202 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Amphetamin làm tăng catecholamin",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dùng amphetamin",
+     "c": [
+      "ngo-doc-amphetamin:f5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tác động lên TAAR1, ức chế VMAT2",
+     "c": [
+      "ngo-doc-amphetamin:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Giải phóng dopamin, noradrenalin và ức chế tái hấp thu",
+     "c": [
+      "ngo-doc-amphetamin:a8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Lo âu, mất ngủ, kích thích, nói nhiều",
+     "c": [
+      "ngo-doc-amphetamin:a11"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Vã mồ hôi, nhịp nhanh, tăng huyết áp, tăng trương lực cơ",
+     "c": [
+      "ngo-doc-amphetamin:a12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Gốc oxy, rối loạn ty thể, calci nội bào thay đổi",
+     "c": [
+      "ngo-doc-amphetamin:f6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Viêm mạch hoại tử mạch nhỏ và vừa",
+     "c": [
+      "ngo-doc-amphetamin:f7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Co giật, tăng thân nhiệt, hội chứng serotonin",
+     "c": [
+      "ngo-doc-amphetamin:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Đột quỵ chảy máu, hội chứng mạch vành cấp",
+     "c": [
+      "ngo-doc-amphetamin:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ ngộ độc amphetamin",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có dùng amphetamin và triệu chứng cường giao cảm",
+     "c": [
+      "ngo-doc-amphetamin:f1"
+     ]
+    },
+    {
+     "t": "Tăng thân nhiệt, toan chuyển hóa, tiêu cơ vân hoặc suy thận cấp?",
+     "c": [
+      "ngo-doc-amphetamin:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Mức độ nặng",
+         "c": [
+          "ngo-doc-amphetamin:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi thần kinh, nhịp tim, huyết áp",
+         "c": [
+          "ngo-doc-amphetamin:a11",
+          "ngo-doc-amphetamin:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điện giải, đường máu, creatinin, CK, troponin; điện tim 12 chuyển đạo",
+     "c": [
+      "ngo-doc-amphetamin:a17",
+      "ngo-doc-amphetamin:a18"
+     ]
+    },
+    {
+     "t": "Nghi xuất huyết não: cắt lớp vi tính sọ",
+     "c": [
+      "ngo-doc-amphetamin:a18"
+     ]
+    },
+    {
+     "t": "Không acid hóa nước tiểu",
+     "c": [
+      "ngo-doc-amphetamin:a15"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

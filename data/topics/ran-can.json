@@ -504,7 +504,113 @@
      ]
     }
    ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ bị rắn cắn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi thời điểm, vị trí, thời gian xuất hiện triệu chứng, sơ cứu, thuốc chống đông, dị ứng",
+     "c": [
+      "ran-can:a4",
+      "ran-can:a5"
+     ]
+    },
+    {
+     "t": "Có thấy rắn?",
+     "c": [
+      "ran-can:a8"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghĩ tới cả bọ cạp, ve, nhện",
+         "c": [
+          "ran-can:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Công thức máu, đông máu, fibrinogen, creatin kinase, điện giải, nước tiểu",
+         "c": [
+          "ran-can:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Biểu hiện chính?",
+     "c": [
+      "ran-can:vn43",
+      "ran-can:a7",
+      "ran-can:f2"
+     ],
+     "if": [
+      {
+       "a": "Bầm máu, nôn ra máu, đi ngoài ra máu",
+       "c": [
+        "ran-can:vn43"
+       ],
+       "then": [
+        {
+         "t": "Rối loạn đông máu, gặp ở rắn chàm quạp",
+         "c": [
+          "ran-can:vn43"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Liệt",
+       "c": [
+        "ran-can:a7"
+       ],
+       "then": [
+        {
+         "t": "Theo dõi CO₂ cuối thì thở ra hoặc khí máu",
+         "c": [
+          "ran-can:a7"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Phân biệt hội chứng Guillain-Barré",
+         "c": [
+          "ran-can:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chỉ có dấu hiệu tại vết cắn",
+       "c": [
+        "ran-can:f2"
+       ],
+       "then": [
+        {
+         "t": "Mức độ nhẹ",
+         "c": [
+          "ran-can:f2"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

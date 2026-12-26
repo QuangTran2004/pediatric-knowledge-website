@@ -223,5 +223,86 @@
    "to": 79
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí vết thương do động vật cắn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Rửa kỹ ngay: vết cắn rách da là vết thương nhiễm bẩn",
+     "c": [
+      "vet-thuong-do-dong-vat-can:rkani0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi thời gian, nơi, hoàn cảnh; đánh giá độ sâu, cấu trúc liên quan",
+     "c": [
+      "vet-thuong-do-dong-vat-can:a4",
+      "vet-thuong-do-dong-vat-can:rkani2"
+     ]
+    },
+    {
+     "t": "Cắt lọc mô chết; đa số để hở, không khâu kín ngay",
+     "c": [
+      "vet-thuong-do-dong-vat-can:a8",
+      "vet-thuong-do-dong-vat-can:rkani3"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu nhiễm trùng?",
+     "c": [
+      "vet-thuong-do-dong-vat-can:a5",
+      "vet-thuong-do-dong-vat-can:a6"
+     ],
+     "if": [
+      {
+       "a": "Có, tại vết thương",
+       "c": [
+        "vet-thuong-do-dong-vat-can:a5"
+       ],
+       "then": [
+        {
+         "t": "Cấy vết thương trước khi dùng kháng sinh",
+         "c": [
+          "vet-thuong-do-dong-vat-can:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có, toàn thân",
+       "c": [
+        "vet-thuong-do-dong-vat-can:a6"
+       ],
+       "then": [
+        {
+         "t": "Cấy máu",
+         "c": [
+          "vet-thuong-do-dong-vat-can:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kháng sinh khi có chỉ định",
+         "c": [
+          "vet-thuong-do-dong-vat-can:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

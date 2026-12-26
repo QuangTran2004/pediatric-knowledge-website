@@ -99,6 +99,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "methemoglobin-mau:f1",
+   "section": "pathophysiology",
+   "text": "CYB5R giữ methemoglobin dưới 1%",
+   "doc": "pmid-30726002",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "methemoglobin-mau:f2",
+   "section": "pathophysiology",
+   "text": "Sắt của hem bị oxy hóa thành Fe³⁺",
+   "doc": "pmid-30726002",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "methemoglobin-mau:f3",
+   "section": "pathophysiology",
+   "text": "Đường cong phân ly oxy chuyển trái",
+   "doc": "pmid-30726002",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "methemoglobin-mau:f4",
+   "section": "pathophysiology",
+   "text": "Giảm cung cấp oxy cho mô",
+   "doc": "pmid-30726002",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "methemoglobin-mau:ab60020",
    "section": "pathophysiology",
    "text": "Có thể đe dọa tính mạng: sắt của hemoglobin bị oxy hóa làm giảm khả năng chở oxy.",
@@ -198,5 +230,200 @@
    "to": 228
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Sắt hóa trị ba không chở được oxy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Benzocain, prilocain, nitrat, anilin, dapson",
+     "c": [
+      "methemoglobin-mau:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bẩm sinh: thiếu CYB5R",
+     "c": [
+      "methemoglobin-mau:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "CYB5R giữ methemoglobin dưới 1%",
+     "c": [
+      "methemoglobin-mau:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Sắt của hem bị oxy hóa thành Fe³⁺",
+     "c": [
+      "methemoglobin-mau:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Fe³⁺ không gắn được oxy",
+     "c": [
+      "methemoglobin-mau:ab60021"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Đường cong phân ly oxy chuyển trái",
+     "c": [
+      "methemoglobin-mau:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Giảm cung cấp oxy cho mô",
+     "c": [
+      "methemoglobin-mau:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tím mà thở oxy không cải thiện",
+     "c": [
+      "methemoglobin-mau:a3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Toan chuyển hóa, co giật, loạn nhịp, hôn mê",
+     "c": [
+      "methemoglobin-mau:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Tiếp cận trẻ tím không đỡ khi thở oxy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tím mà thở oxy không cải thiện?",
+     "c": [
+      "methemoglobin-mau:a3"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới methemoglobin máu; hỏi tiếp xúc chất oxy hóa",
+         "c": [
+          "methemoglobin-mau:a3"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Khí máu có đo co-oximeter; máu màu nâu sô cô la",
+         "c": [
+          "methemoglobin-mau:a6",
+          "methemoglobin-mau:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tím do bệnh khác gây thiếu oxy",
+         "c": [
+          "methemoglobin-mau:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "SpO₂ đo ngoài da không dùng để đánh giá mức độ nặng",
+     "c": [
+      "methemoglobin-mau:a7"
+     ]
+    },
+    {
+     "t": "Oxy lưu lượng cao qua mặt nạ không thở lại",
+     "c": [
+      "methemoglobin-mau:a10"
+     ]
+    },
+    {
+     "t": "Loại bỏ chất gây bệnh, cân nhắc xanh methylen",
+     "c": [
+      "methemoglobin-mau:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

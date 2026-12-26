@@ -178,6 +178,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "truot-chom-xuong-dui:f1",
+   "section": "pathophysiology",
+   "text": "Tuổi dậy thì: sụn tăng trưởng nằm dốc, vòng màng sụn mỏng",
+   "doc": "pmid-30855886",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "truot-chom-xuong-dui:f2",
+   "section": "pathophysiology",
+   "text": "Trượt ở lớp tế bào phì đại của sụn",
+   "doc": "pmid-30855886",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "truot-chom-xuong-dui:f3",
+   "section": "pathophysiology",
+   "text": "Chỏm ở lại trong ổ cối, hành xương xoay ngoài, ra trước",
+   "doc": "pmid-30855886",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "truot-chom-xuong-dui:a5",
    "section": "pathophysiology",
    "text": "Tải trọng dọc trục lớn tác động lên sụn tăng trưởng tương đối yếu.",
@@ -351,7 +375,270 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế trượt chỏm xương đùi",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Béo phì",
+     "c": [
+      "truot-chom-xuong-dui:a6"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bệnh nội tiết, bệnh thận",
+     "c": [
+      "truot-chom-xuong-dui:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Tuổi dậy thì: sụn tăng trưởng nằm dốc, vòng màng sụn mỏng",
+     "c": [
+      "truot-chom-xuong-dui:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tải trọng lên sụn tăng trưởng tăng",
+     "c": [
+      "truot-chom-xuong-dui:a5",
+      "truot-chom-xuong-dui:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Sụn tăng trưởng yếu",
+     "c": [
+      "truot-chom-xuong-dui:a5",
+      "truot-chom-xuong-dui:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Trượt ở lớp tế bào phì đại của sụn",
+     "c": [
+      "truot-chom-xuong-dui:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Chỏm ở lại trong ổ cối, hành xương xoay ngoài, ra trước",
+     "c": [
+      "truot-chom-xuong-dui:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau háng, đùi hoặc gối; xoay trong hạn chế",
+     "c": [
+      "truot-chom-xuong-dui:a7",
+      "truot-chom-xuong-dui:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Hoại tử chỏm, tiêu sụn khớp, xung đột đùi – ổ cối",
+     "c": [
+      "truot-chom-xuong-dui:a15",
+      "truot-chom-xuong-dui:ab58863"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ lớn đau háng, đùi hoặc gối",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có thể chỉ đau đùi hoặc gối nên hay bị bỏ sót",
+     "c": [
+      "truot-chom-xuong-dui:ab58861",
+      "truot-chom-xuong-dui:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Sốt hoặc vẻ mặt nhiễm trùng?",
+     "c": [
+      "truot-chom-xuong-dui:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm khớp nhiễm khuẩn, viêm xương tủy",
+         "c": [
+          "truot-chom-xuong-dui:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khám: đau và hạn chế xoay trong khớp háng",
+         "c": [
+          "truot-chom-xuong-dui:a9"
+         ]
+        },
+        {
+         "t": "X-quang hai bên, thẳng và tư thế chân ếch",
+         "c": [
+          "truot-chom-xuong-dui:a10"
+         ]
+        },
+        {
+         "t": "Sau chấn thương: phân biệt bong điểm bám gân, căng cơ, gãy xương",
+         "c": [
+          "truot-chom-xuong-dui:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo mức độ trượt",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ và độ vững?",
+     "c": [
+      "truot-chom-xuong-dui:a20",
+      "truot-chom-xuong-dui:a21",
+      "truot-chom-xuong-dui:a22"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ, hoặc vừa còn vững",
+       "c": [
+        "truot-chom-xuong-dui:a20"
+       ],
+       "then": [
+        {
+         "t": "Cố định tại chỗ",
+         "c": [
+          "truot-chom-xuong-dui:a20"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Vừa đến nặng, không vững",
+       "c": [
+        "truot-chom-xuong-dui:a21"
+       ],
+       "then": [
+        {
+         "t": "Nắn nhẹ nhàng, kín hoặc mở, rồi cố định bên trong",
+         "c": [
+          "truot-chom-xuong-dui:a21"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Nặng còn vững",
+       "c": [
+        "truot-chom-xuong-dui:a22"
+       ],
+       "then": [
+        {
+         "t": "Chưa có đồng thuận",
+         "c": [
+          "truot-chom-xuong-dui:a22"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không nắn mạnh: tăng nguy cơ hoại tử xương",
+     "c": [
+      "truot-chom-xuong-dui:a14"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bên đối diện: bắt vít dự phòng khi có bệnh nội tiết hoặc từ 10–11 tuổi trở xuống",
+     "c": [
+      "truot-chom-xuong-dui:a23"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

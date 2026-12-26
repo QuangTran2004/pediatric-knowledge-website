@@ -200,6 +200,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "day-thi-som:f6",
+   "section": "pathophysiology",
+   "text": "Không rõ nguyên nhân: 90–95% trẻ gái",
+   "doc": "pmid-31335033",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "day-thi-som:f7",
+   "section": "pathophysiology",
+   "text": "Hamartoma dưới đồi, u, chấn thương, viêm mạn",
+   "doc": "pmid-31335033",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "day-thi-som:f8",
+   "section": "pathophysiology",
+   "text": "Tín hiệu kích thích tăng hoặc mất ức chế từ thần kinh trung ương",
+   "doc": "pmid-31335033",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "day-thi-som:f9",
+   "section": "pathophysiology",
+   "text": "Tế bào thần kinh lạc chỗ phát xung GnRH",
+   "doc": "pmid-31335033",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "day-thi-som:a4",
    "section": "pathophysiology",
    "text": "Dậy thì là kết quả của sự hoạt hóa và trưởng thành trục dưới đồi – tuyến yên – sinh dục.",
@@ -453,7 +485,224 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục dưới đồi – tuyến yên – sinh dục trong dậy thì sớm trung ương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Không rõ nguyên nhân: 90–95% trẻ gái",
+     "c": [
+      "day-thi-som:f6"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Hamartoma dưới đồi, u, chấn thương, viêm mạn",
+     "c": [
+      "day-thi-som:f7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tín hiệu kích thích tăng hoặc mất ức chế từ thần kinh trung ương",
+     "c": [
+      "day-thi-som:f8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào thần kinh lạc chỗ phát xung GnRH",
+     "c": [
+      "day-thi-som:f9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Vùng dưới đồi hoạt hóa sớm",
+     "c": [
+      "day-thi-som:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tuyến yên rồi tuyến sinh dục hoạt hóa",
+     "c": [
+      "day-thi-som:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đặc tính sinh dục thứ phát tiến triển",
+     "c": [
+      "day-thi-som:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Tăng chiều cao nhanh, tuổi xương sớm",
+     "c": [
+      "day-thi-som:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Đóng sụn sớm, thấp khi trưởng thành",
+     "c": [
+      "day-thi-som:ab503311"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Vấn đề tâm lý xã hội",
+     "c": [
+      "day-thi-som:ab503311"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khi nào điều trị dậy thì sớm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Quyết định dựa vào tuổi và tốc độ tiến triển",
+     "c": [
+      "day-thi-som:a14"
+     ]
+    },
+    {
+     "t": "Biến thể lành tính?",
+     "c": [
+      "day-thi-som:a13"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Giải thích và theo dõi",
+         "c": [
+          "day-thi-som:a13"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trước 6–7 tuổi, tiến triển nhanh hoặc tuổi xương vượt nhiều?",
+         "c": [
+          "day-thi-som:a15"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Thuốc đồng vận GnRH",
+             "c": [
+              "day-thi-som:a15"
+             ]
+            },
+            {
+             "t": "Tới khi tuổi xương 12,5 ở gái, 14 ở trai",
+             "c": [
+              "day-thi-som:a16"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Đánh giá lại mỗi 3–6 tháng",
+             "c": [
+              "day-thi-som:vn113"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

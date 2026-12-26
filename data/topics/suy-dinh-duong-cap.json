@@ -370,6 +370,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "suy-dinh-duong-cap:f1",
+   "section": "pathophysiology",
+   "text": "Huy động mỡ và protein dự trữ",
+   "doc": "pmid-32644650",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:f2",
+   "section": "pathophysiology",
+   "text": "Thiếu chất chống oxy hóa, acid amin thiết yếu, vi chất",
+   "doc": "pmid-32644650",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:f3",
+   "section": "pathophysiology",
+   "text": "Stress oxy hóa, gan giảm tổng hợp protein, rối loạn vi khuẩn ruột",
+   "doc": "pmid-32644650",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:f4",
+   "section": "pathophysiology",
+   "text": "Hạ albumin máu nặng, tăng tính thấm thành mạch",
+   "doc": "pmid-32644650",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:f5",
+   "section": "pathophysiology",
+   "text": "Teo nhung mao ruột, kém hấp thu",
+   "doc": "pmid-32644650",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:f6",
+   "section": "pathophysiology",
+   "text": "Giảm co bóp cơ tim, nhịp chậm, tụt huyết áp",
+   "doc": "pmid-32644650",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-dinh-duong-cap:f7",
+   "section": "pathophysiology",
+   "text": "Nhiễm khuẩn nặng, tử vong",
+   "doc": "pmid-32644650",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "suy-dinh-duong-cap:a2",
    "section": "pathophysiology",
    "text": "Khi thiếu năng lượng, cơ thể giảm chuyển hóa và giảm tăng trưởng để bảo vệ chức năng sống.",
@@ -797,7 +853,180 @@
      "tone": "ok"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai con đường tới suy dinh dưỡng cấp nặng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn thiếu, hấp thu kém, bệnh làm tăng nhu cầu",
+     "c": [
+      "suy-dinh-duong-cap:etio"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Huy động mỡ và protein dự trữ",
+     "c": [
+      "suy-dinh-duong-cap:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Thể teo đét: teo cơ, mất lớp mỡ dưới da",
+     "c": [
+      "suy-dinh-duong-cap:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu chất chống oxy hóa, acid amin thiết yếu, vi chất",
+     "c": [
+      "suy-dinh-duong-cap:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Stress oxy hóa, gan giảm tổng hợp protein, rối loạn vi khuẩn ruột",
+     "c": [
+      "suy-dinh-duong-cap:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Hạ albumin máu nặng, tăng tính thấm thành mạch",
+     "c": [
+      "suy-dinh-duong-cap:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thể phù: phù ấn lõm hai bên",
+     "c": [
+      "suy-dinh-duong-cap:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Teo tuyến ức, hạch, amidan: suy giảm miễn dịch",
+     "c": [
+      "suy-dinh-duong-cap:a3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Teo nhung mao ruột, kém hấp thu",
+     "c": [
+      "suy-dinh-duong-cap:f5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Giảm co bóp cơ tim, nhịp chậm, tụt huyết áp",
+     "c": [
+      "suy-dinh-duong-cap:f6"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn nặng, tử vong",
+     "c": [
+      "suy-dinh-duong-cap:f7"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Nuôi ăn lại: rối loạn điện giải",
+     "c": [
+      "suy-dinh-duong-cap:refeed"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "a",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "b",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "m",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

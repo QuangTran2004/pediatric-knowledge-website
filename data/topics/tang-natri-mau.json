@@ -231,6 +231,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-natri-mau:f5",
+   "section": "pathophysiology",
+   "text": "Tăng natri máu thường đi kèm giảm thể tích, khi mất nước nhiều hơn mất natri",
+   "doc": "pmid-28722989",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-natri-mau:f6",
+   "section": "pathophysiology",
+   "text": "Mất phối hợp gặp trong viêm dạ dày – ruột, nôn, bỏng và vã mồ hôi nhiều",
+   "doc": "pmid-28722989",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-natri-mau:f7",
+   "section": "pathophysiology",
+   "text": "Natri máu và áp lực thẩm thấu huyết tương tăng",
+   "doc": "pmid-28722989",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-natri-mau:f8",
+   "section": "pathophysiology",
+   "text": "Khát, tăng tiết hormon chống bài niệu",
+   "doc": "pmid-28722989",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-natri-mau:f9",
+   "section": "pathophysiology",
+   "text": "Thận giữ nước, nước tiểu cô đặc",
+   "doc": "pmid-28722989",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-natri-mau:a2",
    "section": "pathophysiology",
    "text": "Cơ chế cơ bản là thiếu nước hoặc thừa chất tan.",
@@ -372,7 +412,232 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cân bằng nước – natri và tăng natri máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiêu chảy, nôn, bỏng, vã mồ hôi: mất nước nhiều hơn mất natri",
+     "c": [
+      "tang-natri-mau:f5",
+      "tang-natri-mau:f6"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thừa chất tan",
+     "c": [
+      "tang-natri-mau:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Tiêu chảy ở nhũ nhi chỉ bù bằng ORS",
+     "c": [
+      "tang-natri-mau:vn59"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Natri máu và áp lực thẩm thấu huyết tương tăng",
+     "c": [
+      "tang-natri-mau:f7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Khát, tăng tiết hormon chống bài niệu",
+     "c": [
+      "tang-natri-mau:f8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thận giữ nước, nước tiểu cô đặc",
+     "c": [
+      "tang-natri-mau:f9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Dấu hiệu mất nước",
+     "c": [
+      "tang-natri-mau:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Kích thích, khóc thét, li bì, co giật, hôn mê",
+     "c": [
+      "tang-natri-mau:a5",
+      "tang-natri-mau:vn62"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Đứt tĩnh mạch cầu nối: chảy máu dưới nhện, dưới màng cứng",
+     "c": [
+      "tang-natri-mau:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "d",
+     "how": "down",
+     "back": true
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tìm nguyên nhân tăng natri máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Natri máu bao nhiêu?",
+     "c": [
+      "tang-natri-mau:vn56",
+      "tang-natri-mau:vn57"
+     ],
+     "if": [
+      {
+       "a": "150–169 mEq/l",
+       "then": [
+        {
+         "t": "Mức trung bình",
+         "c": [
+          "tang-natri-mau:vn56"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 169 mEq/l",
+       "then": [
+        {
+         "t": "Mức nặng: lơ mơ, kích thích, co giật, hôn mê",
+         "c": [
+          "tang-natri-mau:vn57",
+          "tang-natri-mau:vn62"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm dấu hiệu mất nước",
+     "c": [
+      "tang-natri-mau:a4"
+     ]
+    },
+    {
+     "t": "Đo áp lực thẩm thấu máu và nước tiểu cùng lúc, không làm chậm điều trị",
+     "c": [
+      "tang-natri-mau:rkhyp2"
+     ]
+    },
+    {
+     "t": "Nước tiểu?",
+     "c": [
+      "tang-natri-mau:a6",
+      "tang-natri-mau:a7"
+     ],
+     "if": [
+      {
+       "a": "Loãng bất thường",
+       "then": [
+        {
+         "t": "Đái tháo nhạt trung ương hoặc do thận",
+         "c": [
+          "tang-natri-mau:a7",
+          "tang-natri-mau:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không loãng",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân ngoài thận: tiêu chảy; đái tháo đường typ 1",
+         "c": [
+          "tang-natri-mau:a6",
+          "tang-natri-mau:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khi điều trị, hạ natri không quá 0,5 mmol/L/giờ",
+     "c": [
+      "tang-natri-mau:rkhyp1"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

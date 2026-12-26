@@ -153,6 +153,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-khop-tu-phat-thieu-nien:f1",
+   "section": "pathophysiology",
+   "text": "Cơ địa di truyền: HLA và gen khác",
+   "doc": "pmid-32119492",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-tu-phat-thieu-nien:f2",
+   "section": "pathophysiology",
+   "text": "Yếu tố môi trường: kháng sinh, mổ lấy thai, vi sinh vật",
+   "doc": "pmid-32119492",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-khop-tu-phat-thieu-nien:a3",
    "section": "pathophysiology",
    "text": "Mất cân bằng giữa tế bào T điều hòa, Th1 và Th17 là đặc điểm chung của phần lớn các thể.",
@@ -307,5 +323,244 @@
    "to": 72
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế viêm khớp tự phát thiếu niên",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Nguyên nhân chưa rõ. Mỗi thể bệnh có cơ chế riêng.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền: HLA và gen khác",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Yếu tố môi trường: kháng sinh, mổ lấy thai, vi sinh vật",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:f2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Mất cân bằng tế bào T điều hòa, Th1, Th17",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "IL-17",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Cytokin gây viêm, metalloproteinase",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Màng hoạt dịch thâm nhiễm tế bào viêm, phì đại, tăng sản",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tổn thương khớp",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Cứng khớp buổi sáng",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:vnhb_10_11"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Viêm màng bồ đào, có thể không triệu chứng",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a12",
+      "viem-khop-tu-phat-thieu-nien:a13"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Rối loạn tăng trưởng",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ viêm khớp kéo dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Viêm khớp ít nhất 6 tuần, khởi phát trước 16 tuổi?",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a6"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chẩn đoán phân biệt rất rộng",
+         "c": [
+          "viem-khop-tu-phat-thieu-nien:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Công thức máu, máu lắng, CRP, kháng thể kháng nhân, yếu tố dạng thấp, anti-CCP",
+         "c": [
+          "viem-khop-tu-phat-thieu-nien:a8"
+         ]
+        },
+        {
+         "t": "Thể bệnh?",
+         "c": [
+          "viem-khop-tu-phat-thieu-nien:vnha_2",
+          "viem-khop-tu-phat-thieu-nien:vnha_8",
+          "viem-khop-tu-phat-thieu-nien:vnhb_10_11"
+         ],
+         "if": [
+          {
+           "a": "Từ 5 khớp trở lên trong 6 tháng đầu",
+           "c": [
+            "viem-khop-tu-phat-thieu-nien:vnha_8"
+           ],
+           "then": [
+            {
+             "t": "Thể đa khớp",
+             "c": [
+              "viem-khop-tu-phat-thieu-nien:vnha_8"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Khớp lớn chi dưới, cứng khớp buổi sáng",
+           "c": [
+            "viem-khop-tu-phat-thieu-nien:vnhb_10_11"
+           ],
+           "then": [
+            {
+             "t": "Thể viêm điểm bám gân",
+             "c": [
+              "viem-khop-tu-phat-thieu-nien:vnhb_10_11"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Ít khớp, dưới 7 tuổi, kháng thể kháng nhân dương tính",
+           "c": [
+            "viem-khop-tu-phat-thieu-nien:a9"
+           ],
+           "then": [
+            {
+             "t": "Nguy cơ viêm màng bồ đào",
+             "c": [
+              "viem-khop-tu-phat-thieu-nien:a9"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không có xét nghiệm nào đặc hiệu",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

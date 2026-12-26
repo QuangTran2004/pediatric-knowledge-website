@@ -83,6 +83,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-amoniac-mau:f1",
+   "section": "pathophysiology",
+   "text": "Sản xuất vượt khả năng khử độc của gan",
+   "doc": "pmid-32491436",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-amoniac-mau:f2",
+   "section": "pathophysiology",
+   "text": "Cơ, não, thận tạo glutamin để giữ bớt nitơ, nhưng sớm quá tải",
+   "doc": "pmid-32491436",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-amoniac-mau:f3",
+   "section": "pathophysiology",
+   "text": "Amoniac qua hàng rào máu não, tế bào hình sao tạo glutamin",
+   "doc": "pmid-32491436",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-amoniac-mau:f4",
+   "section": "pathophysiology",
+   "text": "Glutamin tích lại kéo nước vào tế bào",
+   "doc": "pmid-32491436",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-amoniac-mau:f5",
+   "section": "pathophysiology",
+   "text": "Tế bào hình sao phồng, phù não",
+   "doc": "pmid-32491436",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-amoniac-mau:f6",
+   "section": "pathophysiology",
+   "text": "Rối loạn ty thể, stress oxy hóa, chết tế bào",
+   "doc": "pmid-32491436",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-amoniac-mau:a3",
    "section": "pathophysiology",
    "text": "Amoniac sinh ra chủ yếu từ vi khuẩn ruột và thoái hóa acid amin, bình thường được gan khử độc qua chu trình urê.",
@@ -180,5 +228,218 @@
    "to": 682
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Amoniac vượt khả năng khử độc của gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn ruột, thoái hóa acid amin tạo amoniac",
+     "c": [
+      "tang-amoniac-mau:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Rối loạn chu trình urê, suy gan",
+     "c": [
+      "tang-amoniac-mau:a2",
+      "tang-amoniac-mau:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Sản xuất vượt khả năng khử độc của gan",
+     "c": [
+      "tang-amoniac-mau:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Cơ, não, thận tạo glutamin để giữ bớt nitơ, nhưng sớm quá tải",
+     "c": [
+      "tang-amoniac-mau:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Amoniac qua hàng rào máu não, tế bào hình sao tạo glutamin",
+     "c": [
+      "tang-amoniac-mau:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Glutamin tích lại kéo nước vào tế bào",
+     "c": [
+      "tang-amoniac-mau:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tế bào hình sao phồng, phù não",
+     "c": [
+      "tang-amoniac-mau:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Hậu quả thần kinh cấp và mạn tính",
+     "c": [
+      "tang-amoniac-mau:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cell",
+     "t": "Rối loạn ty thể, stress oxy hóa, chết tế bào",
+     "c": [
+      "tang-amoniac-mau:f6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí tăng amoniac máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Amoniac trên 100 µmol/L ở sơ sinh, trên 50 µmol/L ở trẻ lớn?",
+     "c": [
+      "tang-amoniac-mau:ab14364"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ổn định, hạ nhanh amoniac, tìm nguyên nhân song song",
+         "c": [
+          "tang-amoniac-mau:a7"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Trên 300–500 µmol/L, hôn mê hoặc phù não?",
+         "c": [
+          "tang-amoniac-mau:a8"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Lọc máu ngắt quãng",
+             "c": [
+              "tang-amoniac-mau:a8"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Chuẩn bị tất cả các hướng điều trị càng sớm càng tốt",
+             "c": [
+              "tang-amoniac-mau:vn28"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm bệnh não khác",
+         "c": [
+          "tang-amoniac-mau:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sàng lọc sơ sinh bình thường không loại trừ thiếu OTC, NAGS",
+     "c": [
+      "tang-amoniac-mau:a5"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -250,5 +250,75 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí dị vật tai, mũi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chảy mũi mủ hôi một bên; dị vật có thể bị bỏ sót hàng tháng",
+     "c": [
+      "di-vat-tai-mui:a4",
+      "di-vat-tai-mui:ab36472"
+     ]
+    },
+    {
+     "t": "Pin, nam châm hoặc dị vật nằm sâu phía sau?",
+     "c": [
+      "di-vat-tai-mui:a13",
+      "di-vat-tai-mui:ab36471"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có thể gây tổn thương nặng: chuyển tai mũi họng",
+         "c": [
+          "di-vat-tai-mui:a13",
+          "di-vat-tai-mui:ab36471"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nguồn sáng tốt, máy hút sẵn sàng, giữ trẻ chắc",
+         "c": [
+          "di-vat-tai-mui:a10"
+         ]
+        },
+        {
+         "t": "Cách thổi của cha mẹ, rửa nước muối hoặc dụng cụ",
+         "c": [
+          "di-vat-tai-mui:a11",
+          "di-vat-tai-mui:a17"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dị vật tai cứng, tròn hoặc lấy không được: chuyển chuyên khoa",
+     "c": [
+      "di-vat-tai-mui:a18"
+     ]
+    },
+    {
+     "t": "Chụp phim khi nghi pin hoặc nam châm",
+     "c": [
+      "di-vat-tai-mui:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

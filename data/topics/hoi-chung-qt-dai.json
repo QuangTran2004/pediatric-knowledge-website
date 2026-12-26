@@ -270,5 +270,121 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ ngất khi gắng sức",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngất khi bơi hoặc xúc động mạnh; hỏi đột tử trong gia đình ba thế hệ",
+     "c": [
+      "hoi-chung-qt-dai:a5",
+      "hoi-chung-qt-dai:a6",
+      "hoi-chung-qt-dai:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đo QT trên nhiều nhịp ở DII hoặc V5–V6",
+     "c": [
+      "hoi-chung-qt-dai:a9"
+     ]
+    },
+    {
+     "t": "QTc từ 480 ms ở nhiều lần ghi, thang điểm trên 3, hoặc có đột biến gây bệnh?",
+     "c": [
+      "hoi-chung-qt-dai:a18"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phù hợp với hội chứng QT dài",
+         "c": [
+          "hoi-chung-qt-dai:a18"
+         ]
+        },
+        {
+         "t": "Loại trừ hạ kali máu và thuốc kéo dài QT",
+         "c": [
+          "hoi-chung-qt-dai:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt Brugada, dị dạng động mạch vành, bệnh cơ tim phì đại",
+         "c": [
+          "hoi-chung-qt-dai:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có xoắn đỉnh?",
+     "c": [
+      "hoi-chung-qt-dai:a15",
+      "hoi-chung-qt-dai:a14"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Magnesi sulfat, kể cả khi magnesi máu bình thường",
+         "c": [
+          "hoi-chung-qt-dai:a15"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Mất ổn định huyết động: sốc điện không đồng bộ",
+         "c": [
+          "hoi-chung-qt-dai:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thuốc chẹn beta, tốt nhất nadolol hoặc propranolol",
+         "c": [
+          "hoi-chung-qt-dai:a19"
+         ]
+        },
+        {
+         "t": "Vẫn còn triệu chứng: đặt máy phá rung",
+         "c": [
+          "hoi-chung-qt-dai:a20"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

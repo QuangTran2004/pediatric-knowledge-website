@@ -284,5 +284,263 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hậu quả huyết động theo kích thước lỗ thông liên thất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vách liên thất phát triển hoặc hòa nhập không hoàn toàn",
+     "c": [
+      "thong-lien-that:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Lỗ nhỏ: luồng thông trái – phải tối thiểu",
+     "c": [
+      "thong-lien-that:a8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lỗ lớn: quá tải thất trái nặng",
+     "c": [
+      "thong-lien-that:a9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng áp động mạch phổi",
+     "c": [
+      "thong-lien-that:a9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Không triệu chứng, phát hiện khi khám",
+     "c": [
+      "thong-lien-that:a10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Suy tim ngay từ những năm đầu đời",
+     "c": [
+      "thong-lien-that:a9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Sa lá van động mạch chủ",
+     "c": [
+      "thong-lien-that:a19"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Hội chứng Eisenmenger",
+     "c": [
+      "thong-lien-that:a19"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Hở van động mạch chủ, viêm nội tâm mạc",
+     "c": [
+      "thong-lien-that:a19"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi thông liên thất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lỗ nhỏ thường không triệu chứng, phát hiện khi khám",
+     "c": [
+      "thong-lien-that:a10"
+     ]
+    },
+    {
+     "t": "Siêu âm Doppler màu qua thành ngực: phát hiện tới 95%",
+     "c": [
+      "thong-lien-that:a12"
+     ]
+    },
+    {
+     "t": "Kết quả rõ?",
+     "c": [
+      "thong-lien-that:a14"
+     ],
+     "if": [
+      {
+       "a": "Rõ",
+       "then": [
+        {
+         "t": "Kích thước, vị trí, số lỗ, áp lực động mạch phổi, dị tật đi kèm",
+         "c": [
+          "thong-lien-that:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Siêu âm tim qua thực quản",
+         "c": [
+          "thong-lien-that:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt thông sàn nhĩ thất, thông liên nhĩ, còn ống động mạch, tứ chứng Fallot",
+     "c": [
+      "thong-lien-that:a15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "huong-xu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng xử trí theo lỗ thông",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lỗ nhỏ đơn thuần, không triệu chứng?",
+     "c": [
+      "thong-lien-that:a16"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "85–90% tự đóng trong năm đầu",
+         "c": [
+          "thong-lien-that:a16"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hội chứng Eisenmenger?",
+         "c": [
+          "thong-lien-that:a17"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Điều trị tại trung tâm chuyên sâu",
+             "c": [
+              "thong-lien-that:a17"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Lỗ quanh màng: đóng qua da an toàn và hiệu quả",
+             "c": [
+              "thong-lien-that:a21"
+             ]
+            },
+            {
+             "t": "Kỹ thuật ít xâm lấn hay còn thông tồn lưu hơn",
+             "c": [
+              "thong-lien-that:a22"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

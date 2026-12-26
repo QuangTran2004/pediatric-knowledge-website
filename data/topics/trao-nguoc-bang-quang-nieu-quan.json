@@ -209,5 +209,103 @@
    "curated": true
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào chụp bàng quang – niệu đạo",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhiễm khuẩn tiết niệu tái diễn hoặc siêu âm thận bất thường?",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:a4"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chụp bàng quang – niệu đạo khi đi tiểu",
+         "c": [
+          "trao-nguoc-bang-quang-nieu-quan:a4"
+         ]
+        },
+        {
+         "t": "Trào ngược độ 3–5 và nhiễm khuẩn tái diễn: chụp DMSA",
+         "c": [
+          "trao-nguoc-bang-quang-nieu-quan:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tránh điều trị quá mức khi trào ngược không đáng kể",
+         "c": [
+          "trao-nguoc-bang-quang-nieu-quan:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "du-phong",
+   "kind": "TREATMENT",
+   "title": "Kháng sinh dự phòng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mục tiêu chính là bảo tồn chức năng thận",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:a6"
+     ]
+    },
+    {
+     "t": "Từ 1 tuổi trở xuống, kèm tiền sử nhiễm khuẩn có sốt, độ III–V hoặc rối loạn bàng quang – ruột?",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:a11"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Dự phòng liên tục, theo Hội Tiết niệu Hoa Kỳ",
+         "c": [
+          "trao-nguoc-bang-quang-nieu-quan:a11"
+         ]
+        },
+        {
+         "t": "Siêu âm thận mỗi 6–12 tháng",
+         "c": [
+          "trao-nguoc-bang-quang-nieu-quan:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân tích khác: không nên dự phòng cho phần lớn trẻ",
+         "c": [
+          "trao-nguoc-bang-quang-nieu-quan:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -243,5 +243,115 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi bệnh Ebstein",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "benh-ebstein:a6",
+      "benh-ebstein:a17"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh, nhũ nhi",
+       "then": [
+        {
+         "t": "Tím ở khoảng 50%; có thể phụ thuộc ống động mạch",
+         "c": [
+          "benh-ebstein:a6",
+          "benh-ebstein:ab12459"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn, chưa triệu chứng",
+       "then": [
+        {
+         "t": "Nghiệm pháp gắng sức đo tiêu thụ oxy",
+         "c": [
+          "benh-ebstein:a17"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điện tâm đồ: block nhánh phải, sóng delta, sóng P cao",
+     "c": [
+      "benh-ebstein:a7"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ tim đo thể tích thất, mức hở van ba lá",
+     "c": [
+      "benh-ebstein:a16"
+     ]
+    },
+    {
+     "t": "Phân biệt chuyển gốc động mạch, Fallot, thiểu sản tim trái",
+     "c": [
+      "benh-ebstein:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noi-khoa",
+   "kind": "TREATMENT",
+   "title": "Điều trị nội khoa ở trẻ nhỏ",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giảm sức cản mạch phổi và giảm thiếu oxy",
+     "c": [
+      "benh-ebstein:a10"
+     ]
+    },
+    {
+     "t": "Biểu hiện?",
+     "c": [
+      "benh-ebstein:a11",
+      "benh-ebstein:a12"
+     ],
+     "if": [
+      {
+       "a": "Tím",
+       "then": [
+        {
+         "t": "Có thể cần prostaglandin E1 giữ ống động mạch mở",
+         "c": [
+          "benh-ebstein:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Suy tim, sốc tim",
+       "then": [
+        {
+         "t": "Có thể cần milrinon",
+         "c": [
+          "benh-ebstein:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

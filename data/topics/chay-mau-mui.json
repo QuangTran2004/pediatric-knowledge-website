@@ -79,6 +79,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "chay-mau-mui:f1",
+   "section": "pathophysiology",
+   "text": "Yếu tố môi trường gồm viêm mũi dị ứng, không khí khô và chất kích thích",
+   "doc": "pmid-28613768",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chay-mau-mui:f2",
+   "section": "pathophysiology",
+   "text": "Rối loạn đông máu, giảm tiểu cầu, thuốc chống đông",
+   "doc": "pmid-28613768",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chay-mau-mui:f3",
+   "section": "pathophysiology",
+   "text": "Phần lớn ở phía trước: đám rối Kiesselbach",
+   "doc": "pmid-28613768",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chay-mau-mui:f4",
+   "section": "pathophysiology",
+   "text": "Phía sau: nhánh động mạch bướm khẩu cái",
+   "doc": "pmid-28613768",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chay-mau-mui:f5",
+   "section": "pathophysiology",
+   "text": "Chảy máu phía sau khó nhìn thấy và khó cầm hơn chảy máu phía trước",
+   "doc": "pmid-28613768",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chay-mau-mui:f6",
+   "section": "pathophysiology",
+   "text": "Chảy xuống họng hoặc cả hai mũi, khó cầm",
+   "doc": "pmid-28613768",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "chay-mau-mui:f7",
+   "section": "pathophysiology",
+   "text": "Nguy cơ hít sặc, ảnh hưởng đường thở",
+   "doc": "pmid-28613768",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "chay-mau-mui:a3",
    "section": "pathophysiology",
    "text": "Chảy máu do vỡ mạch trong niêm mạc mũi, tự phát hoặc do chấn thương, kích thích tại chỗ, thuốc, rối loạn cầm máu, u.",
@@ -155,5 +211,200 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chảy máu mũi trước và sau",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ngoáy mũi, chấn thương nhẹ, niêm mạc khô, viêm mũi dị ứng",
+     "c": [
+      "chay-mau-mui:rkepi0",
+      "chay-mau-mui:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Rối loạn đông máu, giảm tiểu cầu, thuốc chống đông",
+     "c": [
+      "chay-mau-mui:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Vỡ mạch trong niêm mạc mũi",
+     "c": [
+      "chay-mau-mui:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Phần lớn ở phía trước: đám rối Kiesselbach",
+     "c": [
+      "chay-mau-mui:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Phía sau: nhánh động mạch bướm khẩu cái",
+     "c": [
+      "chay-mau-mui:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chảy ra trước, dễ thấy",
+     "c": [
+      "chay-mau-mui:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chảy xuống họng hoặc cả hai mũi, khó cầm",
+     "c": [
+      "chay-mau-mui:f6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nguy cơ hít sặc, ảnh hưởng đường thở",
+     "c": [
+      "chay-mau-mui:f7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí chảy máu mũi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá mức độ chảy máu, đường thở, huyết động",
+     "c": [
+      "chay-mau-mui:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chảy máu mũi trước hay sau?",
+     "c": [
+      "chay-mau-mui:a6",
+      "chay-mau-mui:a8"
+     ],
+     "if": [
+      {
+       "a": "Trước",
+       "then": [
+        {
+         "t": "Ép chặt liên tục ít nhất 10 phút",
+         "c": [
+          "chay-mau-mui:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nhiều hoặc khó cầm",
+       "c": [
+        "chay-mau-mui:rkepi24"
+       ],
+       "then": [
+        {
+         "t": "Mời tai mũi họng sớm",
+         "c": [
+          "chay-mau-mui:rkepi24"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ dưới 2 tuổi?",
+     "c": [
+      "chay-mau-mui:rkepi1"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Hiếm: nghĩ đến bạo hành hoặc bệnh toàn thân",
+         "c": [
+          "chay-mau-mui:rkepi1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm dị vật, viêm mũi, rối loạn đông máu, u",
+         "c": [
+          "chay-mau-mui:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

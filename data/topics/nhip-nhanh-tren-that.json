@@ -113,6 +113,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhip-nhanh-tren-that:f1",
+   "section": "pathophysiology",
+   "text": "Có đường dẫn truyền phụ nối thất với nhĩ",
+   "doc": "pmid-28723001",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhip-nhanh-tren-that:f2",
+   "section": "pathophysiology",
+   "text": "Xung động xuống thất qua nút nhĩ thất, trở lại nhĩ qua đường phụ",
+   "doc": "pmid-28723001",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhip-nhanh-tren-that:f3",
+   "section": "pathophysiology",
+   "text": "Vòng vào lại làm nhịp nhanh kéo dài",
+   "doc": "pmid-28723001",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhip-nhanh-tren-that:f4",
+   "section": "pathophysiology",
+   "text": "QRS hẹp cho thấy rối loạn nhịp xuất phát từ phía trên hệ His – Purkinje",
+   "doc": "pmid-28723001",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhip-nhanh-tren-that:a4",
    "section": "pathophysiology",
    "text": "Bình thường xung động đi từ nút xoang qua tâm nhĩ đến nút nhĩ thất, chậm lại một chút ở đây rồi mới xuống hệ His – Purkinje.",
@@ -361,7 +393,196 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng vào lại nhĩ thất trong nhịp nhanh trên thất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Bình thường: nút xoang, tâm nhĩ, nút nhĩ thất, hệ His – Purkinje",
+     "c": [
+      "nhip-nhanh-tren-that:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Có đường dẫn truyền phụ nối thất với nhĩ",
+     "c": [
+      "nhip-nhanh-tren-that:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Thuốc chủ vận beta, chất kích thích, caffein, gắng sức",
+     "c": [
+      "nhip-nhanh-tren-that:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Xung động xuống thất qua nút nhĩ thất, trở lại nhĩ qua đường phụ",
+     "c": [
+      "nhip-nhanh-tren-that:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Nhịp nhanh kéo dài, QRS hẹp",
+     "c": [
+      "nhip-nhanh-tren-that:f3",
+      "nhip-nhanh-tren-that:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Cơn bắt đầu và chấm dứt đột ngột",
+     "c": [
+      "nhip-nhanh-tren-that:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Hồi hộp, tức ngực, hoa mắt, ngất",
+     "c": [
+      "nhip-nhanh-tren-that:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Kéo dài hàng giờ đến hàng ngày: sốc, suy tim",
+     "c": [
+      "nhip-nhanh-tren-that:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhịp nhanh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Suy hô hấp, hạ huyết áp hoặc rối loạn ý thức?",
+     "c": [
+      "nhip-nhanh-tren-that:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Mất ổn định huyết động",
+         "c": [
+          "nhip-nhanh-tren-that:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hồi hộp, tức ngực; bắt đầu và chấm dứt đột ngột",
+         "c": [
+          "nhip-nhanh-tren-that:a6",
+          "nhip-nhanh-tren-that:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điện tâm đồ",
+     "c": [
+      "nhip-nhanh-tren-that:a10"
+     ]
+    },
+    {
+     "t": "QRS hẹp?",
+     "c": [
+      "nhip-nhanh-tren-that:a11"
+     ],
+     "if": [
+      {
+       "a": "Hẹp",
+       "then": [
+        {
+         "t": "Đặc trưng của nhịp nhanh trên thất",
+         "c": [
+          "nhip-nhanh-tren-that:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Rộng",
+       "then": [
+        {
+         "t": "Vẫn có thể do blốc nhánh; phân biệt nhịp nhanh thất",
+         "c": [
+          "nhip-nhanh-tren-that:a11",
+          "nhip-nhanh-tren-that:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

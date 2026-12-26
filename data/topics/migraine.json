@@ -183,5 +183,66 @@
    "to": 453
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi migraine",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau vừa đến nặng, kèm buồn nôn, sợ ánh sáng, sợ tiếng động",
+     "c": [
+      "migraine:a4"
+     ]
+    },
+    {
+     "t": "Khám thần kinh có dấu hiệu tổn thương thực thể?",
+     "c": [
+      "migraine:vnf4_38"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không phù hợp với migraine",
+         "c": [
+          "migraine:vnf4_38"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chẩn đoán theo tiêu chuẩn; xác định có tiền triệu hay không",
+         "c": [
+          "migraine:a6",
+          "migraine:ab59524"
+         ]
+        },
+        {
+         "t": "Có thể khó phân biệt với cơn động kinh",
+         "c": [
+          "migraine:vnf4_50"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị: thuốc cắt cơn, dự phòng, thay đổi lối sống",
+     "c": [
+      "migraine:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

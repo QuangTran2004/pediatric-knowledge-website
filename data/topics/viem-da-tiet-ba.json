@@ -220,5 +220,154 @@
    "to": 232
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế được đề xuất của viêm da tiết bã",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thành phần lipid bề mặt da, cơ địa",
+     "c": [
+      "viem-da-tiet-ba:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn hệ vi sinh vật da",
+     "c": [
+      "viem-da-tiet-ba:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đáp ứng miễn dịch bất thường với Malassezia",
+     "c": [
+      "viem-da-tiet-ba:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Viêm da",
+     "c": [
+      "viem-da-tiet-ba:vc6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Vảy dính nhờn",
+     "c": [
+      "viem-da-tiet-ba:vc6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Không ngứa, không đau, trẻ thoải mái",
+     "c": [
+      "viem-da-tiet-ba:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Đỏ da toàn thân, rất hiếm, ở trẻ suy giảm miễn dịch",
+     "c": [
+      "viem-da-tiet-ba:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm da tiết bã",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bôi dầu khoáng lên vảy, gội bằng dầu gội hằng ngày",
+     "c": [
+      "viem-da-tiet-ba:vc32"
+     ]
+    },
+    {
+     "t": "Đỏ da toàn thân?",
+     "c": [
+      "viem-da-tiet-ba:vne18_18_19"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bệnh Leiner: có thể tử vong nếu không điều trị",
+         "c": [
+          "viem-da-tiet-ba:vne18_18_19"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thuốc chống nấm bôi là đầu tay; ketoconazol an toàn ở nhũ nhi",
+         "c": [
+          "viem-da-tiet-ba:a7",
+          "viem-da-tiet-ba:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

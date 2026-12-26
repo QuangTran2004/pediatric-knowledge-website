@@ -170,6 +170,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-phospho-huu-co:f4",
+   "section": "pathophysiology",
+   "text": "Hít, uống hoặc thấm qua da",
+   "doc": "pmid-29261901",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-phospho-huu-co:f5",
+   "section": "pathophysiology",
+   "text": "Phosphoryl hóa, bất hoạt acetylcholinesterase",
+   "doc": "pmid-29261901",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-phospho-huu-co:f6",
+   "section": "pathophysiology",
+   "text": "Bình thường, enzym thủy phân acetylcholin thành acid acetic và cholin",
+   "doc": "pmid-29261901",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-phospho-huu-co:a3",
    "section": "pathophysiology",
    "text": "Acetylcholin có mặt ở hạch giao cảm và phó giao cảm, sợi hậu hạch phó giao cảm, tuyến mồ hôi và khớp thần kinh – cơ, nên biểu hiện ngộ độc rất đa dạng.",
@@ -369,7 +393,202 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Acetylcholin ứ đọng trong ngộ độc phospho hữu cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hít, uống hoặc thấm qua da",
+     "c": [
+      "ngo-doc-phospho-huu-co:f4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Phosphoryl hóa, bất hoạt acetylcholinesterase",
+     "c": [
+      "ngo-doc-phospho-huu-co:f5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Acetylcholin không bị thủy phân, ứ ở khe synap",
+     "c": [
+      "ngo-doc-phospho-huu-co:f6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Phó giao cảm và tuyến mồ hôi",
+     "c": [
+      "ngo-doc-phospho-huu-co:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Khớp thần kinh – cơ",
+     "c": [
+      "ngo-doc-phospho-huu-co:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đồng tử co, vã mồ hôi, suy hô hấp",
+     "c": [
+      "ngo-doc-phospho-huu-co:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Yếu cơ gốc chi, liệt dây thần kinh sọ",
+     "c": [
+      "ngo-doc-phospho-huu-co:a15"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Hội chứng trung gian sau 24–96 giờ",
+     "c": [
+      "ngo-doc-phospho-huu-co:a14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Biến chứng thần kinh",
+     "c": [
+      "ngo-doc-phospho-huu-co:ab190111"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ nghi ngộ độc phospho hữu cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi loại hóa chất, thời điểm; mang theo vỏ chứa",
+     "c": [
+      "ngo-doc-phospho-huu-co:a4"
+     ]
+    },
+    {
+     "t": "Đồng tử co, vã mồ hôi, suy hô hấp",
+     "c": [
+      "ngo-doc-phospho-huu-co:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Điều trị trước khi có kết quả xét nghiệm",
+     "c": [
+      "ngo-doc-phospho-huu-co:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "ngo-doc-phospho-huu-co:f1"
+     ],
+     "if": [
+      {
+       "a": "Chỉ có hội chứng muscarin",
+       "then": [
+        {
+         "t": "Nhẹ",
+         "c": [
+          "ngo-doc-phospho-huu-co:f1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thêm hội chứng nicotin hoặc thần kinh trung ương",
+       "then": [
+        {
+         "t": "Trung bình trở lên",
+         "c": [
+          "ngo-doc-phospho-huu-co:f1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Còn nghi ngờ: thử dùng atropin",
+     "c": [
+      "ngo-doc-phospho-huu-co:a9"
+     ]
+    },
+    {
+     "t": "Phân biệt nhược cơ, Guillain-Barré, botulinum, ngộ độc nấm",
+     "c": [
+      "ngo-doc-phospho-huu-co:a10"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

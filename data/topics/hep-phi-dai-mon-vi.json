@@ -186,6 +186,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hep-phi-dai-mon-vi:f1",
+   "section": "pathophysiology",
+   "text": "Yếu tố nguy cơ gồm bú bình, đẻ non, mổ lấy thai, con đầu và mẹ hút thuốc nhiều",
+   "doc": "pmid-32310391",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hep-phi-dai-mon-vi:f2",
+   "section": "pathophysiology",
+   "text": "Tắc đường ra dạ dày, dạ dày giãn",
+   "doc": "pmid-32310391",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hep-phi-dai-mon-vi:a6",
    "section": "pathophysiology",
    "text": "Cơ môn vị phì đại và tăng sản ở cả lớp cơ vòng và cơ dọc, làm ống môn vị dài ra và hẹp lại, niêm mạc phù nề.",
@@ -406,7 +422,213 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ hẹp môn vị tới nhiễm kiềm giảm clo",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nguyên nhân chưa rõ; nguy cơ: macrolid, con đầu lòng, mẹ hút thuốc",
+     "c": [
+      "hep-phi-dai-mon-vi:a3",
+      "hep-phi-dai-mon-vi:a4",
+      "hep-phi-dai-mon-vi:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Cơ vòng và cơ dọc môn vị phì đại, tăng sản",
+     "c": [
+      "hep-phi-dai-mon-vi:a6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ống môn vị dài, hẹp, niêm mạc phù nề",
+     "c": [
+      "hep-phi-dai-mon-vi:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tắc đường ra dạ dày, dạ dày giãn",
+     "c": [
+      "hep-phi-dai-mon-vi:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Nôn vọt không có mật, bắt đầu lúc 3–6 tuần tuổi",
+     "c": [
+      "hep-phi-dai-mon-vi:a8",
+      "hep-phi-dai-mon-vi:a9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Khối cơ môn vị chắc ở hạ sườn phải",
+     "c": [
+      "hep-phi-dai-mon-vi:a10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Mất acid clohydric",
+     "c": [
+      "hep-phi-dai-mon-vi:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Nhiễm kiềm chuyển hóa giảm clo, giảm kali",
+     "c": [
+      "hep-phi-dai-mon-vi:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Mất nước, sụt cân",
+     "c": [
+      "hep-phi-dai-mon-vi:a8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Sốc giảm thể tích",
+     "c": [
+      "hep-phi-dai-mon-vi:a18"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nôn vọt",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chất nôn có mật?",
+     "c": [
+      "hep-phi-dai-mon-vi:a14",
+      "hep-phi-dai-mon-vi:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Gợi ý xoắn ruột, không phải hẹp môn vị",
+         "c": [
+          "hep-phi-dai-mon-vi:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nôn vọt bắt đầu lúc 3–6 tuần tuổi",
+         "c": [
+          "hep-phi-dai-mon-vi:a8"
+         ]
+        },
+        {
+         "t": "Siêu âm là phương tiện chuẩn",
+         "c": [
+          "hep-phi-dai-mon-vi:a13"
+         ]
+        },
+        {
+         "t": "Chưa rõ mà còn nghi ngờ: làm lại siêu âm",
+         "c": [
+          "hep-phi-dai-mon-vi:rkpyl1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhiễm kiềm chuyển hóa giảm clo, giảm kali",
+     "c": [
+      "hep-phi-dai-mon-vi:a12"
+     ]
+    },
+    {
+     "t": "Mắt trũng, véo da mất chậm: mất nước",
+     "c": [
+      "hep-phi-dai-mon-vi:vc11"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

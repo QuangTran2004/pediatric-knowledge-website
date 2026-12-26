@@ -110,6 +110,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngat:f1",
+   "section": "pathophysiology",
+   "text": "Rối loạn nhịp, bệnh tim cấu trúc",
+   "doc": "pmid-28723035",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngat:f2",
+   "section": "pathophysiology",
+   "text": "Hạ huyết áp tư thế, giảm thể tích",
+   "doc": "pmid-28723035",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngat:f3",
+   "section": "pathophysiology",
+   "text": "Giảm cung lượng tim, sức cản hoặc thể tích máu",
+   "doc": "pmid-28723035",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngat:f4",
+   "section": "pathophysiology",
+   "text": "Giảm dòng máu não",
+   "doc": "pmid-28723035",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngat:a2",
    "section": "pathophysiology",
    "text": "Não cần được cung cấp glucose liên tục; chỉ gián đoạn vài giây cũng gây mất ý thức.",
@@ -193,5 +225,217 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Giảm máu lên não gây ngất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cường phế vị: phần lớn trường hợp",
+     "c": [
+      "ngat:rksyn1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Rối loạn nhịp, bệnh tim cấu trúc",
+     "c": [
+      "ngat:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Hạ huyết áp tư thế, giảm thể tích",
+     "c": [
+      "ngat:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Giảm cung lượng tim, sức cản hoặc thể tích máu",
+     "c": [
+      "ngat:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm dòng máu não",
+     "c": [
+      "ngat:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Gián đoạn glucose cho não vài giây",
+     "c": [
+      "ngat:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Hoa mắt, vã mồ hôi, buồn nôn, nhìn mờ",
+     "c": [
+      "ngat:a3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Mất ý thức",
+     "c": [
+      "ngat:a2"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Chấn thương do ngã",
+     "c": [
+      "ngat:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ ngất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghĩ đến loạn nhịp ở mọi trẻ bị ngất",
+     "c": [
+      "ngat:rksyn0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi thời gian, sự việc trước đó, yếu tố khởi phát, biểu hiện sau cơn",
+     "c": [
+      "ngat:a4"
+     ]
+    },
+    {
+     "t": "Co cứng – co giật, mất ý thức kéo dài, cắn lưỡi, lú lẫn sau cơn?",
+     "c": [
+      "ngat:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Gợi ý co giật",
+         "c": [
+          "ngat:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ngất khi đứng, hoa mắt, vã mồ hôi, buồn nôn trước đó?",
+         "c": [
+          "ngat:a5",
+          "ngat:a3"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Gợi ý ngất do cường phế vị, nguyên nhân thường gặp nhất",
+             "c": [
+              "ngat:a5",
+              "ngat:rksyn1"
+             ]
+            },
+            {
+             "t": "Nằm hoặc ngồi xuống nhanh, nâng cao chân, không đứng dậy quá sớm",
+             "c": [
+              "ngat:a10",
+              "ngat:a11"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Phân biệt hạ đường huyết, cơn hoảng sợ; chọn xét nghiệm theo hỏi bệnh và khám",
+             "c": [
+              "ngat:a8",
+              "ngat:a7"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

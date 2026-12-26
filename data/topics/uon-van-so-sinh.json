@@ -273,6 +273,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "uon-van-so-sinh:f9",
+   "section": "pathophysiology",
+   "text": "Nha bào Clostridium tetani vào vết thương thì nảy mầm thành trực khuẩn",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:f10",
+   "section": "pathophysiology",
+   "text": "Trực khuẩn tiết hai độc tố là tetanospasmin và tetanolysin",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:f11",
+   "section": "pathophysiology",
+   "text": "Theo sợi trục ngược về neuron trung gian ức chế",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:f12",
+   "section": "pathophysiology",
+   "text": "Chặn giải phóng GABA và glycin",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:f13",
+   "section": "pathophysiology",
+   "text": "Chất dẫn truyền kích thích không còn bị kìm lại",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "uon-van-so-sinh:f14",
+   "section": "pathophysiology",
+   "text": "Cường giao cảm",
+   "doc": "pmid-29494091",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "uon-van-so-sinh:a4",
    "section": "pathophysiology",
    "text": "Tetanospasmin theo bạch huyết và máu, gắn vào thụ thể ở khớp thần kinh – cơ.",
@@ -428,7 +476,145 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che-doc-to",
+   "kind": "MECHANISM",
+   "title": "Đường đi của độc tố uốn ván từ cuống rốn tới thần kinh trung ương",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cắt rốn không vô khuẩn, nha bào Clostridium tetani vào mô rốn",
+     "c": [
+      "uon-van-so-sinh:a2",
+      "uon-van-so-sinh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nha bào nảy mầm, vi khuẩn tiết tetanospasmin",
+     "c": [
+      "uon-van-so-sinh:f9",
+      "uon-van-so-sinh:f10"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Độc tố theo bạch huyết và máu tới khớp thần kinh – cơ",
+     "c": [
+      "uon-van-so-sinh:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Theo sợi trục ngược về neuron trung gian ức chế",
+     "c": [
+      "uon-van-so-sinh:f11"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Chặn giải phóng GABA và glycin",
+     "c": [
+      "uon-van-so-sinh:f12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Chất dẫn truyền kích thích không còn bị kìm lại",
+     "c": [
+      "uon-van-so-sinh:f13"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Bỏ bú, co cứng toàn thân, ưỡn cong người",
+     "c": [
+      "uon-van-so-sinh:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Cường giao cảm",
+     "c": [
+      "uon-van-so-sinh:f14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Rối loạn nhịp tim, huyết áp dao động",
+     "c": [
+      "uon-van-so-sinh:a10"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Suy hô hấp, tử vong",
+     "c": [
+      "uon-van-so-sinh:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -222,6 +222,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-mao-mach-iga:f1",
+   "section": "pathophysiology",
+   "text": "Hoạt hóa bổ thể, giải phóng chất trung gian gây viêm",
+   "doc": "pmid-30725937",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mao-mach-iga:a5",
    "section": "pathophysiology",
    "text": "Cơ chế chưa được hiểu hết, nhưng IgA giữ vai trò trung tâm.",
@@ -479,7 +487,221 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của viêm mao mạch IgA",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm trùng trước đó, thường là nhiễm khuẩn hô hấp trên; thuốc",
+     "c": [
+      "viem-mao-mach-iga:a4",
+      "viem-mao-mach-iga:a7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Yếu tố di truyền",
+     "c": [
+      "viem-mao-mach-iga:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "IgA1 có lượng galactose thấp bất thường",
+     "c": [
+      "viem-mao-mach-iga:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tạo phức hợp miễn dịch chứa IgA",
+     "c": [
+      "viem-mao-mach-iga:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Lắng đọng ở mao mạch da, khớp, thận, ruột",
+     "c": [
+      "viem-mao-mach-iga:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Hoạt hóa bổ thể, giải phóng chất trung gian gây viêm",
+     "c": [
+      "viem-mao-mach-iga:f1"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Ban xuất huyết sờ thấy ở mông, chi dưới",
+     "c": [
+      "viem-mao-mach-iga:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau khớp, đau bụng",
+     "c": [
+      "viem-mao-mach-iga:vnd16_1"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Chảy máu tiêu hóa, lồng ruột",
+     "c": [
+      "viem-mao-mach-iga:a16"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tổn thương thận ở 40–50%",
+     "c": [
+      "viem-mao-mach-iga:vnd16_9_11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị và theo dõi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau bụng cấp dữ dội?",
+     "c": [
+      "viem-mao-mach-iga:rkhen1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đánh giá khẩn tìm lồng ruột",
+         "c": [
+          "viem-mao-mach-iga:rkhen1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị triệu chứng, hỗ trợ",
+         "c": [
+          "viem-mao-mach-iga:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có tổn thương tiêu hóa hoặc thận?",
+     "c": [
+      "viem-mao-mach-iga:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Giảm đau bằng paracetamol; protein niệu: ức chế enzym chuyển angiotensin",
+         "c": [
+          "viem-mao-mach-iga:a13",
+          "viem-mao-mach-iga:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Prednison không ngăn được tổn thương thận",
+         "c": [
+          "viem-mao-mach-iga:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đo huyết áp và nước tiểu trong 12 tháng",
+     "c": [
+      "viem-mao-mach-iga:rkhen2"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

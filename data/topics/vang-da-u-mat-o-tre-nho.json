@@ -143,6 +143,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vang-da-u-mat-o-tre-nho:f1",
+   "section": "pathophysiology",
+   "text": "Khiếm khuyết di truyền của protein vận chuyển mật",
+   "doc": "pmid-29489239",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-u-mat-o-tre-nho:f2",
+   "section": "pathophysiology",
+   "text": "Nhiễm khuẩn, xơ nang, bệnh khác trong gan",
+   "doc": "pmid-29489239",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-u-mat-o-tre-nho:f3",
+   "section": "pathophysiology",
+   "text": "Protein vận chuyển đưa chất của mật vào vi quản mật, kéo nước theo",
+   "doc": "pmid-29489239",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vang-da-u-mat-o-tre-nho:a2",
    "section": "pathophysiology",
    "text": "Ứ mật là khi dòng mật giảm nhiều hoặc ngừng hẳn, làm bilirubin tích tụ trong máu.",
@@ -217,5 +241,240 @@
    "to": 251
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao mật ứ lại ở trẻ nhỏ",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Teo đường mật: tắc nghẽn trong gan, ngoài gan",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Khiếm khuyết di truyền của protein vận chuyển mật",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Nhiễm khuẩn, xơ nang, bệnh khác trong gan",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Protein vận chuyển đưa chất của mật vào vi quản mật, kéo nước theo",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Dòng mật giảm nhiều hoặc ngừng hẳn",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Bilirubin tích tụ trong máu",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Vàng da kéo dài, phân bạc màu, nước tiểu sẫm, gan to",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:a3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Một số trẻ lúc đầu phân còn vàng",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Viêm và xơ gan tiếp tục tiến triển",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận nhũ nhi vàng da kéo dài",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vàng da kéo dài hơn 2 tuần?",
+     "c": [
+      "vang-da-u-mat-o-tre-nho:vn24_175"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đo bilirubin trực tiếp",
+         "c": [
+          "vang-da-u-mat-o-tre-nho:vn24_175"
+         ]
+        },
+        {
+         "t": "Bilirubin trực tiếp trên 50% bilirubin toàn phần?",
+         "c": [
+          "vang-da-u-mat-o-tre-nho:a5"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Ứ mật: phải phân biệt teo đường mật",
+             "c": [
+              "vang-da-u-mat-o-tre-nho:a5",
+              "vang-da-u-mat-o-tre-nho:a8"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Xạ hình thấy thuốc xuống ruột?",
+             "c": [
+              "vang-da-u-mat-o-tre-nho:a7"
+             ],
+             "if": [
+              {
+               "a": "Có",
+               "then": [
+                {
+                 "t": "Loại trừ được teo đường mật",
+                 "c": [
+                  "vang-da-u-mat-o-tre-nho:a7"
+                 ]
+                }
+               ]
+              },
+              {
+               "a": "Không",
+               "then": [
+                {
+                 "t": "Chưa đủ để khẳng định: phẫu thuật thăm dò là cách duy nhất",
+                 "c": [
+                  "vang-da-u-mat-o-tre-nho:a7",
+                  "vang-da-u-mat-o-tre-nho:a9"
+                 ],
+                 "tone": "refer"
+                },
+                {
+                 "t": "Phẫu thuật trước 2 tháng",
+                 "c": [
+                  "vang-da-u-mat-o-tre-nho:vn24_230"
+                 ],
+                 "tone": "alert"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Không phải ứ mật theo tiêu chuẩn này",
+             "c": [
+              "vang-da-u-mat-o-tre-nho:a5"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân lúc đầu có thể còn vàng rồi mới bạc màu",
+         "c": [
+          "vang-da-u-mat-o-tre-nho:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

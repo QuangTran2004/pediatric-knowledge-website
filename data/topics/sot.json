@@ -147,5 +147,182 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ sốt theo tuổi và mức độ nặng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ bao nhiêu tuổi?",
+     "c": [
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0",
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1",
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+     ],
+     "if": [
+      {
+       "a": "Từ 21 ngày tuổi trở xuống",
+       "c": [
+        "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+       ],
+       "then": [
+        {
+         "t": "Cấy máu, nước tiểu, dịch não tủy và kháng sinh tĩnh mạch, dù trông khỏe",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "22–28 ngày tuổi",
+       "c": [
+        "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1"
+       ],
+       "then": [
+        {
+         "t": "Nhập viện; khỏe và nguy cơ thấp thì có thể hoãn chọc dò tủy sống và kháng sinh",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Dưới 3 tháng",
+       "c": [
+        "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+       ],
+       "then": [
+        {
+         "t": "Ngưỡng xét nghiệm và điều trị thấp hơn trẻ lớn",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lớn hơn",
+       "then": [
+        {
+         "t": "Trẻ nặng?",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb3"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Không quy sốt cho virus chỉ vì xét nghiệm virus dương tính",
+             "c": [
+              "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb3"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tìm nguyên nhân nhiễm trùng hoặc không nhiễm trùng",
+             "c": [
+              "sot:ab60051"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có hoàn cảnh đặc biệt?",
+     "c": [
+      "sot-ret:rkmal01",
+      "sot-giam-bach-cau-hat:rkfev0",
+      "benh-kawasaki:rkkaw0",
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkpro0"
+     ],
+     "if": [
+      {
+       "a": "Đến vùng sốt rét trong 12 tháng qua",
+       "c": [
+        "sot-ret:rkmal01"
+       ],
+       "then": [
+        {
+         "t": "Phải nghĩ đến sốt rét",
+         "c": [
+          "sot-ret:rkmal01"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Giảm bạch cầu hạt",
+       "c": [
+        "sot-giam-bach-cau-hat:rkfev0"
+       ],
+       "then": [
+        {
+         "t": "Là một cấp cứu",
+         "c": [
+          "sot-giam-bach-cau-hat:rkfev0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Sốt từ 4 ngày trở lên, đủ dấu hiệu lâm sàng",
+       "c": [
+        "benh-kawasaki:rkkaw0"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới bệnh Kawasaki",
+         "c": [
+          "benh-kawasaki:rkkaw0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Sốt kéo dài",
+       "c": [
+        "sot-tre-nho-khong-ro-nguyen-nhan:rkpro0"
+       ],
+       "then": [
+        {
+         "t": "Hay gặp nhất là nhiễm trùng; nghĩ cả bệnh ác tính, bệnh thấp",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkpro0"
+         ]
+        },
+        {
+         "t": "Thăm dò theo từng bậc",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkpro23"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -87,6 +87,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "soi-tiet-nieu:f1",
+   "section": "pathophysiology",
+   "text": "Uống ít nước, ăn nhiều đạm động vật, nhiều oxalat",
+   "doc": "pmid-32644527",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-tiet-nieu:f2",
+   "section": "pathophysiology",
+   "text": "Citrat giúp ngăn tạo sỏi vì ức chế tinh thể kết tụ",
+   "doc": "pmid-32644527",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-tiet-nieu:f3",
+   "section": "pathophysiology",
+   "text": "Khoảng 60% người có sỏi calci bị giảm citrat niệu",
+   "doc": "pmid-32644527",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soi-tiet-nieu:f4",
+   "section": "pathophysiology",
+   "text": "Căng niệu quản, giải phóng prostaglandin",
+   "doc": "pmid-32644527",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "soi-tiet-nieu:a3",
    "section": "pathophysiology",
    "text": "Tinh thể hình thành khi nước tiểu quá bão hòa, sau đó kết tụ, to dần và có thể di chuyển xuống niệu quản.",
@@ -240,7 +272,197 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ nước tiểu quá bão hòa tới tắc nghẽn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống ít nước, ăn nhiều đạm động vật, nhiều oxalat",
+     "c": [
+      "soi-tiet-nieu:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Ít citrat trong nước tiểu",
+     "c": [
+      "soi-tiet-nieu:f2",
+      "soi-tiet-nieu:f3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Nước tiểu quá bão hòa, tinh thể hình thành",
+     "c": [
+      "soi-tiet-nieu:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tinh thể kết tụ, to dần",
+     "c": [
+      "soi-tiet-nieu:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Sỏi di chuyển, tắc gần chỗ nối bể thận – niệu quản",
+     "c": [
+      "soi-tiet-nieu:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Căng niệu quản, giải phóng prostaglandin",
+     "c": [
+      "soi-tiet-nieu:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đau quặn từng cơn, đái máu, nôn",
+     "c": [
+      "soi-tiet-nieu:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Thận ứ nước",
+     "c": [
+      "soi-tiet-nieu:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy thận cấp, nhiễm khuẩn trên nền tắc",
+     "c": [
+      "soi-tiet-nieu:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi sỏi tiết niệu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau quặn từng cơn, đái máu; trẻ nhỏ có thể chỉ quấy khóc, sốt, nôn",
+     "c": [
+      "soi-tiet-nieu:a6",
+      "soi-tiet-nieu:a7"
+     ]
+    },
+    {
+     "t": "Siêu âm là lựa chọn đầu tiên; cộng hưởng từ là lựa chọn thứ hai",
+     "c": [
+      "soi-tiet-nieu:a8",
+      "soi-tiet-nieu:a9"
+     ]
+    },
+    {
+     "t": "Tắc nghẽn, suy thận hoặc nhiễm trùng?",
+     "c": [
+      "soi-tiet-nieu:ab45272"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xử trí nhiều hơn theo dõi đơn thuần",
+         "c": [
+          "soi-tiet-nieu:ab45272"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi, giảm đau, chống nôn",
+         "c": [
+          "soi-tiet-nieu:ab45272"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "NSAID là thuốc giảm đau đầu tay; opioid cho đau kháng trị",
+     "c": [
+      "soi-tiet-nieu:a11"
+     ]
+    },
+    {
+     "t": "Lên kế hoạch theo dõi để hạn chế tái phát",
+     "c": [
+      "soi-tiet-nieu:a14"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -75,5 +75,104 @@
    "status": "SOURCE_CHECKED"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhỏ sốt theo tuổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi (hiệu chỉnh)?",
+     "c": [
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0",
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1",
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+     ],
+     "if": [
+      {
+       "a": "Từ 21 ngày trở xuống",
+       "c": [
+        "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+       ],
+       "then": [
+        {
+         "t": "Làm đủ xét nghiệm tìm nhiễm khuẩn",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "22–28 ngày",
+       "c": [
+        "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1"
+       ],
+       "then": [
+        {
+         "t": "Vẫn phải nhập viện",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Dưới 3 tháng",
+       "c": [
+        "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+       ],
+       "then": [
+        {
+         "t": "Ngưỡng xét nghiệm và điều trị thấp hơn trẻ lớn",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ trông nặng?",
+     "c": [
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb3"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không quy sốt cho virus dù xét nghiệm virus dương tính",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Ổn định, sốt kéo dài",
+       "c": [
+        "sot-tre-nho-khong-ro-nguyen-nhan:rkpro23"
+       ],
+       "then": [
+        {
+         "t": "Theo dõi, xét nghiệm trước khi dùng kháng sinh",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkpro23"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

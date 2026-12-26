@@ -132,6 +132,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-guillain-barre:f1",
+   "section": "pathophysiology",
+   "text": "Vỏ Campylobacter có cấu trúc giống ganglioside",
+   "doc": "pmid-30335287",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-guillain-barre:f2",
+   "section": "pathophysiology",
+   "text": "Tạo kháng thể kháng ganglioside, cố định bổ thể",
+   "doc": "pmid-30335287",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-guillain-barre:a4",
    "section": "pathophysiology",
    "text": "Kháng nguyên đích là các ganglioside trên sợi thần kinh ngoại biên; vị trí phân bố của ganglioside mà kháng thể gắn vào quyết định thể lâm sàng.",
@@ -309,5 +325,262 @@
    "to": 142
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế miễn dịch trong hội chứng Guillain-Barré",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "note": "Ở thể hủy myelin, kháng nguyên đích và vai trò của phản ứng chéo còn chưa rõ.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm trùng trước đó: Campylobacter jejuni, CMV, Mycoplasma",
+     "c": [
+      "hoi-chung-guillain-barre:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vỏ Campylobacter có cấu trúc giống ganglioside",
+     "c": [
+      "hoi-chung-guillain-barre:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tạo kháng thể kháng ganglioside, cố định bổ thể",
+     "c": [
+      "hoi-chung-guillain-barre:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hủy myelin từng đoạn",
+     "c": [
+      "hoi-chung-guillain-barre:vnu127_1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tổn thương sợi trục",
+     "c": [
+      "hoi-chung-guillain-barre:vnu127_1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tổn thương rễ và phần xa, nơi hàng rào máu – thần kinh yếu nhất",
+     "c": [
+      "hoi-chung-guillain-barre:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tê ngọn chi, liệt đối xứng lan từ dưới lên",
+     "c": [
+      "hoi-chung-guillain-barre:ab52872"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Toàn phát trong vòng 4 tuần",
+     "c": [
+      "hoi-chung-guillain-barre:vnu127_8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Nằm lâu: loét, co rút, huyết khối, viêm phổi",
+     "c": [
+      "hoi-chung-guillain-barre:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ liệt cấp từ dưới lên",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Yếu đối xứng từ dưới lên, tê ngọn chi, đau thắt lưng",
+     "c": [
+      "hoi-chung-guillain-barre:ab52872",
+      "hoi-chung-guillain-barre:a6"
+     ]
+    },
+    {
+     "t": "Nặng nhất trong 24 giờ, hoặc còn tiến triển sau 4 tuần?",
+     "c": [
+      "hoi-chung-guillain-barre:ab52875"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ đến chẩn đoán khác",
+         "c": [
+          "hoi-chung-guillain-barre:ab52875"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bệnh sử, khám thần kinh; dịch não tủy, điện sinh lý",
+         "c": [
+          "hoi-chung-guillain-barre:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại trừ bại liệt, enterovirus, viêm não Nhật Bản, thiếu vitamin B1, B12",
+     "c": [
+      "hoi-chung-guillain-barre:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị hội chứng Guillain-Barré",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Rối loạn thần kinh thực vật, liệt hành não hoặc tiến triển nhanh?",
+     "c": [
+      "hoi-chung-guillain-barre:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị tại đơn vị hồi sức",
+         "c": [
+          "hoi-chung-guillain-barre:a9"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Điều trị hỗ trợ là nền tảng",
+         "c": [
+          "hoi-chung-guillain-barre:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thở nhanh, co kéo cơ hô hấp, ho yếu?",
+     "c": [
+      "hoi-chung-guillain-barre:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thở máy; tránh succinylcholin, không thông khí không xâm nhập",
+         "c": [
+          "hoi-chung-guillain-barre:a11",
+          "hoi-chung-guillain-barre:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "IVIG thường được ưu tiên; thay huyết tương hiệu quả ngang nhau",
+         "c": [
+          "hoi-chung-guillain-barre:a13",
+          "hoi-chung-guillain-barre:ab52877"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

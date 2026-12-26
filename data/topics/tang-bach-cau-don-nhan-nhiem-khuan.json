@@ -129,6 +129,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-bach-cau-don-nhan-nhiem-khuan:f1",
+   "section": "pathophysiology",
+   "text": "Tăng sản mô lympho",
+   "doc": "pmid-29261868",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-bach-cau-don-nhan-nhiem-khuan:f2",
+   "section": "pathophysiology",
+   "text": "Gan to, lách to",
+   "doc": "pmid-29261868",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-bach-cau-don-nhan-nhiem-khuan:f3",
+   "section": "pathophysiology",
+   "text": "Tiềm ẩn suốt đời trong tế bào B nhớ",
+   "doc": "pmid-29261868",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-bach-cau-don-nhan-nhiem-khuan:f4",
+   "section": "pathophysiology",
+   "text": "Tái hoạt động, lại thải virus ở hầu họng",
+   "doc": "pmid-29261868",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-bach-cau-don-nhan-nhiem-khuan:a4",
    "section": "pathophysiology",
    "text": "Virus nhiễm vào tế bào biểu mô vùng hầu họng, nhân lên và có ái lực đặc biệt với tế bào lympho B.",
@@ -247,5 +279,212 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus Epstein-Barr từ nước bọt tới tế bào lympho B",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiếp xúc với nước bọt có virus",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nhiễm tế bào biểu mô hầu họng, rồi tế bào lympho B",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Lan theo hệ bạch huyết, hoạt hóa tế bào T CD4+, CD8+",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng sản mô lympho",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sốt, hạch to, viêm họng – amidan",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:ab18680"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Gan to, lách to",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tắc đường thở trên, vỡ lách",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a16"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cell",
+     "t": "Tiềm ẩn suốt đời trong tế bào B nhớ",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:f3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tái hoạt động, lại thải virus ở hầu họng",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:f4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt, viêm họng, hạch to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hạch cổ to đối xứng; dưới 5 tuổi hay có ban, lách to",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a8",
+      "tang-bach-cau-don-nhan-nhiem-khuan:a9"
+     ]
+    },
+    {
+     "t": "Trẻ nhỏ hoặc trong tuần đầu?",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng thể dị ái thường âm tính giả",
+         "c": [
+          "tang-bach-cau-don-nhan-nhiem-khuan:a11"
+         ]
+        },
+        {
+         "t": "Kháng thể đặc hiệu EBV là lựa chọn hàng đầu",
+         "c": [
+          "tang-bach-cau-don-nhan-nhiem-khuan:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kháng thể đặc hiệu EBV",
+         "c": [
+          "tang-bach-cau-don-nhan-nhiem-khuan:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt liên cầu nhóm A, cytomegalovirus, HIV cấp, Toxoplasma, HHV-6",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a12"
+     ]
+    },
+    {
+     "t": "Điều trị hỗ trợ",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a13"
+     ]
+    },
+    {
+     "t": "Hạn chế hoạt động mạnh vì nguy cơ vỡ lách",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a15"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Không dùng corticosteroid thường quy",
+     "c": [
+      "tang-bach-cau-don-nhan-nhiem-khuan:a14"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

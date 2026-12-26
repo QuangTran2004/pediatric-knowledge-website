@@ -146,6 +146,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tac-le-dao-bam-sinh:f2",
+   "section": "pathophysiology",
+   "text": "Tạo lòng ống từ tuần 8, xong khi sinh",
+   "doc": "pmid-30422468",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tac-le-dao-bam-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Tạo lòng ống không hoàn toàn, còn màng ở van Hasner",
+   "doc": "pmid-30422468",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tac-le-dao-bam-sinh:f4",
+   "section": "pathophysiology",
+   "text": "Bình thường nước mắt qua điểm lệ, lệ quản, túi lệ rồi theo ống lệ mũi xuống mũi",
+   "doc": "pmid-30422468",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tac-le-dao-bam-sinh:f5",
+   "section": "pathophysiology",
+   "text": "Thời kỳ phôi thai: hình thành rãnh mũi – lệ",
+   "doc": "pmid-30422468",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tac-le-dao-bam-sinh:a8",
    "section": "procedure",
    "text": "Không khỏi lúc 6–10 tháng tuổi thì thông lệ đạo.",
@@ -315,7 +347,273 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Lệ đạo chưa thông ở đầu dưới",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Thời kỳ phôi thai: hình thành rãnh mũi – lệ",
+     "c": [
+      "tac-le-dao-bam-sinh:f5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tạo lòng ống từ tuần 8, xong khi sinh",
+     "c": [
+      "tac-le-dao-bam-sinh:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Tạo lòng ống không hoàn toàn, còn màng ở van Hasner",
+     "c": [
+      "tac-le-dao-bam-sinh:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nước mắt không xuống được mũi",
+     "c": [
+      "tac-le-dao-bam-sinh:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Chảy nước mắt, ghèn dính lông mi",
+     "c": [
+      "tac-le-dao-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Tụ cầu, phế cầu, Haemophilus influenzae trong túi lệ ứ đọng",
+     "c": [
+      "tac-le-dao-bam-sinh:a9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Viêm túi lệ cấp",
+     "c": [
+      "tac-le-dao-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm túi lệ mạn: ấn có mủ nhầy trào ra",
+     "c": [
+      "tac-le-dao-bam-sinh:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhỏ chảy nước mắt",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chảy nước mắt liên tục hoặc từng lúc, ghèn dính lông mi",
+     "c": [
+      "tac-le-dao-bam-sinh:a2"
+     ]
+    },
+    {
+     "t": "Vùng túi lệ sưng, nóng, đỏ?",
+     "c": [
+      "tac-le-dao-bam-sinh:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Viêm túi lệ cấp: có thể thành áp xe, dò mủ ra da",
+         "c": [
+          "tac-le-dao-bam-sinh:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Triệu chứng liên tục hay từng lúc?",
+         "c": [
+          "tac-le-dao-bam-sinh:a4",
+          "tac-le-dao-bam-sinh:a5"
+         ],
+         "if": [
+          {
+           "a": "Liên tục",
+           "c": [
+            "tac-le-dao-bam-sinh:a4"
+           ],
+           "then": [
+            {
+             "t": "Thường chỉ cần hỏi bệnh và khám",
+             "c": [
+              "tac-le-dao-bam-sinh:a4"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Từng lúc",
+           "c": [
+            "tac-le-dao-bam-sinh:a5"
+           ],
+           "then": [
+            {
+             "t": "Nghiệm pháp mất màu thuốc nhuộm",
+             "c": [
+              "tac-le-dao-bam-sinh:a5"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt viêm kết mạc, xước giác mạc, viêm màng bồ đào, glôcôm",
+     "c": [
+      "tac-le-dao-bam-sinh:a6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị tắc lệ đạo bẩm sinh",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có viêm túi lệ cấp?",
+     "c": [
+      "tac-le-dao-bam-sinh:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị nội khoa hết nhiễm trùng trước, sau đó mới phẫu thuật",
+         "c": [
+          "tac-le-dao-bam-sinh:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Day vùng túi lệ 2–3 lần mỗi ngày, lau sạch mi",
+         "c": [
+          "tac-le-dao-bam-sinh:a7"
+         ]
+        },
+        {
+         "t": "Khỏi trước 6–10 tháng tuổi?",
+         "c": [
+          "tac-le-dao-bam-sinh:a8"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Không cần thông lệ đạo",
+             "c": [
+              "tac-le-dao-bam-sinh:a8"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Thông lệ đạo",
+             "c": [
+              "tac-le-dao-bam-sinh:a8",
+              "tac-le-dao-bam-sinh:a14"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

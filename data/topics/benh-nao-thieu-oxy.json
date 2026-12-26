@@ -246,6 +246,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-nao-thieu-oxy:f6",
+   "section": "pathophysiology",
+   "text": "Ngừng tim, tổn thương mạch máu",
+   "doc": "pmid-30969655",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-nao-thieu-oxy:f7",
+   "section": "pathophysiology",
+   "text": "Ty thể hỏng, sinh gốc oxy tự do",
+   "doc": "pmid-30969655",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-nao-thieu-oxy:a1",
    "section": "pathophysiology",
    "text": "Khi máu lên não giảm, tế bào thiếu oxy và glucose, chuyển sang chuyển hóa yếm khí và giảm tạo ATP.",
@@ -430,7 +446,205 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chuỗi tổn thương tế bào não khi thiếu máu lên não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ngừng tim, tổn thương mạch máu",
+     "c": [
+      "benh-nao-thieu-oxy:f6"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào não thiếu oxy và glucose",
+     "c": [
+      "benh-nao-thieu-oxy:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Chuyển hóa yếm khí, giảm tạo ATP",
+     "c": [
+      "benh-nao-thieu-oxy:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Bơm natri – kali ngừng, lactat tăng",
+     "c": [
+      "benh-nao-thieu-oxy:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Natri rồi calci tràn vào tế bào",
+     "c": [
+      "benh-nao-thieu-oxy:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Ty thể hỏng, sinh gốc oxy tự do",
+     "c": [
+      "benh-nao-thieu-oxy:f7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tế bào não chết",
+     "c": [
+      "benh-nao-thieu-oxy:a2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Co giật, giật cơ, tàn tật vĩnh viễn",
+     "c": [
+      "benh-nao-thieu-oxy:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh nghi bệnh não thiếu oxy",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Apgar ≤ 5 lúc 5 và 10 phút, hoặc cần thông khí áp lực dương ≥ 10 phút?",
+     "c": [
+      "benh-nao-thieu-oxy:vn38_7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khí máu cuống rốn hoặc động mạch trong vòng 1 giờ: pH < 7,00 hoặc kiềm dư < -16 mmol/L",
+         "c": [
+          "benh-nao-thieu-oxy:vn38_23"
+         ]
+        },
+        {
+         "t": "Điều chỉnh tăng natri, hạ natri, hạ đường huyết trước khi kết luận",
+         "c": [
+          "benh-nao-thieu-oxy:a4"
+         ]
+        },
+        {
+         "t": "Tri giác theo Sarnat cải tiến?",
+         "c": [
+          "benh-nao-thieu-oxy:vn38_38"
+         ],
+         "if": [
+          {
+           "a": "Bứt rứt, kích thích",
+           "then": [
+            {
+             "t": "Nhẹ",
+             "c": [
+              "benh-nao-thieu-oxy:vn38_38"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Lừ đừ",
+           "then": [
+            {
+             "t": "Trung bình",
+             "c": [
+              "benh-nao-thieu-oxy:vn38_38"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Mê",
+           "then": [
+            {
+             "t": "Nặng",
+             "c": [
+              "benh-nao-thieu-oxy:vn38_38"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm rối loạn chuyển hóa: điện giải, chức năng gan, khí máu, hemoglobin",
+         "c": [
+          "benh-nao-thieu-oxy:a3"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -113,6 +113,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xoan-ruot-do-ruot-quay-bat-toan:f1",
+   "section": "pathophysiology",
+   "text": "Ruột giữa không quay đủ 270° và không được cố định",
+   "doc": "pmid-32809723",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xoan-ruot-do-ruot-quay-bat-toan:f2",
+   "section": "pathophysiology",
+   "text": "Gốc mạc treo hẹp",
+   "doc": "pmid-32809723",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xoan-ruot-do-ruot-quay-bat-toan:a2",
    "section": "pathophysiology",
    "text": "Khi xoắn, ruột quay quanh cuống mạc treo hẹp gây tắc ruột và giảm tưới máu.",
@@ -178,6 +194,14 @@
    "text": "Phân biệt với tắc tá tràng bẩm sinh, viêm ruột hoại tử, nhiễm khuẩn huyết sơ sinh và trào ngược.",
    "doc": "pmid-28722991",
    "locator": "Differential Diagnosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xoan-ruot-do-ruot-quay-bat-toan:f3",
+   "section": "pathophysiology",
+   "text": "Dây chằng Ladd vắt qua tá tràng",
+   "doc": "pmid-28722991",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -264,5 +288,236 @@
    "to": 416
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ ruột quay bất toàn tới xoắn ruột và hoại tử",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ruột giữa không quay đủ 270° và không được cố định",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Gốc mạc treo hẹp",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Dây chằng Ladd vắt qua tá tràng",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Ruột xoắn quanh cuống mạc treo",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tĩnh mạch bị cản trước, sau đó động mạch",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Nôn dịch mật tái đi tái lại",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:vn43_68"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đi ngoài ra máu",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Hoại tử phần lớn ruột non",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nôn dịch mật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nôn dịch mật là tắc ruột cho đến khi loại trừ được: hội chẩn ngoại khẩn",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:rkvom0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bụng chướng, đề kháng rõ, sốc hoặc phân máu?",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:vn43_71",
+      "xoan-ruot-do-ruot-quay-bat-toan:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Mổ ngay quan trọng hơn chẩn đoán hình ảnh",
+         "c": [
+          "xoan-ruot-do-ruot-quay-bat-toan:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Siêu âm bụng: tìm dấu xoáy nước, độ nhạy 88–97%",
+         "c": [
+          "xoan-ruot-do-ruot-quay-bat-toan:a7",
+          "xoan-ruot-do-ruot-quay-bat-toan:vn43_73"
+         ]
+        },
+        {
+         "t": "Manh tràng ở vị trí bình thường không loại trừ bệnh",
+         "c": [
+          "xoan-ruot-do-ruot-quay-bat-toan:a8"
+         ]
+        },
+        {
+         "t": "Phân biệt tắc tá tràng, viêm ruột hoại tử, nhiễm khuẩn huyết",
+         "c": [
+          "xoan-ruot-do-ruot-quay-bat-toan:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí xoắn ruột do ruột quay bất toàn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bảo vệ đường thở, ống thông dạ dày, bù dịch, kháng sinh phổ rộng",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:a11"
+     ]
+    },
+    {
+     "t": "Viêm phúc mạc hoặc sốc?",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hội chẩn ngoại và mổ ngay",
+         "c": [
+          "xoan-ruot-do-ruot-quay-bat-toan:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hội chẩn ngoại khẩn",
+         "c": [
+          "xoan-ruot-do-ruot-quay-bat-toan:rkvom0"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tháo xoắn ngược chiều kim đồng hồ, phẫu thuật Ladd",
+     "c": [
+      "xoan-ruot-do-ruot-quay-bat-toan:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

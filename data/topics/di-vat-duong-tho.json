@@ -199,6 +199,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "di-vat-duong-tho:f1",
+   "section": "pathophysiology",
+   "text": "Dị vật mắc giữa họng và phế quản",
+   "doc": "pmid-31985979",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-vat-duong-tho:f2",
+   "section": "pathophysiology",
+   "text": "Dòng khí xoáy qua chỗ hẹp",
+   "doc": "pmid-31985979",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-vat-duong-tho:f3",
+   "section": "pathophysiology",
+   "text": "Sức ho tống dị vật giảm dần",
+   "doc": "pmid-31985979",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "di-vat-duong-tho:a3",
    "section": "pathophysiology",
    "text": "Đường thở hẹp của trẻ làm các cơ chế bảo vệ kém hiệu quả.",
@@ -525,7 +549,153 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Điều gì xảy ra khi dị vật chặn đường thở",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đường thở trẻ hẹp, cơ chế bảo vệ kém",
+     "c": [
+      "di-vat-duong-tho:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Dị vật mắc giữa họng và phế quản",
+     "c": [
+      "di-vat-duong-tho:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tắc một phần: khí vẫn qua",
+     "c": [
+      "di-vat-duong-tho:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tắc hoàn toàn",
+     "c": [
+      "di-vat-duong-tho:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Dòng khí xoáy qua chỗ hẹp",
+     "c": [
+      "di-vat-duong-tho:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Ho, thở rít, khò khè đột ngột",
+     "c": [
+      "di-vat-duong-tho:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Co thắt, phù nề nặng dần",
+     "c": [
+      "di-vat-duong-tho:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Thiếu oxy, ngừng thở, tổn thương não",
+     "c": [
+      "di-vat-duong-tho:a16"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Dị vật bỏ quên: xẹp phổi, viêm phổi, giãn phế quản",
+     "c": [
+      "di-vat-duong-tho:a17"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Sức ho tống dị vật giảm dần",
+     "c": [
+      "di-vat-duong-tho:f3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "up"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "d",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

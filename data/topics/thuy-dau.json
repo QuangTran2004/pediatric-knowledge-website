@@ -327,6 +327,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thuy-dau:f1",
+   "section": "pathophysiology",
+   "text": "Virus tồn tại tiềm ẩn sau lần nhiễm đầu",
+   "doc": "pmid-28846365",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thuy-dau:f2",
+   "section": "pathophysiology",
+   "text": "IgG tồn tại suốt đời, miễn dịch tế bào hạn chế thời gian bệnh",
+   "doc": "pmid-28846365",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thuy-dau:a2",
    "section": "pathophysiology",
    "text": "Virus vào qua đường hô hấp trên hoặc kết mạc.",
@@ -656,7 +672,223 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai đợt virus vào máu trong bệnh thủy đậu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus varicella-zoster vào qua đường hô hấp trên, kết mạc",
+     "c": [
+      "thuy-dau:a1",
+      "thuy-dau:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Nhân lên ở hạch vùng 2–4 ngày",
+     "c": [
+      "thuy-dau:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Vào máu lần đầu, tới lách và gan",
+     "c": [
+      "thuy-dau:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Vào máu lần hai, khoảng một tuần sau, tới da và nội tạng",
+     "c": [
+      "thuy-dau:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Ban dát sẩn thành phỏng nước",
+     "c": [
+      "thuy-dau:rash.byt"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Virus tồn tại tiềm ẩn sau lần nhiễm đầu",
+     "c": [
+      "thuy-dau:f1"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "IgG tồn tại suốt đời, miễn dịch tế bào hạn chế thời gian bệnh",
+     "c": [
+      "thuy-dau:f2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bội nhiễm da do tụ cầu, liên cầu",
+     "c": [
+      "thuy-dau:comp.byt"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Rối loạn tiểu não, viêm màng não",
+     "c": [
+      "thuy-dau:comp.byt"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có ban phỏng nước",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ban phỏng nước phân bố thế nào?",
+     "c": [
+      "thuy-dau:crit.byt",
+      "thuy-dau:ddx.byt"
+     ],
+     "if": [
+      {
+       "a": "Nhiều lứa tuổi, rải rác toàn thân, có tiếp xúc với người bệnh",
+       "c": [
+        "thuy-dau:crit.byt"
+       ],
+       "then": [
+        {
+         "t": "Thủy đậu: không cần xét nghiệm khẳng định",
+         "c": [
+          "thuy-dau:crit.byt"
+         ]
+        },
+        {
+         "t": "Sơ sinh hoặc suy giảm miễn dịch?",
+         "c": [
+          "thuy-dau:crit.rch"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "PCR dịch phỏng nước có thể giúp xác định",
+             "c": [
+              "thuy-dau:crit.rch"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Hạ sốt bằng paracetamol; tránh aspirin, ibuprofen",
+             "c": [
+              "thuy-dau:asp.byt",
+              "thuy-dau:nsaid.rch"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ban nhỏ, tập trung ở tay, chân, mông, có ở lòng bàn tay và bàn chân",
+       "c": [
+        "thuy-dau:ddx.byt"
+       ],
+       "then": [
+        {
+         "t": "Tay chân miệng",
+         "c": [
+          "thuy-dau:ddx.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tập trung quanh các hốc tự nhiên",
+       "c": [
+        "thuy-dau:ddx.byt"
+       ],
+       "then": [
+        {
+         "t": "Herpes simplex",
+         "c": [
+          "thuy-dau:ddx.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

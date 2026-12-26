@@ -636,5 +636,66 @@
    "to": 416
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh nôn trong ngày đầu",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nôn sau lần cho ăn đầu tiên, có hoặc không có mật",
+     "c": [
+      "tac-ta-trang-bam-sinh:ab19810"
+     ]
+    },
+    {
+     "t": "Chụp X-quang bụng không chuẩn bị",
+     "c": [
+      "tac-ta-trang-bam-sinh:ab19813"
+     ]
+    },
+    {
+     "t": "Hình bóng đôi, ít hơi trong hỗng tràng?",
+     "c": [
+      "tac-ta-trang-bam-sinh:vn43_67"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tắc tá tràng: hút dạ dày giảm áp, sau đó phẫu thuật",
+         "c": [
+          "tac-ta-trang-bam-sinh:vn43_67",
+          "tac-ta-trang-bam-sinh:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt xoắn ruột trên nền ruột quay bất toàn",
+         "c": [
+          "tac-ta-trang-bam-sinh:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nôn nhiều: nhiễm kiềm giảm clo, giảm kali",
+     "c": [
+      "tac-ta-trang-bam-sinh:a6"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

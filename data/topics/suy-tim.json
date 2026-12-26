@@ -208,6 +208,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "suy-tim:f8",
+   "section": "pathophysiology",
+   "text": "Cung lượng tim giảm",
+   "doc": "pmid-28613623",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:f9",
+   "section": "pathophysiology",
+   "text": "Tăng adrenalin, noradrenalin, endothelin, vasopressin",
+   "doc": "pmid-28613623",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:f10",
+   "section": "pathophysiology",
+   "text": "Co mạch, tăng hậu gánh",
+   "doc": "pmid-28613623",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:f11",
+   "section": "pathophysiology",
+   "text": "Giữ natri, giữ nước",
+   "doc": "pmid-28613623",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:f12",
+   "section": "pathophysiology",
+   "text": "Tăng calci trong tế bào cơ tim: co bóp mạnh, khó giãn",
+   "doc": "pmid-28613623",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:f13",
+   "section": "pathophysiology",
+   "text": "Cơ tim cần nhiều oxy hơn",
+   "doc": "pmid-28613623",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-tim:f14",
+   "section": "pathophysiology",
+   "text": "Tế bào cơ tim chết theo chương trình",
+   "doc": "pmid-28613623",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "suy-tim:a4",
    "section": "pathophysiology",
    "text": "Giai đoạn đầu, các cơ chế bù trừ giúp duy trì cung lượng tim.",
@@ -469,7 +525,255 @@
      "tone": "refer"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng xoắn bù trừ và mất bù trong suy tim",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bệnh van tim, viêm cơ tim, bệnh gen, thiếu máu cục bộ",
+     "c": [
+      "suy-tim:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Cung lượng tim giảm",
+     "c": [
+      "suy-tim:f8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tăng adrenalin, noradrenalin, endothelin, vasopressin",
+     "c": [
+      "suy-tim:f9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Hệ renin – angiotensin – aldosteron hoạt hóa",
+     "c": [
+      "suy-tim:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Co mạch, tăng hậu gánh",
+     "c": [
+      "suy-tim:f10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giữ natri, giữ nước",
+     "c": [
+      "suy-tim:f11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Tăng calci trong tế bào cơ tim: co bóp mạnh, khó giãn",
+     "c": [
+      "suy-tim:f12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Cơ tim cần nhiều oxy hơn",
+     "c": [
+      "suy-tim:f13"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cell",
+     "t": "Tế bào cơ tim chết theo chương trình",
+     "c": [
+      "suy-tim:f14"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Cơ tim phì đại",
+     "c": [
+      "suy-tim:a6"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "Tim nhanh, thở nhanh, gan to, ran phổi",
+     "c": [
+      "suy-tim:f6"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Rối loạn nhịp, đột tử, huyết khối",
+     "c": [
+      "suy-tim:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "b",
+     "how": "up",
+     "back": true
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra suy tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tim nhanh, thở nhanh, gan to, tĩnh mạch cổ nổi, ran phổi",
+     "c": [
+      "suy-tim:f6"
+     ]
+    },
+    {
+     "t": "Nhóm dấu hiệu nào nổi bật?",
+     "c": [
+      "suy-tim:vn32",
+      "suy-tim:vn33",
+      "suy-tim:vn34"
+     ],
+     "if": [
+      {
+       "a": "Ứ trệ tuần hoàn hệ thống",
+       "then": [
+        {
+         "t": "Gan to, phù, tĩnh mạch cổ nổi, khó thở phải ngồi",
+         "c": [
+          "suy-tim:vn32"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Phù phổi",
+       "then": [
+        {
+         "t": "Khó thở, ho, ran phổi, khạc bọt hồng",
+         "c": [
+          "suy-tim:vn33"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Giảm tưới máu",
+       "c": [
+        "suy-tim:a7"
+       ],
+       "then": [
+        {
+         "t": "Da xanh, tím tái, tụt huyết áp: dấu hiệu nặng",
+         "c": [
+          "suy-tim:vn34"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Công thức máu, sắt, chức năng thận và gan",
+     "c": [
+      "suy-tim:a8"
+     ]
+    },
+    {
+     "t": "Phân biệt suy thận, suy hô hấp cấp, hội chứng thận hư, xơ gan",
+     "c": [
+      "suy-tim:a9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

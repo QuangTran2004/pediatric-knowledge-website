@@ -195,5 +195,67 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ ho kéo dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi ho khan hay có đờm, khói thuốc, thuốc lá điện tử",
+     "c": [
+      "ho-keo-dai:a4",
+      "ho-keo-dai:a5"
+     ]
+    },
+    {
+     "t": "Ho hằng ngày trên 4 tuần?",
+     "c": [
+      "ho-keo-dai:rkcou2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khám, X-quang ngực, đo chức năng hô hấp nếu trẻ làm được",
+         "c": [
+          "ho-keo-dai:rkcou2"
+         ]
+        },
+        {
+         "t": "Nghi hen dạng ho: thử nghiệm kích thích phế quản",
+         "c": [
+          "ho-keo-dai:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trẻ khỏe hiếm khi cần xét nghiệm hay điều trị",
+         "c": [
+          "ho-keo-dai:rkcou1"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghĩ tới hít sặc mạn tính, dị vật đường thở, suy tim, bệnh thần kinh cơ",
+     "c": [
+      "ho-keo-dai:a7"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

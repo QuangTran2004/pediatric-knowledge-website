@@ -448,7 +448,118 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kênh natri mở kéo dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mọi phần của cây ô đầu, nhiều nhất ở rễ củ",
+     "c": [
+      "ngo-doc-aconitin:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kênh natri mở kéo dài, chậm tái cực",
+     "c": [
+      "ngo-doc-aconitin:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thần kinh",
+     "c": [
+      "ngo-doc-aconitin:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tim mạch",
+     "c": [
+      "ngo-doc-aconitin:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tiêu hóa",
+     "c": [
+      "ngo-doc-aconitin:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tê miệng, lưỡi, đầu chi, mất cảm giác toàn thân",
+     "c": [
+      "ngo-doc-aconitin:a7",
+      "ngo-doc-aconitin:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Buồn nôn, nôn, tiêu chảy",
+     "c": [
+      "ngo-doc-aconitin:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Loạn nhịp đa dạng, nhịp nhanh thất, xoắn đỉnh",
+     "c": [
+      "ngo-doc-aconitin:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

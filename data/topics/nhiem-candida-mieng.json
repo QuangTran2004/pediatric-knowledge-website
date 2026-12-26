@@ -129,6 +129,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-candida-mieng:f7",
+   "section": "pathophysiology",
+   "text": "Trẻ có thể nhiễm nấm từ vú có nấm khi bú mẹ",
+   "doc": "pmid-31424866",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:f8",
+   "section": "pathophysiology",
+   "text": "Kháng sinh, corticosteroid, suy dinh dưỡng, đái tháo đường",
+   "doc": "pmid-31424866",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:f9",
+   "section": "pathophysiology",
+   "text": "Ở người khỏe mạnh, hệ miễn dịch và vi khuẩn thường trú ức chế nấm phát triển",
+   "doc": "pmid-31424866",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:f10",
+   "section": "pathophysiology",
+   "text": "Nấm phát triển quá mức, tạo giả mạc",
+   "doc": "pmid-31424866",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-candida-mieng:f11",
+   "section": "pathophysiology",
+   "text": "Lan xuống đường tiêu hóa, viêm da vùng tã do Candida",
+   "doc": "pmid-31424866",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-candida-mieng:a2",
    "section": "pathophysiology",
    "text": "Nấm gây bệnh khi miễn dịch của cơ thể suy giảm.",
@@ -317,7 +357,106 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao Candida phát triển ở miệng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Sơ sinh nhiễm qua đường sinh dục của mẹ hoặc khi bú",
+     "c": [
+      "nhiem-candida-mieng:a3",
+      "nhiem-candida-mieng:f7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Kháng sinh, corticosteroid, suy dinh dưỡng, đái tháo đường",
+     "c": [
+      "nhiem-candida-mieng:f8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Miễn dịch và hệ vi khuẩn thường trú không còn kìm được nấm",
+     "c": [
+      "nhiem-candida-mieng:a2",
+      "nhiem-candida-mieng:f9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Nấm phát triển quá mức, tạo giả mạc",
+     "c": [
+      "nhiem-candida-mieng:f10"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đốm giả mạc trắng trên nền niêm mạc đỏ",
+     "c": [
+      "nhiem-candida-mieng:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Lan xuống đường tiêu hóa, viêm da vùng tã do Candida",
+     "c": [
+      "nhiem-candida-mieng:f11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy giảm miễn dịch: lan xuống họng, khó nuốt, suy hô hấp",
+     "c": [
+      "nhiem-candida-mieng:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

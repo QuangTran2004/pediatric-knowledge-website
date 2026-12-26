@@ -1090,6 +1090,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "phenylketon-nieu:f1",
+   "section": "pathophysiology",
+   "text": "Thiếu phenylalanin hydroxylase ở gan",
+   "doc": "pmid-30570999",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phenylketon-nieu:f2",
+   "section": "pathophysiology",
+   "text": "Giảm dopamin, serotonin trong não",
+   "doc": "pmid-30570999",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "phenylketon-nieu:a5",
    "section": "pathophysiology",
    "text": "Thiếu enzym làm phenylalanin và các chất chuyển hóa độc tích tụ trong máu và não.",
@@ -1455,5 +1471,242 @@
    "to": 143
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "sang-loc",
+   "kind": "DIAGNOSIS",
+   "title": "Sàng lọc và khẳng định phenylketon niệu",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lấy máu gót chân lúc 24–48 giờ tuổi",
+     "c": [
+      "phenylketon-nieu:a10"
+     ]
+    },
+    {
+     "t": "Kết quả dương tính?",
+     "c": [
+      "phenylketon-nieu:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xác định ngay: acid amin huyết tương, xét nghiệm gen",
+         "c": [
+          "phenylketon-nieu:a11",
+          "phenylketon-nieu:ab16777"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Trẻ đẻ non có thể tăng thoáng qua",
+         "c": [
+          "phenylketon-nieu:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không điều trị, bệnh gây chậm phát triển rõ lúc 6–12 tháng",
+         "c": [
+          "phenylketon-nieu:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị suốt đời",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phenylalanin chưa điều trị trên 360 µmol/L?",
+     "c": [
+      "phenylketon-nieu:ab16778"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ăn hạn chế phenylalanin suốt đời",
+         "c": [
+          "phenylketon-nieu:ab16778"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Mục tiêu suốt đời là 120–360 µmol/L",
+         "c": [
+          "phenylketon-nieu:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh thịt, cá, trứng, sữa, đậu nành, các loại hạt, aspartam",
+     "c": [
+      "phenylketon-nieu:a14",
+      "phenylketon-nieu:ab167715"
+     ]
+    },
+    {
+     "t": "Bú mẹ vẫn kiểm soát chuyển hóa tốt",
+     "c": [
+      "phenylketon-nieu:a15"
+     ],
+     "tone": "ok"
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ thiếu enzym tới tổn thương não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến thể ở cả hai alen gen PAH",
+     "c": [
+      "phenylketon-nieu:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu phenylalanin hydroxylase ở gan",
+     "c": [
+      "phenylketon-nieu:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phenylalanin và chất chuyển hóa độc tích tụ trong máu và não",
+     "c": [
+      "phenylketon-nieu:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu tyrosin, catecholamin và melanin",
+     "c": [
+      "phenylketon-nieu:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Phenylalanin qua hàng rào máu não, cản tyrosin và tryptophan",
+     "c": [
+      "phenylketon-nieu:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Giảm dopamin, serotonin trong não",
+     "c": [
+      "phenylketon-nieu:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Mùi mốc ở da hoặc nước tiểu, kích thích, co giật",
+     "c": [
+      "phenylketon-nieu:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Chậm phát triển rõ lúc 6–12 tháng",
+     "c": [
+      "phenylketon-nieu:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Khuyết tật trí tuệ không hồi phục",
+     "c": [
+      "phenylketon-nieu:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

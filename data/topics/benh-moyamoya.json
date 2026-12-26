@@ -400,5 +400,74 @@
    "en": "DIAPH1"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận và điều trị moyamoya",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơn thiếu máu não thoáng qua hoặc nhồi máu não ở trẻ em",
+     "c": [
+      "benh-moyamoya:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chụp mạch: hẹp các nhánh của động mạch cảnh trong",
+     "c": [
+      "benh-moyamoya:a13"
+     ]
+    },
+    {
+     "t": "Phân biệt viêm mạch não, tắc mạch lớn",
+     "c": [
+      "benh-moyamoya:a8"
+     ]
+    },
+    {
+     "t": "Hướng điều trị?",
+     "c": [
+      "benh-moyamoya:a9",
+      "benh-moyamoya:ab10765"
+     ],
+     "if": [
+      {
+       "a": "Nội khoa",
+       "then": [
+        {
+         "t": "Chỉ dự phòng thứ phát, không ngăn bệnh tiến triển",
+         "c": [
+          "benh-moyamoya:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Phẫu thuật tái tưới máu",
+       "then": [
+        {
+         "t": "Điều trị chính cho cả thể thiếu máu và xuất huyết",
+         "c": [
+          "benh-moyamoya:ab10765"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Gây mê: giữ CO₂, huyết áp, thể tích, thân nhiệt bình thường",
+     "c": [
+      "benh-moyamoya:a10"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

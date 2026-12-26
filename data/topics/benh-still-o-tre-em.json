@@ -219,5 +219,66 @@
    "to": 79
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt kéo dài có ban dễ phai",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt trên 2 tuần, một hoặc hai cơn mỗi ngày",
+     "c": [
+      "benh-still-o-tre-em:vnhc_17_18"
+     ]
+    },
+    {
+     "t": "Ban rõ khi sốt, mờ khi hết sốt",
+     "c": [
+      "benh-still-o-tre-em:vnhc_23_26"
+     ]
+    },
+    {
+     "t": "Đã loại trừ nhiễm khuẩn huyết, Kawasaki, lupus, bạch cầu cấp?",
+     "c": [
+      "benh-still-o-tre-em:vnhc_4",
+      "benh-still-o-tre-em:a6"
+     ],
+     "if": [
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Không có xét nghiệm nào đặc hiệu",
+         "c": [
+          "benh-still-o-tre-em:a4"
+         ]
+        },
+        {
+         "t": "Siêu âm tim: viêm cơ tim có thể không triệu chứng",
+         "c": [
+          "benh-still-o-tre-em:vnhc_34"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Công thức máu, máu lắng, CRP, kháng thể kháng nhân",
+         "c": [
+          "benh-still-o-tre-em:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

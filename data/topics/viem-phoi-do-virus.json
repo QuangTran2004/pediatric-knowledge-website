@@ -118,6 +118,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-phoi-do-virus:f1",
+   "section": "pathophysiology",
+   "text": "Lympho bào, sau đó bạch cầu trung tính kéo tới, giải phóng fibrin",
+   "doc": "pmid-30020658",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-do-virus:f2",
+   "section": "pathophysiology",
+   "text": "Tế bào CD4, CD8 gây tăng tính thấm thành mạch",
+   "doc": "pmid-30020658",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-phoi-do-virus:a1",
    "section": "pathophysiology",
    "text": "Virus gây rối loạn trao đổi khí ở phế nang do viêm.",
@@ -238,5 +254,189 @@
    "to": 261
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus tấn công tế bào phế nang",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "RSV, cúm vào phổi trực tiếp; sởi lan từ đường hô hấp trên; hoặc theo đường máu",
+     "c": [
+      "viem-phoi-do-virus:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào phế nang bị tổn thương",
+     "c": [
+      "viem-phoi-do-virus:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Lympho bào, sau đó bạch cầu trung tính kéo tới, giải phóng fibrin",
+     "c": [
+      "viem-phoi-do-virus:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào CD4, CD8 gây tăng tính thấm thành mạch",
+     "c": [
+      "viem-phoi-do-virus:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Viêm, phù, chảy máu vi thể",
+     "c": [
+      "viem-phoi-do-virus:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Rối loạn trao đổi khí",
+     "c": [
+      "viem-phoi-do-virus:a1"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Viêm long vài ngày, sốt không cao, không có đờm mủ",
+     "c": [
+      "viem-phoi-do-virus:vn8",
+      "viem-phoi-do-virus:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bội nhiễm vi khuẩn, suy hô hấp cấp",
+     "c": [
+      "viem-phoi-do-virus:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí viêm phổi nghi do virus",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khởi phát từ từ, sốt không cao, không đờm mủ",
+     "c": [
+      "viem-phoi-do-virus:a4"
+     ]
+    },
+    {
+     "t": "Không dấu hiệu nào phân biệt chắc chắn với viêm phổi do vi khuẩn",
+     "c": [
+      "viem-phoi-do-virus:a6"
+     ]
+    },
+    {
+     "t": "Có suy hô hấp?",
+     "c": [
+      "viem-phoi-do-virus:vn34"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hỗ trợ hô hấp kịp thời theo mức độ",
+         "c": [
+          "viem-phoi-do-virus:vn34"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghỉ ngơi, bù dịch, dinh dưỡng; nhỏ nước muối sinh lý trước khi ăn, bú, ngủ",
+         "c": [
+          "viem-phoi-do-virus:a7",
+          "viem-phoi-do-virus:vn37"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đánh giá bội nhiễm vi khuẩn; thuốc kháng virus khi có chỉ định",
+     "c": [
+      "viem-phoi-do-virus:a8"
+     ]
+    },
+    {
+     "t": "Ribavirin không dùng thường quy",
+     "c": [
+      "viem-phoi-do-virus:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

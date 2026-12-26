@@ -281,5 +281,130 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có ban dạng giấy nhám",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ban dát sẩn sờ như giấy nhám, mất khi ấn, kèm lưỡi dâu tây hoặc vạch Pastia?",
+     "c": [
+      "tinh-hong-nhiet:a5",
+      "tinh-hong-nhiet:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kèm viêm họng: xét nghiệm và điều trị ngay",
+         "c": [
+          "tinh-hong-nhiet:a10"
+         ]
+        },
+        {
+         "t": "Ngoáy họng nuôi cấy là tiêu chuẩn vàng",
+         "c": [
+          "tinh-hong-nhiet:a7"
+         ]
+        },
+        {
+         "t": "Test nhanh: độ nhạy khoảng 85%, độ đặc hiệu 95%",
+         "c": [
+          "tinh-hong-nhiet:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ban đỏ khu trú ở nếp gấp",
+       "c": [
+        "tinh-hong-nhiet:a16"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới bong vảy da do tụ cầu",
+         "c": [
+          "tinh-hong-nhiet:a16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Viêm kết mạc, ho, chảy mũi hoặc tiêu chảy",
+       "c": [
+        "tinh-hong-nhiet:a9"
+       ],
+       "then": [
+        {
+         "t": "Gợi ý nguyên nhân do virus",
+         "c": [
+          "tinh-hong-nhiet:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị tinh hồng nhiệt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có nhiễm trùng nặng: viêm cân mạc hoại tử, sốc nhiễm độc?",
+     "c": [
+      "tinh-hong-nhiet:a12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng sinh phổ rộng",
+         "c": [
+          "tinh-hong-nhiet:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kháng sinh thích hợp như penicillin V ngay, đủ 10 ngày",
+         "c": [
+          "tinh-hong-nhiet:a17",
+          "tinh-hong-nhiet:a11"
+         ]
+        },
+        {
+         "t": "Macrolid gây nhiều tác dụng không mong muốn hơn penicillin",
+         "c": [
+          "tinh-hong-nhiet:a18"
+         ]
+        },
+        {
+         "t": "Hết sốt 24 giờ sau khi điều trị: sinh hoạt bình thường",
+         "c": [
+          "tinh-hong-nhiet:a13"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

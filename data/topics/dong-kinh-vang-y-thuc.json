@@ -482,5 +482,223 @@
    "en": "CACNA1H"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có cơn nhìn chằm chằm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điện não đồ: gai – sóng toàn thể 3 Hz",
+     "c": [
+      "dong-kinh-vang-y-thuc:a10",
+      "dong-kinh-vang-y-thuc:ab30420"
+     ]
+    },
+    {
+     "t": "Tuổi khởi phát?",
+     "c": [
+      "dong-kinh-vang-y-thuc:a7",
+      "dong-kinh-vang-y-thuc:a6",
+      "dong-kinh-vang-y-thuc:a9"
+     ],
+     "if": [
+      {
+       "a": "Trước 4 tuổi",
+       "c": [
+        "dong-kinh-vang-y-thuc:a7"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới thiếu GLUT1",
+         "c": [
+          "dong-kinh-vang-y-thuc:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "4–10 tuổi",
+       "c": [
+        "dong-kinh-vang-y-thuc:a6"
+       ],
+       "then": [
+        {
+         "t": "Thể trẻ em",
+         "c": [
+          "dong-kinh-vang-y-thuc:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thiếu niên",
+       "c": [
+        "dong-kinh-vang-y-thuc:a9"
+       ],
+       "then": [
+        {
+         "t": "Cơn thưa hơn, đa số có thêm cơn co cứng – co giật",
+         "c": [
+          "dong-kinh-vang-y-thuc:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn thuốc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có cơn co cứng – co giật toàn thể?",
+     "c": [
+      "dong-kinh-vang-y-thuc:a19",
+      "dong-kinh-vang-y-thuc:a14"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ethosuximid là lựa chọn đầu tay",
+         "c": [
+          "dong-kinh-vang-y-thuc:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chọn valproat: ethosuximid không có tác dụng với cơn này",
+         "c": [
+          "dong-kinh-vang-y-thuc:a19",
+          "dong-kinh-vang-y-thuc:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phenytoin, carbamazepin, gabapentin, vigabatrin có thể làm nặng cơn",
+     "c": [
+      "dong-kinh-vang-y-thuc:a15"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mạch vỏ não – đồi thị trong cơn vắng ý thức",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Yếu tố di truyền, đa gen",
+     "c": [
+      "dong-kinh-vang-y-thuc:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kênh calci typ T, gen CACNA1H",
+     "c": [
+      "dong-kinh-vang-y-thuc:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Mạch vỏ não – đồi thị – vỏ não",
+     "c": [
+      "dong-kinh-vang-y-thuc:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Gai – sóng toàn thể 3 Hz trên điện não đồ",
+     "c": [
+      "dong-kinh-vang-y-thuc:ab30420"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Cơn ngắn ngừng hoạt động",
+     "c": [
+      "dong-kinh-vang-y-thuc:ab30420"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Rung giật mi mắt đều 3 Hz",
+     "c": [
+      "dong-kinh-vang-y-thuc:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Giảm chú ý, ảnh hưởng học tập",
+     "c": [
+      "dong-kinh-vang-y-thuc:ab30426",
+      "dong-kinh-vang-y-thuc:ab30427"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

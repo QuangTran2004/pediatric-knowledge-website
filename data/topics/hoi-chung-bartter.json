@@ -218,6 +218,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-bartter:f1",
+   "section": "pathophysiology",
+   "text": "Tăng thải kali và ion hydro ở ống lượn xa",
+   "doc": "pmid-28723048",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-bartter:f2",
+   "section": "pathophysiology",
+   "text": "Mất calci qua nước tiểu",
+   "doc": "pmid-28723048",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-bartter:f3",
+   "section": "pathophysiology",
+   "text": "Vôi hóa thận",
+   "doc": "pmid-28723048",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-bartter:a4",
    "section": "pathophysiology",
    "text": "Thận không tái hấp thu được natri và clorid ở nhánh lên dày quai Henle, làm mất muối và nước.",
@@ -384,5 +408,211 @@
    "frequency": "Very frequent (99-80%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ hạ kali máu và nhiễm kiềm chuyển hóa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chậm lớn, đái nhiều, uống nhiều, chuột rút; mẹ đa ối",
+     "c": [
+      "hoi-chung-bartter:a7",
+      "hoi-chung-bartter:a10"
+     ]
+    },
+    {
+     "t": "Renin, aldosteron tăng; nước tiểu thải nhiều natri, kali",
+     "c": [
+      "hoi-chung-bartter:a11",
+      "hoi-chung-bartter:a12"
+     ]
+    },
+    {
+     "t": "Có nôn, lạm dụng lợi tiểu hoặc tiêu chảy?",
+     "c": [
+      "hoi-chung-bartter:a13",
+      "hoi-chung-bartter:a21"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nguyên nhân khác gây hạ kali kèm kiềm",
+         "c": [
+          "hoi-chung-bartter:a13",
+          "hoi-chung-bartter:a21"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghĩ tới hội chứng Bartter hoặc Gitelman",
+         "c": [
+          "hoi-chung-bartter:a2",
+          "hoi-chung-bartter:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bù kali đường uống để đưa kali máu về bình thường",
+     "c": [
+      "hoi-chung-bartter:a14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất muối ở quai Henle",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rối loạn NKCC2 hoặc kênh kali ROMK",
+     "c": [
+      "hoi-chung-bartter:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Không tái hấp thu được natri, clorid ở nhánh lên dày",
+     "c": [
+      "hoi-chung-bartter:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Mất muối và nước",
+     "c": [
+      "hoi-chung-bartter:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hoạt hóa renin – angiotensin – aldosteron",
+     "c": [
+      "hoi-chung-bartter:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tăng thải kali và ion hydro ở ống lượn xa",
+     "c": [
+      "hoi-chung-bartter:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Mất calci qua nước tiểu",
+     "c": [
+      "hoi-chung-bartter:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Hạ kali máu, nhiễm kiềm chuyển hóa",
+     "c": [
+      "hoi-chung-bartter:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đái nhiều, uống nhiều, chuột rút, táo bón",
+     "c": [
+      "hoi-chung-bartter:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Chậm lớn",
+     "c": [
+      "hoi-chung-bartter:a7",
+      "hoi-chung-bartter:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Vôi hóa thận",
+     "c": [
+      "hoi-chung-bartter:f3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -276,5 +276,99 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Tiếp cận trẻ rối loạn nhịp tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá huyết động trước hết",
+     "c": [
+      "roi-loan-nhip-tim:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Điện tâm đồ là bước đầu tiên; hỏi thuốc đang dùng",
+     "c": [
+      "roi-loan-nhip-tim:a13",
+      "roi-loan-nhip-tim:a16"
+     ]
+    },
+    {
+     "t": "Tụt huyết áp, khó thở, đau ngực, sốc hoặc rối loạn ý thức?",
+     "c": [
+      "roi-loan-nhip-tim:a18"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không ổn định: sốc điện chuyển nhịp khẩn",
+         "c": [
+          "roi-loan-nhip-tim:a18"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nhịp nhanh trên thất?",
+         "c": [
+          "roi-loan-nhip-tim:a19",
+          "roi-loan-nhip-tim:a10"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nghiệm pháp kích thích phế vị",
+             "c": [
+              "roi-loan-nhip-tim:a19"
+             ]
+            },
+            {
+             "t": "Không hiệu quả: adenosin tiêm nhanh qua tĩnh mạch lớn, gần gốc chi",
+             "c": [
+              "roi-loan-nhip-tim:a19",
+              "roi-loan-nhip-tim:a20"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Khác",
+           "then": [
+            {
+             "t": "Xử trí theo loại nhịp trên điện tâm đồ",
+             "c": [
+              "roi-loan-nhip-tim:a17"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cơn thưa: máy theo dõi cầm tay hoặc máy ghi cấy dưới da",
+     "c": [
+      "roi-loan-nhip-tim:a15"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

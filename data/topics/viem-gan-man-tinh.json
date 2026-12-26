@@ -233,6 +233,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-gan-man-tinh:f4",
+   "section": "pathophysiology",
+   "text": "Phần lớn nhũ nhi nhiễm viêm gan B chuyển thành mạn tính",
+   "doc": "pmid-32119436",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-gan-man-tinh:a7",
    "section": "prognosis",
    "text": "Tiên lượng phụ thuộc loại virus.",
@@ -422,7 +430,202 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ nhiễm virus chu sinh tới xơ gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mẹ có HBeAg dương tính: nguy cơ lây 70–90%",
+     "c": [
+      "viem-gan-man-tinh:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Virus viêm gan C, D; tự miễn; thuốc; kim loại nặng",
+     "c": [
+      "viem-gan-man-tinh:a8",
+      "viem-gan-man-tinh:a9"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phần lớn nhũ nhi nhiễm viêm gan B chuyển thành mạn tính",
+     "c": [
+      "viem-gan-man-tinh:f4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Viêm gan kéo dài",
+     "c": [
+      "viem-gan-man-tinh:ab94366"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Không hoặc ít triệu chứng",
+     "c": [
+      "viem-gan-man-tinh:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đợt cấp: vàng da, sốt",
+     "c": [
+      "viem-gan-man-tinh:vc9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Xơ hóa, xơ gan",
+     "c": [
+      "viem-gan-man-tinh:ab94366"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Gan to chắc hoặc teo, lách to",
+     "c": [
+      "viem-gan-man-tinh:a11"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy gan, bệnh não gan, ung thư biểu mô tế bào gan",
+     "c": [
+      "viem-gan-man-tinh:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo nguyên nhân",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nguyên nhân?",
+     "c": [
+      "viem-gan-man-tinh:a16",
+      "viem-gan-man-tinh:a17",
+      "viem-gan-man-tinh:a18",
+      "viem-gan-man-tinh:a19"
+     ],
+     "if": [
+      {
+       "a": "Thuốc, độc chất",
+       "then": [
+        {
+         "t": "Ngừng tác nhân trước tiên",
+         "c": [
+          "viem-gan-man-tinh:a19"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Viêm gan B tiến triển",
+       "then": [
+        {
+         "t": "Thuốc kháng virus theo tuổi",
+         "c": [
+          "viem-gan-man-tinh:a16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tự miễn",
+       "then": [
+        {
+         "t": "Corticosteroid và azathioprin",
+         "c": [
+          "viem-gan-man-tinh:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Bệnh Wilson",
+       "then": [
+        {
+         "t": "Thải đồng, kẽm, hạn chế thức ăn nhiều đồng",
+         "c": [
+          "viem-gan-man-tinh:a18"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hạn chế biến chứng, nâng cao thể trạng",
+     "c": [
+      "viem-gan-man-tinh:a15"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

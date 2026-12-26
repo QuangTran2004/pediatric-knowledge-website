@@ -275,6 +275,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "lupus:f1",
+   "section": "pathophysiology",
+   "text": "Tế bào chết và lưới ngoại bào của bạch cầu không được dọn sạch",
+   "doc": "pmid-30571026",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:f2",
+   "section": "pathophysiology",
+   "text": "Tế bào T hoạt hóa bất thường, giảm T điều hòa",
+   "doc": "pmid-30571026",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:f3",
+   "section": "pathophysiology",
+   "text": "Tế bào B tự phản ứng tạo tự kháng thể",
+   "doc": "pmid-30571026",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lupus:f4",
+   "section": "pathophysiology",
+   "text": "Phức hợp miễn dịch lắng đọng, hoạt hóa bổ thể",
+   "doc": "pmid-30571026",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "lupus:a4",
    "section": "pathophysiology",
    "text": "Hoạt hóa miễn dịch bẩm sinh là biến cố sớm then chốt.",
@@ -1037,5 +1069,309 @@
    "to": 124
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của lupus ban đỏ hệ thống",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Yếu tố di truyền, nội tiết, môi trường",
+     "c": [
+      "lupus:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào chết và lưới ngoại bào của bạch cầu không được dọn sạch",
+     "c": [
+      "lupus:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tự kháng nguyên: DNA, histon",
+     "c": [
+      "lupus:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "TLR7, TLR9 nhận diện acid nucleic",
+     "c": [
+      "lupus:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Interferon typ I tăng mạnh",
+     "c": [
+      "lupus:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Tế bào T hoạt hóa bất thường, giảm T điều hòa",
+     "c": [
+      "lupus:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Tế bào B tự phản ứng tạo tự kháng thể",
+     "c": [
+      "lupus:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Phức hợp miễn dịch lắng đọng, hoạt hóa bổ thể",
+     "c": [
+      "lupus:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Ban cánh bướm, sốt, mệt mỏi, tổn thương nhiều cơ quan",
+     "c": [
+      "lupus:a9",
+      "lupus:a8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Viêm thận lupus, bệnh thận mạn",
+     "c": [
+      "lupus:a7",
+      "lupus:a19"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "up"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán lupus ban đỏ hệ thống",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ban cánh bướm, mệt, sốt, nhạy cảm ánh sáng, loét miệng, viêm thanh mạc",
+     "c": [
+      "lupus:a9"
+     ]
+    },
+    {
+     "t": "C3, C4, kháng thể kháng DNA chuỗi kép, nước tiểu",
+     "c": [
+      "lupus:a11",
+      "lupus:a12"
+     ]
+    },
+    {
+     "t": "Từ 4 tiêu chuẩn SLICC 2012, có ít nhất 1 lâm sàng và 1 miễn dịch?",
+     "c": [
+      "lupus:vnd12_45_46"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phù hợp với lupus",
+         "c": [
+          "lupus:vnd12_45_46"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Viêm thận lupus trên mô bệnh học kèm kháng thể phù hợp?",
+         "c": [
+          "lupus:vnd12_45_46"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Phù hợp với lupus",
+             "c": [
+              "lupus:vnd12_45_46"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Không dấu hiệu hay xét nghiệm đơn lẻ nào đủ để chẩn đoán",
+             "c": [
+              "lupus:a10"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt lupus do thuốc",
+     "c": [
+      "lupus:a13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Nguyên tắc điều trị lupus",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hydroxychloroquin cho mọi người bệnh nếu không có chống chỉ định, khám mắt định kỳ",
+     "c": [
+      "lupus:a16"
+     ]
+    },
+    {
+     "t": "Nghỉ ngơi, chắn nắng, tiêm chủng, điều trị nhiễm trùng",
+     "c": [
+      "lupus:vn74"
+     ]
+    },
+    {
+     "t": "Cơ quan nào bị tổn thương?",
+     "c": [
+      "lupus:a15"
+     ],
+     "if": [
+      {
+       "a": "Da, mức nhẹ",
+       "c": [
+        "lupus:a18"
+       ],
+       "then": [
+        {
+         "t": "Corticosteroid bôi hoặc thuốc ức chế calcineurin bôi",
+         "c": [
+          "lupus:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thận",
+       "then": [
+        {
+         "t": "Theo dõi chức năng thận",
+         "c": [
+          "lupus:ab29924"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Cơ quan khác",
+       "then": [
+        {
+         "t": "Chọn thuốc theo cơ quan và mức độ nặng",
+         "c": [
+          "lupus:a15"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mục tiêu: ngăn tổn thương cơ quan, hoạt động bệnh thấp",
+     "c": [
+      "lupus:a14"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

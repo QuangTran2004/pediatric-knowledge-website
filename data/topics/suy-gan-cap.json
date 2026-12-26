@@ -138,6 +138,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "suy-gan-cap:f1",
+   "section": "pathophysiology",
+   "text": "Tế bào gan tổn thương",
+   "doc": "pmid-29493996",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-gan-cap:f2",
+   "section": "pathophysiology",
+   "text": "Hoại tử gan hàng loạt",
+   "doc": "pmid-29493996",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-gan-cap:f3",
+   "section": "pathophysiology",
+   "text": "Hàng rào máu não thay đổi do chất gây viêm",
+   "doc": "pmid-29493996",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-gan-cap:f4",
+   "section": "pathophysiology",
+   "text": "Suy đa tạng",
+   "doc": "pmid-29493996",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-gan-cap:f5",
+   "section": "pathophysiology",
+   "text": "Giảm thực bào: dễ nhiễm khuẩn",
+   "doc": "pmid-29493996",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "suy-gan-cap:a3",
    "section": "pathophysiology",
    "text": "Tế bào gan tổn thương làm hoạt hóa tế bào Kupffer, giải phóng chất gây viêm và thu hút bạch cầu.",
@@ -644,5 +684,230 @@
    "to": 353
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hoại tử tế bào gan và phản ứng viêm tự duy trì",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Viêm gan virus, thuốc, độc chất",
+     "c": [
+      "suy-gan-cap:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào gan tổn thương",
+     "c": [
+      "suy-gan-cap:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào Kupffer hoạt hóa, kéo bạch cầu tới",
+     "c": [
+      "suy-gan-cap:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào hoại tử giải phóng tín hiệu nguy hiểm",
+     "c": [
+      "suy-gan-cap:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hoại tử gan hàng loạt",
+     "c": [
+      "suy-gan-cap:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Vàng mắt, vàng da, nước tiểu sẫm",
+     "c": [
+      "suy-gan-cap:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hàng rào máu não thay đổi do chất gây viêm",
+     "c": [
+      "suy-gan-cap:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bệnh não gan, phù não, tăng áp lực nội sọ",
+     "c": [
+      "suy-gan-cap:a11"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy đa tạng",
+     "c": [
+      "suy-gan-cap:f4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Giảm thực bào: dễ nhiễm khuẩn",
+     "c": [
+      "suy-gan-cap:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "c",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ suy gan cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "INR từ 1,5 trở lên, bilirubin và aminotransferase tăng, hạ đường huyết",
+     "c": [
+      "suy-gan-cap:a8"
+     ]
+    },
+    {
+     "t": "Hỏi paracetamol, thuốc cảm, thảo dược, gia đình có bệnh Wilson",
+     "c": [
+      "suy-gan-cap:a6",
+      "suy-gan-cap:a7"
+     ]
+    },
+    {
+     "t": "Bệnh não gan xuất hiện sau bao lâu?",
+     "c": [
+      "suy-gan-cap:a1"
+     ],
+     "if": [
+      {
+       "a": "Dưới 7 ngày",
+       "then": [
+        {
+         "t": "Tối cấp",
+         "c": [
+          "suy-gan-cap:a1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "1–4 tuần",
+       "then": [
+        {
+         "t": "Cấp",
+         "c": [
+          "suy-gan-cap:a1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 4 tuần",
+       "then": [
+        {
+         "t": "Bán cấp",
+         "c": [
+          "suy-gan-cap:a1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị nguyên nhân, phòng biến chứng, đánh giá nhu cầu ghép gan",
+     "c": [
+      "suy-gan-cap:a9"
+     ]
+    },
+    {
+     "t": "Bù dịch theo dõi sát: thiếu và thừa đều gây suy cơ quan",
+     "c": [
+      "suy-gan-cap:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

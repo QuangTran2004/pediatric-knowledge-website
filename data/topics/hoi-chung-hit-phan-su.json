@@ -160,6 +160,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-hit-phan-su:f1",
+   "section": "pathophysiology",
+   "text": "Stress trong tử cung do thiếu oxy hoặc nhiễm trùng có thể làm thai thải phân su sớm",
+   "doc": "pmid-32491357",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hit-phan-su:f2",
+   "section": "pathophysiology",
+   "text": "Tắc hoàn toàn: xẹp phổi",
+   "doc": "pmid-32491357",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-hit-phan-su:f3",
+   "section": "pathophysiology",
+   "text": "Tắc một phần: bẫy khí",
+   "doc": "pmid-32491357",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-hit-phan-su:a4",
    "section": "pathophysiology",
    "text": "Năm quá trình chính là thải phân su, hít vào phổi, tắc nghẽn đường thở, viêm và bất hoạt surfactant.",
@@ -488,7 +512,215 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Năm quá trình trong hội chứng hít phân su",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thai trên 37 tuần, thiếu oxy: thải phân su",
+     "c": [
+      "hoi-chung-hit-phan-su:a3",
+      "hoi-chung-hit-phan-su:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hít nước ối có phân su vào phổi",
+     "c": [
+      "hoi-chung-hit-phan-su:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tắc hoàn toàn: xẹp phổi",
+     "c": [
+      "hoi-chung-hit-phan-su:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tắc một phần: bẫy khí",
+     "c": [
+      "hoi-chung-hit-phan-su:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Viêm, bất hoạt surfactant",
+     "c": [
+      "hoi-chung-hit-phan-su:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm thông khí, bất tương xứng thông khí – tưới máu",
+     "c": [
+      "hoi-chung-hit-phan-su:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Thiếu oxy máu gây co mạch phổi",
+     "c": [
+      "hoi-chung-hit-phan-su:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Suy hô hấp ngay sau sinh, tím, thở nhanh",
+     "c": [
+      "hoi-chung-hit-phan-su:vn7",
+      "hoi-chung-hit-phan-su:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tràn khí màng phổi",
+     "c": [
+      "hoi-chung-hit-phan-su:vn18"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tăng áp phổi dai dẳng, bệnh não thiếu oxy",
+     "c": [
+      "hoi-chung-hit-phan-su:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sinh ra trong nước ối nhuốm phân su",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không hút nội khí quản thường quy, kể cả khi trẻ không khỏe",
+     "c": [
+      "hoi-chung-hit-phan-su:a12"
+     ]
+    },
+    {
+     "t": "Suy hô hấp ngay sau sinh?",
+     "c": [
+      "hoi-chung-hit-phan-su:vn7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "X-quang; cấy máu tìm nhiễm khuẩn huyết và viêm phổi",
+         "c": [
+          "hoi-chung-hit-phan-su:a8",
+          "hoi-chung-hit-phan-su:a9"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Phân biệt suy hô hấp sơ sinh, cơn khó thở nhanh thoáng qua",
+         "c": [
+          "hoi-chung-hit-phan-su:a10"
+         ]
+        },
+        {
+         "t": "Hỗ trợ là chính; thở oxy giữ SpO₂ trên 90%",
+         "c": [
+          "hoi-chung-hit-phan-su:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chăm sóc thường quy, theo dõi sát dấu hiệu suy hô hấp",
+         "c": [
+          "hoi-chung-hit-phan-su:a11"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

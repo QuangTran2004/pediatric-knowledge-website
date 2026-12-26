@@ -220,6 +220,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-cytomegalovirus-bam-sinh:f8",
+   "section": "pathophysiology",
+   "text": "Suy rau thai, thiếu oxy",
+   "doc": "pmid-31082047",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-cytomegalovirus-bam-sinh:f9",
+   "section": "pathophysiology",
+   "text": "Rối loạn tăng sinh, biệt hóa, di cư neuron",
+   "doc": "pmid-31082047",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-cytomegalovirus-bam-sinh:f10",
+   "section": "pathophysiology",
+   "text": "Tổn thương ốc tai do virus và do viêm",
+   "doc": "pmid-31082047",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-cytomegalovirus-bam-sinh:a2",
    "section": "pathophysiology",
    "text": "Thai nhiễm sau khi mẹ có virus trong máu và nhiễm ở rau thai.",
@@ -445,7 +469,214 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế tổn thương thai do cytomegalovirus",
+   "for": "Thai và trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mẹ nhiễm lần đầu: nguy cơ truyền 30–35%; tái nhiễm 1,4%",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Virus trong máu mẹ, nhiễm rau thai",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Suy rau thai, thiếu oxy",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:f8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Thai chậm phát triển",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Nhiễm tế bào tiền thân thần kinh của não thai",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Rối loạn tăng sinh, biệt hóa, di cư neuron",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:f9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Teo vỏ não, giãn não thất, não nhỏ",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Tổn thương ốc tai do virus và do viêm",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:f10"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Nghe kém, có thể xuất hiện muộn",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Chậm phát triển, giảm thị lực",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:ab20474"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "85–90% không có triệu chứng khi sinh",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:ab20471"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi nhiễm cytomegalovirus bẩm sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xuất huyết da, gan lách to, vàng da, đầu nhỏ, nghe kém; 85–90% không có triệu chứng",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:f1",
+      "nhiem-cytomegalovirus-bam-sinh:ab20471"
+     ]
+    },
+    {
+     "t": "Trẻ dưới 3 tuần tuổi?",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:vn46_209"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "PCR nước tiểu hoặc nước bọt; dương tính là chắc chắn",
+         "c": [
+          "nhiem-cytomegalovirus-bam-sinh:vn46_209"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "PCR mẫu máu khô; dương tính là chắc chắn",
+         "c": [
+          "nhiem-cytomegalovirus-bam-sinh:vn46_209"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt Toxoplasma, rubella, herpes simplex, giang mai",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:a8"
+     ]
+    },
+    {
+     "t": "Kiểm tra thính lực định kỳ: nghe kém có thể xuất hiện muộn",
+     "c": [
+      "nhiem-cytomegalovirus-bam-sinh:a6"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

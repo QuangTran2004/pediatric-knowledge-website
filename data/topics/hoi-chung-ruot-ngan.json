@@ -240,5 +240,73 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "nuoi-duong",
+   "kind": "TREATMENT",
+   "title": "Các bước nuôi dưỡng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nuôi tĩnh mạch sớm sau mổ",
+     "c": [
+      "hoi-chung-ruot-ngan:a5"
+     ]
+    },
+    {
+     "t": "Đã hết liệt ruột?",
+     "c": [
+      "hoi-chung-ruot-ngan:a5",
+      "hoi-chung-ruot-ngan:a9"
+     ],
+     "if": [
+      {
+       "a": "Rồi",
+       "then": [
+        {
+         "t": "Ăn đường ruột sớm nhất có thể, ưu tiên đường miệng, sữa mẹ",
+         "c": [
+          "hoi-chung-ruot-ngan:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Tiếp tục nuôi tĩnh mạch",
+         "c": [
+          "hoi-chung-ruot-ngan:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bù vitamin D, kẽm, sắt, vitamin B12",
+     "c": [
+      "hoi-chung-ruot-ngan:a10"
+     ]
+    },
+    {
+     "t": "Loperamid giảm tiêu chảy; xác định tăng sinh vi khuẩn trước khi dùng kháng sinh",
+     "c": [
+      "hoi-chung-ruot-ngan:a13",
+      "hoi-chung-ruot-ngan:a14"
+     ]
+    },
+    {
+     "t": "Teduglutid, phẫu thuật kéo dài ruột",
+     "c": [
+      "hoi-chung-ruot-ngan:a15",
+      "hoi-chung-ruot-ngan:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -70,6 +70,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-phoi-hit:f1",
+   "section": "pathophysiology",
+   "text": "Rối loạn ý thức, bệnh thần kinh, rối loạn vận động thực quản, nôn kéo dài",
+   "doc": "pmid-29261921",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:f2",
+   "section": "pathophysiology",
+   "text": "Dịch nhiều vi khuẩn vào phế nang",
+   "doc": "pmid-29261921",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:f3",
+   "section": "pathophysiology",
+   "text": "Hít lượng nhỏ nhiều lần: tổn thương biểu mô, giảm làm sạch",
+   "doc": "pmid-29261921",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:f4",
+   "section": "pathophysiology",
+   "text": "Thường không ai thấy lúc trẻ hít sặc",
+   "doc": "pmid-29261921",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:f5",
+   "section": "pathophysiology",
+   "text": "Viêm phổi tái diễn",
+   "doc": "pmid-29261921",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-phoi-hit:a2",
    "section": "pathophysiology",
    "text": "Đóng thanh môn và phản xạ ho bình thường ngăn hít sặc.",
@@ -176,5 +216,181 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hàng rào chống hít sặc bị suy yếu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Đóng thanh môn, phản xạ ho",
+     "c": [
+      "viem-phoi-hit:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Rối loạn ý thức, bệnh thần kinh, rối loạn vận động thực quản, nôn kéo dài",
+     "c": [
+      "viem-phoi-hit:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Hít dịch hầu họng, thức ăn, dịch dạ dày",
+     "c": [
+      "viem-phoi-hit:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Dịch nhiều vi khuẩn vào phế nang",
+     "c": [
+      "viem-phoi-hit:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hít lượng nhỏ nhiều lần: tổn thương biểu mô, giảm làm sạch",
+     "c": [
+      "viem-phoi-hit:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Nhiễm trùng phổi",
+     "c": [
+      "viem-phoi-hit:ab19210"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thường không ai thấy lúc trẻ hít sặc",
+     "c": [
+      "viem-phoi-hit:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm phổi tái diễn",
+     "c": [
+      "viem-phoi-hit:f5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Áp xe phổi, mủ màng phổi",
+     "c": [
+      "viem-phoi-hit:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "a",
+     "how": "down"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm phổi hít",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bệnh sử, hình ảnh và xét nghiệm phối hợp",
+     "c": [
+      "viem-phoi-hit:a4"
+     ]
+    },
+    {
+     "t": "Phim ngực rõ?",
+     "c": [
+      "viem-phoi-hit:a5"
+     ],
+     "if": [
+      {
+       "a": "Rõ",
+       "then": [
+        {
+         "t": "Khó phân biệt với viêm phổi hóa học do hít sặc",
+         "c": [
+          "viem-phoi-hit:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính",
+         "c": [
+          "viem-phoi-hit:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không phủ vi khuẩn kỵ khí thường quy",
+     "c": [
+      "viem-phoi-hit:a7"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

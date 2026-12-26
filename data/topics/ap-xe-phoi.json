@@ -245,5 +245,75 @@
    "to": 10
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận và xử trí áp xe phổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, đau ngực; ho ra nhiều đờm mủ khi ổ thông phế quản",
+     "c": [
+      "ap-xe-phoi:vnta_139_140",
+      "ap-xe-phoi:a5"
+     ]
+    },
+    {
+     "t": "X-quang: ổ thành dày, mức nước – hơi; siêu âm, cắt lớp vi tính",
+     "c": [
+      "ap-xe-phoi:vnta_141_142",
+      "ap-xe-phoi:ab038010"
+     ]
+    },
+    {
+     "t": "Phân biệt lao hang, nấm phổi, nang sán chó",
+     "c": [
+      "ap-xe-phoi:a7",
+      "ap-xe-phoi:a6"
+     ]
+    },
+    {
+     "t": "Kháng sinh phủ Gram dương, Gram âm và kỵ khí, đủ 3 tuần",
+     "c": [
+      "ap-xe-phoi:a8",
+      "ap-xe-phoi:vnta_145"
+     ]
+    },
+    {
+     "t": "Ổ lớn kèm ho ra máu hoặc đáp ứng kém?",
+     "c": [
+      "ap-xe-phoi:vnta_146"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Can thiệp ngoại khoa",
+         "c": [
+          "ap-xe-phoi:vnta_146"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục kháng sinh",
+         "c": [
+          "ap-xe-phoi:vnta_145"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

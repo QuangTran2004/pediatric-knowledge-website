@@ -18,9 +18,9 @@ export function webpSize(file) {
 export const tag = (id) => `{{so:${id}}}`;
 export const pointer = (id) => ` <a class="figref" href="#${id}">(${tag(id)})</a>`;
 /** Gives every figure its number in the order in which the reader meets it. Returns the finished HTML and the list of figures. */
-export function number(html, titles) {
+export function number(html, titles, group = () => null) {
   const count = {}, label = new Map(), list = [];
-  for (const m of html.matchAll(/<figure class="[^"]*" id="([^"]+)" data-kind="([A-Z]+)"/g)) { count[m[2]] = (count[m[2]] ?? 0) + 1; label.set(m[1], `${TYPE_VI[m[2]]} ${count[m[2]]}`); list.push({ id: m[1], type: m[2], label: `${TYPE_VI[m[2]]} ${count[m[2]]}`, title: titles.get(m[1]) }); }
+  for (const m of html.matchAll(/<figure class="[^"]*" id="([^"]+)" data-kind="([A-Z]+)"/g)) { count[m[2]] = (count[m[2]] ?? 0) + 1; label.set(m[1], `${TYPE_VI[m[2]]} ${count[m[2]]}`); list.push({ id: m[1], type: m[2], label: `${TYPE_VI[m[2]]} ${count[m[2]]}`, title: titles.get(m[1]), group: group(m[1]) ?? (m[2] === "TABLE" ? "TABLE" : null) }); }
   return { html: html.replace(/\{\{so:([^}]+)\}\}/g, (_, id) => label.get(id) ?? "Hình"), list };
 }
 

@@ -155,6 +155,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-cyanua:f1",
+   "section": "pathophysiology",
+   "text": "Khói cháy nhà: hydro cyanua từ nhựa",
+   "doc": "pmid-29939573",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:f2",
+   "section": "pathophysiology",
+   "text": "Củ sắn chế biến không đúng cách",
+   "doc": "pmid-29939573",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:f3",
+   "section": "pathophysiology",
+   "text": "Tế bào không tạo được ATP",
+   "doc": "pmid-29939573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-cyanua:f4",
+   "section": "pathophysiology",
+   "text": "Nhiễm toan lactic",
+   "doc": "pmid-29939573",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-cyanua:a2",
    "section": "pathophysiology",
    "text": "Cyanua gắn vào đồng và sắt trong chuỗi hô hấp tế bào, ức chế cytochrom c oxidase.",
@@ -275,5 +307,192 @@
    "to": 223
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cyanua chặn hô hấp tế bào",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Khói cháy nhà: hydro cyanua từ nhựa",
+     "c": [
+      "ngo-doc-cyanua:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Củ sắn chế biến không đúng cách",
+     "c": [
+      "ngo-doc-cyanua:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Cyanua gắn vào sắt và đồng, ức chế cytochrom c oxidase",
+     "c": [
+      "ngo-doc-cyanua:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào không tạo được ATP",
+     "c": [
+      "ngo-doc-cyanua:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Chuyển sang hô hấp kỵ khí",
+     "c": [
+      "ngo-doc-cyanua:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Nhiễm toan lactic",
+     "c": [
+      "ngo-doc-cyanua:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Giảm ý thức, thở nhanh gắng sức đến ngừng thở",
+     "c": [
+      "ngo-doc-cyanua:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Trụy tuần hoàn",
+     "c": [
+      "ngo-doc-cyanua:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Rối loạn nhịp, co giật, mất trí nhớ, loạn trương lực cơ",
+     "c": [
+      "ngo-doc-cyanua:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Nhận ra và xử trí ngộ độc cyanua",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường thở, hô hấp, tuần hoàn; thở oxy 100% trong khi chuẩn bị đặt nội khí quản",
+     "c": [
+      "ngo-doc-cyanua:a10",
+      "ngo-doc-cyanua:a11"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi đường phơi nhiễm",
+     "c": [
+      "ngo-doc-cyanua:a4"
+     ]
+    },
+    {
+     "t": "Giảm ý thức, thở nhanh gắng sức, nhiễm toan lactic nặng?",
+     "c": [
+      "ngo-doc-cyanua:a5",
+      "ngo-doc-cyanua:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Rất gợi ý: dùng thuốc giải độc càng sớm càng tốt",
+         "c": [
+          "ngo-doc-cyanua:a8",
+          "ngo-doc-cyanua:vn52"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không xét nghiệm nhanh nào khẳng định được; dựa vào lâm sàng",
+         "c": [
+          "ngo-doc-cyanua:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trong hỏa hoạn: thường kèm ngộ độc carbon monoxid",
+     "c": [
+      "ngo-doc-cyanua:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

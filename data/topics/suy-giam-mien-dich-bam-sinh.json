@@ -100,6 +100,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "suy-giam-mien-dich-bam-sinh:f1",
+   "section": "pathophysiology",
+   "text": "Đột biến IL2RG: hay gặp nhất",
+   "doc": "pmid-30969584",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-giam-mien-dich-bam-sinh:f2",
+   "section": "pathophysiology",
+   "text": "Đột biến gen khác: RAG1, RAG2, ADA",
+   "doc": "pmid-30969584",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-giam-mien-dich-bam-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Suy giảm biệt hóa, chức năng tế bào B và tế bào NK",
+   "doc": "pmid-30969584",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "suy-giam-mien-dich-bam-sinh:a10",
    "section": "pharm",
    "text": "SCID: dự phòng fluconazol hằng ngày từ 1 tháng tuổi (câu trích không nêu liều).",
@@ -217,5 +241,188 @@
    "curated": true
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Suy giảm miễn dịch kết hợp nặng (SCID)",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến IL2RG: hay gặp nhất",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Đột biến gen khác: RAG1, RAG2, ADA",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Trên 15 gen; 7 gen gây ít nhất 80% số ca",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Suy giảm biệt hóa, chức năng tế bào B và tế bào NK",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Nhiễm trùng: nguyên nhân chính gây tử vong",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:a12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Bệnh nặng ở trẻ SCID do nhiễm trùng",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhiễm trùng tái diễn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhiễm trùng thường xuyên, nặng hoặc cơ hội; gia đình có tự miễn, kết hôn cận huyết",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:a4",
+      "suy-giam-mien-dich-bam-sinh:a5"
+     ]
+    },
+    {
+     "t": "TREC sàng lọc sơ sinh bất thường?",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:a6",
+      "suy-giam-mien-dich-bam-sinh:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới SCID; còn gặp ở trẻ nhẹ cân, đẻ non, mất đoạn 22q11",
+         "c": [
+          "suy-giam-mien-dich-bam-sinh:a6",
+          "suy-giam-mien-dich-bam-sinh:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thăm dò từng bước, có hội chẩn chuyên khoa",
+         "c": [
+          "suy-giam-mien-dich-bam-sinh:rkpri1"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị SCID",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ghép tế bào gốc tạo máu đồng loài: điều trị triệt để",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:a9"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Từ 1 tháng tuổi?",
+     "c": [
+      "suy-giam-mien-dich-bam-sinh:a10",
+      "suy-giam-mien-dich-bam-sinh:a11"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Dự phòng fluconazol và trimethoprim – sulfamethoxazol",
+         "c": [
+          "suy-giam-mien-dich-bam-sinh:a10",
+          "suy-giam-mien-dich-bam-sinh:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Thuốc dự phòng bắt đầu từ 1 tháng tuổi",
+         "c": [
+          "suy-giam-mien-dich-bam-sinh:a10",
+          "suy-giam-mien-dich-bam-sinh:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -172,6 +172,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "mis-c:f1",
+   "section": "pathophysiology",
+   "text": "Mẹ mắc COVID-19, kháng thể truyền qua nhau thai",
+   "doc": "pmid-36508521",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:f2",
+   "section": "pathophysiology",
+   "text": "Trẻ sơ sinh mắc COVID-19, tự tạo kháng thể",
+   "doc": "pmid-36508521",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:f3",
+   "section": "pathophysiology",
+   "text": "Tự kháng thể gắn vào thụ thể của bạch cầu trung tính, đại thực bào",
+   "doc": "pmid-36508521",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mis-c:f4",
+   "section": "pathophysiology",
+   "text": "Tổn thương nhiều cơ quan qua trung gian miễn dịch",
+   "doc": "pmid-36508521",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "mis-c:a2",
    "section": "pathophysiology",
    "text": "Cơ chế chính xác chưa rõ, có thể qua trung gian miễn dịch, gây cơn bão cytokin và stress oxy hóa.",
@@ -383,7 +415,165 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Giả thuyết về cơ chế MIS-C ở trẻ sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "note": "Cơ chế chính xác chưa rõ. Nguồn viết về trẻ sơ sinh, không áp dụng cho trẻ lớn.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mẹ mắc COVID-19, kháng thể truyền qua nhau thai",
+     "c": [
+      "mis-c:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Trẻ sơ sinh mắc COVID-19, tự tạo kháng thể",
+     "c": [
+      "mis-c:f2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tự kháng thể gắn vào thụ thể của bạch cầu trung tính, đại thực bào",
+     "c": [
+      "mis-c:f3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Cơn bão cytokin, stress oxy hóa",
+     "c": [
+      "mis-c:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tổn thương nhiều cơ quan qua trung gian miễn dịch",
+     "c": [
+      "mis-c:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Triệu chứng đa dạng, có thể không sốt",
+     "c": [
+      "mis-c:a3",
+      "mis-c:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy hô hấp, rối loạn chức năng tim mạch",
+     "c": [
+      "mis-c:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi MIS-C",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Triệu chứng rất đa dạng, giống nhiều bệnh khác",
+     "c": [
+      "mis-c:a3",
+      "mis-c:a7"
+     ]
+    },
+    {
+     "t": "Lâm sàng, tiền sử phơi nhiễm và xét nghiệm đặc trưng",
+     "c": [
+      "mis-c:a5"
+     ]
+    },
+    {
+     "t": "Trẻ sơ sinh hoặc trẻ nhỏ?",
+     "c": [
+      "mis-c:a6",
+      "mis-c:a4"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Có thể không sốt; tiêu chuẩn CDC, WHO có thể không chính xác ở sơ sinh",
+         "c": [
+          "mis-c:a4",
+          "mis-c:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Áp dụng tiêu chuẩn CDC, WHO",
+         "c": [
+          "mis-c:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

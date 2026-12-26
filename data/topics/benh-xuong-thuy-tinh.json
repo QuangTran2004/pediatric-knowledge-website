@@ -250,6 +250,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-xuong-thuy-tinh:f1",
+   "section": "pathophysiology",
+   "text": "Ít collagen typ I nhưng cấu trúc bình thường",
+   "doc": "pmid-30725642",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-xuong-thuy-tinh:f2",
+   "section": "pathophysiology",
+   "text": "Collagen sai cấu trúc do thay glycin",
+   "doc": "pmid-30725642",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-xuong-thuy-tinh:f3",
+   "section": "pathophysiology",
+   "text": "Tổn thương xương nặng hơn thể thiếu lượng",
+   "doc": "pmid-30725642",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-xuong-thuy-tinh:a4",
    "section": "pathophysiology",
    "text": "Collagen typ I gồm hai chuỗi alpha-1 và một chuỗi alpha-2 xoắn ba, tạo khung cho xương, da và gân.",
@@ -1201,5 +1225,223 @@
    "frequency": "Frequent (79-30%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Collagen typ I bất thường trong bệnh xương thủy tinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến COL1A1, COL1A2",
+     "c": [
+      "benh-xuong-thuy-tinh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ít collagen typ I nhưng cấu trúc bình thường",
+     "c": [
+      "benh-xuong-thuy-tinh:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Collagen sai cấu trúc do thay glycin",
+     "c": [
+      "benh-xuong-thuy-tinh:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Khung xoắn ba của xương, da, gân bị ảnh hưởng",
+     "c": [
+      "benh-xuong-thuy-tinh:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Không đủ chất dạng xương",
+     "c": [
+      "benh-xuong-thuy-tinh:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Gãy xương dễ dàng",
+     "c": [
+      "benh-xuong-thuy-tinh:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Củng mạc xanh, răng bất thường, giảm thính lực",
+     "c": [
+      "benh-xuong-thuy-tinh:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tổn thương xương nặng hơn thể thiếu lượng",
+     "c": [
+      "benh-xuong-thuy-tinh:f3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ gãy xương dễ dàng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Gãy nhiều xương: phải loại trừ bạo hành trẻ em",
+     "c": [
+      "benh-xuong-thuy-tinh:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Củng mạc xanh, răng bất thường, giảm thính lực?",
+     "c": [
+      "benh-xuong-thuy-tinh:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "X-quang và tìm biến thể COL1A1, COL1A2",
+         "c": [
+          "benh-xuong-thuy-tinh:ab147211"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt giảm phosphatase, bạch cầu cấp, loãng xương tự phát thiếu niên",
+         "c": [
+          "benh-xuong-thuy-tinh:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị và theo dõi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bisphosphonat tăng mật độ xương, giảm nguy cơ gãy",
+     "c": [
+      "benh-xuong-thuy-tinh:a10"
+     ]
+    },
+    {
+     "t": "Gãy xương dài tái diễn?",
+     "c": [
+      "benh-xuong-thuy-tinh:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đóng đinh nội tủy dự phòng",
+         "c": [
+          "benh-xuong-thuy-tinh:a11"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Thể nhẹ",
+       "c": [
+        "benh-xuong-thuy-tinh:a12"
+       ],
+       "then": [
+        {
+         "t": "Tránh thể thao va chạm",
+         "c": [
+          "benh-xuong-thuy-tinh:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khám chỉnh hình mỗi 3 tháng đến 1 tuổi, mỗi 6 tháng từ 1 đến 3 tuổi, rồi hằng năm",
+     "c": [
+      "benh-xuong-thuy-tinh:ab147231"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

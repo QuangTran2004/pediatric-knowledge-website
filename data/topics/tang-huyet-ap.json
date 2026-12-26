@@ -211,6 +211,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-huyet-ap:f12",
+   "section": "pathophysiology",
+   "text": "Đặt catheter động mạch rốn",
+   "doc": "pmid-33085370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:f13",
+   "section": "pathophysiology",
+   "text": "Hẹp eo động mạch chủ, còn ống động mạch",
+   "doc": "pmid-33085370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:f14",
+   "section": "pathophysiology",
+   "text": "Tổn thương nội mô, huyết khối mạch thận",
+   "doc": "pmid-33085370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:f15",
+   "section": "pathophysiology",
+   "text": "Giảm tưới máu thận",
+   "doc": "pmid-33085370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:f16",
+   "section": "pathophysiology",
+   "text": "Hoạt hóa hệ renin – angiotensin – aldosteron",
+   "doc": "pmid-33085370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:f17",
+   "section": "pathophysiology",
+   "text": "Huyết áp tăng",
+   "doc": "pmid-33085370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-huyet-ap:f18",
+   "section": "pathophysiology",
+   "text": "Thành động mạch ngoại biên dày, vận mạch bất thường",
+   "doc": "pmid-33085370",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-huyet-ap:a3",
    "section": "pathophysiology",
    "text": "Cơ chế mạch máu thận là con đường thường gặp nhất ở trẻ sơ sinh.",
@@ -417,7 +473,229 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tăng huyết áp do mạch máu thận ở trẻ sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đặt catheter động mạch rốn",
+     "c": [
+      "tang-huyet-ap:f12"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Hẹp eo động mạch chủ, còn ống động mạch",
+     "c": [
+      "tang-huyet-ap:f13"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tổn thương nội mô, huyết khối mạch thận",
+     "c": [
+      "tang-huyet-ap:f14"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Giảm tưới máu thận",
+     "c": [
+      "tang-huyet-ap:f15"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Hoạt hóa hệ renin – angiotensin – aldosteron",
+     "c": [
+      "tang-huyet-ap:f16"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Huyết áp tăng",
+     "c": [
+      "tang-huyet-ap:f17"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cause",
+     "t": "Loạn sản phế quản phổi",
+     "c": [
+      "tang-huyet-ap:a1b"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cell",
+     "t": "Thành động mạch ngoại biên dày, vận mạch bất thường",
+     "c": [
+      "tang-huyet-ap:f18"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Thường không triệu chứng; có thể bú kém, kích thích, ngừng thở",
+     "c": [
+      "tang-huyet-ap:a4",
+      "tang-huyet-ap:a5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Phì đại thất trái, bệnh não, bệnh võng mạc",
+     "c": [
+      "tang-huyet-ap:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ có huyết áp cao",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xác nhận bằng đo tay, băng quấn đúng cỡ",
+     "c": [
+      "tang-huyet-ap:rkhyp3"
+     ]
+    },
+    {
+     "t": "Trên bách phân vị 95 cộng 30 mmHg kèm tổn thương cơ quan đích?",
+     "c": [
+      "tang-huyet-ap:vc5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tăng huyết áp cấp cứu; kèm bệnh não là cấp cứu",
+         "c": [
+          "tang-huyet-ap:vc5",
+          "tang-huyet-ap:rkhyp0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tăng huyết áp nặng vẫn phải hội chẩn và xử trí khẩn",
+         "c": [
+          "tang-huyet-ap:rkhyp0"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ sơ sinh?",
+     "c": [
+      "tang-huyet-ap:a4",
+      "tang-huyet-ap:a6"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Thường không triệu chứng; có thể bú kém, kích thích, ngừng thở",
+         "c": [
+          "tang-huyet-ap:a4",
+          "tang-huyet-ap:a5"
+         ]
+        },
+        {
+         "t": "Nước tiểu, chức năng thận, điện giải, siêu âm Doppler thận và động mạch chủ",
+         "c": [
+          "tang-huyet-ap:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đo huyết áp định kỳ để phát hiện sớm",
+         "c": [
+          "tang-huyet-ap:vc53"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

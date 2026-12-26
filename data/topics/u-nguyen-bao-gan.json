@@ -444,5 +444,73 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có khối u gan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khối bụng to nhanh, hay ở thùy phải",
+     "c": [
+      "u-nguyen-bao-gan:a5"
+     ]
+    },
+    {
+     "t": "Alpha-fetoprotein tăng ở 90%; siêu âm, cắt lớp vi tính hoặc cộng hưởng từ",
+     "c": [
+      "u-nguyen-bao-gan:a7",
+      "u-nguyen-bao-gan:a8"
+     ]
+    },
+    {
+     "t": "Chụp ngực: tới 20% đã di căn",
+     "c": [
+      "u-nguyen-bao-gan:a9"
+     ]
+    },
+    {
+     "t": "Phân giai đoạn PRETEXT",
+     "c": [
+      "u-nguyen-bao-gan:a16"
+     ]
+    },
+    {
+     "t": "Cắt được hết u ngay từ đầu?",
+     "c": [
+      "u-nguyen-bao-gan:a18",
+      "u-nguyen-bao-gan:a12"
+     ],
+     "if": [
+      {
+       "a": "Được",
+       "then": [
+        {
+         "t": "Có thể mổ trước, không cần hóa trị trước mổ",
+         "c": [
+          "u-nguyen-bao-gan:a18"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không (khoảng 60%)",
+       "then": [
+        {
+         "t": "Hóa trị; không nhỏ lại đủ thì có thể ghép gan",
+         "c": [
+          "u-nguyen-bao-gan:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

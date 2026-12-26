@@ -268,6 +268,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-cai-o-tre-so-sinh:f12",
+   "section": "pathophysiology",
+   "text": "Nhân lục tăng giải phóng noradrenalin",
+   "doc": "pmid-31855342",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-cai-o-tre-so-sinh:f13",
+   "section": "pathophysiology",
+   "text": "Rối loạn dopamin, serotonin, glutamat",
+   "doc": "pmid-31855342",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-cai-o-tre-so-sinh:f14",
+   "section": "pathophysiology",
+   "text": "Biến thể gen thụ thể opioid, COMT",
+   "doc": "pmid-31855342",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-cai-o-tre-so-sinh:a2",
    "section": "pathophysiology",
    "text": "Ngừng opioid đột ngột làm tăng noradrenalin qua hoạt hóa quá mức AMP vòng nội bào.",
@@ -455,7 +479,120 @@
      "tone": "refer"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế hội chứng cai opioid ở trẻ sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "note": "Cơ chế chưa hiểu hết.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiếp xúc opioid kéo dài trong tử cung",
+     "c": [
+      "hoi-chung-cai-o-tre-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Ngừng đột ngột khi sinh",
+     "c": [
+      "hoi-chung-cai-o-tre-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "AMP vòng nội bào hoạt hóa quá mức",
+     "c": [
+      "hoi-chung-cai-o-tre-so-sinh:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Nhân lục tăng giải phóng noradrenalin",
+     "c": [
+      "hoi-chung-cai-o-tre-so-sinh:f12"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Rối loạn dopamin, serotonin, glutamat",
+     "c": [
+      "hoi-chung-cai-o-tre-so-sinh:f13"
+     ],
+     "guess": true
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Biến thể gen thụ thể opioid, COMT",
+     "c": [
+      "hoi-chung-cai-o-tre-so-sinh:f14"
+     ],
+     "guess": true
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Triệu chứng thần kinh trung ương, tiêu hóa, thần kinh tự chủ",
+     "c": [
+      "hoi-chung-cai-o-tre-so-sinh:ab53423"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Đẻ non, nhẹ cân",
+     "c": [
+      "hoi-chung-cai-o-tre-so-sinh:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "maybe"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "maybe"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

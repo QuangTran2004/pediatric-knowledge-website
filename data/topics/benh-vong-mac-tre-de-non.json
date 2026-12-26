@@ -106,6 +106,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-vong-mac-tre-de-non:f1",
+   "section": "pathophysiology",
+   "text": "Đẻ non: tiếp xúc với oxy khí trời và oxy bổ sung",
+   "doc": "pmid-32965990",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-vong-mac-tre-de-non:f2",
+   "section": "pathophysiology",
+   "text": "Võng mạc chậm tạo mạch",
+   "doc": "pmid-32965990",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-vong-mac-tre-de-non:f3",
+   "section": "pathophysiology",
+   "text": "Mao mạch đang phát triển co lại rồi tắc",
+   "doc": "pmid-32965990",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-vong-mac-tre-de-non:a3",
    "section": "pathophysiology",
    "text": "Trong tử cung, võng mạc ở trạng thái thiếu oxy sinh lý, VEGF cao thúc đẩy tạo mạch.",
@@ -383,5 +407,208 @@
    "en": "FZD4"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai pha của bệnh võng mạc trẻ đẻ non",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Trong tử cung: thiếu oxy sinh lý, VEGF cao, mạch võng mạc phát triển",
+     "c": [
+      "benh-vong-mac-tre-de-non:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Đẻ non: tiếp xúc với oxy khí trời và oxy bổ sung",
+     "c": [
+      "benh-vong-mac-tre-de-non:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Thiếu dinh dưỡng tương đối: IGF-1 thấp",
+     "c": [
+      "benh-vong-mac-tre-de-non:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Võng mạc chậm tạo mạch",
+     "c": [
+      "benh-vong-mac-tre-de-non:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Mao mạch đang phát triển co lại rồi tắc",
+     "c": [
+      "benh-vong-mac-tre-de-non:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tăng sinh mạch máu võng mạc",
+     "c": [
+      "benh-vong-mac-tre-de-non:ab599001"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng sinh xơ mạch, co kéo",
+     "c": [
+      "benh-vong-mac-tre-de-non:a13"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Bong võng mạc, tổn thương vĩnh viễn",
+     "c": [
+      "benh-vong-mac-tre-de-non:a13",
+      "benh-vong-mac-tre-de-non:ab599001"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "a",
+     "how": "down"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "sang-loc",
+   "kind": "DIAGNOSIS",
+   "title": "Sàng lọc và quyết định điều trị",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sinh từ 30 tuần trở xuống hoặc nặng từ 1 500 g trở xuống?",
+     "c": [
+      "benh-vong-mac-tre-de-non:a7"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Soi đáy mắt có giãn đồng tử",
+         "c": [
+          "benh-vong-mac-tre-de-non:a7"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Có người theo dõi: trẻ có thể ngừng thở, nhịp chậm khi khám",
+         "c": [
+          "benh-vong-mac-tre-de-non:a8"
+         ]
+        },
+        {
+         "t": "Typ I theo ETROP?",
+         "c": [
+          "benh-vong-mac-tre-de-non:a11",
+          "benh-vong-mac-tre-de-non:a10"
+         ],
+         "if": [
+          {
+           "a": "Phải",
+           "then": [
+            {
+             "t": "Điều trị: laser, thuốc kháng VEGF hoặc phẫu thuật dịch kính võng mạc",
+             "c": [
+              "benh-vong-mac-tre-de-non:a11",
+              "benh-vong-mac-tre-de-non:a14"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Sau bevacizumab: có thể tái hoạt động tới 3 năm sau sinh",
+             "c": [
+              "benh-vong-mac-tre-de-non:a12"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Không phải mọi trường hợp đều cần điều trị",
+             "c": [
+              "benh-vong-mac-tre-de-non:a10"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đủ tháng có tiền sử gia đình: nghĩ tới bệnh dịch kính võng mạc xuất tiết gia đình",
+         "c": [
+          "benh-vong-mac-tre-de-non:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

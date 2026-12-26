@@ -128,6 +128,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-vitamin-a:f1",
+   "section": "pathophysiology",
+   "text": "Sởi: tăng nhu cầu, tăng mất vitamin A qua nước tiểu",
+   "doc": "pmid-33620821",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-a:f2",
+   "section": "pathophysiology",
+   "text": "Khô kết mạc, vệt Bitot",
+   "doc": "pmid-33620821",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-a:f3",
+   "section": "pathophysiology",
+   "text": "Hàng rào niêm mạc hô hấp, tiêu hóa, tiết niệu suy yếu",
+   "doc": "pmid-33620821",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-vitamin-a:a5",
    "section": "pathophysiology",
    "text": "Ở võng mạc, thiếu vitamin A làm giảm tái tạo rhodopsin nên giảm khả năng nhìn trong tối.",
@@ -267,5 +291,194 @@
    "to": 31
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu vitamin A ảnh hưởng tới võng mạc, biểu mô và miễn dịch",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Suy dinh dưỡng, nhiễm trùng tiêu hóa tái diễn",
+     "c": [
+      "thieu-vitamin-a:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Sởi: tăng nhu cầu, tăng mất vitamin A qua nước tiểu",
+     "c": [
+      "thieu-vitamin-a:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thiếu vitamin A",
+     "c": [
+      "thieu-vitamin-a:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Giảm tái tạo rhodopsin ở võng mạc",
+     "c": [
+      "thieu-vitamin-a:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Biểu mô dị sản vảy, sừng hóa, mất tế bào đài",
+     "c": [
+      "thieu-vitamin-a:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Quáng gà",
+     "c": [
+      "thieu-vitamin-a:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Khô kết mạc, vệt Bitot",
+     "c": [
+      "thieu-vitamin-a:f2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Loét, nhuyễn, thủng giác mạc, mù vĩnh viễn",
+     "c": [
+      "thieu-vitamin-a:a14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Hàng rào niêm mạc hô hấp, tiêu hóa, tiết niệu suy yếu",
+     "c": [
+      "thieu-vitamin-a:f3"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Hay nhiễm trùng",
+     "c": [
+      "thieu-vitamin-a:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Phác đồ vitamin A liều cao theo tuổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Uống vào ngày 1, 2 và 15",
+     "c": [
+      "thieu-vitamin-a:a12"
+     ]
+    },
+    {
+     "t": "Tuổi?",
+     "c": [
+      "thieu-vitamin-a:a12"
+     ],
+     "if": [
+      {
+       "a": "Dưới 6 tháng",
+       "then": [
+        {
+         "t": "50 000 IU mỗi liều (nguồn không nêu liều tối đa)",
+         "c": [
+          "thieu-vitamin-a:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "6–12 tháng",
+       "then": [
+        {
+         "t": "100 000 IU mỗi liều (nguồn không nêu liều tối đa)",
+         "c": [
+          "thieu-vitamin-a:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị tiêu chảy, sởi, viêm đường hô hấp kèm theo",
+     "c": [
+      "thieu-vitamin-a:vb52"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

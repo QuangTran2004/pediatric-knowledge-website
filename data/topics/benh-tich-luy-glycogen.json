@@ -167,6 +167,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-tich-luy-glycogen:f1",
+   "section": "pathophysiology",
+   "text": "Glucose-6-phosphat ứ lại, tăng acid lactic (typ I)",
+   "doc": "pmid-29083788",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-tich-luy-glycogen:f2",
+   "section": "pathophysiology",
+   "text": "Bệnh cơ tim, rối loạn dẫn truyền ở một số thể",
+   "doc": "pmid-29083788",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-tich-luy-glycogen:a4",
    "section": "pathophysiology",
    "text": "Glycogen ở gan giữ ổn định đường huyết, còn glycogen ở cơ cung cấp năng lượng khi gắng sức.",
@@ -277,5 +293,258 @@
    "to": 369
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ gan to, hạ đường huyết",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ thấp hoặc chậm vận động kèm hạ đường huyết phải tìm bệnh này",
+     "c": [
+      "benh-tich-luy-glycogen:a7"
+     ]
+    },
+    {
+     "t": "Nghiệm pháp nhịn đói chỉ làm nội trú có theo dõi",
+     "c": [
+      "benh-tich-luy-glycogen:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Xét nghiệm nào bất thường?",
+     "c": [
+      "benh-tich-luy-glycogen:a9",
+      "benh-tich-luy-glycogen:a10",
+      "benh-tich-luy-glycogen:a11"
+     ],
+     "if": [
+      {
+       "a": "Triglycerid, men gan tăng",
+       "c": [
+        "benh-tich-luy-glycogen:a9"
+       ],
+       "then": [
+        {
+         "t": "Thể gan; acid lactic tăng gợi ý typ I",
+         "c": [
+          "benh-tich-luy-glycogen:a9",
+          "benh-tich-luy-glycogen:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Creatin kinase, myoglobin niệu tăng",
+       "c": [
+        "benh-tich-luy-glycogen:a10"
+       ],
+       "then": [
+        {
+         "t": "Thể cơ",
+         "c": [
+          "benh-tich-luy-glycogen:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân tích gen để xác định typ",
+     "c": [
+      "benh-tich-luy-glycogen:vc35"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Phòng hạ đường huyết",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phòng hạ đường huyết bằng tinh bột",
+     "c": [
+      "benh-tich-luy-glycogen:a15"
+     ]
+    },
+    {
+     "t": "Typ VI?",
+     "c": [
+      "benh-tich-luy-glycogen:ab17607",
+      "benh-tich-luy-glycogen:ab176014"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Ăn giàu đạm, ít tinh bột đường, kèm tinh bột ngô",
+         "c": [
+          "benh-tich-luy-glycogen:ab17607"
+         ]
+        },
+        {
+         "t": "Tránh glucagon, tránh nhiều đường đơn",
+         "c": [
+          "benh-tich-luy-glycogen:ab176014"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Typ khác",
+       "then": [
+        {
+         "t": "Xử trí tăng lactat, acid uric, lipid máu",
+         "c": [
+          "benh-tich-luy-glycogen:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ung thư gan hoặc suy gan: cân nhắc ghép gan",
+     "c": [
+      "benh-tich-luy-glycogen:a14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Glycogen không dùng được ở gan và cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu enzym do gen, đa số di truyền lặn",
+     "c": [
+      "benh-tich-luy-glycogen:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Gan không giữ được đường huyết",
+     "c": [
+      "benh-tich-luy-glycogen:a4",
+      "benh-tich-luy-glycogen:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Cơ thiếu năng lượng khi gắng sức",
+     "c": [
+      "benh-tich-luy-glycogen:a4",
+      "benh-tich-luy-glycogen:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Glucose-6-phosphat ứ lại, tăng acid lactic (typ I)",
+     "c": [
+      "benh-tich-luy-glycogen:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Hạ đường huyết, gan to",
+     "c": [
+      "benh-tich-luy-glycogen:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chuột rút, kém chịu gắng sức, yếu cơ",
+     "c": [
+      "benh-tich-luy-glycogen:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Toan máu, tăng lipid máu",
+     "c": [
+      "benh-tich-luy-glycogen:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Co giật, ngừng tim do hạ đường huyết",
+     "c": [
+      "benh-tich-luy-glycogen:a16"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Bệnh cơ tim, rối loạn dẫn truyền ở một số thể",
+     "c": [
+      "benh-tich-luy-glycogen:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

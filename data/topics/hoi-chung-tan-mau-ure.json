@@ -135,6 +135,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-tan-mau-ure:f1",
+   "section": "pathophysiology",
+   "text": "Phức hợp độc tố – Gb3 gắn ribosom, ngừng tổng hợp protein và gây chết tế bào theo chương trình",
+   "doc": "pmid-32310498",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-tan-mau-ure:a5",
    "section": "pathophysiology",
    "text": "Vi khuẩn xuyên qua lớp niêm mạc ruột và tiết độc tố Shiga gắn vào thụ thể Gb3.",
@@ -325,5 +333,306 @@
    "to": 125
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh vi mạch huyết khối do độc tố Shiga",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thịt bò tái, sữa chưa tiệt khuẩn có vi khuẩn sinh độc tố Shiga",
+     "c": [
+      "hoi-chung-tan-mau-ure:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vi khuẩn xuyên niêm mạc ruột, tiết độc tố",
+     "c": [
+      "hoi-chung-tan-mau-ure:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Độc tố gắn thụ thể Gb3, ức chế tổng hợp protein, tế bào chết",
+     "c": [
+      "hoi-chung-tan-mau-ure:a5",
+      "hoi-chung-tan-mau-ure:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Thể không điển hình: bất thường gen bổ thể, phế cầu",
+     "c": [
+      "hoi-chung-tan-mau-ure:a2",
+      "hoi-chung-tan-mau-ure:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Bệnh vi mạch huyết khối",
+     "c": [
+      "hoi-chung-tan-mau-ure:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau bụng, tiêu chảy",
+     "c": [
+      "hoi-chung-tan-mau-ure:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thiếu máu tan máu vi mạch, giảm tiểu cầu",
+     "c": [
+      "hoi-chung-tan-mau-ure:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Tổn thương thận cấp: thiểu niệu, vô niệu",
+     "c": [
+      "hoi-chung-tan-mau-ure:a6",
+      "hoi-chung-tan-mau-ure:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Cần lọc máu ở tới 50%",
+     "c": [
+      "hoi-chung-tan-mau-ure:a18"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tổn thương thần kinh, tim",
+     "c": [
+      "hoi-chung-tan-mau-ure:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận hội chứng tan máu urê huyết",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thiểu niệu, xanh xao, chấm xuất huyết sau tiêu chảy 5–13 ngày",
+     "c": [
+      "hoi-chung-tan-mau-ure:a9"
+     ]
+    },
+    {
+     "t": "LDH tăng, haptoglobin giảm, mảnh vỡ hồng cầu",
+     "c": [
+      "hoi-chung-tan-mau-ure:a10"
+     ]
+    },
+    {
+     "t": "Có tiền sử tiêu chảy khoảng 2 tuần trước đó?",
+     "c": [
+      "hoi-chung-tan-mau-ure:vn133"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm độc tố Shiga hoặc nuôi cấy phân: thể do STEC",
+         "c": [
+          "hoi-chung-tan-mau-ure:vn134",
+          "hoi-chung-tan-mau-ure:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Coombs?",
+         "c": [
+          "hoi-chung-tan-mau-ure:a11"
+         ],
+         "if": [
+          {
+           "a": "Dương tính",
+           "then": [
+            {
+             "t": "Có thể do phế cầu",
+             "c": [
+              "hoi-chung-tan-mau-ure:a11"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Âm tính",
+           "then": [
+            {
+             "t": "Phân biệt TTP, đông máu rải rác trong lòng mạch, viêm mạch hệ thống",
+             "c": [
+              "hoi-chung-tan-mau-ure:a13"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo nguyên nhân",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bù dịch đủ: bù không đủ làm tăng nhu cầu lọc máu",
+     "c": [
+      "hoi-chung-tan-mau-ure:a15"
+     ]
+    },
+    {
+     "t": "Nguyên nhân?",
+     "c": [
+      "hoi-chung-tan-mau-ure:a16",
+      "hoi-chung-tan-mau-ure:a17",
+      "hoi-chung-tan-mau-ure:ab154115",
+      "hoi-chung-tan-mau-ure:ab15417"
+     ],
+     "if": [
+      {
+       "a": "Do E. coli, thể điển hình",
+       "c": [
+        "hoi-chung-tan-mau-ure:a16"
+       ],
+       "then": [
+        {
+         "t": "Hỗ trợ là chính",
+         "c": [
+          "hoi-chung-tan-mau-ure:a14"
+         ]
+        },
+        {
+         "t": "Tránh thuốc giảm nhu động ruột và kháng sinh",
+         "c": [
+          "hoi-chung-tan-mau-ure:a16"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Do Shigella dysenteriae hoặc phế cầu",
+       "c": [
+        "hoi-chung-tan-mau-ure:a17"
+       ],
+       "then": [
+        {
+         "t": "Kháng sinh sớm cải thiện kết cục",
+         "c": [
+          "hoi-chung-tan-mau-ure:a17"
+         ]
+        },
+        {
+         "t": "Do phế cầu: chống chỉ định liệu pháp huyết tương",
+         "c": [
+          "hoi-chung-tan-mau-ure:ab154115"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không điển hình",
+       "c": [
+        "hoi-chung-tan-mau-ure:ab15417"
+       ],
+       "then": [
+        {
+         "t": "Eculizumab",
+         "c": [
+          "hoi-chung-tan-mau-ure:ab15417"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

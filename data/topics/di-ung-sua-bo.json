@@ -191,6 +191,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "di-ung-sua-bo:f1",
+   "section": "pathophysiology",
+   "text": "IgE gắn lên dưỡng bào",
+   "doc": "pmid-31194400",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-sua-bo:f2",
+   "section": "pathophysiology",
+   "text": "Phản ứng qua IgE gây triệu chứng tức thì",
+   "doc": "pmid-31194400",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "di-ung-sua-bo:a3",
    "section": "pathophysiology",
    "text": "Phản ứng qua IgE do tế bào Th2 và tế bào B tạo IgE, làm dưỡng bào giải phóng histamin khi tiếp xúc lại.",
@@ -325,5 +341,244 @@
    "to": 714
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hai con đường miễn dịch của dị ứng đạm sữa bò",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Casein, protein nước sữa",
+     "c": [
+      "di-ung-sua-bo:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào Th2 và tế bào B tạo IgE",
+     "c": [
+      "di-ung-sua-bo:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "IgE gắn lên dưỡng bào",
+     "c": [
+      "di-ung-sua-bo:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tiếp xúc lại: dưỡng bào giải phóng histamin",
+     "c": [
+      "di-ung-sua-bo:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Phản ứng tức thì: phát ban, nôn",
+     "c": [
+      "di-ung-sua-bo:vnlb_41_42",
+      "di-ung-sua-bo:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Phản vệ: tái, mềm nhẽo, khó thở, sốc",
+     "c": [
+      "di-ung-sua-bo:a14"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Tế bào T và bạch cầu ái toan hoạt hóa",
+     "c": [
+      "di-ung-sua-bo:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Phản ứng muộn, dễ nhầm với đau bụng quấy khóc hoặc trào ngược",
+     "c": [
+      "di-ung-sua-bo:a4",
+      "di-ung-sua-bo:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi dị ứng đạm sữa bò",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Triệu chứng xuất hiện khi nào sau khi ăn?",
+     "c": [
+      "di-ung-sua-bo:vnlb_27_43",
+      "di-ung-sua-bo:a6"
+     ],
+     "if": [
+      {
+       "a": "Vài phút đến dưới 1 giờ",
+       "c": [
+        "di-ung-sua-bo:vnlb_27_43"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới phản ứng qua IgE: phát ban, nôn, hiếm gặp sốc phản vệ",
+         "c": [
+          "di-ung-sua-bo:vnlb_27_43",
+          "di-ung-sua-bo:vnlb_41_42"
+         ]
+        },
+        {
+         "t": "Tìm IgE đặc hiệu với sữa, test lẩy da",
+         "c": [
+          "di-ung-sua-bo:a8",
+          "di-ung-sua-bo:a9"
+         ]
+        },
+        {
+         "t": "Từng sốc phản vệ hoặc phản ứng da nặng: không làm test thử thách",
+         "c": [
+          "di-ung-sua-bo:vnlb_65"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Muộn",
+       "c": [
+        "di-ung-sua-bo:a6"
+       ],
+       "then": [
+        {
+         "t": "Dễ nhầm với đau bụng quấy khóc hoặc trào ngược",
+         "c": [
+          "di-ung-sua-bo:a6"
+         ]
+        },
+        {
+         "t": "Thay đổi phân hoặc vài vệt máu chưa đủ để chẩn đoán",
+         "c": [
+          "di-ung-sua-bo:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dinh-duong",
+   "kind": "TREATMENT",
+   "title": "Dinh dưỡng cho trẻ dị ứng đạm sữa bò",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại bỏ sữa bò và sản phẩm có đạm sữa, bảo đảm dinh dưỡng",
+     "c": [
+      "di-ung-sua-bo:a11"
+     ]
+    },
+    {
+     "t": "Trẻ đang ăn gì?",
+     "c": [
+      "di-ung-sua-bo:a12",
+      "di-ung-sua-bo:a13"
+     ],
+     "if": [
+      {
+       "a": "Bú mẹ",
+       "then": [
+        {
+         "t": "Mẹ có thể phải kiêng sữa",
+         "c": [
+          "di-ung-sua-bo:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sữa công thức",
+       "then": [
+        {
+         "t": "Công thức thủy phân hoàn toàn",
+         "c": [
+          "di-ung-sua-bo:a13"
+         ]
+        },
+        {
+         "t": "Thể nặng hoặc không đáp ứng: công thức acid amin",
+         "c": [
+          "di-ung-sua-bo:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Test ăn lại, thường hằng năm",
+     "c": [
+      "di-ung-sua-bo:vnlb_79"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

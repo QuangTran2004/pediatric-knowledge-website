@@ -227,6 +227,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ta:f1",
+   "section": "pathophysiology",
+   "text": "Số lượng lớn vi khuẩn mới vượt qua được acid dạ dày",
+   "doc": "pmid-30252355",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:f2",
+   "section": "pathophysiology",
+   "text": "Tiểu đơn vị A1 hoạt hóa adenylat cyclase, tăng cAMP",
+   "doc": "pmid-30252355",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ta:f3",
+   "section": "pathophysiology",
+   "text": "Giảm hấp thu natri, clorid; tăng tiết clorid và nước",
+   "doc": "pmid-30252355",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ta:a3",
    "section": "pathophysiology",
    "text": "Vi khuẩn không xâm nhập, cư trú ở ruột non và tiết độc tố gây tiêu chảy xuất tiết.",
@@ -611,5 +635,185 @@
    "frequency": "Frequent (79-30%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Độc tố tả làm ruột tiết nước",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nước, thức ăn nhiễm Vibrio cholerae",
+     "c": [
+      "ta:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Số lượng lớn vi khuẩn mới vượt qua được acid dạ dày",
+     "c": [
+      "ta:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Bám vào biểu mô ruột non, tiết độc tố, không xâm nhập",
+     "c": [
+      "ta:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tiểu đơn vị A1 hoạt hóa adenylat cyclase, tăng cAMP",
+     "c": [
+      "ta:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm hấp thu natri, clorid; tăng tiết clorid và nước",
+     "c": [
+      "ta:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tiêu chảy toàn nước, không đau bụng, không sốt",
+     "c": [
+      "ta:a4",
+      "ta:ab23551"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Mất trên 10% cân nặng: mắt trũng, mạch yếu, thiểu niệu",
+     "c": [
+      "ta:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Sốc giảm thể tích, toan chuyển hóa trong vài giờ",
+     "c": [
+      "ta:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí trẻ nghi bệnh tả",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tiêu chảy toàn nước, nhiều, không đau bụng, không sốt",
+     "c": [
+      "ta:a4",
+      "ta:ab23551"
+     ]
+    },
+    {
+     "t": "Mạch yếu, mắt trũng, thóp lõm, thiểu niệu?",
+     "c": [
+      "ta:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Mất trên 10% cân nặng: có thể sốc giảm thể tích, bù ngay",
+         "c": [
+          "ta:a6",
+          "ta:a5",
+          "ta:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bù nước đường uống là nền tảng",
+         "c": [
+          "ta:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Mất dịch trung bình 20 mL/kg/giờ",
+     "c": [
+      "ta:a11"
+     ]
+    },
+    {
+     "t": "Tìm hạ kali, hạ calci máu, toan chuyển hóa",
+     "c": [
+      "ta:a7"
+     ]
+    },
+    {
+     "t": "Tiếp tục bú mẹ, bổ sung kẽm",
+     "c": [
+      "ta:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

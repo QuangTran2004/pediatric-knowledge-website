@@ -308,6 +308,54 @@
    "quote": "- Duy trì thể tích tuần hoàn - Điều trị triệu chứng - Điều trị nguyên nhân",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau:f8",
+   "section": "pathophysiology",
+   "text": "Tự kháng thể IgG gắn lên màng hồng cầu",
+   "doc": "pmid-39163433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau:f9",
+   "section": "pathophysiology",
+   "text": "Tự phát, hoặc thứ phát do bệnh nền, do thuốc",
+   "doc": "pmid-39163433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau:f10",
+   "section": "pathophysiology",
+   "text": "Hồng cầu bị phá hủy ngoài lòng mạch, chủ yếu ở lách",
+   "doc": "pmid-39163433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau:f11",
+   "section": "pathophysiology",
+   "text": "Hồng cầu cầu nhỏ kém biến dạng, mắc lại trong xoang lách",
+   "doc": "pmid-39163433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau:f12",
+   "section": "pathophysiology",
+   "text": "Bổ thể gắn lên màng hồng cầu",
+   "doc": "pmid-39163433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau:f13",
+   "section": "pathophysiology",
+   "text": "Tan máu trong lòng mạch khi nặng",
+   "doc": "pmid-39163433",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -548,7 +596,127 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tan máu tự miễn do kháng thể ấm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tự kháng thể IgG gắn lên màng hồng cầu",
+     "c": [
+      "thieu-mau-tan-mau:f8"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tự phát, hoặc thứ phát do bệnh nền, do thuốc",
+     "c": [
+      "thieu-mau-tan-mau:f9"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hồng cầu bị phá hủy ngoài lòng mạch, chủ yếu ở lách",
+     "c": [
+      "thieu-mau-tan-mau:f10"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Hồng cầu cầu nhỏ kém biến dạng, mắc lại trong xoang lách",
+     "c": [
+      "thieu-mau-tan-mau:f11"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Bổ thể gắn lên màng hồng cầu",
+     "c": [
+      "thieu-mau-tan-mau:f12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tan máu trong lòng mạch khi nặng",
+     "c": [
+      "thieu-mau-tan-mau:f13"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Da xanh, thở nhanh, tim nhanh, vàng da",
+     "c": [
+      "thieu-mau-tan-mau:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Suy tim, suy thận cấp, tắc mạch",
+     "c": [
+      "thieu-mau-tan-mau:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "a",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -170,6 +170,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "loet-da-day-ta-trang:f6",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn cư trú, gây viêm niêm mạc",
+   "doc": "pmid-30521213",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loet-da-day-ta-trang:f7",
+   "section": "pathophysiology",
+   "text": "Giảm tiết bicarbonat, tăng acid, dị sản dạ dày",
+   "doc": "pmid-30521213",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loet-da-day-ta-trang:f8",
+   "section": "pathophysiology",
+   "text": "Lớp niêm mạc bảo vệ bị tổn thương",
+   "doc": "pmid-30521213",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "loet-da-day-ta-trang:a2",
    "section": "pathophysiology",
    "text": "Loét là hậu quả của mất cân bằng giữa yếu tố bảo vệ và yếu tố tấn công niêm mạc dạ dày.",
@@ -369,7 +393,189 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất cân bằng bảo vệ – tấn công trong loét dạ dày tá tràng",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Helicobacter pylori",
+     "c": [
+      "loet-da-day-ta-trang:ab12133"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thuốc chống viêm không steroid, aspirin",
+     "c": [
+      "loet-da-day-ta-trang:ab12133"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Vi khuẩn cư trú, gây viêm niêm mạc",
+     "c": [
+      "loet-da-day-ta-trang:f6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Giảm tiết bicarbonat, tăng acid, dị sản dạ dày",
+     "c": [
+      "loet-da-day-ta-trang:f7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Lớp niêm mạc bảo vệ bị tổn thương",
+     "c": [
+      "loet-da-day-ta-trang:f8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Lớp trong tiếp xúc với acid",
+     "c": [
+      "loet-da-day-ta-trang:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Ổ loét",
+     "c": [
+      "loet-da-day-ta-trang:a2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau liên quan bữa ăn, đau về đêm",
+     "c": [
+      "loet-da-day-ta-trang:vn10",
+      "loet-da-day-ta-trang:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Chảy máu, thủng, hẹp môn vị",
+     "c": [
+      "loet-da-day-ta-trang:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau thượng vị nghi loét",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau liên quan bữa ăn thế nào?",
+     "c": [
+      "loet-da-day-ta-trang:vn10"
+     ],
+     "if": [
+      {
+       "a": "Tăng ngay sau ăn",
+       "then": [
+        {
+         "t": "Gợi ý loét dạ dày",
+         "c": [
+          "loet-da-day-ta-trang:vn10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tăng sau ăn vài giờ, đau đêm",
+       "then": [
+        {
+         "t": "Gợi ý loét tá tràng",
+         "c": [
+          "loet-da-day-ta-trang:vn10",
+          "loet-da-day-ta-trang:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nôn ra máu hoặc phân đen",
+     "c": [
+      "loet-da-day-ta-trang:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chỉ chẩn đoán được bằng nội soi hoặc hình ảnh",
+     "c": [
+      "loet-da-day-ta-trang:ab12134"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

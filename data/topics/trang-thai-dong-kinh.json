@@ -248,6 +248,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "trang-thai-dong-kinh:f14",
+   "section": "pathophysiology",
+   "text": "Dẫn truyền kích thích: glutamat, aspartat, acetylcholin",
+   "doc": "pmid-28613459",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trang-thai-dong-kinh:f15",
+   "section": "pathophysiology",
+   "text": "Dẫn truyền ức chế: GABA, chẹn thụ thể NMDA bằng magnesi",
+   "doc": "pmid-28613459",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trang-thai-dong-kinh:f16",
+   "section": "pathophysiology",
+   "text": "Neuron tiếp tục phóng điện",
+   "doc": "pmid-28613459",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "trang-thai-dong-kinh:a6",
    "section": "pathophysiology",
    "text": "Hưng phấn quá mức, ức chế không đủ hoặc cả hai dẫn tới trạng thái động kinh.",
@@ -576,7 +600,201 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao cơn co giật không tự ngừng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Sốt, nhiễm trùng thần kinh trung ương, rối loạn chuyển hóa",
+     "c": [
+      "trang-thai-dong-kinh:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Hạ đường huyết, hạ natri máu",
+     "c": [
+      "trang-thai-dong-kinh:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Dẫn truyền kích thích: glutamat, aspartat, acetylcholin",
+     "c": [
+      "trang-thai-dong-kinh:f14"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Dẫn truyền ức chế: GABA, chẹn thụ thể NMDA bằng magnesi",
+     "c": [
+      "trang-thai-dong-kinh:f15"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Kích thích quá mức, ức chế không đủ hoặc cả hai",
+     "c": [
+      "trang-thai-dong-kinh:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Neuron tiếp tục phóng điện",
+     "c": [
+      "trang-thai-dong-kinh:f16"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Co cứng – co giật toàn thể kèm rối loạn ý thức",
+     "c": [
+      "trang-thai-dong-kinh:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Thể không co giật: chỉ rối loạn ý thức, mắt lệch",
+     "c": [
+      "trang-thai-dong-kinh:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Rối loạn nhịp, tổn thương cơ tim, suy hô hấp, phù phổi",
+     "c": [
+      "trang-thai-dong-kinh:a17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Tìm nguyên nhân trong khi cắt cơn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường huyết tại giường, điều trị ngay nếu hạ",
+     "c": [
+      "trang-thai-dong-kinh:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có co giật rõ?",
+     "c": [
+      "trang-thai-dong-kinh:a7",
+      "trang-thai-dong-kinh:a8"
+     ],
+     "if": [
+      {
+       "a": "Co cứng – co giật toàn thể kèm rối loạn ý thức",
+       "then": [
+        {
+         "t": "Trạng thái động kinh co giật",
+         "c": [
+          "trang-thai-dong-kinh:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chỉ rối loạn ý thức, có thể lệch mắt cố định",
+       "then": [
+        {
+         "t": "Phải có điện não đồ mới xác định được",
+         "c": [
+          "trang-thai-dong-kinh:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điện giải, chức năng thận, công thức máu, dịch não tủy",
+     "c": [
+      "trang-thai-dong-kinh:a11"
+     ]
+    },
+    {
+     "t": "Cắt lớp vi tính nhanh nhất; cộng hưởng từ nhạy hơn với dị tật não",
+     "c": [
+      "trang-thai-dong-kinh:a12"
+     ]
+    },
+    {
+     "t": "Phân biệt ngộ độc cấp, bệnh não chuyển hóa, đột quỵ, chấn thương",
+     "c": [
+      "trang-thai-dong-kinh:a13"
+     ]
+    },
+    {
+     "t": "Liệt khu trú sau cơn có thể là liệt Todd",
+     "c": [
+      "trang-thai-dong-kinh:a9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

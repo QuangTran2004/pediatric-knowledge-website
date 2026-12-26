@@ -188,6 +188,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-khop-nhiem-khuan:f1",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn trong máu",
+   "doc": "pmid-30844203",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-nhiem-khuan:f2",
+   "section": "pathophysiology",
+   "text": "Vết thương xuyên, tiêm nội khớp",
+   "doc": "pmid-30844203",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-nhiem-khuan:f3",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn xâm nhập màng hoạt dịch và ổ khớp",
+   "doc": "pmid-30844203",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-nhiem-khuan:f4",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn bám nhờ adhesin, tiết độc tố",
+   "doc": "pmid-30844203",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-nhiem-khuan:f5",
+   "section": "pathophysiology",
+   "text": "Cytokin, protease",
+   "doc": "pmid-30844203",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-nhiem-khuan:f6",
+   "section": "pathophysiology",
+   "text": "Phá hủy khớp",
+   "doc": "pmid-30844203",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-khop-nhiem-khuan:a5",
    "section": "pathophysiology",
    "text": "Màng hoạt dịch nhiều mạch máu và không có màng đáy nên dễ nhiễm khuẩn theo đường máu.",
@@ -380,7 +428,214 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường vi khuẩn vào khớp và cách khớp bị phá hủy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn trong máu",
+     "c": [
+      "viem-khop-nhiem-khuan:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Vết thương xuyên, tiêm nội khớp",
+     "c": [
+      "viem-khop-nhiem-khuan:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Lan từ viêm xương tủy lân cận, nhất là khớp háng, vai",
+     "c": [
+      "viem-khop-nhiem-khuan:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Màng hoạt dịch nhiều mạch, không có màng đáy",
+     "c": [
+      "viem-khop-nhiem-khuan:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Vi khuẩn xâm nhập màng hoạt dịch và ổ khớp",
+     "c": [
+      "viem-khop-nhiem-khuan:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Vi khuẩn bám nhờ adhesin, tiết độc tố",
+     "c": [
+      "viem-khop-nhiem-khuan:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Cytokin, protease",
+     "c": [
+      "viem-khop-nhiem-khuan:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Một khớp sưng, nóng, đỏ, đau, trẻ không chịu cử động",
+     "c": [
+      "viem-khop-nhiem-khuan:vnhf_7_8",
+      "viem-khop-nhiem-khuan:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Phá hủy khớp",
+     "c": [
+      "viem-khop-nhiem-khuan:f6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Hoại tử xương, chênh lệch chiều dài chi",
+     "c": [
+      "viem-khop-nhiem-khuan:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sưng đau một khớp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khớp sưng, đau dữ dội khu trú, nhất là kèm sốt?",
+     "c": [
+      "viem-khop-nhiem-khuan:rkthe2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cấp cứu chỉnh hình",
+         "c": [
+          "viem-khop-nhiem-khuan:rkthe2"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Cấy máu, chọc dịch khớp trước khi cho kháng sinh",
+         "c": [
+          "viem-khop-nhiem-khuan:vnhf_22"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không sốt",
+       "then": [
+        {
+         "t": "Chưa loại trừ: sốt chỉ gặp ở 40–60%",
+         "c": [
+          "viem-khop-nhiem-khuan:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Dịch khớp: nhuộm Gram, nuôi cấy, đếm bạch cầu",
+     "c": [
+      "viem-khop-nhiem-khuan:a8"
+     ]
+    },
+    {
+     "t": "Bạch cầu trên 50 000 với 90% trung tính gợi ý vi khuẩn",
+     "c": [
+      "viem-khop-nhiem-khuan:a9"
+     ]
+    },
+    {
+     "t": "Phân biệt viêm khớp do virus, lupus, bệnh Still, u",
+     "c": [
+      "viem-khop-nhiem-khuan:a10"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -397,7 +397,69 @@
      ]
     }
    ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí sau khi loại trừ bệnh nặng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt cao, chỉ số viêm tăng mạnh?",
+     "c": [
+      "viem-khop-hang-thoang-qua:vnhe_30_31"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm khớp háng nhiễm khuẩn",
+         "c": [
+          "viem-khop-hang-thoang-qua:vnhe_30_31"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa chắc chắn",
+       "c": [
+        "viem-khop-hang-thoang-qua:a7"
+       ],
+       "then": [
+        {
+         "t": "Nhập viện theo dõi, khám nhiều lần",
+         "c": [
+          "viem-khop-hang-thoang-qua:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghỉ ngơi, tránh chịu lực, ibuprofen",
+         "c": [
+          "viem-khop-hang-thoang-qua:a8",
+          "viem-khop-hang-thoang-qua:vnhe_35_36_37"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kéo dài trên 2 tuần: tìm nguyên nhân khác",
+     "c": [
+      "viem-khop-hang-thoang-qua:vnhe_29"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

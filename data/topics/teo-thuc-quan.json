@@ -866,5 +866,77 @@
    "to": 416
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sùi bọt cua sau đẻ",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sùi bọt cua, sặc, suy hô hấp, tím ngay cữ bú đầu",
+     "c": [
+      "teo-thuc-quan:vn43_50_51"
+     ]
+    },
+    {
+     "t": "Ống thông dạ dày có xuống được?",
+     "c": [
+      "teo-thuc-quan:vn43_50_51",
+      "teo-thuc-quan:a6"
+     ],
+     "if": [
+      {
+       "a": "Không quá 9–10 cm",
+       "c": [
+        "teo-thuc-quan:vn43_50_51"
+       ],
+       "then": [
+        {
+         "t": "Phim ngực: ống cuộn lại phía trên chỗ teo",
+         "c": [
+          "teo-thuc-quan:a6"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Tìm dị tật VACTERL, CHARGE: siêu âm tim, thận, X-quang chi, cột sống",
+         "c": [
+          "teo-thuc-quan:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Xuống được",
+       "then": [
+        {
+         "t": "Phân biệt khe thanh – khí – thực quản, hẹp thực quản",
+         "c": [
+          "teo-thuc-quan:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cần thuốc cản quang thì dùng loại tan trong nước, tránh bari",
+     "c": [
+      "teo-thuc-quan:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Bảo vệ đường thở, hút dịch hầu họng liên tục, nhịn ăn, nuôi tĩnh mạch",
+     "c": [
+      "teo-thuc-quan:a10",
+      "teo-thuc-quan:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

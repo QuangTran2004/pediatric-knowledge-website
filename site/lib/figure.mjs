@@ -1,12 +1,13 @@
 // Flowcharts and protocol tables, drawn as plain HTML at build time: no library, readable on a phone, by a screen reader and in print.
 // A box says only what the checked statements it names say; the numbers after it lead to the list of references.
-import { docPath } from "./data.mjs";
+import { docPath, isDisease, topicPath } from "./data.mjs";
 import { cls, day, esc } from "./html.mjs";
+import { drawMechanism } from "./mechanism.mjs";
 import { figureKeys, visualType } from "./parts.mjs";
 import { drawBars, tag, visualAnchor } from "./visuals.mjs";
 
 export const figureAnchor = (f) => visualAnchor(f.id);
-export const figureTexts = (f) => { const out = [], walk = (xs) => { for (const s of xs) { if (s.t) out.push(s.t); for (const i of s.list ?? []) out.push(i.t); for (const b of s.if ?? []) { out.push(b.a); walk(b.then); } } }; walk(f.flow ?? []); for (const r of f.rows ?? []) for (const c of r) for (const i of c) out.push(i.t); for (const b of f.bars ?? []) out.push(`${b.t} ${b.v}${f.unit}`); return out; };
+export const figureTexts = (f) => { const out = [], walk = (xs) => { for (const s of xs) { if (s.t) out.push(s.t); for (const i of s.list ?? []) out.push(i.t); for (const b of s.if ?? []) { out.push(b.a); walk(b.then); } } }; walk(f.flow ?? []); for (const r of f.rows ?? []) for (const c of r) for (const i of c) out.push(i.t); for (const b of f.bars ?? []) out.push(`${b.t} ${b.v}${f.unit}`); for (const n of f.nodes ?? []) out.push(n.t); return out; };
 
 /** Whose guidance the figure follows, in the order in which it counts for a doctor in Vietnam. A hospital protocol is never called national guidance. */
 export function authority(docs) {
@@ -18,15 +19,17 @@ export function authority(docs) {
   return "Theo tổng quan học thuật. Thư viện chưa có hướng dẫn chính thức cho nội dung này.";
 }
 
-export function drawFigure(f, { data, S, byKey, mark, label }) {
+export function drawFigure(f, { data, S, byKey, mark, label, own }) {
   const id = figureAnchor(f), numbers = new Map(); let n = 0;
   const cites = (keys) => mark([...new Set((keys ?? []).map((k) => byKey(k)).filter(Boolean))]);
   // boxes are numbered in reading order, so that a jump can name its target and two doctors can speak of "box 5"
   const count = (xs) => { for (const s of xs) { if (s.go) continue; numbers.set(s, ++n); for (const b of s.if ?? []) count(b.then); } }; count(f.flow ?? []);
   const named = new Map([...numbers.keys()].filter((s) => s.id).map((s) => [s.id, s]));
+  // a box of an approach to a symptom that rests on the article of one disease leads there
+  const leads = (s) => { const at = [...new Set((s.c ?? []).map((k) => k.split(":")[0]))].filter((x) => x !== own).map((x) => data.topic.get(x)).filter(Boolean), t = !s.if && own && (at.find(isDisease) ?? (at.length === 1 ? at[0] : null)); return t ? `<p class="to small">${S.a(topicPath(t), `Xem bài ${esc(t.name_vi)}`)}</p>` : ""; };
   const step = (s, after) => {
     if (s.go) { const to = named.get(s.go), k = numbers.get(to); return `<li><a class="box go" href="#${id}-${k}">Chuyển tới ô ${k}</a></li>`; }
-    const k = numbers.get(s), box = `<div class="${cls("box", s.if && "ask", s.tone)}" id="${id}-${k}"><span class="no" aria-hidden="true">${k}</span><p>${esc(s.t)}${cites(s.c)}</p>${s.list ? `<ul>${s.list.map((i) => `<li>${esc(i.t)}${i.c.join() === (s.c ?? []).join() ? "" : cites(i.c)}</li>`).join("")}</ul>` : ""}</div>`;
+    const k = numbers.get(s), box = `<div class="${cls("box", s.if && "ask", s.tone)}" id="${id}-${k}"><span class="no" aria-hidden="true">${k}</span><p>${esc(s.t)}${cites(s.c)}</p>${s.list ? `<ul>${s.list.map((i) => `<li>${esc(i.t)}${i.c.join() === (s.c ?? []).join() ? "" : cites(i.c)}</li>`).join("")}</ul>` : ""}${leads(s)}</div>`;
     return `<li${after ? ' class="join"' : ""}>${box}${s.if ? `<ul class="fork n${Math.min(s.if.length, 5)}">${s.if.map((b) => `<li><p class="when">${esc(b.a)}</p>${flow(b.then)}</li>`).join("")}</ul>` : ""}</li>`;
   };
   const flow = (xs) => `<ol class="flow">${xs.map((s, i) => step(s, i > 0 && !!xs[i - 1].if)).join("")}</ol>`;
@@ -35,5 +38,6 @@ export function drawFigure(f, { data, S, byKey, mark, label }) {
   if (!docs.length) throw new Error(`${f.title}: hình không có nguồn`);
   const src = docs.map((d) => `${S.a(docPath(data, d), esc([d.class === "MOH_NATIONAL" ? "Bộ Y tế" : (d.acronym ?? S.issuer(d)), d.number].filter(Boolean).join(" ")))}${d.year || d.updated ? ` (${d.year ?? d.updated.slice(0, 4)})` : ""}`).join("; ");
   const chart = () => drawBars(f, `<p class="small muted">Số liệu${cites([...figureKeys(f)])}</p>`);
-  return `<figure class="algo" id="${id}" data-kind="${visualType(f)}"><figcaption><p class="small muted"><strong class="n">${tag(id)}</strong>${f.bars ? "" : ` ${esc(label)}`}</p><h3>${esc(f.title)}</h3><p class="small muted">Áp dụng: ${esc(f.for)}</p></figcaption><div class="canvas">${f.flow ? flow(f.flow) : f.bars ? chart() : table()}</div><div class="algofoot small muted">${f.note ? `<p>${esc(f.note)}</p>` : ""}<p>${authority(docs)} Nguồn: ${src}.</p><p>${f.bars ? "Biểu đồ" : f.flow ? "Sơ đồ" : "Bảng"} do trang này dựng từ các phát biểu đã đối chiếu, chưa có bác sĩ duyệt. Cập nhật ${day(f.updated)}.</p></div></figure>`;
+  const mechanism = () => drawMechanism(f, { id, numbers: (x) => [...cites(x.c).matchAll(/#tl-(\d+)/g)].map((m) => m[1]), cites: (x) => cites(x.c) });
+  return `<figure class="algo${f.nodes ? " mech" : ""}" id="${id}" data-kind="${visualType(f)}"><figcaption><p class="small muted"><strong class="n">${tag(id)}</strong>${f.bars ? "" : ` ${esc(label)}`}</p><h3>${esc(f.title)}</h3><p class="small muted">Áp dụng: ${esc(f.for)}</p></figcaption><div class="canvas">${f.flow ? flow(f.flow) : f.bars ? chart() : f.nodes ? mechanism() : table()}</div><div class="algofoot small muted">${f.note ? `<p>${esc(f.note)}</p>` : ""}<p>${f.nodes ? "" : `${authority(docs)} `}Nguồn: ${src}.</p><p>${f.nodes ? "Hình minh họa cơ chế, không phải ảnh thật. Sơ đồ" : f.bars ? "Biểu đồ" : f.flow ? "Sơ đồ" : "Bảng"} do trang này dựng từ các phát biểu đã đối chiếu, chưa có bác sĩ duyệt. Cập nhật ${day(f.updated)}.</p></div></figure>`;
 }

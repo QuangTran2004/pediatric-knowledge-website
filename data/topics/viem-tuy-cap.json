@@ -131,6 +131,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-tuy-cap:f6",
+   "section": "pathophysiology",
+   "text": "Rối loạn tín hiệu calci, ty thể, thiếu ATP",
+   "doc": "pmid-29494075",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-cap:f8",
+   "section": "pathophysiology",
+   "text": "Tiết cytokin, kéo bạch cầu trung tính và đơn nhân tới",
+   "doc": "pmid-29494075",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-cap:f9",
+   "section": "pathophysiology",
+   "text": "Tổn thương nội mô, tăng tính thấm, vi huyết khối",
+   "doc": "pmid-29494075",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-cap:f11",
+   "section": "pathophysiology",
+   "text": "Tăng áp lực trong ống tụy, như khi sỏi mật gây tắc",
+   "doc": "pmid-29494075",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-cap:f12",
+   "section": "pathophysiology",
+   "text": "Enzym hoạt hóa phá hủy nhu mô tụy và mỡ quanh tụy",
+   "doc": "pmid-29494075",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tuy-cap:f13",
+   "section": "pathophysiology",
+   "text": "Tổn thương nội mô và vi huyết khối dẫn tới đáp ứng viêm hệ thống, suy đa tạng",
+   "doc": "pmid-29494075",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-tuy-cap:a3",
    "section": "pathophysiology",
    "text": "Sự kiện trung tâm là enzym tiêu hóa, đặc biệt là trypsin, bị hoạt hóa sớm ngay trong tế bào nang tụy.",
@@ -367,7 +415,200 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của viêm tụy cấp",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tăng áp lực trong ống tụy, như khi sỏi mật gây tắc",
+     "c": [
+      "viem-tuy-cap:f11"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn tín hiệu calci, ty thể, thiếu ATP",
+     "c": [
+      "viem-tuy-cap:f6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Trypsin bị hoạt hóa sớm trong tế bào nang tụy",
+     "c": [
+      "viem-tuy-cap:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Trypsin hoạt hóa elastase, phospholipase",
+     "c": [
+      "viem-tuy-cap:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tụy tự tiêu, hoại tử mỡ quanh tụy",
+     "c": [
+      "viem-tuy-cap:a4",
+      "viem-tuy-cap:f12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Tiết cytokin, kéo bạch cầu trung tính và đơn nhân tới",
+     "c": [
+      "viem-tuy-cap:f8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tổn thương nội mô, tăng tính thấm, vi huyết khối",
+     "c": [
+      "viem-tuy-cap:f9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau thượng vị lan ra sau lưng, nôn",
+     "c": [
+      "viem-tuy-cap:a5",
+      "viem-tuy-cap:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Đáp ứng viêm hệ thống, suy đa tạng",
+     "c": [
+      "viem-tuy-cap:ab40752",
+      "viem-tuy-cap:f13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau thượng vị nghi viêm tụy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau thượng vị đột ngột, lan ra sau lưng, nôn",
+     "c": [
+      "viem-tuy-cap:a5",
+      "viem-tuy-cap:a6"
+     ]
+    },
+    {
+     "t": "Men tụy",
+     "c": [
+      "viem-tuy-cap:ab40754"
+     ]
+    },
+    {
+     "t": "Đủ ít nhất 2 tiêu chuẩn Atlanta sửa đổi?",
+     "c": [
+      "viem-tuy-cap:a7"
+     ],
+     "if": [
+      {
+       "a": "Đủ",
+       "then": [
+        {
+         "t": "Viêm tụy cấp: tìm sớm nguyên nhân",
+         "c": [
+          "viem-tuy-cap:a7",
+          "viem-tuy-cap:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa chắc chắn hoặc diễn biến nặng",
+       "c": [
+        "viem-tuy-cap:a8"
+       ],
+       "then": [
+        {
+         "t": "Chẩn đoán hình ảnh",
+         "c": [
+          "viem-tuy-cap:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không giải thích được hoặc có người thân bị: cân nhắc xét nghiệm gen",
+     "c": [
+      "viem-tuy-cap:a10"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

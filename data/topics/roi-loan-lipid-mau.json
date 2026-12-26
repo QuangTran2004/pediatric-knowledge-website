@@ -131,6 +131,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "roi-loan-lipid-mau:f1",
+   "section": "pathophysiology",
+   "text": "LDL và lipoprotein giàu triglycerid tăng trong máu",
+   "doc": "pmid-32809726",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:f2",
+   "section": "pathophysiology",
+   "text": "LDL bị oxy hóa, gây viêm",
+   "doc": "pmid-32809726",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "roi-loan-lipid-mau:f3",
+   "section": "pathophysiology",
+   "text": "Đại thực bào, tế bào T, cytokin làm hỏng nội mô",
+   "doc": "pmid-32809726",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "roi-loan-lipid-mau:a3",
    "section": "pathophysiology",
    "text": "Lipid không tan trong nước nên được vận chuyển nhờ lipoprotein.",
@@ -212,5 +236,241 @@
    "to": 87
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "LDL bị giữ lại ở thành động mạch",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nguyên phát: đột biến gen chuyển hóa lipid",
+     "c": [
+      "roi-loan-lipid-mau:ab97266"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thứ phát",
+     "c": [
+      "roi-loan-lipid-mau:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "LDL và lipoprotein giàu triglycerid tăng trong máu",
+     "c": [
+      "roi-loan-lipid-mau:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Bị giữ lại ở thành động mạch",
+     "c": [
+      "roi-loan-lipid-mau:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "LDL bị oxy hóa, gây viêm",
+     "c": [
+      "roi-loan-lipid-mau:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Đại thực bào, tế bào T, cytokin làm hỏng nội mô",
+     "c": [
+      "roi-loan-lipid-mau:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Xơ vữa động mạch",
+     "c": [
+      "roi-loan-lipid-mau:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Kín đáo, thường không có biểu hiện",
+     "c": [
+      "roi-loan-lipid-mau:vc9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Bệnh tim mạch",
+     "c": [
+      "roi-loan-lipid-mau:ab97263"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có lipid máu cao",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi tiền sử gia đình về lipid máu, biến cố tim mạch",
+     "c": [
+      "roi-loan-lipid-mau:a5"
+     ]
+    },
+    {
+     "t": "Kết quả bất thường khi chưa nhịn đói?",
+     "c": [
+      "roi-loan-lipid-mau:a7"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Làm lại lúc đói",
+         "c": [
+          "roi-loan-lipid-mau:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cholesterol toàn phần, HDL, LDL, triglycerid lúc đói",
+         "c": [
+          "roi-loan-lipid-mau:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm hội chứng thận hư, tắc mật, suy giáp, corticosteroid",
+     "c": [
+      "roi-loan-lipid-mau:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị rối loạn lipid máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại trừ nguyên nhân thứ phát trước khi dùng thuốc",
+     "c": [
+      "roi-loan-lipid-mau:a8"
+     ]
+    },
+    {
+     "t": "Thay đổi lối sống là lựa chọn hàng đầu, ít nhất 12 tháng",
+     "c": [
+      "roi-loan-lipid-mau:vc30"
+     ],
+     "list": [
+      {
+       "t": "Giảm chất béo bão hòa, chuyển hóa, đường tinh chế; tăng chất xơ",
+       "c": [
+        "roi-loan-lipid-mau:a10"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có dùng thuốc?",
+     "c": [
+      "roi-loan-lipid-mau:vc52"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kiểm tra lipid máu, SGOT, SGPT, CK 3 tháng một lần",
+         "c": [
+          "roi-loan-lipid-mau:vc52"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiếp tục chế độ ăn, tập thể dục, không hút thuốc lá",
+         "c": [
+          "roi-loan-lipid-mau:vc30"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

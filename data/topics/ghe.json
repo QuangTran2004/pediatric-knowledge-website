@@ -166,6 +166,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ghe:f1",
+   "section": "pathophysiology",
+   "text": "Lần đầu nhiễm: 4 đến 10 tuần mới có triệu chứng, trong lúc đó vẫn lây",
+   "doc": "pmid-31335026",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ghe:a3",
    "section": "pathophysiology",
    "text": "Cái ghẻ cái đào hầm trong lớp sừng, đẻ trứng và để lại phân.",
@@ -291,5 +299,171 @@
    "to": 69
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ cái ghẻ tới ngứa và mụn nước",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Lây qua da chạm da, quần áo, chăn chiếu",
+     "c": [
+      "ghe:vc1",
+      "ghe:vne3_3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Cái ghẻ cái đào hầm trong lớp sừng, đẻ trứng, để lại phân",
+     "c": [
+      "ghe:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Luống ghẻ",
+     "c": [
+      "ghe:vc11"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Kháng nguyên cái ghẻ gây viêm ở trung bì",
+     "c": [
+      "ghe:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Quá mẫn typ IV",
+     "c": [
+      "ghe:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Ngứa, sẩn, mụn nước",
+     "c": [
+      "ghe:a5",
+      "ghe:vc11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Lần đầu nhiễm: 4 đến 10 tuần mới có triệu chứng, trong lúc đó vẫn lây",
+     "c": [
+      "ghe:f1"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Mất ngủ, nhiễm khuẩn thứ phát",
+     "c": [
+      "ghe:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn thuốc bôi theo tuổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "ghe:a11",
+      "ghe:vne3_42_43_44_46_47"
+     ],
+     "if": [
+      {
+       "a": "Dưới 2 tháng",
+       "then": [
+        {
+         "t": "Mỡ lưu huỳnh 5–10%",
+         "c": [
+          "ghe:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 2 tháng",
+       "then": [
+        {
+         "t": "Permethrin 5% từ cổ trở xuống, tắm sau 8–12 giờ",
+         "c": [
+          "ghe:vne3_42_43_44_46_47"
+         ]
+        },
+        {
+         "t": "Trẻ nhỏ: bôi cả da đầu, mặt, tai; tránh mắt và miệng",
+         "c": [
+          "ghe:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có thể nhắc lại sau 7–14 ngày",
+     "c": [
+      "ghe:vne3_42_43_44_46_47"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

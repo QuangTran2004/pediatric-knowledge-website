@@ -529,7 +529,64 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Dùng và ngừng hormon tăng trưởng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị nguyên nhân",
+     "c": [
+      "thieu-hormone-tang-truong:f5"
+     ]
+    },
+    {
+     "t": "Tiêm dưới da buổi tối hằng ngày",
+     "c": [
+      "thieu-hormone-tang-truong:a14"
+     ]
+    },
+    {
+     "t": "Khám mỗi 3–6 tháng",
+     "c": [
+      "thieu-hormone-tang-truong:a16"
+     ]
+    },
+    {
+     "t": "Tăng dưới 2 cm/năm và đầu xương đã đóng?",
+     "c": [
+      "thieu-hormone-tang-truong:a15"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ngừng thuốc",
+         "c": [
+          "thieu-hormone-tang-truong:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Tiếp tục, đánh giá tốc độ tăng chiều cao",
+         "c": [
+          "thieu-hormone-tang-truong:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

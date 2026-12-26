@@ -202,5 +202,119 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Đánh giá và khép vết thương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cầm máu bằng ép trực tiếp",
+     "c": [
+      "vet-thuong-phan-mem:a4"
+     ]
+    },
+    {
+     "t": "Khám cảm giác trước khi gây tê; khám vận động tìm tổn thương gân",
+     "c": [
+      "vet-thuong-phan-mem:a5",
+      "vet-thuong-phan-mem:a6"
+     ]
+    },
+    {
+     "t": "Rửa bằng nước muối sinh lý sau gây tê; chụp chiếu khi nghi dị vật",
+     "c": [
+      "vet-thuong-phan-mem:a9",
+      "vet-thuong-phan-mem:a8"
+     ]
+    },
+    {
+     "t": "Vết cắn, nhiễm khuẩn rõ hoặc quá 24 giờ?",
+     "c": [
+      "vet-thuong-phan-mem:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không khâu kín",
+         "c": [
+          "vet-thuong-phan-mem:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Loại vết thương?",
+         "c": [
+          "vet-thuong-phan-mem:a10",
+          "vet-thuong-phan-mem:a11",
+          "vet-thuong-phan-mem:a12"
+         ],
+         "if": [
+          {
+           "a": "Ít căng, dễ khép mép",
+           "c": [
+            "vet-thuong-phan-mem:a11"
+           ],
+           "then": [
+            {
+             "t": "Keo dán da",
+             "c": [
+              "vet-thuong-phan-mem:a11"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không căng, không nằm trên khớp",
+           "c": [
+            "vet-thuong-phan-mem:a12"
+           ],
+           "then": [
+            {
+             "t": "Băng dán khép da",
+             "c": [
+              "vet-thuong-phan-mem:a12"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Đa số khác",
+           "c": [
+            "vet-thuong-phan-mem:a10"
+           ],
+           "then": [
+            {
+             "t": "Khâu mũi rời",
+             "c": [
+              "vet-thuong-phan-mem:a10"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cắt chỉ: mặt 3–5 ngày; da đầu và tay 7–10 ngày",
+     "c": [
+      "vet-thuong-phan-mem:a14"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

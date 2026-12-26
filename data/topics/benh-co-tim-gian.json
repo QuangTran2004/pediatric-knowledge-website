@@ -114,6 +114,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-co-tim-gian:f1",
+   "section": "pathophysiology",
+   "text": "Bù: tim nhanh, tăng trương lực mạch ngoại biên",
+   "doc": "pmid-28722940",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-co-tim-gian:f2",
+   "section": "pathophysiology",
+   "text": "Hoạt hóa hệ renin – angiotensin – aldosteron, catecholamin",
+   "doc": "pmid-28722940",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-co-tim-gian:a4",
    "section": "pathophysiology",
    "text": "Tái cấu trúc cơ tim làm tăng thể tích cuối tâm thu và cuối tâm trương, dẫn tới giảm chức năng tâm thu.",
@@ -276,5 +292,285 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tái cấu trúc và cơ chế bù trong bệnh cơ tim giãn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vô căn, đột biến gen, sau viêm cơ tim",
+     "c": [
+      "benh-co-tim-gian:a2",
+      "benh-co-tim-gian:a3",
+      "benh-co-tim-gian:a17"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tái cấu trúc cơ tim",
+     "c": [
+      "benh-co-tim-gian:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tăng thể tích cuối tâm thu, cuối tâm trương",
+     "c": [
+      "benh-co-tim-gian:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Giảm chức năng tâm thu",
+     "c": [
+      "benh-co-tim-gian:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Bù: tim nhanh, tăng trương lực mạch ngoại biên",
+     "c": [
+      "benh-co-tim-gian:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Hoạt hóa hệ renin – angiotensin – aldosteron, catecholamin",
+     "c": [
+      "benh-co-tim-gian:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hở van hai lá và ba lá",
+     "c": [
+      "benh-co-tim-gian:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Giai đoạn dài không triệu chứng",
+     "c": [
+      "benh-co-tim-gian:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Khó thở khi nằm, khó thở kịch phát về đêm, phù chân",
+     "c": [
+      "benh-co-tim-gian:a7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Rối loạn nhịp, đột tử, huyết khối tắc mạch",
+     "c": [
+      "benh-co-tim-gian:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "b",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tìm nguyên nhân bệnh cơ tim giãn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khó thở, khó thở khi nằm, phù chân; có thể chưa có triệu chứng",
+     "c": [
+      "benh-co-tim-gian:a7",
+      "benh-co-tim-gian:a6"
+     ]
+    },
+    {
+     "t": "Peptid lợi niệu typ B, troponin, chẩn đoán hình ảnh",
+     "c": [
+      "benh-co-tim-gian:a18"
+     ]
+    },
+    {
+     "t": "Chức năng tuyến giáp, HIV, điện giải, sắt; cân nhắc xét nghiệm gen",
+     "c": [
+      "benh-co-tim-gian:a9"
+     ]
+    },
+    {
+     "t": "Tìm được nguyên nhân thứ phát?",
+     "c": [
+      "benh-co-tim-gian:a8",
+      "benh-co-tim-gian:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị nguyên nhân cùng suy tim",
+         "c": [
+          "benh-co-tim-gian:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kết luận vô căn",
+         "c": [
+          "benh-co-tim-gian:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt chèn ép tim, viêm màng ngoài tim, bệnh cơ tim phì đại, hạn chế",
+     "c": [
+      "benh-co-tim-gian:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo giai đoạn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tình trạng?",
+     "c": [
+      "benh-co-tim-gian:a12",
+      "benh-co-tim-gian:a14",
+      "benh-co-tim-gian:a15"
+     ],
+     "if": [
+      {
+       "a": "Suy tim cấp ứ huyết",
+       "c": [
+        "benh-co-tim-gian:a12"
+       ],
+       "then": [
+        {
+         "t": "Lợi tiểu quai đường tĩnh mạch",
+         "c": [
+          "benh-co-tim-gian:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Phân suất tống máu giảm",
+       "c": [
+        "benh-co-tim-gian:a14"
+       ],
+       "then": [
+        {
+         "t": "Chẹn beta nếu không có chống chỉ định; ức chế men chuyển (nguồn chủ yếu cho người lớn)",
+         "c": [
+          "benh-co-tim-gian:a14",
+          "benh-co-tim-gian:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Giai đoạn cuối, đã điều trị nội khoa tối đa",
+       "c": [
+        "benh-co-tim-gian:a15"
+       ],
+       "then": [
+        {
+         "t": "Cân nhắc ghép tim",
+         "c": [
+          "benh-co-tim-gian:a15"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

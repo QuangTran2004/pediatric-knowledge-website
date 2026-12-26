@@ -90,6 +90,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nao-ung-thuy:f1",
+   "section": "pathophysiology",
+   "text": "Khối u, sẹo thần kinh đệm chặn đường đi",
+   "doc": "pmid-32809710",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nao-ung-thuy:f2",
+   "section": "pathophysiology",
+   "text": "Viêm, sẹo khoang dưới nhện, tăng áp lực tĩnh mạch",
+   "doc": "pmid-32809710",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nao-ung-thuy:f3",
+   "section": "pathophysiology",
+   "text": "Mọi tắc nghẽn trong hệ não thất, khoang dưới nhện hoặc xoang tĩnh mạch đều có thể gây não úng thủy",
+   "doc": "pmid-32809710",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nao-ung-thuy:a3",
    "section": "pathophysiology",
    "text": "Dịch não tủy chủ yếu do đám rối mạch mạc tiết ra trong các não thất.",
@@ -240,5 +264,245 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường đi của dịch não tủy và các chỗ có thể tắc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Đám rối mạch mạc tiết dịch trong não thất",
+     "c": [
+      "nao-ung-thuy:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Não thất bên, lỗ Monro, não thất ba, cống não, não thất tư",
+     "c": [
+      "nao-ung-thuy:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lỗ Luschka, lỗ Magendie, bể nền",
+     "c": [
+      "nao-ung-thuy:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hạt nhện hấp thu dịch vào xoang tĩnh mạch",
+     "c": [
+      "nao-ung-thuy:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Khối u, sẹo thần kinh đệm chặn đường đi",
+     "c": [
+      "nao-ung-thuy:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Viêm, sẹo khoang dưới nhện, tăng áp lực tĩnh mạch",
+     "c": [
+      "nao-ung-thuy:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Dịch não tủy ứ lại, não thất giãn",
+     "c": [
+      "nao-ung-thuy:ab97101",
+      "nao-ung-thuy:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Thóp phồng, giãn khớp sọ, tĩnh mạch da đầu nổi",
+     "c": [
+      "nao-ung-thuy:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Biểu hiện tùy tuổi, vị trí tắc, tốc độ tiến triển",
+     "c": [
+      "nao-ung-thuy:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "f",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đầu to, thóp phồng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thóp căng phồng, giãn khớp sọ, tĩnh mạch da đầu nổi",
+     "c": [
+      "nao-ung-thuy:a7"
+     ]
+    },
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "nao-ung-thuy:a8",
+      "nao-ung-thuy:a17"
+     ],
+     "if": [
+      {
+       "a": "Nhũ nhi",
+       "c": [
+        "nao-ung-thuy:a8"
+       ],
+       "then": [
+        {
+         "t": "Siêu âm qua thóp trước",
+         "c": [
+          "nao-ung-thuy:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn hơn",
+       "then": [
+        {
+         "t": "Cộng hưởng từ được ưu tiên",
+         "c": [
+          "nao-ung-thuy:a17"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thể cấp không điều trị ngay có thể thoát vị não",
+     "c": [
+      "nao-ung-thuy:ab97107"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị não úng thủy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị nguyên nhân",
+     "c": [
+      "nao-ung-thuy:a10"
+     ]
+    },
+    {
+     "t": "Đặt dẫn lưu ngay được?",
+     "c": [
+      "nao-ung-thuy:a14",
+      "nao-ung-thuy:ab97105"
+     ],
+     "if": [
+      {
+       "a": "Được",
+       "then": [
+        {
+         "t": "Dẫn lưu não thất là lựa chọn đầu tiên",
+         "c": [
+          "nao-ung-thuy:ab97105"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Có thể chọc não thất qua thóp trước",
+         "c": [
+          "nao-ung-thuy:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hẹp cống não: mở thông não thất ba qua nội soi; ở trẻ rất nhỏ kết quả không tốt",
+     "c": [
+      "nao-ung-thuy:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

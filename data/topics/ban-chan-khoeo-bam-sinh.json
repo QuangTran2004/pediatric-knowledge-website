@@ -239,5 +239,65 @@
    "to": 103
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Lịch điều trị Ponseti",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bắt đầu trong 1–2 tuần đầu",
+     "c": [
+      "ban-chan-khoeo-bam-sinh:a11"
+     ]
+    },
+    {
+     "t": "Thay bột mỗi 5–7 ngày, thường 5–9 lần",
+     "c": [
+      "ban-chan-khoeo-bam-sinh:a11"
+     ]
+    },
+    {
+     "t": "Tổng điểm Pirani 5–6?",
+     "c": [
+      "ban-chan-khoeo-bam-sinh:vnu95_43"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Có chỉ định phẫu thuật",
+         "c": [
+          "ban-chan-khoeo-bam-sinh:vnu95_43"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bó bột rồi duy trì bằng nẹp",
+         "c": [
+          "ban-chan-khoeo-bam-sinh:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nẹp 24 giờ trong 3 tháng đầu, sau đó ban đêm tới 4 tuổi",
+     "c": [
+      "ban-chan-khoeo-bam-sinh:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

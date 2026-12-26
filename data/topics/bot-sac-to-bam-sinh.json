@@ -276,5 +276,78 @@
    "to": 341
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận theo kích thước bớt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kích thước?",
+     "c": [
+      "bot-sac-to-bam-sinh:vne20_3_4_5"
+     ],
+     "if": [
+      {
+       "a": "Dưới 1,5 cm",
+       "then": [
+        {
+         "t": "Bớt nhỏ",
+         "c": [
+          "bot-sac-to-bam-sinh:vne20_3_4_5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "1,5 đến dưới 20 cm",
+       "then": [
+        {
+         "t": "Bớt lớn: lập kế hoạch điều trị sớm",
+         "c": [
+          "bot-sac-to-bam-sinh:vne20_3_4_5",
+          "bot-sac-to-bam-sinh:vne20_26"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 20 cm",
+       "then": [
+        {
+         "t": "Bớt khổng lồ: tìm hội chứng hắc tố thần kinh – da",
+         "c": [
+          "bot-sac-to-bam-sinh:a11",
+          "bot-sac-to-bam-sinh:vne20_26"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghi ngờ: soi da hoặc sinh thiết",
+     "c": [
+      "bot-sac-to-bam-sinh:a2"
+     ]
+    },
+    {
+     "t": "Phân biệt bớt xanh, dát Mông Cổ, dát cà phê sữa",
+     "c": [
+      "bot-sac-to-bam-sinh:a3"
+     ]
+    },
+    {
+     "t": "Dặn theo dõi màu sắc, ranh giới, kích thước, loét",
+     "c": [
+      "bot-sac-to-bam-sinh:a15"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

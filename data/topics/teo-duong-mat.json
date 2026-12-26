@@ -144,6 +144,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "teo-duong-mat:f1",
+   "section": "pathophysiology",
+   "text": "Cơ địa di truyền, rối loạn phát triển đường mật thời phôi thai",
+   "doc": "pmid-30725947",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-duong-mat:f2",
+   "section": "pathophysiology",
+   "text": "Nhiễm virus đã gây được bệnh ở mô hình động vật, còn nghiên cứu ở người chưa kết luận",
+   "doc": "pmid-30725947",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "teo-duong-mat:f3",
+   "section": "pathophysiology",
+   "text": "Nhiễm cytomegalovirus xác định một nhóm bệnh riêng",
+   "doc": "pmid-30725947",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "teo-duong-mat:a2",
    "section": "pathophysiology",
    "text": "Đây là bệnh đường mật tiến triển ở nhũ nhi, ảnh hưởng đường mật trong gan, ngoài gan hoặc cả hai.",
@@ -406,7 +430,199 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Những con đường được cho là dẫn tới teo đường mật",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền, rối loạn phát triển đường mật thời phôi thai",
+     "c": [
+      "teo-duong-mat:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm virus, trong đó có cytomegalovirus",
+     "c": [
+      "teo-duong-mat:f2",
+      "teo-duong-mat:f3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hoạt hóa kéo dài miễn dịch bẩm sinh và thích ứng",
+     "c": [
+      "teo-duong-mat:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tổn thương đường mật trong gan, ngoài gan",
+     "c": [
+      "teo-duong-mat:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Ứ mật",
+     "c": [
+      "teo-duong-mat:vn3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Vàng da tăng dần, phân bạc màu",
+     "c": [
+      "teo-duong-mat:vn3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Lúc đầu phân có thể còn màu",
+     "c": [
+      "teo-duong-mat:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Xơ gan tiến triển",
+     "c": [
+      "teo-duong-mat:a12"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tăng áp lực tĩnh mạch cửa",
+     "c": [
+      "teo-duong-mat:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Từ nghi ngờ đến phẫu thuật",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phân nhạt hoặc bạc màu ở bất kỳ tuổi nào: đánh giá khẩn",
+     "c": [
+      "teo-duong-mat:rkjau3"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Phẫu thuật trước 2 tháng, càng sớm càng tốt",
+     "c": [
+      "teo-duong-mat:vn24_230",
+      "teo-duong-mat:vn21"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Phẫu thuật Kasai",
+     "c": [
+      "teo-duong-mat:vn20"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Kết quả?",
+     "c": [
+      "teo-duong-mat:a11"
+     ],
+     "if": [
+      {
+       "a": "Thất bại hoặc đã xơ gan nặng",
+       "then": [
+        {
+         "t": "Ghép gan",
+         "c": [
+          "teo-duong-mat:a11"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Dẫn lưu được mật",
+       "c": [
+        "teo-duong-mat:vn20"
+       ],
+       "then": [
+        {
+         "t": "Thời điểm mổ là yếu tố quyết định kết cục",
+         "c": [
+          "teo-duong-mat:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

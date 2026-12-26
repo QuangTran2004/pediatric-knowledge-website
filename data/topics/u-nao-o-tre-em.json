@@ -198,5 +198,90 @@
    "to": 665
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới u não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tuổi?",
+     "c": [
+      "u-nao-o-tre-em:vngo_18",
+      "u-nao-o-tre-em:vngo_10_12"
+     ],
+     "if": [
+      {
+       "a": "Dưới 2 tuổi",
+       "c": [
+        "u-nao-o-tre-em:vngo_18"
+       ],
+       "then": [
+        {
+         "t": "Vòng đầu tăng nhanh bất thường; ít đau đầu, nôn",
+         "c": [
+          "u-nao-o-tre-em:vngo_18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lớn hơn",
+       "c": [
+        "u-nao-o-tre-em:vngo_10_12"
+       ],
+       "then": [
+        {
+         "t": "Đau đầu sáng sớm, lặp lại hằng ngày, nặng dần, nôn",
+         "c": [
+          "u-nao-o-tre-em:vngo_10_12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đau đầu dữ dội, ưỡn cổ, giãn đồng tử, thở bất thường, hôn mê?",
+     "c": [
+      "u-nao-o-tre-em:vngo_22"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không xử lý kịp thời sẽ tử vong",
+         "c": [
+          "u-nao-o-tre-em:vngo_22"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt áp xe não, nhiễm trùng thần kinh bẩm sinh ở trẻ sơ sinh",
+         "c": [
+          "u-nao-o-tre-em:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhũ nhi: u thường ở trên lều; trẻ lớn: thường ở dưới lều",
+     "c": [
+      "u-nao-o-tre-em:ab10363"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

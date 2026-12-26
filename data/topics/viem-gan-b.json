@@ -282,6 +282,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-gan-b:f2",
+   "section": "pathophysiology",
+   "text": "HBsAg và protein lõi xuất hiện trên màng tế bào gan",
+   "doc": "pmid-32310405",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-gan-b:f3",
+   "section": "pathophysiology",
+   "text": "Tế bào T ly giải tế bào gan nhiễm virus",
+   "doc": "pmid-32310405",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-gan-b:f4",
+   "section": "pathophysiology",
+   "text": "Virus gây độc trực tiếp trong một số hoàn cảnh",
+   "doc": "pmid-32310405",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-gan-b:f5",
+   "section": "pathophysiology",
+   "text": "Khỏi ở đa số người có miễn dịch bình thường",
+   "doc": "pmid-32310405",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-gan-b:f7",
+   "section": "pathophysiology",
+   "text": "Tổn thương gan",
+   "doc": "pmid-32310405",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-gan-b:f9",
+   "section": "pathophysiology",
+   "text": "Nhiễm mạn khi HBsAg tồn tại trên 6 tháng",
+   "doc": "pmid-32310405",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-gan-b:a2",
    "section": "pathophysiology",
    "text": "Virus vào cơ thể qua da hoặc niêm mạc tiếp xúc với dịch cơ thể nhiễm virus.",
@@ -531,7 +579,164 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế tổn thương gan trong viêm gan B",
+   "for": "Trẻ em và người lớn",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Lây từ mẹ sang con; máu và dịch cơ thể",
+     "c": [
+      "viem-gan-b:a1",
+      "viem-gan-b:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Virus vào cơ thể, ủ bệnh 30–180 ngày",
+     "c": [
+      "viem-gan-b:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "HBsAg và protein lõi xuất hiện trên màng tế bào gan",
+     "c": [
+      "viem-gan-b:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào T ly giải tế bào gan nhiễm virus",
+     "c": [
+      "viem-gan-b:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Virus gây độc trực tiếp trong một số hoàn cảnh",
+     "c": [
+      "viem-gan-b:f4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "t",
+     "role": "organ",
+     "t": "Tổn thương gan",
+     "c": [
+      "viem-gan-b:f7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Mệt, chán ăn, buồn nôn, đau bụng",
+     "c": [
+      "viem-gan-b:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Khỏi ở đa số người có miễn dịch bình thường",
+     "c": [
+      "viem-gan-b:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Nhiễm mạn: HBsAg trên 6 tháng, thường không triệu chứng",
+     "c": [
+      "viem-gan-b:vc3",
+      "viem-gan-b:f9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Xơ gan, tăng áp lực tĩnh mạch cửa, ung thư gan",
+     "c": [
+      "viem-gan-b:a8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Suy gan: bệnh não gan, rối loạn đông máu",
+     "c": [
+      "viem-gan-b:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "t",
+     "how": "lead"
+    },
+    {
+     "from": "t",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "e",
+     "to": "t",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "t",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

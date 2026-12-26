@@ -200,6 +200,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-than-nhiet-so-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Hạ đường huyết, suy dinh dưỡng: sinh nhiệt kém",
+   "doc": "pmid-31424823",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-than-nhiet-so-sinh:f4",
+   "section": "pathophysiology",
+   "text": "Lúc đầu tăng chuyển hóa, tăng thông khí, tăng cung lượng tim để bù",
+   "doc": "pmid-31424823",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-than-nhiet-so-sinh:f5",
+   "section": "pathophysiology",
+   "text": "Cơ chế bù bị vượt quá",
+   "doc": "pmid-31424823",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-than-nhiet-so-sinh:f6",
+   "section": "pathophysiology",
+   "text": "Chức năng thần kinh, chuyển hóa, tim suy giảm dần",
+   "doc": "pmid-31424823",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-than-nhiet-so-sinh:a3",
    "section": "pathophysiology",
    "text": "Có bốn cơ chế mất nhiệt: bức xạ, dẫn nhiệt, đối lưu và bay hơi.",
@@ -454,7 +486,130 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cân bằng nhiệt và hạ thân nhiệt ở trẻ sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bốn đường mất nhiệt: bức xạ, dẫn nhiệt, đối lưu, bay hơi",
+     "c": [
+      "ha-than-nhiet-so-sinh:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Trẻ ít vận động, không tự tránh lạnh",
+     "c": [
+      "ha-than-nhiet-so-sinh:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Không run hiệu quả",
+     "c": [
+      "ha-than-nhiet-so-sinh:ab48236"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Hạ đường huyết, suy dinh dưỡng: sinh nhiệt kém",
+     "c": [
+      "ha-than-nhiet-so-sinh:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Mất nhiệt nhiều hơn sinh nhiệt",
+     "c": [
+      "ha-than-nhiet-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Lúc đầu tăng chuyển hóa, tăng thông khí, tăng cung lượng tim để bù",
+     "c": [
+      "ha-than-nhiet-so-sinh:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Cơ chế bù bị vượt quá",
+     "c": [
+      "ha-than-nhiet-so-sinh:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Chức năng thần kinh, chuyển hóa, tim suy giảm dần",
+     "c": [
+      "ha-than-nhiet-so-sinh:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Ngừng thở, ngừng tim",
+     "c": [
+      "ha-than-nhiet-so-sinh:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

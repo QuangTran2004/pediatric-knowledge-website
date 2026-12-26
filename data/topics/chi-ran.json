@@ -207,5 +207,60 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Phát hiện và điều trị chấy rận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhìn thấy ít nhất một con?",
+     "c": [
+      "chi-ran:a6",
+      "chi-ran:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chải tóc ướt bằng lược dày; dùng thuốc diệt chấy",
+         "c": [
+          "chi-ran:a10",
+          "chi-ran:a11"
+         ]
+        },
+        {
+         "t": "Thường phải điều trị lại vì thuốc không chắc diệt được trứng",
+         "c": [
+          "chi-ran:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm lại bằng ánh sáng mạnh, kính lúp, lược dày",
+         "c": [
+          "chi-ran:a7"
+         ]
+        },
+        {
+         "t": "Phân biệt gàu, viêm da dầu, nấm nông",
+         "c": [
+          "chi-ran:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -107,6 +107,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "rom-say:f1",
+   "section": "pathophysiology",
+   "text": "Ống tuyến mồ hôi của trẻ nhỏ chưa trưởng thành",
+   "doc": "pmid-30725861",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:f2",
+   "section": "pathophysiology",
+   "text": "Quần áo chật và miếng dán trên da có liên quan với rôm sảy",
+   "doc": "pmid-30725861",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:f3",
+   "section": "pathophysiology",
+   "text": "Tắc ở lớp sừng: thể tinh thể",
+   "doc": "pmid-30725861",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:f4",
+   "section": "pathophysiology",
+   "text": "Tắc ở thượng bì: rôm đỏ",
+   "doc": "pmid-30725861",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "rom-say:a4",
    "section": "pathophysiology",
    "text": "Ống tuyến bị bít bởi mảnh vụn da hoặc vi khuẩn, như S. epidermidis tạo màng sinh học.",
@@ -212,5 +244,118 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chỗ tắc ống tuyến mồ hôi quyết định thể rôm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ống tuyến mồ hôi của trẻ nhỏ chưa trưởng thành",
+     "c": [
+      "rom-say:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Mảnh vụn da, màng sinh học S. epidermidis, quần áo bí",
+     "c": [
+      "rom-say:a4",
+      "rom-say:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ống tuyến bị bít, mồ hôi thoát vào thượng bì hoặc trung bì",
+     "c": [
+      "rom-say:ab58610"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tắc ở lớp sừng: thể tinh thể",
+     "c": [
+      "rom-say:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tắc ở thượng bì: rôm đỏ",
+     "c": [
+      "rom-say:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Mụn nước nông 1–2 mm",
+     "c": [
+      "rom-say:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tổn thương ở bẹn, nách, cổ",
+     "c": [
+      "rom-say:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Thể sâu: mất tiết mồ hôi, kiệt sức do nóng",
+     "c": [
+      "rom-say:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

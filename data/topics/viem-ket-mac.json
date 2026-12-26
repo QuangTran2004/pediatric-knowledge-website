@@ -131,6 +131,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-ket-mac:f1",
+   "section": "pathophysiology",
+   "text": "Kết mạc viêm do nhiễm trùng hoặc do chất kích ứng",
+   "doc": "pmid-31082078",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac:f2",
+   "section": "pathophysiology",
+   "text": "Biểu mô kết mạc: hàng rào đầu tiên",
+   "doc": "pmid-31082078",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac:f3",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn gây đáp ứng tiết dịch",
+   "doc": "pmid-31082078",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac:f4",
+   "section": "pathophysiology",
+   "text": "Dịch nhầy mủ",
+   "doc": "pmid-31082078",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac:f5",
+   "section": "pathophysiology",
+   "text": "Virus thường gây phản ứng hột",
+   "doc": "pmid-31082078",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac:f6",
+   "section": "pathophysiology",
+   "text": "Viêm mạnh: giả mạc",
+   "doc": "pmid-31082078",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac:f7",
+   "section": "pathophysiology",
+   "text": "Lậu cầu xuyên qua biểu mô giác mạc lành",
+   "doc": "pmid-31082078",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-ket-mac:a3",
    "section": "pathophysiology",
    "text": "Mạch kết mạc giãn gây đỏ, kết mạc có thể phù.",
@@ -221,5 +277,258 @@
    "to": 52
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Phản ứng của kết mạc với vi khuẩn, virus và chất kích ứng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn, virus, nấm, ký sinh trùng, chất kích ứng",
+     "c": [
+      "viem-ket-mac:a1",
+      "viem-ket-mac:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Biểu mô kết mạc: hàng rào đầu tiên",
+     "c": [
+      "viem-ket-mac:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Mạch kết mạc giãn",
+     "c": [
+      "viem-ket-mac:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Đỏ, phù kết mạc",
+     "c": [
+      "viem-ket-mac:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Vi khuẩn gây đáp ứng tiết dịch",
+     "c": [
+      "viem-ket-mac:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Dịch nhầy mủ",
+     "c": [
+      "viem-ket-mac:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Virus thường gây phản ứng hột",
+     "c": [
+      "viem-ket-mac:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Viêm mạnh: giả mạc",
+     "c": [
+      "viem-ket-mac:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Lậu cầu xuyên qua biểu mô giác mạc lành",
+     "c": [
+      "viem-ket-mac:f7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đỏ mắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau dữ dội, sợ ánh sáng, giảm thị lực hoặc nghi chấn thương xuyên nhãn cầu?",
+     "c": [
+      "viem-ket-mac:rkacu2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đe dọa thị lực: bác sĩ mắt khám",
+         "c": [
+          "viem-ket-mac:rkacu2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hỏi thời điểm, một hay hai mắt, thuốc nhỏ mắt, chất tiết",
+         "c": [
+          "viem-ket-mac:a4"
+         ]
+        },
+        {
+         "t": "Tái phát, kháng trị, nghi lậu, Chlamydia hoặc trẻ sơ sinh?",
+         "c": [
+          "viem-ket-mac:a6"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nuôi cấy",
+             "c": [
+              "viem-ket-mac:a6"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Hiếm khi cần nuôi cấy",
+             "c": [
+              "viem-ket-mac:a5"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm kết mạc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Rửa mắt bằng nước muối sinh lý 0,9 %; hướng dẫn phòng lây",
+     "c": [
+      "viem-ket-mac:vb76",
+      "viem-ket-mac:a8"
+     ]
+    },
+    {
+     "t": "Do lậu, não mô cầu, hoặc trẻ sơ sinh nhiễm vi khuẩn?",
+     "c": [
+      "viem-ket-mac:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Luôn cần kháng sinh",
+         "c": [
+          "viem-ket-mac:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, trên 4 tuần tuổi",
+       "c": [
+        "viem-ket-mac:a9"
+       ],
+       "then": [
+        {
+         "t": "Thường tự khỏi",
+         "c": [
+          "viem-ket-mac:a9"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -228,6 +228,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-nguyen-tuy-bao:f1",
+   "section": "pathophysiology",
+   "text": "Tế bào tiền thân tăng sinh, kém biệt hóa",
+   "doc": "pmid-28613723",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-nguyen-tuy-bao:a4",
    "section": "pathophysiology",
    "text": "Đường truyền tín hiệu WNT hoặc SHH bị hoạt hóa bất thường, hoặc gen MYC, MYCN thúc đẩy ung thư ở nhóm 3 và 4.",
@@ -605,5 +613,224 @@
    "to": 578
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi u hố sau",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau đầu, nôn buổi sáng, thất điều; nhũ nhi vòng đầu tăng",
+     "c": [
+      "u-nguyen-tuy-bao:vngg_17_18",
+      "u-nguyen-tuy-bao:a9"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ: khối không đồng nhất ở hố sau, chiếm não thất tư",
+     "c": [
+      "u-nguyen-tuy-bao:a11"
+     ]
+    },
+    {
+     "t": "U hay gây não úng thủy tắc nghẽn",
+     "c": [
+      "u-nguyen-tuy-bao:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Phân biệt u tế bào hình sao lông, u màng não thất",
+     "c": [
+      "u-nguyen-tuy-bao:a12"
+     ]
+    },
+    {
+     "t": "Sau mổ: cộng hưởng từ trong 72 giờ; chọc dịch não tủy tối thiểu 2 tuần sau",
+     "c": [
+      "u-nguyen-tuy-bao:vngg_32",
+      "u-nguyen-tuy-bao:vngg_83"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo tuổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cắt u tối đa trong giới hạn an toàn",
+     "c": [
+      "u-nguyen-tuy-bao:a14"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Tuổi?",
+     "c": [
+      "u-nguyen-tuy-bao:a15",
+      "u-nguyen-tuy-bao:a14",
+      "u-nguyen-tuy-bao:vngg_74"
+     ],
+     "if": [
+      {
+       "a": "Dưới 3 tuổi",
+       "then": [
+        {
+         "t": "Nguy cơ cao; không xạ trị toàn trục não – tủy",
+         "c": [
+          "u-nguyen-tuy-bao:vngg_74",
+          "u-nguyen-tuy-bao:a15"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Từ 3 tuổi",
+       "then": [
+        {
+         "t": "Điều trị bổ trợ theo nhóm nguy cơ: xạ trị toàn trục, hóa trị",
+         "c": [
+          "u-nguyen-tuy-bao:a14",
+          "u-nguyen-tuy-bao:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ tế bào tiền thân tới u hố sau",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đa số tự phát; khoảng 5% có đột biến dòng mầm",
+     "c": [
+      "u-nguyen-tuy-bao:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hoạt hóa bất thường WNT hoặc SHH, hoặc MYC, MYCN",
+     "c": [
+      "u-nguyen-tuy-bao:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào tiền thân tăng sinh, kém biệt hóa",
+     "c": [
+      "u-nguyen-tuy-bao:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Chu kỳ tế bào mất kiểm soát, kháng chết theo chương trình",
+     "c": [
+      "u-nguyen-tuy-bao:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "U phôi độ 4 ở hố sau",
+     "c": [
+      "u-nguyen-tuy-bao:ab37231"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Não úng thủy tắc nghẽn do u ở não thất tư",
+     "c": [
+      "u-nguyen-tuy-bao:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đau đầu, nôn vào buổi sáng, ngủ gà",
+     "c": [
+      "u-nguyen-tuy-bao:vngg_17_18"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Thất điều, đi loạng choạng",
+     "c": [
+      "u-nguyen-tuy-bao:vngg_17_18",
+      "u-nguyen-tuy-bao:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Lan theo dịch não tủy tới não và tủy sống",
+     "c": [
+      "u-nguyen-tuy-bao:vngg_3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

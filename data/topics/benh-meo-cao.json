@@ -459,5 +459,96 @@
    "frequency": "Occasional (29-5%)"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ hạch to sau khi bị mèo cào",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sẩn ở chỗ cào, sau đó hạch vùng to, đau",
+     "c": [
+      "benh-meo-cao:ab92524",
+      "benh-meo-cao:a16"
+     ]
+    },
+    {
+     "t": "Huyết thanh âm tính không loại trừ",
+     "c": [
+      "benh-meo-cao:a7"
+     ]
+    },
+    {
+     "t": "Còn nghi ngờ?",
+     "c": [
+      "benh-meo-cao:a18"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Sinh học phân tử; cân nhắc sinh thiết hạch",
+         "c": [
+          "benh-meo-cao:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt nguyên nhân khác gây hạch to, kể cả Kawasaki",
+         "c": [
+          "benh-meo-cao:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có biến chứng?",
+     "c": [
+      "benh-meo-cao:ab925218"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kháng sinh",
+         "c": [
+          "benh-meo-cao:ab925218"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thường tự khỏi trong 2–4 tuần",
+         "c": [
+          "benh-meo-cao:ab925218"
+         ],
+         "tone": "ok"
+        },
+        {
+         "t": "Hạch to đau nhiều: azithromycin 5 ngày giúp giảm đau",
+         "c": [
+          "benh-meo-cao:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

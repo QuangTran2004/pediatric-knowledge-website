@@ -110,6 +110,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-phe-cau-xam-lan:f1",
+   "section": "pathophysiology",
+   "text": "Lông (pili) bám vào biểu mô hô hấp",
+   "doc": "pmid-29261971",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-phe-cau-xam-lan:f2",
+   "section": "pathophysiology",
+   "text": "IgA1 protease phá hàng rào miễn dịch niêm mạc",
+   "doc": "pmid-29261971",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-phe-cau-xam-lan:f3",
+   "section": "pathophysiology",
+   "text": "Vỏ polysaccharid cản bổ thể và thực bào",
+   "doc": "pmid-29261971",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-phe-cau-xam-lan:f4",
+   "section": "pathophysiology",
+   "text": "Chủng xâm nhập gặp ở phổi, não và máu",
+   "doc": "pmid-29261971",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-phe-cau-xam-lan:a2",
    "section": "pathophysiology",
    "text": "Vi khuẩn thường cư trú ở mũi họng trước khi gây bệnh.",
@@ -240,5 +272,206 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Phế cầu từ mũi họng tới phổi và máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Phế cầu cư trú ở mũi họng",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Lông (pili) bám vào biểu mô hô hấp",
+     "c": [
+      "nhiem-phe-cau-xam-lan:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "IgA1 protease phá hàng rào miễn dịch niêm mạc",
+     "c": [
+      "nhiem-phe-cau-xam-lan:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vỏ polysaccharid cản bổ thể và thực bào",
+     "c": [
+      "nhiem-phe-cau-xam-lan:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hít vào phổi: nhiễm trùng hô hấp dưới",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sốt, ho, khó thở, đau ngực, đờm màu gỉ sắt",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Chủng xâm nhập gặp ở phổi, não và máu",
+     "c": [
+      "nhiem-phe-cau-xam-lan:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm xương chũm, viêm mê nhĩ",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn kháng sinh trong nhiễm phế cầu xâm lấn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đo dấu hiệu sinh tồn: dấu hiệu khám có giá trị nhất",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a5"
+     ]
+    },
+    {
+     "t": "Có viêm màng não?",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a15",
+      "nhiem-phe-cau-xam-lan:a16"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "MIC penicillin?",
+         "c": [
+          "nhiem-phe-cau-xam-lan:a15",
+          "nhiem-phe-cau-xam-lan:a16"
+         ],
+         "if": [
+          {
+           "a": "Dưới 0,1 µg/ml",
+           "c": [
+            "nhiem-phe-cau-xam-lan:a15"
+           ],
+           "then": [
+            {
+             "t": "Penicillin G",
+             "c": [
+              "nhiem-phe-cau-xam-lan:a15"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Trên 0,1 µg/ml hoặc chưa có kháng sinh đồ",
+           "c": [
+            "nhiem-phe-cau-xam-lan:a16"
+           ],
+           "then": [
+            {
+             "t": "Cefotaxim hoặc ceftriaxon phối hợp vancomycin",
+             "c": [
+              "nhiem-phe-cau-xam-lan:a16"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kháng sinh và hỗ trợ, thở máy khi cần",
+         "c": [
+          "nhiem-phe-cau-xam-lan:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Quá mẫn nặng với beta-lactam: ưu tiên clindamycin",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

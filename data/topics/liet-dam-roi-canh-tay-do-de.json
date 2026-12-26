@@ -143,6 +143,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "liet-dam-roi-canh-tay-do-de:f1",
+   "section": "pathophysiology",
+   "text": "Tổn thương gần hạch rễ sau: trước hạch",
+   "doc": "pmid-29493930",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "liet-dam-roi-canh-tay-do-de:a2",
    "section": "pathophysiology",
    "text": "Đám rối cánh tay bị kéo giãn trong lúc đẻ.",
@@ -361,5 +369,227 @@
    "to": 116
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đám rối cánh tay bị kéo giãn khi đẻ",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đám rối bị kéo giãn trong lúc đẻ",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Rễ C5 đến T1 tạo đám rối cánh tay",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tổn thương rễ trên C5–C6, đôi khi C7",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:ab06320"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tổn thương gần hạch rễ sau: trước hạch",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Liệt Erb: yếu hoặc liệt mềm tay",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:ab06320"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tìm hội chứng Horner, liệt thần kinh hoành, gãy xương đòn",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Co rút khớp, ảnh hưởng phát triển chi và tâm lý",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a5",
+      "liet-dam-roi-canh-tay-do-de:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ giảm vận động tay sau đẻ",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi đẻ khó do vai, giác hút, forceps",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a4"
+     ]
+    },
+    {
+     "t": "Tìm hội chứng Horner, liệt thần kinh hoành, gãy xương đòn, trật khớp vai",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a5"
+     ]
+    },
+    {
+     "t": "Phần nào của đám rối?",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a8"
+     ],
+     "if": [
+      {
+       "a": "Phần trên",
+       "then": [
+        {
+         "t": "Liệt Erb",
+         "c": [
+          "liet-dam-roi-canh-tay-do-de:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Phần dưới",
+       "then": [
+        {
+         "t": "Liệt Klumpke",
+         "c": [
+          "liet-dam-roi-canh-tay-do-de:a8"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Toàn bộ",
+       "then": [
+        {
+         "t": "Liệt toàn bộ đám rối",
+         "c": [
+          "liet-dam-roi-canh-tay-do-de:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghi nhổ rễ: cộng hưởng từ, cắt lớp vi tính tủy cản quang",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Theo dõi và thời điểm phẫu thuật",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Điều trị càng sớm càng tốt để tránh teo cơ",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:vnu109_74"
+     ]
+    },
+    {
+     "t": "Khám 3 tháng/lần, nếu được 1–2 tháng/lần",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:vnu109_78"
+     ]
+    },
+    {
+     "t": "Có cải thiện lúc 3–6 tháng?",
+     "c": [
+      "liet-dam-roi-canh-tay-do-de:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị hỗ trợ",
+         "c": [
+          "liet-dam-roi-canh-tay-do-de:a9"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hội chẩn phẫu thuật",
+         "c": [
+          "liet-dam-roi-canh-tay-do-de:a10"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

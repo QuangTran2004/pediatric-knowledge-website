@@ -309,6 +309,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-nguyen-bao-than-kinh:f1",
+   "section": "pathophysiology",
+   "text": "Đột biến soma mắc phải ở đa số trường hợp",
+   "doc": "pmid-28846355",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:f2",
+   "section": "pathophysiology",
+   "text": "Khuếch đại gen MYCN, khoảng 20%",
+   "doc": "pmid-28846355",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-than-kinh:f3",
+   "section": "pathophysiology",
+   "text": "Bệnh tiến triển mạnh",
+   "doc": "pmid-28846355",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-nguyen-bao-than-kinh:a4",
    "section": "pathophysiology",
    "text": "Tế bào mào thần kinh không biệt hóa bình thường thành mô thần kinh trưởng thành mà trở thành tế bào ác tính.",
@@ -719,5 +743,277 @@
    "to": 562
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của u nguyên bào thần kinh",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến soma mắc phải ở đa số trường hợp",
+     "c": [
+      "u-nguyen-bao-than-kinh:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thể gia đình 1–2%: gen ALK, PHOX2B",
+     "c": [
+      "u-nguyen-bao-than-kinh:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào mào thần kinh không biệt hóa bình thường",
+     "c": [
+      "u-nguyen-bao-than-kinh:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Khuếch đại gen MYCN, khoảng 20%",
+     "c": [
+      "u-nguyen-bao-than-kinh:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "U, thường gặp nhất ở tuyến thượng thận",
+     "c": [
+      "u-nguyen-bao-than-kinh:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Khối ở bụng, triệu chứng chèn ép",
+     "c": [
+      "u-nguyen-bao-than-kinh:a6",
+      "u-nguyen-bao-than-kinh:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Di căn hạch, tủy xương, xương, gan, da",
+     "c": [
+      "u-nguyen-bao-than-kinh:vn6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau xương, thiếu máu, xuất huyết quanh hốc mắt",
+     "c": [
+      "u-nguyen-bao-than-kinh:vn6",
+      "u-nguyen-bao-than-kinh:vnge_21_22"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Tự thoái lui, gặp ở nhũ nhi",
+     "c": [
+      "u-nguyen-bao-than-kinh:a5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Bệnh tiến triển mạnh",
+     "c": [
+      "u-nguyen-bao-than-kinh:f3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi u nguyên bào thần kinh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bụng to kèm sốt kéo dài, xanh xao; lồi mắt, xuất huyết quanh hốc mắt, rung giật mắt",
+     "c": [
+      "u-nguyen-bao-than-kinh:vnge_18",
+      "u-nguyen-bao-than-kinh:vnge_21_22"
+     ]
+    },
+    {
+     "t": "LDH huyết thanh, VMA và HVA nước tiểu",
+     "c": [
+      "u-nguyen-bao-than-kinh:vnge_41"
+     ]
+    },
+    {
+     "t": "U ở đâu?",
+     "c": [
+      "u-nguyen-bao-than-kinh:a6",
+      "u-nguyen-bao-than-kinh:a10"
+     ],
+     "if": [
+      {
+       "a": "Tuyến thượng thận",
+       "c": [
+        "u-nguyen-bao-than-kinh:a6"
+       ],
+       "then": [
+        {
+         "t": "Phân biệt u nguyên bào thận, vốn gặp ở trẻ trông khỏe mạnh",
+         "c": [
+          "u-nguyen-bao-than-kinh:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Cạnh cột sống",
+       "c": [
+        "u-nguyen-bao-than-kinh:a10"
+       ],
+       "then": [
+        {
+         "t": "Ưu tiên cộng hưởng từ",
+         "c": [
+          "u-nguyen-bao-than-kinh:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Xạ hình MIBG tìm di căn, làm trước khi phẫu thuật",
+     "c": [
+      "u-nguyen-bao-than-kinh:a8",
+      "u-nguyen-bao-than-kinh:a9"
+     ]
+    },
+    {
+     "t": "Phân nhóm nguy cơ theo tuổi, giai đoạn, mô bệnh học, đặc điểm phân tử",
+     "c": [
+      "u-nguyen-bao-than-kinh:ab63556"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo nhóm nguy cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhóm nguy cơ?",
+     "c": [
+      "u-nguyen-bao-than-kinh:a13",
+      "u-nguyen-bao-than-kinh:a14"
+     ],
+     "if": [
+      {
+       "a": "Thấp",
+       "c": [
+        "u-nguyen-bao-than-kinh:a14"
+       ],
+       "then": [
+        {
+         "t": "Theo dõi hoặc phẫu thuật",
+         "c": [
+          "u-nguyen-bao-than-kinh:a14"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Cao",
+       "c": [
+        "u-nguyen-bao-than-kinh:a13"
+       ],
+       "then": [
+        {
+         "t": "Tăng cường điều trị: hóa trị, phẫu thuật, xạ trị, điều trị bệnh tồn dư tối thiểu",
+         "c": [
+          "u-nguyen-bao-than-kinh:a13",
+          "u-nguyen-bao-than-kinh:vn55"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Dinutuximab nhắm vào GD2 đã cải thiện kết cục",
+         "c": [
+          "u-nguyen-bao-than-kinh:a15"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

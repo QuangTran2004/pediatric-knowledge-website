@@ -37,6 +37,14 @@ run("chuỗi giống khóa bí mật thì chặn", async () => { const r = await
 const register = (fn) => (text) => { const l = JSON.parse(text); fn(l.find((v) => v.type === "IMAGE"), l); return JSON.stringify(l); }, refused = async (fn, re) => { const r = await broken("visuals.json", register(fn)); assert.ok(!r.ok); assert.match(r.text, re); };
 run("hình gắn vào bài không có thì chặn", () => refused((v) => { v.article_id = "bai-khong-co"; }, /hình gắn bài không có/));
 run("hình gắn vào mục không có trong bài thì chặn", () => refused((v) => { v.section_id = "muc-khong-co"; delete v.after; }, /hình gắn mục không có/));
+run("ảnh không rõ giấy phép thì chặn", () => refused((v) => { v.license = "UNKNOWN"; v.permission_status = "UNKNOWN_LICENSE"; }, /quyền dùng hình chưa xác minh/));
+run("ảnh ghi quyền không đúng với giấy phép thì chặn", () => refused((v) => { v.permission_status = "OWN_WORK"; }, /quyền dùng hình chưa xác minh/));
+run("ảnh thiếu mô tả thay thế thì chặn", () => refused((v) => { v.alt_text = ""; }, /hình thiếu thông tin.*alt_text|alt_text/));
+run("hình tự nhận đã được chuyên gia duyệt thì chặn", () => refused((v) => { v.review_status = "EXPERT_REVIEWED"; }, /tự nhận đã được chuyên gia duyệt/));
+// drawings of mechanism: every box has a source, no arrow points at nothing
+const mechanism = () => readdirSync(path.join(DATA, "topics")).map((f) => `topics/${f}`).find((f) => JSON.parse(readFileSync(path.join(DATA, f), "utf8")).figures?.some((x) => x.nodes)), redraw = (fn) => (text) => { const t = JSON.parse(text); fn(t.figures.find((x) => x.nodes)); return JSON.stringify(t); };
+run("ô của sơ đồ cơ chế không có nguồn thì chặn", async () => { const r = await broken(mechanism(), redraw((f) => { f.nodes[0].c = []; })); assert.ok(!r.ok); assert.match(r.text, /không có nguồn/); });
+run("mũi tên của sơ đồ cơ chế trỏ vào chỗ trống thì chặn", async () => { const r = await broken(mechanism(), redraw((f) => { f.links[0].to = "khong-co"; })); assert.ok(!r.ok); assert.match(r.text, /mũi tên của sơ đồ cơ chế/); });
 run("hình không có nguồn thì chặn", () => refused((v) => { delete v.source_url; delete v.author; }, /hình không có nguồn/));
 run("hình chưa rõ giấy phép thì chặn", () => refused((v) => { v.license = "CC-BY-NC-ND-4.0"; }, /chưa rõ quyền đăng lại/));
 run("hình thiếu tệp thì chặn", async () => { const dir = mkdtempSync(path.join(os.tmpdir(), "hinh-")); try { const r = await gate(DATA, "--images", dir); assert.ok(!r.ok); assert.match(r.text, /hình trong bài thiếu tệp/); } finally { rmSync(dir, { recursive: true, force: true }); } });

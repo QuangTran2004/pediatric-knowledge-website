@@ -262,6 +262,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "co-giat-so-sinh:f8",
+   "section": "pathophysiology",
+   "text": "Thụ thể glutamat biểu hiện nhiều, NMDA mở lâu",
+   "doc": "pmid-39541496",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-so-sinh:f9",
+   "section": "pathophysiology",
+   "text": "Chênh lệch clorua đảo ngược: GABA gây khử cực",
+   "doc": "pmid-39541496",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-so-sinh:f10",
+   "section": "pathophysiology",
+   "text": "Não dễ bị kích thích",
+   "doc": "pmid-39541496",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-so-sinh:f11",
+   "section": "pathophysiology",
+   "text": "Đáp ứng kém với thuốc tác động lên thụ thể GABA",
+   "doc": "pmid-39541496",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "co-giat-so-sinh:f12",
+   "section": "pathophysiology",
+   "text": "Mất neuron GABA, tăng sinh tế bào sao",
+   "doc": "pmid-39541496",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "co-giat-so-sinh:a3",
    "section": "pathophysiology",
    "text": "Mật độ synap đạt đỉnh từ lúc sinh đến 1–2 tháng tuổi, làm não dễ co giật.",
@@ -584,7 +624,233 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao não trẻ sơ sinh dễ co giật",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bệnh não thiếu oxy, nhồi máu, chảy máu não, nhiễm khuẩn, rối loạn chuyển hóa",
+     "c": [
+      "co-giat-so-sinh:vn40_3_4_5_6_7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Đột biến gen, dị dạng não",
+     "c": [
+      "co-giat-so-sinh:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Mật độ synap đạt đỉnh lúc sinh đến 1–2 tháng tuổi",
+     "c": [
+      "co-giat-so-sinh:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thụ thể glutamat biểu hiện nhiều, NMDA mở lâu",
+     "c": [
+      "co-giat-so-sinh:f8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Thụ thể GABA còn ít",
+     "c": [
+      "co-giat-so-sinh:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Chênh lệch clorua đảo ngược: GABA gây khử cực",
+     "c": [
+      "co-giat-so-sinh:f9"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Não dễ bị kích thích",
+     "c": [
+      "co-giat-so-sinh:f10"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Co giật",
+     "c": [
+      "co-giat-so-sinh:ab14962"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Đáp ứng kém với thuốc tác động lên thụ thể GABA",
+     "c": [
+      "co-giat-so-sinh:f11"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Cản trở hình thành synap, giảm nhận thức",
+     "c": [
+      "co-giat-so-sinh:a13"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "cell",
+     "t": "Mất neuron GABA, tăng sinh tế bào sao",
+     "c": [
+      "co-giat-so-sinh:f12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "l",
+     "to": "g",
+     "how": "up",
+     "back": true
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tìm nguyên nhân co giật ở trẻ sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cơn chỉ có khi ngủ, biến mất khi thức?",
+     "c": [
+      "co-giat-so-sinh:vn40_62_64"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Giật cơ lành tính lúc ngủ",
+         "c": [
+          "co-giat-so-sinh:vn40_62_64"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đường máu mao mạch, natri, calci, magnesi",
+         "c": [
+          "co-giat-so-sinh:vn40_43_44_45"
+         ]
+        },
+        {
+         "t": "Mọi trẻ phải được loại trừ nhiễm trùng",
+         "c": [
+          "co-giat-so-sinh:a7"
+         ]
+        },
+        {
+         "t": "Công thức máu, cấy máu, dịch não tủy, tìm virus herpes simplex",
+         "c": [
+          "co-giat-so-sinh:a8"
+         ]
+        },
+        {
+         "t": "Điện não đồ liên tục: tiêu chuẩn vàng",
+         "c": [
+          "co-giat-so-sinh:vn40_36"
+         ]
+        },
+        {
+         "t": "Hỏi tim thai, cách đẻ, thuốc dùng khi đẻ, Apgar, tiền sử gia đình",
+         "c": [
+          "co-giat-so-sinh:a5",
+          "co-giat-so-sinh:a6"
+         ]
+        },
+        {
+         "t": "Hội chứng động kinh sơ sinh cần xử trí khẩn",
+         "c": [
+          "co-giat-so-sinh:ab14964"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

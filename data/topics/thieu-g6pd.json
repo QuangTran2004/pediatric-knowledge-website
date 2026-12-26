@@ -111,6 +111,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-g6pd:f1",
+   "section": "pathophysiology",
+   "text": "Giảm tạo NADPH",
+   "doc": "pmid-29262208",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-g6pd:f2",
+   "section": "pathophysiology",
+   "text": "Không đủ glutathion khử",
+   "doc": "pmid-29262208",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-g6pd:f3",
+   "section": "pathophysiology",
+   "text": "Gốc oxy hóa hemoglobin và màng hồng cầu, tạo thể Heinz",
+   "doc": "pmid-29262208",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-g6pd:a5",
    "section": "pathophysiology",
    "text": "G6PD xúc tác bước đầu tiên của con đường pentose phosphat, tạo ra NADPH.",
@@ -264,5 +288,201 @@
    "curated": true
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu G6PD làm hồng cầu mất lớp bảo vệ chống oxy hóa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến thể gen G6PD ở Xq28, liên kết X",
+     "c": [
+      "thieu-g6pd:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giảm tạo NADPH",
+     "c": [
+      "thieu-g6pd:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Không đủ glutathion khử",
+     "c": [
+      "thieu-g6pd:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Nhiễm trùng, thuốc, thức ăn",
+     "c": [
+      "thieu-g6pd:a9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Gốc oxy hóa hemoglobin và màng hồng cầu, tạo thể Heinz",
+     "c": [
+      "thieu-g6pd:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Hồng cầu vỡ",
+     "c": [
+      "thieu-g6pd:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Trẻ lớn: xanh xao, vàng da, mệt",
+     "c": [
+      "thieu-g6pd:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Sơ sinh: tăng bilirubin máu",
+     "c": [
+      "thieu-g6pd:a10"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Vàng da nhân",
+     "c": [
+      "thieu-g6pd:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào đo hoạt độ G6PD",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "thieu-g6pd:a12",
+      "thieu-g6pd:a13"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh",
+       "c": [
+        "thieu-g6pd:a12"
+       ],
+       "then": [
+        {
+         "t": "Vàng da không rõ nguyên nhân, bilirubin vẫn tăng dù chiếu đèn",
+         "c": [
+          "thieu-g6pd:a12"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Sàng lọc trên thẻ thấm máu khô",
+         "c": [
+          "thieu-g6pd:vnl1_49"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn",
+       "c": [
+        "thieu-g6pd:a13"
+       ],
+       "then": [
+        {
+         "t": "Xanh xao, vàng da, nước tiểu sẫm màu",
+         "c": [
+          "thieu-g6pd:a9"
+         ]
+        },
+        {
+         "t": "Hỏi thuốc, đậu tằm, nhiễm trùng gần đây",
+         "c": [
+          "thieu-g6pd:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt tan máu tự miễn, bất đồng ABO hoặc Rh, vàng da do sữa mẹ",
+     "c": [
+      "thieu-g6pd:a14"
+     ]
+    },
+    {
+     "t": "Sơ sinh: chiếu đèn phòng vàng da nhân; nặng có thể phải thay máu",
+     "c": [
+      "thieu-g6pd:a15"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -202,6 +202,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f2",
+   "section": "pathophysiology",
+   "text": "Bú mẹ hoàn toàn, không tiêm dự phòng",
+   "doc": "pmid-30725668",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f3",
+   "section": "pathophysiology",
+   "text": "Ruột chưa có vi khuẩn tạo vitamin K",
+   "doc": "pmid-30725668",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f4",
+   "section": "pathophysiology",
+   "text": "Ứ mật, kém hấp thu mỡ",
+   "doc": "pmid-30725668",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f5",
+   "section": "pathophysiology",
+   "text": "Mẹ dùng thuốc chống co giật, thuốc lao, warfarin",
+   "doc": "pmid-30725668",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f6",
+   "section": "pathophysiology",
+   "text": "Thiếu vitamin K",
+   "doc": "pmid-30725668",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f7",
+   "section": "pathophysiology",
+   "text": "Men gamma-carboxylase thiếu đồng yếu tố",
+   "doc": "pmid-30725668",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f9",
+   "section": "pathophysiology",
+   "text": "Đông máu kém hiệu quả, thời gian prothrombin kéo dài",
+   "doc": "pmid-30725668",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-do-thieu-vitamin-k:f10",
+   "section": "pathophysiology",
+   "text": "Các yếu tố đông máu phụ thuộc vitamin K không gắn được calci",
+   "doc": "pmid-30725668",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xuat-huyet-do-thieu-vitamin-k:a8",
    "section": "pathophysiology",
    "text": "Vitamin K tan trong mỡ, gồm K1 có nhiều trong rau lá xanh và K2 từ thực phẩm lên men và vi khuẩn ruột.",
@@ -445,7 +509,227 @@
      "tone": "ok"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao trẻ thiếu vitamin K dễ chảy máu",
+   "for": "Trẻ sơ sinh và nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vitamin K qua rau thai kém, dự trữ thấp",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a9"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bú mẹ hoàn toàn, không tiêm dự phòng",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Ruột chưa có vi khuẩn tạo vitamin K",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Ứ mật, kém hấp thu mỡ",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Mẹ dùng thuốc chống co giật, thuốc lao, warfarin",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:f5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thiếu vitamin K",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:f6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Men gamma-carboxylase thiếu đồng yếu tố",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:f7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cell",
+     "t": "Các yếu tố đông máu phụ thuộc vitamin K không gắn được calci",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:f10"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Đông máu kém hiệu quả, thời gian prothrombin kéo dài",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:f9"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Tiểu cầu và fibrinogen bình thường",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a10"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Chảy máu, trong đó có xuất huyết nội sọ",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhỏ xuất huyết nghi thiếu vitamin K",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tiểu cầu bình thường, PT và aPTT kéo dài: gợi ý",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:vn36_79"
+     ]
+    },
+    {
+     "t": "PT về bình thường trong 2–4 giờ sau vitamin K: ủng hộ chẩn đoán",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a13"
+     ]
+    },
+    {
+     "t": "Tuổi khởi phát?",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a2",
+      "xuat-huyet-do-thieu-vitamin-k:a3",
+      "xuat-huyet-do-thieu-vitamin-k:a4"
+     ],
+     "if": [
+      {
+       "a": "24 giờ đầu",
+       "then": [
+        {
+         "t": "Thể sớm: hỏi thuốc mẹ đã dùng",
+         "c": [
+          "xuat-huyet-do-thieu-vitamin-k:a2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ngày thứ 2 đến hết tuần đầu",
+       "then": [
+        {
+         "t": "Thể kinh điển",
+         "c": [
+          "xuat-huyet-do-thieu-vitamin-k:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "1 tuần đến 6 tháng",
+       "then": [
+        {
+         "t": "Thể muộn: hay gặp ở trẻ bú mẹ không được dự phòng",
+         "c": [
+          "xuat-huyet-do-thieu-vitamin-k:a4"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm bệnh gan mật, kém hấp thu, tiêu chảy kéo dài",
+     "c": [
+      "xuat-huyet-do-thieu-vitamin-k:a14"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

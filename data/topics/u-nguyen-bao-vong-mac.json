@@ -371,6 +371,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-nguyen-bao-vong-mac:f2",
+   "section": "pathophysiology",
+   "text": "Thể không di truyền: đột biến đầu ở tế bào võng mạc",
+   "doc": "pmid-31424860",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-vong-mac:f3",
+   "section": "pathophysiology",
+   "text": "Đột biến lần hai làm hỏng alen RB1 còn lại",
+   "doc": "pmid-31424860",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-vong-mac:f4",
+   "section": "pathophysiology",
+   "text": "Protein pRB bình thường giữ E2F, chặn tế bào từ G1 sang S",
+   "doc": "pmid-31424860",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-vong-mac:f5",
+   "section": "pathophysiology",
+   "text": "Chu kỳ tế bào không còn bị kiểm soát",
+   "doc": "pmid-31424860",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-vong-mac:f6",
+   "section": "pathophysiology",
+   "text": "Tế bào võng mạc tăng sinh thành u",
+   "doc": "pmid-31424860",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-vong-mac:f7",
+   "section": "pathophysiology",
+   "text": "Sớm, hai mắt, nhiều ổ",
+   "doc": "pmid-31424860",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-vong-mac:f8",
+   "section": "pathophysiology",
+   "text": "Muộn hơn, một mắt",
+   "doc": "pmid-31424860",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-nguyen-bao-vong-mac:f9",
+   "section": "pathophysiology",
+   "text": "Ở thể di truyền, đột biến đầu tiên là một alen RB1 hỏng nhận từ dòng mầm",
+   "doc": "pmid-31424860",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-nguyen-bao-vong-mac:a5",
    "section": "pathophysiology",
    "text": "U phát sinh từ tế bào võng mạc chưa trưởng thành trong thời kỳ võng mạc hình thành, nên gặp chủ yếu ở trẻ nhỏ.",
@@ -780,5 +844,313 @@
    "to": 589
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mô hình hai lần đột biến trong u nguyên bào võng mạc",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thể di truyền: một alen RB1 hỏng có sẵn trong mọi tế bào",
+     "c": [
+      "u-nguyen-bao-vong-mac:a7",
+      "u-nguyen-bao-vong-mac:f9"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thể không di truyền: đột biến đầu ở tế bào võng mạc",
+     "c": [
+      "u-nguyen-bao-vong-mac:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đột biến lần hai làm hỏng alen RB1 còn lại",
+     "c": [
+      "u-nguyen-bao-vong-mac:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Protein pRB bình thường giữ E2F, chặn tế bào từ G1 sang S",
+     "c": [
+      "u-nguyen-bao-vong-mac:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Chu kỳ tế bào không còn bị kiểm soát",
+     "c": [
+      "u-nguyen-bao-vong-mac:f5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tế bào võng mạc tăng sinh thành u",
+     "c": [
+      "u-nguyen-bao-vong-mac:f6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Tế bào u tiết VEGF, tạo mạch mới",
+     "c": [
+      "u-nguyen-bao-vong-mac:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Sớm, hai mắt, nhiều ổ",
+     "c": [
+      "u-nguyen-bao-vong-mac:f7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Muộn hơn, một mắt",
+     "c": [
+      "u-nguyen-bao-vong-mac:f8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Đồng tử trắng",
+     "c": [
+      "u-nguyen-bao-vong-mac:vngh_17_18"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Xâm lấn hốc mắt, thần kinh thị giác, nội sọ, di căn",
+     "c": [
+      "u-nguyen-bao-vong-mac:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "f",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có đồng tử trắng hoặc lác",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Dấu hiệu nào?",
+     "c": [
+      "u-nguyen-bao-vong-mac:vngh_17_18",
+      "u-nguyen-bao-vong-mac:vngh_19",
+      "u-nguyen-bao-vong-mac:vngh_22"
+     ],
+     "if": [
+      {
+       "a": "Ánh trắng trong mắt bé vào ban đêm hoặc phòng tối",
+       "c": [
+        "u-nguyen-bao-vong-mac:vngh_17_18"
+       ],
+       "then": [
+        {
+         "t": "Soi ánh đồng tử",
+         "c": [
+          "u-nguyen-bao-vong-mac:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Lác trong vòng 6 tháng tuổi",
+       "c": [
+        "u-nguyen-bao-vong-mac:vngh_19"
+       ],
+       "then": [
+        {
+         "t": "Khám chuyên khoa",
+         "c": [
+          "u-nguyen-bao-vong-mac:vngh_19"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Mắt đỏ và đau",
+       "c": [
+        "u-nguyen-bao-vong-mac:vngh_22"
+       ],
+       "then": [
+        {
+         "t": "Bệnh đã lan rộng",
+         "c": [
+          "u-nguyen-bao-vong-mac:vngh_22"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Soi đáy mắt gián tiếp để chẩn đoán",
+     "c": [
+      "u-nguyen-bao-vong-mac:ab16254"
+     ]
+    },
+    {
+     "t": "Siêu âm, cộng hưởng từ; tránh cắt lớp vi tính vì bức xạ",
+     "c": [
+      "u-nguyen-bao-vong-mac:a11",
+      "u-nguyen-bao-vong-mac:ab162526"
+     ]
+    },
+    {
+     "t": "Hỏi tiền sử gia đình, xét nghiệm gen",
+     "c": [
+      "u-nguyen-bao-vong-mac:a9",
+      "u-nguyen-bao-vong-mac:a12"
+     ]
+    },
+    {
+     "t": "Phân biệt Toxocara, bệnh võng mạc trẻ đẻ non, bệnh Coats",
+     "c": [
+      "u-nguyen-bao-vong-mac:a13",
+      "u-nguyen-bao-vong-mac:a14"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Mục tiêu và theo dõi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cứu sống trẻ trước, sau đó mới là giữ thị lực và nhãn cầu",
+     "c": [
+      "u-nguyen-bao-vong-mac:a15"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nhóm đa chuyên khoa điều trị",
+     "c": [
+      "u-nguyen-bao-vong-mac:ab162518"
+     ]
+    },
+    {
+     "t": "Thể di truyền, mang biến thể RB1 dòng mầm?",
+     "c": [
+      "u-nguyen-bao-vong-mac:ab162526",
+      "u-nguyen-bao-vong-mac:ab162522"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tránh tia xạ và tác nhân gây hại ADN",
+         "c": [
+          "u-nguyen-bao-vong-mac:ab162526"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Khám mắt mỗi ba đến bốn tuần đến sáu tháng tuổi, rồi mỗi hai tháng đến ba tuổi",
+         "c": [
+          "u-nguyen-bao-vong-mac:ab162522"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chẩn đoán và điều trị sớm giảm bệnh tật",
+         "c": [
+          "u-nguyen-bao-vong-mac:ab162518"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

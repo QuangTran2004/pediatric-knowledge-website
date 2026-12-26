@@ -65,5 +65,127 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ vàng da",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phân nhạt màu hoặc bạc màu?",
+     "c": [
+      "vang-da-so-sinh:stool.rch"
+     ],
+     "if": [
+      {
+       "a": "Có, ở bất kỳ tuổi nào",
+       "then": [
+        {
+         "t": "Tìm khẩn bệnh gan ứ mật, gồm teo đường mật",
+         "c": [
+          "vang-da-so-sinh:rkjau3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trẻ sơ sinh?",
+         "c": [
+          "vang-da:ab252556",
+          "vang-da-so-sinh:path.rch"
+         ],
+         "if": [
+          {
+           "a": "Phải, trước 24 giờ tuổi",
+           "c": [
+            "vang-da-so-sinh:early.nice"
+           ],
+           "then": [
+            {
+             "t": "Đo bilirubin huyết thanh khẩn trong vòng 2 giờ",
+             "c": [
+              "vang-da-so-sinh:early.nice"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Phải, tăng nhanh, không khỏe hoặc kéo dài",
+           "c": [
+            "vang-da-so-sinh:path.rch"
+           ],
+           "then": [
+            {
+             "t": "Vàng da bệnh lý",
+             "c": [
+              "vang-da-so-sinh:path.rch"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Trên 1 tháng mà không có nguyên nhân gan mật: nghĩ đến suy giáp bẩm sinh",
+             "c": [
+              "suy-giap-bam-sinh:vn9"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Phải, trẻ khỏe, sau 24 giờ tuổi",
+           "then": [
+            {
+             "t": "Thường là sinh lý, nhẹ, tự hết",
+             "c": [
+              "vang-da:ab252556"
+             ],
+             "tone": "ok"
+            }
+           ]
+          },
+          {
+           "a": "Trẻ lớn, thiếu máu nhanh cùng lúc",
+           "c": [
+            "thieu-mau-tan-mau-tu-mien:a4"
+           ],
+           "then": [
+            {
+             "t": "Nghĩ tới tan máu",
+             "c": [
+              "thieu-mau-tan-mau-tu-mien:a4"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Trẻ lớn, sốt, mệt, chán ăn, đau bụng",
+           "c": [
+            "viem-gan-a:a6"
+           ],
+           "then": [
+            {
+             "t": "Nghĩ tới viêm gan",
+             "c": [
+              "viem-gan-a:a6"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

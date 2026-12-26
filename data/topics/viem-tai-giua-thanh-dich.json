@@ -137,6 +137,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-tai-giua-thanh-dich:f1",
+   "section": "pathophysiology",
+   "text": "VA to chèn vòi nhĩ",
+   "doc": "pmid-30855877",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-thanh-dich:f2",
+   "section": "pathophysiology",
+   "text": "Áp lực âm trong tai giữa",
+   "doc": "pmid-30855877",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-tai-giua-thanh-dich:f3",
+   "section": "pathophysiology",
+   "text": "Áp lực âm làm dịch thấm từ niêm mạc vào tai giữa",
+   "doc": "pmid-30855877",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-tai-giua-thanh-dich:a4",
    "section": "pathophysiology",
    "text": "Dịch tích tụ trong tai giữa và vòi nhĩ, có thể loãng hoặc đặc nhầy, tạo áp lực lên màng nhĩ.",
@@ -257,5 +281,237 @@
    "to": 28
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Dịch ứ trong tai giữa khi vòi nhĩ kém hoạt động",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vòi nhĩ trẻ nhỏ nằm ngang hơn",
+     "c": [
+      "viem-tai-giua-thanh-dich:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "VA to chèn vòi nhĩ",
+     "c": [
+      "viem-tai-giua-thanh-dich:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Nhiễm khuẩn hô hấp trên, dị ứng",
+     "c": [
+      "viem-tai-giua-thanh-dich:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Rối loạn chức năng vòi nhĩ",
+     "c": [
+      "viem-tai-giua-thanh-dich:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Áp lực âm trong tai giữa",
+     "c": [
+      "viem-tai-giua-thanh-dich:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Dịch thấm từ niêm mạc, loãng hoặc đặc nhầy",
+     "c": [
+      "viem-tai-giua-thanh-dich:a4",
+      "viem-tai-giua-thanh-dich:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đầy tai, nghe kém nhẹ",
+     "c": [
+      "viem-tai-giua-thanh-dich:ab58776"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Chậm nói, học kém",
+     "c": [
+      "viem-tai-giua-thanh-dich:a6",
+      "viem-tai-giua-thanh-dich:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghe kém nghi ứ dịch tai giữa",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghe kém, chậm nói, học kém, rối loạn giấc ngủ",
+     "c": [
+      "viem-tai-giua-thanh-dich:a5",
+      "viem-tai-giua-thanh-dich:a6"
+     ]
+    },
+    {
+     "t": "Đo nhĩ lượng và thính lực theo tuổi",
+     "c": [
+      "viem-tai-giua-thanh-dich:a8"
+     ]
+    },
+    {
+     "t": "Nhĩ đồ dạng C hoặc B?",
+     "c": [
+      "viem-tai-giua-thanh-dich:vb37"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ủng hộ chẩn đoán",
+         "c": [
+          "viem-tai-giua-thanh-dich:vb37",
+          "viem-tai-giua-thanh-dich:a8"
+         ]
+        },
+        {
+         "t": "Đánh giá ngôn ngữ",
+         "c": [
+          "viem-tai-giua-thanh-dich:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đánh giá nguyên nhân nghe kém khác theo lứa tuổi",
+         "c": [
+          "viem-tai-giua-thanh-dich:vb18"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Các bước điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Theo dõi là một lựa chọn vì bệnh có thể tự khỏi",
+     "c": [
+      "viem-tai-giua-thanh-dich:a10"
+     ],
+     "tone": "ok"
+    },
+    {
+     "t": "Tránh cho bú khi nằm ngửa, tránh dị nguyên đã biết",
+     "c": [
+      "viem-tai-giua-thanh-dich:a11"
+     ]
+    },
+    {
+     "t": "Trẻ hợp tác được?",
+     "c": [
+      "viem-tai-giua-thanh-dich:a12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bơm hơi vòi nhĩ (tự thổi)",
+         "c": [
+          "viem-tai-giua-thanh-dich:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi và điều trị nội khoa",
+         "c": [
+          "viem-tai-giua-thanh-dich:a10",
+          "viem-tai-giua-thanh-dich:vb44"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị nội khoa thất bại: điều trị ngoại khoa",
+     "c": [
+      "viem-tai-giua-thanh-dich:vb44"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -1303,5 +1303,84 @@
    "to": 198
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào nghĩ tới hội chứng Turner",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "hoi-chung-turner:a6",
+      "hoi-chung-turner:a7",
+      "hoi-chung-turner:a8"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh",
+       "then": [
+        {
+         "t": "Phù bạch huyết bàn tay, bàn chân, cổ có màng",
+         "c": [
+          "hoi-chung-turner:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Tuổi nhỏ",
+       "then": [
+        {
+         "t": "Thấp, ngực rộng, khuỷu tay vẹo ngoài",
+         "c": [
+          "hoi-chung-turner:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Vị thành niên",
+       "then": [
+        {
+         "t": "Dậy thì muộn hoặc vô kinh nguyên phát",
+         "c": [
+          "hoi-chung-turner:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nhiễm sắc thể đồ, dù đã có kết quả trước sinh",
+     "c": [
+      "hoi-chung-turner:a9"
+     ]
+    },
+    {
+     "t": "Phân biệt hội chứng Noonan, thiếu liều gen SHOX",
+     "c": [
+      "hoi-chung-turner:a10"
+     ]
+    },
+    {
+     "t": "Phình động mạch chủ có thể đe dọa tính mạng",
+     "c": [
+      "hoi-chung-turner:vnpa_31"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hormon tăng trưởng: bắt đầu sớm có lợi",
+     "c": [
+      "hoi-chung-turner:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

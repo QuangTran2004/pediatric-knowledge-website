@@ -196,6 +196,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ong-dot:f7",
+   "section": "pathophysiology",
+   "text": "Nọc ong vào da",
+   "doc": "pmid-30085514",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ong-dot:f8",
+   "section": "pathophysiology",
+   "text": "Enzym phân tử lượng thấp phá hủy mô xung quanh",
+   "doc": "pmid-30085514",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ong-dot:f9",
+   "section": "pathophysiology",
+   "text": "Dưỡng bào giải phóng histamin",
+   "doc": "pmid-30085514",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ong-dot:f10",
+   "section": "pathophysiology",
+   "text": "Người đã có kháng thể với thành phần phân tử lượng cao",
+   "doc": "pmid-30085514",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ong-dot:f11",
+   "section": "pathophysiology",
+   "text": "IgE gây giải phóng histamin toàn thân",
+   "doc": "pmid-30085514",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ong-dot:f12",
+   "section": "pathophysiology",
+   "text": "Phản vệ: giãn mạch, phù mạch, mày đay, sốc",
+   "doc": "pmid-30085514",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ong-dot:a2",
    "section": "pathophysiology",
    "text": "Thành phần phân tử lượng thấp trong nọc gây viêm tại chỗ, thành phần phân tử lượng cao gây phản ứng toàn thân.",
@@ -370,7 +418,196 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Phản ứng tại chỗ và phản ứng toàn thân khi bị ong đốt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nọc ong vào da",
+     "c": [
+      "ong-dot:f7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Enzym phân tử lượng thấp phá hủy mô xung quanh",
+     "c": [
+      "ong-dot:f8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Dưỡng bào giải phóng histamin",
+     "c": [
+      "ong-dot:f9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Đỏ, sưng, đau, ngứa dưới 10 cm, giảm trong 24 giờ",
+     "c": [
+      "ong-dot:vnd10_6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Người đã có kháng thể với thành phần phân tử lượng cao",
+     "c": [
+      "ong-dot:f10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "IgE gây giải phóng histamin toàn thân",
+     "c": [
+      "ong-dot:f11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Phản vệ: giãn mạch, phù mạch, mày đay, sốc",
+     "c": [
+      "ong-dot:f12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Trên 20 mũi ong vò vẽ: suy thận cấp sau 3–5 ngày",
+     "c": [
+      "ong-dot:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ bị ong đốt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đường thở, hô hấp, tuần hoàn trước tiên",
+     "c": [
+      "ong-dot:a3"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đốt ở đường hô hấp?",
+     "c": [
+      "ong-dot:vnd10_7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có thể gây tắc nghẽn, đe dọa tính mạng dù chỉ sưng tại chỗ",
+         "c": [
+          "ong-dot:vnd10_7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có phản ứng toàn thân, thường trong vài phút đến 1 giờ?",
+         "c": [
+          "ong-dot:vnd10_14"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Phản ứng toàn thân: phân biệt phản vệ do nguyên nhân khác",
+             "c": [
+              "ong-dot:vnd10_14",
+              "ong-dot:a4"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Đỏ, sưng, đau, ngứa dưới 10 cm, giảm trong 24 giờ: phản ứng tại chỗ thông thường",
+             "c": [
+              "ong-dot:vnd10_6"
+             ]
+            },
+            {
+             "t": "Phân biệt côn trùng khác đốt, viêm mô tế bào",
+             "c": [
+              "ong-dot:a4"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

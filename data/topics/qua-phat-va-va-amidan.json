@@ -183,5 +183,68 @@
    "to": 146
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Tiếp cận trẻ VA to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghẹt mũi, chảy mũi, ngáy; hỏi bệnh và khám kỹ thường đủ",
+     "c": [
+      "qua-phat-va-va-amidan:a3",
+      "qua-phat-va-va-amidan:a5"
+     ]
+    },
+    {
+     "t": "Trẻ không hợp tác: X-quang nghiêng",
+     "c": [
+      "qua-phat-va-va-amidan:a6"
+     ]
+    },
+    {
+     "t": "Cấp hay mạn?",
+     "c": [
+      "qua-phat-va-va-amidan:vb41",
+      "qua-phat-va-va-amidan:vb42"
+     ],
+     "if": [
+      {
+       "a": "Cấp",
+       "c": [
+        "qua-phat-va-va-amidan:vb41"
+       ],
+       "then": [
+        {
+         "t": "Điều trị triệu chứng; kháng sinh khi nghi nhiễm khuẩn",
+         "c": [
+          "qua-phat-va-va-amidan:vb41"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Mạn",
+       "c": [
+        "qua-phat-va-va-amidan:vb42"
+       ],
+       "then": [
+        {
+         "t": "Cân nhắc nạo VA",
+         "c": [
+          "qua-phat-va-va-amidan:vb42"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

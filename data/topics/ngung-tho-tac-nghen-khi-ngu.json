@@ -85,6 +85,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngung-tho-tac-nghen-khi-ngu:f1",
+   "section": "pathophysiology",
+   "text": "Phì đại VA, amidan",
+   "doc": "pmid-29083619",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngung-tho-tac-nghen-khi-ngu:f2",
+   "section": "pathophysiology",
+   "text": "Béo phì: mỡ quanh họng ép từ ngoài",
+   "doc": "pmid-32491542",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngung-tho-tac-nghen-khi-ngu:f3",
+   "section": "pathophysiology",
+   "text": "Rối loạn thần kinh cơ",
+   "doc": "pmid-32491542",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngung-tho-tac-nghen-khi-ngu:f4",
+   "section": "pathophysiology",
+   "text": "Họng hẹp, xẹp một phần hoặc hoàn toàn",
+   "doc": "pmid-32491542",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngung-tho-tac-nghen-khi-ngu:f5",
+   "section": "pathophysiology",
+   "text": "Vi thức giấc, giảm độ bão hòa oxy",
+   "doc": "pmid-32491542",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngung-tho-tac-nghen-khi-ngu:a3",
    "section": "pathophysiology",
    "text": "Cấu trúc sọ mặt và mô mềm ảnh hưởng lớn tới kích thước đường thở trên ở trẻ em.",
@@ -223,5 +263,238 @@
    "to": 154
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Bốn yếu tố làm xẹp đường thở trên khi ngủ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Phì đại VA, amidan",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Béo phì: mỡ quanh họng ép từ ngoài",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Bất thường sọ mặt",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Rối loạn thần kinh cơ",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Khi ngủ: giảm điều khiển hô hấp và trương lực cơ",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Họng hẹp, xẹp một phần hoặc hoàn toàn",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Vi thức giấc, giảm độ bão hòa oxy",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Ngáy to, ngừng thở khi ngủ, ngủ không liền giấc",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:ab36192",
+      "ngung-tho-tac-nghen-khi-ngu:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tăng hoạt động, chậm nhận thức",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:vb19"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ ngáy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi về giấc ngủ và ngáy ở mọi lần khám định kỳ",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:a6"
+     ]
+    },
+    {
+     "t": "Ngáy to hằng đêm, ngủ không liền giấc, rối loạn hành vi?",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đo đa ký giấc ngủ: tiêu chuẩn vàng",
+         "c": [
+          "ngung-tho-tac-nghen-khi-ngu:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hỏi lại ở lần khám sau",
+         "c": [
+          "ngung-tho-tac-nghen-khi-ngu:a6"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt ngừng thở trung ương, hen, trào ngược, suy giáp",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị theo mức độ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức độ?",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:a10",
+      "ngung-tho-tac-nghen-khi-ngu:a11",
+      "ngung-tho-tac-nghen-khi-ngu:a8"
+     ],
+     "if": [
+      {
+       "a": "Nhẹ đến vừa",
+       "c": [
+        "ngung-tho-tac-nghen-khi-ngu:a11"
+       ],
+       "then": [
+        {
+         "t": "Có thể thử montelukast, theo dõi thay đổi hành vi",
+         "c": [
+          "ngung-tho-tac-nghen-khi-ngu:a11",
+          "ngung-tho-tac-nghen-khi-ngu:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nặng",
+       "c": [
+        "ngung-tho-tac-nghen-khi-ngu:a8"
+       ],
+       "then": [
+        {
+         "t": "Đánh giá tim trước phẫu thuật",
+         "c": [
+          "ngung-tho-tac-nghen-khi-ngu:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thừa cân: giảm cân bằng điều chỉnh chế độ ăn",
+     "c": [
+      "ngung-tho-tac-nghen-khi-ngu:vb67"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -238,6 +238,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-khuan-huyet:f1",
+   "section": "pathophysiology",
+   "text": "Bạch cầu hoạt hóa, tạo gốc oxy độc",
+   "doc": "pmid-30725739",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:f2",
+   "section": "pathophysiology",
+   "text": "Hoạt hóa bổ thể và đông máu",
+   "doc": "pmid-30725739",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:f3",
+   "section": "pathophysiology",
+   "text": "Nội mô tăng tạo nitric oxid",
+   "doc": "pmid-30725739",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:f4",
+   "section": "pathophysiology",
+   "text": "Giãn động mạch và tĩnh mạch",
+   "doc": "pmid-30725739",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:f5",
+   "section": "pathophysiology",
+   "text": "Giảm tiền gánh, hậu gánh; tim đập nhanh để bù",
+   "doc": "pmid-30725739",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:f6",
+   "section": "pathophysiology",
+   "text": "Vi huyết khối",
+   "doc": "pmid-30725739",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-khuan-huyet:f7",
+   "section": "pathophysiology",
+   "text": "Giảm tưới máu mô",
+   "doc": "pmid-30725739",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-khuan-huyet:a1",
    "section": "pathophysiology",
    "text": "Đáp ứng của cơ thể gồm cả phản ứng gây viêm và chống viêm.",
@@ -578,7 +634,254 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ nhiễm khuẩn huyết tới suy tuần hoàn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn: tải lượng, độc lực",
+     "c": [
+      "nhiem-khuan-huyet:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Người bệnh: tuổi, di truyền, bệnh kèm theo",
+     "c": [
+      "nhiem-khuan-huyet:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Bạch cầu hoạt hóa, tạo gốc oxy độc",
+     "c": [
+      "nhiem-khuan-huyet:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Hoạt hóa bổ thể và đông máu",
+     "c": [
+      "nhiem-khuan-huyet:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Nội mô tăng tạo nitric oxid",
+     "c": [
+      "nhiem-khuan-huyet:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giãn động mạch và tĩnh mạch",
+     "c": [
+      "nhiem-khuan-huyet:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Giảm tiền gánh, hậu gánh; tim đập nhanh để bù",
+     "c": [
+      "nhiem-khuan-huyet:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Vi huyết khối",
+     "c": [
+      "nhiem-khuan-huyet:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Giảm tưới máu mô",
+     "c": [
+      "nhiem-khuan-huyet:f7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Ức chế cơ tim, giảm thể tích",
+     "c": [
+      "nhiem-khuan-huyet:a3"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Sốc, suy đa tạng",
+     "c": [
+      "nhiem-khuan-huyet:a3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Giờ đầu khi nghi nhiễm khuẩn huyết",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhiệt độ bình thường không loại trừ; nhịp tim chậm tương đối là dấu hiệu rất xấu",
+     "c": [
+      "nhiem-khuan-huyet:temp.rch"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có ít nhất một tiêu chuẩn nguy cơ cao?",
+     "c": [
+      "nhiem-khuan-huyet:high.nice",
+      "nhiem-khuan-huyet:ref.nice"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chuyển cấp cứu; kháng sinh phổ rộng trong vòng 1 giờ",
+         "c": [
+          "nhiem-khuan-huyet:ref.nice",
+          "nhiem-khuan-huyet:time.nice"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Theo dõi liên tục hoặc tối thiểu mỗi 30 phút",
+         "c": [
+          "nhiem-khuan-huyet:mon.nice"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khuyến cáo Thụy Điển: trong 3 giờ nếu nghi mà không có sốc",
+         "c": [
+          "nhiem-khuan-huyet:time.se"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tuổi?",
+     "c": [
+      "nhiem-khuan-huyet:abx.byt",
+      "nhiem-khuan-huyet:abxy.byt"
+     ],
+     "if": [
+      {
+       "a": "Dưới 2 tháng",
+       "then": [
+        {
+         "t": "Ampicillin, gentamicin và cefotaxim",
+         "c": [
+          "nhiem-khuan-huyet:abxy.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 2 tháng",
+       "then": [
+        {
+         "t": "Cefotaxim hoặc ceftriaxon",
+         "c": [
+          "nhiem-khuan-huyet:abx.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Kiểm soát ổ nhiễm; đánh giá lại sau 48–72 giờ",
+     "c": [
+      "nhiem-khuan-huyet:a6",
+      "nhiem-khuan-huyet:dur.byt"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -101,6 +101,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-ron-so-sinh:f1",
+   "section": "pathophysiology",
+   "text": "Đẻ không vô khuẩn, chăm sóc rốn sai, đặt catheter rốn",
+   "doc": "pmid-30020710",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ron-so-sinh:f2",
+   "section": "pathophysiology",
+   "text": "Cân nặng thấp, vỡ ối lâu, mẹ nhiễm khuẩn",
+   "doc": "pmid-30020710",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ron-so-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn thường gặp là tụ cầu vàng, liên cầu nhóm A, B và trực khuẩn Gram âm",
+   "doc": "pmid-30020710",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-ron-so-sinh:a1",
    "section": "pathophysiology",
    "text": "Mỏm rốn hoại tử là môi trường cho vi khuẩn phát triển và là đường vào máu trực tiếp.",
@@ -244,5 +268,219 @@
    "to": 482
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mỏm rốn là đường vào của vi khuẩn",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đẻ không vô khuẩn, chăm sóc rốn sai, đặt catheter rốn",
+     "c": [
+      "viem-ron-so-sinh:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Cân nặng thấp, vỡ ối lâu, mẹ nhiễm khuẩn",
+     "c": [
+      "viem-ron-so-sinh:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Mỏm rốn hoại tử nuôi vi khuẩn: tụ cầu vàng, liên cầu, trực khuẩn Gram âm",
+     "c": [
+      "viem-ron-so-sinh:a1",
+      "viem-ron-so-sinh:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Viêm mô quanh rốn",
+     "c": [
+      "viem-ron-so-sinh:ab07100"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Mạch rốn: đường vào máu trực tiếp",
+     "c": [
+      "viem-ron-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Rốn ướt, chảy mủ, hôi, da quanh rốn đỏ",
+     "c": [
+      "viem-ron-so-sinh:vn49_177_178"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn huyết",
+     "c": [
+      "viem-ron-so-sinh:ab07103"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm cân mạc hoại tử, biến chứng ổ bụng",
+     "c": [
+      "viem-ron-so-sinh:ab07103"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ viêm rốn",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Rốn ướt, chảy mủ, hôi, sưng đỏ",
+     "c": [
+      "viem-ron-so-sinh:vn49_177_178"
+     ]
+    },
+    {
+     "t": "Đánh giá tưới máu, công hô hấp, dấu hiệu sốc",
+     "c": [
+      "viem-ron-so-sinh:a5"
+     ]
+    },
+    {
+     "t": "Đỏ lan quanh rốn trên 1 cm, sốt cao, li bì, bú kém hoặc chướng bụng?",
+     "c": [
+      "viem-ron-so-sinh:vn49_179_180_181"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thể nặng",
+         "c": [
+          "viem-ron-so-sinh:vn49_179_180_181"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đỏ lan dưới 1 cm",
+         "c": [
+          "viem-ron-so-sinh:vn49_177_178"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Vẫn nên cấy máu dù trẻ không sốt",
+     "c": [
+      "viem-ron-so-sinh:a6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn nơi và đường dùng kháng sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Từ 21 ngày tuổi trở xuống, có sốt hoặc trông ốm?",
+     "c": [
+      "viem-ron-so-sinh:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nhập viện, kháng sinh tĩnh mạch",
+         "c": [
+          "viem-ron-so-sinh:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không sốt, bệnh nhẹ, được chọn kỹ",
+       "c": [
+        "viem-ron-so-sinh:a9"
+       ],
+       "then": [
+        {
+         "t": "Có thể dùng kháng sinh uống",
+         "c": [
+          "viem-ron-so-sinh:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

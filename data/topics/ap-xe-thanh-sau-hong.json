@@ -270,5 +270,82 @@
    "to": 257
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận và xử trí áp xe thành sau họng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, cổ sưng đau sau nhiễm trùng hô hấp trên hoặc chấn thương thành sau họng",
+     "c": [
+      "ap-xe-thanh-sau-hong:vb11",
+      "ap-xe-thanh-sau-hong:vb12",
+      "ap-xe-thanh-sau-hong:a6"
+     ]
+    },
+    {
+     "t": "Đường thở bị đe dọa?",
+     "c": [
+      "ap-xe-thanh-sau-hong:a13",
+      "ap-xe-thanh-sau-hong:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chích rạch dẫn lưu ngay; tránh làm trẻ quấy khóc",
+         "c": [
+          "ap-xe-thanh-sau-hong:a13",
+          "ap-xe-thanh-sau-hong:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "X-quang cổ nghiêng là lựa chọn ban đầu",
+         "c": [
+          "ap-xe-thanh-sau-hong:a9"
+         ]
+        },
+        {
+         "t": "Công thức máu, máu lắng hoặc CRP, cấy máu",
+         "c": [
+          "ap-xe-thanh-sau-hong:a7"
+         ]
+        },
+        {
+         "t": "Nhập viện, kháng sinh tĩnh mạch phủ cả vi khuẩn kỵ khí, hội chẩn tai mũi họng",
+         "c": [
+          "ap-xe-thanh-sau-hong:a11",
+          "ap-xe-thanh-sau-hong:a12"
+         ]
+        },
+        {
+         "t": "Sau 24–48 giờ: đánh giá lại nhu cầu phẫu thuật",
+         "c": [
+          "ap-xe-thanh-sau-hong:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt dị vật, viêm trung thất, áp xe cạnh họng, áp xe quanh amidan",
+     "c": [
+      "ap-xe-thanh-sau-hong:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

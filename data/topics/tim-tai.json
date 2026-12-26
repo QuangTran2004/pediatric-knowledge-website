@@ -77,5 +77,123 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ tím",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tìm nguyên nhân và xử trí ngay",
+     "c": [
+      "tim-tai:ab459313"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tím có đặc điểm gì?",
+     "c": [
+      "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8",
+      "methemoglobin-mau:a3"
+     ],
+     "if": [
+      {
+       "a": "Không đỡ khi thở oxy, ở trẻ sơ sinh",
+       "c": [
+        "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới tăng áp phổi dai dẳng và tim bẩm sinh tím",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8",
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:a7"
+         ]
+        },
+        {
+         "t": "Khí máu, X-quang ngực, siêu âm tim",
+         "c": [
+          "tang-ap-phoi-dai-dang-o-tre-so-sinh:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không đỡ khi thở oxy, có tiếp xúc chất oxy hóa",
+       "c": [
+        "methemoglobin-mau:a3"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới methemoglobin máu",
+         "c": [
+          "methemoglobin-mau:a3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Kèm thở gắng sức",
+       "c": [
+        "suy-ho-hap-cap:vn23"
+       ],
+       "then": [
+        {
+         "t": "Suy hô hấp: tím là giai đoạn cuối của thiếu oxy máu",
+         "c": [
+          "suy-ho-hap-cap:vn37"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tím từng cơn?",
+     "c": [
+      "tu-chung-fallot:spellsign.rch",
+      "ho-ga:par.nhitw"
+     ],
+     "if": [
+      {
+       "a": "Thở sâu nhanh, li bì, tiếng thổi ở tim nhỏ đi",
+       "c": [
+        "tu-chung-fallot:spellsign.rch",
+        "tu-chung-fallot:a10"
+       ],
+       "then": [
+        {
+         "t": "Cơn tím trong tứ chứng Fallot",
+         "c": [
+          "tu-chung-fallot:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trong cơn ho rũ rượi, có tiếng rít cuối cơn",
+       "c": [
+        "ho-ga:par.nhitw"
+       ],
+       "then": [
+        {
+         "t": "Ho gà",
+         "c": [
+          "ho-ga:par.nhitw"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

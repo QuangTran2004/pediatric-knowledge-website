@@ -512,7 +512,79 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán thiếu máu tan máu tự miễn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thiếu máu xuất hiện nhanh cùng lúc với vàng da, gan lách có thể to",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a4"
+     ]
+    },
+    {
+     "t": "Hồng cầu lưới, bilirubin gián tiếp, LDH tăng; haptoglobin giảm",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a5",
+      "thieu-mau-tan-mau-tu-mien:a6"
+     ]
+    },
+    {
+     "t": "Coombs trực tiếp?",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a7",
+      "thieu-mau-tan-mau-tu-mien:a9"
+     ],
+     "if": [
+      {
+       "a": "Dương tính",
+       "then": [
+        {
+         "t": "Thiếu máu tan máu tự miễn",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a7"
+         ]
+        },
+        {
+         "t": "Phân theo kháng thể nóng, lạnh hoặc hỗn hợp",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a1"
+         ]
+        },
+        {
+         "t": "Tìm bệnh phối hợp: kháng thể kháng nhân, kháng dsDNA, u lympho",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a8",
+          "thieu-mau-tan-mau-tu-mien:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Âm tính",
+       "then": [
+        {
+         "t": "Bệnh hồng cầu hình cầu bẩm sinh: thường mạn tính",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a9"
+         ]
+        },
+        {
+         "t": "Đái huyết sắc tố kịch phát ban đêm: thiếu CD55, CD59",
+         "c": [
+          "thieu-mau-tan-mau-tu-mien:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

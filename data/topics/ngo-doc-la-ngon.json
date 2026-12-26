@@ -470,7 +470,176 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Phân biệt ngộ độc lá ngón",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xuất hiện nhanh, nặng: khô miệng, sụp mi, yếu và liệt cơ, suy hô hấp",
+     "c": [
+      "ngo-doc-la-ngon:a4",
+      "ngo-doc-la-ngon:a5",
+      "ngo-doc-la-ngon:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đồng tử và nhịp tim?",
+     "c": [
+      "ngo-doc-la-ngon:a5",
+      "ngo-doc-la-ngon:a7",
+      "ngo-doc-la-ngon:a12",
+      "ngo-doc-la-ngon:a13"
+     ],
+     "if": [
+      {
+       "a": "Giãn đồng tử, nhịp chậm",
+       "then": [
+        {
+         "t": "Lá ngón",
+         "c": [
+          "ngo-doc-la-ngon:a5",
+          "ngo-doc-la-ngon:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Giãn đồng tử, nhịp nhanh, huyết áp tăng",
+       "then": [
+        {
+         "t": "Rắn cạp nong, cạp nia",
+         "c": [
+          "ngo-doc-la-ngon:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không giãn, giật cơ không liệt",
+       "then": [
+        {
+         "t": "Mã tiền",
+         "c": [
+          "ngo-doc-la-ngon:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm alcaloid trong lá, dịch dạ dày, nước tiểu",
+     "c": [
+      "ngo-doc-la-ngon:a11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ alcaloid tới liệt cơ hô hấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn lá, rễ, hoặc mật ong từ hoa lá ngón",
+     "c": [
+      "ngo-doc-la-ngon:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Chất độc tác dụng ở đầu mút thần kinh vận động",
+     "c": [
+      "ngo-doc-la-ngon:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Liệt cơ vân",
+     "c": [
+      "ngo-doc-la-ngon:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Sụp mi, nhìn đôi, khó nói, khó nuốt",
+     "c": [
+      "ngo-doc-la-ngon:a5",
+      "ngo-doc-la-ngon:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Khít hàm, cứng cơ rồi yếu và liệt cơ",
+     "c": [
+      "ngo-doc-la-ngon:a9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Giãn đồng tử, nhịp tim chậm",
+     "c": [
+      "ngo-doc-la-ngon:a5",
+      "ngo-doc-la-ngon:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy hô hấp do liệt cơ hô hấp",
+     "c": [
+      "ngo-doc-la-ngon:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -154,6 +154,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "van-nieu-dao-sau:f1",
+   "section": "pathophysiology",
+   "text": "Cơ bàng quang phì đại, thành dày, xơ hóa",
+   "doc": "pmid-32809716",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "van-nieu-dao-sau:f2",
+   "section": "pathophysiology",
+   "text": "Áp lực bàng quang cao kéo dài truyền lên thận",
+   "doc": "pmid-32809716",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "van-nieu-dao-sau:f3",
+   "section": "pathophysiology",
+   "text": "Trào ngược, thận ứ nước",
+   "doc": "pmid-32809716",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "van-nieu-dao-sau:a4",
    "section": "pathophysiology",
    "text": "Tắc nặng ở đường ra bàng quang làm giảm nước tiểu thai nhi, gây thiểu ối và thiểu sản phổi.",
@@ -286,5 +310,232 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ trai nghi van niệu đạo sau",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phát hiện khi nào?",
+     "c": [
+      "van-nieu-dao-sau:a7",
+      "van-nieu-dao-sau:a6"
+     ],
+     "if": [
+      {
+       "a": "Trước sinh",
+       "c": [
+        "van-nieu-dao-sau:a7"
+       ],
+       "then": [
+        {
+         "t": "Bàng quang căng, thành dày, thận ứ nước hai bên",
+         "c": [
+          "van-nieu-dao-sau:a7"
+         ]
+        },
+        {
+         "t": "Siêu âm lại sau sinh, có thể lặp lại sau tuần đầu",
+         "c": [
+          "van-nieu-dao-sau:a18",
+          "van-nieu-dao-sau:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sau sinh",
+       "c": [
+        "van-nieu-dao-sau:a6"
+       ],
+       "then": [
+        {
+         "t": "Bí tiểu, bàng quang căng, suy hô hấp",
+         "c": [
+          "van-nieu-dao-sau:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chụp bàng quang – niệu đạo khi đi tiểu càng sớm càng tốt",
+     "c": [
+      "van-nieu-dao-sau:a17"
+     ]
+    },
+    {
+     "t": "Trong 48 giờ đầu sinh hóa máu phản ánh chỉ số của mẹ",
+     "c": [
+      "van-nieu-dao-sau:a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Dẫn lưu bàng quang và bắt đầu kháng sinh dự phòng",
+     "c": [
+      "van-nieu-dao-sau:a16"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Phá van, chuyển lưu nước tiểu",
+     "c": [
+      "van-nieu-dao-sau:a12"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Theo dõi lâu dài chức năng bàng quang, thận",
+     "c": [
+      "van-nieu-dao-sau:a12"
+     ]
+    },
+    {
+     "t": "Can thiệp trước sinh: chưa có tiêu chuẩn được kiểm chứng",
+     "c": [
+      "van-nieu-dao-sau:a13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tắc đường ra bàng quang từ trong bào thai",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dị tật bẩm sinh, nguồn gốc phôi thai còn tranh luận",
+     "c": [
+      "van-nieu-dao-sau:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tắc đường ra bàng quang",
+     "c": [
+      "van-nieu-dao-sau:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Cơ bàng quang phì đại, thành dày, xơ hóa",
+     "c": [
+      "van-nieu-dao-sau:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Áp lực bàng quang cao kéo dài truyền lên thận",
+     "c": [
+      "van-nieu-dao-sau:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thiểu ối",
+     "c": [
+      "van-nieu-dao-sau:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Bí tiểu, bàng quang căng",
+     "c": [
+      "van-nieu-dao-sau:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Trào ngược, thận ứ nước",
+     "c": [
+      "van-nieu-dao-sau:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tổn thương thận, suy thận",
+     "c": [
+      "van-nieu-dao-sau:ab97166"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Thiểu sản phổi, suy hô hấp",
+     "c": [
+      "van-nieu-dao-sau:a4",
+      "van-nieu-dao-sau:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

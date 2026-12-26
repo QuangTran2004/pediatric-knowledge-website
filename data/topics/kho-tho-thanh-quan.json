@@ -129,6 +129,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "kho-tho-thanh-quan:f1",
+   "section": "pathophysiology",
+   "text": "Mềm sụn thanh quản, viêm thanh quản, viêm nắp thanh quản, áp xe thành sau họng",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-tho-thanh-quan:f2",
+   "section": "pathophysiology",
+   "text": "Dị tật bẩm sinh ở khí quản, phế quản gốc",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-tho-thanh-quan:f3",
+   "section": "pathophysiology",
+   "text": "Hẹp ngoài lồng ngực",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-tho-thanh-quan:f4",
+   "section": "pathophysiology",
+   "text": "Hẹp trong lồng ngực",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-tho-thanh-quan:f5",
+   "section": "pathophysiology",
+   "text": "Hít vào: áp lực trong khí quản thấp hơn khí quyển, đường thở xẹp",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-tho-thanh-quan:f6",
+   "section": "pathophysiology",
+   "text": "Thở ra: áp lực màng phổi tăng, ép đường thở",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-tho-thanh-quan:f7",
+   "section": "pathophysiology",
+   "text": "Thở rít thì hít vào",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "kho-tho-thanh-quan:f8",
+   "section": "pathophysiology",
+   "text": "Thở rít thì thở ra",
+   "doc": "pmid-30252251",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "kho-tho-thanh-quan:a3",
    "section": "pathophysiology",
    "text": "Ở nhũ nhi, vùng hạ thanh môn chỉ cần hẹp rất ít cũng làm sức cản đường thở tăng rõ.",
@@ -228,5 +292,310 @@
    "to": 271
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thì thở rít cho biết chỗ hẹp nằm ở đâu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mềm sụn thanh quản, viêm thanh quản, viêm nắp thanh quản, áp xe thành sau họng",
+     "c": [
+      "kho-tho-thanh-quan:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Dị tật bẩm sinh ở khí quản, phế quản gốc",
+     "c": [
+      "kho-tho-thanh-quan:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hẹp ngoài lồng ngực",
+     "c": [
+      "kho-tho-thanh-quan:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hẹp trong lồng ngực",
+     "c": [
+      "kho-tho-thanh-quan:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hít vào: áp lực trong khí quản thấp hơn khí quyển, đường thở xẹp",
+     "c": [
+      "kho-tho-thanh-quan:f5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thở ra: áp lực màng phổi tăng, ép đường thở",
+     "c": [
+      "kho-tho-thanh-quan:f6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thở rít thì hít vào",
+     "c": [
+      "kho-tho-thanh-quan:f7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Thở rít thì thở ra",
+     "c": [
+      "kho-tho-thanh-quan:f8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Nhũ nhi: hạ thanh môn hẹp rất ít đã tăng sức cản rõ",
+     "c": [
+      "kho-tho-thanh-quan:a3"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Suy hô hấp, tử vong",
+     "c": [
+      "kho-tho-thanh-quan:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí trẻ khó thở thanh quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá nhanh đường thở và gắng sức hô hấp",
+     "c": [
+      "kho-tho-thanh-quan:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Để trẻ tự chọn tư thế, tránh làm trẻ hoảng sợ",
+     "c": [
+      "kho-tho-thanh-quan:rkacu0"
+     ]
+    },
+    {
+     "t": "Tắc nghẽn nặng?",
+     "c": [
+      "kho-tho-thanh-quan:rkacu2",
+      "kho-tho-thanh-quan:rkacu1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khí dung adrenalin trong khi chờ biện pháp triệt để",
+         "c": [
+          "kho-tho-thanh-quan:rkacu2"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Thất bại với adrenalin và dexamethason, còn tím, lơ mơ, ngừng thở?",
+         "c": [
+          "kho-tho-thanh-quan:vn51"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Đặt nội khí quản",
+             "c": [
+              "kho-tho-thanh-quan:vn51"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "go": "nguyen-nhan"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi dấu hiệu nặng lên nhanh",
+         "c": [
+          "kho-tho-thanh-quan:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm nguyên nhân: viêm nắp thanh quản, phản vệ, viêm khí quản do vi khuẩn, áp xe, dị vật",
+     "c": [
+      "kho-tho-thanh-quan:a6"
+     ],
+     "id": "nguyen-nhan"
+    },
+    {
+     "t": "Ho và sặc đột ngột ở trẻ đang khỏe: gợi ý dị vật",
+     "c": [
+      "kho-tho-thanh-quan:a7"
+     ]
+    },
+    {
+     "t": "Điều trị theo nguyên nhân",
+     "c": [
+      "kho-tho-thanh-quan:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ khó thở thanh quản",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá nhanh đường thở và gắng sức hô hấp",
+     "c": [
+      "kho-tho-thanh-quan:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cần can thiệp ngay?",
+     "c": [
+      "kho-tho-thanh-quan:a5",
+      "kho-tho-thanh-quan:rkacu1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cấp cứu đường thở: có thể mất bù rất nhanh",
+         "c": [
+          "kho-tho-thanh-quan:rkacu1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Định hướng theo tuổi, mức cấp tính, tiền sử thở rít",
+         "c": [
+          "kho-tho-thanh-quan:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ho, sặc đột ngột: nghĩ tới dị vật",
+     "c": [
+      "kho-tho-thanh-quan:a7"
+     ]
+    },
+    {
+     "t": "Không bỏ sót viêm nắp thanh quản, phản vệ, viêm khí quản, áp xe",
+     "c": [
+      "kho-tho-thanh-quan:a6"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

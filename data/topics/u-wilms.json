@@ -186,6 +186,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "u-wilms:f1",
+   "section": "pathophysiology",
+   "text": "Mô hậu thận hoặc ổ mầm thận còn sót lại",
+   "doc": "pmid-28723033",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "u-wilms:f2",
+   "section": "pathophysiology",
+   "text": "U Wilms",
+   "doc": "pmid-28723033",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "u-wilms:a12",
    "section": "prognosis",
    "text": "Mô bệnh học thuận lợi có tỷ lệ sống 86–99%, không thuận lợi 38–84% tùy giai đoạn.",
@@ -315,7 +331,238 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ mô thận phôi thai còn sót tới u Wilms",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Biến đổi gen WT1, CTNNB1, WTX, ở khoảng một phần ba",
+     "c": [
+      "u-wilms:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Rối loạn phát triển phôi thai của hệ tiết niệu – sinh dục",
+     "c": [
+      "u-wilms:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Mô hậu thận hoặc ổ mầm thận còn sót lại",
+     "c": [
+      "u-wilms:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "U Wilms",
+     "c": [
+      "u-wilms:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Khối u bụng không triệu chứng",
+     "c": [
+      "u-wilms:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đau bụng, đái máu",
+     "c": [
+      "u-wilms:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng hoạt tính renin",
+     "c": [
+      "u-wilms:vngi_11_12_15"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tăng huyết áp",
+     "c": [
+      "u-wilms:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có khối u bụng nghi u Wilms",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khối lớn ở mạn sườn, không di động theo nhịp thở; đau bụng, đái máu, tăng huyết áp",
+     "c": [
+      "u-wilms:vngi_9",
+      "u-wilms:a6"
+     ]
+    },
+    {
+     "t": "Tìm không có mống mắt, phì đại nửa người, lỗ sáo lệch dưới, tinh hoàn ẩn",
+     "c": [
+      "u-wilms:vngi_16"
+     ]
+    },
+    {
+     "t": "Siêu âm: u từ thận, đặc hay nang, huyết khối tĩnh mạch chủ dưới",
+     "c": [
+      "u-wilms:vngi_19"
+     ]
+    },
+    {
+     "t": "Có sinh thiết không?",
+     "c": [
+      "u-wilms:a8",
+      "u-wilms:vngi_80"
+     ],
+     "if": [
+      {
+       "a": "U một bên",
+       "c": [
+        "u-wilms:a8"
+       ],
+       "then": [
+        {
+         "t": "Không sinh thiết thường quy: nâng giai đoạn lên III",
+         "c": [
+          "u-wilms:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "U cả hai thận",
+       "c": [
+        "u-wilms:vngi_80"
+       ],
+       "then": [
+        {
+         "t": "Sinh thiết hai bên, đánh giá giai đoạn từng thận",
+         "c": [
+          "u-wilms:vngi_80"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "X-quang, cắt lớp vi tính ngực tìm di căn phổi",
+     "c": [
+      "u-wilms:vngi_23"
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ khuếch tán giúp phân biệt u nguyên bào thần kinh",
+     "c": [
+      "u-wilms:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị u Wilms",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "U một hay hai bên?",
+     "c": [
+      "u-wilms:a10",
+      "u-wilms:vngi_80"
+     ],
+     "if": [
+      {
+       "a": "Một bên",
+       "then": [
+        {
+         "t": "Cắt thận rồi hóa trị toàn thân; một số phác đồ hóa trị trước",
+         "c": [
+          "u-wilms:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Hai bên",
+       "then": [
+        {
+         "t": "Sinh thiết hai bên, đánh giá giai đoạn, rồi hóa trị",
+         "c": [
+          "u-wilms:vngi_80"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

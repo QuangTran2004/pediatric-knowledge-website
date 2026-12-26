@@ -466,6 +466,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-toan-ceton:f1",
+   "section": "pathophysiology",
+   "text": "Gan, thận tăng phân hủy glycogen và tân tạo glucose",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:f2",
+   "section": "pathophysiology",
+   "text": "Tăng ly giải mỡ, nhiều acid béo tự do",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:f3",
+   "section": "pathophysiology",
+   "text": "Gan tạo thể ceton",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:f4",
+   "section": "pathophysiology",
+   "text": "Lợi niệu thẩm thấu, mất nước và điện giải",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:f5",
+   "section": "pathophysiology",
+   "text": "Toan chuyển hóa",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:f6",
+   "section": "pathophysiology",
+   "text": "Nôn",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-toan-ceton:f7",
+   "section": "pathophysiology",
+   "text": "Mất nước nặng, toan nặng đe dọa tính mạng",
+   "doc": "pmid-29262031",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-toan-ceton:a4",
    "section": "pathophysiology",
    "text": "Thiếu insulin và tăng hormon đối kháng làm gan, thận tăng tạo glucose trong khi mô ngoại vi giảm sử dụng glucose.",
@@ -946,7 +1002,191 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của nhiễm toan ceton",
+   "for": "Trẻ đái tháo đường",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu insulin: mới mắc, bỏ tiêm, hỏng bơm",
+     "c": [
+      "nhiem-toan-ceton:risk.rch"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tăng hormon đối kháng insulin",
+     "c": [
+      "nhiem-toan-ceton:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Gan, thận tăng phân hủy glycogen và tân tạo glucose",
+     "c": [
+      "nhiem-toan-ceton:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Mô ngoại vi giảm dùng glucose",
+     "c": [
+      "nhiem-toan-ceton:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tăng ly giải mỡ, nhiều acid béo tự do",
+     "c": [
+      "nhiem-toan-ceton:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Gan tạo thể ceton",
+     "c": [
+      "nhiem-toan-ceton:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Tăng đường huyết, tăng áp lực thẩm thấu",
+     "c": [
+      "nhiem-toan-ceton:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Lợi niệu thẩm thấu, mất nước và điện giải",
+     "c": [
+      "nhiem-toan-ceton:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Toan chuyển hóa",
+     "c": [
+      "nhiem-toan-ceton:f5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Nôn",
+     "c": [
+      "nhiem-toan-ceton:f6"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "Đái nhiều, uống nhiều, dấu mất nước",
+     "c": [
+      "nhiem-toan-ceton:a6",
+      "nhiem-toan-ceton:a8"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Mất nước nặng, toan nặng đe dọa tính mạng",
+     "c": [
+      "nhiem-toan-ceton:f7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "up"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "h",
+     "how": "up",
+     "back": true
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

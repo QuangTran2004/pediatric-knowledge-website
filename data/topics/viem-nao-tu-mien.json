@@ -252,5 +252,123 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ thay đổi hành vi, co giật mới",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cấp cứu thần kinh: loại trừ viêm não nhiễm trùng trước",
+     "c": [
+      "viem-nao-tu-mien:a14",
+      "viem-nao-tu-mien:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hình ảnh, huyết thanh, dịch não tủy, điện não đồ",
+     "c": [
+      "viem-nao-tu-mien:a7"
+     ]
+    },
+    {
+     "t": "Kháng thể kháng nơ-ron ở huyết thanh và dịch não tủy; thêm kháng thể kháng MOG",
+     "c": [
+      "viem-nao-tu-mien:a15",
+      "viem-nao-tu-mien:a16"
+     ]
+    },
+    {
+     "t": "Kháng thể dương tính?",
+     "c": [
+      "viem-nao-tu-mien:ab17317",
+      "viem-nao-tu-mien:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị và tìm u",
+         "c": [
+          "viem-nao-tu-mien:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Âm tính hoặc chưa có kết quả",
+       "then": [
+        {
+         "t": "Không chờ kết quả mới điều trị; có thể bệnh âm tính kháng thể",
+         "c": [
+          "viem-nao-tu-mien:a11",
+          "viem-nao-tu-mien:ab17317"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Các bước điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Bắt đầu trong 4 tuần đầu",
+     "c": [
+      "viem-nao-tu-mien:a17"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Methylprednisolon phối hợp IVIG hoặc thay huyết tương",
+     "c": [
+      "viem-nao-tu-mien:a18"
+     ]
+    },
+    {
+     "t": "Tìm thấy u?",
+     "c": [
+      "viem-nao-tu-mien:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cắt u",
+         "c": [
+          "viem-nao-tu-mien:a10"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hàng hai: rituximab hoặc cyclophosphamid",
+         "c": [
+          "viem-nao-tu-mien:a18"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

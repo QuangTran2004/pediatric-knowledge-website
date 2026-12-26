@@ -266,7 +266,64 @@
      ]
     }
    ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí trẻ nuốt dị vật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Loại dị vật và vị trí?",
+     "c": [
+      "di-vat-duong-tieu-hoa:rkfor2",
+      "di-vat-duong-tieu-hoa:a9",
+      "di-vat-duong-tieu-hoa:rkfor3"
+     ],
+     "if": [
+      {
+       "a": "Pin cúc áo kẹt ở thực quản",
+       "then": [
+        {
+         "t": "Lấy ra trong vòng hai giờ",
+         "c": [
+          "di-vat-duong-tieu-hoa:rkfor2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Pin cúc áo trong dạ dày, từ 20 mm, trẻ dưới 12 tuổi không triệu chứng",
+       "then": [
+        {
+         "t": "Nội soi lấy ra nếu còn sau 48 giờ",
+         "c": [
+          "di-vat-duong-tieu-hoa:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dị vật khác: lớn, nam châm hoặc kẹt ở họng miệng",
+       "c": [
+        "di-vat-duong-tieu-hoa:rkfor3"
+       ],
+       "then": [
+        {
+         "t": "Hội chẩn ngoại",
+         "c": [
+          "di-vat-duong-tieu-hoa:rkfor3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

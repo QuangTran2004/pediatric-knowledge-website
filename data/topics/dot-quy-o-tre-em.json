@@ -77,6 +77,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dot-quy-o-tre-em:f1",
+   "section": "pathophysiology",
+   "text": "Cục máu đông từ buồng tim hoặc van tim",
+   "doc": "pmid-29763173",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dot-quy-o-tre-em:f2",
+   "section": "pathophysiology",
+   "text": "Luồng thông phải – trái, như còn lỗ bầu dục",
+   "doc": "pmid-29763173",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dot-quy-o-tre-em:f3",
+   "section": "pathophysiology",
+   "text": "Thuyên tắc mạch não",
+   "doc": "pmid-29763173",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dot-quy-o-tre-em:a2",
    "section": "pathophysiology",
    "text": "Nhồi máu não do huyết khối hoặc thuyên tắc làm giảm dòng máu tới một vùng não.",
@@ -153,5 +177,216 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Huyết khối, thuyên tắc và vùng não còn cứu được",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bóc tách động mạch, loạn sản xơ cơ, viêm mạch",
+     "c": [
+      "dot-quy-o-tre-em:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Cục máu đông từ buồng tim hoặc van tim",
+     "c": [
+      "dot-quy-o-tre-em:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Luồng thông phải – trái, như còn lỗ bầu dục",
+     "c": [
+      "dot-quy-o-tre-em:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Huyết khối tại chỗ",
+     "c": [
+      "dot-quy-o-tre-em:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thuyên tắc mạch não",
+     "c": [
+      "dot-quy-o-tre-em:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm máu tới một vùng não",
+     "c": [
+      "dot-quy-o-tre-em:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Ổ nhồi máu",
+     "c": [
+      "dot-quy-o-tre-em:a2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Vùng tranh tối tranh sáng: còn cứu được nếu tái thông kịp",
+     "c": [
+      "dot-quy-o-tre-em:a4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Khó nuốt, hít sặc, viêm phổi",
+     "c": [
+      "dot-quy-o-tre-em:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Tiếp cận trẻ nghi đột quỵ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xác định thời điểm khởi phát, hoặc lúc cuối cùng trẻ còn bình thường",
+     "c": [
+      "dot-quy-o-tre-em:a5"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chụp não khẩn; hội chẩn sớm thần kinh nhi",
+     "c": [
+      "dot-quy-o-tre-em:rkstr0",
+      "dot-quy-o-tre-em:rkstr1"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Kết quả hình ảnh?",
+     "c": [
+      "dot-quy-o-tre-em:a1"
+     ],
+     "if": [
+      {
+       "a": "Nhồi máu não",
+       "then": [
+        {
+         "t": "Đã bao lâu?",
+         "c": [
+          "dot-quy-o-tre-em:rkstr2"
+         ],
+         "if": [
+          {
+           "a": "Trong 4,5 giờ",
+           "then": [
+            {
+             "t": "Alteplase",
+             "c": [
+              "dot-quy-o-tre-em:rkstr2"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Trong 6 giờ",
+           "then": [
+            {
+             "t": "Lấy huyết khối",
+             "c": [
+              "dot-quy-o-tre-em:rkstr2"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Xuất huyết",
+       "then": [
+        {
+         "t": "Trong não hoặc dưới nhện",
+         "c": [
+          "dot-quy-o-tre-em:a1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt migraine, hạ đường huyết, ngộ độc, áp xe não, u não",
+     "c": [
+      "dot-quy-o-tre-em:a6"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

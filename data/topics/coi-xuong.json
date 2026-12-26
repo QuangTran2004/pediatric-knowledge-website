@@ -230,6 +230,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "coi-xuong:f6",
+   "section": "pathophysiology",
+   "text": "Ít tiếp xúc ánh nắng, ăn thiếu vitamin D",
+   "doc": "pmid-32965956",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "coi-xuong:f7",
+   "section": "pathophysiology",
+   "text": "Thiếu vitamin D hoạt tính",
+   "doc": "pmid-32965956",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "coi-xuong:f8",
+   "section": "pathophysiology",
+   "text": "Ruột giảm hấp thu calci, calci máu hạ",
+   "doc": "pmid-32965956",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "coi-xuong:f9",
+   "section": "pathophysiology",
+   "text": "Ăn thiếu calci, kém hấp thu",
+   "doc": "pmid-32965956",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "coi-xuong:f10",
+   "section": "pathophysiology",
+   "text": "Tăng PTH bù trừ",
+   "doc": "pmid-32965956",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "coi-xuong:f11",
+   "section": "pathophysiology",
+   "text": "Hạ phosphat máu",
+   "doc": "pmid-32965956",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "coi-xuong:f12",
+   "section": "pathophysiology",
+   "text": "Tế bào sụn phì đại không chết theo chương trình, ứ lại",
+   "doc": "pmid-32965956",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "coi-xuong:a4",
    "section": "pathophysiology",
    "text": "Xương dài phát triển nhờ cốt hóa sụn: tế bào sụn phì đại tạo chất nền sụn, chất nền được calci hóa rồi thay bằng xương.",
@@ -460,7 +516,162 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của còi xương thiếu vitamin D",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ít tiếp xúc ánh nắng, ăn thiếu vitamin D",
+     "c": [
+      "coi-xuong:f6"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu vitamin D hoạt tính",
+     "c": [
+      "coi-xuong:f7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ruột giảm hấp thu calci, calci máu hạ",
+     "c": [
+      "coi-xuong:f8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Ăn thiếu calci, kém hấp thu",
+     "c": [
+      "coi-xuong:f9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tăng PTH bù trừ",
+     "c": [
+      "coi-xuong:f10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Hạ phosphat máu",
+     "c": [
+      "coi-xuong:f11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Tế bào sụn phì đại không chết theo chương trình, ứ lại",
+     "c": [
+      "coi-xuong:f12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Chất dạng xương không được khoáng hóa ở sụn tăng trưởng",
+     "c": [
+      "coi-xuong:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Mềm hộp sọ, chi dưới biến dạng",
+     "c": [
+      "coi-xuong:a7",
+      "coi-xuong:a8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Co giật, bệnh cơ tim do hạ calci",
+     "c": [
+      "coi-xuong:a17"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Chậm tăng chiều cao, gãy xương bệnh lý",
+     "c": [
+      "coi-xuong:a16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

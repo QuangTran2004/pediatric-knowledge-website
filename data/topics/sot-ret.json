@@ -617,6 +617,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "sot-ret:f1",
+   "section": "pathophysiology",
+   "text": "Thoa trùng vào tế bào gan, sinh sản nhanh",
+   "doc": "pmid-31869175",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:f2",
+   "section": "pathophysiology",
+   "text": "Thể ngủ trong gan (P. vivax, P. ovale)",
+   "doc": "pmid-31869175",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:f3",
+   "section": "pathophysiology",
+   "text": "Độc tố kích thích tiết IFN-γ, TNF-α",
+   "doc": "pmid-31869175",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:f4",
+   "section": "pathophysiology",
+   "text": "TNF ức chế tạo máu",
+   "doc": "pmid-31869175",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-ret:f5",
+   "section": "pathophysiology",
+   "text": "Gan, lách to",
+   "doc": "pmid-31869175",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "sot-ret:a4",
    "section": "pathophysiology",
    "text": "Muỗi Anopheles đốt truyền thoa trùng vào máu người.",
@@ -1036,7 +1076,287 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chu kỳ ký sinh trùng và cơ chế bệnh sinh của sốt rét",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Muỗi Anopheles đốt, truyền thoa trùng",
+     "c": [
+      "sot-ret:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thoa trùng vào tế bào gan, sinh sản nhanh",
+     "c": [
+      "sot-ret:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thể ngủ trong gan (P. vivax, P. ovale)",
+     "c": [
+      "sot-ret:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vào hồng cầu, tiêu thụ hemoglobin",
+     "c": [
+      "sot-ret:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Thể phân liệt phá vỡ hồng cầu",
+     "c": [
+      "sot-ret:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Độc tố kích thích tiết IFN-γ, TNF-α",
+     "c": [
+      "sot-ret:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hồng cầu dính nội mô mao mạch",
+     "c": [
+      "sot-ret:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "TNF ức chế tạo máu",
+     "c": [
+      "sot-ret:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Cơn rét run, sốt, vã mồ hôi theo chu kỳ",
+     "c": [
+      "sot-ret:vnr1_34"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Gan, lách to",
+     "c": [
+      "sot-ret:f5"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Thiếu máu nặng",
+     "c": [
+      "sot-ret:a13"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Sốt rét thể não, tổn thương thận cấp",
+     "c": [
+      "sot-ret:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi sốt rét",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt và đã đến vùng lưu hành trong 12 tháng qua?",
+     "c": [
+      "sot-ret:rkmal01"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phải nghĩ đến sốt rét, kể cả khi đã uống thuốc phòng",
+         "c": [
+          "sot-ret:rkmal01"
+         ]
+        },
+        {
+         "t": "Xét nghiệm tìm ký sinh trùng: giọt dày, giọt mỏng nhuộm Giemsa",
+         "c": [
+          "sot-ret:vnr1_21",
+          "sot-ret:a9"
+         ]
+        },
+        {
+         "t": "Kết quả lần đầu?",
+         "c": [
+          "sot-ret:vnr1_22"
+         ],
+         "if": [
+          {
+           "a": "Dương tính",
+           "then": [
+            {
+             "t": "Có dấu hiệu ác tính?",
+             "c": [
+              "sot-ret:vnr1_49",
+              "sot-ret:vnr1_51",
+              "sot-ret:vnr1_55",
+              "sot-ret:vnr1_61"
+             ],
+             "if": [
+              {
+               "a": "Có",
+               "then": [
+                {
+                 "t": "Suy sụp, trên 2 cơn co giật trong 24 giờ, huyết áp tâm thu dưới 70 mmHg hoặc đường huyết dưới 2,2 mmol/L: sốt rét nặng là cấp cứu",
+                 "c": [
+                  "sot-ret:vnr1_49",
+                  "sot-ret:vnr1_51",
+                  "sot-ret:vnr1_55",
+                  "sot-ret:vnr1_61",
+                  "sot-ret:rkmal01"
+                 ],
+                 "tone": "alert"
+                }
+               ]
+              },
+              {
+               "a": "Không",
+               "then": [
+                {
+                 "t": "Sàng lọc thiếu G6PD trước khi dùng primaquin",
+                 "c": [
+                  "sot-ret:rkmal4"
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Âm tính mà vẫn nghi ngờ",
+           "then": [
+            {
+             "t": "Xét nghiệm lại sau 8–24 giờ, tốt nhất khi đang lên cơn sốt",
+             "c": [
+              "sot-ret:vnr1_22"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân sốt khác theo vùng và tuổi",
+         "c": [
+          "sot-ret:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -225,5 +225,68 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí trẻ block nhĩ thất",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Block hoàn toàn: ổn định người bệnh trước, rồi điện tâm đồ",
+     "c": [
+      "block-nhi-that:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Mức độ?",
+     "c": [
+      "block-nhi-that:a6",
+      "block-nhi-that:a7"
+     ],
+     "if": [
+      {
+       "a": "Độ I",
+       "then": [
+        {
+         "t": "Hầu như không có triệu chứng",
+         "c": [
+          "block-nhi-that:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Độ III",
+       "then": [
+        {
+         "t": "Ngất, khó thở: atropin thường dùng trước nhưng hiếm khi hiệu quả",
+         "c": [
+          "block-nhi-that:a7",
+          "block-nhi-that:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sửa yếu tố đảo ngược được: thuốc, rối loạn chuyển hóa",
+     "c": [
+      "block-nhi-that:a10"
+     ]
+    },
+    {
+     "t": "PR trên 0,30 giây kèm triệu chứng rõ: cân nhắc tạo nhịp vĩnh viễn",
+     "c": [
+      "block-nhi-that:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

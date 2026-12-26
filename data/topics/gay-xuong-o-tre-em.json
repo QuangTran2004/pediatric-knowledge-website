@@ -131,6 +131,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "gay-xuong-o-tre-em:f1",
+   "section": "pathophysiology",
+   "text": "Lực nén dọc trục",
+   "doc": "pmid-32809469",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "gay-xuong-o-tre-em:f2",
+   "section": "pathophysiology",
+   "text": "Hành xương lún vỏ, không gãy rời",
+   "doc": "pmid-32809469",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "gay-xuong-o-tre-em:f3",
+   "section": "pathophysiology",
+   "text": "Gãy cành tươi, hay gặp ở cẳng tay",
+   "doc": "pmid-30020651",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "gay-xuong-o-tre-em:f4",
+   "section": "pathophysiology",
+   "text": "Gãy lún vỏ, hay gặp ở đầu dưới xương quay",
+   "doc": "pmid-32809469",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "gay-xuong-o-tre-em:a4",
    "section": "pathophysiology",
    "text": "Lực uốn làm vỏ xương phía lồi nứt, phía lõm bị nén và cong nhưng không gãy rời.",
@@ -256,5 +288,240 @@
    "to": 378
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao xương trẻ em gãy cành tươi và gãy lún vỏ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ngã chống tay khi chơi",
+     "c": [
+      "gay-xuong-o-tre-em:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Xương mềm dẻo, màng xương dày",
+     "c": [
+      "gay-xuong-o-tre-em:ab065110",
+      "gay-xuong-o-tre-em:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lực uốn",
+     "c": [
+      "gay-xuong-o-tre-em:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Lực nén dọc trục",
+     "c": [
+      "gay-xuong-o-tre-em:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Vỏ xương phía lồi nứt, phía lõm cong",
+     "c": [
+      "gay-xuong-o-tre-em:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Hành xương lún vỏ, không gãy rời",
+     "c": [
+      "gay-xuong-o-tre-em:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Gãy cành tươi, hay gặp ở cẳng tay",
+     "c": [
+      "gay-xuong-o-tre-em:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Gãy lún vỏ, hay gặp ở đầu dưới xương quay",
+     "c": [
+      "gay-xuong-o-tre-em:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Mất kết quả nắn",
+     "c": [
+      "gay-xuong-o-tre-em:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ nghi gãy xương",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đánh giá mạch và thần kinh, giảm đau, bất động tạm thời",
+     "c": [
+      "gay-xuong-o-tre-em:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Cơ chế có phù hợp với tổn thương và mức phát triển?",
+     "c": [
+      "gay-xuong-o-tre-em:a7"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghĩ tới bạo hành",
+         "c": [
+          "gay-xuong-o-tre-em:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Trẻ nhỏ: ít dùng tay chân có thể là dấu hiệu duy nhất",
+         "c": [
+          "gay-xuong-o-tre-em:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "X-quang ít nhất hai tư thế vuông góc",
+     "c": [
+      "gay-xuong-o-tre-em:a8"
+     ]
+    },
+    {
+     "t": "Loại gãy?",
+     "c": [
+      "gay-xuong-o-tre-em:a11",
+      "gay-xuong-o-tre-em:a13",
+      "gay-xuong-o-tre-em:a12"
+     ],
+     "if": [
+      {
+       "a": "Gãy lún vỏ xương",
+       "then": [
+        {
+         "t": "Gãy vững, điều trị bảo tồn",
+         "c": [
+          "gay-xuong-o-tre-em:a11"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Gãy cành tươi",
+       "c": [
+        "gay-xuong-o-tre-em:a13"
+       ],
+       "then": [
+        {
+         "t": "Chụp lại sớm: có thể di lệch trong 7–14 ngày",
+         "c": [
+          "gay-xuong-o-tre-em:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Di lệch không chấp nhận được, gãy hở, tổn thương mạch, thần kinh",
+       "c": [
+        "gay-xuong-o-tre-em:a12"
+       ],
+       "then": [
+        {
+         "t": "Phẫu thuật",
+         "c": [
+          "gay-xuong-o-tre-em:a12"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

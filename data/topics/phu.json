@@ -57,5 +57,133 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "APPROACH",
+   "title": "Tiếp cận trẻ phù",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phù khu trú hay toàn thân?",
+     "c": [
+      "phu:ab93396"
+     ],
+     "if": [
+      {
+       "a": "Khu trú",
+       "then": [
+        {
+         "t": "Ví dụ côn trùng đốt",
+         "c": [
+          "phu:ab93396"
+         ]
+        },
+        {
+         "t": "Kèm triệu chứng hô hấp hoặc tụt huyết áp: phản vệ",
+         "c": [
+          "phan-ve:crit.byt"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Toàn thân",
+       "then": [
+        {
+         "t": "Cân nặng có thể tăng gần 10% trước khi thấy phù ấn lõm",
+         "c": [
+          "phu:ab93399"
+         ]
+        },
+        {
+         "t": "Có gì kèm theo?",
+         "c": [
+          "hoi-chung-than-hu:crit.nhitw",
+          "viem-cau-than-cap:crit.aspna",
+          "suy-tim:vn32",
+          "suy-dinh-duong-cap:signs"
+         ],
+         "if": [
+          {
+           "a": "Protein niệu nhiều, albumin máu < 30 g/l",
+           "c": [
+            "hoi-chung-than-hu:crit.nhitw"
+           ],
+           "then": [
+            {
+             "t": "Hội chứng thận hư",
+             "c": [
+              "hoi-chung-than-hu:crit.nhitw"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Đái máu, tăng huyết áp, thiểu niệu",
+           "c": [
+            "viem-cau-than-cap:crit.aspna"
+           ],
+           "then": [
+            {
+             "t": "Viêm cầu thận cấp",
+             "c": [
+              "viem-cau-than-cap:crit.aspna"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Gan to, tĩnh mạch cổ nổi, khó thở phải ngồi",
+           "c": [
+            "suy-tim:vn32"
+           ],
+           "then": [
+            {
+             "t": "Suy tim",
+             "c": [
+              "suy-tim:vn32"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Gầy còm, phù mềm ấn lõm hai bên từ mu bàn chân",
+           "c": [
+            "suy-dinh-duong-cap:signs"
+           ],
+           "then": [
+            {
+             "t": "Suy dinh dưỡng cấp nặng",
+             "c": [
+              "suy-dinh-duong-cap:oedema"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không phải các bệnh trên",
+           "then": [
+            {
+             "t": "Suy gan, bệnh ruột mất protein",
+             "c": [
+              "hoi-chung-than-hu:a15"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

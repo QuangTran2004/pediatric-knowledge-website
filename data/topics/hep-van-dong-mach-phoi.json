@@ -261,5 +261,85 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "phan-do",
+   "kind": "TREATMENT",
+   "title": "Xử trí theo chênh áp đỉnh",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chẩn đoán bằng siêu âm tim",
+     "c": [
+      "hep-van-dong-mach-phoi:ab95856"
+     ]
+    },
+    {
+     "t": "Chênh áp đỉnh?",
+     "c": [
+      "hep-van-dong-mach-phoi:a4"
+     ],
+     "if": [
+      {
+       "a": "Dưới 36 mmHg",
+       "then": [
+        {
+         "t": "Nhẹ, thường không triệu chứng",
+         "c": [
+          "hep-van-dong-mach-phoi:a4",
+          "hep-van-dong-mach-phoi:a7"
+         ]
+        },
+        {
+         "t": "Trên 30 mmHg: có thể siêu âm mỗi 2–5 năm",
+         "c": [
+          "hep-van-dong-mach-phoi:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "36–64 mmHg",
+       "then": [
+        {
+         "t": "Vừa",
+         "c": [
+          "hep-van-dong-mach-phoi:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 64 mmHg",
+       "then": [
+        {
+         "t": "Nặng",
+         "c": [
+          "hep-van-dong-mach-phoi:a4"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nong van bằng bóng khi van hình vòm và trên 60 mmHg, hoặc trên 50 mmHg kèm triệu chứng",
+     "c": [
+      "hep-van-dong-mach-phoi:a10"
+     ],
+     "tone": "refer"
+    },
+    {
+     "t": "Khoảng 10% hẹp lại sau nong; lâu dài có thể hở van",
+     "c": [
+      "hep-van-dong-mach-phoi:a16",
+      "hep-van-dong-mach-phoi:a17"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

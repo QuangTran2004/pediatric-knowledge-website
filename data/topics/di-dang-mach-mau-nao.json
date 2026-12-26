@@ -226,5 +226,88 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Khi nghi dị dạng mạch não vỡ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau đầu hoặc dấu thần kinh: cắt lớp vi tính sọ không tiêm thuốc trước tiên",
+     "c": [
+      "di-dang-mach-mau-nao:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có chảy máu?",
+     "c": [
+      "di-dang-mach-mau-nao:a8",
+      "di-dang-mach-mau-nao:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Xử trí theo hướng dẫn chảy máu não tự phát",
+         "c": [
+          "di-dang-mach-mau-nao:a10"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Biến chứng?",
+         "c": [
+          "di-dang-mach-mau-nao:a11",
+          "di-dang-mach-mau-nao:a12"
+         ],
+         "if": [
+          {
+           "a": "Hiệu ứng khối, hôn mê",
+           "then": [
+            {
+             "t": "Có thể cần mổ cấp cứu",
+             "c": [
+              "di-dang-mach-mau-nao:a11"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Não úng thủy do máu trong não thất",
+           "then": [
+            {
+             "t": "Có thể cần dẫn lưu não thất ra ngoài",
+             "c": [
+              "di-dang-mach-mau-nao:a12"
+             ],
+             "tone": "refer"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nguy cơ chảy máu 3%, động kinh 1% mỗi năm",
+         "c": [
+          "di-dang-mach-mau-nao:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

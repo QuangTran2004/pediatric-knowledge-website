@@ -181,6 +181,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-natri-mau:f5",
+   "section": "pathophysiology",
+   "text": "Giảm thể tích, buồn nôn, đau, stress, một số thuốc",
+   "doc": "pmid-29262111",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:f6",
+   "section": "pathophysiology",
+   "text": "Tăng tiết vasopressin",
+   "doc": "pmid-29262111",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:f7",
+   "section": "pathophysiology",
+   "text": "Thận tái hấp thu nước nhiều hơn",
+   "doc": "pmid-29262111",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:f8",
+   "section": "pathophysiology",
+   "text": "Nước vào nhiều hơn nước ra",
+   "doc": "pmid-29262111",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-natri-mau:f9",
+   "section": "pathophysiology",
+   "text": "Natri máu hạ",
+   "doc": "pmid-29262111",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-natri-mau:a3",
    "section": "pathophysiology",
    "text": "Khát, vasopressin và sự xử lý natri ở thận cùng giữ ổn định natri và áp lực thẩm thấu máu.",
@@ -363,7 +403,196 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mất cân bằng giữa nước vào và nước ra trong hạ natri máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Giảm thể tích, buồn nôn, đau, stress, một số thuốc",
+     "c": [
+      "ha-natri-mau:f5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tăng tiết vasopressin",
+     "c": [
+      "ha-natri-mau:f6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thận tái hấp thu nước nhiều hơn",
+     "c": [
+      "ha-natri-mau:f7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nước vào nhiều hơn nước ra",
+     "c": [
+      "ha-natri-mau:f8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Natri máu hạ",
+     "c": [
+      "ha-natri-mau:f9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Nhẹ hoặc vừa: thường không triệu chứng",
+     "c": [
+      "ha-natri-mau:vn23"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Dưới 120 mEq/L: đau đầu, nôn, triệu chứng thần kinh",
+     "c": [
+      "ha-natri-mau:vn24"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Co giật, hôn mê, tiêu cơ vân",
+     "c": [
+      "ha-natri-mau:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cause",
+     "t": "Nâng natri quá nhanh ở thể mạn",
+     "c": [
+      "ha-natri-mau:a9"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Hội chứng hủy myelin do thẩm thấu",
+     "c": [
+      "ha-natri-mau:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ hạ natri máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có co giật?",
+     "c": [
+      "ha-natri-mau:rkhyp2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cấp cứu: không được chậm nâng natri",
+         "c": [
+          "ha-natri-mau:rkhyp2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nâng natri không quá 8 mmol/L trong 24 giờ",
+         "c": [
+          "ha-natri-mau:rkhyp1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại trừ giả hạ natri và hạ natri do tăng đường huyết",
+     "c": [
+      "ha-natri-mau:a6"
+     ]
+    },
+    {
+     "t": "Áp lực thẩm thấu huyết tương: ưu trương, đẳng trương, nhược trương",
+     "c": [
+      "ha-natri-mau:a5"
+     ]
+    },
+    {
+     "t": "Đánh giá thể tích dịch: mấu chốt để tìm nguyên nhân",
+     "c": [
+      "ha-natri-mau:rkhyp0"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

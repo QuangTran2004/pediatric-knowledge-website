@@ -84,6 +84,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-da-tiep-xuc:f1",
+   "section": "pathophysiology",
+   "text": "Chất kích ứng: xà phòng, hóa chất",
+   "doc": "pmid-29083649",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:f2",
+   "section": "pathophysiology",
+   "text": "Hapten tiếp xúc nhiều lần",
+   "doc": "pmid-29083649",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:f3",
+   "section": "pathophysiology",
+   "text": "Pha mẫn cảm: tế bào tua mang kháng nguyên tới hạch, tạo tế bào T",
+   "doc": "pmid-29083649",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-tiep-xuc:f4",
+   "section": "pathophysiology",
+   "text": "Pha khởi phát: tế bào T hoạt hóa ở da",
+   "doc": "pmid-29083649",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-da-tiep-xuc:a3",
    "section": "pathophysiology",
    "text": "Chất kích ứng làm hỏng hàng rào da và khiến tế bào sừng giải phóng cytokin gây viêm.",
@@ -211,5 +243,196 @@
    "to": 184
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Viêm da kích ứng và viêm da dị ứng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Chất kích ứng: xà phòng, hóa chất",
+     "c": [
+      "viem-da-tiep-xuc:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hỏng hàng rào da, tế bào sừng giải phóng cytokin",
+     "c": [
+      "viem-da-tiep-xuc:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Nóng rát, xót, đau",
+     "c": [
+      "viem-da-tiep-xuc:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Hapten tiếp xúc nhiều lần",
+     "c": [
+      "viem-da-tiep-xuc:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Pha mẫn cảm: tế bào tua mang kháng nguyên tới hạch, tạo tế bào T",
+     "c": [
+      "viem-da-tiep-xuc:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Pha khởi phát: tế bào T hoạt hóa ở da",
+     "c": [
+      "viem-da-tiep-xuc:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chủ yếu là ngứa",
+     "c": [
+      "viem-da-tiep-xuc:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Cấp: đỏ, phù, rỉ dịch, mụn nước",
+     "c": [
+      "viem-da-tiep-xuc:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Mạn: lichen hóa",
+     "c": [
+      "viem-da-tiep-xuc:a5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Tiếp cận và xử trí viêm da tiếp xúc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ngứa hay nóng rát?",
+     "c": [
+      "viem-da-tiep-xuc:a4"
+     ],
+     "if": [
+      {
+       "a": "Nóng rát, xót, đau",
+       "then": [
+        {
+         "t": "Nghĩ tới thể kích ứng",
+         "c": [
+          "viem-da-tiep-xuc:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chủ yếu ngứa",
+       "then": [
+        {
+         "t": "Nghĩ tới thể dị ứng: thử nghiệm áp da tìm dị nguyên",
+         "c": [
+          "viem-da-tiep-xuc:a4",
+          "viem-da-tiep-xuc:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hỏi sở thích, sản phẩm bôi, thuốc uống",
+     "c": [
+      "viem-da-tiep-xuc:a6"
+     ]
+    },
+    {
+     "t": "Tìm và loại bỏ nguyên nhân là then chốt",
+     "c": [
+      "viem-da-tiep-xuc:vc33",
+      "viem-da-tiep-xuc:a8"
+     ]
+    },
+    {
+     "t": "Kháng histamin giúp giảm ngứa",
+     "c": [
+      "viem-da-tiep-xuc:a11"
+     ]
+    },
+    {
+     "t": "Không bôi corticosteroid mạnh ở mặt và sinh dục",
+     "c": [
+      "viem-da-tiep-xuc:a10"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

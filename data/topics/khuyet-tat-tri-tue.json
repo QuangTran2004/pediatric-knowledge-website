@@ -190,5 +190,85 @@
    "to": 363
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ chậm về trí tuệ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ dưới 5 tuổi?",
+     "c": [
+      "khuyet-tat-tri-tue:ab34343"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Dùng thuật ngữ \"chậm phát triển toàn thể\"",
+         "c": [
+          "khuyet-tat-tri-tue:ab34343"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khiếm khuyết cả trí tuệ và chức năng thích ứng, trước 18 tuổi, kéo dài?",
+         "c": [
+          "khuyet-tat-tri-tue:a4",
+          "khuyet-tat-tri-tue:vnu347_20"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Khuyết tật trí tuệ; IQ từ 70 trở xuống, kết hợp lâm sàng",
+             "c": [
+              "khuyet-tat-tri-tue:a4",
+              "khuyet-tat-tri-tue:ab343413"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Nghĩ tới ngược đãi: có thể gây chậm ngôn ngữ và xã hội",
+             "c": [
+              "khuyet-tat-tri-tue:a5"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Suy giáp, phenylketon niệu: điều trị được, phải xử trí ngay",
+     "c": [
+      "khuyet-tat-tri-tue:a6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Khoảng một phần ba có rối loạn tâm thần kèm theo",
+     "c": [
+      "khuyet-tat-tri-tue:a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

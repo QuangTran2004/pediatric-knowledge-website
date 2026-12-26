@@ -350,5 +350,107 @@
    "en": "COL2A1"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đi khập khiễng ít đau",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hạn chế dạng và xoay trong; đau có thể ở gối",
+     "c": [
+      "benh-legg-calve-perthes:a8",
+      "benh-legg-calve-perthes:a7"
+     ]
+    },
+    {
+     "t": "Sốt, đỏ hoặc tăng chỉ số viêm?",
+     "c": [
+      "benh-legg-calve-perthes:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm khớp nhiễm khuẩn",
+         "c": [
+          "benh-legg-calve-perthes:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "X-quang khung chậu thẳng và chân ếch; giai đoạn sớm có thể bình thường",
+         "c": [
+          "benh-legg-calve-perthes:a9"
+         ]
+        },
+        {
+         "t": "Còn nghi ngờ: cộng hưởng từ nhạy nhất",
+         "c": [
+          "benh-legg-calve-perthes:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giữ chỏm trong ổ cối, duy trì tầm vận động",
+     "c": [
+      "benh-legg-calve-perthes:a12"
+     ]
+    },
+    {
+     "t": "Khởi phát sau 8 tuổi hoặc tổn thương rộng?",
+     "c": [
+      "benh-legg-calve-perthes:a13"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cân nhắc phẫu thuật",
+         "c": [
+          "benh-legg-calve-perthes:a13"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bệnh tự giới hạn",
+         "c": [
+          "benh-legg-calve-perthes:a11"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

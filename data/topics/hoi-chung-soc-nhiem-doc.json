@@ -114,6 +114,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-soc-nhiem-doc:f1",
+   "section": "pathophysiology",
+   "text": "Nhiễm trùng mô mềm, sau mổ, bỏng, dị vật, băng vệ sinh dạng ống",
+   "doc": "pmid-29083727",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-soc-nhiem-doc:a3",
    "section": "pathophysiology",
    "text": "Siêu kháng nguyên bỏ qua con đường bình thường và hoạt hóa quá mức tế bào T, giải phóng nhiều cytokin.",
@@ -259,5 +267,207 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Siêu kháng nguyên trong hội chứng sốc nhiễm độc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tụ cầu vàng sinh độc tố, liên cầu nhóm A",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhiễm trùng mô mềm, sau mổ, bỏng, dị vật, băng vệ sinh dạng ống",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Siêu kháng nguyên bỏ qua con đường hoạt hóa bình thường",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào T hoạt hóa quá mức, giải phóng nhiều cytokin",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thoát mạch",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sốt, đỏ da lan tỏa ấn mất màu",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a6",
+      "hoi-chung-soc-nhiem-doc:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tụt huyết áp",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Suy thận, suy gan, rối loạn đông máu",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a15"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "a",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Nhận ra và xử trí hội chứng sốc nhiễm độc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, đỏ da lan tỏa ấn mất màu, tụt huyết áp nhanh",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a6",
+      "hoi-chung-soc-nhiem-doc:a8"
+     ]
+    },
+    {
+     "t": "Điều trị tại khoa hồi sức; bù dịch tinh thể tích cực",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a14",
+      "hoi-chung-soc-nhiem-doc:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Kháng sinh sớm",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:ab37274"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có nguồn vi khuẩn?",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a13"
+     ],
+     "if": [
+      {
+       "a": "Gạc nhét mũi, tampon",
+       "then": [
+        {
+         "t": "Lấy bỏ ngay",
+         "c": [
+          "hoi-chung-soc-nhiem-doc:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Ổ cần cắt lọc",
+       "then": [
+        {
+         "t": "Hội chẩn ngoại khẩn",
+         "c": [
+          "hoi-chung-soc-nhiem-doc:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Liên cầu nhóm A xâm lấn",
+       "c": [
+        "hoi-chung-soc-nhiem-doc:a17"
+       ],
+       "then": [
+        {
+         "t": "Penicillin vẫn là thuốc hàng đầu",
+         "c": [
+          "hoi-chung-soc-nhiem-doc:a17"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm và bù hạ calci máu",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a10"
+     ]
+    },
+    {
+     "t": "Phân biệt Kawasaki, tinh hồng nhiệt, nhiễm não mô cầu, viêm cân mạc hoại tử",
+     "c": [
+      "hoi-chung-soc-nhiem-doc:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -80,6 +80,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "trat-khop-quay-tru-tren-ban-phan:f1",
+   "section": "pathophysiology",
+   "text": "Lực kéo dọc cẳng tay",
+   "doc": "pmid-28613528",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trat-khop-quay-tru-tren-ban-phan:f2",
+   "section": "pathophysiology",
+   "text": "Dây chằng vòng trượt lên chỏm xương quay",
+   "doc": "pmid-28613528",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trat-khop-quay-tru-tren-ban-phan:f3",
+   "section": "pathophysiology",
+   "text": "Đau, hạn chế cử động cẳng tay",
+   "doc": "pmid-28613528",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trat-khop-quay-tru-tren-ban-phan:f4",
+   "section": "pathophysiology",
+   "text": "Trẻ không dùng tay bên đau",
+   "doc": "pmid-28613528",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trat-khop-quay-tru-tren-ban-phan:f5",
+   "section": "pathophysiology",
+   "text": "Trẻ rất nhỏ hoặc cơ chế không điển hình: nghĩ tới tổn thương khác, bạo hành",
+   "doc": "pmid-28613528",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "trat-khop-quay-tru-tren-ban-phan:a3",
    "section": "pathophysiology",
    "text": "Chỏm xương quay và dây chằng vòng ở trẻ nhỏ chưa trưởng thành nên dễ bị trượt.",
@@ -164,5 +204,157 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Dây chằng vòng trượt qua chỏm xương quay khi bị kéo tay",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Kéo, nhấc hoặc đu trẻ bằng bàn tay, cẳng tay",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Chỏm xương quay và dây chằng vòng chưa trưởng thành",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lực kéo dọc cẳng tay",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Dây chằng vòng trượt lên chỏm xương quay",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau, hạn chế cử động cẳng tay",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Trẻ không dùng tay bên đau",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Trẻ rất nhỏ hoặc cơ chế không điển hình: nghĩ tới tổn thương khác, bạo hành",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Nắn kín",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có thể cho paracetamol hoặc ibuprofen",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:a9"
+     ]
+    },
+    {
+     "t": "Nắn kín là điều trị triệt để",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:a7"
+     ]
+    },
+    {
+     "t": "Trẻ tự dùng lại tay?",
+     "c": [
+      "trat-khop-quay-tru-tren-ban-phan:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nắn thành công",
+         "c": [
+          "trat-khop-quay-tru-tren-ban-phan:a8",
+          "trat-khop-quay-tru-tren-ban-phan:a7"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Tiếp tục theo dõi trẻ dùng tay",
+         "c": [
+          "trat-khop-quay-tru-tren-ban-phan:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -288,5 +288,271 @@
    "to": 232
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hẹp eo động mạch chủ khi ống động mạch đóng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mô ống động mạch lan vào thành động mạch chủ",
+     "c": [
+      "hep-eo-dong-mach-chu:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Sau sinh, phân áp oxy máu tăng làm ống co lại",
+     "c": [
+      "hep-eo-dong-mach-chu:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Lòng động mạch chủ hẹp dần",
+     "c": [
+      "hep-eo-dong-mach-chu:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hậu gánh thất trái tăng đột ngột",
+     "c": [
+      "hep-eo-dong-mach-chu:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tăng áp lực trước chỗ hẹp",
+     "c": [
+      "hep-eo-dong-mach-chu:ab36632"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm tưới máu sau chỗ hẹp",
+     "c": [
+      "hep-eo-dong-mach-chu:ab36632"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sơ sinh: bú kém, li bì, suy hô hấp",
+     "c": [
+      "hep-eo-dong-mach-chu:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Rối loạn chức năng thất trái, sốc",
+     "c": [
+      "hep-eo-dong-mach-chu:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Huyết áp tay cao hơn chân trên 20 mmHg",
+     "c": [
+      "hep-eo-dong-mach-chu:a8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Trẻ lớn: đau đầu, chảy máu mũi, mỏi chân khi gắng sức",
+     "c": [
+      "hep-eo-dong-mach-chu:a7"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Phì đại thất trái, bóc tách động mạch chủ, xuất huyết nội sọ",
+     "c": [
+      "hep-eo-dong-mach-chu:ab36634"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hẹp eo động mạch chủ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "hep-eo-dong-mach-chu:a6",
+      "hep-eo-dong-mach-chu:a7"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh: bú kém, suy hô hấp, li bì",
+       "c": [
+        "hep-eo-dong-mach-chu:a6"
+       ],
+       "then": [
+        {
+         "t": "Có thể vào sốc sau khi ống động mạch đóng: hồi sức ngay",
+         "c": [
+          "hep-eo-dong-mach-chu:a6",
+          "hep-eo-dong-mach-chu:a13"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "SpO₂ sàng lọc bình thường vẫn có thể bỏ sót",
+         "c": [
+          "hep-eo-dong-mach-chu:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn: tăng huyết áp, đau đầu, đau mỏi chân",
+       "c": [
+        "hep-eo-dong-mach-chu:a7"
+       ],
+       "then": [
+        {
+         "t": "Dễ nhầm với nguyên nhân khác gây tăng huyết áp",
+         "c": [
+          "hep-eo-dong-mach-chu:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chênh huyết áp tay – chân trên 20 mmHg: gợi ý",
+     "c": [
+      "hep-eo-dong-mach-chu:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Lứa tuổi?",
+     "c": [
+      "hep-eo-dong-mach-chu:a14",
+      "hep-eo-dong-mach-chu:a12"
+     ],
+     "if": [
+      {
+       "a": "Sơ sinh, trẻ nhỏ",
+       "c": [
+        "hep-eo-dong-mach-chu:a14"
+       ],
+       "then": [
+        {
+         "t": "Phẫu thuật là phương pháp chính",
+         "c": [
+          "hep-eo-dong-mach-chu:a14"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Trẻ lớn hơn",
+       "then": [
+        {
+         "t": "Phẫu thuật hay can thiệp qua da tùy tuổi, mức độ hẹp, dị tật",
+         "c": [
+          "hep-eo-dong-mach-chu:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi suốt đời bởi chuyên gia tim bẩm sinh",
+     "c": [
+      "hep-eo-dong-mach-chu:a17"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

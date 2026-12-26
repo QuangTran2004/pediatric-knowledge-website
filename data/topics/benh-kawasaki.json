@@ -332,6 +332,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-kawasaki:f1",
+   "section": "pathophysiology",
+   "text": "Cơ địa di truyền",
+   "doc": "pmid-30725848",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-kawasaki:f2",
+   "section": "pathophysiology",
+   "text": "Viêm động mạch, viêm cơ tim",
+   "doc": "pmid-30725848",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-kawasaki:f3",
+   "section": "pathophysiology",
+   "text": "Hoại tử dạng tơ huyết lá chun trong, thành mạch yếu",
+   "doc": "pmid-30725848",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-kawasaki:f4",
+   "section": "pathophysiology",
+   "text": "Phình nhỏ có thể hết ở giai đoạn hồi phục",
+   "doc": "pmid-30725848",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-kawasaki:a3",
    "section": "pathophysiology",
    "text": "Tác nhân, nhiều khả năng là nhiễm trùng qua đường hô hấp, hoạt hóa tế bào lympho, cytokin và proteinase như TNF-alpha, IL-1, IL-6 và metalloproteinase.",
@@ -1134,7 +1166,147 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế viêm mạch trong bệnh Kawasaki",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Nguyên nhân của bệnh chưa rõ.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa di truyền",
+     "c": [
+      "benh-kawasaki:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tác nhân nhiễm trùng qua đường hô hấp",
+     "c": [
+      "benh-kawasaki:a3",
+      "benh-kawasaki:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hoạt hóa lympho bào, TNF-α, IL-1, IL-6, metalloproteinase",
+     "c": [
+      "benh-kawasaki:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tương bào IgA",
+     "c": [
+      "benh-kawasaki:a4"
+     ],
+     "guess": true
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Viêm động mạch, viêm cơ tim",
+     "c": [
+      "benh-kawasaki:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Hoại tử dạng tơ huyết lá chun trong, thành mạch yếu",
+     "c": [
+      "benh-kawasaki:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt cao kéo dài 1–2 tuần nếu không điều trị",
+     "c": [
+      "benh-kawasaki:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Phình động mạch vành, nhồi máu cơ tim",
+     "c": [
+      "benh-kawasaki:a12"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Tăng tiểu cầu: giai đoạn nguy cơ tim cao nhất",
+     "c": [
+      "benh-kawasaki:a5"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Phình nhỏ có thể hết ở giai đoạn hồi phục",
+     "c": [
+      "benh-kawasaki:f4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "h",
+     "how": "up"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

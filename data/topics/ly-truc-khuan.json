@@ -400,6 +400,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ly-truc-khuan:f1",
+   "section": "pathophysiology",
+   "text": "Đi qua tế bào M tới đại thực bào",
+   "doc": "pmid-29493962",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:f2",
+   "section": "pathophysiology",
+   "text": "Đại thực bào chết theo chương trình, tiết IL-1, IL-8",
+   "doc": "pmid-29493962",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:f3",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn chui vào tế bào ruột từ mặt đáy",
+   "doc": "pmid-29493962",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:f4",
+   "section": "pathophysiology",
+   "text": "IL-8 kéo bạch cầu trung tính tới",
+   "doc": "pmid-29493962",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:f5",
+   "section": "pathophysiology",
+   "text": "Độc tố ruột, độc tố Shiga",
+   "doc": "pmid-29493962",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:f6",
+   "section": "pathophysiology",
+   "text": "Phản ứng viêm phá hỏng biểu mô và hàng rào biểu mô, dẫn tới tiêu chảy",
+   "doc": "pmid-29493962",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ly-truc-khuan:f7",
+   "section": "pathophysiology",
+   "text": "Độc tố ruột làm tổn thương tế bào ruột, tạo loét niêm mạc, nhất là ở đại tràng, và gây chảy máu",
+   "doc": "pmid-29493962",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ly-truc-khuan:a3",
    "section": "pathophysiology",
    "text": "Vi khuẩn xâm nhập niêm mạc đại tràng, gây viêm cấp và tiêu chảy ra máu.",
@@ -866,5 +922,281 @@
    "to": 48
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Shigella xâm nhập niêm mạc đại tràng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nuốt 10–100 vi khuẩn, chịu được acid dạ dày",
+     "c": [
+      "ly-truc-khuan:ab39625"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Đi qua tế bào M tới đại thực bào",
+     "c": [
+      "ly-truc-khuan:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Đại thực bào chết theo chương trình, tiết IL-1, IL-8",
+     "c": [
+      "ly-truc-khuan:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vi khuẩn chui vào tế bào ruột từ mặt đáy",
+     "c": [
+      "ly-truc-khuan:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "IL-8 kéo bạch cầu trung tính tới",
+     "c": [
+      "ly-truc-khuan:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Độc tố ruột, độc tố Shiga",
+     "c": [
+      "ly-truc-khuan:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hỏng biểu mô, loét niêm mạc đại tràng",
+     "c": [
+      "ly-truc-khuan:f6",
+      "ly-truc-khuan:f7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Sốt cao, tiêu chảy ra máu",
+     "c": [
+      "ly-truc-khuan:vn18",
+      "ly-truc-khuan:a3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Thủng đại tràng",
+     "c": [
+      "ly-truc-khuan:a14"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Ít vượt khỏi niêm mạc nên ít vãng khuẩn huyết",
+     "c": [
+      "ly-truc-khuan:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có hội chứng lỵ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt cao, đau quặn, mót rặn, phân nhầy máu",
+     "c": [
+      "ly-truc-khuan:vn18",
+      "ly-truc-khuan:vn46"
+     ]
+    },
+    {
+     "t": "Lấy mẫu phân, tốt hơn tăm bông trực tràng",
+     "c": [
+      "ly-truc-khuan:a8"
+     ]
+    },
+    {
+     "t": "Tìm thấy vi khuẩn trong phân?",
+     "c": [
+      "ly-truc-khuan:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Chẩn đoán xác định",
+         "c": [
+          "ly-truc-khuan:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khoảng 70% có bạch cầu và máu trong phân",
+         "c": [
+          "ly-truc-khuan:a9"
+         ]
+        },
+        {
+         "t": "Phân biệt Salmonella, E. coli, Campylobacter, C. difficile",
+         "c": [
+          "ly-truc-khuan:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ nhỏ, suy dinh dưỡng: bệnh nặng và kéo dài hơn",
+     "c": [
+      "ly-truc-khuan:a6"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị lỵ trực khuẩn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mất nước nặng?",
+     "c": [
+      "ly-truc-khuan:a12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Truyền dịch",
+         "c": [
+          "ly-truc-khuan:a12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bù nước đường uống",
+         "c": [
+          "ly-truc-khuan:a12"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bù nước, điện giải sớm để tránh sốc",
+     "c": [
+      "ly-truc-khuan:vn50"
+     ]
+    },
+    {
+     "t": "Kháng sinh sớm, thích hợp",
+     "c": [
+      "ly-truc-khuan:vn49"
+     ],
+     "list": [
+      {
+       "t": "WHO: ciprofloxacin, pivmecilinam hoặc ceftriaxon",
+       "c": [
+        "ly-truc-khuan:a13"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

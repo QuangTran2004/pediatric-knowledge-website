@@ -342,6 +342,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "loan-duong-co-duchenne:f1",
+   "section": "pathophysiology",
+   "text": "Thiếu dystrophin và phức hợp dystrophin – glycoprotein",
+   "doc": "pmid-29493971",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "loan-duong-co-duchenne:f2",
+   "section": "pathophysiology",
+   "text": "Khả năng tái tạo cạn dần",
+   "doc": "pmid-29493971",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "loan-duong-co-duchenne:a5",
    "section": "pathophysiology",
    "text": "Dystrophin là protein khung lớn, nối khung tế bào với màng tế bào và chất nền ngoại bào.",
@@ -659,5 +675,294 @@
    "to": 117
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của loạn dưỡng cơ Duchenne",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen dystrophin ở Xp21; khoảng 30% là đột biến mới",
+     "c": [
+      "loan-duong-co-duchenne:a3",
+      "loan-duong-co-duchenne:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu dystrophin và phức hợp dystrophin – glycoprotein",
+     "c": [
+      "loan-duong-co-duchenne:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Màng sợi cơ dễ vỡ, tăng tính thấm",
+     "c": [
+      "loan-duong-co-duchenne:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Rối loạn calci nội bào",
+     "c": [
+      "loan-duong-co-duchenne:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tổn thương oxy hóa",
+     "c": [
+      "loan-duong-co-duchenne:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Sợi cơ hoại tử và tái tạo lặp lại",
+     "c": [
+      "loan-duong-co-duchenne:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Khả năng tái tạo cạn dần",
+     "c": [
+      "loan-duong-co-duchenne:f2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Mô liên kết và mô mỡ thay sợi cơ",
+     "c": [
+      "loan-duong-co-duchenne:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Chậm biết đi, hay ngã, dấu hiệu Gowers",
+     "c": [
+      "loan-duong-co-duchenne:vnhk_15_16",
+      "loan-duong-co-duchenne:vnu152_18"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Phải dùng xe lăn",
+     "c": [
+      "loan-duong-co-duchenne:ab39713"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Tổn thương cơ tim",
+     "c": [
+      "loan-duong-co-duchenne:vnu152_29"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ yếu cơ nghi loạn dưỡng cơ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chậm biết đi, hay ngã, chống tay để đứng dậy",
+     "c": [
+      "loan-duong-co-duchenne:vnhk_15_16",
+      "loan-duong-co-duchenne:a9"
+     ]
+    },
+    {
+     "t": "Dấu hiệu Gowers từ khoảng 3 tuổi, rõ lúc 5–6 tuổi",
+     "c": [
+      "loan-duong-co-duchenne:vnu152_18"
+     ]
+    },
+    {
+     "t": "CK máu?",
+     "c": [
+      "loan-duong-co-duchenne:a10",
+      "loan-duong-co-duchenne:vnhk_18_19"
+     ],
+     "if": [
+      {
+       "a": "Tăng cao, có thể gấp trên 10–20 lần",
+       "c": [
+        "loan-duong-co-duchenne:a10"
+       ],
+       "then": [
+        {
+         "t": "Xác định bằng xét nghiệm gen, sinh thiết cơ, điện cơ",
+         "c": [
+          "loan-duong-co-duchenne:a13"
+         ]
+        },
+        {
+         "t": "AST tăng: đừng nhầm với bệnh gan",
+         "c": [
+          "loan-duong-co-duchenne:a12"
+         ]
+        },
+        {
+         "t": "Khởi phát muộn hơn: nghĩ tới Becker",
+         "c": [
+          "loan-duong-co-duchenne:a14"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Giảm dần ở trẻ đã mắc bệnh",
+       "c": [
+        "loan-duong-co-duchenne:a11"
+       ],
+       "then": [
+        {
+         "t": "Không có nghĩa là bệnh tốt lên: cơ đã thay bằng xơ và mỡ",
+         "c": [
+          "loan-duong-co-duchenne:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khung điều trị lâu dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chưa có điều trị khỏi",
+     "c": [
+      "loan-duong-co-duchenne:a15"
+     ]
+    },
+    {
+     "t": "Phòng co rút khớp, chăm sóc cơ tim và hô hấp",
+     "c": [
+      "loan-duong-co-duchenne:a16"
+     ]
+    },
+    {
+     "t": "Từ 4 tuổi, chức năng cơ chững lại hoặc giảm?",
+     "c": [
+      "loan-duong-co-duchenne:a17"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Prednison; deflazacort đôi khi được ưu tiên",
+         "c": [
+          "loan-duong-co-duchenne:a17",
+          "loan-duong-co-duchenne:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Vật lý trị liệu; bơi là biện pháp tốt",
+         "c": [
+          "loan-duong-co-duchenne:ab39715",
+          "loan-duong-co-duchenne:vnhk_49_50_51"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không nên nằm lâu tại giường",
+     "c": [
+      "loan-duong-co-duchenne:vnhk_49_50_51"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

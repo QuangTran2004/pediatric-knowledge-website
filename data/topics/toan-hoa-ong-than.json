@@ -216,6 +216,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "toan-hoa-ong-than:f1",
+   "section": "pathophysiology",
+   "text": "Không tạo được bicarbonat mới, không thải được ion hydro",
+   "doc": "pmid-30085586",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "toan-hoa-ong-than:f2",
+   "section": "pathophysiology",
+   "text": "Hạ kali máu",
+   "doc": "pmid-30085586",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "toan-hoa-ong-than:a4",
    "section": "pathophysiology",
    "text": "Bình thường thận giữ cân bằng kiềm toan bằng cách tái hấp thu bicarbonat và thải ion hydro.",
@@ -319,5 +335,285 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ống thận xa không thải được acid",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đột biến gen AE1 hoặc bơm H-ATPase",
+     "c": [
+      "toan-hoa-ong-than:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Lithi, amphotericin B, NSAID",
+     "c": [
+      "toan-hoa-ong-than:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào kẽ alpha ở ống thận xa bị tổn thương",
+     "c": [
+      "toan-hoa-ong-than:a5"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Không tạo được bicarbonat mới, không thải được ion hydro",
+     "c": [
+      "toan-hoa-ong-than:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Nước tiểu vẫn kiềm dù cơ thể nhiễm toan",
+     "c": [
+      "toan-hoa-ong-than:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Hạ kali máu",
+     "c": [
+      "toan-hoa-ong-than:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Yếu cơ, rối loạn nhịp",
+     "c": [
+      "toan-hoa-ong-than:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Chậm tăng cân, nôn, đái nhiều, uống nhiều",
+     "c": [
+      "toan-hoa-ong-than:ab00440",
+      "toan-hoa-ong-than:ab00441"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Sỏi thận, vôi hóa thận",
+     "c": [
+      "toan-hoa-ong-than:a21"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Còi xương, chậm lớn, nhiễm toan nặng",
+     "c": [
+      "toan-hoa-ong-than:a17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận toan chuyển hóa tăng clo",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhũ nhi chậm lớn, nôn, đái nhiều, táo bón",
+     "c": [
+      "toan-hoa-ong-than:ab00440",
+      "toan-hoa-ong-than:ab00441"
+     ]
+    },
+    {
+     "t": "Toan chuyển hóa tăng clo, khoảng trống anion bình thường?",
+     "c": [
+      "toan-hoa-ong-than:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Loại trừ mất bicarbonat qua tiêu chảy",
+         "c": [
+          "toan-hoa-ong-than:a13",
+          "toan-hoa-ong-than:a18"
+         ]
+        },
+        {
+         "t": "Kali máu?",
+         "c": [
+          "toan-hoa-ong-than:a10"
+         ],
+         "if": [
+          {
+           "a": "Thấp",
+           "then": [
+            {
+             "t": "Typ 1 hoặc typ 2",
+             "c": [
+              "toan-hoa-ong-than:a10"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Cao",
+           "then": [
+            {
+             "t": "Typ 4",
+             "c": [
+              "toan-hoa-ong-than:a10"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đo pH máu để xác định có toan chuyển hóa",
+         "c": [
+          "toan-hoa-ong-than:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cấy nước tiểu: vi khuẩn phân giải urê làm tăng pH",
+     "c": [
+      "toan-hoa-ong-than:a11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị và theo dõi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Uống chất kiềm để tránh tác hại lên xương và cơ",
+     "c": [
+      "toan-hoa-ong-than:a14"
+     ]
+    },
+    {
+     "t": "Hạ kali máu, sỏi thận hoặc vôi hóa thận?",
+     "c": [
+      "toan-hoa-ong-than:a16"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kali citrat",
+         "c": [
+          "toan-hoa-ong-than:a16"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Muối kiềm citrat natri hoặc citrat kali",
+         "c": [
+          "toan-hoa-ong-than:a20"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thể ống thận xa: thận trọng hoặc tránh lợi tiểu giữ kali",
+     "c": [
+      "toan-hoa-ong-than:ab004417"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đo khí máu trước liều kiềm ít nhất mỗi 3–4 tháng",
+     "c": [
+      "toan-hoa-ong-than:ab00449"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

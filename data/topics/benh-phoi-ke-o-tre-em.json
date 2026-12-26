@@ -240,5 +240,78 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi bệnh phổi kẽ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thở nhanh, ho khan kéo dài, chậm lớn, ran nổ",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a8"
+     ]
+    },
+    {
+     "t": "Hỏi bệnh kỹ: nguyên nhân thường tìm được từ tiền sử",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a2"
+     ]
+    },
+    {
+     "t": "Ít nhất 3 trong 4 tiêu chuẩn?",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính ngực; loại trừ nguyên nhân khác",
+         "c": [
+          "benh-phoi-ke-o-tre-em:ab65936",
+          "benh-phoi-ke-o-tre-em:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chưa đủ tiêu chuẩn",
+         "c": [
+          "benh-phoi-ke-o-tre-em:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sơ sinh đủ tháng suy hô hấp không giải thích được: nghĩ tới bệnh này",
+     "c": [
+      "benh-phoi-ke-o-tre-em:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nhũ nhi suy hô hấp: xét nghiệm gen nhanh và rộng",
+     "c": [
+      "benh-phoi-ke-o-tre-em:ab65935"
+     ]
+    },
+    {
+     "t": "Không làm được gen kịp thời: sinh thiết phổi",
+     "c": [
+      "benh-phoi-ke-o-tre-em:ab65937"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -323,6 +323,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bach-cau-cap-lympho:f2",
+   "section": "pathophysiology",
+   "text": "Hỏng gen tín hiệu, gen ức chế u, gen biệt hóa lympho",
+   "doc": "pmid-30725922",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-lympho:f3",
+   "section": "pathophysiology",
+   "text": "Cơ địa: hội chứng Down, suy giảm miễn dịch",
+   "doc": "pmid-30725922",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bach-cau-cap-lympho:a4",
    "section": "pathophysiology",
    "text": "Bệnh phát sinh từ tế bào gốc tạo máu hoặc tế bào tiền thân dòng B, dòng T.",
@@ -644,7 +660,220 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của bạch cầu cấp dòng lympho",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Cơ địa: hội chứng Down, suy giảm miễn dịch",
+     "c": [
+      "bach-cau-cap-lympho:f3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Bất thường nhiễm sắc thể: t(12;21), t(9;22), tái sắp xếp MLL",
+     "c": [
+      "bach-cau-cap-lympho:gene.byt"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hỏng gen tín hiệu, gen ức chế u, gen biệt hóa lympho",
+     "c": [
+      "bach-cau-cap-lympho:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào tiền thân dòng B hoặc T tăng sinh",
+     "c": [
+      "bach-cau-cap-lympho:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tế bào non lấn át tủy xương",
+     "c": [
+      "bach-cau-cap-lympho:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thâm nhiễm gan, lách, hạch, thần kinh trung ương",
+     "c": [
+      "bach-cau-cap-lympho:sign.byt"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thiếu máu, xuất huyết, dễ nhiễm khuẩn",
+     "c": [
+      "bach-cau-cap-lympho:sym.byt"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Hạch, gan, lách to; đau đầu, nôn, liệt thần kinh sọ",
+     "c": [
+      "bach-cau-cap-lympho:sign.byt"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Bạch cầu rất cao: ứ trệ bạch cầu, tăng độ quánh máu",
+     "c": [
+      "bach-cau-cap-lympho:rkonc1"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Khung điều trị và các mốc đánh giá",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Tấn công, củng cố, duy trì, kèm tiêm tủy sống",
+     "c": [
+      "bach-cau-cap-lympho:a9"
+     ]
+    },
+    {
+     "t": "Ngày 8: công thức máu; ngày 21: tủy đồ; ngày 35–42: tủy đồ và MRD",
+     "c": [
+      "bach-cau-cap-lympho:mrd.byt"
+     ]
+    },
+    {
+     "t": "Có nhiễm sắc thể Philadelphia hoặc BCR-ABL1?",
+     "c": [
+      "bach-cau-cap-lympho:tki.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phối hợp thuốc ức chế tyrosine kinase",
+         "c": [
+          "bach-cau-cap-lympho:tki.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đa hóa trị liệu theo nhóm nguy cơ",
+         "c": [
+          "bach-cau-cap-lympho:tx.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Giai đoạn duy trì?",
+     "c": [
+      "bach-cau-cap-lympho:dur.byt",
+      "bach-cau-cap-lympho:durT.byt"
+     ],
+     "if": [
+      {
+       "a": "Nguy cơ chuẩn, MRD âm tính",
+       "then": [
+        {
+         "t": "24 tháng",
+         "c": [
+          "bach-cau-cap-lympho:dur.byt"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dòng T",
+       "then": [
+        {
+         "t": "18 tháng",
+         "c": [
+          "bach-cau-cap-lympho:durT.byt"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tăng bạch cầu rất cao: tránh truyền hồng cầu, giữ tiểu cầu trên 50 G/L",
+     "c": [
+      "bach-cau-cap-lympho:rkonc2",
+      "bach-cau-cap-lympho:rkonc3"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

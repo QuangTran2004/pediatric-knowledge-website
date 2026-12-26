@@ -259,6 +259,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-cau-than-cap:f1",
+   "section": "pathophysiology",
+   "text": "Bạch cầu thâm nhiễm, tế bào gian mạch tăng sinh",
+   "doc": "pmid-30855843",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:f2",
+   "section": "pathophysiology",
+   "text": "Giảm mức lọc cầu thận",
+   "doc": "pmid-30855843",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-cau-than-cap:f3",
+   "section": "pathophysiology",
+   "text": "Giữ dịch, rối loạn điện giải, toan kiềm",
+   "doc": "pmid-30855843",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-cau-than-cap:a3",
    "section": "pathophysiology",
    "text": "Kháng nguyên vi khuẩn kích thích tạo kháng thể; phức hợp miễn dịch lắng đọng ở búi mao mạch cầu thận, hoạt hóa bổ thể và gây viêm.",
@@ -614,7 +638,261 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của viêm cầu thận cấp sau nhiễm liên cầu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Liên cầu nhóm A gây viêm thận: sau viêm họng, nhiễm khuẩn da",
+     "c": [
+      "viem-cau-than-cap:etio.ndt"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kháng nguyên vi khuẩn kích thích tạo kháng thể",
+     "c": [
+      "viem-cau-than-cap:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Phức hợp miễn dịch trong máu hoặc tại màng đáy",
+     "c": [
+      "viem-cau-than-cap:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Hoạt hóa bổ thể theo đường thay thế",
+     "c": [
+      "viem-cau-than-cap:patho.ndt"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Bạch cầu thâm nhiễm, tế bào gian mạch tăng sinh",
+     "c": [
+      "viem-cau-than-cap:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm mức lọc cầu thận",
+     "c": [
+      "viem-cau-than-cap:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đái máu",
+     "c": [
+      "viem-cau-than-cap:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Giữ dịch, rối loạn điện giải, toan kiềm",
+     "c": [
+      "viem-cau-than-cap:f3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Phù, tăng huyết áp, thiểu niệu",
+     "c": [
+      "viem-cau-than-cap:sign.np"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tăng huyết áp cấp cứu, bệnh não, suy tim",
+     "c": [
+      "viem-cau-than-cap:a12",
+      "viem-cau-than-cap:comp.ndt"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Suy thận cần lọc máu",
+     "c": [
+      "viem-cau-than-cap:a12"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "cause",
+     "t": "1–2 tuần sau viêm họng hoặc 6 tuần sau nhiễm khuẩn da",
+     "c": [
+      "viem-cau-than-cap:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "m",
+     "to": "c",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đái máu, phù, tăng huyết áp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi viêm họng 1–2 tuần trước hoặc nhiễm khuẩn da 6 tuần trước",
+     "c": [
+      "viem-cau-than-cap:a7"
+     ]
+    },
+    {
+     "t": "Tổng phân tích nước tiểu, chức năng thận, albumin, C3, công thức máu, siêu âm thận",
+     "c": [
+      "viem-cau-than-cap:work.aspna"
+     ]
+    },
+    {
+     "t": "Protein niệu, tăng huyết áp, quá tải dịch hoặc đau hông lưng?",
+     "c": [
+      "viem-cau-than-cap:warn.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dấu hiệu cảnh báo",
+         "c": [
+          "viem-cau-than-cap:warn.rch"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khoảng 50% trẻ không có triệu chứng",
+         "c": [
+          "viem-cau-than-cap:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hội chứng thận hư, C3 thấp quá 12 tuần hoặc tiến triển nhanh?",
+     "c": [
+      "viem-cau-than-cap:bx.aspna",
+      "viem-cau-than-cap:bx.ndt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Sinh thiết thận",
+         "c": [
+          "viem-cau-than-cap:bx.aspna"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hiếm khi cần sinh thiết",
+         "c": [
+          "viem-cau-than-cap:bx.ndt"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt viêm cầu thận liên quan tụ cầu đang tiến triển",
+     "c": [
+      "viem-cau-than-cap:a8"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

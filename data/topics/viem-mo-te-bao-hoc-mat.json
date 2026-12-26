@@ -338,7 +338,67 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sưng đỏ mi một bên",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau khi liếc, hạn chế vận nhãn, nhìn đôi hoặc lồi mắt?",
+     "c": [
+      "viem-mo-te-bao-hoc-mat:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Viêm mô tế bào hốc mắt: cấp cứu",
+         "c": [
+          "viem-mo-te-bao-hoc-mat:a5",
+          "viem-mo-te-bao-hoc-mat:rkper0"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Chụp hình khẩn, hội chẩn tai mũi họng và mắt",
+         "c": [
+          "viem-mo-te-bao-hoc-mat:rkper1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm mô tế bào trước vách",
+         "c": [
+          "viem-mo-te-bao-hoc-mat:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm viêm xoang",
+     "c": [
+      "viem-mo-te-bao-hoc-mat:vb74"
+     ]
+    },
+    {
+     "t": "CRP, bạch cầu cao liên quan mức độ nặng",
+     "c": [
+      "viem-mo-te-bao-hoc-mat:a6"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

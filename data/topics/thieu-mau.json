@@ -160,6 +160,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-mau:f1",
+   "section": "pathophysiology",
+   "text": "Tủy xương bị ức chế hoặc suy làm giảm tạo hồng cầu",
+   "doc": "pmid-30725917",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau:f2",
+   "section": "pathophysiology",
+   "text": "Mất dưới 20% thể tích máu: co mạch, phân bố lại dòng máu",
+   "doc": "pmid-30725917",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau:f3",
+   "section": "pathophysiology",
+   "text": "Vượt ngưỡng bù: giảm thể tích",
+   "doc": "pmid-30725917",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau:f4",
+   "section": "pathophysiology",
+   "text": "Tụt huyết áp tư thế, rối loạn ý thức, da lạnh",
+   "doc": "pmid-30725917",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-mau:a11",
    "section": "treatment_goals",
    "text": "Khi chảy máu cấp: đánh giá đường thở, hô hấp, tuần hoàn, cho thở oxy, đặt hai đường truyền lớn và bù dịch.",
@@ -233,5 +265,237 @@
    "to": 343
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ba nhóm nguyên nhân và cách cơ thể bù khi thiếu máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mất máu",
+     "c": [
+      "thieu-mau:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Giảm sản xuất hồng cầu: thiếu sắt, tủy bị ức chế",
+     "c": [
+      "thieu-mau:rkana0",
+      "thieu-mau:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Tan máu",
+     "c": [
+      "thieu-mau:vn33_6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Mất cân bằng giữa tạo và mất hồng cầu",
+     "c": [
+      "thieu-mau:a1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm hemoglobin",
+     "c": [
+      "thieu-mau:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Mất dưới 20% thể tích máu: co mạch, phân bố lại dòng máu",
+     "c": [
+      "thieu-mau:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Vượt ngưỡng bù: giảm thể tích",
+     "c": [
+      "thieu-mau:f3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Triệu chứng tùy tốc độ và mức độ giảm",
+     "c": [
+      "thieu-mau:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tụt huyết áp tư thế, rối loạn ý thức, da lạnh",
+     "c": [
+      "thieu-mau:f4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Nhịp nhanh, suy tim cung lượng cao",
+     "c": [
+      "thieu-mau:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ thiếu máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi khởi phát, gia đình, dân tộc, bệnh liên quan",
+     "c": [
+      "thieu-mau:vn37"
+     ]
+    },
+    {
+     "t": "Công thức máu với các chỉ số hồng cầu; xem phết máu",
+     "c": [
+      "thieu-mau:a7",
+      "thieu-mau:a8"
+     ]
+    },
+    {
+     "t": "Có chảy máu cấp hoặc dấu hiệu cảnh báo?",
+     "c": [
+      "thieu-mau:a11",
+      "thieu-mau:rkana1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Đường thở, hô hấp, tuần hoàn, oxy, hai đường truyền lớn, bù dịch",
+         "c": [
+          "thieu-mau:a11"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Cân nhắc nhập viện, trao đổi với bác sĩ huyết học",
+         "c": [
+          "thieu-mau:rkana1"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tủy xương có đáp ứng phù hợp?",
+         "c": [
+          "thieu-mau:a3"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Tìm mất máu hoặc tan máu",
+             "c": [
+              "thieu-mau:a4",
+              "thieu-mau:a1"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Giảm tạo hồng cầu; thiếu sắt là nguyên nhân thường gặp nhất",
+             "c": [
+              "thieu-mau:a1",
+              "thieu-mau:rkana0"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị nhằm vào nguyên nhân",
+     "c": [
+      "thieu-mau:a10"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

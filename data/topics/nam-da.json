@@ -118,6 +118,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nam-da:f1",
+   "section": "pathophysiology",
+   "text": "Tế bào sừng tiết cytokin chống lại nấm",
+   "doc": "pmid-29262247",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nam-da:f2",
+   "section": "pathophysiology",
+   "text": "Mannan ở vách nấm ức chế đáp ứng miễn dịch",
+   "doc": "pmid-29262247",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nam-da:f3",
+   "section": "pathophysiology",
+   "text": "Da đầu: nấm xuống thân tóc, tóc giòn, gãy",
+   "doc": "pmid-30725594",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nam-da:a3",
    "section": "pathophysiology",
    "text": "Nấm bám vào da nhờ adhesin, tiết protease tiêu hủy keratin và kích hoạt đáp ứng miễn dịch.",
@@ -239,5 +263,210 @@
    "to": 95
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nấm da bám và tiêu keratin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Kẽ ngón ẩm, bí, da trợt",
+     "c": [
+      "nam-da:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Trichophyton, Microsporum, Epidermophyton",
+     "c": [
+      "nam-da:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Bám vào da nhờ adhesin",
+     "c": [
+      "nam-da:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Protease tiêu hủy keratin",
+     "c": [
+      "nam-da:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tế bào sừng tiết cytokin chống lại nấm",
+     "c": [
+      "nam-da:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Mannan ở vách nấm ức chế đáp ứng miễn dịch",
+     "c": [
+      "nam-da:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Dát đỏ hình tròn, bờ có mụn nước và vảy, giữa lành",
+     "c": [
+      "nam-da:vc9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Ngứa, tăng khi ra mồ hôi",
+     "c": [
+      "nam-da:vc11"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Da đầu: nấm xuống thân tóc, tóc giòn, gãy",
+     "c": [
+      "nam-da:f3"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Kerion, rụng tóc",
+     "c": [
+      "nam-da:a5",
+      "nam-da:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn thuốc bôi hay thuốc toàn thân",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Dát đỏ hình tròn, bờ có mụn nước và vảy, trung tâm lành",
+     "c": [
+      "nam-da:vc9"
+     ]
+    },
+    {
+     "t": "Soi tươi tìm sợi nấm; nuôi cấy khi cần",
+     "c": [
+      "nam-da:a6"
+     ]
+    },
+    {
+     "t": "Vị trí?",
+     "c": [
+      "nam-da:a8",
+      "nam-da:a9"
+     ],
+     "if": [
+      {
+       "a": "Da đầu",
+       "c": [
+        "nam-da:a9"
+       ],
+       "then": [
+        {
+         "t": "Thuốc chống nấm toàn thân; thuốc bôi đơn thuần không hiệu quả",
+         "c": [
+          "nam-da:a9"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Kerion: khối đau có mủ, gây rụng tóc sẹo",
+         "c": [
+          "nam-da:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Da thông thường",
+       "c": [
+        "nam-da:a8"
+       ],
+       "then": [
+        {
+         "t": "Thuốc bôi như imidazol hoặc terbinafin",
+         "c": [
+          "nam-da:a8"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

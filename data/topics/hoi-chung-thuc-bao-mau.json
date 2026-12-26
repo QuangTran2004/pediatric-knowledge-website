@@ -132,6 +132,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-thuc-bao-mau:f1",
+   "section": "pathophysiology",
+   "text": "Đột biến đầu tiên được tìm ra ở thể gia đình nằm ở gen PRF1, mã hóa perforin",
+   "doc": "pmid-32491708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-thuc-bao-mau:f2",
+   "section": "pathophysiology",
+   "text": "Hội chứng cũng có thể mắc phải sau một kích thích miễn dịch mạnh như tế bào nhiễm virus hoặc ác tính",
+   "doc": "pmid-32491708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-thuc-bao-mau:f3",
+   "section": "pathophysiology",
+   "text": "Tế bào NK và T gây độc không diệt được tế bào đích bằng perforin, granzym",
+   "doc": "pmid-32491708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-thuc-bao-mau:f4",
+   "section": "pathophysiology",
+   "text": "Kháng nguyên còn mãi, tế bào T được gọi tới liên tục",
+   "doc": "pmid-32491708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-thuc-bao-mau:f5",
+   "section": "pathophysiology",
+   "text": "Cytokin trong máu tăng ồ ạt",
+   "doc": "pmid-32491708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-thuc-bao-mau:f6",
+   "section": "pathophysiology",
+   "text": "Đại thực bào hoạt hóa lan rộng, thực bào tế bào máu",
+   "doc": "pmid-32491708",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-thuc-bao-mau:a5",
    "section": "pathophysiology",
    "text": "Bình thường tế bào NK và tế bào T gây độc tiết perforin và granzym để diệt tế bào đích.",
@@ -309,5 +357,246 @@
    "to": 133
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng xoắn viêm trong hội chứng thực bào máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thể nguyên phát: đột biến gen như PRF1",
+     "c": [
+      "hoi-chung-thuc-bao-mau:a3",
+      "hoi-chung-thuc-bao-mau:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Kích thích miễn dịch mạnh: nhiễm virus, nhất là Epstein-Barr; tế bào ác tính",
+     "c": [
+      "hoi-chung-thuc-bao-mau:a4",
+      "hoi-chung-thuc-bao-mau:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào NK và T gây độc không diệt được tế bào đích bằng perforin, granzym",
+     "c": [
+      "hoi-chung-thuc-bao-mau:f3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Kháng nguyên còn mãi, tế bào T được gọi tới liên tục",
+     "c": [
+      "hoi-chung-thuc-bao-mau:f4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Cytokin trong máu tăng ồ ạt",
+     "c": [
+      "hoi-chung-thuc-bao-mau:f5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Đại thực bào hoạt hóa lan rộng, thực bào tế bào máu",
+     "c": [
+      "hoi-chung-thuc-bao-mau:f6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Gan to, lách to",
+     "c": [
+      "hoi-chung-thuc-bao-mau:vn13"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Suy hô hấp cấp, viêm não – màng não, suy gan",
+     "c": [
+      "hoi-chung-thuc-bao-mau:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "d",
+     "how": "up",
+     "back": true
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sốt kéo dài, giảm tế bào máu, gan lách to",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Dễ nhầm với nhiễm trùng nặng, ung thư, bệnh tự miễn",
+     "c": [
+      "hoi-chung-thuc-bao-mau:a7"
+     ]
+    },
+    {
+     "t": "Cảnh giác khi giống bệnh Kawasaki hoặc hội chứng sốc nhiễm độc",
+     "c": [
+      "hoi-chung-thuc-bao-mau:a10"
+     ]
+    },
+    {
+     "t": "Có ít nhất 5 trong 8 tiêu chuẩn HLH-2004?",
+     "c": [
+      "hoi-chung-thuc-bao-mau:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hội chứng thực bào máu",
+         "c": [
+          "hoi-chung-thuc-bao-mau:a9"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Những tháng hoặc năm đầu đời: nghĩ tới thể gia đình, xét nghiệm gen",
+         "c": [
+          "hoi-chung-thuc-bao-mau:a8",
+          "hoi-chung-thuc-bao-mau:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Triệu chứng thần kinh trung ương thường gặp ở ca nặng",
+         "c": [
+          "hoi-chung-thuc-bao-mau:vn14"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Hướng điều trị theo thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "hoi-chung-thuc-bao-mau:ab16178",
+      "hoi-chung-thuc-bao-mau:vn80"
+     ],
+     "if": [
+      {
+       "a": "Gia đình",
+       "c": [
+        "hoi-chung-thuc-bao-mau:ab16178"
+       ],
+       "then": [
+        {
+         "t": "Hóa – miễn dịch trị liệu: dexamethason, etoposid, ciclosporin A",
+         "c": [
+          "hoi-chung-thuc-bao-mau:ab16178",
+          "hoi-chung-thuc-bao-mau:a12"
+         ]
+        },
+        {
+         "t": "Ghép tế bào gốc càng sớm càng tốt: biện pháp duy nhất chữa khỏi",
+         "c": [
+          "hoi-chung-thuc-bao-mau:a13",
+          "hoi-chung-thuc-bao-mau:ab16178"
+         ],
+         "tone": "refer"
+        },
+        {
+         "t": "Tránh vắc xin sống và phơi nhiễm nhiễm trùng",
+         "c": [
+          "hoi-chung-thuc-bao-mau:ab161714"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Thứ phát",
+       "c": [
+        "hoi-chung-thuc-bao-mau:vn80"
+       ],
+       "then": [
+        {
+         "t": "Điều trị nguyên nhân trước hoặc song song với phác đồ 2004",
+         "c": [
+          "hoi-chung-thuc-bao-mau:vn80"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

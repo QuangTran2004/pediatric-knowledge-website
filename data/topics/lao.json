@@ -643,6 +643,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "lao:f1",
+   "section": "pathophysiology",
+   "text": "Đại thực bào phế nang nuốt vi khuẩn",
+   "doc": "pmid-28722945",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:f2",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn bị diệt",
+   "doc": "pmid-28722945",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:f3",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn sống sót, tới hạch rốn phổi, mồi tế bào T",
+   "doc": "pmid-28722945",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "lao:f4",
+   "section": "pathophysiology",
+   "text": "Tạo u hạt quanh đại thực bào bị nhiễm",
+   "doc": "pmid-28722945",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "lao:a3",
    "section": "pathophysiology",
    "text": "Vi khuẩn lây từ người sang người qua hạt khí dung lơ lửng nhiều giờ trong không khí.",
@@ -1061,7 +1093,149 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của lao",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Vì sao vi khuẩn bị diệt, tiềm ẩn hay tiến triển phụ thuộc vào độc lực và miễn dịch, hiện chưa hiểu hết.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hít hạt khí dung có vi khuẩn lao",
+     "c": [
+      "lao:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Đại thực bào phế nang nuốt vi khuẩn",
+     "c": [
+      "lao:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Vi khuẩn bị diệt",
+     "c": [
+      "lao:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vi khuẩn sống sót, tới hạch rốn phổi, mồi tế bào T",
+     "c": [
+      "lao:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tạo u hạt quanh đại thực bào bị nhiễm",
+     "c": [
+      "lao:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Lao tiềm ẩn",
+     "c": [
+      "lao:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hạch trong lồng ngực to, chèn và ăn mòn phế quản",
+     "c": [
+      "lao:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Ho, sốt, sụt cân, vã mồ hôi đêm",
+     "c": [
+      "lao:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Lao phổi; khoảng 20% là lao ngoài lồng ngực",
+     "c": [
+      "lao:a7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "cell",
+     "t": "Trẻ em ít vi khuẩn nhưng đáp ứng miễn dịch mạnh",
+     "c": [
+      "lao:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "g",
+     "how": "up"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

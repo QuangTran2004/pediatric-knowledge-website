@@ -498,5 +498,76 @@
    "to": 232
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh tím, li bì vài ngày đầu",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có thể trông bình thường lúc mới sinh, không nghe tiếng thổi",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a7",
+      "hoi-chung-thieu-san-tim-trai:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "SpO₂ dưới 95%?",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Siêu âm tim: tiêu chuẩn vàng",
+         "c": [
+          "hoi-chung-thieu-san-tim-trai:a8",
+          "hoi-chung-thieu-san-tim-trai:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bú kém, li bì, thở nhanh: vẫn phải nghĩ tới",
+         "c": [
+          "hoi-chung-thieu-san-tim-trai:a7",
+          "hoi-chung-thieu-san-tim-trai:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ sống nhờ ống động mạch và thông liên nhĩ còn mở",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:ab94635"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hồi sức, ổn định trước khi phẫu thuật trong tuần đầu",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a12"
+     ]
+    },
+    {
+     "t": "Tìm hội chứng Turner, DiGeorge, Down",
+     "c": [
+      "hoi-chung-thieu-san-tim-trai:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

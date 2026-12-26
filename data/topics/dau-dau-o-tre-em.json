@@ -225,5 +225,134 @@
    "to": 454
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau đầu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi thời gian, cường độ, hoàn cảnh cơn đau",
+     "c": [
+      "dau-dau-o-tre-em:vn75"
+     ]
+    },
+    {
+     "t": "Khám cân nặng, vòng đầu, huyết áp, đáy mắt, cổ",
+     "c": [
+      "dau-dau-o-tre-em:vn76"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu cảnh báo?",
+     "c": [
+      "dau-dau-o-tre-em:rkhea0",
+      "dau-dau-o-tre-em:vn91"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân thứ phát nghiêm trọng",
+         "c": [
+          "dau-dau-o-tre-em:rkhea0"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Đau không đỡ với thuốc giảm đau, thay đổi thị lực, tăng khi nằm: nghĩ tới tăng áp lực nội sọ",
+         "c": [
+          "dau-dau-o-tre-em:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đau đầu nguyên phát; đa số không cần xét nghiệm",
+         "c": [
+          "dau-dau-o-tre-em:a2",
+          "dau-dau-o-tre-em:rkhea1"
+         ]
+        },
+        {
+         "t": "Thuốc giảm đau đơn giản; không dùng opioid",
+         "c": [
+          "dau-dau-o-tre-em:rkhea2"
+         ],
+         "tone": "ok"
+        },
+        {
+         "t": "Hẹn tái khám để bàn về dự phòng",
+         "c": [
+          "dau-dau-o-tre-em:a9"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí trẻ đau đầu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có dấu hiệu cảnh báo?",
+     "c": [
+      "dau-dau-o-tre-em:rkhea0",
+      "dau-dau-o-tre-em:vn91"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân thứ phát nghiêm trọng",
+         "c": [
+          "dau-dau-o-tre-em:rkhea0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Giảm đau đơn giản; không khuyến cáo opioid",
+         "c": [
+          "dau-dau-o-tre-em:rkhea2"
+         ]
+        },
+        {
+         "t": "Mục tiêu: giảm đau nhanh, kéo dài",
+         "c": [
+          "dau-dau-o-tre-em:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nguyên phát hay tái phát: hẹn khám bàn về dự phòng",
+     "c": [
+      "dau-dau-o-tre-em:a9"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

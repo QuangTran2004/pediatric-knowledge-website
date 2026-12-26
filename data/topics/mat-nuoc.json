@@ -67,5 +67,90 @@
    "curated": true
   }
  ],
- "updated": "2026-12-24"
+ "figures": [
+  {
+   "id": "danh-gia",
+   "kind": "APPROACH",
+   "title": "Đánh giá mức mất nước và chọn đường bù",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cân nhiều lần: cách tốt nhất theo dõi thay đổi dịch; dấu hiệu lâm sàng thường không chính xác",
+     "c": [
+      "mat-nuoc:rkdeh0"
+     ]
+    },
+    {
+     "t": "Huyết động không ổn định?",
+     "c": [
+      "mat-nuoc:rkdeh1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Sốc: bù nhanh dịch tĩnh mạch, nghĩ đến nhiễm khuẩn huyết",
+         "c": [
+          "mat-nuoc:rkdeh1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Sụt cân bao nhiêu?",
+         "c": [
+          "tieu-chay-cap:dehyd"
+         ],
+         "if": [
+          {
+           "a": "Dưới 5%",
+           "then": [
+            {
+             "t": "Chưa có dấu mất nước trên lâm sàng",
+             "c": [
+              "tieu-chay-cap:dehyd"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "5–10%",
+           "then": [
+            {
+             "t": "Mất nước nhẹ và vừa: bù qua đường uống hoặc ống thông",
+             "c": [
+              "tieu-chay-cap:dehyd",
+              "mat-nuoc:rkdeh2"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Trên 10%",
+           "then": [
+            {
+             "t": "Mất nước nặng",
+             "c": [
+              "tieu-chay-cap:dehyd"
+             ],
+             "tone": "alert"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

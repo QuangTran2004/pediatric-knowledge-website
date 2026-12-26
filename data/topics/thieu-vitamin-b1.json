@@ -114,6 +114,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-vitamin-b1:f1",
+   "section": "pathophysiology",
+   "text": "Pyruvat dehydrogenase, transketolase hoạt động kém",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:f2",
+   "section": "pathophysiology",
+   "text": "Thần kinh ngoại biên mất myelin",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:f3",
+   "section": "pathophysiology",
+   "text": "Vùng não chuyển hóa mạnh bị tổn thương chọn lọc",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:f4",
+   "section": "pathophysiology",
+   "text": "Rối loạn chức năng cơ tim, giữ nước",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:f5",
+   "section": "pathophysiology",
+   "text": "Bệnh não Wernicke",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:f6",
+   "section": "pathophysiology",
+   "text": "Beriberi ướt: suy tim, phù",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-vitamin-b1:f7",
+   "section": "pathophysiology",
+   "text": "Có thể tử vong trong vài ngày",
+   "doc": "pmid-30725889",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-vitamin-b1:a3",
    "section": "pathophysiology",
    "text": "Vitamin B1 xúc tác quá trình tạo năng lượng.",
@@ -199,5 +255,212 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thiếu thiamin ảnh hưởng tới thần kinh và tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ăn chủ yếu gạo xát trắng; nuôi tĩnh mạch thiếu thiamin",
+     "c": [
+      "thieu-vitamin-b1:a1",
+      "thieu-vitamin-b1:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Dự trữ cạn sau khoảng 4 tuần",
+     "c": [
+      "thieu-vitamin-b1:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Pyruvat dehydrogenase, transketolase hoạt động kém",
+     "c": [
+      "thieu-vitamin-b1:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thần kinh ngoại biên mất myelin",
+     "c": [
+      "thieu-vitamin-b1:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Vùng não chuyển hóa mạnh bị tổn thương chọn lọc",
+     "c": [
+      "thieu-vitamin-b1:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Rối loạn chức năng cơ tim, giữ nước",
+     "c": [
+      "thieu-vitamin-b1:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Beriberi khô: giảm phản xạ, rối loạn cảm giác đối xứng",
+     "c": [
+      "thieu-vitamin-b1:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Bệnh não Wernicke",
+     "c": [
+      "thieu-vitamin-b1:f5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Beriberi ướt: suy tim, phù",
+     "c": [
+      "thieu-vitamin-b1:f6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Có thể tử vong trong vài ngày",
+     "c": [
+      "thieu-vitamin-b1:f7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra và xử trí thiếu vitamin B1",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sớm: chán ăn, kích thích; triệu chứng không đặc hiệu",
+     "c": [
+      "thieu-vitamin-b1:a5",
+      "thieu-vitamin-b1:a10"
+     ]
+    },
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "thieu-vitamin-b1:ab58896",
+      "thieu-vitamin-b1:ab58898"
+     ],
+     "if": [
+      {
+       "a": "Khô",
+       "then": [
+        {
+         "t": "Bệnh thần kinh ngoại biên đối xứng, giảm phản xạ",
+         "c": [
+          "thieu-vitamin-b1:ab58898",
+          "thieu-vitamin-b1:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ướt",
+       "then": [
+        {
+         "t": "Suy tim cung lượng cao",
+         "c": [
+          "thieu-vitamin-b1:ab58898"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Wernicke-Korsakoff",
+       "then": [
+        {
+         "t": "Khó chẩn đoán vì biểu hiện không đặc hiệu",
+         "c": [
+          "thieu-vitamin-b1:a14"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tiêm vitamin B1 trước hoặc cùng lúc với glucose, không chờ xét nghiệm",
+     "c": [
+      "thieu-vitamin-b1:a11"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

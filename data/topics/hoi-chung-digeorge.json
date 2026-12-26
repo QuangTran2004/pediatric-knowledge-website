@@ -116,6 +116,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-digeorge:f1",
+   "section": "pathophysiology",
+   "text": "Tuyến ức thiểu sản hoặc không có",
+   "doc": "pmid-31747205",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-digeorge:f2",
+   "section": "pathophysiology",
+   "text": "Tế bào mào thần kinh ở tim di chuyển bất thường",
+   "doc": "pmid-31747205",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-digeorge:f3",
+   "section": "pathophysiology",
+   "text": "Tim bẩm sinh: tứ chứng Fallot, thân chung động mạch",
+   "doc": "pmid-31747205",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-digeorge:a5",
    "section": "pathophysiology",
    "text": "Thiếu liều gen TBX1 giữ vai trò trung tâm.",
@@ -286,5 +310,219 @@
    "to": 193
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi hội chứng DiGeorge",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Suy giảm miễn dịch, suy cận giáp, tim bẩm sinh",
+     "c": [
+      "hoi-chung-digeorge:ab72052"
+     ]
+    },
+    {
+     "t": "Sơ sinh run, giật hoặc co giật: hạ calci máu",
+     "c": [
+      "hoi-chung-digeorge:a9"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tìm mất đoạn 22q11.2",
+     "c": [
+      "hoi-chung-digeorge:a11"
+     ]
+    },
+    {
+     "t": "Có mất đoạn?",
+     "c": [
+      "hoi-chung-digeorge:a11",
+      "hoi-chung-digeorge:vc45"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Kiểm tra bố mẹ và anh chị em ruột",
+         "c": [
+          "hoi-chung-digeorge:vc45"
+         ]
+        },
+        {
+         "t": "Theo dõi tế bào T mỗi 6–12 tháng ở tuổi nhỏ, globulin miễn dịch hằng năm",
+         "c": [
+          "hoi-chung-digeorge:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "TREC sơ sinh giúp phát hiện sớm giảm tế bào T",
+         "c": [
+          "hoi-chung-digeorge:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không có tuyến ức: dưới 1% nhưng đe dọa tính mạng",
+     "c": [
+      "hoi-chung-digeorge:ab72058"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ mất đoạn 22q11 tới ba cơ quan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mất đoạn 22q11.2, khoảng 90 gen",
+     "c": [
+      "hoi-chung-digeorge:a3",
+      "hoi-chung-digeorge:ab72050"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thiếu liều gen TBX1",
+     "c": [
+      "hoi-chung-digeorge:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Túi hầu và cung hầu thứ ba, thứ tư phát triển bất thường",
+     "c": [
+      "hoi-chung-digeorge:a6",
+      "hoi-chung-digeorge:ab72050"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tuyến ức thiểu sản hoặc không có",
+     "c": [
+      "hoi-chung-digeorge:f1"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thiểu sản tuyến cận giáp",
+     "c": [
+      "hoi-chung-digeorge:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tế bào mào thần kinh ở tim di chuyển bất thường",
+     "c": [
+      "hoi-chung-digeorge:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Tế bào T không trưởng thành",
+     "c": [
+      "hoi-chung-digeorge:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Hạ calci máu: run, giật, co giật",
+     "c": [
+      "hoi-chung-digeorge:a8",
+      "hoi-chung-digeorge:a9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy giảm miễn dịch",
+     "c": [
+      "hoi-chung-digeorge:a7",
+      "hoi-chung-digeorge:ab72052"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Tim bẩm sinh: tứ chứng Fallot, thân chung động mạch",
+     "c": [
+      "hoi-chung-digeorge:f3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

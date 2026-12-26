@@ -232,5 +232,79 @@
    "to": 155
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi nhiễm nấm xâm lấn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi hóa trị, corticosteroid kéo dài, ức chế miễn dịch",
+     "c": [
+      "nhiem-nam-xam-lan:a6"
+     ]
+    },
+    {
+     "t": "Nghi tác nhân nào?",
+     "c": [
+      "nhiem-nam-xam-lan:a7",
+      "nhiem-nam-xam-lan:a9"
+     ],
+     "if": [
+      {
+       "a": "Candida máu",
+       "then": [
+        {
+         "t": "Cấy máu: tiêu chuẩn vàng dù độ nhạy hạn chế",
+         "c": [
+          "nhiem-nam-xam-lan:a7"
+         ]
+        },
+        {
+         "t": "Hội chẩn chuyên gia truyền nhiễm",
+         "c": [
+          "nhiem-nam-xam-lan:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Aspergillus phổi",
+       "then": [
+        {
+         "t": "Cắt lớp vi tính ngực; thấy trong đờm chưa đủ kết luận",
+         "c": [
+          "nhiem-nam-xam-lan:a9",
+          "nhiem-nam-xam-lan:a8"
+         ]
+        },
+        {
+         "t": "Điều trị ngay khi nghi ngờ, trong lúc chờ xét nghiệm",
+         "c": [
+          "nhiem-nam-xam-lan:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Truyền tĩnh mạch trước, chuyển uống sau khi đáp ứng",
+     "c": [
+      "nhiem-nam-xam-lan:vn71"
+     ]
+    },
+    {
+     "t": "Theo dõi nồng độ posaconazol, voriconazol",
+     "c": [
+      "nhiem-nam-xam-lan:rkant2"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

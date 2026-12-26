@@ -248,5 +248,81 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ liệt mềm cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Liệt tiến triển trong vài giờ đến vài ngày, thường sau sốt và triệu chứng hô hấp",
+     "c": [
+      "liet-mem-cap:a6",
+      "liet-mem-cap:a4"
+     ]
+    },
+    {
+     "t": "Lấy ngay máu, dịch mũi họng, họng, dịch não tủy và phân",
+     "c": [
+      "liet-mem-cap:a7"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Enterovirus D68 trong mẫu hô hấp, A71 trong mẫu phân",
+       "c": [
+        "liet-mem-cap:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không đối xứng, cảm giác còn nguyên?",
+     "c": [
+      "liet-mem-cap:ab34696"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Viêm tủy liệt mềm cấp",
+         "c": [
+          "liet-mem-cap:ab34696"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cân nhắc rộng nguyên nhân khác",
+         "c": [
+          "liet-mem-cap:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị hỗ trợ và vật lý trị liệu là nền tảng",
+     "c": [
+      "liet-mem-cap:a11",
+      "liet-mem-cap:a16"
+     ]
+    },
+    {
+     "t": "Hồi phục không hoàn toàn: cân nhắc chuyển dây thần kinh",
+     "c": [
+      "liet-mem-cap:a13"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

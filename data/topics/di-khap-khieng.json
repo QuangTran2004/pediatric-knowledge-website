@@ -473,7 +473,82 @@
      ]
     }
    ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí theo nguyên nhân",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Dấu hiệu cảnh báo: sốt, vẻ mặt nhiễm độc, sụt cân, đột ngột không đi được",
+     "c": [
+      "di-khap-khieng:a12",
+      "di-khap-khieng:rkchi2"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nguyên nhân?",
+     "c": [
+      "di-khap-khieng:a18",
+      "di-khap-khieng:a19",
+      "di-khap-khieng:a20",
+      "di-khap-khieng:a21"
+     ],
+     "if": [
+      {
+       "a": "Gãy đơn giản, không di lệch",
+       "then": [
+        {
+         "t": "Nẹp rồi bó bột vài tuần",
+         "c": [
+          "di-khap-khieng:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Viêm xương tủy, viêm cơ, viêm đĩa đệm",
+       "then": [
+        {
+         "t": "Nhập viện, kháng sinh tĩnh mạch",
+         "c": [
+          "di-khap-khieng:a20"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trượt chỏm xương đùi",
+       "then": [
+        {
+         "t": "Không cho tỳ chân; phẫu thuật cố định",
+         "c": [
+          "di-khap-khieng:a21"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Nghi ung thư",
+       "then": [
+        {
+         "t": "Nhập viện, hội chẩn ung thư nhi",
+         "c": [
+          "di-khap-khieng:a19"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

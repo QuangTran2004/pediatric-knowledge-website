@@ -209,6 +209,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dai-thao-nhat:f4",
+   "section": "pathophysiology",
+   "text": "Thụ thể thẩm thấu ở dưới đồi, thụ thể áp lực",
+   "doc": "pmid-29262153",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-nhat:f5",
+   "section": "pathophysiology",
+   "text": "Vasopressin được tổng hợp ở nhân trên thị và nhân quanh não thất của dưới đồi",
+   "doc": "pmid-29262153",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-nhat:f6",
+   "section": "pathophysiology",
+   "text": "Vasopressin được tiết từ thùy sau tuyến yên khi áp lực thẩm thấu tăng hoặc huyết áp giảm",
+   "doc": "pmid-29262153",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-nhat:f7",
+   "section": "pathophysiology",
+   "text": "Một phần thể trung ương do u hoặc bệnh thâm nhiễm",
+   "doc": "pmid-29262153",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dai-thao-nhat:f8",
+   "section": "pathophysiology",
+   "text": "Đái nhiều nước tiểu nhược trương",
+   "doc": "pmid-29262153",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dai-thao-nhat:a5",
    "section": "pathophysiology",
    "text": "Thể trung ương do thùy sau tuyến yên không tiết đủ vasopressin khi áp lực thẩm thấu tăng hoặc huyết áp giảm.",
@@ -444,7 +484,220 @@
      "tone": "refer"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường tác dụng của vasopressin và hai chỗ hỏng trong đái tháo nhạt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cell",
+     "t": "Thụ thể thẩm thấu ở dưới đồi, thụ thể áp lực",
+     "c": [
+      "dai-thao-nhat:f4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Dưới đồi tổng hợp vasopressin, thùy sau tuyến yên tiết ra",
+     "c": [
+      "dai-thao-nhat:f5",
+      "dai-thao-nhat:f6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Thận cô đặc nước tiểu",
+     "c": [
+      "dai-thao-nhat:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Thể trung ương: vô căn 30–50%, u, thâm nhiễm",
+     "c": [
+      "dai-thao-nhat:a3",
+      "dai-thao-nhat:f7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Thể thận, ở trẻ em thường do di truyền",
+     "c": [
+      "dai-thao-nhat:a6",
+      "dai-thao-nhat:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Đái nhiều nước tiểu nhược trương",
+     "c": [
+      "dai-thao-nhat:f8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Tiểu đêm, đái nhiều, uống nhiều",
+     "c": [
+      "dai-thao-nhat:a7",
+      "dai-thao-nhat:vn3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Trẻ nhỏ: sốt, táo bón, kích thích, chậm tăng cân",
+     "c": [
+      "dai-thao-nhat:vn4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Mất nước kéo dài, tổn thương thận và não",
+     "c": [
+      "dai-thao-nhat:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "down"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí trẻ đái tháo nhạt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Luôn cho uống nước tự do, không bao giờ hạn chế nước",
+     "c": [
+      "dai-thao-nhat:rkdia0"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Natri máu?",
+     "c": [
+      "dai-thao-nhat:vn21",
+      "dai-thao-nhat:f3"
+     ],
+     "if": [
+      {
+       "a": "Trên 170 mmol/l",
+       "then": [
+        {
+         "t": "Khoa điều trị tích cực",
+         "c": [
+          "dai-thao-nhat:vn21"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Trên 150 mmol/l",
+       "then": [
+        {
+         "t": "Bù dịch trong 48 giờ",
+         "c": [
+          "dai-thao-nhat:f3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "dai-thao-nhat:f1",
+      "dai-thao-nhat:rkdia3"
+     ],
+     "if": [
+      {
+       "a": "Do thận",
+       "then": [
+        {
+         "t": "Không truyền dịch có natri clorid khi chưa hội chẩn, trừ hồi sức",
+         "c": [
+          "dai-thao-nhat:rkdia3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Dùng desmopressin",
+       "then": [
+        {
+         "t": "Dưới 1 tuổi phải theo chỉ định của chuyên khoa",
+         "c": [
+          "dai-thao-nhat:f1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi sát điện giải và cân bằng dịch",
+     "c": [
+      "dai-thao-nhat:rkdia12"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

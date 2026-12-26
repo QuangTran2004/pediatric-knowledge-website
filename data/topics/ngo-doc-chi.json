@@ -129,6 +129,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-chi:f1",
+   "section": "pathophysiology",
+   "text": "Thế chỗ calci, kẽm trong protein",
+   "doc": "pmid-31082141",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-chi:f2",
+   "section": "pathophysiology",
+   "text": "Máu: giảm tạo hem, tăng phá hủy hồng cầu",
+   "doc": "pmid-31082141",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-chi:f3",
+   "section": "pathophysiology",
+   "text": "Thận: rối loạn chức năng ống lượn gần",
+   "doc": "pmid-31082141",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-chi:a4",
    "section": "pathophysiology",
    "text": "Chì gắn với nhóm sulfhydryl, làm thay đổi chức năng của nhiều protein.",
@@ -713,5 +737,195 @@
    "to": 209
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chì tác động lên protein, não, máu và thận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bụi sơn có chì trong nhà và đất, tay đưa lên miệng",
+     "c": [
+      "ngo-doc-chi:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Gắn nhóm sulfhydryl, thay đổi chức năng protein",
+     "c": [
+      "ngo-doc-chi:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thế chỗ calci, kẽm trong protein",
+     "c": [
+      "ngo-doc-chi:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Não: cản trở tỉa bớt synap",
+     "c": [
+      "ngo-doc-chi:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Máu: giảm tạo hem, tăng phá hủy hồng cầu",
+     "c": [
+      "ngo-doc-chi:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Thận: rối loạn chức năng ống lượn gần",
+     "c": [
+      "ngo-doc-chi:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Phần lớn không triệu chứng; kích thích, táo bón, đau bụng",
+     "c": [
+      "ngo-doc-chi:a6",
+      "ngo-doc-chi:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Giảm chỉ số thông minh, kết quả học tập",
+     "c": [
+      "ngo-doc-chi:a14"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Bệnh não do chì: co giật, hôn mê",
+     "c": [
+      "ngo-doc-chi:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi ngộ độc chì",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghĩ tới khi rối loạn hành vi, táo bón, đau bụng, kén ăn không rõ nguyên nhân",
+     "c": [
+      "ngo-doc-chi:a11"
+     ]
+    },
+    {
+     "t": "Hỏi tiếp xúc, nhà ở, nghề của người chăm sóc; sàng lọc bằng máu mao mạch",
+     "c": [
+      "ngo-doc-chi:a9",
+      "ngo-doc-chi:a10"
+     ]
+    },
+    {
+     "t": "Thất điều, nôn, co giật hoặc hôn mê?",
+     "c": [
+      "ngo-doc-chi:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bệnh não do chì",
+         "c": [
+          "ngo-doc-chi:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phần lớn không có triệu chứng",
+         "c": [
+          "ngo-doc-chi:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Quan trọng nhất: tìm và loại bỏ nguồn chì",
+     "c": [
+      "ngo-doc-chi:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

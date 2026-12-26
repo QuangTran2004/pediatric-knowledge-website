@@ -142,6 +142,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-ly-giai-u:f1",
+   "section": "pathophysiology",
+   "text": "U tăng sinh nhanh, nhạy hóa trị: Burkitt, bạch cầu cấp",
+   "doc": "pmid-30085527",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ly-giai-u:f2",
+   "section": "pathophysiology",
+   "text": "Purin thành xanthin rồi acid uric nhờ xanthin oxidase",
+   "doc": "pmid-30085527",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ly-giai-u:f3",
+   "section": "pathophysiology",
+   "text": "Tăng kali máu",
+   "doc": "pmid-30085527",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ly-giai-u:f4",
+   "section": "pathophysiology",
+   "text": "Tăng phosphat máu",
+   "doc": "pmid-30085527",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ly-giai-u:f5",
+   "section": "pathophysiology",
+   "text": "Acid uric kết tinh trong ống thận",
+   "doc": "pmid-30085527",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-ly-giai-u:f6",
+   "section": "pathophysiology",
+   "text": "Giảm mức lọc cầu thận",
+   "doc": "pmid-30085527",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-ly-giai-u:a2",
    "section": "pathophysiology",
    "text": "Kali, phosphat và acid nucleic trong tế bào u được giải phóng ồ ạt; acid nucleic chuyển thành acid uric.",
@@ -347,7 +395,155 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế rối loạn chuyển hóa trong hội chứng ly giải u",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "U tăng sinh nhanh, nhạy hóa trị: Burkitt, bạch cầu cấp",
+     "c": [
+      "hoi-chung-ly-giai-u:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tế bào u vỡ, giải phóng kali, phosphat, acid nucleic",
+     "c": [
+      "hoi-chung-ly-giai-u:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Purin thành xanthin rồi acid uric nhờ xanthin oxidase",
+     "c": [
+      "hoi-chung-ly-giai-u:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tăng kali máu",
+     "c": [
+      "hoi-chung-ly-giai-u:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Tăng phosphat máu",
+     "c": [
+      "hoi-chung-ly-giai-u:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Acid uric kết tinh trong ống thận",
+     "c": [
+      "hoi-chung-ly-giai-u:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Hạ calci: chuột rút, co giật, tetani",
+     "c": [
+      "hoi-chung-ly-giai-u:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Giảm mức lọc cầu thận",
+     "c": [
+      "hoi-chung-ly-giai-u:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Tổn thương thận cấp",
+     "c": [
+      "hoi-chung-ly-giai-u:a9"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Loạn nhịp tim",
+     "c": [
+      "hoi-chung-ly-giai-u:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "d",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "h",
+     "to": "e",
+     "how": "up",
+     "back": true
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

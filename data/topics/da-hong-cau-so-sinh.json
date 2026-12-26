@@ -428,7 +428,164 @@
      "tone": "ok"
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ da đỏ đậm",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Công thức máu",
+     "c": [
+      "da-hong-cau-so-sinh:f1"
+     ]
+    },
+    {
+     "t": "Mẫu mao mạch cao phải xác nhận bằng mẫu tĩnh mạch",
+     "c": [
+      "da-hong-cau-so-sinh:ab96843"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hematocrit tĩnh mạch?",
+     "c": [
+      "da-hong-cau-so-sinh:ab96843",
+      "da-hong-cau-so-sinh:vn35_22"
+     ],
+     "if": [
+      {
+       "a": "Từ 65%",
+       "then": [
+        {
+         "t": "Đa hồng cầu",
+         "c": [
+          "da-hong-cau-so-sinh:ab96843"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 75%",
+       "then": [
+        {
+         "t": "Nặng",
+         "c": [
+          "da-hong-cau-so-sinh:vn35_22"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt tim bẩm sinh tím sớm, thiếu dịch",
+     "c": [
+      "da-hong-cau-so-sinh:a8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ thiếu oxy tới máu quánh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu oxy tương đối trong tử cung",
+     "c": [
+      "da-hong-cau-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Thận tiết erythropoietin, kích thích tạo hồng cầu",
+     "c": [
+      "da-hong-cau-so-sinh:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hematocrit tăng",
+     "c": [
+      "da-hong-cau-so-sinh:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Máu quánh, chảy chậm",
+     "c": [
+      "da-hong-cau-so-sinh:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm tưới máu vi tuần hoàn, có thể tạo huyết khối",
+     "c": [
+      "da-hong-cau-so-sinh:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Tím, thở nhanh, cơn ngừng thở, li bì",
+     "c": [
+      "da-hong-cau-so-sinh:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Hạ đường máu, tăng bilirubin máu, viêm ruột hoại tử",
+     "c": [
+      "da-hong-cau-so-sinh:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

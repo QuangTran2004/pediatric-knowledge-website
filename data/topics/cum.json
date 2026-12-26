@@ -353,6 +353,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "cum:f1",
+   "section": "pathophysiology",
+   "text": "Hemagglutinin gắn vào tế bào biểu mô hô hấp",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:f3",
+   "section": "pathophysiology",
+   "text": "Neuraminidase giải phóng hạt virus",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:f4",
+   "section": "pathophysiology",
+   "text": "Viêm đường hô hấp trên, khí quản",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:f5",
+   "section": "pathophysiology",
+   "text": "Bệnh phổi mạn, bệnh tim",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:f7",
+   "section": "pathophysiology",
+   "text": "Virus cúm A đột biến nhiều, đổi kháng nguyên",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:f8",
+   "section": "pathophysiology",
+   "text": "Virus nhân lên từ lúc nhiễm, trung bình đạt đỉnh sau 48 giờ",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "cum:f9",
+   "section": "pathophysiology",
+   "text": "Người có bệnh phổi mạn, bệnh tim dễ bị viêm phổi do virus và bội nhiễm vi khuẩn",
+   "doc": "pmid-29083802",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "cum:a2",
    "section": "pathophysiology",
    "text": "Virus nhân lên trong tế bào biểu mô đường hô hấp trên và dưới.",
@@ -693,7 +749,247 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của cúm",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Virus cúm A, B",
+     "c": [
+      "cum:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Hemagglutinin gắn vào tế bào biểu mô hô hấp",
+     "c": [
+      "cum:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Nhân lên ở đường hô hấp trên và dưới, đỉnh sau 48 giờ",
+     "c": [
+      "cum:a2",
+      "cum:f8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Neuraminidase giải phóng hạt virus",
+     "c": [
+      "cum:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Đáp ứng interferon",
+     "c": [
+      "cum:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Viêm đường hô hấp trên, khí quản",
+     "c": [
+      "cum:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt cao, chảy mũi, đau mỏi người",
+     "c": [
+      "cum:a3"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cause",
+     "t": "Bệnh phổi mạn, bệnh tim",
+     "c": [
+      "cum:f5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Viêm phổi do virus, bội nhiễm vi khuẩn",
+     "c": [
+      "cum:a8",
+      "cum:f9"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Viêm cơ tim, suy hô hấp cấp",
+     "c": [
+      "cum:a8"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "cause",
+     "t": "Virus cúm A đột biến nhiều, đổi kháng nguyên",
+     "c": [
+      "cum:f7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "l",
+     "to": "a",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "b",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi mắc cúm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khởi phát đột ngột: sốt, ớn lạnh, đau đầu, đau cơ, ho khan",
+     "c": [
+      "cum:sym.byt"
+     ]
+    },
+    {
+     "t": "Triệu chứng hô hấp cấp kèm yếu tố dịch tễ: ca nghi ngờ",
+     "c": [
+      "cum:crit.byt"
+     ]
+    },
+    {
+     "t": "Có suy hô hấp hoặc rối loạn tri giác?",
+     "c": [
+      "cum:sev.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cúm nặng",
+         "c": [
+          "cum:sev.byt"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "RT-PCR hoặc multiplex-PCR; X-quang hoặc CT ngực",
+         "c": [
+          "cum:test.byt"
+         ]
+        },
+        {
+         "t": "PCR dương tính không loại trừ nhiễm khuẩn nặng cùng tồn tại",
+         "c": [
+          "cum:warn.rch"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cúm nhẹ: chỉ có triệu chứng đường hô hấp trên",
+         "c": [
+          "cum:sev.byt"
+         ]
+        },
+        {
+         "t": "Không cần xét nghiệm; cân nhắc khi kết quả làm thay đổi điều trị",
+         "c": [
+          "cum:test.rch"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đau tức ngực, khó thở tăng dần: dấu hiệu viêm phổi",
+     "c": [
+      "cum:warn.byt"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Không dùng thuốc hạ sốt có aspirin",
+     "c": [
+      "cum:asp.byt"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

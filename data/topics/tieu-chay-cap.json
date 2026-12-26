@@ -241,6 +241,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tieu-chay-cap:f7",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn; độc tố có sẵn trong thức ăn",
+   "doc": "pmid-31869107",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tieu-chay-cap:a5",
    "section": "pathophysiology",
    "text": "Vi khuẩn gây bệnh bằng bám dính, xâm nhập niêm mạc gây viêm, hoặc tạo độc tố.",
@@ -313,6 +321,22 @@
    "text": "Các virus chủ yếu là rotavirus, norovirus, adenovirus và astrovirus.",
    "doc": "pmid-30085537",
    "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-chay-cap:f8",
+   "section": "pathophysiology",
+   "text": "Độc tố virus phá hủy tế bào ruột, nhung mao; dịch thấm vào lòng ruột",
+   "doc": "pmid-30085537",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-chay-cap:f10",
+   "section": "pathophysiology",
+   "text": "Mất dịch vào lòng ruột có thể gây rối loạn toan kiềm",
+   "doc": "pmid-30085537",
+   "locator": "Pathophysiology",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -752,7 +776,267 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế tiêu chảy và mất nước trong viêm dạ dày ruột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rotavirus, norovirus, adenovirus, astrovirus",
+     "c": [
+      "tieu-chay-cap:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Vi khuẩn; độc tố có sẵn trong thức ăn",
+     "c": [
+      "tieu-chay-cap:f7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Virus nhân lên trong tế bào ruột",
+     "c": [
+      "tieu-chay-cap:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Giảm enzym bờ bàn chải",
+     "c": [
+      "tieu-chay-cap:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Kém hấp thu, tiêu chảy thẩm thấu",
+     "c": [
+      "tieu-chay-cap:a4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Độc tố virus phá hủy tế bào ruột, nhung mao; dịch thấm vào lòng ruột",
+     "c": [
+      "tieu-chay-cap:f8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Vi khuẩn bám dính, xâm nhập niêm mạc gây viêm",
+     "c": [
+      "tieu-chay-cap:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cell",
+     "t": "Độc tố ruột",
+     "c": [
+      "tieu-chay-cap:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Nôn, tiêu chảy, sốt, đau bụng",
+     "c": [
+      "tieu-chay-cap:a7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "organ",
+     "t": "Mất nước, mất điện giải",
+     "c": [
+      "tieu-chay-cap:a12"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Rối loạn toan kiềm, tổn thương thận cấp",
+     "c": [
+      "tieu-chay-cap:a12",
+      "tieu-chay-cap:f10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ tiêu chảy cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mất nước ở mức nào?",
+     "c": [
+      "tieu-chay-cap:dehyd"
+     ],
+     "if": [
+      {
+       "a": "Sụt dưới 5% cân nặng",
+       "then": [
+        {
+         "t": "Chưa có dấu mất nước trên lâm sàng",
+         "c": [
+          "tieu-chay-cap:dehyd"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sụt 5–10%",
+       "then": [
+        {
+         "t": "Mất nước nhẹ và vừa",
+         "c": [
+          "tieu-chay-cap:dehyd"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sụt trên 10%",
+       "then": [
+        {
+         "t": "Mất nước nặng",
+         "c": [
+          "tieu-chay-cap:dehyd"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có điểm nào không điển hình?",
+     "c": [
+      "tieu-chay-cap:a9",
+      "tieu-chay-cap:a10",
+      "tieu-chay-cap:a11"
+     ],
+     "if": [
+      {
+       "a": "Dưới 3 tháng, nghi nhiễm khuẩn",
+       "then": [
+        {
+         "t": "Cấy máu",
+         "c": [
+          "tieu-chay-cap:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Đau hố chậu phải kéo dài",
+       "then": [
+        {
+         "t": "Có thể do Yersinia enterocolitica, dễ nhầm với viêm ruột thừa",
+         "c": [
+          "tieu-chay-cap:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phần lớn không cần xét nghiệm thường quy",
+         "c": [
+          "tieu-chay-cap:labs"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loại trừ các nguyên nhân nặng hơn",
+     "c": [
+      "tieu-chay-cap:a11"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

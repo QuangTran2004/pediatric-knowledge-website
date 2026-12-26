@@ -201,5 +201,135 @@
    "to": 565
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ đau ngực, khó thở đột ngột",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nghĩ tới tràn khí tự phát khi đau ngực kiểu màng phổi và khó thở đột ngột",
+     "c": [
+      "tran-khi-mang-phoi:a5"
+     ]
+    },
+    {
+     "t": "Suy hô hấp nặng?",
+     "c": [
+      "tran-khi-mang-phoi:rkpri1",
+      "tran-khi-mang-phoi:rktho0"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Tràn khí áp lực là chẩn đoán lâm sàng: can thiệp ngay",
+         "c": [
+          "tran-khi-mang-phoi:rktho0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "X-quang: tăng sáng, mất vân phổi, trung thất bị đẩy về bên lành",
+         "c": [
+          "tran-khi-mang-phoi:vn20"
+         ]
+        },
+        {
+         "t": "Tìm bệnh phổi nền: nguyên phát hay thứ phát",
+         "c": [
+          "tran-khi-mang-phoi:a2"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí tràn khí màng phổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mức ảnh hưởng lâm sàng?",
+     "c": [
+      "tran-khi-mang-phoi:vn23",
+      "tran-khi-mang-phoi:rkpri0"
+     ],
+     "if": [
+      {
+       "a": "Suy hô hấp nặng",
+       "c": [
+        "tran-khi-mang-phoi:rkpri1"
+       ],
+       "then": [
+        {
+         "t": "Chọc kim giải áp khẩn",
+         "c": [
+          "tran-khi-mang-phoi:rkpri1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Suy hô hấp, tràn khí nhiều",
+       "c": [
+        "tran-khi-mang-phoi:vnta_151_152"
+       ],
+       "then": [
+        {
+         "t": "Chọc hút khí cấp cứu",
+         "c": [
+          "tran-khi-mang-phoi:vnta_151_152"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Không cải thiện hoặc tái phát: dẫn lưu qua thành ngực",
+         "c": [
+          "tran-khi-mang-phoi:vnta_151_152"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ổn định",
+       "c": [
+        "tran-khi-mang-phoi:rkpri0"
+       ],
+       "then": [
+        {
+         "t": "Xử trí theo lâm sàng, kích thước tràn khí ít quan trọng hơn",
+         "c": [
+          "tran-khi-mang-phoi:rkpri0"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng nitơ oxyd khi chọc màng phổi",
+     "c": [
+      "tran-khi-mang-phoi:rktho1"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

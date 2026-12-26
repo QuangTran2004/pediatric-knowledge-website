@@ -267,6 +267,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-chat-khang-vitamin-k:f6",
+   "section": "pathophysiology",
+   "text": "INR tăng khi yếu tố VII còn khoảng 30%",
+   "doc": "pmid-28613764",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-chat-khang-vitamin-k:a1",
    "section": "pathophysiology",
    "text": "Warfarin và siêu warfarin ức chế enzym vitamin K epoxid reductase, làm thiếu vitamin K hoạt động.",
@@ -475,7 +483,190 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế tác dụng của warfarin và thuốc diệt chuột siêu warfarin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống warfarin hoặc siêu warfarin, mạnh gấp khoảng một trăm lần",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:ab37642"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Ức chế enzym vitamin K epoxid reductase",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Thiếu vitamin K hoạt động",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Yếu tố II, VII, IX, X, protein C, S mất hoạt tính",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "INR tăng khi yếu tố VII còn khoảng 30%",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:f6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Rối loạn đông máu sớm nhất sau 8–12 giờ",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chảy máu sau 2–3 ngày: chân răng, mũi, trong cơ",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a8",
+      "ngo-doc-chat-khang-vitamin-k:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Chảy máu não, phổi, ổ bụng, tiêu hóa",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a17"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá trẻ uống chất chống đông kháng vitamin K",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi loại, hàm lượng, thời điểm; hỏi chấn thương đầu",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a3",
+      "ngo-doc-chat-khang-vitamin-k:a4"
+     ]
+    },
+    {
+     "t": "Rối loạn đông máu sớm nhất sau 8–12 giờ, xuất huyết sau 2–3 ngày",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a8"
+     ]
+    },
+    {
+     "t": "Có chảy máu hoặc INR trên 5?",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:vn21"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nặng",
+         "c": [
+          "ngo-doc-chat-khang-vitamin-k:vn21"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nhẹ",
+         "c": [
+          "ngo-doc-chat-khang-vitamin-k:vn21"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đo yếu tố V để loại trừ nguyên nhân khác",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a10"
+     ]
+    },
+    {
+     "t": "Tìm bạo hành, hemophilia",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:a5"
+     ]
+    },
+    {
+     "t": "Tiêm tĩnh mạch vitamin K có thể gây ngừng tuần hoàn",
+     "c": [
+      "ngo-doc-chat-khang-vitamin-k:vn33"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

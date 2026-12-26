@@ -631,7 +631,89 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Gợi ý loại ký sinh trùng theo biểu hiện",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Soi phân tìm trứng; bạch cầu ái toan tăng là gợi ý",
+     "c": [
+      "nhiem-ky-sinh-trung-duong-ruot:a16"
+     ]
+    },
+    {
+     "t": "Biểu hiện nổi bật?",
+     "c": [
+      "nhiem-ky-sinh-trung-duong-ruot:a9",
+      "nhiem-ky-sinh-trung-duong-ruot:a10",
+      "nhiem-ky-sinh-trung-duong-ruot:a11",
+      "nhiem-ky-sinh-trung-duong-ruot:a12"
+     ],
+     "if": [
+      {
+       "a": "Ngứa hậu môn về đêm, khó ngủ",
+       "then": [
+        {
+         "t": "Giun kim: dán băng keo vùng hậu môn buổi sáng",
+         "c": [
+          "nhiem-ky-sinh-trung-duong-ruot:a9",
+          "nhiem-ky-sinh-trung-duong-ruot:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thiếu máu, mệt mỏi",
+       "then": [
+        {
+         "t": "Giun móc",
+         "c": [
+          "nhiem-ky-sinh-trung-duong-ruot:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chảy máu, sa trực tràng",
+       "then": [
+        {
+         "t": "Giun tóc",
+         "c": [
+          "nhiem-ky-sinh-trung-duong-ruot:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mày đay tái phát ở mông, cổ tay",
+       "then": [
+        {
+         "t": "Giun lươn",
+         "c": [
+          "nhiem-ky-sinh-trung-duong-ruot:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ho đờm lẫn máu, sốt",
+       "then": [
+        {
+         "t": "Hội chứng Loeffler",
+         "c": [
+          "nhiem-ky-sinh-trung-duong-ruot:vn8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

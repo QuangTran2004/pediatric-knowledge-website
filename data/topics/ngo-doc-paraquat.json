@@ -498,7 +498,210 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế độc của paraquat",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống nhầm paraquat",
+     "c": [
+      "ngo-doc-paraquat:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tác dụng ăn mòn",
+     "c": [
+      "ngo-doc-paraquat:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Sinh gốc tự do, hủy hoại tế bào",
+     "c": [
+      "ngo-doc-paraquat:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Thở oxy",
+     "c": [
+      "ngo-doc-paraquat:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Đau rát, loét miệng, họng, thực quản",
+     "c": [
+      "ngo-doc-paraquat:a5",
+      "ngo-doc-paraquat:vn11"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tổn thương phổi",
+     "c": [
+      "ngo-doc-paraquat:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Suy thận sớm: giảm thải trừ",
+     "c": [
+      "ngo-doc-paraquat:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Tổn thương gan, tim",
+     "c": [
+      "ngo-doc-paraquat:a3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Khó thở, phù phổi, tràn khí màng phổi",
+     "c": [
+      "ngo-doc-paraquat:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Xơ phổi tiến triển, suy hô hấp",
+     "c": [
+      "ngo-doc-paraquat:a19"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "c",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Chẩn đoán ngộ độc paraquat",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có hai trong ba: bệnh sử uống, loét lưỡi – họng, xét nghiệm dương tính?",
+     "c": [
+      "ngo-doc-paraquat:a8"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Ngộ độc paraquat",
+         "c": [
+          "ngo-doc-paraquat:a8"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Dithionit nước tiểu chuyển xanh lam; dương tính sau 6 giờ",
+         "c": [
+          "ngo-doc-paraquat:vn40",
+          "ngo-doc-paraquat:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Suy thận sớm khiến ngộ độc nặng thêm",
+     "c": [
+      "ngo-doc-paraquat:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "X-quang, cắt lớp vi tính tìm xơ phổi",
+     "c": [
+      "ngo-doc-paraquat:a10"
+     ]
+    },
+    {
+     "t": "Phân biệt bỏng acid, kiềm, glyphosat, nereistoxin",
+     "c": [
+      "ngo-doc-paraquat:a11"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

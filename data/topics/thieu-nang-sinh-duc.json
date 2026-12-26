@@ -239,6 +239,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-nang-sinh-duc:f5",
+   "section": "pathophysiology",
+   "text": "Dưới đồi tiết GnRH, tuyến yên tiết LH",
+   "doc": "pmid-30422528",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-nang-sinh-duc:f6",
+   "section": "pathophysiology",
+   "text": "LH thấp hoặc bình thường, testosteron thấp",
+   "doc": "pmid-30422528",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-nang-sinh-duc:f7",
+   "section": "pathophysiology",
+   "text": "LH cao, testosteron thấp",
+   "doc": "pmid-30422528",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-nang-sinh-duc:a3",
    "section": "pathophysiology",
    "text": "LH gắn vào thụ thể trên tế bào Leydig, kích hoạt các protein giúp chuyển cholesterol thành hormon steroid.",
@@ -445,7 +469,189 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục dưới đồi – tuyến yên – tinh hoàn",
+   "for": "Trẻ trai",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "organ",
+     "t": "Dưới đồi tiết GnRH, tuyến yên tiết LH",
+     "c": [
+      "thieu-nang-sinh-duc:f5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "LH gắn vào tế bào Leydig",
+     "c": [
+      "thieu-nang-sinh-duc:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Chuyển cholesterol thành testosteron",
+     "c": [
+      "thieu-nang-sinh-duc:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Thứ phát: hội chứng Kallmann, u, xạ trị thần kinh trung ương",
+     "c": [
+      "thieu-nang-sinh-duc:a9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Nguyên phát: hội chứng Klinefelter, tinh hoàn ẩn, viêm tinh hoàn do quai bị",
+     "c": [
+      "thieu-nang-sinh-duc:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "LH thấp hoặc bình thường, testosteron thấp",
+     "c": [
+      "thieu-nang-sinh-duc:f6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "LH cao, testosteron thấp",
+     "c": [
+      "thieu-nang-sinh-duc:f7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Dương vật nhỏ, tinh hoàn không xuống, dậy thì chậm",
+     "c": [
+      "thieu-nang-sinh-duc:a11",
+      "thieu-nang-sinh-duc:a12"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Vô sinh, vú to",
+     "c": [
+      "thieu-nang-sinh-duc:a6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "a",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Gây dậy thì",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giới?",
+     "c": [
+      "thieu-nang-sinh-duc:a18",
+      "thieu-nang-sinh-duc:a20"
+     ],
+     "if": [
+      {
+       "a": "Trai",
+       "then": [
+        {
+         "t": "Testosteron khởi đầu sau 12–14 tuổi",
+         "c": [
+          "thieu-nang-sinh-duc:a18"
+         ]
+        },
+        {
+         "t": "Tinh hoàn to lên trong khi dùng thuốc: gợi ý dậy thì tự nhiên",
+         "c": [
+          "thieu-nang-sinh-duc:a21"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Gái",
+       "then": [
+        {
+         "t": "Estrogen liều thấp từ khoảng 13 tuổi, tăng dần",
+         "c": [
+          "thieu-nang-sinh-duc:a20"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không dùng liều cao ngay từ đầu: tuổi xương tăng nhanh",
+     "c": [
+      "thieu-nang-sinh-duc:a19"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -246,6 +246,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "suy-giap-bam-sinh:f7",
+   "section": "pathophysiology",
+   "text": "Dưới đồi tiết TRH",
+   "doc": "pmid-30137821",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-giap-bam-sinh:f8",
+   "section": "pathophysiology",
+   "text": "Tuyến yên tiết TSH",
+   "doc": "pmid-30137821",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-giap-bam-sinh:f9",
+   "section": "pathophysiology",
+   "text": "Tuyến giáp tạo T4, T3",
+   "doc": "pmid-30137821",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "suy-giap-bam-sinh:a8",
    "section": "clinical",
    "text": "Đa số trẻ có rất ít hoặc không có biểu hiện khi mới sinh vì còn thyroxin của mẹ truyền sang.",
@@ -325,6 +349,30 @@
    "section": "etiology",
    "text": "Trẻ sơ sinh tiếp xúc nhiều iod (thuốc sát khuẩn, thuốc cản quang) có thể bị suy giáp tạm thời.",
    "warning": true,
+   "doc": "pmid-32644339",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-giap-bam-sinh:f10",
+   "section": "pathophysiology",
+   "text": "Loạn sản tuyến giáp: không có, lạc chỗ, thiểu sản",
+   "doc": "pmid-32644339",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-giap-bam-sinh:f12",
+   "section": "pathophysiology",
+   "text": "Suy giáp trung ương",
+   "doc": "pmid-32644339",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "suy-giap-bam-sinh:f13",
+   "section": "pathophysiology",
+   "text": "Suy giáp thoáng qua do thuốc kháng giáp, kháng thể của mẹ qua rau thai, thiếu hoặc thừa iod",
    "doc": "pmid-32644339",
    "locator": "Etiology",
    "status": "SOURCE_CHECKED"
@@ -568,7 +616,281 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục dưới đồi – tuyến yên – tuyến giáp trong suy giáp bẩm sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cell",
+     "t": "Dưới đồi tiết TRH",
+     "c": [
+      "suy-giap-bam-sinh:f7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tuyến yên tiết TSH",
+     "c": [
+      "suy-giap-bam-sinh:f8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tuyến giáp tạo T4, T3",
+     "c": [
+      "suy-giap-bam-sinh:f9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cause",
+     "t": "Loạn sản tuyến giáp: không có, lạc chỗ, thiểu sản",
+     "c": [
+      "suy-giap-bam-sinh:f10"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Rối loạn tổng hợp hormon",
+     "c": [
+      "suy-giap-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Thừa iod, thuốc kháng giáp, kháng thể từ mẹ (thoáng qua)",
+     "c": [
+      "suy-giap-bam-sinh:a4",
+      "suy-giap-bam-sinh:f13"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cause",
+     "t": "Suy giáp trung ương",
+     "c": [
+      "suy-giap-bam-sinh:f12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "T4, T3 giảm",
+     "c": [
+      "suy-giap-bam-sinh:a5"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "TSH tăng ở thể tiên phát; thấp hoặc bình thường thấp ở thể trung ương",
+     "c": [
+      "suy-giap-bam-sinh:a5",
+      "suy-giap-bam-sinh:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "cause",
+     "t": "Còn thyroxin của mẹ truyền sang",
+     "c": [
+      "suy-giap-bam-sinh:a8"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "sign",
+     "t": "Li bì, bú kém, vàng da kéo dài, táo bón, thóp rộng",
+     "c": [
+      "suy-giap-bam-sinh:a9"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "sign",
+     "t": "Khi mới sinh ít hoặc không có biểu hiện",
+     "c": [
+      "suy-giap-bam-sinh:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "up"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "e",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "f",
+     "to": "c",
+     "how": "down"
+    },
+    {
+     "from": "g",
+     "to": "b",
+     "how": "down"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "b",
+     "how": "down",
+     "back": true
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "m",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ sàng lọc tới chẩn đoán suy giáp bẩm sinh",
+   "for": "Trẻ sơ sinh, nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sàng lọc sơ sinh: TSH trên thẻ thấm máu khô",
+     "c": [
+      "suy-giap-bam-sinh:vnl1_47"
+     ]
+    },
+    {
+     "t": "Lấy mẫu trong 24 giờ đầu?",
+     "c": [
+      "suy-giap-bam-sinh:a10"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "TSH có thể tăng sinh lý",
+         "c": [
+          "suy-giap-bam-sinh:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đẻ dưới 32 tuần, song thai truyền máu, hội chứng Down: sàng lọc lần 2",
+         "c": [
+          "suy-giap-bam-sinh:vnl1_30_31_33"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có dấu hiệu gợi ý?",
+     "c": [
+      "suy-giap-bam-sinh:a9",
+      "suy-giap-bam-sinh:vnie_75_77"
+     ],
+     "if": [
+      {
+       "a": "Từ 4 điểm trở lên trên bảng điểm lâm sàng",
+       "c": [
+        "suy-giap-bam-sinh:vnie_75_77"
+       ],
+       "then": [
+        {
+         "t": "Nghi ngờ suy giáp bẩm sinh",
+         "c": [
+          "suy-giap-bam-sinh:vnie_75_77"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Vàng da trên 1 tháng, không có nguyên nhân gan mật",
+       "c": [
+        "suy-giap-bam-sinh:vn9"
+       ],
+       "then": [
+        {
+         "t": "Nên nghĩ đến suy giáp bẩm sinh",
+         "c": [
+          "suy-giap-bam-sinh:vn9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Ít hoặc không có biểu hiện",
+       "c": [
+        "suy-giap-bam-sinh:a8"
+       ],
+       "then": [
+        {
+         "t": "Hay gặp lúc mới sinh vì còn thyroxin của mẹ",
+         "c": [
+          "suy-giap-bam-sinh:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Định lượng TSH, T4/FT4, T3/FT3; siêu âm, xạ hình khi có chỉ định",
+     "c": [
+      "suy-giap-bam-sinh:vnl1_107"
+     ]
+    },
+    {
+     "t": "Chẩn đoán ngay: điều trị chậm có thể gây tổn thương thần kinh không hồi phục",
+     "c": [
+      "suy-giap-bam-sinh:ab43391"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

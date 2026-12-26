@@ -174,6 +174,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-mieng-do-herpes:f8",
+   "section": "pathophysiology",
+   "text": "Virus nhân lên trong tế bào biểu mô, làm tan tế bào",
+   "doc": "pmid-30252324",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mieng-do-herpes:f9",
+   "section": "pathophysiology",
+   "text": "Mụn nước vỡ thành vết loét đau ở lợi, niêm mạc miệng, môi",
+   "doc": "pmid-30252324",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mieng-do-herpes:f10",
+   "section": "pathophysiology",
+   "text": "Vào đầu tận thần kinh cảm giác, đi ngược về hạch",
+   "doc": "pmid-30252324",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mieng-do-herpes:f11",
+   "section": "pathophysiology",
+   "text": "Tiềm ẩn trong hạch sinh ba",
+   "doc": "pmid-30252324",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mieng-do-herpes:f12",
+   "section": "pathophysiology",
+   "text": "Stress, sốt, tia UV, chấn thương, suy giảm miễn dịch",
+   "doc": "pmid-30252324",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mieng-do-herpes:f13",
+   "section": "pathophysiology",
+   "text": "Tái hoạt động, virus trở lại da và niêm mạc",
+   "doc": "pmid-30252324",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-mieng-do-herpes:f14",
+   "section": "pathophysiology",
+   "text": "Herpes môi",
+   "doc": "pmid-30252324",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-mieng-do-herpes:a3",
    "section": "pathophysiology",
    "text": "Virus có khả năng xâm nhập thần kinh, tiềm ẩn trong hạch cảm giác và tái hoạt động.",
@@ -356,7 +412,197 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nhiễm lần đầu, tiềm ẩn và tái hoạt động của HSV-1",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiếp xúc với tổn thương hoặc nước bọt có HSV-1",
+     "c": [
+      "viem-mieng-do-herpes:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Virus nhân lên trong tế bào biểu mô, làm tan tế bào",
+     "c": [
+      "viem-mieng-do-herpes:f8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Mụn nước vỡ thành vết loét đau ở lợi, niêm mạc miệng, môi",
+     "c": [
+      "viem-mieng-do-herpes:f9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "outcome",
+     "t": "Mất nước",
+     "c": [
+      "viem-mieng-do-herpes:a12"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Vào đầu tận thần kinh cảm giác, đi ngược về hạch",
+     "c": [
+      "viem-mieng-do-herpes:f10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Tiềm ẩn trong hạch sinh ba",
+     "c": [
+      "viem-mieng-do-herpes:f11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cause",
+     "t": "Stress, sốt, tia UV, chấn thương, suy giảm miễn dịch",
+     "c": [
+      "viem-mieng-do-herpes:f12"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cell",
+     "t": "Tái hoạt động, virus trở lại da và niêm mạc",
+     "c": [
+      "viem-mieng-do-herpes:f13"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Herpes môi",
+     "c": [
+      "viem-mieng-do-herpes:f14"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Viêm màng não, chàm dạng herpes",
+     "c": [
+      "viem-mieng-do-herpes:f6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ loét miệng, viêm lợi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mụn nước thành cụm, vết trợt đa cung, viêm lợi viền cấp",
+     "c": [
+      "viem-mieng-do-herpes:f2",
+      "viem-mieng-do-herpes:a6"
+     ]
+    },
+    {
+     "t": "Không điển hình, nặng hoặc suy giảm miễn dịch?",
+     "c": [
+      "viem-mieng-do-herpes:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "PCR",
+         "c": [
+          "viem-mieng-do-herpes:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Chẩn đoán lâm sàng",
+         "c": [
+          "viem-mieng-do-herpes:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh lidocain dạng nhớt ở trẻ nhỏ; tránh aspirin",
+     "c": [
+      "viem-mieng-do-herpes:a10"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

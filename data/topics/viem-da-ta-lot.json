@@ -108,6 +108,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-da-ta-lot:f1",
+   "section": "pathophysiology",
+   "text": "Phân, nước tiểu, chất tẩy",
+   "doc": "pmid-32644493",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-da-ta-lot:f2",
+   "section": "pathophysiology",
+   "text": "Candida albicans gây bệnh hoặc bội nhiễm",
+   "doc": "pmid-32644493",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-da-ta-lot:a2",
    "section": "pathophysiology",
    "text": "Da ẩm do mang tã, tăng ma sát và bị mủn nên dễ tổn thương.",
@@ -209,5 +225,193 @@
    "to": 475
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ẩm, ma sát và chất kích ứng trong vùng tã",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mang tã lâu: da ẩm",
+     "c": [
+      "viem-da-ta-lot:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Phân, nước tiểu, chất tẩy",
+     "c": [
+      "viem-da-ta-lot:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Tăng ma sát, da bị mủn",
+     "c": [
+      "viem-da-ta-lot:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Da dễ tổn thương, viêm",
+     "c": [
+      "viem-da-ta-lot:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Candida albicans gây bệnh hoặc bội nhiễm",
+     "c": [
+      "viem-da-ta-lot:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đi ngoài nhiều, sau đó vùng mang tã đỏ",
+     "c": [
+      "viem-da-ta-lot:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Bội nhiễm nấm hoặc vi khuẩn",
+     "c": [
+      "viem-da-ta-lot:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Tiếp cận và xử trí viêm da vùng tã",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi cách vệ sinh, số lần thay tã, loại tã, chất bôi",
+     "c": [
+      "viem-da-ta-lot:a3"
+     ]
+    },
+    {
+     "t": "Chẩn đoán lâm sàng, không cần xét nghiệm",
+     "c": [
+      "viem-da-ta-lot:a5"
+     ]
+    },
+    {
+     "t": "Nghi Candida albicans?",
+     "c": [
+      "viem-da-ta-lot:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có thể soi tươi với KOH",
+         "c": [
+          "viem-da-ta-lot:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Rửa bằng nước và chất làm sạch không xà phòng",
+         "c": [
+          "viem-da-ta-lot:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bôi kem kẽm oxid hoặc petrolatum sau mỗi lần thay tã",
+     "c": [
+      "viem-da-ta-lot:vc46"
+     ]
+    },
+    {
+     "t": "Đỡ?",
+     "c": [
+      "viem-da-ta-lot:rknap1"
+     ],
+     "if": [
+      {
+       "a": "Đỡ",
+       "then": [
+        {
+         "t": "Phòng tái phát",
+         "c": [
+          "viem-da-ta-lot:a8"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không đỡ",
+       "then": [
+        {
+         "t": "Tìm nguyên nhân khác",
+         "c": [
+          "viem-da-ta-lot:rknap1"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

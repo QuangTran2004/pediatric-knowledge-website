@@ -159,6 +159,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bai-nao:f1",
+   "section": "pathophysiology",
+   "text": "Quanh sinh: thiếu oxy – thiếu máu, nhiễm khuẩn thần kinh trung ương",
+   "doc": "pmid-30844174",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bai-nao:f2",
+   "section": "pathophysiology",
+   "text": "Đẻ non: nhuyễn chất trắng quanh não thất, chảy máu trong não thất",
+   "doc": "pmid-30844174",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bai-nao:a5",
    "section": "pathophysiology",
    "text": "Tổn thương não là tổn thương tĩnh, không tiến triển, xảy ra trước, trong hoặc sau sinh; mức độ và kiểu rối loạn vận động thay đổi theo nguyên nhân.",
@@ -358,7 +374,240 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tổn thương não không tiến triển và hậu quả",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Trước sinh: dị tật não, nhiễm trùng, đột quỵ bào thai",
+     "c": [
+      "bai-nao:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Quanh sinh: thiếu oxy – thiếu máu, nhiễm khuẩn thần kinh trung ương",
+     "c": [
+      "bai-nao:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Đẻ non: nhuyễn chất trắng quanh não thất, chảy máu trong não thất",
+     "c": [
+      "bai-nao:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tổn thương não tĩnh, không tiến triển",
+     "c": [
+      "bai-nao:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Chậm phát triển vận động",
+     "c": [
+      "bai-nao:a6"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Kiểu rối loạn vận động tùy nguyên nhân và mức độ",
+     "c": [
+      "bai-nao:a5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Đau ở 50–75%, khuyết tật trí tuệ 50%, động kinh 25–45%",
+     "c": [
+      "bai-nao:a14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi bại não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỏi tiền sử trước sinh, khi sinh, quá trình phát triển",
+     "c": [
+      "bai-nao:a8"
+     ]
+    },
+    {
+     "t": "Trẻ có thoái lui phát triển?",
+     "c": [
+      "bai-nao:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không phù hợp với bại não: tìm bệnh thoái hóa thần kinh, chuyển hóa, tủy sống",
+         "c": [
+          "bai-nao:a7",
+          "bai-nao:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trẻ dưới 5 tháng?",
+         "c": [
+          "bai-nao:a9"
+         ],
+         "if": [
+          {
+           "a": "Phải",
+           "then": [
+            {
+             "t": "Quan sát vận động tự phát khi nằm ngửa",
+             "c": [
+              "bai-nao:a9"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Chậm phát triển vận động là dấu hiệu hay gặp",
+             "c": [
+              "bai-nao:a6"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Cộng hưởng từ não, độ nhạy 86–89%",
+     "c": [
+      "bai-nao:a10"
+     ]
+    },
+    {
+     "t": "Tìm nguyên nhân và loại trừ bệnh tiến triển",
+     "c": [
+      "bai-nao:rkcer0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "can-thiep",
+   "kind": "TREATMENT",
+   "title": "Can thiệp và theo dõi trẻ bại não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Can thiệp sớm, mục tiêu chức năng do gia đình và nhóm điều trị cùng đặt",
+     "c": [
+      "bai-nao:rkcer1",
+      "bai-nao:a12"
+     ]
+    },
+    {
+     "t": "Trẻ kích thích, thay đổi vận động hoặc giao tiếp?",
+     "c": [
+      "bai-nao:rkcer02"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khám từ đầu đến chân: có thể do đau chưa được điều trị",
+         "c": [
+          "bai-nao:rkcer02"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Khám định kỳ tìm biến chứng",
+         "c": [
+          "bai-nao:rkcer3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thuốc cho rối loạn trương lực cơ, đau, động kinh, chảy nước dãi",
+     "c": [
+      "bai-nao:a13"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

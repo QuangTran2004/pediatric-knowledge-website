@@ -450,6 +450,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "giam-tieu-cau-mien-dich:f2",
+   "section": "pathophysiology",
+   "text": "Bệnh tự miễn: mất dung nạp ngoại vi",
+   "doc": "pmid-32965953",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:f3",
+   "section": "pathophysiology",
+   "text": "Tế bào T gây độc tấn công mẫu tiểu cầu trong tủy",
+   "doc": "pmid-32965953",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "giam-tieu-cau-mien-dich:f4",
+   "section": "pathophysiology",
+   "text": "Giảm số lượng tiểu cầu; bạch cầu, hồng cầu bình thường",
+   "doc": "pmid-32965953",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "giam-tieu-cau-mien-dich:a4",
    "section": "pathophysiology",
    "text": "Kháng thể tạo ra để chống virus phản ứng chéo với kháng nguyên trên tiểu cầu bình thường do giống nhau về cấu trúc phân tử.",
@@ -961,7 +985,224 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của giảm tiểu cầu miễn dịch",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm virus trước đó, thường trong vòng một tháng",
+     "c": [
+      "giam-tieu-cau-mien-dich:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Bệnh tự miễn: mất dung nạp ngoại vi",
+     "c": [
+      "giam-tieu-cau-mien-dich:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Kháng thể chống virus phản ứng chéo với tiểu cầu",
+     "c": [
+      "giam-tieu-cau-mien-dich:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tự kháng thể IgG gắn glycoprotein IIb/IIIa của tiểu cầu",
+     "c": [
+      "giam-tieu-cau-mien-dich:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tế bào T gây độc tấn công mẫu tiểu cầu trong tủy",
+     "c": [
+      "giam-tieu-cau-mien-dich:f3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm số lượng tiểu cầu; bạch cầu, hồng cầu bình thường",
+     "c": [
+      "giam-tieu-cau-mien-dich:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chấm, nốt, mảng xuất huyết, chảy máu mũi",
+     "c": [
+      "giam-tieu-cau-mien-dich:sign.byt",
+      "giam-tieu-cau-mien-dich:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Xuất huyết nội sọ, dưới 1%",
+     "c": [
+      "giam-tieu-cau-mien-dich:ich.rch"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "maybe"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ xuất huyết dưới da, tiểu cầu giảm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xuất huyết dưới da tự nhiên, trẻ trông khỏe mạnh",
+     "c": [
+      "giam-tieu-cau-mien-dich:sign.byt",
+      "giam-tieu-cau-mien-dich:a7"
+     ]
+    },
+    {
+     "t": "Công thức máu và phết máu",
+     "c": [
+      "giam-tieu-cau-mien-dich:lab.rch"
+     ]
+    },
+    {
+     "t": "Đau xương, đi khập khiễng, sụt cân, vàng da, sốt, viêm khớp hoặc nhiễm trùng tái diễn?",
+     "c": [
+      "giam-tieu-cau-mien-dich:red.rch"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Gợi ý chẩn đoán khác, trong đó phải loại trừ bạch cầu cấp dòng lympho",
+         "c": [
+          "giam-tieu-cau-mien-dich:red.rch",
+          "giam-tieu-cau-mien-dich:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiểu cầu dưới 100 G/L, phần còn lại của công thức và phết máu bình thường?",
+         "c": [
+          "giam-tieu-cau-mien-dich:crit.rch"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Giảm tiểu cầu miễn dịch; không cần sinh thiết tủy ở ca điển hình",
+             "c": [
+              "giam-tieu-cau-mien-dich:crit.rch",
+              "giam-tieu-cau-mien-dich:a10"
+             ],
+             "list": [
+              {
+               "t": "Mới: 3 tháng đầu",
+               "c": [
+                "giam-tieu-cau-mien-dich:phase.byt"
+               ]
+              },
+              {
+               "t": "Dai dẳng: 3–12 tháng",
+               "c": [
+                "giam-tieu-cau-mien-dich:phase.byt"
+               ]
+              },
+              {
+               "t": "Mạn tính: trên 12 tháng",
+               "c": [
+                "giam-tieu-cau-mien-dich:phase.byt"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Đây là chẩn đoán loại trừ: tìm nguyên nhân khác",
+             "c": [
+              "giam-tieu-cau-mien-dich:crit.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ sơ sinh: nghĩ tới kháng thể kháng tiểu cầu của mẹ và nhiễm khuẩn huyết",
+     "c": [
+      "giam-tieu-cau-mien-dich:a12"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

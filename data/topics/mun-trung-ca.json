@@ -115,6 +115,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "mun-trung-ca:f1",
+   "section": "pathophysiology",
+   "text": "Tăng tiết bã, sừng hóa nang lông",
+   "doc": "pmid-29083670",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mun-trung-ca:f2",
+   "section": "pathophysiology",
+   "text": "Nhân đóng (đầu trắng), nhân mở (đầu đen)",
+   "doc": "pmid-29083670",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mun-trung-ca:f3",
+   "section": "pathophysiology",
+   "text": "Cutibacterium acnes và đáp ứng miễn dịch",
+   "doc": "pmid-29083670",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mun-trung-ca:f4",
+   "section": "pathophysiology",
+   "text": "Sẩn, mụn mủ viêm",
+   "doc": "pmid-29083670",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mun-trung-ca:f5",
+   "section": "pathophysiology",
+   "text": "Nang lông vỡ, vi khuẩn, keratin, lipid tràn vào trung bì",
+   "doc": "pmid-29083670",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "mun-trung-ca:f6",
+   "section": "pathophysiology",
+   "text": "Nốt",
+   "doc": "pmid-29083670",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "mun-trung-ca:a5",
    "section": "pathophysiology",
    "text": "Ba yếu tố tương tác là kích thích tuyến bã, rối loạn hệ vi sinh vật nang lông và đáp ứng miễn dịch.",
@@ -252,5 +300,131 @@
    "to": 442
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ vi nhân mụn tới mụn viêm",
+   "for": "Vị thành niên",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tuyến bã nhạy cảm quá mức với androgen",
+     "c": [
+      "mun-trung-ca:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Tăng tiết bã, sừng hóa nang lông",
+     "c": [
+      "mun-trung-ca:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Vi nhân mụn: tổn thương đầu tiên",
+     "c": [
+      "mun-trung-ca:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Nhân đóng (đầu trắng), nhân mở (đầu đen)",
+     "c": [
+      "mun-trung-ca:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Cutibacterium acnes và đáp ứng miễn dịch",
+     "c": [
+      "mun-trung-ca:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Sẩn, mụn mủ viêm",
+     "c": [
+      "mun-trung-ca:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Nang lông vỡ, vi khuẩn, keratin, lipid tràn vào trung bì",
+     "c": [
+      "mun-trung-ca:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nốt",
+     "c": [
+      "mun-trung-ca:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "cause",
+     "t": "Sữa, chế độ ăn có tải đường huyết cao",
+     "c": [
+      "mun-trung-ca:a4"
+     ],
+     "guess": true
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "b",
+     "how": "maybe"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

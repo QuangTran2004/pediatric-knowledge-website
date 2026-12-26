@@ -456,7 +456,69 @@
      ]
     }
    ]
+  },
+  {
+   "id": "phan-loai",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra loại phản ứng dị ứng sau tiêm vắc xin",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "note": "Test da với vắc xin chưa được chuẩn hóa, giá trị hạn chế.",
+   "flow": [
+    {
+     "t": "Hỏi thời gian khởi phát, loại tổn thương, tại chỗ hay toàn thân",
+     "c": [
+      "phan-ung-sau-tiem-chung:a6"
+     ]
+    },
+    {
+     "t": "Phản ứng xuất hiện khi nào?",
+     "c": [
+      "phan-ung-sau-tiem-chung:vnd9_15",
+      "phan-ung-sau-tiem-chung:a5"
+     ],
+     "if": [
+      {
+       "a": "Trong vòng 4 giờ, có mày đay, phù Quincke hoặc khó thở",
+       "c": [
+        "phan-ung-sau-tiem-chung:vnd9_15",
+        "phan-ung-sau-tiem-chung:a3"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới phản vệ; nặng có thể hạ huyết áp, tim nhanh, ngừng tim",
+         "c": [
+          "phan-ung-sau-tiem-chung:vnd9_15",
+          "phan-ung-sau-tiem-chung:a4"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Cần tiêm tiếp: test lẩy da hoặc IgE đặc hiệu với vắc xin và thành phần",
+         "c": [
+          "phan-ung-sau-tiem-chung:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sau 2–8 giờ đến 2 ngày",
+       "c": [
+        "phan-ung-sau-tiem-chung:a5"
+       ],
+       "then": [
+        {
+         "t": "Quá mẫn chậm, thường là chàm tại chỗ",
+         "c": [
+          "phan-ung-sau-tiem-chung:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

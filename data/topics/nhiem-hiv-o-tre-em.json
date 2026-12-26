@@ -232,6 +232,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-hiv-o-tre-em:f1",
+   "section": "pathophysiology",
+   "text": "Hòa màng, đưa vỏ lõi vào tế bào",
+   "doc": "pmid-30521281",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-hiv-o-tre-em:f2",
+   "section": "pathophysiology",
+   "text": "Nhiễm trùng cơ hội, AIDS",
+   "doc": "pmid-30521281",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-hiv-o-tre-em:a4",
    "section": "pathophysiology",
    "text": "Virus chủ yếu tấn công tế bào có thụ thể CD4 cùng đồng thụ thể CCR5 và CXCR4.",
@@ -480,7 +496,202 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của nhiễm HIV",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đa số trẻ sơ sinh nhiễm từ mẹ",
+     "c": [
+      "nhiem-hiv-o-tre-em:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Virus gắn CD4 và đồng thụ thể CCR5, CXCR4",
+     "c": [
+      "nhiem-hiv-o-tre-em:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hòa màng, đưa vỏ lõi vào tế bào",
+     "c": [
+      "nhiem-hiv-o-tre-em:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Phiên mã ngược ARN thành ADN",
+     "c": [
+      "nhiem-hiv-o-tre-em:a5"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Gắn vào ADN của tế bào: nhiễm suốt đời",
+     "c": [
+      "nhiem-hiv-o-tre-em:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Nhũ nhi có tải lượng virus cao",
+     "c": [
+      "nhiem-hiv-o-tre-em:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Mất dần tế bào T CD4+",
+     "c": [
+      "nhiem-hiv-o-tre-em:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Những tháng đầu có thể không có triệu chứng",
+     "c": [
+      "nhiem-hiv-o-tre-em:a8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Suy giảm miễn dịch nặng",
+     "c": [
+      "nhiem-hiv-o-tre-em:a6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Nhiễm trùng cơ hội, AIDS",
+     "c": [
+      "nhiem-hiv-o-tre-em:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "up"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Chọn phác đồ ARV theo tuổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sơ sinh phơi nhiễm: dự phòng tốt nhất trong 6 giờ đầu",
+     "c": [
+      "nhiem-hiv-o-tre-em:a13"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tuổi?",
+     "c": [
+      "nhiem-hiv-o-tre-em:vnh2_27",
+      "nhiem-hiv-o-tre-em:vnh2_26"
+     ],
+     "if": [
+      {
+       "a": "Dưới 4 tuần tuổi",
+       "then": [
+        {
+         "t": "AZT (hoặc ABC) + 3TC + RAL",
+         "c": [
+          "nhiem-hiv-o-tre-em:vnh2_27"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 4 tuần đến dưới 10 tuổi",
+       "then": [
+        {
+         "t": "ABC + 3TC + DTG",
+         "c": [
+          "nhiem-hiv-o-tre-em:vnh2_26"
+         ]
+        },
+        {
+         "t": "Dolutegravir chỉ dùng khi nặng từ 3 kg",
+         "c": [
+          "nhiem-hiv-o-tre-em:vnh2_31"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị sớm giảm nhiễm trùng cơ hội",
+     "c": [
+      "nhiem-hiv-o-tre-em:a12"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

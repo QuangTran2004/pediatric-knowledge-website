@@ -136,6 +136,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-methanol:f1",
+   "section": "pathophysiology",
+   "text": "Alcohol dehydrogenase: methanol thành formaldehyd",
+   "doc": "pmid-29489213",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:f2",
+   "section": "pathophysiology",
+   "text": "Aldehyd dehydrogenase: formaldehyd thành acid formic",
+   "doc": "pmid-29489213",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-methanol:f3",
+   "section": "pathophysiology",
+   "text": "Acid formic khó thải trừ, tích lũy",
+   "doc": "pmid-29489213",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-methanol:a3",
    "section": "pathophysiology",
    "text": "Methanol được hấp thu nhanh qua đường tiêu hóa.",
@@ -477,5 +501,253 @@
    "to": 189
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Methanol được chuyển thành acid formic",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống nhầm, hấp thu nhanh qua tiêu hóa",
+     "c": [
+      "ngo-doc-methanol:a2",
+      "ngo-doc-methanol:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Alcohol dehydrogenase: methanol thành formaldehyd",
+     "c": [
+      "ngo-doc-methanol:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Aldehyd dehydrogenase: formaldehyd thành acid formic",
+     "c": [
+      "ngo-doc-methanol:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Acid formic khó thải trừ, tích lũy",
+     "c": [
+      "ngo-doc-methanol:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Giai đoạn kín đáo: vài giờ đến 30 giờ đầu",
+     "c": [
+      "ngo-doc-methanol:vn8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Toan chuyển hóa",
+     "c": [
+      "ngo-doc-methanol:a11"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Giai đoạn ngộ độc rõ",
+     "c": [
+      "ngo-doc-methanol:vn8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Giảm thị lực vĩnh viễn, hôn mê, suy hô hấp, suy tuần hoàn",
+     "c": [
+      "ngo-doc-methanol:a11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi ngộ độc methanol",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giai đoạn kín đáo kéo dài vài giờ đến 30 giờ đầu; khám sớm thường không thấy gì",
+     "c": [
+      "ngo-doc-methanol:vn8",
+      "ngo-doc-methanol:a5"
+     ]
+    },
+    {
+     "t": "Xét nghiệm?",
+     "c": [
+      "ngo-doc-methanol:a6"
+     ],
+     "if": [
+      {
+       "a": "Chỉ tăng khoảng trống áp lực thẩm thấu",
+       "then": [
+        {
+         "t": "Vẫn có thể là ngộ độc methanol",
+         "c": [
+          "ngo-doc-methanol:a6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Toan chuyển hóa tăng khoảng trống anion",
+       "then": [
+        {
+         "t": "Kèm tổn thương cơ quan",
+         "c": [
+          "ngo-doc-methanol:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Soi đáy mắt: phù gai thị, xuất tiết võng mạc",
+     "c": [
+      "ngo-doc-methanol:vn36"
+     ]
+    },
+    {
+     "t": "Phân biệt nguyên nhân khác gây toan chuyển hóa, rượu độc khác",
+     "c": [
+      "ngo-doc-methanol:a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Giải độc methanol",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có fomepizol?",
+     "c": [
+      "ngo-doc-methanol:a9",
+      "ngo-doc-methanol:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Fomepizol: thuốc giải độc được chọn khi đến sớm",
+         "c": [
+          "ngo-doc-methanol:a9"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ethanol, giữ nồng độ máu ít nhất 100 mg/dL",
+         "c": [
+          "ngo-doc-methanol:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có bằng chứng ngộ độc rõ?",
+     "c": [
+      "ngo-doc-methanol:vn50"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Lọc máu sớm",
+         "c": [
+          "ngo-doc-methanol:vn50"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Theo dõi xét nghiệm sát",
+         "c": [
+          "ngo-doc-methanol:ab921356"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

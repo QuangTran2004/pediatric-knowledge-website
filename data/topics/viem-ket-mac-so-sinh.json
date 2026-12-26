@@ -129,6 +129,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-ket-mac-so-sinh:f1",
+   "section": "pathophysiology",
+   "text": "Lậu cầu bám nhanh và xâm nhập biểu mô",
+   "doc": "pmid-31855399",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac-so-sinh:f2",
+   "section": "pathophysiology",
+   "text": "Chlamydia vào tế bào, nhân lên trong thể vùi",
+   "doc": "pmid-31855399",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac-so-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Bạch cầu trung tính, mủ đặc, hoại tử biểu mô",
+   "doc": "pmid-31855399",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ket-mac-so-sinh:f4",
+   "section": "pathophysiology",
+   "text": "Thủng giác mạc trong 24–48 giờ",
+   "doc": "pmid-31855399",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-ket-mac-so-sinh:a3",
    "section": "pathophysiology",
    "text": "Trẻ sơ sinh ít nước mắt, phản xạ chớp mắt chậm và kết mạc dễ thấm hơn.",
@@ -228,5 +260,229 @@
    "to": 482
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Mầm bệnh từ đường sinh dục của mẹ tới giác mạc",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tiếp xúc khi sinh thường",
+     "c": [
+      "viem-ket-mac-so-sinh:ab53992"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Ít nước mắt, chớp mắt chậm, kết mạc dễ thấm",
+     "c": [
+      "viem-ket-mac-so-sinh:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Lậu cầu bám nhanh và xâm nhập biểu mô",
+     "c": [
+      "viem-ket-mac-so-sinh:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Chlamydia vào tế bào, nhân lên trong thể vùi",
+     "c": [
+      "viem-ket-mac-so-sinh:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Bạch cầu trung tính, mủ đặc, hoại tử biểu mô",
+     "c": [
+      "viem-ket-mac-so-sinh:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Lậu cầu: trong 5 ngày đầu, mủ nhiều, vàng đặc",
+     "c": [
+      "viem-ket-mac-so-sinh:vn49_83"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chlamydia: sau 5–14 ngày",
+     "c": [
+      "viem-ket-mac-so-sinh:vn49_85"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Thủng giác mạc trong 24–48 giờ",
+     "c": [
+      "viem-ket-mac-so-sinh:f4"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Mù không hồi phục",
+     "c": [
+      "viem-ket-mac-so-sinh:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tìm nguyên nhân theo thời điểm khởi phát",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khởi phát khi nào?",
+     "c": [
+      "viem-ket-mac-so-sinh:vn49_83",
+      "viem-ket-mac-so-sinh:vn49_85",
+      "viem-ket-mac-so-sinh:vn49_88"
+     ],
+     "if": [
+      {
+       "a": "Trong 5 ngày đầu, mủ nhiều, vàng đặc",
+       "c": [
+        "viem-ket-mac-so-sinh:vn49_83"
+       ],
+       "then": [
+        {
+         "t": "Lậu cầu: nhập viện và điều trị ngay",
+         "c": [
+          "viem-ket-mac-so-sinh:vn49_83",
+          "viem-ket-mac-so-sinh:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Sau 5–14 ngày",
+       "c": [
+        "viem-ket-mac-so-sinh:vn49_85"
+       ],
+       "then": [
+        {
+         "t": "Chlamydia",
+         "c": [
+          "viem-ket-mac-so-sinh:vn49_85"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "1–2 tuần, mụn nước ở mí mắt",
+       "c": [
+        "viem-ket-mac-so-sinh:vn49_88"
+       ],
+       "then": [
+        {
+         "t": "Herpes simplex",
+         "c": [
+          "viem-ket-mac-so-sinh:vn49_88"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hỏi nhiễm trùng của mẹ khi mang thai",
+     "c": [
+      "viem-ket-mac-so-sinh:a4"
+     ]
+    },
+    {
+     "t": "Khám sinh hiển vi tìm tổn thương giác mạc",
+     "c": [
+      "viem-ket-mac-so-sinh:a5"
+     ]
+    },
+    {
+     "t": "Do vi khuẩn: luôn cần kháng sinh",
+     "c": [
+      "viem-ket-mac-so-sinh:a8"
+     ]
+    },
+    {
+     "t": "Không dùng ceftriaxon khi đang truyền dịch có calci",
+     "c": [
+      "viem-ket-mac-so-sinh:vn49_140"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

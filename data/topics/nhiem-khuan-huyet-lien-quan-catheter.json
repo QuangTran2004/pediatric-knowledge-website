@@ -324,7 +324,59 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ có catheter bị sốt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, rét run; trẻ nhỏ có thể chỉ rối loạn ý thức, tụt huyết áp",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a3",
+      "nhiem-khuan-huyet-lien-quan-catheter:a4"
+     ]
+    },
+    {
+     "t": "Cặp mẫu cấy máu: một từ catheter, một từ tĩnh mạch ngoại vi",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:a6"
+     ]
+    },
+    {
+     "t": "Rút catheter?",
+     "c": [
+      "nhiem-khuan-huyet-lien-quan-catheter:vn27"
+     ],
+     "if": [
+      {
+       "a": "Rút",
+       "then": [
+        {
+         "t": "Cấy đầu catheter ngay lúc rút",
+         "c": [
+          "nhiem-khuan-huyet-lien-quan-catheter:vn27"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chưa rút",
+       "then": [
+        {
+         "t": "Phân biệt nhiễm trùng chân catheter, viêm tĩnh mạch",
+         "c": [
+          "nhiem-khuan-huyet-lien-quan-catheter:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

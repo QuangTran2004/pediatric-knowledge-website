@@ -259,6 +259,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-ruot-hoai-tu:f1",
+   "section": "pathophysiology",
+   "text": "Thủng ruột",
+   "doc": "pmid-30020729",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-ruot-hoai-tu:f2",
+   "section": "pathophysiology",
+   "text": "Viêm phúc mạc",
+   "doc": "pmid-30020729",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-ruot-hoai-tu:a1",
    "section": "pathophysiology",
    "text": "Vi khuẩn xâm nhập thành ruột gây viêm và phá hủy tế bào.",
@@ -681,7 +697,190 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế viêm ruột hoại tử",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "note": "Vì sao vi khuẩn xâm nhập được thành ruột thì chưa rõ.",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đẻ non: đường tiêu hóa chưa trưởng thành",
+     "c": [
+      "viem-ruot-hoai-tu:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vi khuẩn xâm nhập thành ruột",
+     "c": [
+      "viem-ruot-hoai-tu:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Viêm, phá hủy tế bào thành ruột",
+     "c": [
+      "viem-ruot-hoai-tu:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Kém dung nạp thức ăn, bụng chướng, quai ruột nổi",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_17_18"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Thủng ruột",
+     "c": [
+      "viem-ruot-hoai-tu:f1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Viêm phúc mạc",
+     "c": [
+      "viem-ruot-hoai-tu:f2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Suy hô hấp, trụy mạch",
+     "c": [
+      "viem-ruot-hoai-tu:a4"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sơ sinh nghi viêm ruột hoại tử",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kém dung nạp thức ăn, bụng chướng, quai ruột nổi, phân máu",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_17_18"
+     ]
+    },
+    {
+     "t": "Ngừng thở, thân nhiệt không ổn định, li bì",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_19"
+     ]
+    },
+    {
+     "t": "X-quang bụng; không chụp phim có cản quang",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_31"
+     ]
+    },
+    {
+     "t": "Phim bụng?",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_26",
+      "viem-ruot-hoai-tu:vn44_56_57"
+     ],
+     "if": [
+      {
+       "a": "Khí trong thành ruột",
+       "c": [
+        "viem-ruot-hoai-tu:vn44_26"
+       ],
+       "then": [
+        {
+         "t": "Dấu hiệu đặc trưng, giai đoạn II và III",
+         "c": [
+          "viem-ruot-hoai-tu:vn44_26"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Khí tự do, không có khí thành ruột",
+       "c": [
+        "viem-ruot-hoai-tu:vn44_56_57"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới thủng ruột tự nhiên",
+         "c": [
+          "viem-ruot-hoai-tu:vn44_56_57"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Chưa rõ",
+       "then": [
+        {
+         "t": "Triệu chứng kín đáo, không đặc hiệu: phân biệt rất rộng",
+         "c": [
+          "viem-ruot-hoai-tu:a3",
+          "viem-ruot-hoai-tu:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Có thể thiếu máu, giảm bạch cầu trung tính, giảm tiểu cầu",
+     "c": [
+      "viem-ruot-hoai-tu:vn44_37"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

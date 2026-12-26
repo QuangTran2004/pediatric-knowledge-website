@@ -197,6 +197,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ha-calci-mau:f4",
+   "section": "pathophysiology",
+   "text": "Tuyến cận giáp hỏng, sản xuất PTH giảm",
+   "doc": "pmid-28613662",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-calci-mau:f5",
+   "section": "pathophysiology",
+   "text": "Giảm PTH",
+   "doc": "pmid-28613662",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-calci-mau:f6",
+   "section": "pathophysiology",
+   "text": "PTH làm tăng calci máu bằng cách kích thích hủy xương và tăng tái hấp thu calci ở ống lượn xa",
+   "doc": "pmid-28613662",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-calci-mau:f7",
+   "section": "pathophysiology",
+   "text": "PTH kích thích chuyển 25-hydroxyvitamin D thành dạng hoạt động",
+   "doc": "pmid-28613662",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ha-calci-mau:f8",
+   "section": "pathophysiology",
+   "text": "Vitamin D dạng hoạt động làm tăng hấp thu calci ở ruột",
+   "doc": "pmid-28613662",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ha-calci-mau:a1",
    "section": "pathophysiology",
    "text": "Calci cần cho dẫn truyền thần kinh, xương, tín hiệu nội bào và đông máu.",
@@ -391,7 +431,245 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Điều hòa calci máu và hậu quả khi calci hạ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tuyến cận giáp hỏng, sản xuất PTH giảm",
+     "c": [
+      "ha-calci-mau:f4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Giảm PTH",
+     "c": [
+      "ha-calci-mau:f5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Giảm hủy xương, giảm tái hấp thu calci ở ống thận",
+     "c": [
+      "ha-calci-mau:f6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Giảm chuyển vitamin D thành dạng hoạt động",
+     "c": [
+      "ha-calci-mau:f7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm hấp thu calci ở ruột",
+     "c": [
+      "ha-calci-mau:f8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cause",
+     "t": "Trẻ đẻ non, ngạt, mẹ đái tháo đường",
+     "c": [
+      "ha-calci-mau:vn29_38"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hạ calci máu",
+     "c": [
+      "ha-calci-mau:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Thần kinh và tim nhạy cảm nhất",
+     "c": [
+      "ha-calci-mau:a2"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Run cơ, co cứng cơ, bàn tay đỡ đẻ",
+     "c": [
+      "ha-calci-mau:vn8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Co giật, co thắt thanh quản, loạn nhịp, suy tim",
+     "c": [
+      "ha-calci-mau:a4",
+      "ha-calci-mau:a10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Xác định và tìm nguyên nhân hạ calci máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kích thích, run cơ, bàn tay đỡ đẻ, Chvostek, Trousseau",
+     "c": [
+      "ha-calci-mau:vn8"
+     ]
+    },
+    {
+     "t": "Calci toàn phần < 2,25 mmol/L?",
+     "c": [
+      "ha-calci-mau:vn1"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Hiệu chỉnh theo albumin hoặc đo calci ion hóa",
+         "c": [
+          "ha-calci-mau:a6"
+         ]
+        },
+        {
+         "t": "Calci ion hóa có giảm thật?",
+         "c": [
+          "ha-calci-mau:a6",
+          "ha-calci-mau:a9"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Ghi điện tâm đồ tìm QTc kéo dài",
+             "c": [
+              "ha-calci-mau:a8"
+             ],
+             "tone": "alert"
+            },
+            {
+             "t": "Tìm nhóm nguyên nhân: thiếu hormon cận giáp, tăng hormon cận giáp, khác",
+             "c": [
+              "ha-calci-mau:a3"
+             ]
+            },
+            {
+             "t": "Tìm viêm tụy cấp, nhiễm khuẩn huyết, tổn thương thận cấp, tăng phosphat, hạ magnesi",
+             "c": [
+              "ha-calci-mau:a9"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Do giảm albumin máu",
+             "c": [
+              "ha-calci-mau:a9"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Mức độ biểu hiện còn phụ thuộc tốc độ hạ",
+         "c": [
+          "ha-calci-mau:a5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Hạ nặng có thể gây loạn nhịp hoặc co giật",
+     "c": [
+      "ha-calci-mau:rkhyp0"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

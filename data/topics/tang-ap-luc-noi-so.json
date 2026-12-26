@@ -127,6 +127,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tang-ap-luc-noi-so:f1",
+   "section": "pathophysiology",
+   "text": "Tăng tiết dịch não tủy",
+   "doc": "pmid-29939588",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so:f2",
+   "section": "pathophysiology",
+   "text": "Áp lực tưới máu não giảm",
+   "doc": "pmid-29939588",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so:f3",
+   "section": "pathophysiology",
+   "text": "Mạch não giãn để bù, tăng thể tích máu não",
+   "doc": "pmid-29939588",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tang-ap-luc-noi-so:f4",
+   "section": "pathophysiology",
+   "text": "Thiếu máu, nhồi máu não",
+   "doc": "pmid-29939588",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tang-ap-luc-noi-so:a4",
    "section": "pathophysiology",
    "text": "Tổng thể tích trong hộp sọ và ống sống gần như không đổi, nên tăng một thành phần sẽ làm tăng áp lực.",
@@ -250,5 +282,234 @@
    "to": 163
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng xoắn giữa áp lực nội sọ và tưới máu não",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Phù não, khối choán chỗ",
+     "c": [
+      "tang-ap-luc-noi-so:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tăng tiết dịch não tủy",
+     "c": [
+      "tang-ap-luc-noi-so:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hộp sọ có thể tích gần như không đổi",
+     "c": [
+      "tang-ap-luc-noi-so:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Áp lực nội sọ tăng",
+     "c": [
+      "tang-ap-luc-noi-so:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Áp lực tưới máu não giảm",
+     "c": [
+      "tang-ap-luc-noi-so:f2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Mạch não giãn để bù, tăng thể tích máu não",
+     "c": [
+      "tang-ap-luc-noi-so:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Thiếu máu, nhồi máu não",
+     "c": [
+      "tang-ap-luc-noi-so:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Sớm: đau đầu, nôn, thay đổi ý thức; nhũ nhi thóp phồng",
+     "c": [
+      "tang-ap-luc-noi-so:vn15",
+      "tang-ap-luc-noi-so:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Muộn: hôn mê, phù gai thị, đồng tử giãn",
+     "c": [
+      "tang-ap-luc-noi-so:vn16"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "d",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Nhận ra và xử trí tăng áp lực nội sọ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau đầu, nôn, thay đổi ý thức, mắt nhìn xuống; nhũ nhi thóp phồng",
+     "c": [
+      "tang-ap-luc-noi-so:vn15",
+      "tang-ap-luc-noi-so:a7"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu muộn: hôn mê, đồng tử giãn, tư thế bất thường, tăng huyết áp?",
+     "c": [
+      "tang-ap-luc-noi-so:vn16"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Cấp cứu phẫu thuật thần kinh, theo dõi tại khoa hồi sức",
+         "c": [
+          "tang-ap-luc-noi-so:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Hình ảnh, chọc dịch não tủy, khám mắt",
+         "c": [
+          "tang-ap-luc-noi-so:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Bảo vệ đường thở, ổn định huyết động",
+     "c": [
+      "tang-ap-luc-noi-so:a10"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Nâng đầu giường 30°, đầu ở tư thế trung gian",
+     "c": [
+      "tang-ap-luc-noi-so:a11"
+     ]
+    },
+    {
+     "t": "Áp lực tưới máu não cần giữ?",
+     "c": [
+      "tang-ap-luc-noi-so:vn24",
+      "tang-ap-luc-noi-so:vn25"
+     ],
+     "if": [
+      {
+       "a": "Viêm não, viêm màng não mủ",
+       "then": [
+        {
+         "t": "Trên 60 mmHg",
+         "c": [
+          "tang-ap-luc-noi-so:vn25"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Khác",
+       "then": [
+        {
+         "t": "Tối thiểu trên 40 mmHg",
+         "c": [
+          "tang-ap-luc-noi-so:vn24"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Theo dõi nhịp tim, huyết áp, thân nhiệt, thông khí, đường huyết",
+     "c": [
+      "tang-ap-luc-noi-so:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

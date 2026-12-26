@@ -111,6 +111,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-xoang:f1",
+   "section": "pathophysiology",
+   "text": "Xoang trán: đường lan vào nội sọ ở trẻ lớn",
+   "doc": "pmid-31613481",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-xoang:f2",
+   "section": "pathophysiology",
+   "text": "Biến chứng nội sọ",
+   "doc": "pmid-31613481",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-xoang:a3",
    "section": "pathophysiology",
    "text": "Bệnh được cho là bắt đầu khi lỗ xoang bị tắc và ứ đọng chất nhầy.",
@@ -245,5 +261,212 @@
    "to": 84
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tắc lỗ xoang và các đường lan của viêm xoang",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm trùng, dị ứng gây viêm hốc mũi",
+     "c": [
+      "viem-xoang:ab34810"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Tắc lỗ xoang, ứ chất nhầy",
+     "c": [
+      "viem-xoang:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hệ nhầy – lông chuyển suy giảm",
+     "c": [
+      "viem-xoang:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Vi khuẩn từ mũi họng vào xoang",
+     "c": [
+      "viem-xoang:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Sốt nhẹ kéo dài, mũi vàng xanh, ho, hơi thở hôi",
+     "c": [
+      "viem-xoang:vb14"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Xoang sàng: chỉ ngăn với hốc mắt bằng xương mỏng",
+     "c": [
+      "viem-xoang:a6"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Xoang trán: đường lan vào nội sọ ở trẻ lớn",
+     "c": [
+      "viem-xoang:f1"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Nhiễm trùng hốc mắt",
+     "c": [
+      "viem-xoang:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Biến chứng nội sọ",
+     "c": [
+      "viem-xoang:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "tiep-can",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ chảy mũi kéo dài",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chẩn đoán lâm sàng; chảy mũi quan trọng hơn ngạt mũi",
+     "c": [
+      "viem-xoang:a8",
+      "viem-xoang:a9"
+     ]
+    },
+    {
+     "t": "Phân biệt cảm lạnh, cúm, COVID-19, viêm tai giữa",
+     "c": [
+      "viem-xoang:a10"
+     ]
+    },
+    {
+     "t": "Kéo dài bao lâu?",
+     "c": [
+      "viem-xoang:ab3481123"
+     ],
+     "if": [
+      {
+       "a": "Dưới 4 tuần",
+       "then": [
+        {
+         "t": "Cấp",
+         "c": [
+          "viem-xoang:ab3481123"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "4–12 tuần",
+       "then": [
+        {
+         "t": "Bán cấp",
+         "c": [
+          "viem-xoang:ab3481123"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 12 tuần",
+       "then": [
+        {
+         "t": "Mạn",
+         "c": [
+          "viem-xoang:ab3481123"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Điều trị triệu chứng là bước đầu",
+     "c": [
+      "viem-xoang:a11"
+     ],
+     "list": [
+      {
+       "t": "Giảm đau, uống đủ nước, rửa mũi bằng nước muối",
+       "c": [
+        "viem-xoang:a12"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -233,5 +233,67 @@
    "to": 304
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí nhiễm khuẩn đường mật",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, rét run, đau bụng, vàng da",
+     "c": [
+      "nhiem-trung-duong-mat:a5"
+     ]
+    },
+    {
+     "t": "Hồi sức dịch sớm và kháng sinh thích hợp",
+     "c": [
+      "nhiem-trung-duong-mat:ab437234"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có tắc mật?",
+     "c": [
+      "nhiem-trung-duong-mat:a9"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dẫn lưu đường mật",
+         "c": [
+          "nhiem-trung-duong-mat:a11"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kháng sinh có nồng độ cao trong mật",
+         "c": [
+          "nhiem-trung-duong-mat:a10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Chậm trễ có thể dẫn đến sốc nhiễm khuẩn",
+     "c": [
+      "nhiem-trung-duong-mat:ab437234"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

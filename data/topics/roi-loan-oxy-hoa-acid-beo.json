@@ -394,5 +394,270 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nhịn đói gây hạ đường huyết giảm ceton trong thiếu MCAD",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu MCAD",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Nhịn đói kéo dài, mắc bệnh khác",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a10"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Acid béo vào ty thể nhờ hệ vận chuyển cần carnitin",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Acetyl-CoA giảm",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Không tạo được thể ceton",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Dự trữ glycogen cạn",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hạ đường huyết giảm ceton",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Nôn, co giật, hôn mê",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:ab96727"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Gan to, tăng men gan, rối loạn đông máu",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a28"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Suy giảm nhận thức thần kinh",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a26"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí trẻ thiếu MCAD bị ốm",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xử trí ngay cả khi triệu chứng còn nhẹ",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a22"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có bằng chứng hạ đường huyết?",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a23"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Truyền glucose tĩnh mạch dù trẻ còn ăn uống được",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:a23"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tránh nhịn đói; đảo ngược quá trình dị hóa",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:a18",
+          "roi-loan-oxy-hoa-acid-beo:a17"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nằm viện vì bệnh cấp: glucose tĩnh mạch kèm điện giải",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a31"
+     ]
+    },
+    {
+     "t": "Dung dịch bù nước đường uống đơn thuần không đủ glucose",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hội chẩn bác sĩ chuyên khoa chuyển hóa",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a21"
+     ],
+     "tone": "refer"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Chẩn đoán thiếu MCAD",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phát hiện bằng cách nào?",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a14",
+      "roi-loan-oxy-hoa-acid-beo:ab96727"
+     ],
+     "if": [
+      {
+       "a": "Sàng lọc sơ sinh",
+       "c": [
+        "roi-loan-oxy-hoa-acid-beo:a14"
+       ],
+       "then": [
+        {
+         "t": "Acylcarnitin trên giọt máu khô",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:a15"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có triệu chứng",
+       "c": [
+        "roi-loan-oxy-hoa-acid-beo:ab96727"
+       ],
+       "then": [
+        {
+         "t": "Hạ đường huyết giảm xeton, nôn, co giật",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:ab96727"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Dễ nhầm với hội chứng Reye",
+         "c": [
+          "roi-loan-oxy-hoa-acid-beo:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khẳng định: acid hữu cơ niệu, acylcarnitin huyết tương, enzym, gen",
+     "c": [
+      "roi-loan-oxy-hoa-acid-beo:a16"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

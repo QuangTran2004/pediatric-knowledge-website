@@ -409,7 +409,73 @@
      ]
     }
    ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Các bước khi nghi ngược đãi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Ổn định và điều trị vấn đề cấp tính trước",
+     "c": [
+      "nguoc-dai-tre-em:a7"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Chấn thương đầu, xâm hại tình dục trong 72 giờ hoặc ngộ độc?",
+     "c": [
+      "nguoc-dai-tre-em:rkchi2"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thăm dò khẩn và hội chẩn",
+         "c": [
+          "nguoc-dai-tre-em:rkchi2"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Bị xâm hại: dự phòng HIV càng sớm càng tốt",
+         "c": [
+          "nguoc-dai-tre-em:vnhp_13_23"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Trao đổi với bác sĩ có kinh nghiệm, báo cáo theo quy định",
+         "c": [
+          "nguoc-dai-tre-em:rkchi0"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không khám nếu trẻ không đồng ý, trừ khi cần để chăm sóc y tế",
+     "c": [
+      "nguoc-dai-tre-em:vnxha_42_61_62_63"
+     ]
+    },
+    {
+     "t": "Đường dây nóng 111",
+     "c": [
+      "nguoc-dai-tre-em:vnxhb_16"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -941,7 +941,202 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đường lây từ mẹ sang con và diễn biến của giang mai bẩm sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mẹ mắc giang mai, ở mọi giai đoạn",
+     "c": [
+      "giang-mai-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Xoắn khuẩn qua nhau thai",
+     "c": [
+      "giang-mai-bam-sinh:ab47940"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tiếp xúc với tổn thương lúc sinh",
+     "c": [
+      "giang-mai-bam-sinh:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Xoắn khuẩn phân chia chậm, trung bình 30 giờ một lần",
+     "c": [
+      "giang-mai-bam-sinh:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Sẩy thai, thai chết lưu",
+     "c": [
+      "giang-mai-bam-sinh:a7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Khoảng 2/3 trẻ không có triệu chứng rõ khi sinh",
+     "c": [
+      "giang-mai-bam-sinh:vn46_77"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Bóng nước, viêm mũi, hạch to, gan lách to",
+     "c": [
+      "giang-mai-bam-sinh:f2"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Tử vong ở nhũ nhi",
+     "c": [
+      "giang-mai-bam-sinh:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "danh-gia-con",
+   "kind": "DIAGNOSIS",
+   "title": "Đánh giá con của mẹ mắc giang mai",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khoảng 2/3 trẻ không có triệu chứng rõ; tìm bóng nước, viêm mũi, hạch to, gan lách to",
+     "c": [
+      "giang-mai-bam-sinh:vn46_77",
+      "giang-mai-bam-sinh:f2"
+     ]
+    },
+    {
+     "t": "So sánh hiệu giá kháng thể của trẻ với mẹ",
+     "c": [
+      "giang-mai-bam-sinh:vnp1_139"
+     ]
+    },
+    {
+     "t": "Hiệu giá của trẻ tăng từ 4 lần hiệu giá của mẹ?",
+     "c": [
+      "giang-mai-bam-sinh:vnp1_139",
+      "giang-mai-bam-sinh:vn46_93"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Khả năng cao mắc bệnh: cần điều trị",
+         "c": [
+          "giang-mai-bam-sinh:vn46_93",
+          "giang-mai-bam-sinh:vnp1_139"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Mẹ không điều trị, điều trị trong vòng 30 ngày trước sinh, không đủ, hoặc không có penicillin?",
+         "c": [
+          "giang-mai-bam-sinh:vnp1_149"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Vẫn phải điều trị dù trẻ bình thường",
+             "c": [
+              "giang-mai-bam-sinh:vnp1_149"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Nhiều trẻ chỉ được chẩn đoán sau 1 tháng hoặc muộn hơn",
+             "c": [
+              "giang-mai-bam-sinh:a5"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

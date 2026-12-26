@@ -246,6 +246,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-hirschsprung:f1",
+   "section": "pathophysiology",
+   "text": "Không có tế bào hạch ở đám rối cơ và dưới niêm mạc",
+   "doc": "pmid-32965813",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-hirschsprung:f2",
+   "section": "pathophysiology",
+   "text": "Acetylcholin giải phóng liên tục",
+   "doc": "pmid-32965813",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-hirschsprung:f3",
+   "section": "pathophysiology",
+   "text": "Đại tràng lành phía trên giãn dần",
+   "doc": "pmid-32965813",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-hirschsprung:a5",
    "section": "pathophysiology",
    "text": "Bình thường tế bào mào thần kinh di cư từ đầu xuống, tới trực tràng vào khoảng tuần thứ 12 của thai kỳ.",
@@ -605,5 +629,224 @@
    "to": 416
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Đoạn ruột vô hạch trong bệnh Hirschsprung",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rối loạn di cư của tế bào mào thần kinh, liên quan gen RET",
+     "c": [
+      "benh-hirschsprung:a4"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Không có tế bào hạch ở đám rối cơ và dưới niêm mạc",
+     "c": [
+      "benh-hirschsprung:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Acetylcholin giải phóng liên tục",
+     "c": [
+      "benh-hirschsprung:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Đoạn vô hạch luôn co, không dẫn truyền nhu động",
+     "c": [
+      "benh-hirschsprung:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Đại tràng lành phía trên giãn dần",
+     "c": [
+      "benh-hirschsprung:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Không đi phân su trong 48 giờ đầu, nôn dịch mật",
+     "c": [
+      "benh-hirschsprung:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Thủng ruột, tới 5% trẻ sơ sinh",
+     "c": [
+      "benh-hirschsprung:a9"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm ruột: nguyên nhân tử vong hàng đầu",
+     "c": [
+      "benh-hirschsprung:rkhir0"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ chậm phân su",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không đi phân su trong 24–48 giờ đầu, nôn dịch mật?",
+     "c": [
+      "benh-hirschsprung:a7",
+      "benh-hirschsprung:vn43_103"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "X-quang, đo áp lực hậu môn trực tràng",
+         "c": [
+          "benh-hirschsprung:vn43_107"
+         ]
+        },
+        {
+         "t": "Sinh thiết trực tràng: tiêu chuẩn vàng",
+         "c": [
+          "benh-hirschsprung:a10"
+         ]
+        },
+        {
+         "t": "Phân biệt loạn sản thần kinh ruột",
+         "c": [
+          "benh-hirschsprung:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Chỉ chậm phân su",
+       "then": [
+        {
+         "t": "Cũng có thể gặp ở trẻ khỏe mạnh",
+         "c": [
+          "benh-hirschsprung:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Viêm ruột có thể giống viêm dạ dày ruột hoặc táo bón: hội chẩn ngoại ngay",
+     "c": [
+      "benh-hirschsprung:rkhir12"
+     ],
+     "tone": "alert"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị bệnh Hirschsprung",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thụt rửa trực tràng trước mổ để giảm áp, phòng viêm ruột",
+     "c": [
+      "benh-hirschsprung:a12"
+     ]
+    },
+    {
+     "t": "Thể bệnh?",
+     "c": [
+      "benh-hirschsprung:a14",
+      "benh-hirschsprung:a13"
+     ],
+     "if": [
+      {
+       "a": "Đoạn ngắn, không bệnh kèm theo",
+       "then": [
+        {
+         "t": "Có thể mổ hạ đại tràng một thì",
+         "c": [
+          "benh-hirschsprung:a14"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Khác",
+       "then": [
+        {
+         "t": "Hầu hết phải phẫu thuật",
+         "c": [
+          "benh-hirschsprung:a13"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

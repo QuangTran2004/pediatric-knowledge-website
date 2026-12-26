@@ -227,5 +227,109 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ liệt hai chân cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cộng hưởng từ trước tiên để loại trừ chèn ép tủy",
+     "c": [
+      "viem-tuy-cat-ngang:a8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Có chèn ép tủy?",
+     "c": [
+      "viem-tuy-cat-ngang:a8",
+      "viem-tuy-cat-ngang:a11"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thoát vị đĩa đệm, gãy đốt sống, áp xe, khối ngoài màng cứng",
+         "c": [
+          "viem-tuy-cat-ngang:a11"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm viêm: cộng hưởng từ có thuốc đối quang, dịch não tủy",
+         "c": [
+          "viem-tuy-cat-ngang:a9",
+          "viem-tuy-cat-ngang:a10"
+         ]
+        },
+        {
+         "t": "Kháng thể kháng aquaporin 4",
+         "c": [
+          "viem-tuy-cat-ngang:a16"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị đợt cấp",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Corticosteroid liều cao tĩnh mạch, càng sớm càng tốt",
+     "c": [
+      "viem-tuy-cat-ngang:a12"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Thuộc phổ viêm tủy thị thần kinh?",
+     "c": [
+      "viem-tuy-cat-ngang:a17"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thêm thay huyết tương",
+         "c": [
+          "viem-tuy-cat-ngang:a17"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Methylprednisolon hoặc dexamethason 3–5 ngày",
+         "c": [
+          "viem-tuy-cat-ngang:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -524,6 +524,78 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vang-da-so-sinh:f1",
+   "section": "pathophysiology",
+   "text": "Gắn albumin, tới gan",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:f2",
+   "section": "pathophysiology",
+   "text": "Gan liên hợp với acid glucuronic nhờ men UGT",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:f3",
+   "section": "pathophysiology",
+   "text": "Men liên hợp của gan sơ sinh hoạt động kém",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:f4",
+   "section": "pathophysiology",
+   "text": "Bilirubin liên hợp theo mật xuống ruột, ra phân",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:f5",
+   "section": "pathophysiology",
+   "text": "Ruột khử liên hợp rồi tái hấp thu",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:f6",
+   "section": "pathophysiology",
+   "text": "Phần không gắn albumin qua hàng rào máu não",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:f7",
+   "section": "pathophysiology",
+   "text": "Bệnh não do bilirubin",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:f8",
+   "section": "pathophysiology",
+   "text": "Tắc hoặc rối loạn bài tiết mật",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vang-da-so-sinh:f10",
+   "section": "pathophysiology",
+   "text": "Acid mật ứ lại trong gan gây viêm, chết tế bào gan, tiến tới xơ gan",
+   "doc": "pmid-30422525",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vang-da-so-sinh:a4",
    "section": "pathophysiology",
    "text": "Bilirubin tạo ra từ sự phân hủy heme trong hệ liên võng nội mô: heme thành biliverdin, rồi thành bilirubin.",
@@ -1097,7 +1169,178 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chuyển hóa bilirubin và các chỗ gây vàng da sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Hồng cầu nhiều, đời sống ngắn; tan máu do bất đồng nhóm máu, thiếu G6PD",
+     "c": [
+      "vang-da-so-sinh:a5",
+      "vang-da-so-sinh:vn24_5_6_7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Heme thành biliverdin rồi bilirubin chưa liên hợp",
+     "c": [
+      "vang-da-so-sinh:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Gắn albumin, tới gan",
+     "c": [
+      "vang-da-so-sinh:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Gan liên hợp với acid glucuronic nhờ men UGT",
+     "c": [
+      "vang-da-so-sinh:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Men liên hợp của gan sơ sinh hoạt động kém",
+     "c": [
+      "vang-da-so-sinh:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Bilirubin liên hợp theo mật xuống ruột, ra phân",
+     "c": [
+      "vang-da-so-sinh:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Ruột khử liên hợp rồi tái hấp thu",
+     "c": [
+      "vang-da-so-sinh:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Vàng da do tăng bilirubin chưa liên hợp",
+     "c": [
+      "vang-da-so-sinh:a3",
+      "vang-da-so-sinh:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Phần không gắn albumin qua hàng rào máu não",
+     "c": [
+      "vang-da-so-sinh:f6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Bệnh não do bilirubin",
+     "c": [
+      "vang-da-so-sinh:f7"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "cause",
+     "t": "Tắc hoặc rối loạn bài tiết mật",
+     "c": [
+      "vang-da-so-sinh:f8"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Ứ mật: tổn thương tế bào gan, xơ gan",
+     "c": [
+      "vang-da-so-sinh:a14",
+      "vang-da-so-sinh:f10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "up"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "d",
+     "how": "down"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "c",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "l",
+     "to": "f",
+     "how": "down"
+    },
+    {
+     "from": "l",
+     "to": "m",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

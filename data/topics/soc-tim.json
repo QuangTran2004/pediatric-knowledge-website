@@ -224,6 +224,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "soc-tim:f9",
+   "section": "pathophysiology",
+   "text": "Hoạt hóa giao cảm: co mạch ngoại biên, tim nhanh",
+   "doc": "pmid-29489148",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:f10",
+   "section": "pathophysiology",
+   "text": "Cytokin và nitric oxid gây giãn mạch bệnh lý",
+   "doc": "pmid-29489148",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:f11",
+   "section": "pathophysiology",
+   "text": "Giảm tưới máu toàn thân",
+   "doc": "pmid-29489148",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "soc-tim:f12",
+   "section": "pathophysiology",
+   "text": "Suy đa tạng, tử vong",
+   "doc": "pmid-29489148",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "soc-tim:a2",
    "section": "pathophysiology",
    "text": "Thiếu máu cơ tim làm giảm co bóp nặng; cung lượng tim và huyết áp giảm lại làm thiếu máu cơ tim nặng thêm, tạo vòng xoắn bệnh lý.",
@@ -652,7 +684,220 @@
      "tone": "refer"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng xoắn bệnh lý của sốc tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Thiếu máu cơ tim, hở van cấp, thuốc độc với tim",
+     "c": [
+      "soc-tim:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Giảm co bóp cơ tim",
+     "c": [
+      "soc-tim:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Giảm cung lượng tim, giảm huyết áp",
+     "c": [
+      "soc-tim:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Thiếu máu cơ tim nặng thêm",
+     "c": [
+      "soc-tim:a2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Hoạt hóa giao cảm: co mạch ngoại biên, tim nhanh",
+     "c": [
+      "soc-tim:f9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Cytokin và nitric oxid gây giãn mạch bệnh lý",
+     "c": [
+      "soc-tim:f10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Giảm tưới máu toàn thân",
+     "c": [
+      "soc-tim:f11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Hạ huyết áp, thay đổi ý thức, thiểu niệu, da lạnh ẩm",
+     "c": [
+      "soc-tim:a3"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy đa tạng, tử vong",
+     "c": [
+      "soc-tim:f12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "b",
+     "how": "up",
+     "back": true
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nhận ra sốc do tim",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Nhịp tim nhanh là dấu hiệu sớm",
+     "c": [
+      "soc-tim:vn4"
+     ]
+    },
+    {
+     "t": "Hạ huyết áp, thay đổi ý thức, thiểu niệu, da lạnh ẩm?",
+     "c": [
+      "soc-tim:a3"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có sốc",
+         "c": [
+          "soc-tim:a3"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Kèm suy tim cấp: tĩnh mạch cổ nổi, tiếng tim mờ, T3 hoặc T4?",
+         "c": [
+          "soc-tim:vn19",
+          "soc-tim:a4"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Nghĩ tới sốc tim; siêu âm tim thấy EF giảm",
+             "c": [
+              "soc-tim:vn19",
+              "soc-tim:vn21"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Phân biệt sốc nhiễm khuẩn, sốc mất máu, sốc thần kinh",
+             "c": [
+              "soc-tim:a5"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Nhịp nhanh không đặc hiệu",
+         "c": [
+          "soc-tim:vn4"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

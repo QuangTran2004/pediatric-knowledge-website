@@ -752,7 +752,105 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Chuyển từ tuần hoàn thai sang tuần hoàn sau sinh khi có tim bẩm sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tim bẩm sinh nặng",
+     "c": [
+      "tim-bam-sinh:a9"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Trong thai, máu đi qua ống tĩnh mạch, lỗ bầu dục, ống động mạch",
+     "c": [
+      "tim-bam-sinh:a8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Sau sinh, lỗ bầu dục và ống động mạch đóng lại",
+     "c": [
+      "tim-bam-sinh:a9"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Triệu chứng xuất hiện hoặc nặng lên",
+     "c": [
+      "tim-bam-sinh:a9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "SpO₂ tay phải và chân chênh trên 3%",
+     "c": [
+      "tim-bam-sinh:vn23_105"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Suy tim: bỏ bú, khó thở, vã mồ hôi, gan to",
+     "c": [
+      "tim-bam-sinh:hf.byt",
+      "tim-bam-sinh:hfs.byt"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Chậm tăng trưởng, suy dinh dưỡng, rõ hơn khi có tím",
+     "c": [
+      "tim-bam-sinh:nut.nhitw"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "up"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

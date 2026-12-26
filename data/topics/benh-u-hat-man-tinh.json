@@ -699,5 +699,74 @@
    "en": "CYBB"
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nhiễm khuẩn, nhiễm nấm nặng tái diễn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Triệu chứng thường bắt đầu trong 2 năm đầu",
+     "c": [
+      "benh-u-hat-man-tinh:a3"
+     ]
+    },
+    {
+     "t": "Đo khả năng tạo superoxid hoặc hydrogen peroxid của bạch cầu",
+     "c": [
+      "benh-u-hat-man-tinh:a5",
+      "benh-u-hat-man-tinh:a6"
+     ]
+    },
+    {
+     "t": "Có giảm khả năng này?",
+     "c": [
+      "benh-u-hat-man-tinh:a5"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dự phòng vi khuẩn và nấm suốt đời",
+         "c": [
+          "benh-u-hat-man-tinh:a9",
+          "benh-u-hat-man-tinh:a10"
+         ]
+        },
+        {
+         "t": "Xét nghiệm sàng lọc mỗi 3–4 tháng dù trẻ khỏe",
+         "c": [
+          "benh-u-hat-man-tinh:ab637415"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Phân biệt xơ nang, hội chứng tăng IgE, thiếu G6PD",
+         "c": [
+          "benh-u-hat-man-tinh:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm chính xác vi sinh vật; nghĩ cả nấm không phải Aspergillus",
+     "c": [
+      "benh-u-hat-man-tinh:ab63748",
+      "benh-u-hat-man-tinh:a13"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

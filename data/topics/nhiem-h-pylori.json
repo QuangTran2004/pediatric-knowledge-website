@@ -241,6 +241,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-h-pylori:f12",
+   "section": "pathophysiology",
+   "text": "Vi khuẩn tồn tại lâu dài ở dạ dày",
+   "doc": "pmid-30480966",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-h-pylori:f14",
+   "section": "pathophysiology",
+   "text": "Tổn thương niêm mạc tăng dần dẫn tới viêm dạ dày và loét dạ dày tá tràng",
+   "doc": "pmid-30480966",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-h-pylori:a4",
    "section": "pathophysiology",
    "text": "Vi khuẩn kích hoạt đáp ứng miễn dịch, thu hút bạch cầu tới niêm mạc.",
@@ -493,7 +509,186 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của nhiễm Helicobacter pylori",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Lây từ người sang người trong gia đình, đường phân – miệng",
+     "c": [
+      "nhiem-h-pylori:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vi khuẩn tồn tại lâu dài ở dạ dày",
+     "c": [
+      "nhiem-h-pylori:f12"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Hoạt hóa miễn dịch, thu hút bạch cầu tới niêm mạc",
+     "c": [
+      "nhiem-h-pylori:a4"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Viêm dạ dày mạn tính hoạt động",
+     "c": [
+      "nhiem-h-pylori:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Niêm mạc tổn thương dần",
+     "c": [
+      "nhiem-h-pylori:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Đa số trẻ không có triệu chứng",
+     "c": [
+      "nhiem-h-pylori:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Loét dạ dày tá tràng",
+     "c": [
+      "nhiem-h-pylori:a8",
+      "nhiem-h-pylori:f14"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "up"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Khi nào tìm Helicobacter pylori ở trẻ em",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Có chỉ định soi dạ dày tá tràng?",
+     "c": [
+      "nhiem-h-pylori:vn1",
+      "nhiem-h-pylori:vn4"
+     ],
+     "if": [
+      {
+       "a": "Đau bụng tái diễn ít nhất 3 lần trong 3 tháng, ảnh hưởng sinh hoạt",
+       "c": [
+        "nhiem-h-pylori:vn1"
+       ],
+       "then": [
+        {
+         "go": "noi-soi"
+        }
+       ]
+      },
+      {
+       "a": "Thiếu máu thiếu sắt chưa rõ nguyên nhân, đã loại trừ nguyên nhân khác",
+       "c": [
+        "nhiem-h-pylori:vn4"
+       ],
+       "then": [
+        {
+         "go": "noi-soi"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đa số trẻ nhiễm không có triệu chứng",
+         "c": [
+          "nhiem-h-pylori:a7"
+         ]
+        },
+        {
+         "t": "Không dùng huyết thanh học thường quy",
+         "c": [
+          "nhiem-h-pylori:a12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sinh thiết hang vị và thân vị: mô bệnh học, urease nhanh, nuôi cấy",
+     "c": [
+      "nhiem-h-pylori:a10"
+     ],
+     "id": "noi-soi"
+    },
+    {
+     "t": "Kháng sinh đồ để chọn phác đồ",
+     "c": [
+      "nhiem-h-pylori:ab82135"
+     ]
+    },
+    {
+     "t": "Phân biệt celiac, Crohn, viêm dạ dày do NSAID, trào ngược",
+     "c": [
+      "nhiem-h-pylori:a13"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

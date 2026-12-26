@@ -708,6 +708,62 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tay-chan-mieng:f18",
+   "section": "pathophysiology",
+   "text": "Nhân lên ở niêm mạc và mô bạch huyết",
+   "doc": "pmid-28613736",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:f19",
+   "section": "pathophysiology",
+   "text": "Virus vào thần kinh trung ương, nhất là EV-A71",
+   "doc": "pmid-28613736",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:f20",
+   "section": "pathophysiology",
+   "text": "Viêm thân não",
+   "doc": "pmid-28613736",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:f21",
+   "section": "pathophysiology",
+   "text": "Tổn thương trung tâm thần kinh tự chủ và tim phổi ở thân não",
+   "doc": "pmid-28613736",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:f22",
+   "section": "pathophysiology",
+   "text": "Phù phổi do thần kinh, suy tim phổi",
+   "doc": "pmid-28613736",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:f23",
+   "section": "pathophysiology",
+   "text": "Đáp ứng miễn dịch hiệu quả",
+   "doc": "pmid-28613736",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tay-chan-mieng:f24",
+   "section": "pathophysiology",
+   "text": "Tự khỏi sau 7–10 ngày",
+   "doc": "pmid-28613736",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tay-chan-mieng:a3",
    "section": "pathophysiology",
    "text": "Virus vào qua niêm mạc miệng, hô hấp hoặc đường tiêu hóa.",
@@ -1311,7 +1367,187 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của bệnh tay chân miệng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Coxsackievirus A16, enterovirus A71",
+     "c": [
+      "tay-chan-mieng:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Lây qua phân, nước bọt, phỏng nước",
+     "c": [
+      "tay-chan-mieng:spread.nhitw"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Nhân lên ở niêm mạc và mô bạch huyết",
+     "c": [
+      "tay-chan-mieng:f18"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Theo bạch huyết vào máu",
+     "c": [
+      "tay-chan-mieng:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Phá hủy tế bào biểu mô da, niêm mạc",
+     "c": [
+      "tay-chan-mieng:a5"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Phỏng nước ở tay, chân; loét miệng gây đau",
+     "c": [
+      "tay-chan-mieng:clin.nhitw"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Virus vào thần kinh trung ương, nhất là EV-A71",
+     "c": [
+      "tay-chan-mieng:f19"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Viêm thân não",
+     "c": [
+      "tay-chan-mieng:f20"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Tổn thương trung tâm thần kinh tự chủ và tim phổi ở thân não",
+     "c": [
+      "tay-chan-mieng:f21"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Giật mình chới với",
+     "c": [
+      "tay-chan-mieng:vnt1_72"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Phù phổi do thần kinh, suy tim phổi",
+     "c": [
+      "tay-chan-mieng:f22"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "cell",
+     "t": "Đáp ứng miễn dịch hiệu quả",
+     "c": [
+      "tay-chan-mieng:f23"
+     ]
+    },
+    {
+     "id": "n",
+     "role": "sign",
+     "t": "Tự khỏi sau 7–10 ngày",
+     "c": [
+      "tay-chan-mieng:f24"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "m",
+     "to": "n",
+     "how": "lead"
+    },
+    {
+     "from": "m",
+     "to": "e",
+     "how": "down"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

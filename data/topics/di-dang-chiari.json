@@ -223,5 +223,74 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận và hướng xử trí",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau đầu vùng chẩm, đau khi ho; cộng hưởng từ là chính",
+     "c": [
+      "di-dang-chiari:a3",
+      "di-dang-chiari:ab94968",
+      "di-dang-chiari:a6"
+     ]
+    },
+    {
+     "t": "Có triệu chứng?",
+     "c": [
+      "di-dang-chiari:a8",
+      "di-dang-chiari:a9"
+     ],
+     "if": [
+      {
+       "a": "Không, phát hiện tình cờ",
+       "then": [
+        {
+         "t": "Điều trị bảo tồn",
+         "c": [
+          "di-dang-chiari:a8"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Typ 2, triệu chứng do chính dị dạng",
+       "then": [
+        {
+         "t": "Giải ép dưới chẩm sớm",
+         "c": [
+          "di-dang-chiari:a9"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Typ I",
+       "then": [
+        {
+         "t": "Giải ép kèm tạo hình màng cứng trước dậy thì có thể tránh vẹo cột sống nặng thêm",
+         "c": [
+          "di-dang-chiari:a13"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thoát vị tủy – màng tủy: chú ý khó mút, khó nuốt",
+     "c": [
+      "di-dang-chiari:a12"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

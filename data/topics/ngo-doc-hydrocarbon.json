@@ -122,6 +122,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ngo-doc-hydrocarbon:f1",
+   "section": "pathophysiology",
+   "text": "Tác động lên thụ thể NMDA, GABA, dopamin",
+   "doc": "pmid-29763058",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-hydrocarbon:f2",
+   "section": "pathophysiology",
+   "text": "Viêm phổi hoại tử",
+   "doc": "pmid-29763058",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ngo-doc-hydrocarbon:f3",
+   "section": "pathophysiology",
+   "text": "Loạn nhịp tim",
+   "doc": "pmid-29763058",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ngo-doc-hydrocarbon:a6",
    "section": "pathophysiology",
    "text": "Hydrocarbon có sức căng bề mặt và độ nhớt thấp nên vào sâu trong phổi.",
@@ -307,5 +331,265 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế độc của hydrocarbon",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Uống nhầm dầu đèn, dung môi, dầu thông",
+     "c": [
+      "ngo-doc-hydrocarbon:a3",
+      "ngo-doc-hydrocarbon:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Hít có chủ ý ở vị thành niên",
+     "c": [
+      "ngo-doc-hydrocarbon:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Sức căng bề mặt và độ nhớt thấp: chảy sâu vào phổi",
+     "c": [
+      "ngo-doc-hydrocarbon:a6"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Phá hủy surfactant, biểu mô đường thở, mao mạch phổi",
+     "c": [
+      "ngo-doc-hydrocarbon:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Viêm phổi hóa chất, xẹp phổi",
+     "c": [
+      "ngo-doc-hydrocarbon:a7",
+      "ngo-doc-hydrocarbon:a8"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Co thắt phế quản",
+     "c": [
+      "ngo-doc-hydrocarbon:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Ho, khó thở, sốt",
+     "c": [
+      "ngo-doc-hydrocarbon:a9",
+      "ngo-doc-hydrocarbon:a11"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cell",
+     "t": "Tác động lên thụ thể NMDA, GABA, dopamin",
+     "c": [
+      "ngo-doc-hydrocarbon:f1"
+     ],
+     "guess": true
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Đau đầu, chóng mặt, thất điều, mất định hướng",
+     "c": [
+      "ngo-doc-hydrocarbon:a10"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Viêm phổi hoại tử",
+     "c": [
+      "ngo-doc-hydrocarbon:f2"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Loạn nhịp tim",
+     "c": [
+      "ngo-doc-hydrocarbon:f3"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "maybe"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "EMERGENCY",
+   "title": "Xử trí ngộ độc hydrocarbon",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không dùng than hoạt",
+     "c": [
+      "ngo-doc-hydrocarbon:rkhyd1"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Hỏi hoàn cảnh, lấy được chai hoặc hộp đựng",
+     "c": [
+      "ngo-doc-hydrocarbon:a12"
+     ]
+    },
+    {
+     "t": "Da dính hóa chất: cởi quần áo, rửa bằng xà phòng và nước ấm",
+     "c": [
+      "ngo-doc-hydrocarbon:a17"
+     ]
+    },
+    {
+     "t": "Có dấu hiệu hít sặc hoặc suy hô hấp?",
+     "c": [
+      "ngo-doc-hydrocarbon:a13",
+      "ngo-doc-hydrocarbon:a22"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bảo vệ đường thở; tổn thương phổi nặng thì đặt nội khí quản sớm",
+         "c": [
+          "ngo-doc-hydrocarbon:a16",
+          "ngo-doc-hydrocarbon:a22"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Khò khè: có thể dùng thuốc cường beta, hiệu quả không chắc",
+         "c": [
+          "ngo-doc-hydrocarbon:a18"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Theo dõi: tổn thương phổi có thể biểu hiện muộn tới 6 giờ",
+         "c": [
+          "ngo-doc-hydrocarbon:rkhyd2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Loạn nhịp thất?",
+     "c": [
+      "ngo-doc-hydrocarbon:a20",
+      "ngo-doc-hydrocarbon:a19"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thuốc chẹn beta; tránh adrenalin và catecholamin",
+         "c": [
+          "ngo-doc-hydrocarbon:a20",
+          "ngo-doc-hydrocarbon:a19"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Kháng sinh chỉ khi nghi nhiễm khuẩn kèm theo",
+         "c": [
+          "ngo-doc-hydrocarbon:a21"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

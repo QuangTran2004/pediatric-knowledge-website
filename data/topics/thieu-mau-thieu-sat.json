@@ -639,7 +639,90 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán thiếu máu thiếu sắt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Mệt, kém tập trung, ăn thứ không phải thức ăn; da xanh là dấu hiệu muộn",
+     "c": [
+      "thieu-mau-thieu-sat:sym.rch",
+      "thieu-mau-thieu-sat:a10"
+     ]
+    },
+    {
+     "t": "Hemoglobin dưới ngưỡng theo tuổi?",
+     "c": [
+      "thieu-mau-thieu-sat:hb.byt"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Dưới 105 g/L (6 tháng đến 2 tuổi), 115 g/L (2–6 tuổi), 120 g/L (6–14 tuổi)",
+         "c": [
+          "thieu-mau-thieu-sat:hb.byt"
+         ]
+        },
+        {
+         "t": "Hồng cầu nhỏ, nhược sắc và ferritin thấp?",
+         "c": [
+          "thieu-mau-thieu-sat:lab.byt"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Thiếu máu thiếu sắt",
+             "c": [
+              "thieu-mau-thieu-sat:lab.byt"
+             ]
+            },
+            {
+             "t": "Kháng trị hoặc tái phát mà chưa rõ nguyên nhân: loại trừ bệnh celiac",
+             "c": [
+              "thieu-mau-thieu-sat:refr.pl"
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Ferritin bình thường",
+           "then": [
+            {
+             "t": "Không loại trừ thiếu sắt khi có viêm: đo CRP cùng lúc",
+             "c": [
+              "thieu-mau-thieu-sat:lab.rch",
+              "thieu-mau-thieu-sat:lab.pl"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Ferritin dưới 20 µg/L: dự trữ sắt thấp hoặc giáp ranh",
+         "c": [
+          "thieu-mau-thieu-sat:lab.rch"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

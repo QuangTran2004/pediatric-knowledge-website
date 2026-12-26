@@ -227,5 +227,79 @@
    "to": 165
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán teo cơ tủy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Phát hiện bằng cách nào?",
+     "c": [
+      "thoai-hoa-co-tuy:a3",
+      "thoai-hoa-co-tuy:ab15265"
+     ],
+     "if": [
+      {
+       "a": "Sàng lọc sơ sinh",
+       "c": [
+        "thoai-hoa-co-tuy:a3"
+       ],
+       "then": [
+        {
+         "t": "PCR thời gian thực tìm mất đoạn gen SMN1",
+         "c": [
+          "thoai-hoa-co-tuy:a3"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có triệu chứng",
+       "c": [
+        "thoai-hoa-co-tuy:ab15265"
+       ],
+       "then": [
+        {
+         "t": "Chậm hoặc thoái lui vận động, yếu cơ gốc chi, giảm phản xạ gân xương",
+         "c": [
+          "thoai-hoa-co-tuy:ab15265"
+         ]
+        },
+        {
+         "t": "Tìm mất đoạn exon 7 của gen SMN1, gặp ở 95%",
+         "c": [
+          "thoai-hoa-co-tuy:vc50"
+         ]
+        },
+        {
+         "t": "Từ sau sinh đến 6 tháng, khó thở, ho và nuốt kém: thể I",
+         "c": [
+          "thoai-hoa-co-tuy:vc35"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Phân biệt loạn dưỡng cơ, chấn thương tủy cổ ở trẻ đẻ ngôi mông",
+     "c": [
+      "thoai-hoa-co-tuy:vnu159_89",
+      "thoai-hoa-co-tuy:a4"
+     ]
+    },
+    {
+     "t": "Đau cơ không phải là dấu hiệu của bệnh",
+     "c": [
+      "thoai-hoa-co-tuy:vnu159_96"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

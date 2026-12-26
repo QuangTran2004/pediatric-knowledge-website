@@ -208,5 +208,73 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Từ sàng lọc đến điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "C3 trên giấy thấm máu khô, phối hợp tỷ lệ C3/C2 và C3/C0",
+     "c": [
+      "acid-methylmalonic-mau:a1",
+      "acid-methylmalonic-mau:a2"
+     ]
+    },
+    {
+     "t": "Sàng lọc nghi mắc bệnh?",
+     "c": [
+      "acid-methylmalonic-mau:a3"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Điều trị chuyển hóa ngay trong lúc chờ xác định",
+         "c": [
+          "acid-methylmalonic-mau:a3"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không, nhưng sơ sinh li bì, nôn, hôn mê",
+       "c": [
+        "acid-methylmalonic-mau:a8"
+       ],
+       "then": [
+        {
+         "t": "Nghĩ tới bệnh: mỗi đợt mất bù có thể đe dọa tính mạng",
+         "c": [
+          "acid-methylmalonic-mau:a8",
+          "acid-methylmalonic-mau:a9"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khiếm khuyết cobalamin: hydroxocobalamin tiêm, không dùng cyanocobalamin",
+     "c": [
+      "acid-methylmalonic-mau:a6",
+      "acid-methylmalonic-mau:a13"
+     ]
+    },
+    {
+     "t": "Tránh nhịn ăn, tăng đạm, thuốc độc với thận",
+     "c": [
+      "acid-methylmalonic-mau:ab140917"
+     ],
+     "tone": "alert"
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

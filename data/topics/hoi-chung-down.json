@@ -994,7 +994,208 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Thừa nhiễm sắc thể 21 và các cơ quan bị ảnh hưởng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Không phân ly trong giảm phân: khoảng 95%",
+     "c": [
+      "hoi-chung-down:a1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Chuyển đoạn Robertson: 3–4%",
+     "c": [
+      "hoi-chung-down:a1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Thể khảm: 1–2%",
+     "c": [
+      "hoi-chung-down:a1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thừa một nhiễm sắc thể 21",
+     "c": [
+      "hoi-chung-down:ab22720"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Mất cân bằng liều gen: gen trên nhiễm sắc thể 21 biểu hiện quá mức",
+     "c": [
+      "hoi-chung-down:a2"
+     ],
+     "guess": true
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Rối loạn quá trình phát triển",
+     "c": [
+      "hoi-chung-down:a2"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Khuyết tật trí tuệ",
+     "c": [
+      "hoi-chung-down:ab22720"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Tim bẩm sinh, tới 50%",
+     "c": [
+      "hoi-chung-down:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Sơ sinh: giảm trương lực, tắc tá tràng",
+     "c": [
+      "hoi-chung-down:a8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Bệnh bạch cầu, bệnh tuyến giáp",
+     "c": [
+      "hoi-chung-down:vnu364_37"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "maybe"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Sàng lọc, chẩn đoán và theo dõi hội chứng Down",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thời điểm?",
+     "c": [
+      "hoi-chung-down:a3",
+      "hoi-chung-down:a5"
+     ],
+     "if": [
+      {
+       "a": "Trước sinh",
+       "c": [
+        "hoi-chung-down:a3"
+       ],
+       "then": [
+        {
+         "t": "Khoảng sáng sau gáy trên 3 mm là bất thường",
+         "c": [
+          "hoi-chung-down:a3"
+         ]
+        },
+        {
+         "t": "Kết hợp tuổi mẹ chỉ phát hiện khoảng 70%",
+         "c": [
+          "hoi-chung-down:a4"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sau sinh",
+       "c": [
+        "hoi-chung-down:a5"
+       ],
+       "then": [
+        {
+         "t": "Nghi ngờ: phải làm nhiễm sắc thể đồ",
+         "c": [
+          "hoi-chung-down:a5"
+         ]
+        },
+        {
+         "t": "Phân biệt suy giáp bẩm sinh, trisomy 18, trisomy 13",
+         "c": [
+          "hoi-chung-down:a6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Sàng lọc tuyến giáp sau sinh, lúc 6 tháng tuổi và hằng năm",
+     "c": [
+      "hoi-chung-down:vc43"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

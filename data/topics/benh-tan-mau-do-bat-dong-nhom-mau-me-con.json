@@ -85,6 +85,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "benh-tan-mau-do-bat-dong-nhom-mau-me-con:f1",
+   "section": "pathophysiology",
+   "text": "Mẹ Rh âm, con Rh dương: máu con sang mẹ",
+   "doc": "pmid-32491355",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "benh-tan-mau-do-bat-dong-nhom-mau-me-con:f2",
+   "section": "pathophysiology",
+   "text": "Bất đồng Rh thường nặng hơn ABO",
+   "doc": "pmid-32491355",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a2",
    "section": "pathophysiology",
    "text": "Mẹ được mẫn cảm khi tiếp xúc với kháng nguyên hồng cầu lạ, sinh ra kháng thể.",
@@ -170,5 +186,195 @@
    "to": 251
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Kháng thể của mẹ phá hủy hồng cầu của con",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Mẹ Rh âm, con Rh dương: máu con sang mẹ",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Mẹ nhóm máu O có sẵn kháng thể kháng A, kháng B",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Mẹ được mẫn cảm, sinh kháng thể",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "IgG qua nhau thai",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:ab13553"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Hồng cầu của thai hoặc trẻ sơ sinh bị phá hủy",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a1"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thiếu máu, vàng da",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:ab13553"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Phù thai",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a7"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Vàng da nhân",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a7"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Bất đồng Rh thường nặng hơn ABO",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:f2"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ vàng da sớm nghi bất đồng nhóm máu",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Vàng da sớm, nặng hoặc kéo dài kèm thiếu máu",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a5"
+     ]
+    },
+    {
+     "t": "Coombs gián tiếp ở mẹ, trực tiếp ở con",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a4"
+     ]
+    },
+    {
+     "t": "Nhóm máu mẹ và con?",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:vnkc_66_67",
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:vnkc_68_69"
+     ],
+     "if": [
+      {
+       "a": "Mẹ O, con A hoặc B",
+       "c": [
+        "benh-tan-mau-do-bat-dong-nhom-mau-me-con:vnkc_66_67"
+       ],
+       "then": [
+        {
+         "t": "Bất đồng ABO: vàng da thường ngày 2–3",
+         "c": [
+          "benh-tan-mau-do-bat-dong-nhom-mau-me-con:vnkc_66_67"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Mẹ Rh (-), con Rh (+)",
+       "c": [
+        "benh-tan-mau-do-bat-dong-nhom-mau-me-con:vnkc_68_69"
+       ],
+       "then": [
+        {
+         "t": "Bất đồng Rh: thường từ lần mang thai thứ 2",
+         "c": [
+          "benh-tan-mau-do-bat-dong-nhom-mau-me-con:vnkc_68_69"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Nghi ngờ trước sinh: hội chẩn chuyên khoa sản – thai",
+     "c": [
+      "benh-tan-mau-do-bat-dong-nhom-mau-me-con:a6"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

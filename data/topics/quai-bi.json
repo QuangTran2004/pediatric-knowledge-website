@@ -101,6 +101,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "quai-bi:f1",
+   "section": "pathophysiology",
+   "text": "Nhiễm tế bào đơn nhân ở hạch vùng, rồi vào máu",
+   "doc": "pmid-30521206",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:f2",
+   "section": "pathophysiology",
+   "text": "Viêm tuyến nước bọt",
+   "doc": "pmid-30521206",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:f3",
+   "section": "pathophysiology",
+   "text": "Viêm tinh hoàn, buồng trứng, tụy, tuyến vú",
+   "doc": "pmid-30521206",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:f4",
+   "section": "pathophysiology",
+   "text": "Viêm hệ thần kinh trung ương",
+   "doc": "pmid-30521206",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "quai-bi:f5",
+   "section": "pathophysiology",
+   "text": "Lây từ 2 ngày trước đến 5 ngày sau khi có triệu chứng",
+   "doc": "pmid-30521206",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "quai-bi:a2",
    "section": "pathophysiology",
    "text": "Virus lây chủ yếu qua giọt bắn đường hô hấp.",
@@ -255,5 +295,180 @@
    "to": 152
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Virus quai bị từ đường hô hấp tới nhiều cơ quan",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Giọt bắn từ người bệnh, cả người không triệu chứng",
+     "c": [
+      "quai-bi:a2",
+      "quai-bi:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Protein bề mặt virus gắn acid sialic, vào tế bào",
+     "c": [
+      "quai-bi:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Nhiễm tế bào đơn nhân ở hạch vùng, rồi vào máu",
+     "c": [
+      "quai-bi:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Viêm tuyến nước bọt",
+     "c": [
+      "quai-bi:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Viêm tinh hoàn, buồng trứng, tụy, tuyến vú",
+     "c": [
+      "quai-bi:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Viêm hệ thần kinh trung ương",
+     "c": [
+      "quai-bi:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đau vùng mang tai, lỗ ống Stensen đỏ, phù",
+     "c": [
+      "quai-bi:vb8",
+      "quai-bi:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Lây từ 2 ngày trước đến 5 ngày sau khi có triệu chứng",
+     "c": [
+      "quai-bi:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ sưng tuyến mang tai",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Đau rõ nhất trước nắp tai, mỏm chũm, góc hàm; lỗ ống Stensen đỏ",
+     "c": [
+      "quai-bi:vb8",
+      "quai-bi:a6"
+     ]
+    },
+    {
+     "t": "Biểu hiện điển hình?",
+     "c": [
+      "quai-bi:a8"
+     ],
+     "if": [
+      {
+       "a": "Điển hình",
+       "then": [
+        {
+         "t": "Quai bị là nguyên nhân nhiễm trùng thường gặp nhất",
+         "c": [
+          "quai-bi:a8"
+         ]
+        },
+        {
+         "t": "Tự khỏi: giảm đau, chườm ấm hoặc lạnh",
+         "c": [
+          "quai-bi:a9",
+          "quai-bi:a10"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Không điển hình",
+       "then": [
+        {
+         "t": "Nghĩ tới nguyên nhân khác; RT-PCR để xác định",
+         "c": [
+          "quai-bi:a8",
+          "quai-bi:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Viêm tinh hoàn: chưa chứng minh được lợi ích của corticosteroid",
+     "c": [
+      "quai-bi:a11"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

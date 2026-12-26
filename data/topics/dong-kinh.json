@@ -452,6 +452,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "dong-kinh:f8",
+   "section": "pathophysiology",
+   "text": "Mất cân bằng hưng phấn và ức chế, ngưỡng co giật hạ",
+   "doc": "pmid-28613516",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dong-kinh:f9",
+   "section": "pathophysiology",
+   "text": "Triệu chứng tùy vùng não bị lan tới",
+   "doc": "pmid-28613516",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dong-kinh:f10",
+   "section": "pathophysiology",
+   "text": "Cơn kéo dài: toan lactic, tăng thân nhiệt, suy hô hấp",
+   "doc": "pmid-28613516",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dong-kinh:f11",
+   "section": "pathophysiology",
+   "text": "Glutamat là chất dẫn truyền kích thích phổ biến nhất",
+   "doc": "pmid-28613516",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dong-kinh:f12",
+   "section": "pathophysiology",
+   "text": "GABA là chất dẫn truyền ức chế quan trọng",
+   "doc": "pmid-28613516",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "dong-kinh:a5",
    "section": "pathophysiology",
    "text": "Mỗi người có một ngưỡng co giật riêng; thuốc, yếu tố di truyền, rối loạn điện giải, tình trạng ngủ, nhiễm trùng hoặc tổn thương não có thể đẩy người bệnh vượt ngưỡng này.",
@@ -831,7 +871,287 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế phát sinh cơn co giật",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Yếu tố di truyền, tổn thương não",
+     "c": [
+      "dong-kinh:a5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Yếu tố kích gợi: rối loạn điện giải, độc chất, nhiễm trùng, chấn thương",
+     "c": [
+      "dong-kinh:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tăng kích thích qua glutamat",
+     "c": [
+      "dong-kinh:mech.byt",
+      "dong-kinh:f11"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Giảm ức chế qua GABA",
+     "c": [
+      "dong-kinh:mech.byt",
+      "dong-kinh:f12"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Biến đổi dòng ion qua màng",
+     "c": [
+      "dong-kinh:mech.byt"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Mất cân bằng hưng phấn và ức chế, ngưỡng co giật hạ",
+     "c": [
+      "dong-kinh:f8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Neuron phóng điện đồng bộ, lan rộng dần",
+     "c": [
+      "dong-kinh:a6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Triệu chứng tùy vùng não bị lan tới",
+     "c": [
+      "dong-kinh:f9"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Cơn toàn thể: co cứng rồi co giật",
+     "c": [
+      "dong-kinh:a7"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "outcome",
+     "t": "Cơn kéo dài: toan lactic, tăng thân nhiệt, suy hô hấp",
+     "c": [
+      "dong-kinh:f10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán động kinh",
+   "for": "Trẻ em có cơn nghi động kinh",
+   "updated": "2026-12-26",
+   "note": "Không chẩn đoán động kinh nếu lâm sàng không có cơn; không dùng điện não đồ để loại trừ động kinh.",
+   "flow": [
+    {
+     "t": "Hỏi người chứng kiến, xem video cơn; đo điện tâm đồ 12 chuyển đạo",
+     "c": [
+      "dong-kinh:hist.nice"
+     ]
+    },
+    {
+     "t": "Có đúng là cơn động kinh?",
+     "c": [
+      "dong-kinh:a9",
+      "dong-kinh:a13"
+     ],
+     "if": [
+      {
+       "a": "Hiện tượng khác",
+       "then": [
+        {
+         "t": "Quan trọng nhất là phân biệt với ngất",
+         "c": [
+          "dong-kinh:a13"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nghi động kinh",
+       "then": [
+        {
+         "t": "Sốt, suy giảm miễn dịch hoặc nghi nhiễm trùng thần kinh trung ương?",
+         "c": [
+          "dong-kinh:a11"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Chọc dịch não tủy",
+             "c": [
+              "dong-kinh:a11"
+             ],
+             "tone": "alert"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Đường huyết, công thức máu, chức năng gan, điện giải, calci",
+             "c": [
+              "dong-kinh:labs.byt"
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Điện não đồ khi thức, tốt nhất trong 72 giờ sau cơn",
+         "c": [
+          "dong-kinh:eeg.nice"
+         ]
+        },
+        {
+         "t": "Cộng hưởng từ não để tìm nguyên nhân",
+         "c": [
+          "dong-kinh:labs.byt"
+         ]
+        },
+        {
+         "t": "Chẩn đoán khi cơn định hình, ngắn, lặp lại, kết hợp điện não đồ",
+         "c": [
+          "dong-kinh:dx.byt",
+          "dong-kinh:vb8"
+         ]
+        },
+        {
+         "t": "Dưới 2 tuổi, nghi co thắt nhũ nhi?",
+         "c": [
+          "dong-kinh:spasm.nice"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Trong 24 giờ hội chẩn, chuyển khẩn tới chuyên khoa thần kinh nhi",
+             "c": [
+              "dong-kinh:spasm.nice"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Xác định đúng thể co giật trước khi chọn thuốc",
+             "c": [
+              "dong-kinh:worse.nice"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -147,6 +147,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-xuong-tuy:f1",
+   "section": "pathophysiology",
+   "text": "Tế bào xương tiết hóa chất kéo bạch cầu trung tính, đại thực bào",
+   "doc": "pmid-30335283",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-xuong-tuy:f2",
+   "section": "pathophysiology",
+   "text": "Gốc oxy, men tiêu protein diệt vi khuẩn nhưng làm hại xương",
+   "doc": "pmid-30335283",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-xuong-tuy:f3",
+   "section": "pathophysiology",
+   "text": "Áp lực trong tủy tăng, thiếu máu xương",
+   "doc": "pmid-30335283",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-xuong-tuy:f4",
+   "section": "pathophysiology",
+   "text": "Hủy cốt bào tăng hoạt động",
+   "doc": "pmid-30335283",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-xuong-tuy:f5",
+   "section": "pathophysiology",
+   "text": "Mảnh xương chết, nơi vi khuẩn ẩn náu",
+   "doc": "pmid-30335283",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-xuong-tuy:f6",
+   "section": "pathophysiology",
+   "text": "Xương mới quanh ổ, đường rò",
+   "doc": "pmid-30335283",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-xuong-tuy:a2",
    "section": "pathophysiology",
    "text": "Ở trẻ em, vi khuẩn chủ yếu đến theo đường máu, thường vào hành xương của xương dài.",
@@ -235,5 +283,322 @@
    "to": 105
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế viêm xương tủy đường máu ở trẻ em",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Vi khuẩn trong máu, hay gặp nhất là tụ cầu vàng",
+     "c": [
+      "viem-xuong-tuy:a2",
+      "viem-xuong-tuy:vnhh_1_2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Hành xương dài: máu chảy chậm",
+     "c": [
+      "viem-xuong-tuy:a2",
+      "viem-xuong-tuy:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tế bào xương tiết hóa chất kéo bạch cầu trung tính, đại thực bào",
+     "c": [
+      "viem-xuong-tuy:f1"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Gốc oxy, men tiêu protein diệt vi khuẩn nhưng làm hại xương",
+     "c": [
+      "viem-xuong-tuy:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Áp lực trong tủy tăng, thiếu máu xương",
+     "c": [
+      "viem-xuong-tuy:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Hủy cốt bào tăng hoạt động",
+     "c": [
+      "viem-xuong-tuy:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Mảnh xương chết, nơi vi khuẩn ẩn náu",
+     "c": [
+      "viem-xuong-tuy:f5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Xương mới quanh ổ, đường rò",
+     "c": [
+      "viem-xuong-tuy:f6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Ở nhũ nhi: lan qua sụn tăng trưởng vào khớp",
+     "c": [
+      "viem-xuong-tuy:a4"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Không chịu tỳ chân, giả liệt",
+     "c": [
+      "viem-xuong-tuy:a5"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Rối loạn tăng trưởng, biến dạng, hoại tử vô mạch",
+     "c": [
+      "viem-xuong-tuy:a8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ nghi viêm xương tủy",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Không chịu tỳ chân, giả liệt có giá trị hơn vị trí đau trẻ kể",
+     "c": [
+      "viem-xuong-tuy:a5"
+     ]
+    },
+    {
+     "t": "Có thể rất kín đáo, không sốt, CRP bình thường",
+     "c": [
+      "viem-xuong-tuy:rkbon1"
+     ]
+    },
+    {
+     "t": "Tràn dịch khớp rõ, hạn chế vận động, đau dữ dội?",
+     "c": [
+      "viem-xuong-tuy:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Nghĩ tới viêm khớp nhiễm khuẩn",
+         "c": [
+          "viem-xuong-tuy:a6"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "X-quang chỉ rõ sau 10–14 ngày; bình thường không loại trừ",
+         "c": [
+          "viem-xuong-tuy:vnhh_16_17"
+         ]
+        },
+        {
+         "t": "Cộng hưởng từ hoặc cắt lớp vi tính",
+         "c": [
+          "viem-xuong-tuy:vnhh_21"
+         ]
+        },
+        {
+         "t": "Sinh thiết mô xương viêm: tiêu chuẩn vàng, để chọn kháng sinh",
+         "c": [
+          "viem-xuong-tuy:vnhh_23"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Luôn nghĩ đến chấn thương, bạo hành, bệnh ác tính",
+     "c": [
+      "viem-xuong-tuy:rkbon3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Thời gian điều trị",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Cấy máu hoặc mô trước, kháng sinh tĩnh mạch sớm",
+     "c": [
+      "viem-xuong-tuy:vnhh_25"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Kèm viêm khớp nhiễm khuẩn?",
+     "c": [
+      "viem-xuong-tuy:rkbon2",
+      "viem-xuong-tuy:vnhh_25"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Thường chỉ cần kháng sinh",
+         "c": [
+          "viem-xuong-tuy:rkbon2"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có mủ, tổ chức hoại tử",
+       "then": [
+        {
+         "t": "Dẫn lưu",
+         "c": [
+          "viem-xuong-tuy:vnhh_25"
+         ],
+         "tone": "refer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tụ cầu vàng không biến chứng, đáp ứng tốt?",
+     "c": [
+      "viem-xuong-tuy:a7"
+     ],
+     "if": [
+      {
+       "a": "Phải",
+       "then": [
+        {
+         "t": "Thường 3–4 tuần",
+         "c": [
+          "viem-xuong-tuy:a7"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có biến chứng",
+       "then": [
+        {
+         "t": "Lâu hơn",
+         "c": [
+          "viem-xuong-tuy:a7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tài liệu trong nước: ít nhất 6 tuần",
+     "c": [
+      "viem-xuong-tuy:vnhh_25"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

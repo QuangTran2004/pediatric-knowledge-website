@@ -212,6 +212,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "adhd:f5",
+   "section": "pathophysiology",
+   "text": "Mẹ hút thuốc, thai nhi phơi nhiễm rượu, thiếu dinh dưỡng",
+   "doc": "pmid-28722868",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "adhd:a3",
    "section": "pathophysiology",
    "text": "Hồi đai trước và vỏ não trước trán lưng bên nhỏ hơn bình thường, được cho là liên quan với giảm khả năng hướng tới mục tiêu.",
@@ -419,7 +427,158 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Những thay đổi ở não được cho là liên quan với tăng động giảm chú ý",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Di truyền: một trong những rối loạn tâm thần có tính di truyền cao nhất",
+     "c": [
+      "adhd:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Mẹ hút thuốc, thai nhi phơi nhiễm rượu, thiếu dinh dưỡng",
+     "c": [
+      "adhd:f5"
+     ],
+     "guess": true
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Hồi đai trước và vỏ não trước trán lưng bên nhỏ hơn",
+     "c": [
+      "adhd:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Giảm hoạt động vùng trán – thể vân",
+     "c": [
+      "adhd:a4"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giảm khả năng hướng tới mục tiêu",
+     "c": [
+      "adhd:a3"
+     ],
+     "guess": true
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Kém chú ý, lộn xộn, khó hoàn thành việc, hay quên",
+     "c": [
+      "adhd:ab28684"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "maybe"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "maybe"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "maybe"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "maybe"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "maybe"
+    }
+   ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận chẩn đoán tăng động giảm chú ý",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kém chú ý, lộn xộn, khó hoàn thành việc, hay quên",
+     "c": [
+      "adhd:ab28684"
+     ]
+    },
+    {
+     "t": "Quan sát trẻ ở nhiều hoàn cảnh; thang Vanderbilt có phần của giáo viên và bố mẹ",
+     "c": [
+      "adhd:vn40",
+      "adhd:a7"
+     ]
+    },
+    {
+     "t": "Có ít nhất 6 trong 9 triệu chứng, trước 12 tuổi, kéo dài sáu tháng, ở nhiều môi trường?",
+     "c": [
+      "adhd:a5",
+      "adhd:ab28685"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phù hợp với tăng động giảm chú ý; không có xét nghiệm đặc hiệu",
+         "c": [
+          "adhd:a5",
+          "adhd:a6"
+         ]
+        },
+        {
+         "t": "Tìm rối loạn đi kèm: chống đối, tic, khó khăn về đọc, viết",
+         "c": [
+          "adhd:vn42"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tìm rối loạn khác gây triệu chứng tương tự",
+         "c": [
+          "adhd:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

@@ -301,6 +301,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "choc:f11",
+   "section": "pathophysiology",
+   "text": "Côn trùng đốt, trầy xước, viêm da cơ địa, thủy đậu, chấy rận",
+   "doc": "pmid-28613693",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "choc:a4",
    "section": "pathophysiology",
    "text": "Chốc nguyên phát xảy ra trên da lành; chốc thứ phát xảy ra trên vết thương có sẵn.",
@@ -516,7 +524,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vi khuẩn bám vào da có hàng rào bị phá vỡ",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Côn trùng đốt, trầy xước, viêm da cơ địa, thủy đậu, chấy rận",
+     "c": [
+      "choc:f11"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Lộ fibronectin để vi khuẩn bám",
+     "c": [
+      "choc:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Tụ cầu vàng 80%, liên cầu nhóm A 10%",
+     "c": [
+      "choc:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Mụn nước, mụn mủ vỡ, vảy tiết màu mật ong",
+     "c": [
+      "choc:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Thể có bọng nước trên nền dát đỏ",
+     "c": [
+      "choc:vc10"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Tự lây sang vùng da khác",
+     "c": [
+      "choc:a7"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Viêm cầu thận ở khoảng 5%",
+     "c": [
+      "choc:a13"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm mô tế bào, nhiễm khuẩn huyết",
+     "c": [
+      "choc:f9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

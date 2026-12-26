@@ -257,5 +257,66 @@
    "to": 40
   }
  ],
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Tiếp cận trẻ giảm ba dòng tế bào máu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Thiếu máu, nhiễm trùng, xuất huyết dưới da và niêm mạc",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a5",
+      "suy-tuy-xuong-mac-phai:vn15"
+     ]
+    },
+    {
+     "t": "Công thức máu, hồng cầu lưới, tiêu bản máu",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a7"
+     ]
+    },
+    {
+     "t": "Sinh thiết tủy xương",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a7"
+     ]
+    },
+    {
+     "t": "Tủy bị xâm lấn bởi u hoặc xơ hóa?",
+     "c": [
+      "suy-tuy-xuong-mac-phai:a10"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Bạch cầu cấp, bệnh Gaucher",
+         "c": [
+          "suy-tuy-xuong-mac-phai:a10"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Suy tủy: tìm bệnh di truyền bằng đứt gãy nhiễm sắc thể, độ dài telomere",
+         "c": [
+          "suy-tuy-xuong-mac-phai:a9"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

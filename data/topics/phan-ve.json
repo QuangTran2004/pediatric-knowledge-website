@@ -369,6 +369,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "phan-ve:f1",
+   "section": "pathophysiology",
+   "text": "IgE bắt chéo trên dưỡng bào và bạch cầu ái kiềm",
+   "doc": "pmid-29489197",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:f2",
+   "section": "pathophysiology",
+   "text": "Giải phóng ngay histamin, tryptase",
+   "doc": "pmid-29489197",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:f3",
+   "section": "pathophysiology",
+   "text": "Tạo leucotrien, prostaglandin, yếu tố hoạt hóa tiểu cầu",
+   "doc": "pmid-29489197",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:f4",
+   "section": "pathophysiology",
+   "text": "Giãn mạch, tăng tính thấm thành mạch",
+   "doc": "pmid-29489197",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:f5",
+   "section": "pathophysiology",
+   "text": "Co thắt phế quản",
+   "doc": "pmid-29489197",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:f6",
+   "section": "pathophysiology",
+   "text": "Giảm tưới máu mô",
+   "doc": "pmid-29489197",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:f7",
+   "section": "pathophysiology",
+   "text": "Nhịp tim nhanh",
+   "doc": "pmid-29489197",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-ve:f8",
+   "section": "pathophysiology",
+   "text": "Giảm tưới máu cơ quan sống còn",
+   "doc": "pmid-29489197",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "phan-ve:a3",
    "section": "pathophysiology",
    "text": "Điển hình là phản ứng quá mẫn typ I qua IgE; dưỡng bào và bạch cầu ái kiềm giải phóng hóa chất trung gian khi tiếp xúc lại với dị nguyên.",
@@ -830,7 +894,162 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của phản vệ",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Gặp lại dị nguyên: thuốc, thức ăn, côn trùng đốt",
+     "c": [
+      "phan-ve:a2",
+      "phan-ve:a3"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "IgE bắt chéo trên dưỡng bào và bạch cầu ái kiềm",
+     "c": [
+      "phan-ve:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Giải phóng ngay histamin, tryptase",
+     "c": [
+      "phan-ve:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tạo leucotrien, prostaglandin, yếu tố hoạt hóa tiểu cầu",
+     "c": [
+      "phan-ve:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Giãn mạch, tăng tính thấm thành mạch",
+     "c": [
+      "phan-ve:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Co thắt phế quản",
+     "c": [
+      "phan-ve:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Ngứa, mày đay; có thể chưa xuất hiện",
+     "c": [
+      "phan-ve:a5"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Khó thở, nghẹn họng",
+     "c": [
+      "phan-ve:a6"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Giảm tưới máu mô",
+     "c": [
+      "phan-ve:f6"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Nhịp tim nhanh",
+     "c": [
+      "phan-ve:f7"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Giảm tưới máu cơ quan sống còn",
+     "c": [
+      "phan-ve:f8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "l",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

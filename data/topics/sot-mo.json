@@ -248,6 +248,30 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "sot-mo:f10",
+   "section": "pathophysiology",
+   "text": "Tế bào nội mô và tế bào khác tiết cytokin",
+   "doc": "pmid-32644327",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-mo:f11",
+   "section": "pathophysiology",
+   "text": "Viêm gan, suy thận, viêm não màng não",
+   "doc": "pmid-32644327",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-mo:f12",
+   "section": "pathophysiology",
+   "text": "Suy hô hấp cấp, viêm cơ tim",
+   "doc": "pmid-32644327",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "sot-mo:a2",
    "section": "pathophysiology",
    "text": "Vi khuẩn nhiễm tế bào nội mô, gây viêm mạch và thâm nhiễm lympho T, đại thực bào quanh mạch.",
@@ -702,7 +726,185 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế bệnh sinh của sốt mò",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ấu trùng mò mang Orientia tsutsugamushi đốt",
+     "c": [
+      "sot-mo:a1",
+      "sot-mo:ab43270"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Vi khuẩn nhiễm tế bào nội mô",
+     "c": [
+      "sot-mo:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Viêm mạch, thâm nhiễm lympho T, đại thực bào quanh mạch",
+     "c": [
+      "sot-mo:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào nội mô và tế bào khác tiết cytokin",
+     "c": [
+      "sot-mo:f10"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Diệt vi khuẩn",
+     "c": [
+      "sot-mo:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Tổn thương mô",
+     "c": [
+      "sot-mo:a3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Sốt cao đột ngột, đau đầu, phát ban",
+     "c": [
+      "sot-mo:vn10",
+      "sot-mo:a4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Viêm gan, suy thận, viêm não màng não",
+     "c": [
+      "sot-mo:f11"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "outcome",
+     "t": "Suy hô hấp cấp, viêm cơ tim",
+     "c": [
+      "sot-mo:f12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị sốt mò",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Doxycyclin thường 7 ngày hoặc azithromycin 3 ngày",
+     "c": [
+      "sot-mo:vn57",
+      "sot-mo:a9"
+     ]
+    },
+    {
+     "t": "Suy hô hấp nặng?",
+     "c": [
+      "sot-mo:f4"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Thở oxy, đặt nội khí quản, thở máy",
+         "c": [
+          "sot-mo:f4"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Bù dịch uống",
+         "c": [
+          "sot-mo:f4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Đúng thuốc thường hết sốt trong vòng 1 đến 3 ngày",
+     "c": [
+      "sot-mo:f9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

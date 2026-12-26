@@ -169,5 +169,136 @@
    ]
   ]
  },
- "updated": "2026-12-25"
+ "figures": [
+  {
+   "id": "tiep-can",
+   "kind": "EMERGENCY",
+   "title": "Khám lần đầu và khám lần hai",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Khám lần đầu thật nhanh, theo thứ tự",
+     "c": [
+      "da-chan-thuong:a4",
+      "da-chan-thuong:rkmaj2"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Chảy máu ồ ạt",
+       "c": [
+        "da-chan-thuong:rkmaj2"
+       ]
+      },
+      {
+       "t": "Đường thở, kèm cố định cột sống cổ",
+       "c": [
+        "da-chan-thuong:rkmaj2"
+       ]
+      },
+      {
+       "t": "Hô hấp",
+       "c": [
+        "da-chan-thuong:rkmaj2"
+       ]
+      },
+      {
+       "t": "Tuần hoàn",
+       "c": [
+        "da-chan-thuong:rkmaj2"
+       ]
+      },
+      {
+       "t": "Thần kinh",
+       "c": [
+        "da-chan-thuong:rkmaj2"
+       ]
+      },
+      {
+       "t": "Bộc lộ",
+       "c": [
+        "da-chan-thuong:rkmaj2"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không để bỏng, gãy hở làm gián đoạn trình tự",
+     "c": [
+      "da-chan-thuong:a6"
+     ]
+    },
+    {
+     "t": "Nghi gãy khung chậu không vững?",
+     "c": [
+      "da-chan-thuong:rktra12"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Giữ cố định bằng tay trong khi đặt đai khung chậu khẩn cấp",
+         "c": [
+          "da-chan-thuong:rktra12"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Giữ cố định cột sống cổ cho đến khi loại trừ được chấn thương",
+         "c": [
+          "da-chan-thuong:rkcer01"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Khám lần hai: từ đầu đến chân, từ trước ra sau",
+     "c": [
+      "da-chan-thuong:rkmaj1"
+     ]
+    },
+    {
+     "t": "Trẻ xấu đi?",
+     "c": [
+      "da-chan-thuong:a7"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Làm lại toàn bộ khám lần đầu",
+         "c": [
+          "da-chan-thuong:a7"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Đánh giá lại nhiều lần: tổn thương có thể chưa lộ rõ",
+         "c": [
+          "da-chan-thuong:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-26"
 }

@@ -186,6 +186,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "bong:f1",
+   "section": "pathophysiology",
+   "text": "Vùng đông vón ở giữa: tế bào chết, protein biến tính",
+   "doc": "pmid-28613481",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong:f2",
+   "section": "pathophysiology",
+   "text": "Vùng ứ trệ: tuần hoàn bị tổn thương",
+   "doc": "pmid-28613481",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong:f3",
+   "section": "pathophysiology",
+   "text": "Vùng sung huyết ngoài cùng: tăng tuần hoàn",
+   "doc": "pmid-28613481",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bong:f4",
+   "section": "pathophysiology",
+   "text": "Hồi sức và chăm sóc tốt: vùng ứ trệ hồi phục",
+   "doc": "pmid-28613481",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "bong:a15",
    "section": "pathophysiology",
    "text": "Tại chỗ, vùng trung tâm bị hoại tử; vùng ứ trệ bao quanh còn có thể hồi phục nếu hồi sức và chăm sóc vết bỏng tốt.",
@@ -774,7 +806,170 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Cơ chế tổn thương tại chỗ và toàn thân trong bỏng nhiệt",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Lửa, chất lỏng nóng, vật nóng",
+     "c": [
+      "bong:a13"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Vùng đông vón ở giữa: tế bào chết, protein biến tính",
+     "c": [
+      "bong:f1"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Vùng ứ trệ: tuần hoàn bị tổn thương",
+     "c": [
+      "bong:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Vùng sung huyết ngoài cùng: tăng tuần hoàn",
+     "c": [
+      "bong:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cause",
+     "t": "Tụt huyết áp kéo dài, chăm sóc kém",
+     "c": [
+      "bong:a16"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Vết bỏng rộng và sâu thêm",
+     "c": [
+      "bong:a16"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "organ",
+     "t": "Hồi sức và chăm sóc tốt: vùng ứ trệ hồi phục",
+     "c": [
+      "bong:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "cell",
+     "t": "Bỏng rộng: chất trung gian gây viêm",
+     "c": [
+      "bong:a17"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "organ",
+     "t": "Tăng tính thấm mao mạch, thoát dịch và protein",
+     "c": [
+      "bong:a17"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Phù, tụt huyết áp",
+     "c": [
+      "bong:a17",
+      "bong:a18"
+     ]
+    },
+    {
+     "id": "l",
+     "role": "outcome",
+     "t": "Phù phổi, giảm tưới máu cơ quan",
+     "c": [
+      "bong:a18"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "outcome",
+     "t": "Nhiễm khuẩn vết bỏng, nhiễm khuẩn huyết",
+     "c": [
+      "bong:a41"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "m",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "h",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "i",
+     "to": "k",
+     "how": "lead"
+    },
+    {
+     "from": "k",
+     "to": "l",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
