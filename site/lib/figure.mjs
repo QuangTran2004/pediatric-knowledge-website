@@ -16,10 +16,13 @@ export function authority(docs, perStatement = docs) {
   const [cls, name] = [["MOH_NATIONAL", () => "hướng dẫn của Bộ Y tế Việt Nam"], ["NATIONAL_CONSENSUS", (d) => `khuyến cáo của ${d.issuer}`], ["HOSPITAL_PROTOCOL", (d) => `phác đồ của ${d.issuer} (không phải hướng dẫn quốc gia)`]].find(([c]) => vn.some((d) => d.class === c)) ?? [];
   if (cls && perStatement.filter((d) => d.country === "VN" && d.class === cls).length * 2 < perStatement.length) return `Tổng hợp từ nhiều nguồn, trong đó có ${name(vn.find((d) => d.class === cls))}; số sau mỗi ô cho biết nguồn của ô đó.`;
   if (vn.some((d) => d.class === "MOH_NATIONAL")) return docs.every((d) => d.class === "MOH_NATIONAL") ? "Theo hướng dẫn của Bộ Y tế Việt Nam." : "Theo hướng dẫn của Bộ Y tế Việt Nam, có bổ sung từ nguồn khác; số sau mỗi ô cho biết nguồn của ô đó.";
-  const society = vn.find((d) => d.class === "NATIONAL_CONSENSUS"); if (society) return `Theo khuyến cáo của ${society.issuer}.`;
-  const hospital = vn.find((d) => d.class === "HOSPITAL_PROTOCOL"); if (hospital) return `Theo phác đồ của ${hospital.issuer}, không phải hướng dẫn quốc gia.`;
+  // a society or hospital does not stand behind a cell that rests on someone else: say so
+  const more = (c) => docs.every((d) => d.class === c) ? "" : "; có bổ sung từ nguồn khác, số sau mỗi ô cho biết nguồn của ô đó";
+  const society = vn.find((d) => d.class === "NATIONAL_CONSENSUS"); if (society) return `Theo khuyến cáo của ${society.issuer}${more("NATIONAL_CONSENSUS")}.`;
+  const hospital = vn.find((d) => d.class === "HOSPITAL_PROTOCOL"); if (hospital) return `Theo phác đồ của ${hospital.issuer}, không phải hướng dẫn quốc gia${more("HOSPITAL_PROTOCOL")}.`;
   const local = vn.find((d) => d.type === "GUIDELINE"); if (local) return `Theo văn bản của ${local.issuer}, không phải hướng dẫn quốc gia${docs.some((d) => d.country !== "VN") ? "; có bổ sung từ nguồn khác, số sau mỗi ô cho biết nguồn của ô đó" : ""}.`;
   if (docs.some((d) => ["GUIDELINE", "CONSENSUS"].includes(d.type))) return "Theo hướng dẫn nước ngoài. Thư viện chưa có hướng dẫn trong nước cho nội dung này.";
+  if (docs.some((d) => d.type === "DRUG_LABEL")) return `Theo tờ thông tin sản phẩm${docs.every((d) => d.type === "DRUG_LABEL") ? "" : " và tổng quan học thuật"}. Thư viện chưa có hướng dẫn chính thức cho nội dung này.`;
   return "Theo tổng quan học thuật. Thư viện chưa có hướng dẫn chính thức cho nội dung này.";
 }
 

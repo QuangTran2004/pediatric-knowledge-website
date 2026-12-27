@@ -62,6 +62,26 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vac-xin-thuy-dau:a36",
+   "section": "vax_contraindication",
+   "text": "Gia đình có người suy giảm miễn dịch: chỉ tiêm khi đã xác định trẻ có miễn dịch bình thường.",
+   "doc": "cdc-schedule-contraindications",
+   "locator": "Child Immunization Schedule Appendix › Appendix – Guide to Contraindications and Precautions to Commonly Used Vaccines › Other Vaccines",
+   "quote": "Vaccines and other Immunizing Agents: Varicella (VAR) Measles, mumps, rubella, and varicella (MMRV) […] Pregnancy Family history of altered immunocompetence, unless verified clinically or by laboratory testing as immunocompetent",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-thuy-dau:a37",
+   "section": "vax_precaution",
+   "text": "Bệnh cấp tính mức độ vừa hoặc nặng: thận trọng.",
+   "doc": "cdc-schedule-contraindications",
+   "locator": "Child Immunization Schedule Appendix › Appendix – Guide to Contraindications and Precautions to Commonly Used Vaccines › Other Vaccines",
+   "quote": "Use of aspirin or aspirin-containing products Moderate or severe acute illness with or without fever If using MMRV",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vac-xin-thuy-dau:a30",
    "section": "vax_interval",
    "text": "Mức tối thiểu theo CDC: liều 1 từ 12 tháng tuổi, liều sau cách 12 tuần.",
@@ -430,6 +450,9 @@
   "vax_contraindication": [
    [
     "vac-xin-thuy-dau:a17"
+   ],
+   [
+    "vac-xin-thuy-dau:a36"
    ]
   ],
   "vax_precaution": [
@@ -440,6 +463,9 @@
    ],
    [
     "vac-xin-thuy-dau:a33"
+   ],
+   [
+    "vac-xin-thuy-dau:a37"
    ]
   ],
   "vax_reaction": [
@@ -484,5 +510,195 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "hieu-qua",
+   "kind": "CHART",
+   "title": "Hiệu quả của vắc xin thủy đậu",
+   "for": "Trẻ em, theo CDC",
+   "updated": "2026-12-27",
+   "section": "vx-hieu-qua",
+   "unit": "%",
+   "bars": [
+    {
+     "t": "Một liều, mọi ca thủy đậu",
+     "v": "82",
+     "c": [
+      "vac-xin-thuy-dau:a4"
+     ]
+    },
+    {
+     "t": "Một liều, ca nặng",
+     "v": "98",
+     "c": [
+      "vac-xin-thuy-dau:a4"
+     ]
+    },
+    {
+     "t": "Hai liều, mọi ca thủy đậu",
+     "v": "92",
+     "c": [
+      "vac-xin-thuy-dau:a4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "truoc-va-sau",
+   "kind": "APPROACH",
+   "title": "Trước và sau khi tiêm vắc xin thủy đậu",
+   "for": "Trẻ từ 12 tháng tuổi",
+   "updated": "2026-12-27",
+   "section": "vx-chong-chi-dinh",
+   "flow": [
+    {
+     "t": "Có chống chỉ định?",
+     "c": [
+      "vac-xin-thuy-dau:a17",
+      "vac-xin-thuy-dau:a26",
+      "vac-xin-thuy-dau:a36"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không tiêm",
+         "c": [
+          "vac-xin-thuy-dau:a17"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Phản vệ sau liều trước hoặc với một thành phần của vắc xin",
+           "c": [
+            "vac-xin-thuy-dau:a17"
+           ]
+          },
+          {
+           "t": "Suy giảm miễn dịch nặng, có thai",
+           "c": [
+            "vac-xin-thuy-dau:a17"
+           ]
+          },
+          {
+           "t": "Gia đình có người suy giảm miễn dịch mà chưa xác định trẻ có miễn dịch bình thường",
+           "c": [
+            "vac-xin-thuy-dau:a36"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Có lý do phải chờ?",
+         "c": [
+          "vac-xin-thuy-dau:a19",
+          "vac-xin-thuy-dau:a37",
+          "sang-loc-truoc-tiem-chung:a12"
+         ],
+         "if": [
+          {
+           "a": "Mới dùng chế phẩm máu có kháng thể",
+           "then": [
+            {
+             "t": "Hoãn",
+             "c": [
+              "vac-xin-thuy-dau:a19",
+              "sang-loc-truoc-tiem-chung:a11"
+             ],
+             "tone": "refer",
+             "list": [
+              {
+               "t": "Bộ Y tế: tiêm khi đủ 3 tháng sau khi dùng globulin miễn dịch",
+               "c": [
+                "sang-loc-truoc-tiem-chung:a11"
+               ]
+              },
+              {
+               "t": "CDC: chờ 3–11 tháng tùy chế phẩm",
+               "c": [
+                "vac-xin-thuy-dau:a19"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Đang hoặc vừa hóa trị, xạ trị, dùng corticosteroid liều cao trong 14 ngày",
+           "then": [
+            {
+             "t": "Hoãn, theo Bộ Y tế",
+             "c": [
+              "sang-loc-truoc-tiem-chung:a12"
+             ],
+             "tone": "refer"
+            }
+           ]
+          },
+          {
+           "a": "Sốt hoặc mắc bệnh cấp tính",
+           "then": [
+            {
+             "t": "Hoãn",
+             "c": [
+              "chong-chi-dinh-tiem-chung:a16",
+              "vac-xin-thuy-dau:a37"
+             ],
+             "tone": "refer",
+             "list": [
+              {
+               "t": "Bộ Y tế: tạm hoãn khi mắc bệnh cấp tính hoặc nhiễm trùng, sốt trên 38 °C",
+               "c": [
+                "chong-chi-dinh-tiem-chung:a16"
+               ]
+              },
+              {
+               "t": "CDC: thận trọng khi bệnh mức độ vừa hoặc nặng",
+               "c": [
+                "vac-xin-thuy-dau:a37"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tiêm; dùng cùng ngày với MMR thì ở vị trí khác, nếu không thì cách ít nhất 4 tuần",
+             "c": [
+              "vac-xin-thuy-dau:a29"
+             ]
+            },
+            {
+             "t": "Tránh aspirin và salicylat trong 6 tuần sau tiêm",
+             "c": [
+              "vac-xin-thuy-dau:a18"
+             ]
+            },
+            {
+             "t": "Có ban sau tiêm: tránh gần người suy giảm miễn dịch chưa có miễn dịch thủy đậu đến khi hết ban",
+             "c": [
+              "vac-xin-thuy-dau:a27"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-27"
 }

@@ -84,6 +84,16 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vac-xin-cum:a36",
+   "section": "vax_contraindication",
+   "text": "CDC cũng không dùng vắc xin sống cho trẻ 2–4 tuổi từng hen hoặc khò khè, trẻ không có lách và trẻ có ốc tai điện tử.",
+   "doc": "cdc-schedule-contraindications",
+   "locator": "Child Immunization Schedule Appendix › Appendix – Guide to Contraindications and Precautions to Commonly Used Vaccines › COVID-19 and influenza Vaccines",
+   "quote": "Influenza, live attenuated (LAIV3) [Flumist] […] Children age 2–4 years with a history of asthma or wheezing Anatomic or functional asplenia […] Cochlear implant",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vac-xin-cum:a21",
    "section": "vax_interval",
    "text": "Mức tối thiểu theo CDC: vắc xin bất hoạt từ 6 tháng tuổi, vắc xin sống xịt mũi từ 2 tuổi, hai liều trong mùa đầu cách nhau 4 tuần.",
@@ -108,6 +118,15 @@
    "section": "vax_contraindication",
    "text": "Vắc xin sống không dùng cho trẻ đang điều trị bằng salicylat.",
    "warning": true,
+   "doc": "ema-fluenz",
+   "locator": "tr. 3 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.3 Contraindications",
+   "page": 3,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a35",
+   "section": "vax_contraindication",
+   "text": "Vắc xin sống không dùng cho trẻ suy giảm miễn dịch do bệnh hoặc do thuốc.",
    "doc": "ema-fluenz",
    "locator": "tr. 3 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.3 Contraindications",
    "page": 3,
@@ -322,6 +341,16 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vac-xin-cum:a34",
+   "section": "vax_schedule",
+   "text": "Từ 6 tháng đến 8 tuổi, đã có ít nhất 2 liều trước mùa này: chỉ cần 1 liều.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccination Schedule",
+   "quote": "1 or 2 doses each influenza season for children age 6 months through 8 years 1 dose if 2 or more doses are documented prior to July 1",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vac-xin-cum:a26",
    "section": "vax_serious",
    "text": "Nếu vắc xin bất hoạt có làm tăng nguy cơ hội chứng Guillain-Barré thì không quá 1–2 ca trên một triệu người tiêm.",
@@ -387,6 +416,9 @@
     "vac-xin-cum:a10",
     "vac-xin-cum:a11",
     "vac-xin-cum:a12"
+   ],
+   [
+    "vac-xin-cum:a34"
    ]
   ],
   "vax_dose": [
@@ -401,6 +433,10 @@
    ],
    [
     "vac-xin-cum:a27"
+   ],
+   [
+    "vac-xin-cum:a35",
+    "vac-xin-cum:a36"
    ]
   ],
   "vax_precaution": [
@@ -457,5 +493,107 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "chon-loai",
+   "kind": "APPROACH",
+   "title": "Tiêm cúm cho trẻ: chọn loại và số liều",
+   "for": "Trẻ từ 6 tháng tuổi",
+   "updated": "2026-12-27",
+   "section": "vx-lich",
+   "flow": [
+    {
+     "t": "Chọn loại theo tuổi:",
+     "c": [
+      "vac-xin-cum:a21"
+     ],
+     "if": [
+      {
+       "a": "6 tháng đến dưới 2 tuổi",
+       "then": [
+        {
+         "t": "Chỉ dùng vắc xin bất hoạt",
+         "c": [
+          "vac-xin-cum:a21",
+          "vac-xin-cum:a17"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 2 tuổi",
+       "then": [
+        {
+         "t": "Vắc xin bất hoạt hoặc vắc xin sống xịt mũi",
+         "c": [
+          "vac-xin-cum:a21"
+         ],
+         "list": [
+          {
+           "t": "Không dùng loại sống khi suy giảm miễn dịch, hen nặng, đang khò khè hoặc đang điều trị bằng salicylat",
+           "c": [
+            "vac-xin-cum:a35",
+            "vac-xin-cum:a28",
+            "vac-xin-cum:a27"
+           ]
+          },
+          {
+           "t": "CDC còn loại trừ: 2–4 tuổi từng hen hoặc khò khè, không có lách, có ốc tai điện tử",
+           "c": [
+            "vac-xin-cum:a36"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tuổi và số liều cúm đã tiêm?",
+     "c": [
+      "vac-xin-cum:a10",
+      "vac-xin-cum:a11",
+      "vac-xin-cum:a34"
+     ],
+     "if": [
+      {
+       "a": "Từ 6 tháng đến 8 tuổi, chưa có đủ 2 liều trước đây",
+       "then": [
+        {
+         "t": "2 liều cách nhau ít nhất 4 tuần",
+         "c": [
+          "vac-xin-cum:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 6 tháng đến 8 tuổi, đã có ít nhất 2 liều",
+       "then": [
+        {
+         "t": "1 liều",
+         "c": [
+          "vac-xin-cum:a34"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 9 tuổi",
+       "then": [
+        {
+         "t": "1 liều mỗi mùa",
+         "c": [
+          "vac-xin-cum:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-27"
 }

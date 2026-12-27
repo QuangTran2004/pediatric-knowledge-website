@@ -52,6 +52,18 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vac-xin-viem-gan-b:a37",
+   "section": "vax_special",
+   "text": "Trẻ đẻ non dưới 34 tuần có mẹ HBsAg dương tính hoặc chưa xét nghiệm: chuyển đến bệnh viện để khám sàng lọc và tiêm.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 7 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 2.2. Các trường hợp tạm hoãn",
+   "page": 7,
+   "quote": "g) Trẻ sinh non có tudi thai < 34 tuần: […] Nếu mẹ có HBsAg (+) hoặc mẹ không xét nghiệm chuyển khám sàng lọc và tiêm chủng tại bệnh viện.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vac-xin-viem-gan-b:a5",
    "section": "vax_products",
    "text": "Ở dịch vụ có vắc xin đơn giá (như Engerix-B) và vắc xin phối hợp có thành phần viêm gan B (Infanrix Hexa, Hexaxim).",
@@ -488,6 +500,9 @@
    ],
    [
     "vac-xin-viem-gan-b:a31"
+   ],
+   [
+    "vac-xin-viem-gan-b:a37"
    ]
   ],
   "vax_coadmin": [
@@ -507,5 +522,98 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "lieu-so-sinh",
+   "kind": "APPROACH",
+   "title": "Liều viêm gan B sau sinh, theo HBsAg của mẹ",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-27",
+   "section": "vx-chi-dinh",
+   "flow": [
+    {
+     "t": "HBsAg của mẹ?",
+     "c": [
+      "viem-gan-b:vnp1_102_103_104",
+      "vac-xin-viem-gan-b:a28",
+      "vac-xin-viem-gan-b:a10"
+     ],
+     "if": [
+      {
+       "a": "Dương tính",
+       "then": [
+        {
+         "t": "Vắc xin trong 24 giờ, và huyết thanh kháng viêm gan B tốt nhất trong 12 giờ, không muộn hơn 24 giờ, ở vị trí khác",
+         "c": [
+          "viem-gan-b:vnp1_102_103_104"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Đẻ non dưới 34 tuần: khám sàng lọc và tiêm tại bệnh viện",
+           "c": [
+            "vac-xin-viem-gan-b:a37"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không rõ",
+       "then": [
+        {
+         "t": "Vắc xin trong vòng 12 giờ, theo CDC",
+         "c": [
+          "vac-xin-viem-gan-b:a28"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Đẻ non dưới 34 tuần: khám sàng lọc và tiêm tại bệnh viện",
+           "c": [
+            "vac-xin-viem-gan-b:a37"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Âm tính",
+       "then": [
+        {
+         "t": "Vắc xin trong vòng 24 giờ",
+         "c": [
+          "vac-xin-viem-gan-b:a10"
+         ],
+         "list": [
+          {
+           "t": "Lỡ thì tiêm sớm trong vòng 28 ngày",
+           "c": [
+            "vac-xin-viem-gan-b:a10"
+           ]
+          },
+          {
+           "t": "Đẻ non dưới 34 tuần, ở cơ sở ngoài bệnh viện: tạm hoãn đến khi đủ 34 tuần tuổi hiệu chỉnh",
+           "c": [
+            "vac-xin-viem-gan-b:a23"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tiếp theo: 3 liều vắc xin phối hợp, bắt đầu khi đủ 2 tháng tuổi",
+     "c": [
+      "vac-xin-viem-gan-b:a11"
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-27"
 }

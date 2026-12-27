@@ -18,9 +18,15 @@ test("chú thích dưới hình gọi đúng cấp của nguồn: Bộ Y tế, b
   assert.equal(authority([province]), "Theo văn bản của Sở Y tế Quảng Ngãi, không phải hướng dẫn quốc gia.");
   assert.match(authority([cdc, province]), /^Theo văn bản của Sở Y tế Quảng Ngãi, không phải hướng dẫn quốc gia; có bổ sung/);
   assert.match(authority([cdc, study]), /^Theo hướng dẫn nước ngoài/);
+  // the leaflet of a product is not an academic review
+  const leaflet = { country: "EU", class: "PUBLICATION", type: "DRUG_LABEL", issuer: "EMA" };
+  assert.match(authority([leaflet]), /^Theo tờ thông tin sản phẩm\. Thư viện chưa có hướng dẫn chính thức/);
+  assert.match(authority([leaflet, study]), /^Theo tờ thông tin sản phẩm và tổng quan học thuật\./);
   // one box out of three from the Ministry does not make the figure the Ministry's guidance
   assert.match(authority([moh, cdc], [moh, cdc]), /^Theo hướng dẫn của Bộ Y tế Việt Nam, có bổ sung/);
   assert.match(authority([moh, cdc], [moh, cdc, cdc]), /^Tổng hợp từ nhiều nguồn, trong đó có hướng dẫn của Bộ Y tế Việt Nam; số sau mỗi ô/);
   const hospital = { country: "VN", class: "HOSPITAL_PROTOCOL", type: "GUIDELINE", issuer: "Bệnh viện Nhi đồng 1" };
+  assert.equal(authority([hospital]), "Theo phác đồ của Bệnh viện Nhi đồng 1, không phải hướng dẫn quốc gia.");
+  assert.match(authority([hospital, cdc]), /^Theo phác đồ của Bệnh viện Nhi đồng 1, không phải hướng dẫn quốc gia; có bổ sung từ nguồn khác/);
   assert.match(authority([hospital, cdc], [hospital, cdc, cdc]), /^Tổng hợp từ nhiều nguồn, trong đó có phác đồ của Bệnh viện Nhi đồng 1 \(không phải hướng dẫn quốc gia\)/);
 });

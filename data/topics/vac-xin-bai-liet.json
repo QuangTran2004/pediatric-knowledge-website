@@ -420,5 +420,250 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "uong-va-tiem",
+   "kind": "PROTOCOL",
+   "title": "Vắc xin bại liệt uống và tiêm",
+   "for": "Trẻ em",
+   "updated": "2026-12-27",
+   "section": "vx-loai",
+   "cols": [
+    "Điểm so sánh",
+    "Uống (bOPV)",
+    "Tiêm (IPV)"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Thành phần",
+       "c": [
+        "vac-xin-bai-liet:a1",
+        "vac-xin-bai-liet:a2"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Virus sống giảm độc lực, typ 1 và 3",
+       "c": [
+        "vac-xin-bai-liet:a1",
+        "vac-xin-bai-liet:a3"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Virus bất hoạt, typ 1, 2 và 3",
+       "c": [
+        "vac-xin-bai-liet:a2"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Trong nước",
+       "c": [
+        "vac-xin-bai-liet:a12",
+        "vac-xin-bai-liet:a13"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "3 lần, bắt đầu khi đủ 2 tháng tuổi",
+       "c": [
+        "vac-xin-bai-liet:a12"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "2 lần: đủ 5 tháng và đủ 9 tháng tuổi",
+       "c": [
+        "vac-xin-bai-liet:a13"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Miễn dịch tại ruột",
+       "c": [
+        "vac-xin-bai-liet:a7",
+        "vac-xin-bai-liet:a8"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Có, làm giảm lây truyền",
+       "c": [
+        "vac-xin-bai-liet:a7"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Ít hơn",
+       "c": [
+        "vac-xin-bai-liet:a8"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Suy giảm miễn dịch bẩm sinh",
+       "c": [
+        "vac-xin-bai-liet:a22"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Chống chỉ định",
+       "c": [
+        "vac-xin-bai-liet:a22"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Dùng thay thế",
+       "c": [
+        "vac-xin-bai-liet:a22"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "An toàn",
+       "c": [
+        "vac-xin-bai-liet:a24",
+        "vac-xin-bai-liet:a25"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Có thể gây liệt, khoảng 2–4 ca trên một triệu trẻ sinh ra mỗi năm",
+       "c": [
+        "vac-xin-bai-liet:a25"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Phản ứng tại chỗ; chưa ghi nhận phản ứng nặng",
+       "c": [
+        "vac-xin-bai-liet:a24"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "hai-lop",
+   "kind": "MECHANISM",
+   "title": "Vì sao cần cả vắc xin uống và vắc xin tiêm",
+   "for": "Trẻ em",
+   "updated": "2026-12-27",
+   "section": "vx-co-che",
+   "nodes": [
+    {
+     "id": "opv",
+     "role": "cause",
+     "t": "Vắc xin uống",
+     "c": [
+      "vac-xin-bai-liet:a6"
+     ]
+    },
+    {
+     "id": "ipv",
+     "role": "cause",
+     "t": "Vắc xin tiêm",
+     "c": [
+      "vac-xin-bai-liet:a8"
+     ]
+    },
+    {
+     "id": "ruot",
+     "role": "cell",
+     "t": "Virus vắc xin nhân lên ở niêm mạc ruột",
+     "c": [
+      "vac-xin-bai-liet:a6"
+     ]
+    },
+    {
+     "id": "mdr",
+     "role": "cell",
+     "t": "Miễn dịch tại ruột",
+     "c": [
+      "vac-xin-bai-liet:a7"
+     ]
+    },
+    {
+     "id": "lay",
+     "role": "sign",
+     "t": "Đào thải và lây truyền virus",
+     "c": [
+      "vac-xin-bai-liet:a7"
+     ]
+    },
+    {
+     "id": "tk",
+     "role": "organ",
+     "t": "Virus vào hệ thần kinh trung ương",
+     "c": [
+      "vac-xin-bai-liet:a8"
+     ]
+    },
+    {
+     "id": "liet",
+     "role": "outcome",
+     "t": "Rất hiếm: liệt do virus vắc xin",
+     "c": [
+      "vac-xin-bai-liet:a25"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "opv",
+     "to": "ruot",
+     "how": "lead"
+    },
+    {
+     "from": "ruot",
+     "to": "mdr",
+     "how": "lead"
+    },
+    {
+     "from": "mdr",
+     "to": "lay",
+     "how": "down"
+    },
+    {
+     "from": "ipv",
+     "to": "tk",
+     "how": "down"
+    },
+    {
+     "from": "ruot",
+     "to": "liet",
+     "how": "lead"
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-27"
 }

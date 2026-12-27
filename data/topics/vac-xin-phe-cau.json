@@ -264,6 +264,24 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vac-xin-phe-cau:a44",
+   "section": "vax_products",
+   "text": "Synflorix là vắc xin liên hợp.",
+   "doc": "ema-synflorix",
+   "locator": "tr. 2 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 1. NAME OF THE MEDICINAL PRODUCT",
+   "page": 2,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-phe-cau:a45",
+   "section": "vax_products",
+   "text": "Prevenar 20 là vắc xin liên hợp 20 typ.",
+   "doc": "ema-prevenar-20",
+   "locator": "tr. 2 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 1. NAME OF THE MEDICINAL PRODUCT",
+   "page": 2,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vac-xin-phe-cau:a39",
    "section": "vax_coadmin",
    "text": "PCV13 tiêm cùng lúc được với các vắc xin thường quy khác.",
@@ -468,6 +486,10 @@
     "vac-xin-phe-cau:a34",
     "vac-xin-phe-cau:a35",
     "vac-xin-phe-cau:a36"
+   ],
+   [
+    "vac-xin-phe-cau:a44",
+    "vac-xin-phe-cau:a45"
    ]
   ],
   "vax_efficacy": [
@@ -571,5 +593,331 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "che-pham",
+   "kind": "PROTOCOL",
+   "title": "Các vắc xin phế cầu và tuổi dùng",
+   "for": "Trẻ em; tuổi theo EMA, trừ PPSV23 theo CDC",
+   "updated": "2026-12-27",
+   "section": "vx-loai",
+   "cols": [
+    "Chế phẩm",
+    "Loại",
+    "Tuổi dùng"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Prevenar 13",
+       "c": [
+        "vac-xin-phe-cau:a4",
+        "vac-xin-phe-cau:a32"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Liên hợp, 13 typ",
+       "c": [
+        "vac-xin-phe-cau:a2"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "6 tuần đến 17 tuổi",
+       "c": [
+        "vac-xin-phe-cau:a32"
+       ]
+      },
+      {
+       "t": "Loại dùng trong Chương trình tiêm chủng mở rộng",
+       "c": [
+        "vac-xin-phe-cau:a4"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Synflorix",
+       "c": [
+        "vac-xin-phe-cau:a34"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Liên hợp",
+       "c": [
+        "vac-xin-phe-cau:a44"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "6 tuần đến 5 tuổi",
+       "c": [
+        "vac-xin-phe-cau:a34"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Vaxneuvance",
+       "c": [
+        "vac-xin-phe-cau:a35"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Liên hợp, 15 typ",
+       "c": [
+        "vac-xin-phe-cau:a35"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "6 tuần đến dưới 18 tuổi",
+       "c": [
+        "vac-xin-phe-cau:a35"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Prevenar 20",
+       "c": [
+        "vac-xin-phe-cau:a36"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Liên hợp, 20 typ",
+       "c": [
+        "vac-xin-phe-cau:a45"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "6 tuần đến dưới 18 tuổi",
+       "c": [
+        "vac-xin-phe-cau:a36"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "PPSV23",
+       "c": [
+        "vac-xin-phe-cau:a1"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Polysaccharid, 23 typ",
+       "c": [
+        "vac-xin-phe-cau:a1"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Không dùng cho trẻ dưới 2 tuổi",
+       "c": [
+        "vac-xin-phe-cau:a28"
+       ]
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "bat-dau-muon",
+   "kind": "PROTOCOL",
+   "title": "Trẻ chưa tiêm phế cầu: số liều theo tuổi bắt đầu",
+   "for": "Trẻ em; mỗi dòng ghi rõ nguồn",
+   "updated": "2026-12-27",
+   "section": "vx-tiem-bu",
+   "cols": [
+    "Tuổi bắt đầu",
+    "Số liều",
+    "Theo"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Đủ 2 tháng",
+       "c": [
+        "vac-xin-phe-cau:a9"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "2 liều cách nhau ít nhất 2 tháng, nhắc khi đủ 12 tháng",
+       "c": [
+        "vac-xin-phe-cau:a9"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Cục Phòng bệnh; liều nhắc chỉ khi được phê duyệt lộ trình",
+       "c": [
+        "vac-xin-phe-cau:a9",
+        "vac-xin-phe-cau:a10"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Từ 3 tháng đến dưới 24 tháng",
+       "c": [
+        "vac-xin-phe-cau:a18"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "2 liều cách nhau ít nhất 2 tháng",
+       "c": [
+        "vac-xin-phe-cau:a18"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Kế hoạch trong nước",
+       "c": [
+        "vac-xin-phe-cau:a18"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Từ 24 tháng",
+       "c": [
+        "vac-xin-phe-cau:a19"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "1 liều",
+       "c": [
+        "vac-xin-phe-cau:a19"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "WHO",
+       "c": [
+        "vac-xin-phe-cau:a19"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "1–5 tuổi, nguy cơ cao như HIV, hồng cầu hình liềm",
+       "c": [
+        "vac-xin-phe-cau:a26"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Ít nhất 2 liều cách nhau ít nhất 8 tuần",
+       "c": [
+        "vac-xin-phe-cau:a26"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "WHO",
+       "c": [
+        "vac-xin-phe-cau:a26"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "7–11 tháng, Prevenar 13",
+       "c": [
+        "vac-xin-phe-cau:a33"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "2 liều cách nhau ít nhất 1 tháng, thêm 1 liều trong năm thứ hai",
+       "c": [
+        "vac-xin-phe-cau:a33"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "EMA",
+       "c": [
+        "vac-xin-phe-cau:a33"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "12–23 tháng, Prevenar 13",
+       "c": [
+        "vac-xin-phe-cau:a33"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "2 liều cách nhau ít nhất 2 tháng",
+       "c": [
+        "vac-xin-phe-cau:a33"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "EMA",
+       "c": [
+        "vac-xin-phe-cau:a33"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
  "updated": "2026-12-27"
 }

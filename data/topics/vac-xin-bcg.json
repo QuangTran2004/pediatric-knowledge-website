@@ -45,6 +45,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "vac-xin-bcg:a27",
+   "section": "vax_contraindication",
+   "text": "Theo Bộ Y tế, trẻ có triệu chứng nghi nhiễm HIV: tạm hoãn đến khi khẳng định tình trạng nhiễm HIV.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 7 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 3.1. Trẻ phơi nhiễm với HIV, trẻ nhiễm HIV",
+   "page": 7,
+   "quote": "b) Có triệu chứng lâm sàng nghi ngờ nhiễm HIV: Tạm hoãn tiêm chủng cho đến khi khang định tình trạng nhiễm HIV.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-bcg:a28",
+   "section": "vax_contraindication",
+   "text": "Trẻ phơi nhiễm HIV nhưng chưa có dấu hiệu lâm sàng: vẫn tiêm.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 7 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 3.1. Trẻ phơi nhiễm với HIV, trẻ nhiễm HIV",
+   "page": 7,
+   "quote": "a) Phơi nhiễm với HIV nhưng chưa có dấu hiệu lâm sàng: Chỉ định tiêm chủng.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-bcg:a29",
+   "section": "vax_contraindication",
+   "text": "Trẻ sơ sinh sốt trên 38 °C, thân nhiệt dưới 35,5 °C hoặc đang suy chức năng cơ quan, mắc bệnh cấp tính, nhiễm trùng: tiêm khi trẻ đã ổn định.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 6 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 2.2. Các trường hợp tạm hoãn",
+   "page": 6,
+   "quote": "a) Có tình trạng suy chức năng các cơ quan […] b) Mắc các bệnh cấp tính, các bệnh nhiễm trùng. […] c) Sốt > 38°C hoặc hạ thân nhiệt < 35,5°C (đo nhiệt độ tại nách). […] Tiêm chủng khi thân nhiệt của trẻ ôn định.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-bcg:a30",
+   "section": "vax_contraindication",
+   "text": "Trẻ dưới 2000 g: khám sàng lọc và tiêm tại bệnh viện.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 6 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 2.2. Các trường hợp tạm hoãn",
+   "page": 6,
+   "quote": "d) Trẻ có cân nặng < 2000g: Chuyên khám sàng lọc, tiêm chủng tại bệnh viện.",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "vac-xin-bcg:a13",
    "section": "vax_precaution",
    "text": "Theo Bộ Y tế, trẻ đẻ non dưới 34 tuần tạm hoãn BCG, tiêm khi đủ 34 tuần tuổi hiệu chỉnh.",
@@ -313,6 +361,12 @@
   "vax_contraindication": [
    [
     "vac-xin-bcg:a12"
+   ],
+   [
+    "vac-xin-bcg:a27",
+    "vac-xin-bcg:a28",
+    "vac-xin-bcg:a29",
+    "vac-xin-bcg:a30"
    ]
   ],
   "vax_precaution": [
@@ -354,5 +408,255 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "truoc-tiem",
+   "kind": "APPROACH",
+   "title": "Trước khi tiêm BCG cho trẻ sơ sinh",
+   "for": "Trẻ sơ sinh",
+   "updated": "2026-12-27",
+   "section": "vx-chong-chi-dinh",
+   "flow": [
+    {
+     "t": "Có lý do phải hoãn?",
+     "c": [
+      "vac-xin-bcg:a12",
+      "vac-xin-bcg:a13",
+      "vac-xin-bcg:a24",
+      "vac-xin-bcg:a27",
+      "vac-xin-bcg:a29",
+      "vac-xin-bcg:a30"
+     ],
+     "if": [
+      {
+       "a": "Nghi hoặc mắc suy giảm miễn dịch bẩm sinh",
+       "then": [
+        {
+         "t": "Tạm hoãn, khám sàng lọc tại bệnh viện",
+         "c": [
+          "vac-xin-bcg:a12"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Đẻ non dưới 34 tuần",
+       "then": [
+        {
+         "t": "Tạm hoãn, tiêm khi đủ 34 tuần tuổi hiệu chỉnh, theo Bộ Y tế",
+         "c": [
+          "vac-xin-bcg:a13"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Nghi hoặc đã xác định nhiễm HIV",
+       "then": [
+        {
+         "t": "Hoãn",
+         "c": [
+          "vac-xin-bcg:a27",
+          "vac-xin-bcg:a24"
+         ],
+         "tone": "refer",
+         "list": [
+          {
+           "t": "Có triệu chứng nghi nhiễm: đến khi khẳng định tình trạng nhiễm HIV",
+           "c": [
+            "vac-xin-bcg:a27"
+           ]
+          },
+          {
+           "t": "Đã xác định nhiễm: đến khi đã điều trị kháng virus và miễn dịch ổn định, theo WHO",
+           "c": [
+            "vac-xin-bcg:a24"
+           ]
+          },
+          {
+           "t": "Chỉ phơi nhiễm, chưa có dấu hiệu lâm sàng: vẫn tiêm",
+           "c": [
+            "vac-xin-bcg:a28"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Sốt trên 38 °C, thân nhiệt dưới 35,5 °C, suy chức năng cơ quan, bệnh cấp tính hoặc nhiễm trùng",
+       "then": [
+        {
+         "t": "Tiêm khi trẻ đã ổn định",
+         "c": [
+          "vac-xin-bcg:a29"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Dưới 2000 g",
+       "then": [
+        {
+         "t": "Khám sàng lọc và tiêm tại bệnh viện",
+         "c": [
+          "vac-xin-bcg:a30"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Tiêm trong da, một lần, trong vòng 1 tháng sau khi sinh",
+         "c": [
+          "vac-xin-bcg:a9",
+          "vac-xin-bcg:a11"
+         ],
+         "tone": "ok"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cho-tiem",
+   "kind": "PROTOCOL",
+   "title": "Chỗ tiêm BCG: diễn biến thường gặp và biến chứng",
+   "for": "Trẻ đã tiêm BCG",
+   "updated": "2026-12-27",
+   "section": "vx-phan-ung",
+   "cols": [
+    "Biểu hiện",
+    "Ý nghĩa",
+    "Cần biết"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Nốt sẩn từ hai tuần sau tiêm, có thể loét rồi lành sau 2–5 tháng, để lại sẹo",
+       "c": [
+        "vac-xin-bcg:a16"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Diễn biến thường gặp",
+       "c": [
+        "vac-xin-bcg:a15"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Nhẹ, có hoặc không kèm hạch nhỏ: không cần điều trị",
+       "c": [
+        "vac-xin-bcg:a17"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Viêm hạch mủ",
+       "c": [
+        "vac-xin-bcg:a18"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Biến chứng",
+       "c": [
+        "vac-xin-bcg:a18"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Hiếm gặp khi người tiêm được đào tạo tốt",
+       "c": [
+        "vac-xin-bcg:a18"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Viêm xương tủy",
+       "c": [
+        "vac-xin-bcg:a19"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Biến chứng nặng",
+       "c": [
+        "vac-xin-bcg:a19"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Hiếm gặp",
+       "c": [
+        "vac-xin-bcg:a19"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Nhiều tổn thương da",
+       "c": [
+        "vac-xin-bcg:a20"
+       ]
+      },
+      {
+       "t": "Gầy mòn, gan lách hạch to",
+       "c": [
+        "vac-xin-bcg:a22"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Có thể là bệnh BCG lan tỏa",
+       "c": [
+        "vac-xin-bcg:a20",
+        "vac-xin-bcg:a22"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Thường ở người suy giảm miễn dịch",
+       "c": [
+        "vac-xin-bcg:a20"
+       ]
+      },
+      {
+       "t": "Khoảng 1,56–4,29 ca trên một triệu liều",
+       "c": [
+        "vac-xin-bcg:a21"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
  "updated": "2026-12-27"
 }

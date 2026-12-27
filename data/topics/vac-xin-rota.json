@@ -96,7 +96,7 @@
   {
    "key": "vac-xin-rota:a18",
    "section": "vax_precaution",
-   "text": "Hoãn khi trẻ đang viêm dạ dày ruột cấp hoặc sốt kèm bệnh vừa, nặng.",
+   "text": "Có thể hoãn khi trẻ đang viêm dạ dày ruột cấp hoặc sốt kèm bệnh vừa, nặng.",
    "doc": "who-immunization-table-2",
    "locator": "tr. 9",
    "page": 9,
@@ -144,7 +144,7 @@
   {
    "key": "vac-xin-rota:a14",
    "section": "vax_catchup",
-   "text": "Giới hạn tuổi của WHO và CDC khác nhau, cần theo tờ hướng dẫn của chế phẩm.",
+   "text": "Giới hạn tuổi của CDC nằm ngoài nhãn thuốc: theo nhãn, RV1 dùng muộn nhất 24 tuần tuổi và RV5 muộn nhất 32 tuần tuổi.",
    "doc": "cdc-pinkbook-rotavirus",
    "locator": "Chapter 19: Rotavirus › Vaccination Schedule and Use › Rotavirus Vaccine Recommendations",
    "quote": "This is an off-label recommendation for both vaccines, because the labeled maximum age for RV1 vaccine is 24 weeks, and the labeled maximum age for RV5 vaccine is 32 weeks.",
@@ -458,5 +458,294 @@
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "truoc-uong",
+   "kind": "APPROACH",
+   "title": "Trước khi cho trẻ uống vắc xin rota",
+   "for": "Trẻ nhỏ",
+   "updated": "2026-12-27",
+   "section": "vx-chong-chi-dinh",
+   "flow": [
+    {
+     "t": "Có lý do không uống hoặc phải chờ?",
+     "c": [
+      "vac-xin-rota:a16",
+      "vac-xin-rota:a18",
+      "vac-xin-rota:a27",
+      "chong-chi-dinh-tiem-chung:a16"
+     ],
+     "if": [
+      {
+       "a": "Từng lồng ruột, phản vệ sau liều trước, hoặc suy giảm miễn dịch nặng",
+       "then": [
+        {
+         "t": "Không uống",
+         "c": [
+          "vac-xin-rota:a16"
+         ],
+         "tone": "alert",
+         "list": [
+          {
+           "t": "Từng lồng ruột: Bộ Y tế cũng chống chỉ định",
+           "c": [
+            "chong-chi-dinh-tiem-chung:a15"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Dị ứng nặng với latex",
+       "then": [
+        {
+         "t": "Không dùng RV1 (Rotarix), vì dụng cụ uống có latex",
+         "c": [
+          "vac-xin-rota:a27",
+          "vac-xin-rota:a2"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "Đang viêm dạ dày ruột cấp, sốt hoặc mắc bệnh cấp tính",
+       "then": [
+        {
+         "t": "Hoãn",
+         "c": [
+          "chong-chi-dinh-tiem-chung:a16",
+          "vac-xin-rota:a18"
+         ],
+         "tone": "refer",
+         "list": [
+          {
+           "t": "Bộ Y tế: tạm hoãn khi mắc bệnh cấp tính hoặc nhiễm trùng, sốt trên 38 °C",
+           "c": [
+            "chong-chi-dinh-tiem-chung:a16"
+           ]
+          },
+          {
+           "t": "WHO: có thể hoãn khi viêm dạ dày ruột cấp hoặc sốt kèm bệnh vừa, nặng",
+           "c": [
+            "vac-xin-rota:a18"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Còn trong giới hạn tuổi theo nhãn?",
+         "c": [
+          "vac-xin-rota:a14",
+          "vac-xin-rota:a24",
+          "vac-xin-rota:a26"
+         ],
+         "if": [
+          {
+           "a": "Còn",
+           "then": [
+            {
+             "t": "Uống; được uống cùng buổi với các vắc xin khác",
+             "c": [
+              "vac-xin-rota:a23"
+             ],
+             "tone": "ok",
+             "list": [
+              {
+               "t": "Thận trọng khi suy giảm miễn dịch khác, bệnh tiêu hóa mạn tính, nứt đốt sống, bàng quang lộ ngoài",
+               "c": [
+                "vac-xin-rota:a17"
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "a": "Quá giới hạn của nhãn",
+           "then": [
+            {
+             "t": "Các nguồn khác nhau",
+             "c": [
+              "vac-xin-rota:a13",
+              "vac-xin-rota:a12"
+             ],
+             "list": [
+              {
+               "t": "WHO: dưới 24 tháng vẫn nên uống, trên 24 tháng không khuyến cáo",
+               "c": [
+                "vac-xin-rota:a13"
+               ]
+              },
+              {
+               "t": "CDC: không uống sau 8 tháng 0 ngày",
+               "c": [
+                "vac-xin-rota:a12"
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gioi-han-tuoi",
+   "kind": "PROTOCOL",
+   "title": "Số liều và giới hạn tuổi của vắc xin rota",
+   "for": "Trẻ nhỏ; mỗi dòng ghi rõ nguồn",
+   "updated": "2026-12-27",
+   "section": "vx-lich",
+   "cols": [
+    "Theo",
+    "Số liều, liều đầu",
+    "Muộn nhất"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Chương trình tiêm chủng mở rộng",
+       "c": [
+        "vac-xin-rota:a8"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "2 lần, lần 1 khi đủ 2 tháng tuổi, lần 2 cách ít nhất 1 tháng",
+       "c": [
+        "vac-xin-rota:a8"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Bảng lịch không nêu",
+       "c": [
+        "vac-xin-rota:a8"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Rotarix, EMA",
+       "c": [
+        "vac-xin-rota:a24"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "2 liều, từ 6 tuần tuổi, cách nhau ít nhất 4 tuần",
+       "c": [
+        "vac-xin-rota:a24"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Phải xong trước 24 tuần tuổi",
+       "c": [
+        "vac-xin-rota:a24"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "RotaTeq, EMA",
+       "c": [
+        "vac-xin-rota:a26"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "3 liều, liều đầu từ 6 đến 12 tuần tuổi, cách nhau ít nhất 4 tuần",
+       "c": [
+        "vac-xin-rota:a26"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Liều cuối muộn nhất 32 tuần tuổi",
+       "c": [
+        "vac-xin-rota:a26"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "CDC",
+       "c": [
+        "vac-xin-rota:a12"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "RV1 2 liều, RV5 3 liều",
+       "c": [
+        "vac-xin-rota:a10"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Liều đầu không quá 14 tuần 6 ngày, liều cuối không quá 8 tháng 0 ngày",
+       "c": [
+        "vac-xin-rota:a12"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "WHO",
+       "c": [
+        "vac-xin-rota:a13"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Liều đầu càng sớm càng tốt sau 6 tuần tuổi",
+       "c": [
+        "vac-xin-rota:a9"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Trẻ dưới 24 tháng lỡ liều vẫn nên uống; trên 24 tháng không khuyến cáo",
+       "c": [
+        "vac-xin-rota:a13"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
  "updated": "2026-12-27"
 }
