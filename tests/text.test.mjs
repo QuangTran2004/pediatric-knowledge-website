@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { authority } from "../site/lib/figure.mjs";
 import { identifier } from "../site/client/engine.js";
 import { fold, hasAccents, near, norm, words } from "../site/client/text.js";
 
@@ -10,3 +11,11 @@ test("dấu thanh đặt kiểu cũ hay mới là một chữ, nhưng chữ khá
 test("bỏ dấu để tìm khi gõ không dấu", () => { assert.equal(fold("Đái tháo đường"), "dai thao duong"); assert.equal(hasAccents("viem phoi"), false); assert.equal(hasAccents("viêm phổi"), true); assert.deepEqual(words("IL-6, vitamin D3; 0,5 mg/kg"), ["il", "6", "vitamin", "d3", "0", "5", "mg", "kg"]); });
 test("nhận ra PMID, DOI và mã thử nghiệm", () => { assert.equal(identifier("PMID: 31232459"), "#pmid-31232459"); assert.equal(identifier("31232459"), "#pmid-31232459"); assert.equal(identifier("https://doi.org/10.1002/14651858.CD013106.pub2."), "=10.1002/14651858.cd013106.pub2"); assert.equal(identifier("NCT01234567"), "#nct-nct01234567"); assert.equal(identifier("viêm phổi 2024"), null); assert.equal(identifier("2024"), null); });
 test("khoảng cách chữ để gợi ý chính tả", () => { assert.equal(near("kawsaki", "kawasaki", 1), 1); assert.equal(near("ho", "hen", 1), 2); });
+
+test("chú thích dưới hình gọi đúng cấp của nguồn: Bộ Y tế, bệnh viện, tỉnh, nước ngoài", () => {
+  const moh = { country: "VN", class: "MOH_NATIONAL", type: "GUIDELINE", issuer: "Bộ Y tế" }, province = { country: "VN", class: "EXPERT_OPINION", type: "GUIDELINE", issuer: "Sở Y tế Quảng Ngãi" }, cdc = { country: "US", class: "INTL_GUIDELINE", type: "GUIDELINE", issuer: "CDC" }, study = { country: "VN", class: "PUBLICATION", type: "COHORT", issuer: "Tạp chí" };
+  assert.equal(authority([moh]), "Theo hướng dẫn của Bộ Y tế Việt Nam.");
+  assert.equal(authority([province]), "Theo văn bản của Sở Y tế Quảng Ngãi, không phải hướng dẫn quốc gia.");
+  assert.match(authority([cdc, province]), /^Theo văn bản của Sở Y tế Quảng Ngãi, không phải hướng dẫn quốc gia; có bổ sung/);
+  assert.match(authority([cdc, study]), /^Theo hướng dẫn nước ngoài/);
+});

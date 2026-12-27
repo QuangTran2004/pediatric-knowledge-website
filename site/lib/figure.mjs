@@ -15,6 +15,7 @@ export function authority(docs) {
   if (vn.some((d) => d.class === "MOH_NATIONAL")) return docs.every((d) => d.class === "MOH_NATIONAL") ? "Theo hướng dẫn của Bộ Y tế Việt Nam." : "Theo hướng dẫn của Bộ Y tế Việt Nam, có bổ sung từ nguồn khác; số sau mỗi ô cho biết nguồn của ô đó.";
   const society = vn.find((d) => d.class === "NATIONAL_CONSENSUS"); if (society) return `Theo khuyến cáo của ${society.issuer}.`;
   const hospital = vn.find((d) => d.class === "HOSPITAL_PROTOCOL"); if (hospital) return `Theo phác đồ của ${hospital.issuer}, không phải hướng dẫn quốc gia.`;
+  const local = vn.find((d) => d.type === "GUIDELINE"); if (local) return `Theo văn bản của ${local.issuer}, không phải hướng dẫn quốc gia${docs.some((d) => d.country !== "VN") ? "; có bổ sung từ nguồn khác, số sau mỗi ô cho biết nguồn của ô đó" : ""}.`;
   if (docs.some((d) => ["GUIDELINE", "CONSENSUS"].includes(d.type))) return "Theo hướng dẫn nước ngoài. Thư viện chưa có hướng dẫn trong nước cho nội dung này.";
   return "Theo tổng quan học thuật. Thư viện chưa có hướng dẫn chính thức cho nội dung này.";
 }

@@ -4,8 +4,10 @@
  "name_vi": "Tư vấn tiêm chủng cho cha mẹ",
  "name_en": "Vaccine counselling for parents",
  "synonyms_vi": [
+  "do dự vắc xin",
   "lo ngại vắc xin",
   "do dự tiêm chủng",
+  "giảm đau khi tiêm chủng",
   "câu hỏi thường gặp về tiêm chủng"
  ],
  "lay_vi": [
@@ -21,6 +23,56 @@
  ],
  "codes": {},
  "claims": [
+  {
+   "key": "tu-van-tiem-chung:a9",
+   "section": "vax_principle",
+   "text": "Trong nước, trước mỗi lần tiêm phải cho gia đình biết tác dụng, liều lượng, cách dùng của vắc xin và những phản ứng có thể gặp.",
+   "doc": "qd-pb-95-2026",
+   "locator": "Tải Quyết định 95/QĐ-PB",
+   "quote": "Tư vấn, truyền thông cho đối tượng tiêm chủng, cha, mẹ, người giám hộ của trẻ về tác dụng, lợi ích của việc sử dụng vắc xin, sinh phẩm và giải thích những phản ứng có thể gặp sau tiêm chủng. […] Thông báo cho đối tượng tiêm chủng; cha, mẹ hoặc người giám hộ hoặc người đại diện hợp pháp đối với trường hợp người được tiêm chủng là trẻ em, người mất năng lực hành vi dân sự, người bị hạn chế năng lực hành vi dân sự về tác dụng, liều lượng, cách dùng của loại vắc xin, sinh phẩm được tiêm chủng trước mỗi lần tiêm.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a24",
+   "section": "vax_practice",
+   "text": "Giảm đau và sợ khi tiêm, theo một hướng dẫn thực hành lâm sàng: trẻ dưới 12 tháng được bú mẹ, bú bình, uống dung dịch ngọt hoặc ngậm núm vú giả khi tiêm, tùy gia đình chọn.",
+   "doc": "pmid-42767684",
+   "locator": "Recommendations › Physical interventions given orally › Infants (aged 0 to 12 mo)",
+   "quote": "We recommend caregivers be offered the opportunity to provide oral nutritive and non-nutritive interventions to infants (aged 0 to 12 mo) receiving vaccinations, in the form of their preferred option of breastfeeding, bottle-feeding, other sweet-tasting liquids (expressed breast milk, oral rotavirus vaccine, sucrose solution, glucose or dextrose solution), and pacifiers",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a25",
+   "section": "vax_practice",
+   "text": "Mọi lứa tuổi đều nên được đề nghị bôi thuốc tê tại chỗ.",
+   "doc": "pmid-42767684",
+   "locator": "Recommendations › Pharmacologic and physical interventions administered at the injection site › Infants (aged 0 to 12 mo)",
+   "quote": "We recommend caregivers be offered the choice to use topical anesthetics or manual tapping at the injection site for infants (aged 0 to 12 mo) receiving vaccine injections (strong recommendation, high to moderate certainty of evidence). […] We recommend offering topical anesthetics at the injection site for vaccine injections in adults and children older than 12 months and allowing recipients and their support persons to choose whether to use them (strong recommendation, moderate certainty of evidence).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a26",
+   "section": "vax_practice",
+   "text": "Trẻ trên 12 tháng: cho nghe nhạc khi tiêm (khuyến cáo mạnh).",
+   "doc": "pmid-42767684",
+   "locator": "Recommendations › Psychological interventions involving distraction › Adults and children older than 12 months",
+   "quote": "We recommend offering distraction with music for vaccine injections in adults and children older than 12 months and allowing recipients and their support persons to choose whether to use it (strong recommendation; moderate certainty of evidence).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a27",
+   "section": "vax_practice",
+   "text": "Trò chơi, đồ chơi, thực tế ảo hoặc phim cũng có thể dùng để phân tâm (khuyến cáo có điều kiện).",
+   "doc": "pmid-42767684",
+   "locator": "Recommendations › Psychological interventions involving distraction › Adults and children older than 12 months",
+   "quote": "We suggest offering the following distraction interventions for vaccine injections in adults and children older than 12 months — digital and nondigital activities or games, virtual reality, breathing activities with toys, toys (with or without a battery), and videos or movies — and allowing recipients and their support persons to choose their preferred option (conditional recommendation, low to very low certainty of evidence).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
   {
    "key": "tu-van-tiem-chung:a2",
    "section": "vax_counsel",
@@ -58,6 +110,165 @@
    "doc": "cdc-gbp-contraindications",
    "locator": "Contraindications and Precautions › Neither Contraindications nor Precautions › TABLE 4-2. Conditions incorrectly perceived as contraindications or precautions to vaccination (i.e., vaccines may be given under these conditions)",
    "quote": "Mild acute illness with or without fever Lack of previous physical examination in well-appearing person Current antimicrobial therapy",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a11",
+   "section": "vax_counsel",
+   "text": "Nghe với sự đồng cảm và tìm hiểu vì sao cha mẹ lo trước khi trả lời.",
+   "doc": "cdc-talking-parents",
+   "locator": "Talking with Parents about Vaccines › Conversation strategies › Listen to and respond to parents' questions",
+   "quote": "Your willingness to listen with empathy will play a major role in building trust in you, your recommendation, and vaccines. […] When listening, seek to understand the context behind parents' questions before responding so you can be sure the information you provide is appropriate to their concerns.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a12",
+   "section": "vax_counsel",
+   "text": "Gặp câu hỏi chưa biết trả lời: ghi nhận mối lo, nói điều mình biết, hẹn xem lại thông tin ở lần sau.",
+   "doc": "cdc-talking-parents",
+   "locator": "Talking with Parents about Vaccines › Conversation strategies › Listen to and respond to parents' questions",
+   "quote": "If you encounter questions you do not know the answer to, or information from sources you are unfamiliar with, it is best to acknowledge the parent's concerns and share what you do know. […] Offer to review the information they have found and, if necessary, schedule another appointment to discuss it further.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a16",
+   "section": "vax_counsel",
+   "text": "\"Tiêm nhiều mũi cùng lúc có hại không?\" Không có bằng chứng tiêm nhiều vắc xin một lần làm quá tải hệ miễn dịch của trẻ khỏe mạnh.",
+   "doc": "cdc-parent-questions",
+   "locator": "Questions Parents May Ask about Vaccines › Vaccine schedule and number of vaccines › To respond, you can:",
+   "quote": "Share that no evidence suggests that receiving several vaccines at one time will damage or overwhelm a healthy child's immune system.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a17",
+   "section": "vax_counsel",
+   "text": "\"Giãn các mũi ra có tốt hơn không?\" Không có dữ liệu cho thấy giãn mũi là an toàn hay bảo vệ được trẻ.",
+   "doc": "cdc-parent-questions",
+   "locator": "Questions Parents May Ask about Vaccines › Vaccine schedule and number of vaccines › To respond, you can:",
+   "quote": "There are no data to support that spacing out vaccines offers safe or effective protection from these diseases.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a20",
+   "section": "vax_counsel",
+   "text": "\"Con tôi thay đổi hành vi sau khi tiêm?\" Triệu chứng tự kỷ thường bắt đầu vào đúng lứa tuổi tiêm chủng, nhưng không do vắc xin.",
+   "doc": "cdc-parent-questions",
+   "locator": "Questions Parents May Ask about Vaccines › Whether vaccines are linked to autism › Three key items:",
+   "quote": "Share that the onset of autism symptoms often coincides with the timing of vaccines but has nothing to do with vaccines.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a21",
+   "section": "vax_counsel",
+   "text": "Gia đình vẫn từ chối: nói rõ dấu hiệu sớm của bệnh, dặn gọi điện trước khi đưa trẻ ốm đến khám để cơ sở phòng lây cho trẻ khác.",
+   "doc": "cdc-talking-parents",
+   "locator": "Talking with Parents about Vaccines › What if parents refuse to vaccinate?",
+   "quote": "Inform parents about clinical presentations of vaccine-preventable diseases, including early symptoms. […] Remind parents to call before bringing their child into the office, clinic, or emergency department when the child is ill so health care professionals can take precautions to protect others.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a28",
+   "section": "vax_practice",
+   "text": "Nói thật với trẻ lớn rằng mũi tiêm sẽ hơi nhói nhưng không lâu; không kể chuyện đáng sợ, không dọa trẻ bằng mũi tiêm.",
+   "doc": "cdc-before-after-shots",
+   "locator": "Before, During, and After Shots › Before the visit › Be ready to support your child during the vaccine visit",
+   "quote": "If your child is older and you can have a chat: Be honest with your child. […] Explain that shots can pinch or sting, but that it won't hurt for long. […] Avoid telling scary stories or making threats about shots.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a29",
+   "section": "vax_practice",
+   "text": "Thiếu niên dễ ngất ngay sau tiêm: để trẻ ngồi yên 15 phút.",
+   "warning": true,
+   "doc": "cdc-before-after-shots",
+   "locator": "Before, During, and After Shots › Make shots easier on your child › For older children and adolescents",
+   "quote": "Fainting (syncope) can be common among adolescents immediately after getting shots. […] To help prevent any injuries that could occur from a fall while fainting, your preteen or teen should stay seated for 15 minutes after the shot.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a10",
+   "section": "vax_principle",
+   "text": "Cha mẹ coi nhân viên y tế của con là nguồn tin đáng tin nhất về vắc xin, kể cả khi còn do dự.",
+   "doc": "cdc-talking-parents",
+   "locator": "Talking with Parents about Vaccines › Why it matters",
+   "quote": "Parents consider their child's healthcare professionals to be their most trusted source of information when it comes to vaccines. […] This is true even for parents who are vaccine-hesitant or who consider delaying one or more vaccines.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a18",
+   "section": "vax_counsel",
+   "text": "\"Nhôm trong vắc xin có nguy hiểm không?\" Tổng quan 59 nghiên cứu cho thấy vắc xin có tá dược nhôm không liên quan đến hen, rối loạn phổ tự kỷ hay bệnh mạn tính khác.",
+   "doc": "pmid-42091164",
+   "locator": "Abstract",
+   "quote": "Results: The review included 59 studies (37 case series, 11 randomised controlled trials, nine cohort studies, two ecological studies). […] High quality evidence from randomised controlled trials and large cohorts consistently showed no association between aluminium adjuvanted vaccines and serious or long term health outcomes, such as asthma, autism spectrum disorders, or other chronic conditions.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a19",
+   "section": "vax_counsel",
+   "text": "Cục cứng hoặc u hạt tại chỗ gặp dưới 1% sau vắc xin bạch hầu – uốn ván – ho gà và tự khỏi.",
+   "doc": "pmid-42091164",
+   "locator": "Abstract",
+   "quote": "Localised persistent nodules or granulomas were observed infrequently after diphtheria-tetanus-pertussis vaccines, consistent with delayed type hypersensitivity (<1%, self-limited; moderate to low certainty).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a14",
+   "section": "vax_counsel",
+   "text": "Tuy vậy, một thử nghiệm ở Mỹ kết hợp mở đầu khẳng định với phỏng vấn tạo động lực không làm khác biệt về tình trạng tiêm đủ so với tư vấn thường.",
+   "doc": "pmid-40305020",
+   "locator": "Abstract",
+   "quote": "Intervention: Tiered strategy in which clinicians initiated vaccine discussions with all parents using a presumptive format and then used motivational interviewing with parents who verbally resisted recommended vaccines. […] In multivariable regression models, there was no difference between intervention and control arms in mean (SD) percentage of DU (adjusted incidence rate ratio, 1.06; […] 95% CI, 0.69-1.63) or UTD on time (adjusted odds ratio, 1.45; […] 95% CI, 0.69-3.04), although there were increased odds of being UTD on time among Washington intervention (vs control) participants (adjusted odds ratio, 2.47;",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a15",
+   "section": "vax_counsel",
+   "text": "Trong 33 nghiên cứu về truyền thông cho cha mẹ, 25 nghiên cứu có hiệu quả; trao đổi trực tiếp, có tương tác là cách được tác giả nhấn mạnh.",
+   "doc": "pmid-40544799",
+   "locator": "Abstract",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a13",
+   "section": "vax_counsel",
+   "text": "Phỏng vấn tạo động lực: thử nghiệm ngẫu nhiên trên 733 bà mẹ mới sinh ở Pháp cho thấy cách này giảm điểm do dự với vắc xin nhiều hơn phát tờ rơi 5,8 điểm trên thang 100.",
+   "doc": "pmid-37733238",
+   "locator": "Abstract",
+   "quote": "We included 733 mothers from two maternity hospitals in south-eastern France, randomly assigned either arm. […] D-I-D analyses estimated net VH decrease at 5.8/100 points (p = 0.007) and net VI increase at 0.6/10 points (p = 0.005).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a22",
+   "section": "vax_counsel",
+   "text": "Ở Việt Nam, tin về tai biến trên truyền thông ảnh hưởng rõ: trong 429 người tại một phòng tiêm chủng ở Hà Nội, 68,2% nói sẽ do dự và 12,4% sẽ từ chối tiêm sau khi nghe tin.",
+   "doc": "pmid-30233151",
+   "locator": "Abstract",
+   "quote": "Methods: A cross-sectional study was conducted in an urban vaccination clinic in Hanoi, Vietnam from November 2015 to March 2016. […] Results: Among 429 subjects, 68.2% of them said they would be hesitant about receiving vaccines after hearing about AEFIs, while 12.4% of subjects said they would refuse vaccines altogether after hearing about AEFIs.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tu-van-tiem-chung:a23",
+   "section": "vax_counsel",
+   "text": "Người tin tưởng vắc xin do Nhà nước cung cấp ít do dự hơn.",
+   "doc": "pmid-30233151",
+   "locator": "Abstract",
+   "quote": "95% CI=0.19–0.88), and those who displayed trust in government-distributed vaccines (OR=0.20; […] 95% CI=0.06–0.72) were less likely to display hesitancy regarding vaccination.",
    "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },
@@ -114,8 +325,152 @@
     "tu-van-tiem-chung:a6",
     "tu-van-tiem-chung:a7",
     "tu-van-tiem-chung:a8"
+   ],
+   [
+    "tu-van-tiem-chung:a11",
+    "tu-van-tiem-chung:a12",
+    "tu-van-tiem-chung:a13",
+    "tu-van-tiem-chung:a14",
+    "tu-van-tiem-chung:a15",
+    "tu-van-tiem-chung:a16",
+    "tu-van-tiem-chung:a17",
+    "tu-van-tiem-chung:a18",
+    "tu-van-tiem-chung:a19",
+    "tu-van-tiem-chung:a20",
+    "tu-van-tiem-chung:a21",
+    "tu-van-tiem-chung:a22",
+    "tu-van-tiem-chung:a23"
+   ]
+  ],
+  "vax_principle": [
+   [
+    "tu-van-tiem-chung:a9",
+    "tu-van-tiem-chung:a10"
+   ]
+  ],
+  "vax_practice": [
+   [
+    "tu-van-tiem-chung:a24",
+    "tu-van-tiem-chung:a25",
+    "tu-van-tiem-chung:a26",
+    "tu-van-tiem-chung:a27",
+    "tu-van-tiem-chung:a28",
+    "tu-van-tiem-chung:a29"
    ]
   ]
  },
+ "figures": [
+  {
+   "id": "cuoc-tro-chuyen",
+   "kind": "APPROACH",
+   "title": "Trao đổi với cha mẹ về mũi tiêm hôm nay",
+   "for": "Nhân viên tiêm chủng, bác sĩ",
+   "updated": "2026-12-27",
+   "flow": [
+    {
+     "t": "Mở đầu bằng câu khẳng định trẻ cần tiêm những mũi nào",
+     "c": [
+      "tu-van-tiem-chung:a1"
+     ]
+    },
+    {
+     "t": "Nói rõ tác dụng, liều, cách dùng và phản ứng có thể gặp",
+     "c": [
+      "tu-van-tiem-chung:a9"
+     ]
+    },
+    {
+     "t": "Cha mẹ đồng ý?",
+     "c": [
+      "tu-van-tiem-chung:a2"
+     ],
+     "if": [
+      {
+       "a": "Đồng ý",
+       "then": [
+        {
+         "t": "Tiêm và làm trẻ đỡ đau, đỡ sợ",
+         "c": [
+          "tu-van-tiem-chung:a24"
+         ],
+         "tone": "ok",
+         "list": [
+          {
+           "t": "Dưới 12 tháng: bú mẹ, bú bình, dung dịch ngọt hoặc núm vú giả",
+           "c": [
+            "tu-van-tiem-chung:a24"
+           ]
+          },
+          {
+           "t": "Trên 12 tháng: nghe nhạc, trò chơi",
+           "c": [
+            "tu-van-tiem-chung:a26",
+            "tu-van-tiem-chung:a27"
+           ]
+          },
+          {
+           "t": "Thiếu niên: ngồi yên 15 phút sau tiêm",
+           "c": [
+            "tu-van-tiem-chung:a29"
+           ]
+          }
+         ]
+        },
+        {
+         "t": "Dặn cách xử trí sốt, đau, quấy khóc tại nhà",
+         "c": [
+          "tu-van-tiem-chung:a5"
+         ],
+         "tone": "ok"
+        }
+       ]
+      },
+      {
+       "a": "Còn lo ngại",
+       "then": [
+        {
+         "t": "Nghe, tìm hiểu vì sao cha mẹ lo rồi mới trả lời",
+         "c": [
+          "tu-van-tiem-chung:a11"
+         ]
+        },
+        {
+         "t": "Trả lời đúng mối lo cụ thể, bằng lời dễ hiểu",
+         "c": [
+          "tu-van-tiem-chung:a2"
+         ],
+         "list": [
+          {
+           "t": "Chưa biết câu trả lời: nói điều mình biết, hẹn xem lại",
+           "c": [
+            "tu-van-tiem-chung:a12"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Vẫn từ chối",
+       "then": [
+        {
+         "t": "Nói dấu hiệu sớm của bệnh; dặn gọi điện trước khi đưa trẻ ốm đến khám",
+         "c": [
+          "tu-van-tiem-chung:a21"
+         ]
+        },
+        {
+         "t": "Lần khám sau vẫn mời tiêm lại",
+         "c": [
+          "tu-van-tiem-chung:a4"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "updated": "2026-12-27"
 }
