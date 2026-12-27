@@ -104,6 +104,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thieu-mau-tan-mau-tu-mien:f10",
+   "section": "labs",
+   "text": "Xét nghiệm: tủy tăng sinh dòng hồng cầu, hồng cầu lưới tăng",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 48 · TÀI LIỆU THAM KHẢO › 2. CHẨN ĐOÁN › 2.2. Cận lâm sàng",
+   "page": 48,
+   "quote": "Máu ngoại vi - Hồng cầu: Số lượng giảm, kích thước bình thường hoặc to; thiếu máu càng nặng thì kích thước hồng cầu có xu hướng càng to. - Lượng huyết sắc tố và hematocrit giảm. - Hồng cầu lưới tăng. b. […] Xét nghiệm tủy đồ, sinh thiết tủy xương Tủy, sinh giàu tế bào, dòng hồng cầu tăng sinh mạnh, hồng cầu lưới tủy tăng.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thieu-mau-tan-mau-tu-mien:a5",
    "section": "labs",
    "text": "Hồng cầu, huyết sắc tố và hematocrit giảm, hồng cầu lưới tăng.",
@@ -178,6 +189,39 @@
    "locator": "tr. 51",
    "page": 51,
    "quote": "Lâm sàng: Đánh giá mức độ thiếu máu, màu sắc và số lượng nước tiểu, huyết áp, những biểu hiện ở dạ dày…",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau-tu-mien:f6",
+   "section": "pathophysiology",
+   "text": "Tự kháng thể chống hồng cầu",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 48 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG",
+   "page": 48,
+   "quote": "Thiếu máu tan máu tự miễn là bệnh thiếu máu do đời sống của hồng cầu bị rút ngắn bởi sự xuất hiện tự kháng thể chống hồng cầu.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau-tu-mien:f7",
+   "section": "pathophysiology",
+   "text": "Kháng thể nóng hoạt động ở 37 °C, trên 80–90% trường hợp",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 48 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG",
+   "page": 48,
+   "quote": "Các kháng thể này có thể hoạt động ở 37oC (kháng thể nóng) hoặc dưới 37oC (kháng thể lạnh) và cũng có khi hoạt động ở cả hai mức nhiệt độ (kháng thể hỗn hợp). […] Tan máu tự miễn do kháng thể nóng chiếm đến trên 80-90% các trường hợp.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-mau-tan-mau-tu-mien:f8",
+   "section": "pathophysiology",
+   "text": "Kháng thể lạnh hoạt động dưới 37 °C",
+   "doc": "qd-byt-1832-2022",
+   "locator": "tr. 48 · TÀI LIỆU THAM KHẢO › 1. ĐẠI CƯƠNG",
+   "page": 48,
+   "quote": "Các kháng thể này có thể hoạt động ở 37oC (kháng thể nóng) hoặc dưới 37oC (kháng thể lạnh) và cũng có khi hoạt động ở cả hai mức nhiệt độ (kháng thể hỗn hợp).",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -584,7 +628,114 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Tự kháng thể phá hủy hồng cầu",
+   "for": "Theo Bộ Y tế (2022)",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tự kháng thể chống hồng cầu",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:f6"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Kháng thể nóng hoạt động ở 37 °C, trên 80–90% trường hợp",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:f7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Kháng thể lạnh hoạt động dưới 37 °C",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:f8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hồng cầu bị thực bào ở hệ liên võng nội mô",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Bổ thể làm ly giải hồng cầu",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Thiếu máu nhanh, vàng da, gan lách to",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:a4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Xét nghiệm: tủy tăng sinh dòng hồng cầu, hồng cầu lưới tăng",
+     "c": [
+      "thieu-mau-tan-mau-tu-mien:f10"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

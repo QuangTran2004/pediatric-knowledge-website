@@ -117,6 +117,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "con-ngung-tho-o-tre-de-non:f1",
+   "section": "etiology",
+   "text": "Đẻ non, nhất là dưới 28 tuần: kiểm soát hô hấp chưa trưởng thành",
+   "doc": "pmid-28722998",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:f2",
+   "section": "pathophysiology",
+   "text": "Thiếu oxy: thở nhanh lên một lúc rồi thở yếu dần",
+   "doc": "pmid-28722998",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:f3",
+   "section": "pathophysiology",
+   "text": "Phối hợp bú, nuốt, thở kém khi ăn",
+   "doc": "pmid-28722998",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:f4",
+   "section": "pathophysiology",
+   "text": "Lồng ngực mềm, dễ xẹp, cơ hô hấp chóng mệt",
+   "doc": "pmid-28722998",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "con-ngung-tho-o-tre-de-non:f5",
+   "section": "pathophysiology",
+   "text": "Cơn ngừng thở",
+   "doc": "pmid-28722998",
+   "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "con-ngung-tho-o-tre-de-non:a3",
    "section": "pathophysiology",
    "text": "Trung tâm hô hấp của trẻ đẻ non chưa trưởng thành nên dễ ngừng thở khi gặp các yếu tố bất lợi.",
@@ -376,7 +416,109 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vì sao trẻ đẻ non dễ ngừng thở",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đẻ non, nhất là dưới 28 tuần: kiểm soát hô hấp chưa trưởng thành",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Thiếu máu, hạ đường huyết, hạ thân nhiệt, độc chất",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:a4"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Trung tâm hô hấp non yếu, dễ bị ức chế",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:a3"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Thiếu oxy: thở nhanh lên một lúc rồi thở yếu dần",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Phối hợp bú, nuốt, thở kém khi ăn",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Lồng ngực mềm, dễ xẹp, cơ hô hấp chóng mệt",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:f4"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Cơn ngừng thở",
+     "c": [
+      "con-ngung-tho-o-tre-de-non:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

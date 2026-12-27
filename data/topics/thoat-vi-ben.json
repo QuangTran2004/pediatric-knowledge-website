@@ -23,6 +23,15 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "thoat-vi-ben:f4",
+   "section": "clinical",
+   "text": "Khối chắc, đau, nôn, bí đại tiện",
+   "doc": "nhitw-2020",
+   "locator": "tr. 426 · ĐIỀU TRỊ BỆNH LÍ CÒN TỒN TẠI ỐNG PHÚC TINH MẠC BẰNG PHẪU THUẬT NỘI SOI CÓ SỬ DỤNG KIM ENDONEEDLE HỖ TRỢ › 2. CHẨN ĐOÁN",
+   "page": 426,
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "thoat-vi-ben:a6",
    "section": "clinical",
    "text": "Khối phồng lên từng đợt ở bẹn, có thể xuống bìu hoặc môi lớn, rõ khi trẻ khóc, ho, rặn, chạy nhảy và tự hết khi nằm yên.",
@@ -35,6 +44,15 @@
    "key": "thoat-vi-ben:a7",
    "section": "clinical",
    "text": "Khối phồng liên tục mà trẻ không đau có thể do nội dung thoát vị là mạc nối lớn.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 426 · ĐIỀU TRỊ BỆNH LÍ CÒN TỒN TẠI ỐNG PHÚC TINH MẠC BẰNG PHẪU THUẬT NỘI SOI CÓ SỬ DỤNG KIM ENDONEEDLE HỖ TRỢ › 2. CHẨN ĐOÁN",
+   "page": 426,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoat-vi-ben:f5",
+   "section": "complications",
+   "text": "Hoại tử ruột, viêm phúc mạc; bé gái: hoại tử buồng trứng",
    "doc": "nhitw-2020",
    "locator": "tr. 426 · ĐIỀU TRỊ BỆNH LÍ CÒN TỒN TẠI ỐNG PHÚC TINH MẠC BẰNG PHẪU THUẬT NỘI SOI CÓ SỬ DỤNG KIM ENDONEEDLE HỖ TRỢ › 2. CHẨN ĐOÁN",
    "page": 426,
@@ -80,6 +98,24 @@
    "key": "thoat-vi-ben:a10",
    "section": "imaging",
    "text": "Siêu âm thấy ống phúc tinh mạc và nội dung bên trong; X-quang bụng có thể thấy hình ảnh tắc ruột.",
+   "doc": "nhitw-2020",
+   "locator": "tr. 426 · ĐIỀU TRỊ BỆNH LÍ CÒN TỒN TẠI ỐNG PHÚC TINH MẠC BẰNG PHẪU THUẬT NỘI SOI CÓ SỬ DỤNG KIM ENDONEEDLE HỖ TRỢ › 2. CHẨN ĐOÁN",
+   "page": 426,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoat-vi-ben:f2",
+   "section": "pathophysiology",
+   "text": "Ống phúc tinh mạc còn mở sau giai đoạn sinh lý",
+   "doc": "nhitw-2020",
+   "locator": "tr. 426 · ĐIỀU TRỊ BỆNH LÍ CÒN TỒN TẠI ỐNG PHÚC TINH MẠC BẰNG PHẪU THUẬT NỘI SOI CÓ SỬ DỤNG KIM ENDONEEDLE HỖ TRỢ › 1. ĐẠI CƯƠNG",
+   "page": 426,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoat-vi-ben:f6",
+   "section": "pathophysiology",
+   "text": "Tăng áp lực ổ bụng: khóc, ho, rặn",
    "doc": "nhitw-2020",
    "locator": "tr. 426 · ĐIỀU TRỊ BỆNH LÍ CÒN TỒN TẠI ỐNG PHÚC TINH MẠC BẰNG PHẪU THUẬT NỘI SOI CÓ SỬ DỤNG KIM ENDONEEDLE HỖ TRỢ › 2. CHẨN ĐOÁN",
    "page": 426,
@@ -155,6 +191,14 @@
    "text": "Thoát vị bẹn là tình trạng tạng trong ổ bụng chui ra vùng bẹn, trực tiếp qua thành bụng yếu hoặc gián tiếp qua lỗ bẹn sâu.",
    "doc": "pmid-29083830",
    "locator": "Introduction",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thoat-vi-ben:f3",
+   "section": "pathophysiology",
+   "text": "Mất tưới máu: thoát vị nghẹt",
+   "doc": "pmid-29083830",
+   "locator": "Trong toàn văn",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -383,7 +427,118 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ ống phúc tinh mạc còn mở đến thoát vị nghẹt",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Ống phúc tinh mạc còn mở sau giai đoạn sinh lý",
+     "c": [
+      "thoat-vi-ben:f2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tăng áp lực ổ bụng: khóc, ho, rặn",
+     "c": [
+      "thoat-vi-ben:f6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Ruột hoặc mạc nối chui xuống bẹn, bìu",
+     "c": [
+      "thoat-vi-ben:a6",
+      "thoat-vi-ben:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "sign",
+     "t": "Khối phồng từng đợt, tự hết khi nằm yên",
+     "c": [
+      "thoat-vi-ben:a6"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Kẹt nhưng còn tưới máu: thoát vị cầm tù",
+     "c": [
+      "thoat-vi-ben:a2"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Mất tưới máu: thoát vị nghẹt",
+     "c": [
+      "thoat-vi-ben:f3"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Khối chắc, đau, nôn, bí đại tiện",
+     "c": [
+      "thoat-vi-ben:f4"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Hoại tử ruột, viêm phúc mạc; bé gái: hoại tử buồng trứng",
+     "c": [
+      "thoat-vi-ben:f5"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

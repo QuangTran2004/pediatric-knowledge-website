@@ -1,0 +1,127 @@
+{
+ "slug": "tiem-chung-tien-su-phan-ung",
+ "kind": "VACCINE",
+ "name_vi": "Tiêm tiếp khi trẻ từng có phản ứng sau tiêm",
+ "name_en": "Vaccination after a previous reaction",
+ "synonyms_vi": [
+  "tiêm lại sau phản vệ",
+  "tiền sử phản ứng sau tiêm"
+ ],
+ "lay_vi": [
+  "từng sốc phản vệ sau tiêm"
+ ],
+ "synonyms_en": [
+  "revaccination after adverse event"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tiem-chung-tien-su-phan-ung:a1",
+   "section": "vax_rule",
+   "text": "Phản vệ độ III trở lên với liều trước: chống chỉ định vắc xin có cùng thành phần.",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN",
+   "page": 5,
+   "quote": "Có tiền sử phản vệ độ III trở lên sau tiêm chủng vắc xin lần trước (có cùng thành phan)",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tien-su-phan-ung:a2",
+   "section": "vax_rule",
+   "text": "Phản vệ độ II: khám sàng lọc và tiêm tại bệnh viện.",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 1.2. Các trường hợp tạm hoãn",
+   "page": 5,
+   "quote": "Có tiền sử phản ứng phản vệ độ II sau tiêm chủng vắc xin lần trước (có cùng thành phần): chuyển khám sàng lọc và tiêm chủng tại bệnh viện",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tien-su-phan-ung:a3",
+   "section": "vax_rule",
+   "text": "Phản ứng tại chỗ tăng dần sau mỗi lần tiêm: chuyển bệnh viện khám sàng lọc và tiêm.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 6 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 1.2. Các trường hợp tạm hoãn",
+   "page": 6,
+   "quote": "Có tiền sử phản ứng tăng dan sau các lần tiêm chủng trước của cùng loại vắc xin (ví dụ: lần đầu không sưng tấy, lần sau viêm sưng tấy lan tỏa tại vị trí tiêm...): chuyển khám sàng lọc và tiêm chủng tại bệnh viện",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tien-su-phan-ung:a4",
+   "section": "vax_precaution",
+   "text": "Từng bị phản ứng kiểu Arthus hoặc Guillain-Barré trong 6 tuần sau vắc xin có uốn ván: thận trọng, cân nhắc nguy cơ và lợi ích.",
+   "doc": "cdc-schedule-contraindications",
+   "locator": "Child Immunization Schedule Appendix › Appendix – Guide to Contraindications and Precautions to Commonly Used Vaccines › Other Vaccines",
+   "quote": "Guillain-Barré syndrome (GBS) within 6 weeks after previous dose of tetanus-toxoid–containing vaccine History of Arthus-type hypersensitivity reactions",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tien-su-phan-ung:a6",
+   "section": "vax_action",
+   "text": "Xác định loại phản ứng, thời gian xuất hiện và thành phần nghi ngờ trước khi quyết định liều sau.",
+   "doc": "cdc-gbp-adverse",
+   "locator": "Preventing and Managing Adverse Reactions › Managing acute vaccine reactions › Persons who have had an allergic reaction following a previous immunization",
+   "quote": "For an individual patient who has experienced an immediate reaction to immunization, it is important to identify the type of reaction that occurred, obtain a history of prior allergic reactions, and try to identify the particular agent responsible.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tien-su-phan-ung:a7",
+   "section": "vax_action",
+   "text": "Có phản ứng dị ứng tức thì: gửi khám chuyên khoa dị ứng.",
+   "warning": true,
+   "doc": "cdc-gbp-adverse",
+   "locator": "Preventing and Managing Adverse Reactions › Managing acute vaccine reactions › Persons who have had an allergic reaction following a previous immunization",
+   "quote": "Referral of the individual to an allergist for evaluation is usually indicated to possibly determine the component responsible, before making decisions regarding administration of the additional doses of the same vaccine or other vaccines that have the same components.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tien-su-phan-ung:a5",
+   "section": "vax_counsel",
+   "text": "Theo CDC, sốt, khóc kéo dài hoặc cơn giảm trương lực – giảm đáp ứng sau DTP trước đây không còn là chống chỉ định cho liều sau.",
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Neither Contraindications nor Precautions › TABLE 4-2. Conditions incorrectly perceived as contraindications or precautions to vaccination (i.e., vaccines may be given under these conditions)",
+   "quote": "Fever within 48 hours after vaccination with a previous dose of DTP or DTaP Collapse or shock-like state (i.e., hypotonic hyporesponsive episode) within 48 hours after receiving a previous dose of DTP/DTaP Seizure ≤3 days after receiving a previous dose of DTP/DTaP Persistent, inconsolable crying lasting ≥3 hours within 48 hours after receiving a previous dose of DTP/DTaP",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_rule": [
+   [
+    "tiem-chung-tien-su-phan-ung:a1",
+    "tiem-chung-tien-su-phan-ung:a2",
+    "tiem-chung-tien-su-phan-ung:a3"
+   ]
+  ],
+  "vax_precaution": [
+   [
+    "tiem-chung-tien-su-phan-ung:a4"
+   ]
+  ],
+  "vax_counsel": [
+   [
+    "tiem-chung-tien-su-phan-ung:a5"
+   ]
+  ],
+  "vax_action": [
+   [
+    "tiem-chung-tien-su-phan-ung:a6",
+    "tiem-chung-tien-su-phan-ung:a7"
+   ]
+  ]
+ },
+ "updated": "2026-12-27"
+}

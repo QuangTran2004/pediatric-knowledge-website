@@ -1,0 +1,147 @@
+{
+ "slug": "tiem-chung-tre-ung-thu",
+ "kind": "VACCINE",
+ "name_vi": "Tiêm chủng cho trẻ ung thư, đang hóa trị",
+ "name_en": "Vaccination in children with cancer",
+ "synonyms_vi": [
+  "tiêm vắc xin khi hóa trị"
+ ],
+ "lay_vi": [
+  "bạch cầu cấp tiêm vắc xin"
+ ],
+ "synonyms_en": [
+  "chemotherapy vaccination"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tiem-chung-tre-ung-thu:a1",
+   "section": "vax_rule",
+   "text": "Bộ Y tế: đang hoặc vừa kết thúc hóa trị, xạ trị trong 14 ngày thì hoãn vắc xin sống.",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 1.2. Các trường hợp tạm hoãn",
+   "page": 5,
+   "quote": "Trẻ đang điều trị hoặc mới kết thúc đợt điều trị corticoid toàn thân (uống/ tiêm) với liều cao (tương đương prednison > 2 mg/kg/ngày), hóa trị (thuốc alkyl hóa, chất chống chuyển hóa, chất ức chế TNF-a, chất ức chế IL-1 hoặc các kháng thể đơn dòng khác nhằm vào tế bào miễn dịch...), xạ trị trong vòng 14 […] tạm hoãn tiêm chủng vắc xin song giảm độc lực",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tre-ung-thu:a2",
+   "section": "vax_rule",
+   "text": "Bệnh ung thư chưa ổn định: khám sàng lọc tại bệnh viện, tiêm khi bệnh ổn định.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 6 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 1.2. Các trường hợp tạm hoãn",
+   "page": 6,
+   "quote": "Mae các bệnh bẩm sinh hoặc bệnh mạn tính ở tim, phối, hệ thống tiêu hóa, tiết niệu, máu, ung thư chưa 6n định: chuyển khám sàng lọc tại bệnh viện. […] Tiêm chủng khi tình trạng bệnh của trẻ 6n định",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tre-ung-thu:a5",
+   "section": "vax_interval",
+   "text": "Vắc xin sống chỉ tiêm sau khi ngừng hóa trị ít nhất 3 tháng, bệnh lui và miễn dịch đã hồi phục.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Live, Attenuated Viral and Bacterial Vaccines: Safety",
+   "quote": "Patients with leukemia, lymphoma, or other malignancies whose disease is in remission, who have restored immunocompetence, and whose chemotherapy has been discontinued for at least 3 months can receive live-virus vaccines.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tre-ung-thu:a6",
+   "section": "vax_interval",
+   "text": "Đã dùng thuốc kháng tế bào B như rituximab: chờ ít nhất 6 tháng mới tiêm vắc xin bất hoạt.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Non-live Vaccines: Effectiveness",
+   "quote": "Patients on chemotherapy with anti-B cell antibodies (e.g., rituximab) should wait at least 6 months after therapy before being vaccinated with non-live vaccines.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tre-ung-thu:a3",
+   "section": "vax_principle",
+   "text": "CDC khuyên tránh tiêm vắc xin trong khi hóa trị hoặc xạ trị, trừ vắc xin cúm bất hoạt, vì đáp ứng kém.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Non-live Vaccines: Effectiveness",
+   "quote": "Except for inactivated influenza vaccine, vaccination during chemotherapy or radiation therapy should be avoided if possible because antibody response might be suboptimal.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tre-ung-thu:a4",
+   "section": "vax_principle",
+   "text": "Vắc xin tiêm trong vòng 14 ngày trước khi bắt đầu hoặc trong khi điều trị thì coi như chưa tiêm, cần tiêm lại ít nhất 3 tháng sau khi ngừng và khi miễn dịch đã hồi phục.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Non-live Vaccines: Effectiveness",
+   "quote": "Patients vaccinated within a 14-day period before starting immunosuppressive therapy or while receiving immunosuppressive therapy should be considered unimmunized and should be revaccinated at least 3 months after therapy is discontinued if immune competence has been restored.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tre-ung-thu:a7",
+   "section": "vax_special",
+   "text": "Nên tiêm mọi vắc xin cần thiết trước khi bắt đầu hóa trị, xạ trị hoặc thuốc ức chế miễn dịch.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Other Immunosuppressive Drugs",
+   "quote": "When feasible, clinicians should administer all indicated vaccines before initiation of chemotherapy, before treatment with other immunosuppressive drugs, and before radiation or splenectomy.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tre-ung-thu:a8",
+   "section": "vax_special",
+   "text": "Tiêm đầy đủ trước điều trị thường vẫn còn trí nhớ miễn dịch; riêng bạch cầu cấp dòng lympho có thể cần tiêm lại.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Other Immunosuppressive Drugs",
+   "quote": "Children vaccinated before receiving chemotherapy for leukemia, lymphoma, other malignancies, or radiation generally are thought to retain immune memory after treatment, although revaccination with the common childhood vaccines after chemotherapy for acute lymphoblastic leukemia might be indicated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-tre-ung-thu:a9",
+   "section": "vax_special",
+   "text": "Trẻ dưới 5 tuổi đã tiêm Hib trong khi điều trị hoặc trong 14 ngày trước đó: tiêm lại từ 3 tháng sau khi kết thúc.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Altered Immunocompetence as an Indication to Receive a Vaccine Outside of Routinely Recommended Age Groups › Hib Vaccines",
+   "quote": "A child younger than 5 years of age receiving chemotherapy or radiation therapy should have Hib doses repeated if the doses were received during therapy or within 14 days of starting therapy; repeat doses should be started at least 3 months after completion of therapy.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_rule": [
+   [
+    "tiem-chung-tre-ung-thu:a1",
+    "tiem-chung-tre-ung-thu:a2"
+   ]
+  ],
+  "vax_principle": [
+   [
+    "tiem-chung-tre-ung-thu:a3",
+    "tiem-chung-tre-ung-thu:a4"
+   ]
+  ],
+  "vax_interval": [
+   [
+    "tiem-chung-tre-ung-thu:a5",
+    "tiem-chung-tre-ung-thu:a6"
+   ]
+  ],
+  "vax_special": [
+   [
+    "tiem-chung-tre-ung-thu:a7",
+    "tiem-chung-tre-ung-thu:a8",
+    "tiem-chung-tre-ung-thu:a9"
+   ]
+  ]
+ },
+ "updated": "2026-12-27"
+}

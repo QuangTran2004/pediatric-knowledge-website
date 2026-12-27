@@ -28,6 +28,50 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-khop-tu-phat-thieu-nien:a17",
+   "section": "monitoring",
+   "text": "Khám mắt định kỳ tìm viêm màng bồ đào.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 723 · CCP, HLA DR 5. › 3. TIẾP CẬN ĐIỀU TRỊ",
+   "page": 723,
+   "quote": "- Corticoid tại khớp, hoặc toàn thân - Thuốc chống thấp tác dụng chậm (MTX, sulfasalazin, hydroxychloroquine, leflunomid) - Nhóm sinh học (kháng TNFanpha, kháng IL1, IL6) - Khám mắt định kỳ theo hẹn để kiểm tra viêm màng bồ đào",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-tu-phat-thieu-nien:a18",
+   "section": "monitoring",
+   "text": "Khởi bệnh dưới 7 tuổi, kháng thể kháng nhân dương tính: khám mắt 3–4 tháng một lần trong 4 năm đầu.",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 723 · CCP, HLA DR 5. › 3. TIẾP CẬN ĐIỀU TRỊ",
+   "page": 723,
+   "quote": "Khởi bệnh < 7 tuổi | Khởi bệnh > 7 tuổi ANA (+) | +3-4 tháng/lần - trong 4 năm + 6 tháng/lần – trong 3 năm + sau đó hàng năm | + 6 tháng / lần – 4 năm + hàng năm ANA (-) | 6 tháng/ lần – 7 năm Hàng năm",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-tu-phat-thieu-nien:a15",
+   "section": "pharm",
+   "text": "Bước 1: paracetamol và thuốc chống viêm không steroid, ví dụ naproxen 5–7,5 mg/kg, ngày dùng 2 lần (nguồn không nêu liều tối đa).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 723 · CCP, HLA DR 5. › 3. TIẾP CẬN ĐIỀU TRỊ",
+   "page": 723,
+   "quote": "Điều trị bước 1 (Basic therapy): - Paracetamol liều: 60mg/kg/ngày ; trẻ < 6th) max 4g/ngày. - Opioat nhẹ (codein): 0,5 – 1mg/kg/ 4-6giờ 1 lần, tối đa 3mg/kg/ngày. - Thuốc chống viêm non steroid bao gồm các thuốc sau: + Celecoxib: 2 – 4 mg/kg, uống 2 lần/ ngày + Diclophenac: 1mg/kg, ngày dùng 2 lần + Ibrafen: 10mg/kg, ngày dùng 3 – 4 lần + Indomethacine liều 0,5 – 1 mg/kg, ngày dùng 2 – 3 lần + Meloxicam liều 0,15 – 0,3 mg/kg, ngày dùng 1 lần + Naproxen liều 5 – 7,5mg/kg, ngày dùng 2 lần + Piroxicam liều 0,2 – 0,4 mg/kg, dùng 1 lần/ ngày Điều trị bước 2 (Advanced therapy)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-tu-phat-thieu-nien:a16",
+   "section": "pharm",
+   "text": "Bước 2: corticosteroid tại khớp hoặc toàn thân, thuốc chống thấp tác dụng chậm như methotrexat, thuốc sinh học kháng TNF-α hoặc kháng interleukin (câu trích không nêu liều).",
+   "doc": "qd-byt-3312-2015",
+   "locator": "tr. 723 · CCP, HLA DR 5. › 3. TIẾP CẬN ĐIỀU TRỊ",
+   "page": 723,
+   "quote": "Điều trị bước 2 (Advanced therapy) […] - Corticoid tại khớp, hoặc toàn thân - Thuốc chống thấp tác dụng chậm (MTX, sulfasalazin, hydroxychloroquine, leflunomid) - Nhóm sinh học (kháng TNFanpha, kháng IL1, IL6) - Khám mắt định kỳ theo hẹn để kiểm tra viêm màng bồ đào",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-khop-tu-phat-thieu-nien:vn72",
    "section": "treatment_goals",
    "text": "Đây là một bệnh lý mạn tính phải điều trị lâu dài.",
@@ -298,6 +342,18 @@
    [
     "viem-khop-tu-phat-thieu-nien:a14"
    ]
+  ],
+  "pharm": [
+   [
+    "viem-khop-tu-phat-thieu-nien:a15",
+    "viem-khop-tu-phat-thieu-nien:a16"
+   ]
+  ],
+  "monitoring": [
+   [
+    "viem-khop-tu-phat-thieu-nien:a17",
+    "viem-khop-tu-phat-thieu-nien:a18"
+   ]
   ]
  },
  "relations": [
@@ -560,7 +616,55 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị viêm khớp tự phát thiếu niên theo bước",
+   "for": "Trẻ dưới 16 tuổi, theo Bộ Y tế (2015)",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Xác định thể bệnh, mức hoạt động và đáp ứng điều trị",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:vn75"
+     ]
+    },
+    {
+     "t": "Bước 1: paracetamol, thuốc chống viêm không steroid (câu trích không nêu liều tối đa)",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a15"
+     ]
+    },
+    {
+     "t": "Bước 2: corticosteroid tại khớp hoặc toàn thân, methotrexat, thuốc sinh học (câu trích không nêu liều)",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a16"
+     ]
+    },
+    {
+     "t": "Vật lý trị liệu, hoạt động trị liệu, hỗ trợ dinh dưỡng và tâm lý",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a11"
+     ]
+    },
+    {
+     "t": "Khám mắt định kỳ tìm viêm màng bồ đào",
+     "c": [
+      "viem-khop-tu-phat-thieu-nien:a17"
+     ],
+     "tone": "alert",
+     "list": [
+      {
+       "t": "Khởi bệnh dưới 7 tuổi, kháng thể kháng nhân dương: 3–4 tháng một lần trong 4 năm đầu",
+       "c": [
+        "viem-khop-tu-phat-thieu-nien:a18"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

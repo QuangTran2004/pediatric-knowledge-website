@@ -1,0 +1,178 @@
+{
+ "slug": "tiem-chung-sau-ghep",
+ "kind": "VACCINE",
+ "name_vi": "Tiêm chủng trước và sau ghép tạng, ghép tế bào gốc",
+ "name_en": "Vaccination around transplantation",
+ "synonyms_vi": [
+  "tiêm vắc xin sau ghép"
+ ],
+ "lay_vi": [
+  "ghép tủy tiêm lại vắc xin"
+ ],
+ "synonyms_en": [
+  "HSCT revaccination",
+  "solid organ transplant vaccination"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tiem-chung-sau-ghep:a12",
+   "section": "vax_rule",
+   "text": "Bộ Y tế: sau ghép tủy, chỉ định tiêm chủng tùy tình trạng miễn dịch.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 19 · CHONG CHỈ ĐỊNH, TẠM HOAN TIÊM CHUNG DOI VỚI TRE EM MAC SUY GIẢM MIỄN DICH BAM SINH",
+   "page": 19,
+   "quote": "Trường hợp ghép tủy: Tùy thuộc tình trạng miễn dịch sau ghép để chỉ định tiêm chủng",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a9",
+   "section": "vax_contraindication",
+   "text": "MMR và thủy đậu chỉ tiêm lại khi đã qua 24 tháng sau ghép, không có bệnh ghép chống chủ và miễn dịch đã hồi phục.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "Varicella and MMR vaccines may be re-administered after HSCT if 24 months have passed since HSCT, the patient does NOT have graft-vs-host disease, and is considered immunocompetent.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a10",
+   "section": "vax_contraindication",
+   "text": "Không dùng BCG, cúm sống, thương hàn uống và rota sau ghép tế bào gốc.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "38 BCG, LAIV, typhoid vaccine, and rotavirus vaccine are not recommended after HSCT.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a11",
+   "section": "vax_contraindication",
+   "text": "Ghép tạng đặc: không tiêm vắc xin sống cho đến 2 tháng sau khi ngừng thuốc chống thải ghép.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Other Immunosuppressive Drugs",
+   "quote": "Live vaccines should be withheld for 2 months following discontinuation of anti-rejection therapies in patients with a solid organ transplant.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a1",
+   "section": "vax_principle",
+   "text": "Ghép tế bào gốc làm mất dần trí nhớ miễn dịch với các vắc xin đã tiêm.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "The ablation caused by the HSCT will also gradually remove immune memory from previous vaccination.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a2",
+   "section": "vax_principle",
+   "text": "Hiệu giá kháng thể giảm trong 1–4 năm sau ghép nếu không tiêm lại.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "Antibody titers to vaccine-preventable diseases (e.g., tetanus, poliovirus, measles, mumps, rubella, and encapsulated bacteria) decrease 1-4 years after autologous or allogeneic HSCT if the recipient is not revaccinated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a3",
+   "section": "vax_principle",
+   "text": "Vì vậy người được ghép tế bào gốc cần tiêm lại từ đầu, không phụ thuộc nguồn tế bào.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "As a result, HSCT recipients who received vaccines prior to their HSCT should receive repeat doses routinely after HSCT, regardless of the source of the transplanted stem cells.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a4",
+   "section": "vax_schedule",
+   "text": "Phần lớn vắc xin bất hoạt bắt đầu lại từ 6 tháng sau ghép.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "Most non-live vaccines should be re-initiated 6 months after the HSCT.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a5",
+   "section": "vax_schedule",
+   "text": "Phế cầu liên hợp bắt đầu từ 3–6 tháng, tổng 4 liều.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "beginning 3-6 months after the transplant […] The first three doses should be separated by 4 weeks and the fourth dose of PCV20 should be administered 6 months after the third dose or 1 year after the HSCT",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a6",
+   "section": "vax_schedule",
+   "text": "Hib 3 liều từ 6 tháng sau ghép, mỗi liều cách ít nhất 1 tháng.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "A 3-dose regimen of Hib vaccine should be administered beginning 6 months after transplant; at least 1 month should separate the doses.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a7",
+   "section": "vax_schedule",
+   "text": "Cúm bất hoạt từ 6 tháng sau ghép, tiêm hằng năm suốt đời.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "37 Inactivated influenza vaccine should be administered beginning at least 6 months after HSCT and annually thereafter for the life of the patient.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-sau-ghep:a8",
+   "section": "vax_schedule",
+   "text": "Trẻ dưới 7 tuổi: vắc xin có ho gà 3 liều DTaP.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Recipients of Hematopoietic Cell Transplants",
+   "quote": "The revaccination schedule for pertussis-containing vaccines includes 3 doses of DTaP for patients <7 years",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_principle": [
+   [
+    "tiem-chung-sau-ghep:a1",
+    "tiem-chung-sau-ghep:a2",
+    "tiem-chung-sau-ghep:a3"
+   ]
+  ],
+  "vax_schedule": [
+   [
+    "tiem-chung-sau-ghep:a4",
+    "tiem-chung-sau-ghep:a5",
+    "tiem-chung-sau-ghep:a6",
+    "tiem-chung-sau-ghep:a7",
+    "tiem-chung-sau-ghep:a8"
+   ]
+  ],
+  "vax_contraindication": [
+   [
+    "tiem-chung-sau-ghep:a9",
+    "tiem-chung-sau-ghep:a10",
+    "tiem-chung-sau-ghep:a11"
+   ]
+  ],
+  "vax_rule": [
+   [
+    "tiem-chung-sau-ghep:a12"
+   ]
+  ]
+ },
+ "updated": "2026-12-27"
+}

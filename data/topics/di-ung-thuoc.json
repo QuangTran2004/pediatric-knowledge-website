@@ -65,6 +65,17 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "di-ung-thuoc:f8",
+   "section": "clinical",
+   "text": "Typ I: mày đay, phù mạch, phản vệ; typ II: thiếu máu tan máu; typ III: bệnh huyết thanh, viêm thận; typ IV: viêm da tiếp xúc, DRESS, AGEP; giả dị ứng: hội chứng Red man, phản ứng với thuốc cản quang, morphin, NSAID.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 12 · PHẦN 1. CÁC BỆNH LÝ DỊ ỨNG › 1. ĐẠI CƯƠNG › 1.2. Cơ chế",
+   "page": 12,
+   "quote": "Loại hình phản ứng: Type I (phản vệ) | Cơ chế: Qua trung gian IgE, giải phóng chất trung gian từ tế bào mast | Biểu hiện lâm sàng: Mày đay, phù mạch, phản vệ Loại hình phản ứng: Type II | Cơ chế: Hoạt hóa bổ thể qua trung gian IgG/IgM | Biểu hiện lâm sàng: Thiếu máu tan máu Loại hình phản ứng: Type III | Cơ chế: Qua trung gian phức hợp miễn dịch, hoạt hóa bổ thể | Biểu hiện lâm sàng: Bệnh huyết thanh, viêm thận Loại hình phản ứng: Type IV | Cơ chế: Hoạt hóa đại thực bào, qua trung gian tế bào T | Biểu hiện lâm sàng: Viêm da dị ứng tiếp xúc, DRESS, AGEP Loại hình phản ứng: Giả dị ứng | Cơ chế: Giải phóng hoạt chất trung gian từ tế bào mast không qua IgE | Biểu hiện lâm sàng: Hội chứng Red man, phản ứng giả phản vệ do thuốc cản quang, morphin, NSAID",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "di-ung-thuoc:a9",
    "section": "clinical",
    "text": "Da bị ảnh hưởng nhiều nhất.",
@@ -173,6 +184,17 @@
    "locator": "tr. 21 · PHẦN 1. CÁC BỆNH LÝ DỊ ỨNG › 3. CHẨN ĐOÁN › 3.2. Một số xét nghiệm chẩn đoán › 3.2.1. Xét nghiệm in vivo",
    "page": 21,
    "quote": "- Test lẩy da và test nội bì để xác định thuốc gây dị ứng trong trường hợp dị ứng nhanh qua trung gian IgE.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "di-ung-thuoc:f7",
+   "section": "pathophysiology",
+   "text": "Typ I qua IgE và tế bào mast; typ II hoạt hóa bổ thể qua IgG/IgM; typ III qua phức hợp miễn dịch; typ IV qua tế bào T; giả dị ứng giải phóng chất trung gian từ tế bào mast không qua IgE.",
+   "doc": "qd-byt-3592-2026",
+   "locator": "tr. 12 · PHẦN 1. CÁC BỆNH LÝ DỊ ỨNG › 1. ĐẠI CƯƠNG › 1.2. Cơ chế",
+   "page": 12,
+   "quote": "Loại hình phản ứng: Type I (phản vệ) | Cơ chế: Qua trung gian IgE, giải phóng chất trung gian từ tế bào mast | Biểu hiện lâm sàng: Mày đay, phù mạch, phản vệ Loại hình phản ứng: Type II | Cơ chế: Hoạt hóa bổ thể qua trung gian IgG/IgM | Biểu hiện lâm sàng: Thiếu máu tan máu Loại hình phản ứng: Type III | Cơ chế: Qua trung gian phức hợp miễn dịch, hoạt hóa bổ thể | Biểu hiện lâm sàng: Bệnh huyết thanh, viêm thận Loại hình phản ứng: Type IV | Cơ chế: Hoạt hóa đại thực bào, qua trung gian tế bào T | Biểu hiện lâm sàng: Viêm da dị ứng tiếp xúc, DRESS, AGEP Loại hình phản ứng: Giả dị ứng | Cơ chế: Giải phóng hoạt chất trung gian từ tế bào mast không qua IgE | Biểu hiện lâm sàng: Hội chứng Red man, phản ứng giả phản vệ do thuốc cản quang, morphin, NSAID",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
   },
@@ -652,7 +674,156 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Các cơ chế dị ứng thuốc theo Gell và Coombs",
+   "for": "Theo Bộ Y tế (2026)",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "t",
+     "role": "cause",
+     "t": "Thuốc",
+     "c": [
+      "di-ung-thuoc:a2"
+     ]
+    },
+    {
+     "id": "a",
+     "role": "cell",
+     "t": "Typ I: IgE, tế bào mast giải phóng chất trung gian",
+     "c": [
+      "di-ung-thuoc:f7"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Typ II: IgG/IgM hoạt hóa bổ thể",
+     "c": [
+      "di-ung-thuoc:f7"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Typ III: phức hợp miễn dịch",
+     "c": [
+      "di-ung-thuoc:f7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Typ IV: tế bào T",
+     "c": [
+      "di-ung-thuoc:f7"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Giả dị ứng: tế bào mast, không qua IgE",
+     "c": [
+      "di-ung-thuoc:f7"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Mày đay, phù mạch, phản vệ",
+     "c": [
+      "di-ung-thuoc:f8"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Thiếu máu tan máu",
+     "c": [
+      "di-ung-thuoc:f8"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Bệnh huyết thanh, viêm thận",
+     "c": [
+      "di-ung-thuoc:f8"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Viêm da tiếp xúc, DRESS, AGEP",
+     "c": [
+      "di-ung-thuoc:f8"
+     ]
+    },
+    {
+     "id": "k",
+     "role": "sign",
+     "t": "Phản ứng với thuốc cản quang, morphin, NSAID",
+     "c": [
+      "di-ung-thuoc:f8"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "t",
+     "to": "a",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "t",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "t",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "t",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "i",
+     "how": "lead"
+    },
+    {
+     "from": "t",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "k",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

@@ -261,6 +261,76 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tieu-chay-keo-dai:f5",
+   "section": "pathophysiology",
+   "text": "Nhiễm E. coli, Cryptosporidium, Giardia",
+   "doc": "pmid-41572191",
+   "locator": "Materials and methodology › Mechanisms of persistent diarrhea in malnourished children",
+   "quote": "Pathogens like E. coli, Cryptosporidium, and Giardia cause villous atrophy, epithelial destruction, and increased permeability, reducing nutrient absorption and fluid balance, leading to severe intestinal dysfunction [15].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-chay-keo-dai:f6",
+   "section": "pathophysiology",
+   "text": "Teo nhung mao, tăng tính thấm niêm mạc ruột",
+   "doc": "pmid-41572191",
+   "locator": "Materials and methodology › Mechanisms of persistent diarrhea in malnourished children",
+   "quote": "Pathogens like E. coli, Cryptosporidium, and Giardia cause villous atrophy, epithelial destruction, and increased permeability, reducing nutrient absorption and fluid balance, leading to severe intestinal dysfunction [15].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-chay-keo-dai:f7",
+   "section": "pathophysiology",
+   "text": "Giảm men lactase, sucrase, maltase",
+   "doc": "pmid-41572191",
+   "locator": "Materials and methodology › Mechanisms of persistent diarrhea in malnourished children",
+   "quote": "Persistent diarrhea causes malnutrition, with decreased brush border enzymes (lactase, sucrase, maltase) and common fat malabsorption, leading to steatorrhea in affected children [17].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-chay-keo-dai:f8",
+   "section": "pathophysiology",
+   "text": "Kém hấp thu chất dinh dưỡng",
+   "doc": "pmid-41572191",
+   "locator": "Materials and methodology › Mechanisms of persistent diarrhea in malnourished children",
+   "quote": "Pathogens like E. coli, Cryptosporidium, and Giardia cause villous atrophy, epithelial destruction, and increased permeability, reducing nutrient absorption and fluid balance, leading to severe intestinal dysfunction [15].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-chay-keo-dai:f9",
+   "section": "pathophysiology",
+   "text": "Tiêu chảy thẩm thấu do không dung nạp lactose",
+   "doc": "pmid-41572191",
+   "locator": "Introduction",
+   "quote": "Lactose malabsorption leads to osmotic diarrhea, abdominal discomfort and other intestinal loss nutrients hindering growth characters and cause malnutrition in children [8, 9].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-chay-keo-dai:f10",
+   "section": "pathophysiology",
+   "text": "Suy dinh dưỡng",
+   "doc": "pmid-41572191",
+   "locator": "Materials and methodology › Mechanisms of persistent diarrhea in malnourished children",
+   "quote": "Persistent diarrhea causes malnutrition, with decreased brush border enzymes (lactase, sucrase, maltase) and common fat malabsorption, leading to steatorrhea in affected children [17].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tieu-chay-keo-dai:f11",
+   "section": "pathophysiology",
+   "text": "Giảm miễn dịch, IgA tiết giảm",
+   "doc": "pmid-41572191",
+   "locator": "Materials and methodology › Consequences of persistent diarrhea in malnourished children",
+   "quote": "Additionally, Malnutrition impairs immune defense by reducing T lymphocytes, B lymphocytes, and natural killer cells and lowering secretory immunoglobulin A, weakening protection against enteric pathogens [23].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tieu-chay-keo-dai:ab50571",
    "section": "criteria",
    "dimension": "diagnostic_criteria",
@@ -651,7 +721,115 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Vòng xoắn tiêu chảy kéo dài và suy dinh dưỡng",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Nhiễm E. coli, Cryptosporidium, Giardia",
+     "c": [
+      "tieu-chay-keo-dai:f5"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Teo nhung mao, tăng tính thấm niêm mạc ruột",
+     "c": [
+      "tieu-chay-keo-dai:f6"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Giảm men lactase, sucrase, maltase",
+     "c": [
+      "tieu-chay-keo-dai:f7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Kém hấp thu chất dinh dưỡng",
+     "c": [
+      "tieu-chay-keo-dai:f8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Tiêu chảy thẩm thấu do không dung nạp lactose",
+     "c": [
+      "tieu-chay-keo-dai:f9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Suy dinh dưỡng",
+     "c": [
+      "tieu-chay-keo-dai:f10"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "cell",
+     "t": "Giảm miễn dịch, IgA tiết giảm",
+     "c": [
+      "tieu-chay-keo-dai:f11"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "g",
+     "to": "a",
+     "how": "lead",
+     "back": true
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

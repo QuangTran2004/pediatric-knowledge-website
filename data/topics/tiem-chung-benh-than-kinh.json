@@ -1,0 +1,142 @@
+{
+ "slug": "tiem-chung-benh-than-kinh",
+ "kind": "VACCINE",
+ "name_vi": "Tiêm chủng cho trẻ mắc bệnh thần kinh",
+ "name_en": "Vaccination in children with neurologic disorders",
+ "synonyms_vi": [
+  "bại não tiêm vắc xin",
+  "động kinh tiêm vắc xin"
+ ],
+ "lay_vi": [
+  "tiền sử co giật tiêm phòng"
+ ],
+ "synonyms_en": [
+  "seizure history vaccination"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tiem-chung-benh-than-kinh:a8",
+   "section": "vax_rule",
+   "text": "Bộ Y tế: bệnh thần kinh chưa ổn định thì khám sàng lọc và tiêm tại bệnh viện.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 7 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 2.2. Các trường hợp tạm hoãn",
+   "page": 7,
+   "quote": "Mae các bệnh bẩm sinh hoặc bệnh mạn tính ở tim, phối, hệ thống tiêu hóa, tiết niệu, máu, thần kinh, ung thư chưa ổn định: chuyển khám sàng lọc, tiêm chủng tại bệnh viện",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-benh-than-kinh:a2",
+   "section": "vax_precaution",
+   "text": "Bệnh thần kinh tiến triển, co thắt nhũ nhi, động kinh chưa kiểm soát: hoãn vắc xin ho gà đến khi bệnh rõ ràng và ổn định.",
+   "warning": true,
+   "doc": "cdc-schedule-contraindications",
+   "locator": "Child Immunization Schedule Appendix › Appendix – Guide to Contraindications and Precautions to Commonly Used Vaccines › Other Vaccines",
+   "quote": "For DTaP only: Progressive neurologic disorder, including infantile spasms, uncontrolled epilepsy, progressive encephalopathy; defer DTaP until neurologic status clarified and stabilized",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-benh-than-kinh:a1",
+   "section": "vax_contraindication",
+   "text": "Bệnh não không rõ nguyên nhân khác trong 7 ngày sau vắc xin có ho gà: không tiêm tiếp thành phần ho gà.",
+   "warning": true,
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Contraindications",
+   "quote": "Persons who experienced encephalopathy within 7 days after administration of a previous dose of pertussis-containing vaccine not attributable to another identifiable cause should not receive additional doses of a vaccine that contains pertussis 4 5 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-benh-than-kinh:a4",
+   "section": "vax_counsel",
+   "text": "Bại não, chậm phát triển, động kinh đã kiểm soát tốt không phải lý do hoãn tiêm.",
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Neither Contraindications nor Precautions › TABLE 4-2. Conditions incorrectly perceived as contraindications or precautions to vaccination (i.e., vaccines may be given under these conditions)",
+   "quote": "Stable neurologic conditions (e.g., cerebral palsy, well-controlled seizures, or developmental delay)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-benh-than-kinh:a5",
+   "section": "vax_counsel",
+   "text": "Tiền sử gia đình có co giật cũng không phải chống chỉ định của vắc xin DTaP.",
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Neither Contraindications nor Precautions › TABLE 4-2. Conditions incorrectly perceived as contraindications or precautions to vaccination (i.e., vaccines may be given under these conditions)",
+   "quote": "Vaccine: DTaP | Conditions commonly misperceived as contraindications or precautions: Fever within 48 hours after vaccination with a previous dose of DTP or DTaP Collapse or shock-like state (i.e., hypotonic hyporesponsive episode) within 48 hours after receiving a previous dose of DTP/DTaP Seizure ≤3 days after receiving a previous dose of DTP/DTaP Persistent, inconsolable crying lasting ≥3 hours within 48 hours after receiving a previous dose of DTP/DTaP Family history of seizures",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-benh-than-kinh:a3",
+   "section": "vax_precaution",
+   "text": "Hội chứng Guillain-Barré trong 6 tuần sau vắc xin có uốn ván hoặc vắc xin cúm: cân nhắc kỹ trước khi tiêm tiếp cùng loại.",
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Neither Contraindications nor Precautions › TABLE 4-2. Conditions incorrectly perceived as contraindications or precautions to vaccination (i.e., vaccines may be given under these conditions)",
+   "quote": "(c) An exception is Guillain-Barré syndrome within 6 weeks of a dose of influenza vaccine or tetanus-toxoid–containing vaccine, which are precautions for influenza vaccines and tetanus-toxoid containing vaccines, respectively.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-benh-than-kinh:a7",
+   "section": "vax_action",
+   "text": "Trẻ có tiền sử bản thân hoặc gia đình co giật: tiêm MMR và thủy đậu riêng, không dùng loại bốn thành phần MMRV.",
+   "warning": true,
+   "doc": "cdc-pinkbook-measles",
+   "locator": "Chapter 13: Measles › Contraindications and Precautions to Vaccination › Measles Vaccine Precautions",
+   "quote": "Children with a personal or family history of seizures of any etiology should ideally be vaccinated with separate MMR and VAR vaccines because the risks for using MMRV vaccine in this group of children generally outweigh the benefits.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-benh-than-kinh:a6",
+   "section": "vax_serious",
+   "text": "Co giật do sốt sau MMR: khoảng 1 trên 3000–4000 liều, thường 6–14 ngày sau tiêm, không để lại di chứng lâu dài.",
+   "doc": "cdc-pinkbook-measles",
+   "locator": "Chapter 13: Measles › Vaccine Safety › Measles Vaccine Safety › MMRV",
+   "quote": "MMR vaccine is associated with a very small risk of febrile seizures; approximately one case for every 3,000 to 4,000 doses of MMR vaccine administered. […] The febrile seizures typically occur 6 to 14 days after vaccination and do not appear to be associated with any long-term sequelae.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_contraindication": [
+   [
+    "tiem-chung-benh-than-kinh:a1"
+   ]
+  ],
+  "vax_precaution": [
+   [
+    "tiem-chung-benh-than-kinh:a2",
+    "tiem-chung-benh-than-kinh:a3"
+   ]
+  ],
+  "vax_counsel": [
+   [
+    "tiem-chung-benh-than-kinh:a4",
+    "tiem-chung-benh-than-kinh:a5"
+   ]
+  ],
+  "vax_serious": [
+   [
+    "tiem-chung-benh-than-kinh:a6"
+   ]
+  ],
+  "vax_action": [
+   [
+    "tiem-chung-benh-than-kinh:a7"
+   ]
+  ],
+  "vax_rule": [
+   [
+    "tiem-chung-benh-than-kinh:a8"
+   ]
+  ]
+ },
+ "updated": "2026-12-27"
+}

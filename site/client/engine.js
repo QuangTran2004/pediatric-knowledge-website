@@ -3,11 +3,11 @@
 import MiniSearch from "minisearch";
 import { fold, hasAccents, near, STOP, STOP_FOLD, words } from "./text.js";
 
-export const CATS = ["benh", "benh-hiem", "thuoc", "huong-dan", "nghien-cuu", "xet-nghiem", "dau-hieu", "chu-de", "cong-cu", "hinh-anh", "luu-do", "tiep-can"];
-export const CAT_VI = { benh: "Bệnh", "benh-hiem": "Bệnh hiếm", thuoc: "Thuốc", "huong-dan": "Hướng dẫn", "nghien-cuu": "Nghiên cứu", "xet-nghiem": "Xét nghiệm, thăm dò", "dau-hieu": "Triệu chứng, dấu hiệu", "chu-de": "Chủ đề khác", "cong-cu": "Công cụ", "hinh-anh": "Hình ảnh", "luu-do": "Phác đồ, lưu đồ", "tiep-can": "Tiếp cận chẩn đoán" };
+export const CATS = ["benh", "benh-hiem", "thuoc", "huong-dan", "nghien-cuu", "xet-nghiem", "dau-hieu", "chu-de", "cong-cu", "hinh-anh", "luu-do", "tiep-can", "tiem-chung"];
+export const CAT_VI = { benh: "Bệnh", "benh-hiem": "Bệnh hiếm", thuoc: "Thuốc", "huong-dan": "Hướng dẫn", "nghien-cuu": "Nghiên cứu", "xet-nghiem": "Xét nghiệm, thăm dò", "dau-hieu": "Triệu chứng, dấu hiệu", "chu-de": "Chủ đề khác", "cong-cu": "Công cụ", "hinh-anh": "Hình ảnh", "luu-do": "Phác đồ, lưu đồ", "tiep-can": "Tiếp cận chẩn đoán", "tiem-chung": "Tiêm chủng" };
 /** How results are laid out for the reader: what a doctor asks for, in the order in which it is usually wanted. A group may hold several kinds. */
 export const GROUPS = [
-  { key: "benh", vi: "Bệnh học", cats: ["benh"] }, { key: "dau-hieu", vi: "Triệu chứng và tiếp cận lâm sàng", cats: ["dau-hieu", "tiep-can"] }, { key: "thuoc", vi: "Thuốc", cats: ["thuoc"] }, { key: "luu-do", vi: "Phác đồ, lưu đồ", cats: ["luu-do"] }, { key: "huong-dan", vi: "Hướng dẫn chuyên môn", cats: ["huong-dan"] }, { key: "xet-nghiem", vi: "Xét nghiệm, thăm dò", cats: ["xet-nghiem"] },
+  { key: "benh", vi: "Bệnh học", cats: ["benh"] }, { key: "dau-hieu", vi: "Triệu chứng và tiếp cận lâm sàng", cats: ["dau-hieu", "tiep-can"] }, { key: "thuoc", vi: "Thuốc", cats: ["thuoc"] }, { key: "luu-do", vi: "Phác đồ, lưu đồ", cats: ["luu-do"] }, { key: "huong-dan", vi: "Hướng dẫn chuyên môn", cats: ["huong-dan"] }, { key: "tiem-chung", vi: "Tiêm chủng", cats: ["tiem-chung"] }, { key: "xet-nghiem", vi: "Xét nghiệm, thăm dò", cats: ["xet-nghiem"] },
   { key: "nghien-cuu", vi: "Tài liệu nghiên cứu", cats: ["nghien-cuu"] }, { key: "benh-hiem", vi: "Bệnh hiếm", cats: ["benh-hiem"] }, { key: "cong-cu", vi: "Công cụ", cats: ["cong-cu"] }, { key: "chu-de", vi: "Chủ đề khác, thuật ngữ", cats: ["chu-de"] }, { key: "hinh-anh", vi: "Hình ảnh", cats: ["hinh-anh"] },
 ];
 export const GROUP_OF = Object.fromEntries(GROUPS.flatMap((g) => g.cats.map((c) => [c, g.key])));
@@ -165,7 +165,8 @@ export function createEngine(load) {
     if (o.groups) {
       // the page that is the answer stands alone; then each kind with its best entries, so that a guideline is not buried under forty studies
       const lead = info.topics?.find((r) => r.u === list[0]) ? list[0] : -1, by = new Map(), per = o.groups; const own = new Set(); if (lead >= 0) for (let u = lead + 1; attrs.part[u] === "1"; u++) own.add(u); for (const u of list) { if (u === lead || (own.has(u) && CATS[at(attrs.cat, u)] === CATS[at(attrs.cat, lead)])) continue; const k = GROUP_OF[CATS[at(attrs.cat, u)]]; if (!by.has(k)) by.set(k, []); const l = by.get(k); if (l.length < per) l.push(u); }
-      const total = (g) => g.cats.reduce((n, c) => n + (info.counts[c] ?? 0), 0), groups = await Promise.all(GROUPS.filter((g) => by.has(g.key)).map(async (g) => ({ ...g, total: total(g), items: await Promise.all(by.get(g.key).map(unit)) })));
+      const total = (g) => g.cats.reduce((n, c) => n + (info.counts[c] ?? 0), 0), vax = (g) => g.key === "tiem-chung", laid = CATS[at(attrs.cat, list[0])] === "tiem-chung" ? [...GROUPS.filter(vax), ...GROUPS.filter((g) => !vax(g))] : GROUPS; // a question about vaccines is answered by that section first
+      const groups = await Promise.all(laid.filter((g) => by.has(g.key)).map(async (g) => ({ ...g, total: total(g), items: await Promise.all(by.get(g.key).map(unit)) })));
       return { ...info, total: list.length, page: 1, pages: 1, best: lead >= 0 ? { ...(await unit(lead)), parts: (await Promise.all([...own].filter((u) => CATS[at(attrs.cat, u)] === CATS[at(attrs.cat, lead)]).map(unit))).map((x) => ({ u: x.u, t: x.t.split(": ").at(-1) })) } : null, groups, items: [] };
     }
     const size = o.size ?? 20, page = Math.max(1, o.page ?? 1), part = list.slice((page - 1) * size, page * size);

@@ -4,6 +4,8 @@ import { esc } from "./html.mjs";
 import { textWidth } from "./metrics.mjs";
 
 export const ROLES = { cause: "Nguyên nhân, nguy cơ", cell: "Phân tử, tế bào", organ: "Mô, cơ quan", sign: "Biểu hiện", outcome: "Biến chứng" };
+/** A drawing in an article on vaccines shows how protection comes about: its boxes are not causes and complications of a disease. */
+const VAX_ROLES = { cause: "Khởi đầu", cell: "Tế bào, phân tử", organ: "Mô, cơ quan", sign: "Diễn biến", outcome: "Kết quả" }, rolesOf = (f) => (/^(vx-|vax_)/.test(f.section ?? "") ? VAX_ROLES : ROLES);
 export const HOW = { lead: "dẫn tới", up: "kích hoạt, làm tăng", down: "ức chế, làm giảm", maybe: "có thể, còn là giả thuyết" };
 const PAD = 11, TAG = 10.5;
 
@@ -18,7 +20,7 @@ function rowsOf(f, cols) {
 const wrap = (words, max, size, tail) => { const lines = [[]]; let w = 0; const gap = textWidth(" ", size); words.forEach((x, i) => { const n = textWidth(x, size) + (i === words.length - 1 ? tail : 0); if (lines.at(-1).length && w + gap + n > max) { lines.push([]); w = 0; } w += (lines.at(-1).length ? gap : 0) + n; lines.at(-1).push(x); }); return lines; };
 
 function draw(f, { W, cols, size, gapY, numbers, order, title, uid }) {
-  const byId = new Map(f.nodes.map((n) => [n.id, n])), LH = size * 1.36, tagOf = (n) => `${order.get(n.id)} · ${n.guess ? "Giả thuyết" : ROLES[n.role]}`;
+  const byId = new Map(f.nodes.map((n) => [n.id, n])), LH = size * 1.36, tagOf = (n) => `${order.get(n.id)} · ${n.guess ? "Giả thuyết" : rolesOf(f)[n.role]}`;
   // rows of items: boxes, and the empty places through which a line passes on its way to a lower row
   const rows = rowsOf(f, cols).map((r) => r.map((id) => ({ id, box: byId.get(id) }))), at = new Map(rows.flatMap((r, i) => r.map((x) => [x.id, i]))), back = f.links.filter((l) => l.back), paths = [];
   for (const [k, l] of f.links.filter((x) => !x.back).entries()) { const via = []; for (let r = at.get(l.from) + 1; r < at.get(l.to); r++) { const d = { id: `~${k}-${r}`, w: 8, h: 0 }; rows[r].push(d); via.push(d); } paths.push({ l, stops: [l.from, ...via.map((d) => d.id), l.to] }); }
@@ -69,6 +71,6 @@ export const readingOrder = (f) => new Map(rowsOf(f, 4).flat().map((id, i) => [i
 export function drawMechanism(f, { id, numbers, cites }) {
   const order = readingOrder(f), nodes = [...f.nodes].sort((a, b) => order.get(a.id) - order.get(b.id)), o = { numbers, order, title: `${f.title}. Nội dung bằng chữ ở ngay dưới sơ đồ.` };
   const goes = (n) => { const by = new Map(); for (const l of f.links.filter((x) => x.from === n.id)) { const k = `${l.back ? "tác động ngược, " : ""}${HOW[l.how]}`; by.set(k, [...(by.get(k) ?? []), order.get(l.to)]); } return [...by].map(([k, xs]) => `${k} ô ${xs.sort((a, b) => a - b).join(", ")}`).join("; "); };
-  const used = Object.entries(ROLES).filter(([k]) => f.nodes.some((n) => n.role === k && !n.guess)), hows = ["up", "down", "maybe"].filter((k) => f.links.some((l) => l.how === k));
+  const used = Object.entries(rolesOf(f)).filter(([k]) => f.nodes.some((n) => n.role === k && !n.guess)), hows = ["up", "down", "maybe"].filter((k) => f.links.some((l) => l.how === k));
   return `${draw(f, { ...o, W: 700, cols: 3, size: 13.5, gapY: 34, uid: `${id}-w` })}${draw(f, { ...o, W: 334, cols: 2, size: 13, gapY: 32, uid: `${id}-s` })}<ul class="legend small">${used.map(([k, v]) => `<li class="${k}"><span class="sw" aria-hidden="true"></span>${v}</li>`).join("")}${f.nodes.some((n) => n.guess) ? '<li class="guess"><span class="sw" aria-hidden="true"></span>Giả thuyết</li>' : ""}${hows.map((k) => `<li class="h ${k}"><span class="sg" aria-hidden="true">${{ up: "+", down: "−", maybe: "?" }[k]}</span>${HOW[k]}</li>`).join("")}</ul><details class="more"><summary>Đọc sơ đồ bằng chữ</summary><ol class="said">${nodes.map((n) => { const g = goes(n); return `<li>${n.guess ? "Giả thuyết: " : ""}${esc(n.t)}${/[.!?]$/.test(n.t) ? "" : "."}${cites(n)}${g ? ` <span class="muted">(${g})</span>` : ""}</li>`; }).join("")}</ol></details>`;
 }

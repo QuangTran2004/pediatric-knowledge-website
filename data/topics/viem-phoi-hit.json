@@ -62,6 +62,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "viem-phoi-hit:f6",
+   "section": "nonpharm",
+   "text": "Hỗ trợ sau hít sặc: sửa thiếu oxy, thông khí khi cần",
+   "doc": "pmid-29261921",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "viem-phoi-hit:ab19210",
    "section": "pathogenesis",
    "text": "Nhiễm trùng phổi khi dịch hầu họng chứa nhiều vi khuẩn lọt vào đường hô hấp dưới.",
@@ -123,6 +131,14 @@
    "text": "Bệnh xảy ra khi lượng dịch nhiều vi khuẩn đủ lớn để vượt qua các cơ chế bảo vệ này.",
    "doc": "pmid-29261921",
    "locator": "Pathophysiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-phoi-hit:f7",
+   "section": "pharm",
+   "text": "Có thể phủ thêm vi khuẩn kỵ khí, bằng chứng rất yếu (câu trích không nêu liều)",
+   "doc": "pmid-29261921",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -390,7 +406,77 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí khi trẻ hít sặc",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Hỗ trợ sau hít sặc: sửa thiếu oxy, thông khí khi cần",
+     "c": [
+      "viem-phoi-hit:f6"
+     ]
+    },
+    {
+     "t": "Chụp X-quang ngực; phim chưa rõ thì chụp cắt lớp vi tính",
+     "c": [
+      "viem-phoi-hit:a5"
+     ]
+    },
+    {
+     "t": "Khó phân biệt với viêm phổi hóa học do hít sặc",
+     "c": [
+      "viem-phoi-hit:a6"
+     ]
+    },
+    {
+     "t": "Có áp xe phổi hoặc mủ màng phổi?",
+     "c": [
+      "viem-phoi-hit:a8",
+      "viem-phoi-hit:a7"
+     ],
+     "if": [
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Không cần phủ vi khuẩn kỵ khí thường quy",
+         "c": [
+          "viem-phoi-hit:a7"
+         ]
+        },
+        {
+         "t": "Ở trẻ nằm viện, hay dùng nhất là aminopenicillin kết hợp ức chế beta-lactamase (câu trích không nêu liều)",
+         "c": [
+          "viem-phoi-hit:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Có thể phủ thêm vi khuẩn kỵ khí, bằng chứng rất yếu (câu trích không nêu liều)",
+         "c": [
+          "viem-phoi-hit:f7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Trẻ có bệnh thần kinh hoặc tiêu hóa: tìm rối loạn nuốt",
+     "c": [
+      "viem-phoi-hit:ab19215"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

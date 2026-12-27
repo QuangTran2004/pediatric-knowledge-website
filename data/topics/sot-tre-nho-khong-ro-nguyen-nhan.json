@@ -73,6 +73,26 @@
    "doc": "rch-prolonged-fever",
    "locator": "Prolonged fever › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-tre-nho-khong-ro-nguyen-nhan:f1",
+   "section": "criteria",
+   "text": "Nguy cơ thấp theo hội kháng sinh Anh: trông khỏe, CRP dưới 20 mg/L, nước tiểu bình thường",
+   "doc": "pmid-38247647",
+   "locator": "3. Clinical Practice Guidelines and the Variation in Practice Worldwide",
+   "quote": "The British Society for Antimicrobial Chemotherapy (BSAC) is also available, and it deems infants to be low risk if they are clinically well appearing, with a CRP level of <20 mg/L and negative urinalysis [9].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "sot-tre-nho-khong-ro-nguyen-nhan:f2",
+   "section": "warning",
+   "text": "Thận trọng khi sốt mới xuất hiện dưới 2 giờ",
+   "doc": "pmid-38247647",
+   "locator": "3. Clinical Practice Guidelines and the Variation in Practice Worldwide",
+   "quote": "It is worth noting that six of the seven IBIs missed had fevers for <2 h, suggesting caution in infants presenting early in their febrile illness [10].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "figures": [
@@ -172,7 +192,85 @@
      ]
     }
    ]
+  },
+  {
+   "id": "khang-sinh",
+   "kind": "TREATMENT",
+   "title": "Khi nào dùng kháng sinh ở trẻ dưới 3 tháng bị sốt",
+   "for": "Trẻ dưới 3 tháng, chủ yếu theo RCH",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trẻ nặng: không quy sốt cho virus dù xét nghiệm virus dương",
+     "c": [
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb3"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Tuổi hiệu chỉnh?",
+     "c": [
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0",
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1",
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+     ],
+     "if": [
+      {
+       "a": "Từ 21 ngày trở xuống",
+       "then": [
+        {
+         "t": "Xét nghiệm đủ và kháng sinh tĩnh mạch ngay (câu trích không nêu liều)",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+         ],
+         "tone": "alert"
+        }
+       ]
+      },
+      {
+       "a": "22–28 ngày",
+       "then": [
+        {
+         "t": "Nhập viện; có thể hoãn kháng sinh khi trẻ khỏe và chỉ số viêm thấp (câu trích không nêu liều)",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Trên 28 ngày đến dưới 3 tháng",
+       "then": [
+        {
+         "t": "Ngưỡng xét nghiệm và điều trị thấp hơn trẻ lớn",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+         ]
+        },
+        {
+         "t": "Nguy cơ thấp theo hội kháng sinh Anh: trông khỏe, CRP dưới 20 mg/L, nước tiểu bình thường",
+         "c": [
+          "sot-tre-nho-khong-ro-nguyen-nhan:f1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Thận trọng khi sốt mới xuất hiện dưới 2 giờ",
+     "c": [
+      "sot-tre-nho-khong-ro-nguyen-nhan:f2"
+     ]
+    },
+    {
+     "t": "Cho về khi rõ ổ nhiễm, lâm sàng tốt và có hẹn theo dõi",
+     "c": [
+      "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb2"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

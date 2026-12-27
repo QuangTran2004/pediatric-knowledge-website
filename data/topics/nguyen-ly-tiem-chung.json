@@ -1,0 +1,459 @@
+{
+ "slug": "nguyen-ly-tiem-chung",
+ "kind": "VACCINE",
+ "name_vi": "Nguyên lý miễn dịch của tiêm chủng",
+ "name_en": "Principles of vaccination",
+ "synonyms_vi": [
+  "trí nhớ miễn dịch",
+  "miễn dịch chủ động",
+  "miễn dịch thụ động",
+  "miễn dịch cộng đồng"
+ ],
+ "lay_vi": [
+  "hiệu lực vắc xin",
+  "hiệu quả vắc xin",
+  "tính sinh miễn dịch"
+ ],
+ "synonyms_en": [
+  "herd immunity",
+  "immunology of vaccination"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "nguyen-ly-tiem-chung:a19",
+   "section": "vax_term",
+   "text": "Với thủy đậu, tiêm một liều đủ giảm bệnh nặng, nhưng hai liều mới giảm được lưu hành virus và các vụ dịch.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 15 · 2 COVID-19",
+   "page": 15,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a7",
+   "section": "vax_mechanism",
+   "text": "Kháng nguyên trong vắc xin kích thích đáp ứng tương tự nhiễm tự nhiên, nhưng người tiêm không phải mắc bệnh và chịu biến chứng.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Active Immunity",
+   "quote": "Vaccines contain antigens that stimulate the immune system to produce an immune response that is often similar to that produced by the natural infection. […] With vaccination, however, the recipient is not subjected to the disease and its potential complications.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a8",
+   "section": "vax_mechanism",
+   "text": "Trí nhớ miễn dịch: tế bào B nhớ tồn tại nhiều năm trong máu và tủy xương.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Active Immunity",
+   "quote": "Following exposure of the immune system to an antigen, certain memory B-cells continue to circulate in the blood and reside in the bone marrow for many years.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a9",
+   "section": "vax_mechanism",
+   "text": "Khi gặp lại kháng nguyên, chúng nhân lên và sinh kháng thể nhanh.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Active Immunity",
+   "quote": "Upon re-exposure to the antigen, these memory cells begin to replicate and produce antibody rapidly to reestablish protection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a10",
+   "section": "vax_mechanism",
+   "text": "Vắc xin bất hoạt: liều đầu thường chỉ mồi, miễn dịch bảo vệ xuất hiện sau liều hai hoặc ba.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "In general, the first dose does not produce protective immunity, but \"primes\" the immune system. […] A protective immune response develops after the second or third dose.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a11",
+   "section": "vax_mechanism",
+   "text": "Hiệu giá kháng thể giảm dần nên một số vắc xin cần tiêm nhắc.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "Antibody titers against inactivated antigens diminish with time. […] As a result, some inactivated vaccines may require periodic supplemental doses to increase, or \"boost,\" antibody titers.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a12",
+   "section": "vax_mechanism",
+   "text": "Vắc xin sống: phải nhân lên trong cơ thể mới tạo được đáp ứng.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Live, Attenuated Vaccines",
+   "quote": "To produce an immune response, live, attenuated vaccines must replicate in the vaccinated person.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a13",
+   "section": "vax_mechanism",
+   "text": "Kháng thể có sẵn, từ mẹ hoặc từ chế phẩm máu, có thể cản trở và làm vắc xin mất tác dụng.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Live, Attenuated Vaccines",
+   "quote": "Antibody from any source (e.g., transplacental transfer to infants, transfusion of blood products) can interfere with replication of the vaccine organism and lead to poor response or no response to the vaccine (also known as vaccine failure).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a14",
+   "section": "vax_mechanism",
+   "text": "Polysaccharid đơn thuần kích thích tế bào B không cần tế bào T, nên đáp ứng kém ở trẻ dưới 2 tuổi.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "The immune response to a pure polysaccharide vaccine is typically T-cell-independent, which means these vaccines can stimulate B-cells without the assistance of T-helper cells. […] T-cell-independent antigens, including polysaccharide vaccines, are not consistently immunogenic in children younger than age 2 years, probably because of immaturity of the immune system.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a15",
+   "section": "vax_mechanism",
+   "text": "Gắn polysaccharid với protein tạo được miễn dịch bền.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "Conjugating a polysaccharide antigen to a protein molecule produces long-lasting protective immunity to the polysaccharide antigen.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a1",
+   "section": "vax_principle",
+   "text": "Miễn dịch là khả năng dung nạp thành phần của chính cơ thể và loại bỏ chất lạ.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Immunology and Vaccine-Preventable Diseases",
+   "quote": "Immunity is the ability of the human body to tolerate the presence of material indigenous to the body and to eliminate foreign substances.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a2",
+   "section": "vax_principle",
+   "text": "Đáp ứng miễn dịch gồm hai phần: miễn dịch dịch thể do lympho B sinh kháng thể, và miễn dịch tế bào do lympho T.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Immunology and Vaccine-Preventable Diseases",
+   "quote": "This defense is known as the immune response and usually involves the production of: Protein molecules (immunoglobulins or antibodies, the major component of humoral immunity) by B-lymphocytes (B-cells) Specific cells, including T-lymphocytes (also known as cell-mediated immunity)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a3",
+   "section": "vax_principle",
+   "text": "Miễn dịch thụ động là kháng thể được truyền từ bên ngoài vào, bảo vệ ngay nhưng chỉ tạm thời, vì kháng thể thoái hóa sau vài tuần đến vài tháng.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Passive Immunity",
+   "quote": "Passive immunity is protection by antibody or antitoxin produced by one animal or human and transferred to another. […] Passive immunity provides immediate protection against infection, but that protection is temporary. […] The antibodies will degrade during a period of weeks to months, and the recipient will no longer be protected.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a4",
+   "section": "vax_principle",
+   "text": "Hay gặp nhất là kháng thể IgG của mẹ qua nhau thai, chủ yếu trong 1–2 tháng cuối thai kỳ.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Passive Immunity",
+   "quote": "The most common form of passive immunity is that which an infant receives from the mother. […] Antibodies, specifically the class of antibody referred to as IgG, are transported across the placenta, primarily during the last 1 to 2 months of pregnancy.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a5",
+   "section": "vax_principle",
+   "text": "Miễn dịch chủ động do cơ thể tự tạo sau khi mắc bệnh hoặc tiêm vắc xin, thường kéo dài nhiều năm, có khi suốt đời.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Active Immunity",
+   "quote": "Active immunity is protection produced by a person's own immune system. […] Unlike passive immunity, which is temporary, active immunity usually lasts for many years, often for a lifetime. […] One way to acquire active immunity is to survive infection with the disease-causing form of the organism. […] Another way to produce active immunity is by vaccination.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a6",
+   "section": "vax_principle",
+   "text": "Kháng thể của mẹ bảo vệ tốt với sởi, rubella, uốn ván hơn là với bại liệt, ho gà.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Passive Immunity",
+   "quote": "Maternal antibodies provide better protection from some diseases (e.g., measles, rubella, tetanus) than from others (e.g., polio, pertussis).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a16",
+   "section": "vax_term",
+   "text": "Yếu tố ảnh hưởng đáp ứng: kháng thể mẹ, bản chất và liều kháng nguyên, đường tiêm, tá dược.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Active Immunity",
+   "quote": "These include the presence of maternal antibody, the nature and dose of antigen, the route of administration, and the presence of an adjuvant (e.g., aluminum-containing material added to improve immunogenicity of the vaccine).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a17",
+   "section": "vax_term",
+   "text": "Yếu tố của người tiêm gồm tuổi, dinh dưỡng, di truyền và bệnh kèm theo.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Active Immunity",
+   "quote": "Host factors, such as age, nutrition, genetics, and coexisting disease, may also affect the immune response.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nguyen-ly-tiem-chung:a18",
+   "section": "vax_term",
+   "text": "Miễn dịch cộng đồng: tiêm cho trẻ này còn bảo vệ gián tiếp trẻ chưa tiêm, như đã thấy với vắc xin rota.",
+   "doc": "cdc-pinkbook-rotavirus",
+   "locator": "tr. 12 · 1 BCG",
+   "quote": "Indirect protection to previously uninfected and unimmunized children, as well as to some adults, has been described, illustrating the important role that infants play as drivers of rotavirus infection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_principle": [
+   [
+    "nguyen-ly-tiem-chung:a1",
+    "nguyen-ly-tiem-chung:a2",
+    "nguyen-ly-tiem-chung:a3",
+    "nguyen-ly-tiem-chung:a4",
+    "nguyen-ly-tiem-chung:a5",
+    "nguyen-ly-tiem-chung:a6"
+   ]
+  ],
+  "vax_mechanism": [
+   [
+    "nguyen-ly-tiem-chung:a7",
+    "nguyen-ly-tiem-chung:a8",
+    "nguyen-ly-tiem-chung:a9",
+    "nguyen-ly-tiem-chung:a10",
+    "nguyen-ly-tiem-chung:a11",
+    "nguyen-ly-tiem-chung:a12",
+    "nguyen-ly-tiem-chung:a13",
+    "nguyen-ly-tiem-chung:a14",
+    "nguyen-ly-tiem-chung:a15"
+   ]
+  ],
+  "vax_term": [
+   [
+    "nguyen-ly-tiem-chung:a16",
+    "nguyen-ly-tiem-chung:a17",
+    "nguyen-ly-tiem-chung:a18",
+    "nguyen-ly-tiem-chung:a19"
+   ]
+  ]
+ },
+ "figures": [
+  {
+   "id": "dap-ung",
+   "kind": "MECHANISM",
+   "title": "Từ mũi vắc xin đến trí nhớ miễn dịch",
+   "for": "Đáp ứng sau tiêm vắc xin",
+   "updated": "2026-12-26",
+   "section": "vax_mechanism",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Kháng nguyên trong vắc xin",
+     "c": [
+      "nguyen-ly-tiem-chung:a7"
+     ]
+    },
+    {
+     "id": "s",
+     "role": "cause",
+     "t": "Vắc xin sống: phải nhân lên trong cơ thể",
+     "c": [
+      "nguyen-ly-tiem-chung:a12"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Lympho B sinh kháng thể: miễn dịch dịch thể",
+     "c": [
+      "nguyen-ly-tiem-chung:a2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Lympho T: miễn dịch tế bào",
+     "c": [
+      "nguyen-ly-tiem-chung:a2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Tế bào B nhớ, tồn tại nhiều năm trong máu và tủy xương",
+     "c": [
+      "nguyen-ly-tiem-chung:a8"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "outcome",
+     "t": "Gặp lại kháng nguyên: nhân lên và sinh kháng thể nhanh",
+     "c": [
+      "nguyen-ly-tiem-chung:a9"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Hiệu giá kháng thể giảm dần, một số vắc xin cần tiêm nhắc",
+     "c": [
+      "nguyen-ly-tiem-chung:a11"
+     ]
+    },
+    {
+     "id": "m",
+     "role": "cause",
+     "t": "Kháng thể có sẵn, từ mẹ hoặc chế phẩm máu",
+     "c": [
+      "nguyen-ly-tiem-chung:a13"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "s",
+     "to": "a",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "m",
+     "to": "s",
+     "how": "down"
+    }
+   ]
+  },
+  {
+   "id": "chu-dong-thu-dong",
+   "kind": "PROTOCOL",
+   "title": "Miễn dịch chủ động và thụ động",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "section": "vax_principle",
+   "cols": [
+    "Điểm so sánh",
+    "Miễn dịch chủ động",
+    "Miễn dịch thụ động"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Từ đâu",
+       "c": [
+        "nguyen-ly-tiem-chung:a3",
+        "nguyen-ly-tiem-chung:a5"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Cơ thể tự tạo sau khi mắc bệnh hoặc tiêm vắc xin",
+       "c": [
+        "nguyen-ly-tiem-chung:a5"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Kháng thể truyền từ bên ngoài vào",
+       "c": [
+        "nguyen-ly-tiem-chung:a3"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Kéo dài",
+       "c": [
+        "nguyen-ly-tiem-chung:a3",
+        "nguyen-ly-tiem-chung:a5"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Thường nhiều năm, có khi suốt đời",
+       "c": [
+        "nguyen-ly-tiem-chung:a5"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Bảo vệ ngay nhưng chỉ tạm thời",
+       "c": [
+        "nguyen-ly-tiem-chung:a3"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Ví dụ hay gặp",
+       "c": [
+        "nguyen-ly-tiem-chung:a4",
+        "nguyen-ly-tiem-chung:a7"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Đáp ứng với kháng nguyên trong vắc xin",
+       "c": [
+        "nguyen-ly-tiem-chung:a7"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Kháng thể IgG của mẹ qua nhau thai",
+       "c": [
+        "nguyen-ly-tiem-chung:a4"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-27"
+}

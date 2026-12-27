@@ -1,0 +1,309 @@
+{
+ "slug": "phoi-hop-vac-xin",
+ "kind": "VACCINE",
+ "name_vi": "Phối hợp và khoảng cách giữa các vắc xin",
+ "name_en": "Co-administration and spacing of vaccines",
+ "synonyms_vi": [
+  "tiêm nhiều vắc xin cùng lúc",
+  "khoảng cách giữa hai vắc xin"
+ ],
+ "lay_vi": [
+  "globulin miễn dịch",
+  "truyền máu rồi tiêm vắc xin"
+ ],
+ "synonyms_en": [
+  "vaccine interval",
+  "simultaneous vaccination"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "phoi-hop-vac-xin:a15",
+   "section": "vax_interval",
+   "text": "Trong nước, Bộ Y tế quy định chờ đủ 3 tháng sau khi dùng globulin miễn dịch mới tiêm vắc xin sống.",
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 1.2. Các trường hợp tạm hoãn",
+   "page": 5,
+   "quote": "Trẻ mới dùng các sản phâm globulin miễn dich trong vòng 3 tháng (trừ kháng huyết thanh viêm gan B): tạm hoãn tiêm chủng vac xin sống giảm độc lực. […] Tiêm chủng cho trẻ khi đủ 3 tháng tính từ ngày cuối cùng sử dụng sản phẩm",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a7",
+   "section": "vax_coadmin",
+   "text": "Vắc xin bại liệt uống là ngoại lệ: uống bất kỳ lúc nào quanh lúc tiêm sởi.",
+   "doc": "who-immunization-table-3",
+   "locator": "tr. 6",
+   "page": 6,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a3",
+   "section": "vax_coadmin",
+   "text": "Vắc xin bất hoạt tiêm cùng lúc hoặc cách bao lâu cũng được với vắc xin bất hoạt khác và vắc xin sống.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Non-simultaneous administration",
+   "quote": "Any non-live vaccine can be administered either simultaneously or at any time before or after a different non-live vaccine",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a4",
+   "section": "vax_coadmin",
+   "text": "Hai vắc xin sống tiêm hoặc xịt mũi không cùng ngày: phải cách ít nhất 4 tuần.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Non-simultaneous administration",
+   "quote": "Two or more injectable or nasally administered live vaccines not administered on the same day should be separated by at least 4 weeks (Table 3-4), to minimize the potential risk for interference.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a5",
+   "section": "vax_coadmin",
+   "text": "Tiêm gần hơn thì mũi sau không được tính và phải tiêm lại sau ít nhất 4 tuần.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Non-simultaneous administration",
+   "quote": "If 2 such vaccines are separated by <4 weeks, the second vaccine administered should not be counted and the dose should be repeated at least 4 weeks later.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a6",
+   "section": "vax_coadmin",
+   "text": "Vắc xin uống rota và thương hàn uống cho cùng lúc hoặc cách bao lâu cũng được với vắc xin sống khác.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Non-simultaneous administration",
+   "quote": "The oral vaccines Ty21a typhoid vaccine and rotavirus can be administered simultaneously with or at any interval before or after other live vaccines (injectable or intranasal) if indicated 66 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a8",
+   "section": "vax_coadmin",
+   "text": "Ngoại lệ ở trẻ không lách hoặc nhiễm HIV: MenACWY-D (Menactra) tiêm sau khi hoàn thành PCV13 4 tuần.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Simultaneous administration",
+   "quote": "In persons with anatomic or functional asplenia and/or HIV infection, quadrivalent meningococcal conjugate vaccine (MCV4)-D (MenACWY-D, Menactra) and pneumococcal conjugate vaccine (PCV)13 (PCV13, Prevnar 13) should not be administered simultaneously 27 . […] For persons with anatomic or functional asplenia and/or HIV, PCV13 should be administered first and MenACWY-D 4 weeks later.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a9",
+   "section": "vax_coadmin",
+   "text": "PCV13 và PPSV23 không tiêm cùng lúc, PCV13 trước.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Simultaneous administration",
+   "quote": "In patients recommended to receive both PCV13 and PPSV23, the 2 vaccines should not be administered simultaneously 28 . […] PCV13 should be administered first.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a10",
+   "section": "vax_interval",
+   "text": "Khoảng cách tối thiểu giữa các liều vắc xin phối hợp là khoảng cách dài nhất trong các thành phần.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Simultaneous administration",
+   "quote": "the minimum interval between doses is equal to the greatest minimum interval of any of the individual components",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a11",
+   "section": "vax_interval",
+   "text": "Sau hồng cầu rửa không cần chờ; sau khối hồng cầu hoặc máu toàn phần chờ 6 tháng; sau huyết tương, tiểu cầu chờ 7 tháng rồi mới tiêm vắc xin sởi hoặc thủy đậu.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status › TABLE 3-1. Types of Vaccines › TABLE 3-6. Recommended intervals between administration of antibody-containing products and measles- or varicella-containing vaccine, by product and indication for vaccination",
+   "quote": "RBCs, washed | Dose (mg IgG/kg) and route(a): 10 mL/kg, negligible IgG/kg IV | Recommended interval before measles- or live varicella-containing vaccine(b) administration (months)(c): None […] Packed RBCs (hematocrit 65%)(d) | Dose (mg IgG/kg) and route(a): 10 mL/kg (60 mg IgG/kg) IV | Recommended interval before measles- or live varicella-containing vaccine(b) administration (months)(c): 6 […] Plasma/platelet products | Dose (mg IgG/kg) and route(a): 10 mL/kg (160 mg IgG/kg) IV | Recommended interval before measles- or live varicella-containing vaccine(b) administration (months)(c): 7",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a12",
+   "section": "vax_interval",
+   "text": "Sau IVIG thay thế ở trẻ suy giảm miễn dịch chờ 8 tháng.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status › TABLE 3-1. Types of Vaccines › TABLE 3-6. Recommended intervals between administration of antibody-containing products and measles- or varicella-containing vaccine, by product and indication for vaccination",
+   "quote": "Replacement therapy for immune deficiencies(f) | Dose (mg IgG/kg) and route(a): 300-400 mg/kg IV(e) | Recommended interval before measles- or live varicella-containing vaccine(b) administration (months)(c): 8",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a13",
+   "section": "vax_interval",
+   "text": "Phải dùng chế phẩm máu trong vòng 14 ngày sau tiêm MMR hoặc thủy đậu: tiêm lại sau khoảng chờ khuyến cáo.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Spacing of vaccines and antibody-containing products › Live vaccines",
+   "quote": "If the interval between administration of any of these vaccines and subsequent administration of an antibody-containing product is <14 days, vaccination should be repeated after the recommended interval (Tables 3-5 and 3-6) unless serologic testing indicates a protective antibody response 7 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a14",
+   "section": "vax_interval",
+   "text": "Kháng thể đơn dòng phòng RSV không cản trở vắc xin sống.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Spacing of vaccines and antibody-containing products › Live vaccines",
+   "quote": "This product contains only antibody to respiratory syncytial virus and does not interfere with the immune response to licensed live or non-live vaccines.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a1",
+   "section": "vax_principle",
+   "text": "Tiêm nhiều vắc xin trong một buổi, khác vị trí, không trộn cùng bơm tiêm, giúp trẻ đủ mũi đúng tuổi.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Simultaneous administration",
+   "quote": "Simultaneous administration of vaccines is defined as administering more than one vaccine on the same clinic day, at different anatomic sites, and not combined in the same syringe. […] Simultaneously administering all vaccines for which a person is eligible at the time of a visit increases the probability that a child, adolescent, or adult will be vaccinated fully by the appropriate age 13 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phoi-hop-vac-xin:a2",
+   "section": "vax_principle",
+   "text": "Trẻ không có chống chỉ định thì nên tiêm mọi vắc xin đến tuổi trong cùng một lần khám.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Simultaneous administration",
+   "quote": "Routine administration of all age-appropriate doses of vaccines simultaneously is recommended for children for whom no specific contraindications exist at the time of the visit 7 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_principle": [
+   [
+    "phoi-hop-vac-xin:a1",
+    "phoi-hop-vac-xin:a2"
+   ]
+  ],
+  "vax_coadmin": [
+   [
+    "phoi-hop-vac-xin:a3",
+    "phoi-hop-vac-xin:a4",
+    "phoi-hop-vac-xin:a5",
+    "phoi-hop-vac-xin:a6",
+    "phoi-hop-vac-xin:a7",
+    "phoi-hop-vac-xin:a8",
+    "phoi-hop-vac-xin:a9"
+   ]
+  ],
+  "vax_interval": [
+   [
+    "phoi-hop-vac-xin:a10",
+    "phoi-hop-vac-xin:a11",
+    "phoi-hop-vac-xin:a12",
+    "phoi-hop-vac-xin:a13",
+    "phoi-hop-vac-xin:a14",
+    "phoi-hop-vac-xin:a15"
+   ]
+  ]
+ },
+ "figures": [
+  {
+   "id": "khoang-cach",
+   "kind": "APPROACH",
+   "title": "Hai vắc xin có tiêm cùng buổi được không",
+   "for": "Trẻ em, theo CDC",
+   "updated": "2026-12-26",
+   "section": "vx-phoi-hop",
+   "flow": [
+    {
+     "t": "Trẻ không có chống chỉ định: ưu tiên tiêm mọi vắc xin đến tuổi trong cùng một lần khám, khác vị trí, không trộn cùng bơm tiêm",
+     "c": [
+      "phoi-hop-vac-xin:a1",
+      "phoi-hop-vac-xin:a2"
+     ]
+    },
+    {
+     "t": "Không tiêm cùng ngày thì cả hai có phải vắc xin sống tiêm hoặc xịt mũi?",
+     "c": [
+      "phoi-hop-vac-xin:a4"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Phải cách ít nhất 4 tuần",
+         "c": [
+          "phoi-hop-vac-xin:a4"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Tiêm gần hơn: mũi sau không được tính, tiêm lại sau ít nhất 4 tuần",
+         "c": [
+          "phoi-hop-vac-xin:a5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Không",
+       "then": [
+        {
+         "t": "Cách bao lâu cũng được",
+         "c": [
+          "phoi-hop-vac-xin:a3",
+          "phoi-hop-vac-xin:a6"
+         ],
+         "tone": "ok",
+         "list": [
+          {
+           "t": "Có ít nhất một vắc xin bất hoạt",
+           "c": [
+            "phoi-hop-vac-xin:a3"
+           ]
+          },
+          {
+           "t": "Vắc xin uống: rota, thương hàn uống",
+           "c": [
+            "phoi-hop-vac-xin:a6"
+           ]
+          },
+          {
+           "t": "Bại liệt uống: bất kỳ lúc nào quanh lúc tiêm sởi",
+           "c": [
+            "phoi-hop-vac-xin:a7"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Ngoại lệ",
+     "c": [
+      "phoi-hop-vac-xin:a8",
+      "phoi-hop-vac-xin:a9"
+     ],
+     "list": [
+      {
+       "t": "PCV13 và PPSV23 không tiêm cùng lúc, PCV13 trước",
+       "c": [
+        "phoi-hop-vac-xin:a9"
+       ]
+      },
+      {
+       "t": "Trẻ không lách hoặc nhiễm HIV: Menactra sau khi hoàn thành PCV13 4 tuần",
+       "c": [
+        "phoi-hop-vac-xin:a8"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-27"
+}

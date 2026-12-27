@@ -154,6 +154,9 @@ if (gallery) (async () => {
   for (const s of $$("[data-sort]")) s.addEventListener("change", () => { const l = $(".sortable"), v = (e) => [e.dataset.u, Number(e.dataset.n), Number(e.dataset.i)]; l.append(...$$("li", l).sort((a, b) => { const [au, an, ai] = v(a), [bu, bn, bi] = v(b); return (s.value === "moi" ? bu.localeCompare(au) : s.value === "nhieu" ? bn - an : 0) || ai - bi; })); });
 }
 
+// a schedule past its date of review says so on the reader's own calendar, even when nobody rebuilt the site
+for (const e of $$("[data-review-by]")) if (e.dataset.reviewBy < new Date().toISOString().slice(0, 10)) e.hidden = false;
+
 // ------------------------------------------------------------------ what this browser remembers
 {
   const links = (xs) => h("ul", { class: "two-up" }, xs.map((x) => h("li", null, h("a", { href: at(x.p) }, x.t)))), mine = $("[data-mine]"), shelf = $("[data-shelf]");

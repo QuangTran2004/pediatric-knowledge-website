@@ -198,6 +198,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "ran-can:f8",
+   "section": "etiology",
+   "text": "Rắn độc cắn, bơm nọc",
+   "doc": "pmid-31985944",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "ran-can:a4",
    "section": "history",
    "text": "Hỏi thời điểm, vị trí bị cắn, thời gian xuất hiện triệu chứng và sơ cứu đã làm.",
@@ -229,6 +237,54 @@
    "warning": true,
    "doc": "pmid-31985944",
    "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:f9",
+   "section": "pathophysiology",
+   "text": "Men phân giải protein, hyaluronidase",
+   "doc": "pmid-31985944",
+   "locator": "Toxicokinetics",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:f11",
+   "section": "pathophysiology",
+   "text": "Độc tố máu tác động lên đông máu, tiểu cầu",
+   "doc": "pmid-31985944",
+   "locator": "Toxicokinetics",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:f12",
+   "section": "pathophysiology",
+   "text": "Phù, bọng nước, hoại tử tại chỗ",
+   "doc": "pmid-31985944",
+   "locator": "Toxicokinetics",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:f13",
+   "section": "pathophysiology",
+   "text": "Liệt lan tỏa",
+   "doc": "pmid-31985944",
+   "locator": "Toxicokinetics",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:f14",
+   "section": "pathophysiology",
+   "text": "Chảy máu do tiêu thụ yếu tố đông máu",
+   "doc": "pmid-31985944",
+   "locator": "Toxicokinetics",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "ran-can:f15",
+   "section": "pathophysiology",
+   "text": "Độc tố thần kinh làm tổn thương khớp thần kinh – cơ",
+   "doc": "pmid-31985944",
+   "locator": "Toxicokinetics",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -610,7 +666,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Nọc rắn gây hại thế nào",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Rắn độc cắn, bơm nọc",
+     "c": [
+      "ran-can:f8"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cell",
+     "t": "Men phân giải protein, hyaluronidase",
+     "c": [
+      "ran-can:f9"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "Độc tố thần kinh làm tổn thương khớp thần kinh – cơ",
+     "c": [
+      "ran-can:f15"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Độc tố máu tác động lên đông máu, tiểu cầu",
+     "c": [
+      "ran-can:f11"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Phù, bọng nước, hoại tử tại chỗ",
+     "c": [
+      "ran-can:f12"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Liệt lan tỏa",
+     "c": [
+      "ran-can:f13"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Chảy máu do tiêu thụ yếu tố đông máu",
+     "c": [
+      "ran-can:f14"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "outcome",
+     "t": "Có thể phải cắt lọc, cắt cụt",
+     "c": [
+      "ran-can:a12"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

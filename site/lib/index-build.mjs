@@ -1,8 +1,9 @@
 // Builds the search index from the same records that become pages, so the two cannot disagree.
+import { figureLabel } from "./parts.mjs";
 import { fold, norm, STOP, STOP_FOLD, words } from "../client/text.js";
 import { CATS } from "../client/engine.js";
 import { figureAnchor, figureTexts } from "./figure.mjs";
-import { docPath, drugPath, isDisease, rarePath, signPath, sourceOf, sources, topicPath } from "./data.mjs";
+import { docPath, drugPath, isDisease, isVaccine, rarePath, signPath, sourceOf, sources, topicPath } from "./data.mjs";
 
 const DRUG_EN = { drug_contraindication: ["contraindication", "contraindications"], drug_renal: ["renal impairment", "renal adjustment"], drug_hepatic: ["hepatic impairment"], drug_adverse: ["adverse effects", "side effects"], drug_interaction: ["interactions", "drug interactions"], drug_monitoring: ["drug monitoring"], drug_mechanism: ["mechanism of action"], drug_pharmacokinetics: ["pharmacokinetics", "half-life"] };
 const YEAR0 = 1950, BLOCK = 64, SHARD = 90_000;
@@ -12,6 +13,8 @@ const cut = (s, n) => { if (!s || s.length <= n) return s; const c = s.slice(0, 
 const month = (d) => { const s = d.published ?? (d.year ? String(d.year) : ""); const y = Number(s.slice(0, 4)), m = Number(s.slice(5, 7)) || 1; return y >= YEAR0 && y < YEAR0 + 120 ? (y - YEAR0) * 12 + m : 0; };
 
 /** Words of a question and the parts of a page they ask for. On the site "phác đồ" asks for the drawn flowcharts first; "cơ chế" also for the drawing of the mechanism. */
+// a blank form annexed to a plan is part of the document, not a passage worth finding
+const FORM = /^(danh sách (thông tin )?trẻ|báo cáo kết quả|kết quả tiêm chủng bù)/i;
 const DRAWN = ["phác đồ", "lưu đồ", "thuật toán"], siteFacet = ({ key, vi, en, sections }) => ({ vi: vi.filter((x) => !DRAWN.includes(x)), en, sections: key === "dose" ? ["dose"] : key === "mechanism" ? [...sections, "co-che"] : sections });
 export function buildIndex(data, tools) {
   const units = [], index = new Map(), specIds = data.specialties.map((s) => s.slug), SELF = sources.findIndex((s) => s.key === "tong-hop"), ORPHA = sources.findIndex((s) => s.key === "orphanet");
@@ -34,7 +37,7 @@ export function buildIndex(data, tools) {
 
   // topics and their sections
   for (const t of data.topics) {
-    const d = isDisease(t), c = d ? "benh" : ["LAB", "IMAGING", "BIOMARKER", "PROCEDURE"].includes(t.kind) ? "xet-nghiem" : ["SIGN", "SYMPTOM"].includes(t.kind) ? "dau-hieu" : "chu-de", url = topicPath(t), title = t.name_vi ?? t.name_en, set = setOf(t.specialties), all = [...(t.synonyms_vi ?? []), ...(t.lay_vi ?? []), ...(t.synonyms_en ?? []), ...(t.abbreviations ?? [])];
+    const d = isDisease(t), c = d ? "benh" : isVaccine(t) ? "tiem-chung" : ["LAB", "IMAGING", "BIOMARKER", "PROCEDURE"].includes(t.kind) ? "xet-nghiem" : ["SIGN", "SYMPTOM"].includes(t.kind) ? "dau-hieu" : "chu-de", url = topicPath(t), title = t.name_vi ?? t.name_en, set = setOf(t.specialties), all = [...(t.synonyms_vi ?? []), ...(t.lay_vi ?? []), ...(t.synonyms_en ?? []), ...(t.abbreviations ?? [])];
     const by = new Map(); for (const x of t.claims ?? []) by.set(x.section, [...(by.get(x.section) ?? []), x]);
     const first = t.claims?.find((x) => x.section === "definition") ?? t.claims?.[0];
     const id = unit({ cat: cat(c), src: SELF, set, prior: 24, month: 0, view: { t: title, s: t.name_vi ? t.name_en : undefined, u: url, x: cut(first?.text ?? t.definition, 260), k: data.labels.kind[t.kind] } }, () => {
@@ -47,7 +50,7 @@ export function buildIndex(data, tools) {
       unit({ part: 1, cat: cat(c), src: SELF, set, prior: k === "pharm" ? 17 : 15, /* "điều trị" asks for the drugs before the other parts of treatment */ month: 0, view: { t: `${title}: ${label.toLowerCase()}`, u: `${url}#${k}`, x: cut(xs.map((x) => x.text).join(" "), 320), k: `${xs.length} phát biểu có nguồn` } }, () => { add(title, 6, P); add(t.name_en, 5); for (const s of (t.synonyms_vi ?? [])) add(s, 5, P); add(label, 5, P); tag(`~${t.slug}`, 9); tag(`§${k}`, 6); for (const x of xs) add(x.text, 3, B); });
     }
     // flowcharts and protocol tables: found by the name of the disease, by what they show, and by what stands in their boxes
-    for (const f of t.figures ?? []) { const label = data.labels.figure_kind[f.kind], drawn = ["MECHANISM", "CHART"].includes(f.kind), where = drawn ? "hinh-anh" : ["APPROACH", "DIAGNOSIS"].includes(f.kind) ? "tiep-can" : "luu-do"; const id2 = unit({ part: 1, cat: cat(where), src: SELF, set, prior: drawn ? 12 : 14, month: 0, view: { t: f.title, s2: title, u: `${topicPath(t)}#${figureAnchor(f)}`, x: cut(figureTexts(f).join(". "), 320), k: label } }, () => { add(f.title, 8, P); add(title, 7, P); add(t.name_en, 6, P); for (const s of [...(t.synonyms_vi ?? []), ...(t.abbreviations ?? [])]) add(s, 5, P); add(drawn ? `${label} sơ đồ cơ chế bệnh sinh hình minh họa mechanism pathogenesis` : `${label} lưu đồ sơ đồ thuật toán phác đồ xử trí flowchart algorithm protocol`, 7, P); tag(`~${t.slug}`, 8); tag(`§${f.kind === "MECHANISM" ? "co-che" : "luu-do"}`, 6); for (const x of figureTexts(f)) add(x, 2, B); }); if (!drawn) names.push({ t: f.title, c: where, p: `${topicPath(t)}#${figureAnchor(f)}`, u: id2, w: 0, of: title }); }
+    for (const f of t.figures ?? []) { const label = figureLabel(data.labels, f), drawn = ["MECHANISM", "CHART"].includes(f.kind), where = drawn ? "hinh-anh" : ["APPROACH", "DIAGNOSIS"].includes(f.kind) ? "tiep-can" : "luu-do"; const id2 = unit({ part: 1, cat: cat(where), src: SELF, set, prior: drawn ? 12 : 14, month: 0, view: { t: f.title, s2: title, u: `${topicPath(t)}#${figureAnchor(f)}`, x: cut(figureTexts(f).join(". "), 320), k: label } }, () => { add(f.title, 8, P); add(title, 7, P); add(t.name_en, 6, P); for (const s of [...(t.synonyms_vi ?? []), ...(t.abbreviations ?? [])]) add(s, 5, P); add(drawn ? `${label} sơ đồ cơ chế bệnh sinh hình minh họa mechanism pathogenesis` : `${label} lưu đồ sơ đồ thuật toán phác đồ xử trí flowchart algorithm protocol`, 7, P); tag(`~${t.slug}`, 8); tag(`§${f.kind === "MECHANISM" ? "co-che" : "luu-do"}`, 6); for (const x of figureTexts(f)) add(x, 2, B); }); if (!drawn) names.push({ t: f.title, c: where, p: `${topicPath(t)}#${figureAnchor(f)}`, u: id2, w: 0, of: title }); }
   }
   // drugs: the whole page, its doses, and each heading
   for (const d of data.drugs) {
@@ -63,6 +66,17 @@ export function buildIndex(data, tools) {
   for (const [name, vs] of quantity) { const url = `/xet-nghiem/#${fold(name).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`; const id = unit({ cat: cat("xet-nghiem"), src: SELF, set: setOf(["xet-nghiem-giai-phau-benh"]), prior: 16, month: 0, view: { t: name, s: vs[0].name_en, u: url, x: cut([...new Set(vs.map((v) => v.age).filter(Boolean))].join("; "), 220), k: `${vs.length} giá trị theo tuổi` } }, () => { add(name, 9, P); add(vs[0].name_en, 8, P); add("giá trị tham chiếu bình thường reference value normal", 3, P); for (const v of vs) { add(v.age, 2, B); add(v.population, 2, B); } }); names.push({ t: name, s: vs[0].name_en ? [vs[0].name_en] : [], c: "xet-nghiem", p: url, u: id, w: 1 }); }
   for (const t of tools) { const id = unit({ cat: cat("cong-cu"), src: SELF, set: setOf([]), prior: 17, month: 0, view: { t: t.name, u: t.path, x: t.purpose, k: "Công cụ tính" } }, () => { add(t.name, 9, P); add(t.purpose, 4, B); add(t.words, 6, P); }); names.push({ t: t.name, s: t.alias ?? [], c: "cong-cu", p: t.path, u: id, w: 1 }); }
 
+  // the pages of the immunization section, and each product by its trade name
+  if (data.immunization) {
+    const I = data.immunization, set = setOf(["du-phong-tiem-chung"]), put1 = (u, t, x, k, ws, prior = 18) => { const id = unit({ cat: cat("tiem-chung"), src: SELF, set, prior, month: 0, view: { t, u, x: cut(x, 260), k } }, () => { add(t, 9, P); add(x, 3, B); for (const w of ws) add(w, 7, P); }); names.push({ t, s: ws.slice(0, 6), c: "tiem-chung", p: u, u: id, w: 2 }); };
+    for (const s of I.schedules) put1(`/tiem-chung/lich/${s.id}/`, s.title, `${s.issuer}. ${s.scope}. ${s.status_note}`, `${I.labels.kind[s.kind]}, ${I.labels.status[s.status].toLowerCase()}`, [s.short, s.number, ...(s.kind === "EPI" && s.status === "CURRENT" ? ["lịch tiêm chủng", "lịch tiêm chủng mở rộng", "lịch tiêm phòng cho bé", "TCMR"] : s.kind === "SERVICE" ? ["lịch tiêm chủng dịch vụ", "tiêm dịch vụ"] : [])].filter(Boolean), s.status === "REPLACED" ? 5 : 19);
+    put1("/tiem-chung/lich/theo-tuoi/", "Lịch tiêm theo nhóm tuổi", "Sơ sinh, 1–2 tháng, 3–5 tháng, 6–11 tháng, 12–23 tháng, 2–5 tuổi, 6–11 tuổi, vị thành niên", "Tiêm chủng", ["lịch tiêm theo tuổi", "trẻ 2 tháng tiêm gì", "lịch tiêm chủng theo tháng tuổi"]);
+    put1("/tiem-chung/vac-xin/", "Danh mục vắc xin", "Vắc xin dùng trong Nhi khoa, bệnh phòng được, vị trí trong lịch tiêm chủng mở rộng", "Tiêm chủng", ["các loại vắc xin", "vaccine list"]);
+    put1("/tiem-chung/bang-tiem-bu/", "Bảng quy tắc tiêm bù", "Quy tắc tiêm bù theo từng vắc xin, tuổi và khoảng cách tối thiểu", "Tiêm chủng", ["tiêm bù", "tiêm vét", "catch-up schedule"]);
+    put1("/tiem-chung/khoang-cach/", "Phối hợp và khoảng cách giữa các vắc xin", I.spacing.map((r) => `${r.a}, ${r.b}: ${r.rule}`).join("; "), "Tiêm chủng", ["khoảng cách giữa hai vắc xin", "tiêm vắc xin sau truyền máu"]);
+    for (const p of I.products) { const t = data.topic.get(p.vaccine); put1(`/cong-cu/so-sanh-vac-xin/#${p.slug}`, p.name, `${p.group}. ${p.covers}. ${p.age}. ${p.doses}`, "Chế phẩm vắc xin", [t?.name_vi, t?.name_en].filter(Boolean), 13); }
+  }
+
   // the shared vocabulary: an English term leads to the Vietnamese one used here
   for (const g of data.glossary) unit({ cat: cat("chu-de"), src: SELF, set: setOf([]), prior: 5, month: 0, view: { t: g.vi, s: g.en, u: `/thuat-ngu/#${fold(g.vi).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`, x: g.note ?? `Thuật ngữ ${g.field.toLowerCase()}.`, k: "Thuật ngữ" } }, () => { add(g.vi, 6, P); add(g.en, 7, P); for (const x of g.other ?? []) add(x, 3, P); });
   // official texts, in pieces of a few paragraphs
@@ -72,7 +86,7 @@ export function buildIndex(data, tools) {
     for (const p of g.parts) {
       let head = "", piece = null, later = 0;
       const flush = () => {
-        if (!piece || piece.text.length < 40) { piece = null; return; }
+        if (!piece || piece.text.length < 40 || FORM.test(piece.h ?? "")) { piece = null; return; }
         const { text, i, page, h } = piece, ts = page ? chapterTopics(g, page) : []; piece = null;
         unit({ part: later++ ? 1 : 0, cat: cat("huong-dan"), src, set: setOf(ts.flatMap((s) => data.topic.get(s)?.specialties ?? [])), prior: p.n === 1 && /^Quyết định ban hành/.test(p.title) ? 4 : 10, month: m, view: { t: p.title, s2: [label, d.year, page ? `trang ${page}` : null].filter(Boolean).join(", "), u: `/huong-dan/${g.id}/${p.n}/#d${i}`, h: h || undefined, k: "Nguyên văn" } }, () => { add(p.title, 5, P); if (h) add(h, 4, P); add(text, 2, B); for (const s of new Set(ts)) tag(`~${s}`, 6); });
       };

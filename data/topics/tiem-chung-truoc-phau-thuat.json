@@ -1,0 +1,100 @@
+{
+ "slug": "tiem-chung-truoc-phau-thuat",
+ "kind": "VACCINE",
+ "name_vi": "Tiêm chủng quanh phẫu thuật và thủ thuật",
+ "name_en": "Vaccination around surgery",
+ "synonyms_vi": [
+  "tiêm vắc xin trước cắt lách",
+  "mổ có tiêm vắc xin được không"
+ ],
+ "lay_vi": [
+  "gây mê tiêm vắc xin"
+ ],
+ "synonyms_en": [
+  "vaccination and anesthesia"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tiem-chung-truoc-phau-thuat:a1",
+   "section": "vax_principle",
+   "text": "Gây mê hoặc phẫu thuật gần đây, đang có hay sắp tới không phải là chống chỉ định tiêm chủng.",
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Precautions",
+   "quote": "Current, recent, or upcoming anesthesia/surgery/hospitalization is not a contraindication to vaccination",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-truoc-phau-thuat:a2",
+   "section": "vax_principle",
+   "text": "Chưa có bằng chứng thuyết phục là gây mê hoặc phẫu thuật làm giảm đáng kể đáp ứng với vắc xin.",
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Precautions",
+   "quote": "They do not provide convincing evidence that recent anesthesia or surgery significantly affect response to vaccines.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-truoc-phau-thuat:a3",
+   "section": "vax_special",
+   "text": "Tận dụng lúc nằm viện để tiêm bù khi trẻ không ốm nặng.",
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Precautions",
+   "quote": "Hospitalization should be used as an opportunity to provide recommended vaccinations. […] Efforts should be made to ensure vaccine administration during the hospitalization or at discharge.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-truoc-phau-thuat:a4",
+   "section": "vax_special",
+   "text": "Trẻ ốm vừa hoặc nặng trong suốt đợt nằm viện thì tiêm khi bệnh đỡ, ngay sau ra viện.",
+   "doc": "cdc-gbp-contraindications",
+   "locator": "Contraindications and Precautions › Precautions",
+   "quote": "For patients who are deemed moderately or severely ill throughout the hospitalization, vaccination should occur at the earliest opportunity (i.e., during immediate post-hospitalization follow-up care, including home or office visits) when patients’ clinical symptoms have improved.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-truoc-phau-thuat:a5",
+   "section": "vax_special",
+   "text": "Cắt lách chủ động: tiêm phế cầu, não mô cầu, Hib ít nhất 14 ngày trước mổ; không kịp thì tiêm ngay khi trẻ ổn định sau mổ.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Anatomic or Functional Asplenia",
+   "quote": "Pneumococcal, meningococcal, and Hib vaccinations should be administered at least 14 days before elective splenectomy, if possible. […] If the vaccinations are not administered before surgery, they should be administered after the procedure as soon as the patient's condition is stable.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-truoc-phau-thuat:a6",
+   "section": "vax_special",
+   "text": "Trước điều trị ức chế miễn dịch: tiêm đủ các vắc xin cần thiết trước khi bắt đầu.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Other Immunosuppressive Drugs",
+   "quote": "When feasible, clinicians should administer all indicated vaccines before initiation of chemotherapy, before treatment with other immunosuppressive drugs, and before radiation or splenectomy.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_principle": [
+   [
+    "tiem-chung-truoc-phau-thuat:a1",
+    "tiem-chung-truoc-phau-thuat:a2"
+   ]
+  ],
+  "vax_special": [
+   [
+    "tiem-chung-truoc-phau-thuat:a3",
+    "tiem-chung-truoc-phau-thuat:a4",
+    "tiem-chung-truoc-phau-thuat:a5",
+    "tiem-chung-truoc-phau-thuat:a6"
+   ]
+  ]
+ },
+ "updated": "2026-12-27"
+}

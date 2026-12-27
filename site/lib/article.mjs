@@ -1,26 +1,28 @@
 // A disease page as a clinical review: continuous text, a number after every statement, the list of references at the end.
 // The words are the checked statements themselves, so nothing can be said here that has no source, and none of them can go missing.
 import { fold } from "../client/text.js";
-import { docPath, drugPath } from "./data.mjs";
+import { docPath, drugPath, isVaccine } from "./data.mjs";
 import { drawFigure } from "./figure.mjs";
 import { cls, day, esc, int } from "./html.mjs";
-import { PARTS, figureKeys } from "./parts.mjs";
+import { PARTS as ALL, figureKeys, figureLabel, isVaxPart } from "./parts.mjs";
 import { drawPicture, number, pointer, tag, visualAnchor } from "./visuals.mjs";
 
-export { PARTS };
+export { ALL as PARTS };
 
 /** Where several authorities speak, each keeps its own paragraph or list; their advice is never run together. */
 const BY_SOURCE = new Set(["classification", "criteria", "workup", "labs", "imaging", "admission", "treatment_goals", "nonpharm", "pharm", "procedure", "monitoring", "discharge", "followup", "prevention", "warning"]);
 const GUIDE = (d) => ["MOH_NATIONAL", "NATIONAL_CONSENSUS", "INTL_GUIDELINE", "HOSPITAL_PROTOCOL"].includes(d.class) || ["GUIDELINE", "CONSENSUS"].includes(d.type);
 /** Six groups of sources, in the order in which they count for a doctor in Vietnam (directive 13, III.1): 1 Ministry, 2 societies in Vietnam, 3 hospitals in Vietnam, 4 guidance from abroad, 5 research, 6 textbooks and reviews. */
 export const tier = (d) => (d.class === "MOH_NATIONAL" ? 1 : d.country === "VN" && ["NATIONAL_CONSENSUS", "EXPERT_OPINION"].includes(d.class) ? 2 : d.country === "VN" && GUIDE(d) ? 3 : GUIDE(d) ? 4 : d.type === "TEXTBOOK" || d.type === "REVIEW" ? 6 : 5);
-const SOURCE_KIND = (d) => (d.class === "MOH_NATIONAL" ? "Hướng dẫn của Bộ Y tế" : d.class === "HOSPITAL_PROTOCOL" ? (d.country === "VN" ? "Phác đồ bệnh viện trong nước" : "Phác đồ bệnh viện nước ngoài") : GUIDE(d) ? (d.country === "VN" ? "Khuyến cáo của hội chuyên ngành trong nước" : "Hướng dẫn quốc tế") : d.class === "DRUG_LABEL" ? "Nhãn thuốc" : d.class === "EXPERT_OPINION" ? "Ý kiến chuyên gia" : d.type === "TEXTBOOK" ? "Tài liệu giáo dục" : ["SYSTEMATIC_REVIEW", "META_ANALYSIS", "NETWORK_META_ANALYSIS", "REVIEW"].includes(d.type) ? "Tổng quan học thuật" : ["CASE_REPORT", "CASE_SERIES"].includes(d.type) ? "Báo cáo ca bệnh" : d.type === "TRIAL" ? "Thử nghiệm đăng ký" : "Nghiên cứu gốc");
+const SOURCE_KIND = (d) => d.kind_vi ?? (d.class === "MOH_NATIONAL" ? "Hướng dẫn của Bộ Y tế" : d.class === "HOSPITAL_PROTOCOL" ? (d.country === "VN" ? "Phác đồ bệnh viện trong nước" : "Phác đồ bệnh viện nước ngoài") : GUIDE(d) ? (d.country === "VN" ? "Khuyến cáo của hội chuyên ngành trong nước" : "Hướng dẫn quốc tế") : d.class === "DRUG_LABEL" ? "Nhãn thuốc" : d.class === "EXPERT_OPINION" ? "Ý kiến chuyên gia" : d.type === "TEXTBOOK" ? "Tài liệu giáo dục" : ["SYSTEMATIC_REVIEW", "META_ANALYSIS", "NETWORK_META_ANALYSIS", "REVIEW"].includes(d.type) ? "Tổng quan học thuật" : ["CASE_REPORT", "CASE_SERIES"].includes(d.type) ? "Báo cáo ca bệnh" : d.type === "TRIAL" ? "Thử nghiệm đăng ký" : "Nghiên cứu gốc");
 /** Under these headings guidance from Vietnam is read first, whatever the order in which the paragraphs were written. */
 const VN_FIRST = new Set(["admission", "treatment_goals", "nonpharm", "pharm", "procedure", "monitoring", "discharge", "followup", "prevention"]);
 const stop = (s) => (/[.!?…:]$/.test(s.trim()) ? s.trim() : `${s.trim()}.`);
 const chunk = (xs, n) => { const out = []; let w = 0; for (const x of xs) { if (!out.length || w > n) { out.push([]); w = 0; } out.at(-1).push(x); w += x.text.split(" ").length; } return out; };
 
-export function composeArticle(t, data, S, { doseText, images }) {
+/** beside: ready pieces for the head of a part, by its id (the schedule table of a vaccine). */
+export function composeArticle(t, data, S, { doseText, images, atHead = {} }) {
+  const vaccine = isVaccine(t), PARTS = vaccine ? [...ALL.filter(([id]) => isVaxPart(id)), ...ALL.filter(([id]) => !isVaxPart(id))] : ALL;
   const { a, out } = S, claims = t.claims ?? [], byKey = new Map(claims.map((c) => [c.key, c])), by = new Map(); for (const c of claims) by.set(c.section, [...(by.get(c.section) ?? []), c]);
   const refs = new Map(), used = new Map();
   const ref = (id, part) => { if (!refs.has(id)) { refs.set(id, refs.size + 1); used.set(id, new Set()); } if (part) used.get(id).add(part); return refs.get(id); };
@@ -39,7 +41,7 @@ export function composeArticle(t, data, S, { doseText, images }) {
   const markFig = (cs) => mark(cs, "Lưu đồ, bảng, biểu đồ"), put = (m, k, x) => m.set(k, [...(m.get(k) ?? []), x]);
   for (const v of data.visualsOf.get(t.slug) ?? []) {
     const id = v.visual_id.slice(t.slug.length + 1), anchor = visualAnchor(id), f = drawn.get(id); titles.set(anchor, v.title);
-    const draw = () => (v.type === "IMAGE" ? drawPicture(v, { data, S, images }) : drawFigure(f, { data, S, byKey: (k) => data.claim.get(k), mark: markFig, label: data.labels.figure_kind[f.kind], own: t.slug }));
+    const draw = () => (v.type === "IMAGE" ? drawPicture(v, { data, S, images }) : drawFigure(f, { data, S, byKey: (k) => data.claim.get(k), mark: markFig, label: figureLabel(data.labels, f), own: t.slug }));
     if (PARTS.some(([p]) => p === v.section_id)) put(opening, v.section_id, { type: v.type, draw }); else put(beside, v.section_id, { after: v.after, draw, anchor });
     // the paragraph that rests on the same statement points to the figure
     const own = v.after ?? (f ? [...figureKeys(f)].find((k) => byKey.has(k) && PARTS.some(([p, , ks]) => p === v.section_id && ks.includes(byKey.get(k).section))) : null); if (own) put(refsAt, own, anchor);
@@ -69,7 +71,10 @@ export function composeArticle(t, data, S, { doseText, images }) {
   /** The first advice of the highest-ranking source; what holds for the newborn only does not speak for a disease of all ages. */
   const newborn = /sơ sinh|đẻ non/i, best = (...ks) => ks.flatMap((k) => { const placed = (t.article?.[k] ?? []).flat().map((x) => byKey.get(x)).filter(Boolean); return [...placed, ...(by.get(k) ?? []).filter((c) => !placed.includes(c))]; }).map((c, i) => [c, rank(c) + (newborn.test(c.text) && !newborn.test(t.name_vi ?? "") && t.specialties?.[0] !== "so-sinh" ? 4 : 0), i]).sort((x, y) => x[1] - y[1] || x[2] - y[2])[0]?.[0];
   const caution = by.get("warning")?.[0] ?? claims.find((c) => c.warning), brief = [["Bản chất", lead("definition", "classification")], ["Nhận diện", lead("clinical", "symptoms", "signs", "age_presentation")], ["Chẩn đoán", lead("criteria", "workup", "labs", "imaging")], ["Điều trị", best("treatment_goals", "pharm", "procedure", "nonpharm")], ["Cần nhớ", caution]].filter(([, c]) => c);
-  if (claims.length >= 8 && brief.length > 2) add("tom-tat", "Tóm tắt lâm sàng", `<dl class="panel brief">${brief.map(([k, c]) => `<div><dt>${k}</dt><dd>${esc(stop(c.text))}${cite(c, "Tóm tắt")}</dd></div>`).join("")}</dl>`);
+  if (vaccine) brief.splice(0, 9, ...[["Loại vắc xin", lead("vax_type")], ["Tiêm chủng mở rộng", lead("vax_program")], ["Khuyến cáo khác", lead("vax_schedule")], ["Chống chỉ định", lead("vax_contraindication")], ["Hay gặp sau tiêm", lead("vax_reaction")], ["Cần nhớ", caution && !["vax_contraindication", "vax_program"].includes(caution.section) ? caution : null]].filter(([, c]) => c));
+  // the schedule of the national programme never stands without how far it is rolled out: being in it does not mean that every child gets it free
+  const epi = vaccine ? (data.immunization?.schedules.find((s) => s.kind === "EPI" && s.status === "CURRENT")?.rows ?? []).filter((r) => r.vaccine === t.slug || r.covers?.includes(t.slug)) : [], reach = [...new Set(epi.map((r) => r.rollout))].map((k) => `<span class="badge ${k === "NATIONAL" ? "badge-ok" : "badge-watch"}">${esc(data.immunization.labels.rollout[k])}</span>`).join(" ");
+  if (claims.length >= 8 && brief.length > 2) add("tom-tat", vaccine ? "Tóm tắt" : "Tóm tắt lâm sàng", `<dl class="panel brief">${brief.map(([k, c]) => `<div><dt>${k}</dt><dd>${esc(stop(c.text))}${cite(c, "Tóm tắt")}${reach && k === "Tiêm chủng mở rộng" ? `<br>${reach}` : ""}</dd></div>`).join("")}</dl>`);
   // an English definition stands on its own only while the article has none in Vietnamese; otherwise it is kept, folded, under the definition
   const orphanet = t.definition && t.definition_lang === "en" && by.has("definition") ? `<details class="more noprint"><summary>Định nghĩa của Orphanet (tiếng Anh)</summary><p lang="en" class="quote">${esc(t.definition)}</p><p class="small muted">Nguyên văn của Orphanet, CC BY 4.0.</p></details>` : "";
   if (t.definition && !orphanet) add("tong-quan", "Tổng quan", `<div class="prose"><p${t.definition_lang === "en" ? ' lang="en" class="quote"' : ""}>${esc(t.definition)}</p>${t.definition_lang === "en" ? '<p class="small muted">Định nghĩa gốc tiếng Anh của Orphanet, CC BY 4.0. Chưa có bản dịch được duyệt.</p>' : ""}</div>`);
@@ -77,9 +82,9 @@ export function composeArticle(t, data, S, { doseText, images }) {
   const warn = by.get("warning"), adm = by.get("admission");
   if (warn || adm) { const T = warn && adm ? "Dấu hiệu nguy hiểm, chỉ định nhập viện" : warn ? "Dấu hiệu nguy hiểm" : "Chỉ định nhập viện, chuyển tuyến", items = (cs) => (cs.length > 1 ? `<ul>${cs.map((c) => `<li>${esc(stop(c.text))}${cite(c, T)}</li>`).join("")}</ul>` : `<p>${run(cs, T)}</p>`);
     add(warn ? "warning" : "nhap-vien", T, `<div class="redflag article">${warn ? `<div>${adm ? "<h3>Dấu hiệu nguy hiểm</h3>" : ""}${items(warn)}</div>` : ""}${adm ? `<div id="admission">${warn ? "<h3>Chỉ định nhập viện, chuyển tuyến</h3>" : ""}${section("admission", T)}</div>` : ""}</div>${trace([...(warn ?? []), ...(adm ?? [])])}`); }
-  add("phac-do", "Hướng dẫn và phác đồ áp dụng", guidance());
+  add("phac-do", vaccine ? "Văn bản và khuyến cáo được dùng" : "Hướng dẫn và phác đồ áp dụng", guidance());
   for (const [id, title, keys] of PARTS) {
-    const have = keys.filter((k) => by.has(k)), top = open(id);
+    const have = keys.filter((k) => by.has(k)), top = `${atHead[id] ?? ""}${open(id)}`; if (atHead[id]) for (const m of atHead[id].matchAll(/<figure class="tab" id="([^"]+)"/g)) titles.set(m[1], "Vắc xin này trong từng lịch");
     if (!have.length) { if (top) add(id, title, top); continue; }
     // a subheading that only repeats the heading above it is left out
     const subs = have.map((k, i) => [k, (data.section.get(k)?.vi ?? k) === title && !i ? null : have.length > 1 || !(id === "dinh-nghia" && k === "definition") ? (data.section.get(k)?.vi ?? k) : null]);
@@ -92,7 +97,7 @@ export function composeArticle(t, data, S, { doseText, images }) {
     if (!ids.length && !(claims.length && ["DISEASE", "SYNDROME"].includes(t.kind))) return "";
     const row = (d) => { const g = data.guide.get(d.id), ps = (pages.get(d.id) ?? []).map((c) => (g ? a(docPath(data, d, c.from), `Đọc trang ${c.from}–${c.to}`) : `trang ${c.from}–${c.to}`)); return `<li><p>${a(docPath(data, d), esc(d.title_vi ?? d.title), ' class="strong"')}</p><p class="src"><span class="badge${tier(d) === 1 ? " badge-accent" : ""}">${SOURCE_KIND(d)}</span><span class="muted">${esc([S.issuer(d), d.number, when(d)].filter(Boolean).join(", "))}</span>${S.validity(d)}${ps.join("")}${out(d.url, /\.pdf($|\?)/i.test(d.url ?? "") ? "Bản gốc (PDF)" : "Văn bản gốc")}</p></li>`; };
     const newest = Math.max(0, ...vn.map((d) => d.year ?? 0)), later = abroad.filter((d) => Number(when(d)) > newest), notes = [];
-    if (!vn.length) notes.push(`Thư viện chưa có hướng dẫn của Bộ Y tế, hội chuyên ngành hay bệnh viện trong nước về ${["DISEASE", "SYNDROME"].includes(t.kind) ? "bệnh" : "chủ đề"} này. Nội dung điều trị dưới đây dựa vào ${abroad.length ? "hướng dẫn nước ngoài" : "tổng quan học thuật và sách mở"}, cần đối chiếu với điều kiện trong nước.`);
+    if (!vn.length) notes.push(`Thư viện chưa có hướng dẫn của Bộ Y tế, hội chuyên ngành hay bệnh viện trong nước về ${["DISEASE", "SYNDROME"].includes(t.kind) ? "bệnh" : "chủ đề"} này. ${vaccine ? "Nội dung" : "Nội dung điều trị"} dưới đây dựa vào ${abroad.length ? "hướng dẫn nước ngoài" : "tổng quan học thuật và sách mở"}, cần đối chiếu với điều kiện trong nước.`);
     else { if (vn.every((d) => tier(d) === 3)) notes.push("Nguồn trong nước ở đây là phác đồ của bệnh viện, không phải hướng dẫn quốc gia."); if (newest && Number(data.manifest.generated.slice(0, 4)) - newest >= 8) notes.push(`Văn bản trong nước mới nhất ban hành năm ${newest}.${later.length ? ` Có hướng dẫn nước ngoài mới hơn (${[...new Set(later.map((d) => `${d.acronym ?? S.issuer(d)} ${when(d)}`))].slice(0, 3).join("; ")}); chỗ khác nhau được nêu riêng, không gộp làm một.` : ""}`); }
     return `${vn.length ? `<ul class="rows">${vn.map(row).join("")}</ul>` : ""}${notes.map((x) => `<p class="note small">${esc(x)}</p>`).join("")}${abroad.length ? `<details class="more"${vn.length ? "" : " open"}><summary>Hướng dẫn nước ngoài được dùng (${int(abroad.length)})</summary><ul class="rows">${abroad.map(row).join("")}</ul></details>` : ""}`;
   }
@@ -114,7 +119,7 @@ export function composeArticle(t, data, S, { doseText, images }) {
       return `<li id="tl-${n}"><p>${esc(names)}. ${a(docPath(data, d), `<span${d.title_vi || d.id.startsWith("qd-") ? "" : ' lang="en"'}>${esc(d.title_vi ?? d.title)}</span>`)}.${line ? ` ${esc(line)}.` : ""}${d.updated ? ` Cập nhật ${day(d.updated)}.` : ""}</p><p class="small muted"><span class="badge">${SOURCE_KIND(d)}</span> ${S.validity(d)} ${[d.pmid ? out(`https://pubmed.ncbi.nlm.nih.gov/${d.pmid}/`, `PMID ${d.pmid}`) : "", d.doi ? out(`https://doi.org/${d.doi}`, `DOI ${esc(d.doi)}`) : "", out(d.url, "Mở nguồn gốc"), d.checked ? `Truy cập ${day(d.checked)}` : "", l ? `Giấy phép: ${esc(l.name)}` : "", used.get(id).size ? `Dùng cho: ${esc([...used.get(id)].map((x) => x.toLowerCase()).join(", "))}` : ""].filter(Boolean).join(" · ")}</p></li>`;
     }).join("")}</ol>`;
   };
-  const missing = PARTS.slice(0, 10).filter(([, , ks]) => !ks.some((k) => by.has(k))).map(([, title]) => title.toLowerCase());
+  const missing = ALL.slice(0, 10).filter(([, , ks]) => !ks.some((k) => by.has(k))).map(([, title]) => title.toLowerCase());
   const lost = [...opening.keys(), ...beside.keys()]; if (lost.length) throw new Error(`${t.slug}: hình không có chỗ trong bài (${lost.join(", ")})`);
   return { parts, titles, number, references, refs, missing, words: claims.reduce((n, c) => n + c.text.split(" ").length, 0) };
 }

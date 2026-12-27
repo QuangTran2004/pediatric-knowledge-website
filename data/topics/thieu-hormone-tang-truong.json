@@ -318,6 +318,46 @@
    "quote": "3.NGUYÊN TẮC ĐIỀU TRỊ - Điều trị nguyên nhân, khi giải quyết được nguyên nhân thì chiều cao sẽ cải thiện. - GH được chỉ định khi: + Thiếu GH + Hội chứng Turner + Hội chứng Prader Willi + Trẻ nhỏ so với tuổi thai và không tăng trưởng kịp trẻ cùng tuổi, giới lúc 2 tuổi + Suy thận mạn",
    "quote_lang": "vi",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-hormone-tang-truong:f8",
+   "section": "pathophysiology",
+   "text": "Vùng dưới đồi: GHRH kích thích, somatostatin ức chế tiết GH",
+   "doc": "pmid-34445772",
+   "locator": "2. Physiology of the GH/IGF-1 Axis",
+   "quote": "It is well-known that the production, secretion, and maintenance of the GH circadian rhythm depends on the stimulating effect of GHRH and the inhibitory effect of GHIH. […] Both these hormones are derived from the hypothalamus.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-hormone-tang-truong:f11",
+   "section": "pathophysiology",
+   "text": "IGF-1 là chất trung gian chính của GH",
+   "doc": "pmid-34445772",
+   "locator": "2. Physiology of the GH/IGF-1 Axis",
+   "quote": "The second important factor is IGF-1the main mediator of GH activity.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-hormone-tang-truong:f9",
+   "section": "pathophysiology",
+   "text": "GH do tế bào hướng thân của tuyến yên trước tiết ra",
+   "doc": "pmid-32309600",
+   "locator": "1. Introduction",
+   "quote": "Growth hormone is a polypeptide secreted by the somatotropic cells of the anterior pituitary, and the process is regulated by complex mediators and mechanisms.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "thieu-hormone-tang-truong:f10",
+   "section": "pathophysiology",
+   "text": "GH kích thích gan, cơ và xương tạo yếu tố tăng trưởng giống insulin (IGF)",
+   "doc": "pmid-32309600",
+   "locator": "2. Growth Hormone and Insulin-like Growth Factor-1 (IGF-1))",
+   "quote": "Growth hormone stimulates the production of insulin-like growth factor (IGF) from liver, muscle and bone.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -586,7 +626,97 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Trục hormon tăng trưởng và chỗ bị thiếu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Bẩm sinh: bất sản, giảm sản tuyến yên",
+     "c": [
+      "thieu-hormone-tang-truong:a2"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Mắc phải: u, chấn thương, nhiễm trùng, chiếu xạ sọ",
+     "c": [
+      "thieu-hormone-tang-truong:a3"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "organ",
+     "t": "Vùng dưới đồi: GHRH kích thích, somatostatin ức chế tiết GH",
+     "c": [
+      "thieu-hormone-tang-truong:f8"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Tuyến yên trước tiết ít GH",
+     "c": [
+      "thieu-hormone-tang-truong:f9"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Gan, cơ, xương tạo ít IGF-1, chất trung gian chính của GH",
+     "c": [
+      "thieu-hormone-tang-truong:f10",
+      "thieu-hormone-tang-truong:f11"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chiều cao dưới -2 SD",
+     "c": [
+      "thieu-hormone-tang-truong:a7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

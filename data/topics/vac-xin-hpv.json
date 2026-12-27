@@ -12,30 +12,424 @@
  "claims": [
   {
    "key": "vac-xin-hpv:mandatory.vn",
-   "section": "prevention",
-   "dimension": "prevention",
-   "text": "Bệnh do HPV thuộc danh mục phải sử dụng vắc xin trong tiêm chủng bắt buộc. Độ tuổi, giới tính và số liều còn chờ văn bản hướng dẫn cụ thể.",
-   "doc": "hatinh-tt13-2026",
+   "section": "vax_rule",
+   "text": "Bệnh do HPV thuộc danh mục bệnh phải tiêm trong Chương trình tiêm chủng mở rộng.",
+   "doc": "tt-byt-13-2026",
    "locator": "Chính thức đưa HPV vào danh mục tiêm chủng bắt buộc từ 1/7/2026",
+   "quote": "Danh mục bệnh phải sử dụng vắc xin, sinh phẩm trong tiêm chủng bắt buộc thông qua hoạt động của Chương trình tiêm chủng mở rộng 1. […] Bệnh do vi rút HPV (Human Papilloma Virus) ở người.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a4",
+   "section": "vax_program",
+   "text": "Kế hoạch 2026–2028 chỉ có khoảng 18 000 trẻ mỗi năm tại vùng triển khai, chưa phải toàn quốc.",
+   "warning": true,
+   "doc": "qd-byt-2780-2025",
+   "locator": "Tải Quyết định 2780/QĐ-BYT",
+   "quote": "Đối tượng/ Năm | 2026 | 2027 | 2028 […] Trẻ tiêm HPV tại vùng triển khai2 | 18.000 | 18.000 | 18.000",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a5",
+   "section": "vax_program",
+   "text": "Địa phương được phân bổ theo lộ trình, ưu tiên miền núi khó khăn và vùng dân tộc thiểu số.",
+   "doc": "qd-byt-2780-2025",
+   "locator": "Tải Quyết định 2780/QĐ-BYT",
+   "quote": "Đối với 02 loại vắc xin là Phế cầu và HPV, nhu cầu vắc xin hàng năm được xác định theo lộ trình đã báo cáo Chính phủ tại Báo cáo số 459/BC-BYT ngày 11/4/2025 về số liều vắc xin và nhu cầu kinh phí cần đảm bảo hàng năm để thực hiện lộ trình tăng số lượng vắc xin trong Chương trình TCMR giai đoạn 2021-2030 theo Nghị quyết số 104/NQ-CP ngày 15/8/2022 3 . […] Căn cứ trên số lượng vắc xin này, Bộ Y tế sẽ phân bổ vắc xin và có hướng dẫn chi tiết các địa phương sẽ triển khai năm 2026, 2027 và 2028, với tiêu chí lựa chọn là ưu tiên địa phương vùng miền núi khó khăn, vùng đồng bào dân tộc thiểu số.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a3",
+   "section": "vax_program",
+   "text": "Bảng lịch tiêm: 2 liều, liều 1 khi đủ 11 tuổi, liều 2 cách ít nhất 6 tháng.",
+   "doc": "syt-quang-ngai-lich-tcmr-2026",
+   "locator": "tr. 15 · BÁO CÁO KẾT QUẢ TRIỂN KHAI TIÊM CHỦNG BÙ LIỀU SỬ DỤNG VẮC XIN TRONG TCDV",
+   "page": 15,
+   "quote": "Vắc xin HPV | Trẻ em | Lịch tiêm 2 liều (***): Tiêm lần 1: khi trẻ đủ 11 tuổi Tiêm lần 2: ít nhất 6 tháng sau tiêm lần 1",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a14",
+   "section": "vax_coadmin",
+   "text": "Tiêm cùng buổi được với vắc xin khác, bằng bơm tiêm và ở vị trí khác nhau.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 10",
+   "page": 10,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a1",
+   "section": "vax_indication",
+   "text": "Mục tiêu chính là phòng ung thư cổ tử cung.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 10",
+   "page": 10,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a2",
+   "section": "vax_indication",
+   "text": "Đối tượng chính theo WHO là trẻ gái 9–14 tuổi, trước khi có hoạt động tình dục.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 10",
+   "page": 10,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a8",
+   "section": "vax_interval",
+   "text": "Nơi còn dùng 2 liều: cách nhau ít nhất 6 tháng, không giới hạn khoảng cách tối đa.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 10",
+   "page": 10,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a10",
+   "section": "vax_precaution",
+   "text": "Không khuyến cáo tiêm khi có thai; lỡ tiêm thì không phải lý do đình chỉ thai nghén.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 10",
+   "page": 10,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a6",
+   "section": "vax_schedule",
+   "text": "WHO: 1 liều cho nhóm đích từ 9 tuổi và các nhóm tuổi lớn hơn được cấp phép.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 10",
+   "page": 10,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a12",
+   "section": "vax_special",
+   "text": "Trẻ suy giảm miễn dịch hoặc nhiễm HIV cần ít nhất 2 liều cách nhau tối thiểu 6 tháng.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 10",
+   "page": 10,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a13",
+   "section": "vax_special",
+   "text": "Suy giảm miễn dịch nặng: 3 liều.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 10",
+   "page": 10,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a9",
+   "section": "vax_contraindication",
+   "text": "Phản vệ sau liều trước hoặc với một thành phần của vắc xin.",
+   "doc": "cdc-schedule-contraindications",
+   "locator": "Child Immunization Schedule Appendix › Appendix – Guide to Contraindications and Precautions to Commonly Used Vaccines › Other Vaccines",
+   "quote": "Human papillomavirus (HPV) | Contraindicated or Not Recommended1: Severe allergic reaction (e.g., anaphylaxis) after a previous dose or to a vaccine component",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a20",
+   "section": "vax_interval",
+   "text": "Mức tối thiểu theo CDC, lịch 2 liều: từ 9 tuổi, cách nhau ít nhất 5 tháng; lịch 3 liều: liều 2 cách liều 1 ít nhất 4 tuần, liều 3 cách liều 2 ít nhất 12 tuần.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status › TABLE 3-1. Types of Vaccines › TABLE 3-2. Recommended and minimum ages and intervals between vaccine doses (a), (b), (c), (d)",
+   "quote": "Vaccine and dose number: HPV-1 | Recommended age for this dose: 11-12 years | Minimum age for this dose: 9 years | Recommended interval to next dose: 6 months | Minimum interval to next dose: 5 months […] Vaccine and dose number: HPV-1(n) | Recommended age for this dose: 11-12 years | Minimum age for this dose: 9 years | Recommended interval to next dose: 1-2 months | Minimum interval to next dose: 4 weeks […] Vaccine and dose number: HPV-2 | Recommended age for this dose: 11-12 years (+1-2 months) | Minimum age for this dose: 9 years (+4 weeks) | Recommended interval to next dose: 4 months | Minimum interval to next dose: 12 weeks […] Vaccine and dose number: HPV-3",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a7",
+   "section": "vax_schedule",
+   "text": "CDC: 2 liều nếu bắt đầu lúc 9–14 tuổi.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status › TABLE 3-1. Types of Vaccines › TABLE 3-2. Recommended and minimum ages and intervals between vaccine doses (a), (b), (c), (d)",
+   "quote": "(l) A two-dose schedule of HPV vaccine is recommended for most persons beginning the series between 9 through 14 years of age.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a11",
+   "section": "vax_reaction",
+   "text": "Phản ứng chủ yếu tại chỗ tiêm: đau, đỏ, sưng.",
+   "doc": "who-reaction-rates-hpv",
+   "locator": "tr. 2 · HUMAN PAPILLOMA VIRUS VACCINE",
+   "page": 2,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a15",
+   "section": "vax_products",
+   "text": "Gardasil 9, theo EMA: từ 9 tuổi. Bắt đầu lúc 9–14 tuổi: 2 liều cách nhau 6–12 tháng, hoặc 3 liều lúc 0, 2, 6 tháng.",
+   "doc": "ema-gardasil-9",
+   "locator": "tr. 2 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.1 Therapeutic indications",
+   "page": 2,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a16",
+   "section": "vax_products",
+   "text": "Từ 15 tuổi: 3 liều.",
+   "doc": "ema-gardasil-9",
+   "locator": "tr. 3 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.2 Posology and method of administration",
+   "page": 3,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a17",
+   "section": "vax_products",
+   "text": "Cervarix phòng HPV typ 16 và 18.",
+   "doc": "ema-cervarix",
+   "locator": "tr. 2 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 1. NAME OF THE MEDICINAL PRODUCT",
+   "page": 2,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a18",
+   "section": "vax_products",
+   "text": "Theo EMA: từ 9 tuổi; 9–14 tuổi 2 liều cách nhau 5–13 tháng, từ 15 tuổi 3 liều lúc 0, 1, 6 tháng.",
+   "doc": "ema-cervarix",
+   "locator": "tr. 3 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.2 Posology and method of administration",
+   "page": 3,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a19",
+   "section": "vax_products",
+   "text": "Liều hai tiêm sớm hơn 5 tháng sau liều đầu thì cần thêm liều ba.",
+   "warning": true,
+   "doc": "ema-cervarix",
+   "locator": "tr. 3 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.2 Posology and method of administration",
+   "page": 3,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a26",
+   "section": "vax_catchup",
+   "text": "CDC: tiêm bù cho người chưa tiêm đủ đến hết 26 tuổi.",
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Human Papillomavirus Vaccines › HPV Vaccine Recommendations",
+   "quote": "Catch-up HPV vaccination is recommended for all persons through age 26 years who are not adequately vaccinated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a22",
+   "section": "vax_composition",
+   "text": "Có tá dược nhôm và protein nấm men, không có kháng sinh hay chất bảo quản (Gardasil 9).",
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Human Papillomavirus Vaccines › HPV Vaccine Characteristics",
+   "quote": "9vHPV vaccine contains yeast protein. […] Each dose of 9vHPV vaccine contains aluminum as an adjuvant. […] It contains no antibiotic or preservative.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a30",
+   "section": "vax_contraindication",
+   "text": "Dị ứng tức thì với nấm men (vắc xin 4 và 9 typ), dị ứng phản vệ với latex (vắc xin 2 typ).",
+   "warning": true,
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Contraindications and Precautions to Vaccination › HPV Vaccine Contraindications and Precautions",
+   "quote": "History of immediate hypersensitivity to yeast (4vHPV and 9vHPV only) Anaphylactic allergy to latex (2vHPV only)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a25",
+   "section": "vax_dose",
+   "text": "Tiêm bắp.",
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Human Papillomavirus Vaccines › HPV Vaccine Characteristics",
+   "quote": "9vHPV vaccine is administered by intramuscular injection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a23",
+   "section": "vax_efficacy",
+   "text": "Trên 98% người tiêm có kháng thể với các typ trong vắc xin trong vòng một tháng sau khi đủ loạt.",
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Human Papillomavirus Vaccines › HPV Vaccine Efficacy",
+   "quote": "More than 98% of recipients develop an antibody response to covered HPV types within one month after completing the series",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a24",
+   "section": "vax_efficacy",
+   "text": "Hiệu lực cao ở người chưa từng nhiễm các typ có trong vắc xin; không có bằng chứng tác dụng trên bệnh do typ đã nhiễm lúc tiêm.",
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Human Papillomavirus Vaccines › HPV Vaccine Recommendations",
+   "quote": "HPV vaccine efficacy is high among persons who have not been exposed to vaccine-type HPV before vaccination. […] there was no evidence of efficacy against disease caused by vaccine types with which participants were already infected",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a27",
+   "section": "vax_reaction",
+   "text": "Đau, đỏ, sưng tại chỗ gặp ở 20–90%, sốt ở 10–13% (tương tự nhóm giả dược).",
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Vaccine Safety › HPV Vaccine Safety",
+   "quote": "Local reactions (pain, redness, swelling) 20%-90% Fever (100°F) 10%-13% (similar to reports in placebo recipients)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a28",
+   "section": "vax_serious",
+   "text": "Phản vệ hiếm nhưng có thể xảy ra.",
+   "warning": true,
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Vaccine Safety › HPV Vaccine Safety",
+   "quote": "Anaphylaxis is rare, but can occur",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a29",
+   "section": "vax_serious",
+   "text": "Từng có báo cáo ngất sau tiêm: theo dõi 15 phút.",
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Human Papillomavirus Vaccines › HPV Vaccine Recommendations",
+   "quote": "Because syncope has sometimes been reported in association with HPV vaccination, clinicians should consider observing recipients for 15 minutes after vaccination.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:a21",
+   "section": "vax_type",
+   "text": "Vắc xin tái tổ hợp: protein vỏ L1 tự ghép thành hạt giống virus, không gây nhiễm và không gây ung thư.",
+   "doc": "cdc-pinkbook-human-papillomavirus",
+   "locator": "Chapter 11: Human Papillomavirus › Human Papillomavirus Vaccines › HPV Vaccine Characteristics",
+   "quote": "The antigen for HPV vaccines is the L1 major capsid protein of HPV, produced by using recombinant DNA technology. […] L1 proteins self-assemble into noninfectious, nononcogenic units called virus-like particles (VLPs).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-hpv:ab62818",
+   "section": "vax_indication",
+   "text": "HPV là nguyên nhân của ung thư thanh quản, miệng, phổi và vùng hậu môn – sinh dục.",
+   "doc": "pmid-28846281",
+   "locator": "Abstract",
    "status": "SOURCE_CHECKED"
   },
   {
    "key": "vac-xin-hpv:ab628110",
-   "section": "risk",
+   "section": "vax_indication",
    "text": "Typ 16 và 18 có nguy cơ cao, gây tổn thương độ cao có thể tiến triển ác tính.",
    "warning": true,
    "doc": "pmid-28846281",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
-  },
-  {
-   "key": "vac-xin-hpv:ab62818",
-   "section": "treatment_goals",
-   "text": "HPV là nguyên nhân của ung thư thanh quản, miệng, phổi và vùng hậu môn – sinh dục.",
-   "doc": "pmid-28846281",
-   "locator": "Abstract",
-   "status": "SOURCE_CHECKED"
   }
  ],
- "updated": "2026-12-25"
+ "article": {
+  "vax_indication": [
+   [
+    "vac-xin-hpv:a1",
+    "vac-xin-hpv:a2"
+   ]
+  ],
+  "vax_program": [
+   [
+    "vac-xin-hpv:a3",
+    "vac-xin-hpv:a4",
+    "vac-xin-hpv:a5"
+   ]
+  ],
+  "vax_schedule": [
+   [
+    "vac-xin-hpv:a6",
+    "vac-xin-hpv:a7"
+   ]
+  ],
+  "vax_interval": [
+   [
+    "vac-xin-hpv:a8"
+   ],
+   [
+    "vac-xin-hpv:a20"
+   ]
+  ],
+  "vax_contraindication": [
+   [
+    "vac-xin-hpv:a9"
+   ],
+   [
+    "vac-xin-hpv:a30"
+   ]
+  ],
+  "vax_precaution": [
+   [
+    "vac-xin-hpv:a10"
+   ]
+  ],
+  "vax_reaction": [
+   [
+    "vac-xin-hpv:a11"
+   ],
+   [
+    "vac-xin-hpv:a27"
+   ]
+  ],
+  "vax_special": [
+   [
+    "vac-xin-hpv:a12",
+    "vac-xin-hpv:a13"
+   ]
+  ],
+  "vax_coadmin": [
+   [
+    "vac-xin-hpv:a14"
+   ]
+  ],
+  "vax_products": [
+   [
+    "vac-xin-hpv:a15",
+    "vac-xin-hpv:a16",
+    "vac-xin-hpv:a17",
+    "vac-xin-hpv:a18",
+    "vac-xin-hpv:a19"
+   ]
+  ],
+  "vax_type": [
+   [
+    "vac-xin-hpv:a21"
+   ]
+  ],
+  "vax_composition": [
+   [
+    "vac-xin-hpv:a22"
+   ]
+  ],
+  "vax_efficacy": [
+   [
+    "vac-xin-hpv:a23",
+    "vac-xin-hpv:a24"
+   ]
+  ],
+  "vax_dose": [
+   [
+    "vac-xin-hpv:a25"
+   ]
+  ],
+  "vax_catchup": [
+   [
+    "vac-xin-hpv:a26"
+   ]
+  ],
+  "vax_serious": [
+   [
+    "vac-xin-hpv:a28",
+    "vac-xin-hpv:a29"
+   ]
+  ]
+ },
+ "updated": "2026-12-27"
 }

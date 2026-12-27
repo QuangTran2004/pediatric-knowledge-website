@@ -1,0 +1,297 @@
+{
+ "slug": "tiem-chung-uc-che-mien-dich",
+ "kind": "VACCINE",
+ "name_vi": "Tiêm chủng khi dùng corticosteroid, thuốc ức chế miễn dịch, thuốc sinh học",
+ "name_en": "Vaccination during immunosuppressive therapy",
+ "synonyms_vi": [
+  "đang uống corticoid tiêm vắc xin",
+  "tiêm vắc xin khi dùng thuốc sinh học"
+ ],
+ "lay_vi": [
+  "kháng TNF",
+  "rituximab",
+  "prednisolon tiêm vắc xin"
+ ],
+ "synonyms_en": [
+  "biologics and vaccination",
+  "corticosteroids and live vaccines"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tiem-chung-uc-che-mien-dich:a2",
+   "section": "vax_rule",
+   "text": "Bộ Y tế: đang dùng hoặc vừa ngừng corticosteroid toàn thân liều cao (tương đương prednison trên 2 mg/kg/ngày) trong vòng 14 ngày thì hoãn vắc xin sống.",
+   "warning": true,
+   "doc": "qd-byt-1575-2023",
+   "locator": "tr. 5 · II. KHAM SANG LOC TRƯỚC TIÊM CHUNG CHO TRE EM DOI VOI CO SO NGOAI BENH VIEN › 1.2. Các trường hợp tạm hoãn",
+   "page": 5,
+   "quote": "Trẻ đang điều trị hoặc mới kết thúc đợt điều trị corticoid toàn thân (uống/ tiêm) với liều cao (tương đương prednison > 2 mg/kg/ngày) […] trong vòng 14 […] tạm hoãn tiêm chủng vắc xin song giảm độc lực",
+   "quote_lang": "vi",
+   "scanned": true,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-uc-che-mien-dich:a7",
+   "section": "vax_counsel",
+   "text": "Corticosteroid dưới 14 ngày, liều thấp đến vừa, cách ngày, liều thay thế, bôi, hít hoặc tiêm khớp thường không cản trở vắc xin sống.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Corticosteroids",
+   "quote": "Corticosteroid therapy usually is not a contraindication to administering live-virus vaccine when administration is 1) short term (i.e., <14 days); […] 2) a low to moderate dose (i.e., <20 mg of prednisone or equivalent per day or <2mg/kg body weight per day for a young child); […] 3) long-term, alternate-day treatment with short-acting preparations; […] 4) maintenance physiologic doses (replacement therapy); or 5) topical (skin or eyes), inhaled, or by intra-articular, bursal, or tendon injection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-uc-che-mien-dich:a3",
+   "section": "vax_interval",
+   "text": "CDC: chờ ít nhất 1 tháng sau khi ngừng liều cao kéo dài từ 14 ngày rồi mới tiêm vắc xin sống.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Corticosteroids",
+   "quote": "Vaccination providers should defer live-virus vaccination for at least 1 month after discontinuation of high-dose systemically absorbed corticosteroid therapy administered for ≥14 days.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-uc-che-mien-dich:a4",
+   "section": "vax_interval",
+   "text": "Trước khi bắt đầu thuốc ức chế miễn dịch, nên tiêm vắc xin bất hoạt ít nhất 2 tuần và vắc xin sống ít nhất 4 tuần trước.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Corticosteroids",
+   "quote": "However, when initiating immunosuppressive therapy, providers should wait 4 weeks after a live vaccine and 2 weeks after a non-live vaccine.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-uc-che-mien-dich:a5",
+   "section": "vax_interval",
+   "text": "Không trì hoãn điều trị bệnh viêm mạn chỉ vì vừa tiêm vắc xin.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Corticosteroids",
+   "quote": "However, if patients require therapy for chronic inflammatory conditions, this therapy should not be delayed because of past administration of vaccines.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-uc-che-mien-dich:a6",
+   "section": "vax_interval",
+   "text": "Thuốc sinh học (kháng TNF-α, interleukin): chờ 3 tháng sau khi ngừng mới tiêm vắc xin sống; thuốc kháng tế bào B: chờ 6 tháng với cả hai loại vắc xin.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Other Immunosuppressive Drugs",
+   "quote": "Live vaccines should be withheld 3 months following such therapies, and both non-live and live vaccines should be withheld at least 6 months following therapy with anti-B cell agents.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-uc-che-mien-dich:a8",
+   "section": "vax_precaution",
+   "text": "Với thuốc mới, dữ liệu về an toàn và hiệu quả của vắc xin có thể chưa đủ; cần hỏi chuyên khoa truyền nhiễm hoặc miễn dịch.",
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › General Principles",
+   "quote": "especially when new therapeutic modalities are being used and information about the safety and effectiveness of vaccines has not been characterized fully […] might require consultation with an infectious diseases or immunology specialist",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-uc-che-mien-dich:a1",
+   "section": "vax_principle",
+   "text": "Corticosteroid từ 2 mg/kg/ngày hoặc từ 20 mg prednison mỗi ngày trở lên, kéo dài từ 14 ngày, đủ gây ức chế miễn dịch khi tiêm vắc xin sống.",
+   "warning": true,
+   "doc": "cdc-gbp-immunocompromised",
+   "locator": "Altered Immunocompetence › Conditions or Drugs that Might Cause Immunodeficiencies › Corticosteroids",
+   "quote": "Although the immunosuppressive effects of steroid treatment vary, the majority of clinicians consider a dose equivalent to either ≥2 mg/kg of body weight or ≥20 mg/day of prednisone or equivalent for persons who weigh >10 kg when administered for ≥14 consecutive days as sufficiently immunosuppressive to raise concern about the safety of vaccination with live-virus vaccines",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_principle": [
+   [
+    "tiem-chung-uc-che-mien-dich:a1"
+   ]
+  ],
+  "vax_rule": [
+   [
+    "tiem-chung-uc-che-mien-dich:a2"
+   ]
+  ],
+  "vax_interval": [
+   [
+    "tiem-chung-uc-che-mien-dich:a3",
+    "tiem-chung-uc-che-mien-dich:a4",
+    "tiem-chung-uc-che-mien-dich:a5",
+    "tiem-chung-uc-che-mien-dich:a6"
+   ]
+  ],
+  "vax_counsel": [
+   [
+    "tiem-chung-uc-che-mien-dich:a7"
+   ]
+  ],
+  "vax_precaution": [
+   [
+    "tiem-chung-uc-che-mien-dich:a8"
+   ]
+  ]
+ },
+ "figures": [
+  {
+   "id": "thoi-gian-cho",
+   "kind": "PROTOCOL",
+   "title": "Thuốc ức chế miễn dịch và vắc xin: chờ bao lâu",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "section": "vx-lich",
+   "note": "Dấu –: nguồn không nêu thời gian chờ riêng ở câu này.",
+   "cols": [
+    "Tình huống",
+    "Vắc xin sống",
+    "Vắc xin bất hoạt"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Trước khi bắt đầu thuốc",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a4"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Ít nhất 4 tuần",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a4"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Ít nhất 2 tuần",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a4"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Corticosteroid liều cao từ 14 ngày",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a1"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "CDC: chờ ít nhất 1 tháng sau khi ngừng",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a3"
+       ]
+      },
+      {
+       "t": "Bộ Y tế: hoãn khi đang dùng hoặc vừa ngừng trong vòng 14 ngày",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a2"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "–",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a3"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Corticosteroid dưới 14 ngày, liều thấp đến vừa, bôi, hít",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a7"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Thường không cản trở",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a7"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "–",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a7"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Kháng TNF-α, kháng interleukin",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a6"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "3 tháng sau khi ngừng",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a6"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "–",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a6"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Kháng tế bào B",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a6"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "6 tháng",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a6"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "6 tháng",
+       "c": [
+        "tiem-chung-uc-che-mien-dich:a6"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-27"
+}

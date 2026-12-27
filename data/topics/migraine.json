@@ -135,6 +135,67 @@
    "doc": "pmid-31985952",
    "locator": "Abstract",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "migraine:a10",
+   "section": "pharm",
+   "text": "Ibuprofen là lựa chọn ban đầu cho cơn cấp ở trẻ em và vị thành niên (câu trích không nêu liều).",
+   "doc": "pmid-36110896",
+   "locator": "Acute Treatments › Pharmacological Treatments",
+   "quote": "Current evidence supports use of ibuprofen as an initial treatment for both children and adolescents experiencing an acute migraine attack.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "migraine:a11",
+   "section": "pharm",
+   "text": "Từ 12 tuổi: có thể dùng sumatriptan uống kèm naproxen, hoặc almotriptan (câu trích không nêu liều).",
+   "doc": "pmid-36110896",
+   "locator": "Acute Treatments › Pharmacological Treatments",
+   "quote": "Oral sumatriptan plus naproxen or almotriptan may be also be prescribed for adolescents aged 12 and older.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "migraine:a12",
+   "section": "pharm",
+   "text": "Rizatriptan là triptan duy nhất được chấp thuận ở Hoa Kỳ cho trẻ từ 6 tuổi (câu trích không nêu liều).",
+   "doc": "pmid-36110896",
+   "locator": "Acute Treatments › Pharmacological Treatments",
+   "quote": "Of the seven triptans available, rizatriptan is the only FDA-approved triptan for use in children down to age 6.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "migraine:a13",
+   "section": "pharm",
+   "text": "Thêm thuốc chống nôn khi trẻ hay buồn nôn, nôn (câu trích không nêu liều).",
+   "doc": "pmid-36110896",
+   "locator": "Acute Treatments › Pharmacological Treatments",
+   "quote": "Antiemetic treatments should also be offered for youth who commonly experience nausea and vomiting with migraine, as none of the available treatments demonstrate significant efficacy for treatment of these symptoms.22 Dopamine antagonists such as prochlorperazine, chlorpromazine, promethazine and metoclopramide have pain relieving attributes in addition to their antiemetic characteristics23 but patients should be warned about the potential for extrapyramidal side effects such as muscle stiffness, akathisia or agitation which is more common with recurrent use, in younger patients, and among those already taking antidopaminergic agents.24 Finally, ondansetron has not demonstrated pain relief but may be considered for those with prior adverse reaction to antidopaminergic agents or other contraindications to them.25 It is generally safe but may cause QT prolongation and dysrhythmia, especially with recurrent use.26",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "migraine:a9",
+   "section": "treatment_goals",
+   "text": "Kế hoạch điều trị kết hợp thuốc cắt cơn, thuốc dự phòng, thói quen sinh hoạt lành mạnh, thư giãn hoặc trị liệu nhận thức – hành vi.",
+   "doc": "pmid-36110896",
+   "locator": "Treatment Planning for Pediatric Patients with Chronic Migraine",
+   "quote": "The gold-standard biopsychosocial intervention plan incorporates acute treatment, preventive treatment, healthy lifestyle habit recommendations, and relaxation and/or cognitive-behavioral interventions.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "migraine:a14",
+   "section": "warning",
+   "text": "Thuốc cắt cơn không quá 3 ngày mỗi tuần, triptan không quá 2 ngày mỗi tuần, để tránh đau đầu do lạm dụng thuốc.",
+   "warning": true,
+   "doc": "pmid-36110896",
+   "locator": "Acute Treatments › Pharmacological Treatments",
+   "quote": "Because overuse of triptans and analgesics can be associated with MOH27 and migraine chronification,28 clinicians should recommend that all abortive medications be used on no more than three headache days per week21 and triptans be used no more than 2 days per week.29 There are currently no evidence-based recommendations to guide treatment of MOH in children and adolescents.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -168,11 +229,27 @@
   "treatment_goals": [
    [
     "migraine:a7"
+   ],
+   [
+    "migraine:a9"
    ]
   ],
   "prognosis": [
    [
     "migraine:a8"
+   ]
+  ],
+  "pharm": [
+   [
+    "migraine:a10",
+    "migraine:a11",
+    "migraine:a12",
+    "migraine:a13"
+   ]
+  ],
+  "warning": [
+   [
+    "migraine:a14"
    ]
   ]
  },
@@ -242,7 +319,78 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị migraine ở trẻ em",
+   "for": "Trẻ em, vị thành niên",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Kết hợp thuốc cắt cơn, dự phòng, thói quen sinh hoạt và trị liệu nhận thức – hành vi",
+     "c": [
+      "migraine:a9"
+     ]
+    },
+    {
+     "t": "Tuổi trẻ khi có cơn cấp?",
+     "c": [
+      "migraine:a10",
+      "migraine:a11",
+      "migraine:a12"
+     ],
+     "if": [
+      {
+       "a": "Mọi lứa tuổi",
+       "then": [
+        {
+         "t": "Ibuprofen là lựa chọn ban đầu (câu trích không nêu liều)",
+         "c": [
+          "migraine:a10"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 6 tuổi",
+       "then": [
+        {
+         "t": "Rizatriptan được chấp thuận ở Hoa Kỳ (câu trích không nêu liều)",
+         "c": [
+          "migraine:a12"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Từ 12 tuổi",
+       "then": [
+        {
+         "t": "Sumatriptan kèm naproxen, hoặc almotriptan (câu trích không nêu liều)",
+         "c": [
+          "migraine:a11"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Buồn nôn, nôn: thêm thuốc chống nôn (câu trích không nêu liều)",
+     "c": [
+      "migraine:a13"
+     ]
+    },
+    {
+     "t": "Thuốc cắt cơn không quá 3 ngày mỗi tuần, triptan không quá 2 ngày",
+     "c": [
+      "migraine:a14"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

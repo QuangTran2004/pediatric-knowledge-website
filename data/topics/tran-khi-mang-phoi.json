@@ -119,6 +119,54 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "tran-khi-mang-phoi:f1",
+   "section": "etiology",
+   "text": "Tự phát, hoặc do bệnh phổi, chấn thương, thủ thuật",
+   "doc": "pmid-30855900",
+   "locator": "Etiology",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-khi-mang-phoi:f2",
+   "section": "pathophysiology",
+   "text": "Khí vào khoang màng phổi, phổi không nở được",
+   "doc": "pmid-30855900",
+   "locator": "Continuing Education Activity",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-khi-mang-phoi:f3",
+   "section": "pathophysiology",
+   "text": "Hiệu ứng van một chiều, khí vào không thoát ra",
+   "doc": "pmid-30855900",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-khi-mang-phoi:f4",
+   "section": "pathophysiology",
+   "text": "Trung thất bị đẩy lệch, tĩnh mạch chủ bị chèn",
+   "doc": "pmid-30855900",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-khi-mang-phoi:f5",
+   "section": "pathophysiology",
+   "text": "Giảm cung lượng tim",
+   "doc": "pmid-30855900",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tran-khi-mang-phoi:f6",
+   "section": "pathophysiology",
+   "text": "Tụt huyết áp nặng, thiếu oxy",
+   "doc": "pmid-30855900",
+   "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "tran-khi-mang-phoi:a7",
    "section": "prognosis",
    "text": "Tiên lượng phụ thuộc mức độ tràn khí, nguyên nhân và thể trạng.",
@@ -329,7 +377,104 @@
      "tone": "alert"
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ khí vào khoang màng phổi đến tràn khí áp lực",
+   "for": "Mọi lứa tuổi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tự phát, hoặc do bệnh phổi, chấn thương, thủ thuật",
+     "c": [
+      "tran-khi-mang-phoi:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Khí vào khoang màng phổi, phổi không nở được",
+     "c": [
+      "tran-khi-mang-phoi:f2"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "sign",
+     "t": "Khó thở, đau ngực, tím tái",
+     "c": [
+      "tran-khi-mang-phoi:vn15"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Hiệu ứng van một chiều, khí vào không thoát ra",
+     "c": [
+      "tran-khi-mang-phoi:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "organ",
+     "t": "Trung thất bị đẩy lệch, tĩnh mạch chủ bị chèn",
+     "c": [
+      "tran-khi-mang-phoi:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "organ",
+     "t": "Giảm cung lượng tim",
+     "c": [
+      "tran-khi-mang-phoi:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Tụt huyết áp nặng, thiếu oxy",
+     "c": [
+      "tran-khi-mang-phoi:f6"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

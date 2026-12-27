@@ -87,6 +87,36 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-west:f1",
+   "section": "etiology",
+   "text": "Nguyên nhân rất đa dạng: bất thường cấu trúc não, di truyền và chuyển hóa",
+   "doc": "pmid-41419420",
+   "locator": "Abstract",
+   "quote": "Infantile epileptic spasms syndrome (IESS) is a developmental and. epileptic encephalopathy with unique clinical and electrographic features, including seizure semiology (spasms), numerous and diverse etiologies spanning structural, genetic and metabolic causes, characteristic interictal (hypsarrhythmia) and ictal (electrodecrement) electroencephalogram (EEG) patterns, and responsiveness to “standard” pharmacological therapies (adrenocorticotrophic hormone, high-dose corticosteroids, vigabatrin) that are not commonly used in other epilepsy syndromes.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-west:f2",
+   "section": "pathophysiology",
+   "text": "? Phóng điện bất thường trên đường vỏ não – đồi thị",
+   "doc": "pmid-41419420",
+   "locator": "EEG features – hypsarrhythmia and electrodecrement › Hypsarrhythmia and its diagnosis",
+   "quote": "Early work proposed that hypsarrhythmia reflected aberrant firing within cortico-thalamic pathways, requiring involvement of both cortical and subcortical structures, but the details of hypsarrhythmia and spasms physiology, including generation site, cellular and subcellular signaling pathways, and termination targets remain to be determined [[23], [24], [25], [26]].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-west:f3",
+   "section": "workup",
+   "text": "Điện não loạn nhịp biên độ cao",
+   "doc": "pmid-41419420",
+   "locator": "EEG features – hypsarrhythmia and electrodecrement › Hypsarrhythmia and its diagnosis",
+   "quote": "The interictal hypsarrhythmia EEG pattern was described and named more than 70 years ago by Gibbs and Gibbs as consisting of high-amplitude (>200 µV) irregular slow waves (in the delta range, <3 Hz) with intermixed multifocal sharp waves and spikes, with little uniformity of waveforms from channel to channel on the EEG [14].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-west:a8",
    "section": "clinical",
    "text": "Pha đầu xuất hiện đột ngột, kéo dài dưới 2 giây.",
@@ -468,7 +498,105 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Hội chứng West: điều đã biết và giả thuyết",
+   "for": "Nhũ nhi",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Dị tật não, xơ cứng củ, bệnh di truyền, chuyển hóa",
+     "c": [
+      "hoi-chung-west:a6",
+      "hoi-chung-west:f1"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Không rõ nguyên nhân",
+     "c": [
+      "hoi-chung-west:a5"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cell",
+     "t": "? Tổn thương không đặc hiệu vào thời điểm then chốt của phát triển não",
+     "c": [
+      "hoi-chung-west:a7"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "? Phóng điện bất thường trên đường vỏ não – đồi thị",
+     "c": [
+      "hoi-chung-west:f2"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "sign",
+     "t": "Điện não loạn nhịp biên độ cao",
+     "c": [
+      "hoi-chung-west:f3"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "sign",
+     "t": "Chuỗi cơn co thắt",
+     "c": [
+      "hoi-chung-west:rkinf1"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Mất kỹ năng vận động, nhận thức",
+     "c": [
+      "hoi-chung-west:a9"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "c",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

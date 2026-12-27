@@ -321,6 +321,70 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "hoi-chung-down:f1",
+   "section": "imaging",
+   "text": "Siêu âm tim cho mọi trẻ sơ sinh, kể cả khi trước sinh bình thường",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:f2",
+   "section": "monitoring",
+   "text": "TSH lúc 6 và 12 tháng tuổi, sau đó hằng năm",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:f3",
+   "section": "monitoring",
+   "text": "Thính lực trong tháng đầu, lúc 6 tháng, sau đó hằng năm",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:f4",
+   "section": "monitoring",
+   "text": "Khám mắt trong 6 tháng đầu",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:f5",
+   "section": "monitoring",
+   "text": "Công thức máu và xét nghiệm sắt từ 1 tuổi, hằng năm",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:f6",
+   "section": "monitoring",
+   "text": "Dùng biểu đồ tăng trưởng riêng cho hội chứng Down",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:f7",
+   "section": "monitoring",
+   "text": "Hỏi ngáy, ngừng thở khi ngủ ở mỗi lần khám",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:f9",
+   "section": "nonpharm",
+   "text": "Can thiệp sớm: vật lý trị liệu, hoạt động trị liệu, ngôn ngữ trị liệu",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "hoi-chung-down:a2",
    "section": "pathophysiology",
    "text": "Một giả thuyết là mất cân bằng liều gen: thừa bản sao làm tăng biểu hiện gen trên nhiễm sắc thể 21, rối loạn quá trình phát triển.",
@@ -334,6 +398,14 @@
    "text": "Tiến bộ trong y học và phẫu thuật đã cải thiện rõ thời gian sống.",
    "doc": "pmid-30252272",
    "locator": "Prognosis",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "hoi-chung-down:f8",
+   "section": "warning",
+   "text": "Đau hoặc cứng cổ, thay đổi dáng đi, rối loạn tiểu tiện: nghĩ tới mất vững đốt sống cổ",
+   "doc": "pmid-30252272",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -1195,7 +1267,71 @@
      ]
     }
    ]
+  },
+  {
+   "id": "theo-doi",
+   "kind": "TREATMENT",
+   "title": "Theo dõi sức khỏe trẻ mắc hội chứng Down theo tuổi",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Siêu âm tim cho mọi trẻ sơ sinh, kể cả khi trước sinh bình thường",
+     "c": [
+      "hoi-chung-down:f1"
+     ]
+    },
+    {
+     "t": "TSH lúc 6 và 12 tháng tuổi, sau đó hằng năm",
+     "c": [
+      "hoi-chung-down:f2"
+     ]
+    },
+    {
+     "t": "Thính lực trong tháng đầu, lúc 6 tháng, sau đó hằng năm",
+     "c": [
+      "hoi-chung-down:f3"
+     ]
+    },
+    {
+     "t": "Khám mắt trong 6 tháng đầu",
+     "c": [
+      "hoi-chung-down:f4"
+     ]
+    },
+    {
+     "t": "Công thức máu và xét nghiệm sắt từ 1 tuổi, hằng năm",
+     "c": [
+      "hoi-chung-down:f5"
+     ]
+    },
+    {
+     "t": "Dùng biểu đồ tăng trưởng riêng cho hội chứng Down",
+     "c": [
+      "hoi-chung-down:f6"
+     ]
+    },
+    {
+     "t": "Hỏi ngáy, ngừng thở khi ngủ ở mỗi lần khám",
+     "c": [
+      "hoi-chung-down:f7"
+     ]
+    },
+    {
+     "t": "Đau hoặc cứng cổ, thay đổi dáng đi, rối loạn tiểu tiện: nghĩ tới mất vững đốt sống cổ",
+     "c": [
+      "hoi-chung-down:f8"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Can thiệp sớm: vật lý trị liệu, hoạt động trị liệu, ngôn ngữ trị liệu",
+     "c": [
+      "hoi-chung-down:f9"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

@@ -160,6 +160,87 @@
    "doc": "pmid-29939652",
    "locator": "Evaluation",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a16",
+   "section": "monitoring",
+   "text": "Đo bệnh tồn dư bằng miễn dịch tế bào là cách phù hợp nhất để đánh giá đáp ứng ban đầu.",
+   "doc": "pmid-35159956",
+   "locator": "3. Present › 3.2. Diagnostics",
+   "quote": "Today, measurement of residual disease by immunophenotyping is the most appropriate method to define initial treatment response.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a13",
+   "section": "pharm",
+   "text": "Phác đồ gồm hai đợt tấn công, sau đó 2–3 đợt củng cố (câu trích không nêu liều).",
+   "doc": "pmid-35159956",
+   "locator": "3. Present",
+   "quote": "Treatment regimens include initial double induction and 2- or 3-consolidation blocks.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a14",
+   "section": "procedure",
+   "text": "Nhóm nguy cơ cao: ghép tế bào gốc đồng loại khi lui bệnh lần đầu.",
+   "doc": "pmid-35159956",
+   "locator": "3. Present › 3.1. alloHSCT",
+   "quote": "In particular, the precise definition of the high-risk group by genetics and response associated with the indication of alloHSCT in the 1st CR eliminated significant differences in EFS.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a15",
+   "section": "procedure",
+   "text": "Khi tái phát: ghép ở lần lui bệnh thứ hai.",
+   "doc": "pmid-35159956",
+   "locator": "3. Present › 3.1. alloHSCT",
+   "quote": "In case of relapse, all patients indicate alloHSCT in the 2nd CR.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a11",
+   "section": "treatment_goals",
+   "text": "Khoảng 60% trẻ có thể khỏi chỉ bằng hóa trị.",
+   "doc": "pmid-35159956",
+   "locator": "3. Present",
+   "quote": "Even if the definitions vary, it is evident that about 60% of children with AML can be cured by chemotherapy only.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a12",
+   "section": "treatment_goals",
+   "text": "Nhóm nguy cơ được xác định bằng đặc điểm di truyền và đáp ứng sau hai đợt tấn công.",
+   "doc": "pmid-35159956",
+   "locator": "3. Present › 3.1. alloHSCT",
+   "quote": "Based on the genetic characteristics and augmented by the treatment response to the 1st and 2nd induction, three risk groups could be defined [58].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a17",
+   "section": "warning",
+   "text": "Điều trị hỗ trợ để phòng và xử trí biến chứng là điều kiện bắt buộc.",
+   "warning": true,
+   "doc": "pmid-35159956",
+   "locator": "3. Present",
+   "quote": "A condition is supportive care to prevent and manage expected complications and more precise diagnostics to allow a genetic and response-based stratification [4].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "bach-cau-cap-dong-tuy:a10",
+   "section": "workup",
+   "text": "Chẩn đoán cần hình thái, miễn dịch và di truyền tế bào, di truyền phân tử của nguyên bào.",
+   "doc": "pmid-35159956",
+   "locator": "3. Present › 3.2. Diagnostics",
+   "quote": "The diagnostic of pediatric AML requires morphology, immunophenotyping, and comprehensive cyto- and molecular genetics of the leukemic blasts.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -186,6 +267,9 @@
    [
     "bach-cau-cap-dong-tuy:a5",
     "bach-cau-cap-dong-tuy:a6"
+   ],
+   [
+    "bach-cau-cap-dong-tuy:a10"
    ]
   ],
   "differential": [
@@ -197,6 +281,10 @@
    [
     "bach-cau-cap-dong-tuy:ab96523",
     "bach-cau-cap-dong-tuy:a8"
+   ],
+   [
+    "bach-cau-cap-dong-tuy:a11",
+    "bach-cau-cap-dong-tuy:a12"
    ]
   ],
   "complications": [
@@ -207,6 +295,27 @@
   "prognosis": [
    [
     "bach-cau-cap-dong-tuy:a9"
+   ]
+  ],
+  "pharm": [
+   [
+    "bach-cau-cap-dong-tuy:a13"
+   ]
+  ],
+  "procedure": [
+   [
+    "bach-cau-cap-dong-tuy:a14",
+    "bach-cau-cap-dong-tuy:a15"
+   ]
+  ],
+  "monitoring": [
+   [
+    "bach-cau-cap-dong-tuy:a16"
+   ]
+  ],
+  "warning": [
+   [
+    "bach-cau-cap-dong-tuy:a17"
    ]
   ]
  },
@@ -409,7 +518,78 @@
      ]
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Điều trị bạch cầu cấp dòng tủy ở trẻ em",
+   "for": "Trẻ em, theo các nhóm nghiên cứu quốc tế",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Chẩn đoán bằng hình thái, miễn dịch tế bào, di truyền tế bào và phân tử",
+     "c": [
+      "bach-cau-cap-dong-tuy:a10"
+     ]
+    },
+    {
+     "t": "Hai đợt tấn công (câu trích không nêu liều)",
+     "c": [
+      "bach-cau-cap-dong-tuy:a13"
+     ]
+    },
+    {
+     "t": "Đo bệnh tồn dư để đánh giá đáp ứng",
+     "c": [
+      "bach-cau-cap-dong-tuy:a16"
+     ]
+    },
+    {
+     "t": "Nhóm nguy cơ theo di truyền và đáp ứng?",
+     "c": [
+      "bach-cau-cap-dong-tuy:a12"
+     ],
+     "if": [
+      {
+       "a": "Không phải nguy cơ cao",
+       "then": [
+        {
+         "t": "2–3 đợt củng cố; khoảng 60% trẻ khỏi chỉ bằng hóa trị (câu trích không nêu liều)",
+         "c": [
+          "bach-cau-cap-dong-tuy:a13",
+          "bach-cau-cap-dong-tuy:a11"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Nguy cơ cao",
+       "then": [
+        {
+         "t": "Ghép tế bào gốc đồng loại khi lui bệnh lần đầu",
+         "c": [
+          "bach-cau-cap-dong-tuy:a14"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tái phát: ghép khi lui bệnh lần hai",
+     "c": [
+      "bach-cau-cap-dong-tuy:a15"
+     ]
+    },
+    {
+     "t": "Điều trị hỗ trợ, phòng và xử trí biến chứng trong suốt quá trình",
+     "c": [
+      "bach-cau-cap-dong-tuy:a17"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

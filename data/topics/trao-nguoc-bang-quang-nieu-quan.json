@@ -48,6 +48,26 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "trao-nguoc-bang-quang-nieu-quan:f5",
+   "section": "complications",
+   "text": "Sẹo thận",
+   "doc": "pmid-39835023",
+   "locator": "Review",
+   "quote": "If the kidney parenchyma cannot heal from this damage, permanent kidney scarring with loss of the volume and function of the parenchyma may occur [20].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-bang-quang-nieu-quan:f6",
+   "section": "complications",
+   "text": "Về sau: tăng huyết áp, protein niệu, suy thận mạn",
+   "doc": "pmid-39835023",
+   "locator": "Review",
+   "quote": "Long-term consequences of kidney scarring, including hypertension, proteinuria, or chronic renal failure, may manifest later (in the second or third decades of life) [21].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "trao-nguoc-bang-quang-nieu-quan:a2",
    "section": "complications",
    "text": "Bệnh liên quan với nhiễm khuẩn tiết niệu tái diễn, sẹo vỏ thận và tổn thương thận vĩnh viễn, đặc biệt ở trẻ em.",
@@ -105,6 +125,46 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "trao-nguoc-bang-quang-nieu-quan:f2",
+   "section": "pathophysiology",
+   "text": "? Bất thường cơ, thần kinh ở đoạn cuối niệu quản",
+   "doc": "pmid-39835023",
+   "locator": "Review",
+   "quote": "Alterations in function and structure at the ureteric ends appear to compromise the active mechanism of the junction, leading to VUR [10,11]. […] The defect in the innervation of the distal ureteral ends is considered crucial for altering the active anti-reflux mechanism.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-bang-quang-nieu-quan:f3",
+   "section": "pathophysiology",
+   "text": "Nước tiểu ứ đọng, bể thận dễ nhiễm khuẩn",
+   "doc": "pmid-39835023",
+   "locator": "Review",
+   "quote": "VUR and urine stasis make the renal pelvis more susceptible to infection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-bang-quang-nieu-quan:f4",
+   "section": "pathophysiology",
+   "text": "Viêm nhu mô thận, chèn ép mạch nhỏ, thiếu máu, hoại tử",
+   "doc": "pmid-39835023",
+   "locator": "Review",
+   "quote": "The parenchyma of the kidney can then be invaded, causing inflammation and edema. […] This inflammation compresses the small vessels of the parenchyma, potentially leading to ischemia, microabscesses, and necrosis.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-bang-quang-nieu-quan:f8",
+   "section": "pathophysiology",
+   "text": "Chỗ nối niệu quản – bàng quang không khép kín, nước tiểu trào ngược",
+   "doc": "pmid-39835023",
+   "locator": "Review",
+   "quote": "This theory posits that the length and diameter of the intravesical part of the ureter are crucial for maintaining the closure of the VUJ and avoiding VUR [8].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "trao-nguoc-bang-quang-nieu-quan:a11",
    "section": "pharm",
    "text": "Theo Hội Tiết niệu Hoa Kỳ, dùng kháng sinh dự phòng liên tục cho trẻ từ 1 tuổi trở xuống có trào ngược kèm tiền sử nhiễm khuẩn tiết niệu có sốt, độ III–V, hoặc rối loạn chức năng bàng quang – ruột.",
@@ -118,6 +178,16 @@
    "text": "Một phân tích khác kết luận không nên dự phòng cho phần lớn trẻ, trừ khi tắc nghẽn đáng kể đang chờ mổ.",
    "doc": "pmid-33085409",
    "locator": "Trong toàn văn",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "trao-nguoc-bang-quang-nieu-quan:f7",
+   "section": "prognosis",
+   "text": "Bàng quang lớn lên, đoạn niệu quản dài ra: có thể tự hết",
+   "doc": "pmid-39835023",
+   "locator": "Review",
+   "quote": "Therefore, it is believed that the resolution of VUR spontaneously occurs as the bladder grows, lengthening the submucosal part [9].",
+   "quote_lang": "en",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -305,7 +375,117 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Từ van niệu quản yếu đến sẹo thận",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Đoạn niệu quản trong thành bàng quang ngắn",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:ab54091"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "organ",
+     "t": "Chỗ nối niệu quản – bàng quang không khép kín, nước tiểu trào ngược",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:f8"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "? Bất thường cơ, thần kinh ở đoạn cuối niệu quản",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:f2"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "organ",
+     "t": "Nước tiểu ứ đọng, bể thận dễ nhiễm khuẩn",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:f3"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Viêm nhu mô thận, chèn ép mạch nhỏ, thiếu máu, hoại tử",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:f4"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "outcome",
+     "t": "Sẹo thận",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:f5"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "outcome",
+     "t": "Về sau: tăng huyết áp, protein niệu, suy thận mạn",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:f6"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "organ",
+     "t": "Bàng quang lớn lên, đoạn niệu quản dài ra: có thể tự hết",
+     "c": [
+      "trao-nguoc-bang-quang-nieu-quan:f7"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "b",
+     "how": "lead"
+    },
+    {
+     "from": "a",
+     "to": "h",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

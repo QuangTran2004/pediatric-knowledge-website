@@ -147,6 +147,38 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "rom-say:f5",
+   "section": "pharm",
+   "text": "Tự hết, thường trong 24 giờ",
+   "doc": "pmid-30725861",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:f6",
+   "section": "pharm",
+   "text": "Corticosteroid bôi nhẹ đến vừa, 1–2 tuần (câu trích không nêu liều)",
+   "doc": "pmid-30725861",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:f7",
+   "section": "pharm",
+   "text": "Kháng sinh bôi như clindamycin (câu trích không nêu liều)",
+   "doc": "pmid-30725861",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "rom-say:f8",
+   "section": "prevention",
+   "text": "Tránh kem đặc, thuốc mỡ bít ống mồ hôi",
+   "doc": "pmid-30725861",
+   "locator": "Deterrence and Patient Education",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "rom-say:a11",
    "section": "prognosis",
    "text": "Đa số tự khỏi khi đưa trẻ đến nơi mát, ít ẩm hơn.",
@@ -355,7 +387,77 @@
      "how": "lead"
     }
    ]
+  },
+  {
+   "id": "dieu-tri",
+   "kind": "TREATMENT",
+   "title": "Xử trí rôm sảy theo thể",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Giữ mát, mặc quần áo thoáng, bỏ vật che bít da, điều trị sốt",
+     "c": [
+      "rom-say:a9"
+     ]
+    },
+    {
+     "t": "Thể rôm?",
+     "c": [
+      "rom-say:ab58612",
+      "rom-say:a13"
+     ],
+     "if": [
+      {
+       "a": "Thể tinh thể",
+       "then": [
+        {
+         "t": "Tự hết, thường trong 24 giờ",
+         "c": [
+          "rom-say:f5"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Thể đỏ",
+       "then": [
+        {
+         "t": "Corticosteroid bôi nhẹ đến vừa, 1–2 tuần (câu trích không nêu liều)",
+         "c": [
+          "rom-say:f6"
+         ]
+        }
+       ]
+      },
+      {
+       "a": "Rôm mủ",
+       "then": [
+        {
+         "t": "Kháng sinh bôi như clindamycin (câu trích không nêu liều)",
+         "c": [
+          "rom-say:f7"
+         ]
+        },
+        {
+         "t": "Ở trẻ sơ sinh dễ nhầm với nhiễm trùng nặng",
+         "c": [
+          "rom-say:a13"
+         ],
+         "tone": "alert"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tránh kem đặc, thuốc mỡ bít ống mồ hôi",
+     "c": [
+      "rom-say:f8"
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

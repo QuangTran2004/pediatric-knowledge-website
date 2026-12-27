@@ -1,0 +1,3179 @@
+{
+ "labels": {
+  "kind": {
+   "EPI": "Tiêm chủng mở rộng",
+   "SERVICE": "Tiêm chủng dịch vụ",
+   "INTERNATIONAL": "Khuyến cáo quốc tế"
+  },
+  "status": {
+   "CURRENT": "Đang áp dụng",
+   "REPLACED": "Đã được thay thế",
+   "SOURCE_MISSING": "Chưa đọc được văn bản gốc",
+   "REFERENCE": "Chỉ dẫn liên kết"
+  },
+  "rollout": {
+   "NATIONAL": "Tiêm miễn phí trên cả nước",
+   "AREA": "Chỉ ở địa phương đang triển khai",
+   "CONDITIONAL": "Chờ phê duyệt lộ trình",
+   "LISTED": "Có trong danh mục, chưa rõ phạm vi"
+  }
+ },
+ "schedules": [
+  {
+   "id": "vn-epi-2026",
+   "kind": "EPI",
+   "title": "Lịch tiêm chủng thường xuyên trong Chương trình Tiêm chủng mở rộng",
+   "short": "Tiêm chủng mở rộng 2026",
+   "issuer": "Cục Phòng bệnh, Bộ Y tế",
+   "country": "VN",
+   "number": "94/QĐ-PB",
+   "version": "2026",
+   "issued": "2026-06-30",
+   "effective": "2026-07-01",
+   "scope": "Trẻ em cả nước; riêng phế cầu và HPV chỉ ở địa phương đang triển khai",
+   "status": "CURRENT",
+   "status_note": "Lịch đọc từ bản in lại của Sở Y tế Quảng Ngãi và kế hoạch của Viện Vệ sinh dịch tễ Trung ương; chưa có toàn văn Quyết định 94/QĐ-PB. Phần lịch tiêm chủng bù liều mới đọc được cho vắc xin phế cầu.",
+   "sources": [
+    "syt-quang-ngai-lich-tcmr-2026",
+    "kh-vsdttu-2398-2026",
+    "tt-byt-13-2026",
+    "nd-cp-165-2026",
+    "qd-byt-2780-2025"
+   ],
+   "replaces": "vn-epi-2025",
+   "checked": "2026-12-27",
+   "review_by": "2027-04-30",
+   "review_state": "SOURCE_CHECKED",
+   "rows": [
+    {
+     "id": "hepb-0",
+     "vaccine": "vac-xin-viem-gan-b",
+     "dose": "Liều sơ sinh",
+     "kind": "PRIMARY",
+     "age": "Trong vòng 24 giờ sau sinh; lỡ thì trong vòng 28 ngày",
+     "at": {
+      "d": 0
+     },
+     "until": {
+      "d": 28
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-viem-gan-b:a10",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "bcg-1",
+     "vaccine": "vac-xin-bcg",
+     "dose": "Một liều",
+     "kind": "PRIMARY",
+     "age": "Trong vòng 1 tháng sau sinh",
+     "at": {
+      "d": 0
+     },
+     "until": {
+      "m": 1
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-bcg:a9",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "dpt-1",
+     "vaccine": "vac-xin-phoi-hop",
+     "covers": [
+      "vac-xin-bach-hau-ho-ga-uon-van",
+      "vac-xin-viem-gan-b",
+      "vac-xin-hib"
+     ],
+     "name": "Bạch hầu – ho gà – uốn ván – viêm gan B – Hib (vắc xin phối hợp)",
+     "dose": "Liều 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 2 tháng tuổi",
+     "at": {
+      "m": 2
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-phoi-hop:a3",
+      "vac-xin-bach-hau-ho-ga-uon-van:a13",
+      "vac-xin-viem-gan-b:a11",
+      "vac-xin-hib:a7",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "dpt-2",
+     "vaccine": "vac-xin-phoi-hop",
+     "covers": [
+      "vac-xin-bach-hau-ho-ga-uon-van",
+      "vac-xin-viem-gan-b",
+      "vac-xin-hib"
+     ],
+     "name": "Bạch hầu – ho gà – uốn ván – viêm gan B – Hib (vắc xin phối hợp)",
+     "dose": "Liều 2",
+     "kind": "PRIMARY",
+     "age": "Sau liều đầu",
+     "at": {
+      "m": 3
+     },
+     "after": {
+      "row": "dpt-1",
+      "gap": {
+       "m": 1
+      }
+     },
+     "gap": "ít nhất 1 tháng",
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-phoi-hop:a3",
+      "vac-xin-bach-hau-ho-ga-uon-van:a13",
+      "vac-xin-viem-gan-b:a11",
+      "vac-xin-hib:a7",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "dpt-3",
+     "vaccine": "vac-xin-phoi-hop",
+     "covers": [
+      "vac-xin-bach-hau-ho-ga-uon-van",
+      "vac-xin-viem-gan-b",
+      "vac-xin-hib"
+     ],
+     "name": "Bạch hầu – ho gà – uốn ván – viêm gan B – Hib (vắc xin phối hợp)",
+     "dose": "Liều 3",
+     "kind": "PRIMARY",
+     "age": "Sau liều trước",
+     "at": {
+      "m": 4
+     },
+     "after": {
+      "row": "dpt-2",
+      "gap": {
+       "m": 1
+      }
+     },
+     "gap": "ít nhất 1 tháng",
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-phoi-hop:a3",
+      "vac-xin-bach-hau-ho-ga-uon-van:a13",
+      "vac-xin-viem-gan-b:a11",
+      "vac-xin-hib:a7",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "opv-1",
+     "vaccine": "vac-xin-bai-liet",
+     "name": "Bại liệt uống (bOPV)",
+     "dose": "Lần 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 2 tháng tuổi",
+     "at": {
+      "m": 2
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-bai-liet:a12",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "opv-2",
+     "vaccine": "vac-xin-bai-liet",
+     "name": "Bại liệt uống (bOPV)",
+     "dose": "Lần 2",
+     "kind": "PRIMARY",
+     "age": "Sau lần đầu",
+     "at": {
+      "m": 3
+     },
+     "after": {
+      "row": "opv-1",
+      "gap": {
+       "m": 1
+      }
+     },
+     "gap": "ít nhất 1 tháng",
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-bai-liet:a12",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "opv-3",
+     "vaccine": "vac-xin-bai-liet",
+     "name": "Bại liệt uống (bOPV)",
+     "dose": "Lần 3",
+     "kind": "PRIMARY",
+     "age": "Sau lần trước",
+     "at": {
+      "m": 4
+     },
+     "after": {
+      "row": "opv-2",
+      "gap": {
+       "m": 1
+      }
+     },
+     "gap": "ít nhất 1 tháng",
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-bai-liet:a12",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "rota-1",
+     "vaccine": "vac-xin-rota",
+     "dose": "Lần 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 2 tháng tuổi",
+     "at": {
+      "m": 2
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-rota:a8",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "rota-2",
+     "vaccine": "vac-xin-rota",
+     "dose": "Lần 2",
+     "kind": "PRIMARY",
+     "age": "Sau lần đầu",
+     "at": {
+      "m": 3
+     },
+     "after": {
+      "row": "rota-1",
+      "gap": {
+       "m": 1
+      }
+     },
+     "gap": "ít nhất 1 tháng",
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-rota:a8",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "pcv-1",
+     "vaccine": "vac-xin-phe-cau",
+     "dose": "Liều 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 2 tháng tuổi",
+     "at": {
+      "m": 2
+     },
+     "rollout": "AREA",
+     "note": "Trẻ sinh từ 01/01/2026",
+     "c": [
+      "vac-xin-phe-cau:a9",
+      "vac-xin-phe-cau:a11",
+      "vac-xin-phe-cau:a12"
+     ]
+    },
+    {
+     "id": "pcv-2",
+     "vaccine": "vac-xin-phe-cau",
+     "dose": "Liều 2",
+     "kind": "PRIMARY",
+     "age": "Sau liều đầu",
+     "at": {
+      "m": 4
+     },
+     "after": {
+      "row": "pcv-1",
+      "gap": {
+       "m": 2
+      }
+     },
+     "gap": "ít nhất 2 tháng",
+     "rollout": "AREA",
+     "c": [
+      "vac-xin-phe-cau:a9",
+      "vac-xin-phe-cau:a11"
+     ]
+    },
+    {
+     "id": "ipv-1",
+     "vaccine": "vac-xin-bai-liet",
+     "name": "Bại liệt tiêm (IPV)",
+     "dose": "Liều 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 5 tháng tuổi",
+     "at": {
+      "m": 5
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-bai-liet:a13",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "soi-1",
+     "vaccine": "vac-xin-soi",
+     "name": "Sởi đơn giá",
+     "dose": "Liều 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 9 tháng tuổi",
+     "at": {
+      "m": 9
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-soi:a8",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "ipv-2",
+     "vaccine": "vac-xin-bai-liet",
+     "name": "Bại liệt tiêm (IPV)",
+     "dose": "Liều 2",
+     "kind": "PRIMARY",
+     "age": "Đủ 9 tháng tuổi",
+     "at": {
+      "m": 9
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-bai-liet:a13",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "vnnb-1",
+     "vaccine": "vac-xin-viem-nao-nhat-ban",
+     "dose": "Liều 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 1 tuổi",
+     "at": {
+      "y": 1
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-viem-nao-nhat-ban:a4",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "vnnb-2",
+     "vaccine": "vac-xin-viem-nao-nhat-ban",
+     "dose": "Liều 2",
+     "kind": "PRIMARY",
+     "age": "Sau liều đầu",
+     "at": {
+      "y": 1
+     },
+     "after": {
+      "row": "vnnb-1",
+      "gap": {
+       "w": 1
+      }
+     },
+     "gap": "1–2 tuần",
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-viem-nao-nhat-ban:a4",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "pcv-3",
+     "vaccine": "vac-xin-phe-cau",
+     "dose": "Liều nhắc",
+     "kind": "BOOSTER",
+     "age": "Đủ 12 tháng tuổi, cách liều 2 ít nhất 2 tháng",
+     "at": {
+      "m": 12
+     },
+     "rollout": "CONDITIONAL",
+     "note": "Chỉ tiêm trong chương trình khi lộ trình được phê duyệt",
+     "c": [
+      "vac-xin-phe-cau:a9",
+      "vac-xin-phe-cau:a10"
+     ]
+    },
+    {
+     "id": "soi-2",
+     "vaccine": "vac-xin-soi",
+     "covers": [
+      "vac-xin-soi-quai-bi-rubella"
+     ],
+     "name": "Sởi – rubella (MR)",
+     "dose": "Sởi liều 2, rubella liều 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 18 tháng tuổi",
+     "at": {
+      "m": 18
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-soi:a8",
+      "vac-xin-soi-quai-bi-rubella:a9",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "dpt-4",
+     "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+     "name": "Bạch hầu – ho gà – uốn ván (DPT)",
+     "dose": "Nhắc lần 1",
+     "kind": "BOOSTER",
+     "age": "Đủ 18 tháng tuổi",
+     "at": {
+      "m": 18
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-bach-hau-ho-ga-uon-van:a14",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "vnnb-3",
+     "vaccine": "vac-xin-viem-nao-nhat-ban",
+     "dose": "Liều 3",
+     "kind": "PRIMARY",
+     "age": "Sau liều 1",
+     "at": {
+      "y": 2
+     },
+     "after": {
+      "row": "vnnb-1",
+      "gap": {
+       "y": 1
+      }
+     },
+     "gap": "một năm",
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-viem-nao-nhat-ban:a4",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "td-1",
+     "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+     "name": "Uốn ván – bạch hầu giảm liều (Td)",
+     "dose": "Nhắc lần 2",
+     "kind": "BOOSTER",
+     "age": "Đủ 7 tuổi",
+     "at": {
+      "y": 7
+     },
+     "rollout": "NATIONAL",
+     "c": [
+      "vac-xin-bach-hau-ho-ga-uon-van:a14",
+      "tiem-chung-mo-rong-viet-nam:a6"
+     ]
+    },
+    {
+     "id": "hpv-1",
+     "vaccine": "vac-xin-hpv",
+     "dose": "Liều 1",
+     "kind": "PRIMARY",
+     "age": "Đủ 11 tuổi",
+     "at": {
+      "y": 11
+     },
+     "rollout": "AREA",
+     "c": [
+      "vac-xin-hpv:a3",
+      "vac-xin-hpv:a4"
+     ]
+    },
+    {
+     "id": "hpv-2",
+     "vaccine": "vac-xin-hpv",
+     "dose": "Liều 2",
+     "kind": "PRIMARY",
+     "age": "Sau liều đầu",
+     "at": {
+      "m": 6,
+      "y": 11
+     },
+     "after": {
+      "row": "hpv-1",
+      "gap": {
+       "m": 6
+      }
+     },
+     "gap": "ít nhất 6 tháng",
+     "rollout": "AREA",
+     "c": [
+      "vac-xin-hpv:a3",
+      "vac-xin-hpv:a4"
+     ]
+    }
+   ],
+   "was": []
+  },
+  {
+   "id": "vn-epi-2025",
+   "kind": "EPI",
+   "title": "Lịch tiêm chủng trong Chương trình Tiêm chủng mở rộng theo Thông tư 52/2025/TT-BYT",
+   "short": "Thông tư 52/2025",
+   "issuer": "Bộ Y tế",
+   "country": "VN",
+   "number": "52/2025/TT-BYT",
+   "version": "2025",
+   "issued": "2025-12-31",
+   "ended": "2026-07-01",
+   "scope": "Trẻ em, phụ nữ có thai cả nước",
+   "status": "REPLACED",
+   "status_note": "Hết hiệu lực từ 01/7/2026 theo Điều 27 Thông tư 13/2026/TT-BYT. Bản lưu trong thư viện để trống ngày bắt đầu có hiệu lực. Giữ để tra lịch sử, không dùng để tiêm.",
+   "sources": [
+    "tt-byt-52-2025"
+   ],
+   "checked": "2026-12-27",
+   "review_by": "2099-12-31",
+   "review_state": "SOURCE_CHECKED",
+   "rows": [],
+   "was": [
+    {
+     "vaccine": "vac-xin-bcg",
+     "vi": "Tiêm 1 lần trong vòng 1 tháng sau sinh; lỡ thì tiêm trước khi đủ 12 tháng tuổi."
+    },
+    {
+     "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+     "vi": "Tiêm bù từ 12 tháng tuổi: lần 2 cách lần 1 ít nhất 1 tháng, lần 3 cách lần 2 ít nhất 6 tháng."
+    },
+    {
+     "vaccine": "vac-xin-hib",
+     "vi": "Từ 18 tháng tuổi chưa tiêm Hib: tiêm 1 lần, trước khi đủ 5 tuổi."
+    },
+    {
+     "vaccine": "vac-xin-rota",
+     "vi": "Lần 2 uống trước khi trẻ đủ 6 tháng tuổi."
+    },
+    {
+     "vaccine": "vac-xin-viem-nao-nhat-ban",
+     "vi": "Tiêm bù: lần 3 cách lần 1 ít nhất 1 năm và cách lần 2 ít nhất 1 tháng."
+    },
+    {
+     "vaccine": "vac-xin-phe-cau",
+     "vi": "Từ 24 tháng tuổi chưa tiêm phế cầu: tiêm 1 liều, trước khi đủ 5 tuổi."
+    }
+   ]
+  },
+  {
+   "id": "vn-dich-vu",
+   "kind": "SERVICE",
+   "title": "Khuyến cáo lịch tiêm chủng cho mọi lứa tuổi ở Việt Nam",
+   "short": "Tiêm chủng dịch vụ",
+   "issuer": "Hội Y học dự phòng Việt Nam",
+   "country": "VN",
+   "version": "tái bản lần 3, 2026",
+   "scope": "Vắc xin tiêm chủng dịch vụ (tự nguyện), mọi lứa tuổi",
+   "status": "SOURCE_MISSING",
+   "status_note": "Đây là khuyến cáo của hội chuyên ngành về tiêm chủng dịch vụ, là sách có bản quyền, tệp công bố trên medinet.gov.vn không mở được khi tra ngày 27/12/2026. Trang này không dựng lịch dịch vụ từ trí nhớ hay từ trang của cơ sở kinh doanh. Trong khi chờ, xem tuổi và số liều theo tờ thông tin của từng chế phẩm và khuyến cáo quốc tế, đều có ghi nguồn; tại nơi tiêm, theo tờ hướng dẫn sử dụng được cấp phép tại Việt Nam.",
+   "sources": [],
+   "checked": "2026-12-27",
+   "review_by": "2027-03-31",
+   "review_state": "SOURCE_CHECKED",
+   "rows": [],
+   "was": []
+  },
+  {
+   "id": "who-2026-12",
+   "kind": "INTERNATIONAL",
+   "title": "Khuyến cáo tiêm chủng thường quy cho trẻ em và vị thành niên của WHO",
+   "short": "WHO, tháng 12/2026",
+   "issuer": "Tổ chức Y tế Thế giới",
+   "country": "INT",
+   "version": "cập nhật tháng 12/2026",
+   "scope": "Khuyến cáo để mỗi nước xây dựng lịch của mình, không phải lịch của một nước",
+   "status": "CURRENT",
+   "status_note": "WHO cập nhật bảng tổng hợp này nhiều lần trong năm.",
+   "sources": [
+    "who-immunization-table-1",
+    "who-immunization-table-2",
+    "who-immunization-table-3"
+   ],
+   "checked": "2026-12-27",
+   "review_by": "2027-03-31",
+   "review_state": "SOURCE_CHECKED",
+   "rows": [
+    {
+     "id": "w-hepb",
+     "vaccine": "vac-xin-viem-gan-b",
+     "dose": "Liều sơ sinh, rồi 2 hoặc 3 liều",
+     "kind": "PRIMARY",
+     "age": "Càng sớm càng tốt sau sinh, lý tưởng trong 24 giờ",
+     "at": {
+      "d": 0
+     },
+     "note": "Tổng cộng 3 liều hoặc 4 liều",
+     "c": [
+      "vac-xin-viem-gan-b:a9",
+      "vac-xin-viem-gan-b:a12"
+     ]
+    },
+    {
+     "id": "w-bcg",
+     "vaccine": "vac-xin-bcg",
+     "dose": "Một liều",
+     "kind": "PRIMARY",
+     "age": "Sơ sinh, ở nơi có tỷ lệ mắc lao cao",
+     "at": {
+      "d": 0
+     },
+     "c": [
+      "vac-xin-bcg:a8"
+     ]
+    },
+    {
+     "id": "w-rsv",
+     "vaccine": "vac-xin-rsv",
+     "name": "Kháng thể đơn dòng phòng RSV",
+     "dose": "Một liều",
+     "kind": "SEASONAL",
+     "age": "Lúc sinh hoặc sớm nhất có thể sau đó",
+     "at": {
+      "d": 0
+     },
+     "c": [
+      "vac-xin-rsv:a4"
+     ]
+    },
+    {
+     "id": "w-dtp",
+     "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+     "dose": "3 liều cơ bản",
+     "kind": "PRIMARY",
+     "age": "Từ 6 tuần tuổi, xong trước 6 tháng tuổi",
+     "at": {
+      "w": 6
+     },
+     "until": {
+      "m": 6
+     },
+     "note": "Các liều cách nhau ít nhất 4 tuần",
+     "c": [
+      "vac-xin-bach-hau-ho-ga-uon-van:a16"
+     ]
+    },
+    {
+     "id": "w-polio",
+     "vaccine": "vac-xin-bai-liet",
+     "dose": "3 liều bOPV và 2 liều IPV",
+     "kind": "PRIMARY",
+     "age": "bOPV từ 6 tuần tuổi; IPV từ 14 tuần tuổi",
+     "at": {
+      "w": 6
+     },
+     "note": "IPV liều hai cách ít nhất 4 tháng",
+     "c": [
+      "vac-xin-bai-liet:a14"
+     ]
+    },
+    {
+     "id": "w-hib",
+     "vaccine": "vac-xin-hib",
+     "dose": "3 liều, hoặc 2 liều và 1 liều nhắc",
+     "kind": "PRIMARY",
+     "age": "Từ 6 tuần tuổi",
+     "at": {
+      "w": 6
+     },
+     "note": "3 liều cơ bản; 2 liều cơ bản và 1 liều nhắc; hoặc 3 liều cơ bản và 1 liều nhắc",
+     "c": [
+      "vac-xin-hib:a6",
+      "vac-xin-hib:a8"
+     ]
+    },
+    {
+     "id": "w-pcv",
+     "vaccine": "vac-xin-phe-cau",
+     "dose": "2 liều và 1 liều nhắc, hoặc 3 liều",
+     "kind": "PRIMARY",
+     "age": "Từ 6 tuần tuổi",
+     "at": {
+      "w": 6
+     },
+     "note": "Liều nhắc lúc 9–18 tháng tuổi",
+     "c": [
+      "vac-xin-phe-cau:a13",
+      "vac-xin-phe-cau:a14"
+     ]
+    },
+    {
+     "id": "w-rota",
+     "vaccine": "vac-xin-rota",
+     "dose": "2 liều (Rotarix) hoặc 3 liều (RotaTeq)",
+     "kind": "PRIMARY",
+     "age": "Càng sớm càng tốt sau 6 tuần tuổi",
+     "at": {
+      "w": 6
+     },
+     "c": [
+      "vac-xin-rota:a9",
+      "vac-xin-rota:a24",
+      "vac-xin-rota:a26"
+     ]
+    },
+    {
+     "id": "w-soi",
+     "vaccine": "vac-xin-soi",
+     "dose": "2 liều",
+     "kind": "PRIMARY",
+     "age": "Mũi 1 lúc 9 tháng, mũi 2 lúc 15–18 tháng",
+     "at": {
+      "m": 9
+     },
+     "until": {
+      "m": 18
+     },
+     "note": "Nơi sởi còn lưu hành",
+     "c": [
+      "vac-xin-soi:a9"
+     ]
+    },
+    {
+     "id": "w-vnnb",
+     "vaccine": "vac-xin-viem-nao-nhat-ban",
+     "dose": "1 hoặc 2 liều tùy loại",
+     "kind": "RISK",
+     "age": "Bất hoạt Vero từ 6 tháng tuổi; sống giảm độc lực từ 8 tháng tuổi; sống tái tổ hợp từ 9 tháng tuổi",
+     "at": {
+      "m": 6
+     },
+     "c": [
+      "vac-xin-viem-nao-nhat-ban:a5"
+     ]
+    },
+    {
+     "id": "w-tcv",
+     "vaccine": "vac-xin-thuong-han",
+     "dose": "Một liều TCV",
+     "kind": "RISK",
+     "age": "9–24 tháng tuổi",
+     "at": {
+      "m": 9
+     },
+     "until": {
+      "m": 24
+     },
+     "note": "Nơi tỷ lệ mắc cao",
+     "c": [
+      "vac-xin-thuong-han:a3",
+      "vac-xin-thuong-han:a5"
+     ]
+    },
+    {
+     "id": "w-dtp-b",
+     "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+     "dose": "Liều nhắc, mỗi mốc một liều",
+     "kind": "BOOSTER",
+     "age": "12–23 tháng, 4–7 tuổi và 9–15 tuổi",
+     "at": {
+      "m": 12
+     },
+     "until": {
+      "y": 15
+     },
+     "c": [
+      "vac-xin-bach-hau-ho-ga-uon-van:a15"
+     ]
+    },
+    {
+     "id": "w-hepa",
+     "vaccine": "vac-xin-viem-gan-a",
+     "dose": "1 hoặc 2 liều",
+     "kind": "RISK",
+     "age": "Từ 12 tháng tuổi",
+     "at": {
+      "m": 12
+     },
+     "c": [
+      "vac-xin-viem-gan-a:a5",
+      "vac-xin-viem-gan-a:a8"
+     ]
+    },
+    {
+     "id": "w-dengue",
+     "vaccine": "vac-xin-sot-xuat-huyet-dengue",
+     "dose": "2 liều",
+     "kind": "RISK",
+     "age": "6–16 tuổi",
+     "at": {
+      "y": 6
+     },
+     "until": {
+      "y": 16
+     },
+     "note": "Nơi lây truyền cao; hai liều cách nhau ít nhất 3 tháng",
+     "c": [
+      "vac-xin-sot-xuat-huyet-dengue:a2",
+      "vac-xin-sot-xuat-huyet-dengue:a6"
+     ]
+    },
+    {
+     "id": "w-hpv",
+     "vaccine": "vac-xin-hpv",
+     "dose": "1 liều",
+     "kind": "PRIMARY",
+     "age": "Trẻ gái 9–14 tuổi",
+     "at": {
+      "y": 9
+     },
+     "until": {
+      "y": 14
+     },
+     "c": [
+      "vac-xin-hpv:a2",
+      "vac-xin-hpv:a6"
+     ]
+    }
+   ],
+   "was": []
+  },
+  {
+   "id": "us-cdc-2025-07",
+   "kind": "INTERNATIONAL",
+   "title": "Lịch tiêm chủng trẻ em và vị thành niên của CDC Hoa Kỳ",
+   "short": "CDC (Hoa Kỳ), 7/2025",
+   "issuer": "Centers for Disease Control and Prevention",
+   "country": "US",
+   "version": "phụ lục ngày 02/7/2025",
+   "issued": "2025-07-02",
+   "scope": "Trẻ em tại Hoa Kỳ",
+   "status": "CURRENT",
+   "status_note": "CDC đang dùng lại bản tháng 7/2025: lịch công bố tháng 01/2026 bị tòa án liên bang đình chỉ ngày 16/3/2026. Hội Nhi khoa Hoa Kỳ (AAP) công bố lịch riêng năm 2026.",
+   "sources": [
+    "cdc-schedule-age",
+    "cdc-schedule-notes",
+    "cdc-schedule-catch-up",
+    "crs-in12684"
+   ],
+   "checked": "2026-12-27",
+   "review_by": "2027-03-31",
+   "review_state": "SOURCE_CHECKED",
+   "rows": [
+    {
+     "id": "u-hepb",
+     "vaccine": "vac-xin-viem-gan-b",
+     "dose": "Mỗi mốc một liều",
+     "kind": "PRIMARY",
+     "age": "Lúc 0, 1–2 và 6–18 tháng",
+     "at": {
+      "m": 0
+     },
+     "until": {
+      "m": 18
+     },
+     "c": [
+      "vac-xin-viem-gan-b:a13"
+     ]
+    },
+    {
+     "id": "u-dtap",
+     "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+     "dose": "5 liều DTaP",
+     "kind": "PRIMARY",
+     "age": "2, 4, 6 tháng; 15–18 tháng; 4–6 tuổi",
+     "at": {
+      "m": 2
+     },
+     "until": {
+      "y": 6
+     },
+     "c": [
+      "vac-xin-bach-hau-ho-ga-uon-van:a17"
+     ]
+    },
+    {
+     "id": "u-ipv",
+     "vaccine": "vac-xin-bai-liet",
+     "dose": "4 liều IPV",
+     "kind": "PRIMARY",
+     "age": "2, 4, 6–18 tháng; 4–6 tuổi",
+     "at": {
+      "m": 2
+     },
+     "until": {
+      "y": 6
+     },
+     "c": [
+      "vac-xin-bai-liet:a15"
+     ]
+    },
+    {
+     "id": "u-hib",
+     "vaccine": "vac-xin-hib",
+     "dose": "Liều nhắc",
+     "kind": "BOOSTER",
+     "age": "12–15 tháng",
+     "at": {
+      "m": 12
+     },
+     "until": {
+      "m": 15
+     },
+     "c": [
+      "vac-xin-hib:a9"
+     ]
+    },
+    {
+     "id": "u-rota",
+     "vaccine": "vac-xin-rota",
+     "dose": "Rotarix 2 liều, RotaTeq 3 liều",
+     "kind": "PRIMARY",
+     "age": "2, 4 tháng; 2, 4, 6 tháng",
+     "at": {
+      "m": 2
+     },
+     "until": {
+      "m": 6
+     },
+     "c": [
+      "vac-xin-rota:a10"
+     ]
+    },
+    {
+     "id": "u-cum",
+     "vaccine": "vac-xin-cum",
+     "dose": "Hằng năm",
+     "kind": "SEASONAL",
+     "age": "Từ 6 tháng tuổi",
+     "at": {
+      "m": 6
+     },
+     "note": "Từ 6 tháng đến 8 tuổi chưa đủ 2 liều trước đây: 2 liều cách nhau ít nhất 4 tuần",
+     "c": [
+      "vac-xin-cum:a8",
+      "vac-xin-cum:a10"
+     ]
+    },
+    {
+     "id": "u-mmr",
+     "vaccine": "vac-xin-soi-quai-bi-rubella",
+     "dose": "2 liều",
+     "kind": "PRIMARY",
+     "age": "12–15 tháng và 4–6 tuổi",
+     "at": {
+      "m": 12
+     },
+     "until": {
+      "y": 6
+     },
+     "c": [
+      "vac-xin-soi-quai-bi-rubella:a11"
+     ]
+    },
+    {
+     "id": "u-var",
+     "vaccine": "vac-xin-thuy-dau",
+     "dose": "2 liều",
+     "kind": "PRIMARY",
+     "age": "12–15 tháng và 4–6 tuổi",
+     "at": {
+      "m": 12
+     },
+     "until": {
+      "y": 6
+     },
+     "c": [
+      "vac-xin-thuy-dau:a11"
+     ]
+    },
+    {
+     "id": "u-hepa",
+     "vaccine": "vac-xin-viem-gan-a",
+     "dose": "Liều 1, liều sau cách ít nhất 6 tháng",
+     "kind": "PRIMARY",
+     "age": "12–23 tháng",
+     "at": {
+      "m": 12
+     },
+     "until": {
+      "m": 23
+     },
+     "c": [
+      "vac-xin-viem-gan-a:a9",
+      "vac-xin-viem-gan-a:a17"
+     ]
+    },
+    {
+     "id": "u-menacwy",
+     "vaccine": "vac-xin-nao-mo-cau",
+     "dose": "1 liều và 1 liều nhắc",
+     "kind": "PRIMARY",
+     "age": "11–12 tuổi, nhắc lúc 16 tuổi",
+     "at": {
+      "y": 11
+     },
+     "until": {
+      "y": 16
+     },
+     "c": [
+      "vac-xin-nao-mo-cau:a6"
+     ]
+    },
+    {
+     "id": "u-hpv",
+     "vaccine": "vac-xin-hpv",
+     "dose": "2 liều nếu bắt đầu sớm",
+     "kind": "PRIMARY",
+     "age": "Bắt đầu lúc 9–14 tuổi",
+     "at": {
+      "y": 9
+     },
+     "until": {
+      "y": 14
+     },
+     "c": [
+      "vac-xin-hpv:a7"
+     ]
+    }
+   ],
+   "was": []
+  },
+  {
+   "id": "us-aap-2026",
+   "kind": "INTERNATIONAL",
+   "title": "Lịch tiêm chủng trẻ em và vị thành niên 2026 của Hội Nhi khoa Hoa Kỳ",
+   "short": "AAP (Hoa Kỳ), 2026",
+   "issuer": "American Academy of Pediatrics",
+   "country": "US",
+   "version": "2026",
+   "scope": "Trẻ em tại Hoa Kỳ",
+   "status": "REFERENCE",
+   "status_note": "Lịch có bản quyền, chỉ dẫn liên kết tới bản gốc.",
+   "sources": [
+    "aap-schedule-2026"
+   ],
+   "checked": "2026-12-27",
+   "review_by": "2027-03-31",
+   "review_state": "SOURCE_CHECKED",
+   "rows": [],
+   "was": []
+  }
+ ],
+ "catchup": [
+  {
+   "id": "hepb-who",
+   "vaccine": "vac-xin-viem-gan-b",
+   "by": "WHO",
+   "who": "Trẻ chưa tiêm liều nào",
+   "from": {
+    "d": 0
+   },
+   "naive": true,
+   "doses": 3,
+   "offsets": [
+    {
+     "m": 0
+    },
+    {
+     "m": 1
+    },
+    {
+     "m": 6
+    }
+   ],
+   "min_gap": {
+    "w": 4
+   },
+   "rule": "3 liều lúc 0, 1, 6 tháng; các liều cách nhau tối thiểu 4 tuần",
+   "c": [
+    "vac-xin-viem-gan-b:a20",
+    "vac-xin-viem-gan-b:a14"
+   ]
+  },
+  {
+   "id": "dtp-lt1",
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "by": "WHO",
+   "who": "Bắt đầu khi còn là nhũ nhi",
+   "from": {
+    "w": 6
+   },
+   "to": {
+    "y": 1
+   },
+   "doses": 3,
+   "min_gap": {
+    "w": 4
+   },
+   "rule": "Từ 6 tuần tuổi, 3 liều cách nhau ít nhất 4 tuần",
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a16",
+    "vac-xin-bach-hau-ho-ga-uon-van:a23"
+   ]
+  },
+  {
+   "id": "dtp-1-7",
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "by": "WHO",
+   "who": "Từ 1 đến dưới 7 tuổi, chưa tiêm liều nào",
+   "from": {
+    "y": 1
+   },
+   "to": {
+    "y": 7
+   },
+   "naive": true,
+   "doses": 3,
+   "offsets": [
+    {
+     "m": 0
+    },
+    {
+     "m": 1
+    },
+    {
+     "m": 6
+    }
+   ],
+   "rule": "3 liều lúc 0, 1, 6 tháng, sau đó 2 liều nhắc cách nhau ít nhất 1 năm",
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a23"
+   ]
+  },
+  {
+   "id": "dtp-7",
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "by": "WHO",
+   "who": "Từ 7 tuổi",
+   "from": {
+    "y": 7
+   },
+   "rule": "Chỉ dùng Td hoặc Tdap; số liều tùy tiền sử tiêm, cần xem trực tiếp sổ tiêm",
+   "refer": true,
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a21"
+   ]
+  },
+  {
+   "id": "polio-3m",
+   "vaccine": "vac-xin-bai-liet",
+   "by": "WHO",
+   "who": "Bắt đầu sau 3 tháng tuổi",
+   "from": {
+    "m": 3
+   },
+   "rule": "IPV liều đầu ngay lần đến đầu tiên, cùng với bOPV",
+   "refer": true,
+   "c": [
+    "vac-xin-bai-liet:a20"
+   ]
+  },
+  {
+   "id": "hib-lt12",
+   "vaccine": "vac-xin-hib",
+   "by": "WHO",
+   "who": "Bắt đầu trước 12 tháng tuổi",
+   "from": {
+    "w": 6
+   },
+   "to": {
+    "m": 12
+   },
+   "doses": 3,
+   "min_gap": {
+    "w": 4
+   },
+   "rule": "Từ 6 tuần tuổi, hoàn thành đủ lịch: 3 liều cơ bản cách nhau ít nhất 4 tuần",
+   "c": [
+    "vac-xin-hib:a13",
+    "vac-xin-hib:a10",
+    "vac-xin-hib:a12"
+   ]
+  },
+  {
+   "id": "hib-12",
+   "vaccine": "vac-xin-hib",
+   "by": "WHO",
+   "who": "Bắt đầu sau 12 tháng tuổi",
+   "from": {
+    "m": 12
+   },
+   "to": {
+    "y": 5
+   },
+   "doses": 1,
+   "rule": "Chỉ cần 1 liều; trẻ khỏe mạnh trên 5 tuổi không cần tiêm",
+   "c": [
+    "vac-xin-hib:a13",
+    "vac-xin-hib:a14"
+   ]
+  },
+  {
+   "id": "pcv-vn",
+   "vaccine": "vac-xin-phe-cau",
+   "by": "VN",
+   "who": "Từ 3 tháng đến dưới 24 tháng, chưa tiêm phế cầu",
+   "from": {
+    "m": 3
+   },
+   "to": {
+    "m": 24
+   },
+   "doses": 2,
+   "min_gap": {
+    "m": 2
+   },
+   "rule": "2 liều cách nhau ít nhất 2 tháng, liều đầu ngay khi có thể",
+   "c": [
+    "vac-xin-phe-cau:a18"
+   ]
+  },
+  {
+   "id": "pcv-24",
+   "vaccine": "vac-xin-phe-cau",
+   "by": "WHO",
+   "who": "Từ 24 tháng tuổi",
+   "from": {
+    "m": 24
+   },
+   "to": {
+    "y": 5
+   },
+   "doses": 1,
+   "rule": "Chỉ cần 1 liều; WHO chưa có khuyến cáo cho người trên 5 tuổi",
+   "c": [
+    "vac-xin-phe-cau:a19",
+    "vac-xin-phe-cau:a8"
+   ]
+  },
+  {
+   "id": "rota-24",
+   "vaccine": "vac-xin-rota",
+   "by": "WHO",
+   "who": "Dưới 24 tháng tuổi",
+   "from": {
+    "w": 6
+   },
+   "to": {
+    "m": 24
+   },
+   "min_gap": {
+    "w": 4
+   },
+   "rule": "Vẫn nên uống, liều đầu sau 6 tuần tuổi, các liều cách nhau ít nhất 4 tuần; giới hạn tuổi của từng chế phẩm thấp hơn",
+   "c": [
+    "vac-xin-rota:a13",
+    "vac-xin-rota:a9",
+    "vac-xin-rota:a11",
+    "vac-xin-rota:a14"
+   ]
+  },
+  {
+   "id": "rota-old",
+   "vaccine": "vac-xin-rota",
+   "by": "WHO",
+   "who": "Từ 24 tháng tuổi",
+   "from": {
+    "m": 24
+   },
+   "doses": 0,
+   "rule": "Trên 24 tháng tuổi không khuyến cáo uống",
+   "c": [
+    "vac-xin-rota:a13"
+   ]
+  },
+  {
+   "id": "soi-who",
+   "vaccine": "vac-xin-soi",
+   "by": "WHO",
+   "who": "Từ 9 tháng tuổi, chưa đủ 2 liều",
+   "from": {
+    "m": 9
+   },
+   "doses": 2,
+   "min_gap": {
+    "w": 4
+   },
+   "rule": "2 liều cách nhau tối thiểu 4 tuần, không giới hạn tuổi ở trẻ em",
+   "c": [
+    "vac-xin-soi:a11",
+    "vac-xin-soi:a13",
+    "vac-xin-soi:a9",
+    "vac-xin-soi:a7"
+   ]
+  },
+  {
+   "id": "mmr-cdc",
+   "vaccine": "vac-xin-soi-quai-bi-rubella",
+   "by": "CDC",
+   "who": "Từ 12 tháng tuổi, chưa đủ 2 liều",
+   "from": {
+    "m": 12
+   },
+   "doses": 2,
+   "min_gap": {
+    "w": 4
+   },
+   "rule": "2 liều cách nhau ít nhất 4 tuần",
+   "c": [
+    "vac-xin-soi-quai-bi-rubella:a12",
+    "vac-xin-soi-quai-bi-rubella:a14"
+   ]
+  },
+  {
+   "id": "var-lt13",
+   "vaccine": "vac-xin-thuy-dau",
+   "by": "CDC",
+   "who": "Từ 12 tháng đến 12 tuổi",
+   "from": {
+    "m": 12
+   },
+   "through": {
+    "y": 12
+   },
+   "doses": 2,
+   "min_gap": {
+    "m": 3
+   },
+   "rule": "2 liều cách nhau 3 tháng",
+   "c": [
+    "vac-xin-thuy-dau:a12",
+    "vac-xin-thuy-dau:a13",
+    "vac-xin-thuy-dau:a15"
+   ]
+  },
+  {
+   "id": "var-13",
+   "vaccine": "vac-xin-thuy-dau",
+   "by": "CDC",
+   "who": "Từ 13 tuổi",
+   "from": {
+    "y": 13
+   },
+   "doses": 2,
+   "min_gap": {
+    "w": 4
+   },
+   "rule": "2 liều cách nhau ít nhất 4 tuần",
+   "c": [
+    "vac-xin-thuy-dau:a13",
+    "vac-xin-thuy-dau:a15"
+   ]
+  },
+  {
+   "id": "hepa-cdc",
+   "vaccine": "vac-xin-viem-gan-a",
+   "by": "CDC",
+   "who": "Từ 12 tháng đến 18 tuổi, chưa tiêm",
+   "from": {
+    "m": 12
+   },
+   "through": {
+    "y": 18
+   },
+   "doses": 2,
+   "min_gap": {
+    "m": 6
+   },
+   "rule": "2 liều cách nhau thường 6–18 tháng",
+   "c": [
+    "vac-xin-viem-gan-a:a8",
+    "vac-xin-viem-gan-a:a10",
+    "vac-xin-viem-gan-a:a11"
+   ]
+  },
+  {
+   "id": "cum-lt9",
+   "vaccine": "vac-xin-cum",
+   "by": "CDC",
+   "who": "Từ 6 tháng đến 8 tuổi, chưa có ít nhất 2 liều trước đây",
+   "from": {
+    "m": 6
+   },
+   "through": {
+    "y": 8
+   },
+   "doses": 2,
+   "min_gap": {
+    "w": 4
+   },
+   "rule": "2 liều cách nhau ít nhất 4 tuần trong mùa đầu",
+   "c": [
+    "vac-xin-cum:a10",
+    "vac-xin-cum:a11"
+   ]
+  },
+  {
+   "id": "cum-9",
+   "vaccine": "vac-xin-cum",
+   "by": "CDC",
+   "who": "Từ 9 tuổi",
+   "from": {
+    "y": 9
+   },
+   "doses": 1,
+   "rule": "1 liều mỗi mùa",
+   "c": [
+    "vac-xin-cum:a11"
+   ]
+  },
+  {
+   "id": "hpv-9-14",
+   "vaccine": "vac-xin-hpv",
+   "by": "CDC",
+   "who": "Bắt đầu lúc 9–14 tuổi",
+   "from": {
+    "y": 9
+   },
+   "through": {
+    "y": 14
+   },
+   "doses": 2,
+   "min_gap": {
+    "m": 6
+   },
+   "rule": "2 liều cách nhau ít nhất 6 tháng",
+   "c": [
+    "vac-xin-hpv:a7",
+    "vac-xin-hpv:a8",
+    "vac-xin-hpv:a15"
+   ]
+  },
+  {
+   "id": "vnnb",
+   "vaccine": "vac-xin-viem-nao-nhat-ban",
+   "by": "WHO",
+   "who": "Từ 6 tháng tuổi",
+   "from": {
+    "m": 6
+   },
+   "rule": "Số liều khác nhau theo loại vắc xin (Jevax 3 liều, Imojev và JEEV 2 liều); cần biết loại đã tiêm",
+   "refer": true,
+   "c": [
+    "vac-xin-viem-nao-nhat-ban:a5",
+    "vac-xin-viem-nao-nhat-ban:a6"
+   ]
+  },
+  {
+   "id": "bcg",
+   "vaccine": "vac-xin-bcg",
+   "by": "WHO",
+   "who": "Trẻ chưa tiêm sau 1 tháng tuổi",
+   "from": {
+    "m": 1
+   },
+   "rule": "Cần khám và cân nhắc xét nghiệm lao tiềm ẩn trước khi tiêm muộn",
+   "refer": true,
+   "c": [
+    "vac-xin-bcg:a9",
+    "vac-xin-bcg:a10"
+   ]
+  }
+ ],
+ "minimum": [
+  {
+   "vaccine": "vac-xin-viem-gan-b",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "d": 0
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "min_age": {
+      "w": 24
+     },
+     "gap": {
+      "w": 8
+     }
+    }
+   ],
+   "text": "Liều 2 cách liều 1 ít nhất 4 tuần; liều 3 cách liều 2 ít nhất 8 tuần, từ 24 tuần tuổi",
+   "c": [
+    "vac-xin-viem-gan-b:a30"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "series": "DTaP",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "w": 6
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "min_age": {
+      "m": 12
+     },
+     "gap": {
+      "m": 4
+     },
+     "plan_age": {
+      "m": 15
+     },
+     "plan_gap": {
+      "m": 6
+     }
+    },
+    {
+     "min_age": {
+      "y": 4
+     },
+     "gap": {
+      "m": 6
+     }
+    }
+   ],
+   "text": "Liều 1 từ 6 tuần tuổi, ba liều đầu cách nhau ít nhất 4 tuần; liều 4 từ 15 tháng, cách liều 3 ít nhất 6 tháng (đã tiêm từ 12 tháng tuổi và cách ít nhất 4 tháng thì không phải tiêm lại); liều 5 từ 4 tuổi, cách liều 4 ít nhất 6 tháng",
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a38",
+    "vac-xin-bach-hau-ho-ga-uon-van:a39"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bai-liet",
+   "series": "IPV",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "w": 6
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "min_age": {
+      "y": 4
+     },
+     "gap": {
+      "m": 6
+     }
+    }
+   ],
+   "text": "Liều 1 từ 6 tuần tuổi, ba liều đầu cách nhau ít nhất 4 tuần; liều 4 từ 4 tuổi, cách liều 3 ít nhất 6 tháng",
+   "c": [
+    "vac-xin-bai-liet:a26"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-hib",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "w": 6
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "min_age": {
+      "m": 12
+     },
+     "gap": {
+      "w": 8
+     }
+    }
+   ],
+   "text": "Liều 1 từ 6 tuần tuổi, ba liều đầu cách nhau ít nhất 4 tuần; liều nhắc từ 12 tháng tuổi, cách liều trước ít nhất 8 tuần",
+   "c": [
+    "vac-xin-hib:a20"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-phe-cau",
+   "series": "PCV13",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "w": 6
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "min_age": {
+      "m": 12
+     },
+     "gap": {
+      "w": 8
+     }
+    }
+   ],
+   "text": "Liều 1 từ 6 tuần tuổi; ba liều đầu cách nhau ít nhất 4 tuần; liều 4 từ 12 tháng tuổi, cách liều 3 ít nhất 8 tuần",
+   "c": [
+    "vac-xin-phe-cau:a37"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-rota",
+   "series": "RotaTeq",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "w": 6
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    }
+   ],
+   "first_max": {
+    "d": 6,
+    "w": 14
+   },
+   "max_age": {
+    "m": 8
+   },
+   "text": "3 liều; liều đầu sau 6 tuần tuổi, không quá 14 tuần 6 ngày; các liều cách nhau ít nhất 4 tuần; liều cuối không quá 8 tháng 0 ngày",
+   "c": [
+    "vac-xin-rota:a9",
+    "vac-xin-rota:a10",
+    "vac-xin-rota:a11",
+    "vac-xin-rota:a12"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-rota",
+   "series": "Rotarix",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "w": 6
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    }
+   ],
+   "first_max": {
+    "d": 6,
+    "w": 14
+   },
+   "max_age": {
+    "m": 8
+   },
+   "text": "2 liều; liều đầu sau 6 tuần tuổi, không quá 14 tuần 6 ngày; các liều cách nhau ít nhất 4 tuần; liều cuối không quá 8 tháng 0 ngày",
+   "c": [
+    "vac-xin-rota:a9",
+    "vac-xin-rota:a10",
+    "vac-xin-rota:a11",
+    "vac-xin-rota:a12"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-soi-quai-bi-rubella",
+   "series": "MMR",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "m": 12
+     }
+    },
+    {
+     "min_age": {
+      "m": 13
+     },
+     "gap": {
+      "w": 4
+     }
+    }
+   ],
+   "text": "Liều 1 từ 12 tháng tuổi, liều 2 cách ít nhất 4 tuần, từ 13 tháng tuổi",
+   "c": [
+    "vac-xin-soi-quai-bi-rubella:a27"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-thuy-dau",
+   "series": "Từ 12 tháng đến 12 tuổi",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "m": 12
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     },
+     "plan_gap": {
+      "w": 12
+     }
+    }
+   ],
+   "text": "Liều 1 từ 12 tháng tuổi, liều sau cách 12 tuần; nếu đã tiêm cách 4 tuần thì vẫn tính",
+   "c": [
+    "vac-xin-thuy-dau:a30",
+    "vac-xin-thuy-dau:a12"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-viem-gan-a",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "m": 12
+     }
+    },
+    {
+     "gap": {
+      "m": 6
+     }
+    }
+   ],
+   "text": "Liều 1 từ 12 tháng tuổi, liều sau cách ít nhất 6 tháng",
+   "c": [
+    "vac-xin-viem-gan-a:a17"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-hpv",
+   "series": "Lịch 2 liều",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "y": 9
+     }
+    },
+    {
+     "gap": {
+      "m": 5
+     }
+    }
+   ],
+   "text": "Từ 9 tuổi, cách nhau ít nhất 5 tháng",
+   "c": [
+    "vac-xin-hpv:a20"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-hpv",
+   "series": "Lịch 3 liều",
+   "by": "CDC",
+   "doses": [
+    {
+     "min_age": {
+      "y": 9
+     }
+    },
+    {
+     "gap": {
+      "w": 4
+     }
+    },
+    {
+     "gap": {
+      "w": 12
+     }
+    }
+   ],
+   "text": "Từ 9 tuổi; liều 2 cách liều 1 ít nhất 4 tuần, liều 3 cách liều 2 ít nhất 12 tuần",
+   "c": [
+    "vac-xin-hpv:a20"
+   ]
+  }
+ ],
+ "spacing": [
+  {
+   "id": "song-song",
+   "a": "Vắc xin sống tiêm hoặc xịt mũi",
+   "b": "Vắc xin sống khác tiêm hoặc xịt mũi",
+   "rule": "Cùng ngày, hoặc cách ít nhất 4 tuần",
+   "min": {
+    "w": 4
+   },
+   "c": [
+    "phoi-hop-vac-xin:a4",
+    "phoi-hop-vac-xin:a2"
+   ]
+  },
+  {
+   "id": "bat-hoat",
+   "a": "Vắc xin bất hoạt",
+   "b": "Bất kỳ vắc xin nào",
+   "rule": "Cùng ngày hoặc cách bao lâu cũng được",
+   "c": [
+    "phoi-hop-vac-xin:a3"
+   ]
+  },
+  {
+   "id": "uong-song",
+   "a": "Vắc xin rota hoặc thương hàn uống",
+   "b": "Vắc xin sống khác",
+   "rule": "Cùng lúc hoặc cách bao lâu cũng được",
+   "c": [
+    "phoi-hop-vac-xin:a6"
+   ]
+  },
+  {
+   "id": "opv-soi",
+   "a": "Vắc xin bại liệt uống",
+   "b": "Vắc xin sởi",
+   "rule": "Uống bất kỳ lúc nào quanh lúc tiêm sởi",
+   "c": [
+    "phoi-hop-vac-xin:a7"
+   ]
+  },
+  {
+   "id": "pcv-ppsv",
+   "a": "Phế cầu liên hợp PCV13",
+   "b": "Phế cầu polysaccharid PPSV23",
+   "rule": "Không tiêm cùng lúc; PCV13 trước",
+   "warn": true,
+   "c": [
+    "phoi-hop-vac-xin:a9"
+   ]
+  },
+  {
+   "id": "menactra-pcv",
+   "a": "MenACWY-D (Menactra), trẻ không lách hoặc nhiễm HIV",
+   "b": "Phế cầu liên hợp PCV13",
+   "rule": "Tiêm Menactra sau khi hoàn thành PCV13 4 tuần",
+   "min": {
+    "w": 4
+   },
+   "warn": true,
+   "c": [
+    "phoi-hop-vac-xin:a8"
+   ]
+  },
+  {
+   "id": "hong-cau",
+   "a": "Khối hồng cầu hoặc máu toàn phần",
+   "b": "Vắc xin sởi hoặc thủy đậu",
+   "rule": "Chờ 6 tháng",
+   "min": {
+    "m": 6
+   },
+   "warn": true,
+   "c": [
+    "phoi-hop-vac-xin:a11"
+   ]
+  },
+  {
+   "id": "huyet-tuong",
+   "a": "Huyết tương hoặc tiểu cầu",
+   "b": "Vắc xin sởi hoặc thủy đậu",
+   "rule": "Chờ 7 tháng",
+   "min": {
+    "m": 7
+   },
+   "warn": true,
+   "c": [
+    "phoi-hop-vac-xin:a11"
+   ]
+  },
+  {
+   "id": "ivig",
+   "a": "IVIG thay thế ở trẻ suy giảm miễn dịch",
+   "b": "Vắc xin sởi hoặc thủy đậu",
+   "rule": "Chờ 8 tháng",
+   "min": {
+    "m": 8
+   },
+   "warn": true,
+   "c": [
+    "phoi-hop-vac-xin:a12"
+   ]
+  },
+  {
+   "id": "ig-byt",
+   "a": "Globulin miễn dịch, trừ kháng huyết thanh viêm gan B (quy định của Bộ Y tế)",
+   "b": "Vắc xin sống giảm độc lực",
+   "rule": "Chờ đủ 3 tháng",
+   "min": {
+    "m": 3
+   },
+   "warn": true,
+   "c": [
+    "phoi-hop-vac-xin:a15",
+    "sang-loc-truoc-tiem-chung:a11"
+   ]
+  },
+  {
+   "id": "ig-sau",
+   "a": "Vắc xin MMR hoặc thủy đậu",
+   "b": "Chế phẩm máu dùng trong 14 ngày sau tiêm",
+   "rule": "Phải tiêm lại sau khoảng chờ khuyến cáo",
+   "warn": true,
+   "c": [
+    "phoi-hop-vac-xin:a13"
+   ]
+  },
+  {
+   "id": "rsv-mab",
+   "a": "Kháng thể đơn dòng phòng RSV",
+   "b": "Vắc xin sống",
+   "rule": "Không cản trở vắc xin",
+   "c": [
+    "phoi-hop-vac-xin:a14"
+   ]
+  }
+ ],
+ "reactions": [
+  {
+   "vaccine": "vac-xin-bcg",
+   "name": "Nốt sẩn, loét tại chỗ rồi để lại sẹo",
+   "rate": "Hầu hết trẻ",
+   "onset": "Từ hai tuần sau tiêm, lành sau 2–5 tháng",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-bcg:a15",
+    "vac-xin-bcg:a16"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bcg",
+   "name": "Viêm hạch mủ",
+   "rate": "Hiếm gặp",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-bcg:a18"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bcg",
+   "name": "Bệnh BCG lan tỏa",
+   "rate": "Khoảng 1,56–4,29 ca trên một triệu liều, thường ở người suy giảm miễn dịch",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-bcg:a21",
+    "vac-xin-bcg:a20"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-viem-gan-b",
+   "name": "Đau tại chỗ, đau cơ, sốt thoáng qua",
+   "rate": "Thường nhẹ",
+   "onset": "Phần lớn trong 24 giờ",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-viem-gan-b:a24"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-viem-gan-b",
+   "name": "Sốt ở trẻ sơ sinh",
+   "rate": "0,6–3,7%",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-viem-gan-b:a25"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-viem-gan-b",
+   "name": "Phản vệ",
+   "rate": "Khoảng 1,1 trên một triệu liều",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-viem-gan-b:a26"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "name": "Đau, đỏ, sưng tại chỗ (vắc xin vô bào)",
+   "rate": "20–40% trẻ sau mỗi liều trong ba liều đầu",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a30"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "name": "Sốt (vắc xin vô bào)",
+   "rate": "3–5%; vắc xin toàn tế bào gây sốt nhiều hơn",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a31",
+    "vac-xin-bach-hau-ho-ga-uon-van:a32"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "name": "Cơn giảm trương lực – giảm đáp ứng (vắc xin toàn tế bào)",
+   "rate": "57–250 trên 100 000 liều",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a33"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "name": "Co giật (vắc xin toàn tế bào)",
+   "rate": "6 trên 100 000 liều",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a33"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bach-hau-ho-ga-uon-van",
+   "name": "Phản vệ (vắc xin toàn tế bào)",
+   "rate": "1,3 trên một triệu liều",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-bach-hau-ho-ga-uon-van:a33"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bai-liet",
+   "name": "Đỏ, cứng, đau tại chỗ (vắc xin tiêm)",
+   "rate": "Đỏ 0,5–1,5%, cứng 3–11%, đau khi chạm 14–29%",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-bai-liet:a24"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-bai-liet",
+   "name": "Liệt do virus vắc xin (vắc xin uống)",
+   "rate": "Khoảng 2–4 ca trên một triệu trẻ sinh ra mỗi năm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-bai-liet:a25"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-hib",
+   "name": "Sưng, đỏ, đau tại chỗ",
+   "rate": "5–30%",
+   "onset": "Thường hết trong 12–24 giờ",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-hib:a17"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-phe-cau",
+   "name": "Phản ứng tại chỗ (vắc xin liên hợp)",
+   "rate": "Khoảng 10%",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-phe-cau:a22"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-phe-cau",
+   "name": "Sốt, kém ăn, cáu gắt, mệt",
+   "rate": "Có thể gặp ở trẻ nhỏ",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-phe-cau:a23"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-phe-cau",
+   "name": "Co giật do sốt khi tiêm cùng lúc với vắc xin cúm bất hoạt",
+   "rate": "Nguy cơ tăng trong một số mùa cúm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-phe-cau:a24",
+    "vac-xin-phe-cau:a25"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-rota",
+   "name": "Cáu gắt (Rotarix)",
+   "rate": "11,4% so với 8,7% ở nhóm giả dược",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-rota:a19"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-rota",
+   "name": "Lồng ruột",
+   "rate": "Khoảng 1 ca thêm trên 20 000–100 000 trẻ",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-rota:a20"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-soi",
+   "name": "Sốt trên 39,4 °C",
+   "rate": "Khoảng 5–15%",
+   "onset": "Từ ngày thứ 7 đến 12 sau tiêm, kéo dài 1–2 ngày",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-soi:a18"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-soi",
+   "name": "Phản vệ",
+   "rate": "Khoảng 3,5–10 trên một triệu liều",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-soi:a19"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-soi-quai-bi-rubella",
+   "name": "Sốt từ 39,4 °C",
+   "rate": "5–15%",
+   "onset": "Thường từ ngày 7 đến 12, kéo dài 1–2 ngày",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-soi-quai-bi-rubella:a18"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-soi-quai-bi-rubella",
+   "name": "Phát ban thoáng qua",
+   "rate": "Khoảng 5%",
+   "onset": "Từ ngày 7 đến 10",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-soi-quai-bi-rubella:a19"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-soi-quai-bi-rubella",
+   "name": "Co giật do sốt",
+   "rate": "Khoảng 1 trên 3000–4000 liều",
+   "onset": "Thường 6–14 ngày sau tiêm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-soi-quai-bi-rubella:a21"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-soi-quai-bi-rubella",
+   "name": "Giảm tiểu cầu",
+   "rate": "Hiếm gặp, thường nhẹ và tự khỏi",
+   "onset": "Trong vòng hai tháng sau tiêm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-soi-quai-bi-rubella:a22"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-thuy-dau",
+   "name": "Phản ứng tại chỗ",
+   "rate": "19% trẻ em",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-thuy-dau:a21"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-thuy-dau",
+   "name": "Ban dạng thủy đậu",
+   "rate": "Tại chỗ tiêm 3%, toàn thân 4–6%",
+   "onset": "Trong vòng 3 tuần",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-thuy-dau:a22"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-thuy-dau",
+   "name": "Co giật do sốt (vắc xin bốn thành phần MMRV)",
+   "rate": "Nguy cơ gấp đôi so với tiêm riêng, ở liều đầu",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-thuy-dau:a23"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-viem-nao-nhat-ban",
+   "name": "Mày đay toàn thân, phù mạch (vắc xin từ não chuột)",
+   "rate": "Từng được báo cáo",
+   "onset": "Có thể muộn 12–72 giờ sau tiêm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-viem-nao-nhat-ban:a10"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-thuong-han",
+   "name": "Đau, đỏ, sốt nhẹ (vắc xin Vi)",
+   "rate": "Đau 8–33%, đỏ 3–21%, sốt nhẹ 0–2%",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-thuong-han:a8"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-hpv",
+   "name": "Đau, đỏ, sưng tại chỗ",
+   "rate": "20–90%",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-hpv:a27"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-hpv",
+   "name": "Sốt",
+   "rate": "10–13%, tương tự nhóm giả dược",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-hpv:a27"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-hpv",
+   "name": "Phản vệ",
+   "rate": "Hiếm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-hpv:a28"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-hpv",
+   "name": "Ngất sau tiêm",
+   "rate": "Từng được báo cáo",
+   "onset": "Theo dõi 15 phút",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-hpv:a29"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-cum",
+   "name": "Đau, đỏ, sưng tại chỗ (vắc xin bất hoạt)",
+   "rate": "Hay gặp nhất",
+   "onset": "Kéo dài 1–2 ngày",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-cum:a23"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-cum",
+   "name": "Sốt, rét run, mệt, đau cơ (vắc xin bất hoạt)",
+   "rate": "Ít gặp hơn phản ứng tại chỗ",
+   "onset": "6–12 giờ sau tiêm, kéo dài 1–2 ngày",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-cum:a24"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-cum",
+   "name": "Ngạt mũi, chảy mũi (vắc xin sống xịt mũi)",
+   "rate": "56,7%",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-cum:a25"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-cum",
+   "name": "Hội chứng Guillain-Barré (vắc xin bất hoạt)",
+   "rate": "Nếu có thì không quá 1–2 ca trên một triệu người tiêm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-cum:a26"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-viem-gan-a",
+   "name": "Sốt, đỏ, sưng tại chỗ, phát ban",
+   "rate": "Được báo cáo nhiều nhất",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-viem-gan-a:a19"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-nao-mo-cau",
+   "name": "Đỏ tại chỗ, sốt, đau đầu (MenACWY)",
+   "rate": "Được báo cáo nhiều nhất",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-nao-mo-cau:a20"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-nao-mo-cau",
+   "name": "Đau, đỏ, sưng tại chỗ (Bexsero)",
+   "rate": "Đau 82–98%, đỏ 35–68%, sưng 26–47%",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-nao-mo-cau:a21"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-nao-mo-cau",
+   "name": "Sốt từ 38 °C (Bexsero cùng buổi với vắc xin thường quy)",
+   "rate": "69–79% trẻ nhỏ",
+   "onset": "Khi tiêm lúc 2, 4, 6 tháng",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-nao-mo-cau:a22"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-viem-nao-nhat-ban",
+   "name": "Sốt, tiêu chảy, cáu gắt, đau và đỏ tại chỗ (IXIARO)",
+   "rate": "Hay gặp ở trẻ em",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-viem-nao-nhat-ban:a20"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-viem-nao-nhat-ban",
+   "name": "Phản ứng tại chỗ (vắc xin sống giảm độc lực)",
+   "rate": "40–44% trẻ 9–23 tháng",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-viem-nao-nhat-ban:a21"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-sot-xuat-huyet-dengue",
+   "name": "Đau, đỏ tại chỗ (Qdenga)",
+   "rate": "Đau 50%, đỏ 27%",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-sot-xuat-huyet-dengue:a18"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-sot-xuat-huyet-dengue",
+   "name": "Đau đầu, đau cơ, sốt (Qdenga)",
+   "rate": "Đau đầu 35%, đau cơ 31%, sốt 11%",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-sot-xuat-huyet-dengue:a18"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-sot-xuat-huyet-dengue",
+   "name": "Phản vệ (Qdenga)",
+   "rate": "Đã có báo cáo",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-sot-xuat-huyet-dengue:a19"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-dai",
+   "name": "Phản ứng tại chỗ (vắc xin tế bào Vero)",
+   "rate": "Khoảng 7 trên 100 người tiêm",
+   "level": "LOCAL",
+   "c": [
+    "vac-xin-dai:a14"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-dai",
+   "name": "Biến chứng thần kinh (vắc xin nuôi cấy tế bào)",
+   "rate": "Rất hiếm, ít nhất năm ca trong hàng triệu người tiêm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-dai:a15"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-covid-19",
+   "name": "Cáu gắt, ngủ gà, ăn kém ở trẻ 6–23 tháng (Comirnaty)",
+   "rate": "Trên 60%, trên 40%, trên 30%",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-covid-19:a16"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-covid-19",
+   "name": "Đau tại chỗ, mệt, đau đầu ở trẻ 5–11 tuổi (Comirnaty)",
+   "rate": "Trên 80%, trên 50%, trên 30%",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-covid-19:a17"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-covid-19",
+   "name": "Viêm cơ tim, viêm màng ngoài tim (Comirnaty)",
+   "rate": "Nguy cơ tăng, nguồn không nêu tần suất ở câu này",
+   "onset": "Chủ yếu trong 14 ngày sau tiêm",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-covid-19:a18"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-rsv",
+   "name": "Phát ban (Beyfortus)",
+   "rate": "0,7%",
+   "onset": "Trong vòng 14 ngày sau tiêm",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-rsv:a18"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-rsv",
+   "name": "Quá mẫn nặng, phản vệ (Beyfortus)",
+   "rate": "Đã có báo cáo",
+   "level": "SERIOUS",
+   "c": [
+    "vac-xin-rsv:a19"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-ta",
+   "name": "Đau bụng, tiêu chảy, buồn nôn, nôn (Dukoral)",
+   "rate": "Tương tự nhóm giả dược",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-ta:a14"
+   ]
+  },
+  {
+   "vaccine": "vac-xin-thuong-han",
+   "name": "Tiêu chảy, nôn (vắc xin sống uống)",
+   "rate": "Tiêu chảy 1,2–3,9%, nôn 0,5–2,3%",
+   "level": "SYSTEMIC",
+   "c": [
+    "vac-xin-thuong-han:a14"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "slug": "hexaxim",
+   "name": "Hexaxim (Hexacima)",
+   "vaccine": "vac-xin-phoi-hop",
+   "group": "Vắc xin phối hợp có viêm gan B",
+   "type": "Phối hợp, ho gà vô bào",
+   "covers": "Bạch hầu, uốn ván, ho gà, viêm gan B, bại liệt, Hib",
+   "age": "Từ 6 tuần tuổi",
+   "doses": "2 liều cách nhau ít nhất 8 tuần hoặc 3 liều cách nhau ít nhất 4 tuần; nhắc sau ít nhất 6 tháng",
+   "market": "Có trong danh mục tiêm chủng dịch vụ",
+   "c": [
+    "vac-xin-phoi-hop:a12",
+    "vac-xin-phoi-hop:a13",
+    "vac-xin-phoi-hop:a16",
+    "vac-xin-phoi-hop:a2"
+   ]
+  },
+  {
+   "slug": "infanrix-hexa",
+   "name": "Infanrix hexa",
+   "vaccine": "vac-xin-phoi-hop",
+   "group": "Vắc xin phối hợp có viêm gan B",
+   "type": "Phối hợp, ho gà vô bào",
+   "covers": "Bạch hầu, uốn ván, ho gà, viêm gan B, bại liệt, Hib",
+   "age": "Từ 6 tuần tuổi",
+   "doses": "2 hoặc 3 liều cơ bản; nhắc sau ít nhất 6 tháng",
+   "market": "Có trong danh mục tiêm chủng dịch vụ",
+   "c": [
+    "vac-xin-phoi-hop:a14",
+    "vac-xin-phoi-hop:a15",
+    "vac-xin-phoi-hop:a16",
+    "vac-xin-phoi-hop:a2"
+   ]
+  },
+  {
+   "slug": "synflorix",
+   "name": "Synflorix",
+   "vaccine": "vac-xin-phe-cau",
+   "group": "Vắc xin phế cầu",
+   "type": "Liên hợp",
+   "covers": "10 typ phế cầu",
+   "age": "Từ 6 tuần đến 5 tuổi",
+   "doses": "Theo tuổi bắt đầu",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-phe-cau:a34"
+   ]
+  },
+  {
+   "slug": "prevenar-13",
+   "name": "Prevenar 13",
+   "vaccine": "vac-xin-phe-cau",
+   "group": "Vắc xin phế cầu",
+   "type": "Liên hợp",
+   "covers": "13 typ phế cầu",
+   "age": "Từ 6 tuần đến 17 tuổi",
+   "doses": "Trẻ chưa tiêm: 7–11 tháng 2 liều và thêm 1 liều trong năm thứ hai; 12–23 tháng 2 liều; 2–17 tuổi 1 liều",
+   "market": "Dùng trong Chương trình tiêm chủng mở rộng tại địa phương đang triển khai",
+   "c": [
+    "vac-xin-phe-cau:a32",
+    "vac-xin-phe-cau:a33",
+    "vac-xin-phe-cau:a4"
+   ]
+  },
+  {
+   "slug": "vaxneuvance",
+   "name": "Vaxneuvance",
+   "vaccine": "vac-xin-phe-cau",
+   "group": "Vắc xin phế cầu",
+   "type": "Liên hợp",
+   "covers": "15 typ phế cầu",
+   "age": "Từ 6 tuần đến dưới 18 tuổi",
+   "doses": "Theo tuổi bắt đầu",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-phe-cau:a35"
+   ]
+  },
+  {
+   "slug": "prevenar-20",
+   "name": "Prevenar 20",
+   "vaccine": "vac-xin-phe-cau",
+   "group": "Vắc xin phế cầu",
+   "type": "Liên hợp",
+   "covers": "20 typ phế cầu",
+   "age": "Từ 6 tuần đến dưới 18 tuổi",
+   "doses": "Theo tuổi bắt đầu",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-phe-cau:a36"
+   ]
+  },
+  {
+   "slug": "rotarix",
+   "name": "Rotarix",
+   "vaccine": "vac-xin-rota",
+   "group": "Vắc xin rota",
+   "type": "Sống, uống",
+   "covers": "Một chủng virus rota người",
+   "age": "Từ 6 tuần, xong trước 24 tuần tuổi",
+   "doses": "2 liều cách nhau ít nhất 4 tuần",
+   "market": "Có trong danh mục tiêm chủng mở rộng và dịch vụ",
+   "c": [
+    "vac-xin-rota:a24",
+    "vac-xin-rota:a2",
+    "vac-xin-rota:a4"
+   ]
+  },
+  {
+   "slug": "rotateq",
+   "name": "RotaTeq",
+   "vaccine": "vac-xin-rota",
+   "group": "Vắc xin rota",
+   "type": "Sống, uống",
+   "covers": "Năm chủng tái tổ hợp người – bò",
+   "age": "Liều đầu từ 6 đến 12 tuần, liều cuối muộn nhất 32 tuần tuổi",
+   "doses": "3 liều cách nhau ít nhất 4 tuần",
+   "market": "Có trong danh mục tiêm chủng dịch vụ",
+   "c": [
+    "vac-xin-rota:a26",
+    "vac-xin-rota:a2",
+    "vac-xin-rota:a4"
+   ]
+  },
+  {
+   "slug": "cervarix",
+   "name": "Cervarix",
+   "vaccine": "vac-xin-hpv",
+   "group": "Vắc xin HPV",
+   "type": "Tái tổ hợp",
+   "covers": "HPV typ 16 và 18",
+   "age": "Từ 9 tuổi",
+   "doses": "9–14 tuổi 2 liều cách nhau 5–13 tháng; từ 15 tuổi 3 liều",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-hpv:a17",
+    "vac-xin-hpv:a18"
+   ]
+  },
+  {
+   "slug": "gardasil-9",
+   "name": "Gardasil 9",
+   "vaccine": "vac-xin-hpv",
+   "group": "Vắc xin HPV",
+   "type": "Tái tổ hợp",
+   "covers": "9 typ HPV",
+   "age": "Từ 9 tuổi",
+   "doses": "9–14 tuổi 2 liều cách nhau 6–12 tháng hoặc 3 liều; từ 15 tuổi 3 liều",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-hpv:a15",
+    "vac-xin-hpv:a16"
+   ]
+  },
+  {
+   "slug": "menquadfi",
+   "name": "MenQuadfi",
+   "vaccine": "vac-xin-nao-mo-cau",
+   "group": "Vắc xin não mô cầu",
+   "type": "Liên hợp",
+   "covers": "Nhóm A, C, W, Y",
+   "age": "Từ 6 tuần tuổi",
+   "doses": "Bắt đầu trước 12 tháng tuổi 2 liều và 1 liều nhắc; từ 12 tháng tuổi 1 liều",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-nao-mo-cau:a15"
+   ]
+  },
+  {
+   "slug": "bexsero",
+   "name": "Bexsero",
+   "vaccine": "vac-xin-nao-mo-cau",
+   "group": "Vắc xin não mô cầu",
+   "type": "Tái tổ hợp",
+   "covers": "Nhóm B",
+   "age": "Từ 6 tuần tuổi",
+   "doses": "Từ 2 tuổi 2 liều cách nhau ít nhất 1 tháng; nhỏ hơn cần thêm liều",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-nao-mo-cau:a16",
+    "vac-xin-nao-mo-cau:a17"
+   ]
+  },
+  {
+   "slug": "trumenba",
+   "name": "Trumenba",
+   "vaccine": "vac-xin-nao-mo-cau",
+   "group": "Vắc xin não mô cầu",
+   "type": "Tái tổ hợp",
+   "covers": "Nhóm B",
+   "age": "Từ 10 tuổi",
+   "doses": "Theo lịch của chế phẩm",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-nao-mo-cau:a18"
+   ]
+  },
+  {
+   "slug": "qdenga",
+   "name": "Qdenga",
+   "vaccine": "vac-xin-sot-xuat-huyet-dengue",
+   "group": "Vắc xin sốt xuất huyết Dengue",
+   "type": "Sống giảm độc lực",
+   "covers": "Bốn typ virus Dengue",
+   "age": "Từ 4 tuổi",
+   "doses": "2 liều lúc 0 và 3 tháng",
+   "market": "Chưa xác định",
+   "note": "WHO khuyến cáo tuổi dưới là 6 tuổi trong chương trình tiêm chủng",
+   "c": [
+    "vac-xin-sot-xuat-huyet-dengue:a13",
+    "vac-xin-sot-xuat-huyet-dengue:a14"
+   ]
+  },
+  {
+   "slug": "hbvaxpro",
+   "name": "HBVAXPRO 5 microgam",
+   "vaccine": "vac-xin-viem-gan-b",
+   "group": "Vắc xin viêm gan B đơn giá",
+   "type": "Tái tổ hợp",
+   "covers": "Viêm gan B",
+   "age": "Từ lúc sinh đến 15 tuổi",
+   "doses": "Mỗi lần 0,5 ml, ít nhất ba lần",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-viem-gan-b:a32"
+   ]
+  },
+  {
+   "slug": "fluenz",
+   "name": "Fluenz",
+   "vaccine": "vac-xin-cum",
+   "group": "Vắc xin cúm",
+   "type": "Sống giảm độc lực, xịt mũi",
+   "covers": "Cúm mùa",
+   "age": "Từ 2 đến dưới 18 tuổi",
+   "doses": "0,2 ml, mỗi bên mũi 0,1 ml",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-cum:a22",
+    "vac-xin-cum:a1"
+   ]
+  },
+  {
+   "slug": "ixiaro",
+   "name": "IXIARO",
+   "vaccine": "vac-xin-viem-nao-nhat-ban",
+   "group": "Vắc xin viêm não Nhật Bản",
+   "type": "Bất hoạt, tế bào Vero",
+   "covers": "Viêm não Nhật Bản",
+   "age": "Từ 2 tháng tuổi",
+   "doses": "2 liều cách nhau 28 ngày; dưới 3 tuổi 0,25 ml, từ 3 tuổi 0,5 ml",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-viem-nao-nhat-ban:a15",
+    "vac-xin-viem-nao-nhat-ban:a14"
+   ]
+  },
+  {
+   "slug": "proquad",
+   "name": "ProQuad",
+   "vaccine": "vac-xin-thuy-dau",
+   "group": "Vắc xin có thủy đậu",
+   "type": "Phối hợp, sống giảm độc lực",
+   "covers": "Sởi, quai bị, rubella, thủy đậu",
+   "age": "Từ 12 tháng tuổi; từ 9 tháng trong tình huống đặc biệt",
+   "doses": "Tiêm lúc 9–12 tháng thì cần liều hai, cách ít nhất 3 tháng",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-thuy-dau:a31",
+    "vac-xin-thuy-dau:a32",
+    "vac-xin-thuy-dau:a2"
+   ]
+  },
+  {
+   "slug": "dukoral",
+   "name": "Dukoral",
+   "vaccine": "vac-xin-ta",
+   "group": "Vắc xin tả",
+   "type": "Uống, bất hoạt, có tiểu đơn vị B",
+   "covers": "Tả do nhóm huyết thanh O1",
+   "age": "Từ 2 tuổi",
+   "doses": "3 liều cho trẻ 2–5 tuổi, 2 liều từ 6 tuổi, cách nhau ít nhất một tuần",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-ta:a9",
+    "vac-xin-ta:a10",
+    "vac-xin-ta:a5",
+    "vac-xin-ta:a7"
+   ]
+  },
+  {
+   "slug": "comirnaty",
+   "name": "Comirnaty LP.8.1",
+   "vaccine": "vac-xin-covid-19",
+   "group": "Vắc xin COVID-19",
+   "type": "mRNA",
+   "covers": "COVID-19",
+   "age": "Từ 6 tháng tuổi",
+   "doses": "6 tháng đến 4 tuổi chưa tiêm: 2 liều 10 microgam cách nhau 8 tuần; 5–11 tuổi: một liều 10 microgam; từ 12 tuổi: một liều 30 microgam",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-covid-19:a10",
+    "vac-xin-covid-19:a11",
+    "vac-xin-covid-19:a9"
+   ]
+  },
+  {
+   "slug": "beyfortus",
+   "name": "Beyfortus (nirsevimab)",
+   "vaccine": "vac-xin-rsv",
+   "group": "Phòng RSV cho trẻ",
+   "type": "Kháng thể đơn dòng, không phải vắc xin",
+   "covers": "Bệnh do RSV",
+   "age": "Mùa RSV đầu tiên; đến 24 tháng tuổi nếu còn nguy cơ bệnh nặng",
+   "doses": "Mùa đầu một liều duy nhất: 50 mg cho trẻ dưới 5 kg, 100 mg từ 5 kg; mùa hai một liều 200 mg",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-rsv:a11",
+    "vac-xin-rsv:a12",
+    "vac-xin-rsv:a9"
+   ]
+  },
+  {
+   "slug": "abrysvo",
+   "name": "Abrysvo",
+   "vaccine": "vac-xin-rsv",
+   "group": "Phòng RSV cho trẻ",
+   "type": "Tái tổ hợp, tiêm cho mẹ",
+   "covers": "Bệnh do RSV ở trẻ nhỏ",
+   "age": "Mẹ mang thai từ tuần 24 đến 36",
+   "doses": "Một liều 0,5 ml",
+   "market": "Chưa xác định",
+   "c": [
+    "vac-xin-rsv:a13",
+    "vac-xin-rsv:a10"
+   ]
+  }
+ ],
+ "catalogue": {
+  "vaccines": [
+   {
+    "group": "Trong lịch tiêm chủng mở rộng",
+    "items": [
+     {
+      "slug": "vac-xin-bcg",
+      "prevents": [
+       "lao",
+       "benh-phong"
+      ]
+     },
+     {
+      "slug": "vac-xin-viem-gan-b",
+      "prevents": [
+       "viem-gan-b"
+      ]
+     },
+     {
+      "slug": "vac-xin-bach-hau-ho-ga-uon-van",
+      "prevents": [
+       "bach-hau",
+       "ho-ga",
+       "uon-van",
+       "uon-van-so-sinh"
+      ]
+     },
+     {
+      "slug": "vac-xin-phoi-hop",
+      "prevents": [
+       "bach-hau",
+       "ho-ga",
+       "uon-van",
+       "viem-gan-b",
+       "bai-liet",
+       "viem-mang-nao"
+      ]
+     },
+     {
+      "slug": "vac-xin-bai-liet",
+      "prevents": [
+       "bai-liet"
+      ]
+     },
+     {
+      "slug": "vac-xin-hib",
+      "prevents": [
+       "viem-mang-nao",
+       "viem-nap-thanh-quan-cap",
+       "viem-phoi"
+      ]
+     },
+     {
+      "slug": "vac-xin-rota",
+      "prevents": [
+       "nhiem-rotavirus",
+       "tieu-chay-cap"
+      ]
+     },
+     {
+      "slug": "vac-xin-phe-cau",
+      "prevents": [
+       "nhiem-phe-cau-xam-lan",
+       "viem-phoi",
+       "viem-tai-giua-cap",
+       "viem-mang-nao"
+      ]
+     },
+     {
+      "slug": "vac-xin-soi",
+      "prevents": [
+       "benh-soi"
+      ]
+     },
+     {
+      "slug": "vac-xin-soi-quai-bi-rubella",
+      "prevents": [
+       "benh-soi",
+       "quai-bi",
+       "rubella",
+       "hoi-chung-rubella-bam-sinh"
+      ]
+     },
+     {
+      "slug": "vac-xin-viem-nao-nhat-ban",
+      "prevents": [
+       "viem-nao"
+      ]
+     },
+     {
+      "slug": "vac-xin-hpv",
+      "prevents": []
+     }
+    ]
+   },
+   {
+    "group": "Vắc xin khác",
+    "items": [
+     {
+      "slug": "vac-xin-thuy-dau",
+      "prevents": [
+       "thuy-dau"
+      ]
+     },
+     {
+      "slug": "vac-xin-cum",
+      "prevents": [
+       "cum"
+      ]
+     },
+     {
+      "slug": "vac-xin-viem-gan-a",
+      "prevents": [
+       "viem-gan-a"
+      ]
+     },
+     {
+      "slug": "vac-xin-nao-mo-cau",
+      "prevents": [
+       "nhiem-nao-mo-cau",
+       "viem-mang-nao"
+      ]
+     },
+     {
+      "slug": "vac-xin-thuong-han",
+      "prevents": [
+       "thuong-han"
+      ]
+     },
+     {
+      "slug": "vac-xin-sot-xuat-huyet-dengue",
+      "prevents": [
+       "sot-xuat-huyet-dengue"
+      ]
+     },
+     {
+      "slug": "vac-xin-rsv",
+      "prevents": [
+       "nhiem-rsv"
+      ]
+     }
+    ]
+   },
+   {
+    "group": "Tiêm khi có dịch hoặc phơi nhiễm",
+    "items": [
+     {
+      "slug": "vac-xin-dai",
+      "prevents": [
+       "benh-dai"
+      ]
+     },
+     {
+      "slug": "vac-xin-ta",
+      "prevents": [
+       "ta"
+      ]
+     },
+     {
+      "slug": "vac-xin-covid-19",
+      "prevents": [
+       "covid-19"
+      ]
+     }
+    ]
+   }
+  ],
+  "topics": [
+   {
+    "group": "Kiến thức nền",
+    "items": [
+     {
+      "slug": "tiem-chung",
+      "about": []
+     },
+     {
+      "slug": "nguyen-ly-tiem-chung",
+      "about": []
+     },
+     {
+      "slug": "phan-loai-vac-xin",
+      "about": []
+     },
+     {
+      "slug": "phat-trien-va-giam-sat-vac-xin",
+      "about": []
+     }
+    ]
+   },
+   {
+    "group": "Lịch tiêm, tiêm bù, phối hợp",
+    "items": [
+     {
+      "slug": "tiem-chung-mo-rong-viet-nam",
+      "about": []
+     },
+     {
+      "slug": "tiem-chung-bu",
+      "about": []
+     },
+     {
+      "slug": "phoi-hop-vac-xin",
+      "about": []
+     },
+     {
+      "slug": "tiem-chung-sau-phoi-nhiem",
+      "about": [
+       "benh-soi",
+       "thuy-dau",
+       "viem-gan-a",
+       "viem-gan-b",
+       "uon-van",
+       "benh-dai",
+       "bach-hau"
+      ]
+     },
+     {
+      "slug": "tiem-chung-du-lich-chong-dich",
+      "about": []
+     }
+    ]
+   },
+   {
+    "group": "An toàn tiêm chủng",
+    "items": [
+     {
+      "slug": "sang-loc-truoc-tiem-chung",
+      "about": []
+     },
+     {
+      "slug": "chong-chi-dinh-tiem-chung",
+      "about": []
+     },
+     {
+      "slug": "phan-ung-sau-tiem-chung",
+      "about": [
+       "phan-ve"
+      ]
+     },
+     {
+      "slug": "bien-co-bat-loi-sau-tiem-chung",
+      "about": [
+       "phan-ve"
+      ]
+     }
+    ]
+   },
+   {
+    "group": "Nhóm trẻ đặc biệt",
+    "items": [
+     {
+      "slug": "tiem-chung-tre-sinh-non",
+      "about": [
+       "benh-vong-mac-tre-de-non",
+       "con-ngung-tho-o-tre-de-non"
+      ]
+     },
+     {
+      "slug": "tiem-chung-suy-giam-mien-dich-bam-sinh",
+      "about": [
+       "suy-giam-mien-dich-bam-sinh"
+      ]
+     },
+     {
+      "slug": "tiem-chung-tre-nhiem-hiv",
+      "about": [
+       "nhiem-hiv-o-tre-em"
+      ]
+     },
+     {
+      "slug": "tiem-chung-tre-ung-thu",
+      "about": [
+       "bach-cau-cap-lympho",
+       "bach-cau-cap-dong-tuy"
+      ]
+     },
+     {
+      "slug": "tiem-chung-sau-ghep",
+      "about": [
+       "ghep-te-bao-goc-tao-mau",
+       "ghep-gan",
+       "ghep-than",
+       "benh-ghep-chong-chu"
+      ]
+     },
+     {
+      "slug": "tiem-chung-uc-che-mien-dich",
+      "about": [
+       "hoi-chung-than-hu"
+      ]
+     },
+     {
+      "slug": "tiem-chung-benh-man-tinh",
+      "about": [
+       "benh-than-man",
+       "benh-hong-cau-hinh-liem"
+      ]
+     },
+     {
+      "slug": "tiem-chung-benh-than-kinh",
+      "about": [
+       "dong-kinh",
+       "bai-nao",
+       "co-giat-do-sot"
+      ]
+     },
+     {
+      "slug": "tiem-chung-tre-di-ung",
+      "about": []
+     },
+     {
+      "slug": "tiem-chung-tien-su-phan-ung",
+      "about": [
+       "phan-ve"
+      ]
+     },
+     {
+      "slug": "tiem-chung-truoc-phau-thuat",
+      "about": []
+     }
+    ]
+   },
+   {
+    "group": "Thực hành và tư vấn",
+    "items": [
+     {
+      "slug": "ky-thuat-tiem-bao-quan-vac-xin",
+      "about": []
+     },
+     {
+      "slug": "tu-van-tiem-chung",
+      "about": []
+     }
+    ]
+   }
+  ]
+ }
+}

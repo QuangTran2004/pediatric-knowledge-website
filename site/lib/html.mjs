@@ -5,8 +5,8 @@ export const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "
 export const cls = (...c) => c.filter(Boolean).join(" ");
 /** Exact words of the Owner. Never changed, translated, shortened or removed. */
 export const DEDICATION = "Dành tặng em yêu ĐTL 🖤";
-/** The six ways in, always in sight; the rest one click away. */
-export const NAV = [["/chuyen-khoa/", "Chuyên khoa"], ["/benh/", "Bệnh học"], ["/thuoc/", "Thuốc"], ["/luu-do/", "Phác đồ"], ["/huong-dan/", "Hướng dẫn"], ["/cong-cu/", "Công cụ"]];
+/** The seven ways in, always in sight; the rest one click away. */
+export const NAV = [["/chuyen-khoa/", "Chuyên khoa"], ["/benh/", "Bệnh học"], ["/thuoc/", "Thuốc"], ["/luu-do/", "Phác đồ"], ["/tiem-chung/", "Tiêm chủng"], ["/huong-dan/", "Hướng dẫn"], ["/cong-cu/", "Công cụ"]];
 export const MORE = [["/cap-cuu/", "Cấp cứu"], ["/trieu-chung/", "Triệu chứng"], ["/tieu-chuan/", "Tiêu chuẩn chẩn đoán"], ["/so-sanh/", "So sánh hướng dẫn"], ["/xet-nghiem/", "Xét nghiệm"], ["/hinh-anh/", "Hình ảnh"], ["/benh-hiem/", "Bệnh hiếm"], ["/tai-lieu/", "Tài liệu tham khảo"], ["/thuat-ngu/", "Từ điển thuật ngữ"], ["/da-luu/", "Đã lưu, đã xem"], ["/gioi-thieu/", "Giới thiệu"]];
 export const day = (d) => (!d ? "" : /^\d{4}-\d{2}(-\d{2})?$/.test(d) ? d.split("-").reverse().join("/") : d);
 export const int = (n) => new Intl.NumberFormat("vi-VN").format(n);
@@ -20,7 +20,7 @@ export function makeSite(data, o) {
   const out = (href, label, c = "") => (/^https?:\/\//.test(href ?? "") ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer"${c ? ` class="${c}"` : ""}>${label}</a>` : "");
   const searchBox = (big) => `<form class="search" role="search" action="${url("/tim-kiem/")}" data-suggest><input class="input" type="search" name="q" autocomplete="off" spellcheck="false" aria-label="Tìm bệnh, thuốc, triệu chứng, hướng dẫn, PMID hoặc DOI" placeholder="${big ? "Tìm bệnh, thuốc, triệu chứng, phác đồ…" : "Tìm bệnh, thuốc, triệu chứng…"}"${big ? " autofocus" : ""}><button class="btn btn-main">Tìm</button></form>`;
   /** body is ready HTML; title and description are text. */
-  function page({ path, title, description, body, script, wide, hero, noindex, reader }) {
+  function page({ path, title, description, body, script, wide, hero, noindex, refresh, reader }) {
     const here = [...NAV, ...MORE].filter(([h]) => path.startsWith(h)).map(([h]) => h)[0] ?? (/^\/chu-de\//.test(path) ? "/benh/" : /^\/dau-hieu\//.test(path) ? "/trieu-chung/" : null), list = (xs) => xs.map(([h, l]) => a(h, l, h === here ? ' aria-current="page"' : "")).join("");
     const full = path === "/" ? "PEDIATRIC KNOWLEDGE: tra cứu Nhi khoa có nguồn" : `${title} | PEDIATRIC KNOWLEDGE`;
     return `<!doctype html>
@@ -29,7 +29,7 @@ export function makeSite(data, o) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>${esc(full)}</title><meta name="description" content="${esc(description ?? title)}">${noindex ? '<meta name="robots" content="noindex">' : ""}
+<title>${esc(full)}</title><meta name="description" content="${esc(description ?? title)}">${noindex ? '<meta name="robots" content="noindex">' : ""}${refresh ? `<meta http-equiv="refresh" content="0; url=${esc(url(refresh))}">` : ""}
 ${o.origin ? `<link rel="canonical" href="${esc(o.origin + url(path))}">` : ""}<link rel="icon" href="${url("/assets/icon.svg")}" type="image/svg+xml">
 <link rel="stylesheet" href="${url(`/assets/${o.css}`)}"><script type="module" src="${url(`/assets/${o.js}`)}"></script>${reader ? `<script type="module" src="${url(`/assets/${o.reader}`)}"></script>` : ""}${script ? `<script type="module" src="${url(`/assets/${o.tools}`)}"></script>` : ""}<script src="${url(`/assets/${o.pre}`)}"></script>
 </head>
@@ -50,7 +50,7 @@ ${body}
 
   const L = data.labels;
   const validity = (d) => (!d.validity || !L.validity[d.validity] ? "" : `<span class="badge ${d.validity === "CURRENT" ? "badge-ok" : d.validity === "PARTLY_SUPERSEDED" ? "badge-watch" : d.validity === "UNKNOWN" ? "" : "badge-alert"}"${d.validity_basis ? ` title="${esc(d.validity_basis)}"` : ""}>${L.validity[d.validity]}</span>`);
-  const kindOf = (d) => `<span class="badge ${d.class === "MOH_NATIONAL" ? "badge-accent" : ""}">${esc(["MOH_NATIONAL", "NATIONAL_CONSENSUS", "HOSPITAL_PROTOCOL", "UNIVERSITY_TEACHING", "INTL_GUIDELINE", "EXPERT_OPINION", "TRIAL_REGISTRY"].includes(d.class) ? L.source_class[d.class] : (L.doc_type[d.type] ?? d.type))}</span>`;
+  const kindOf = (d) => `<span class="badge ${d.class === "MOH_NATIONAL" ? "badge-accent" : ""}">${esc(d.kind_vi ?? (["MOH_NATIONAL", "NATIONAL_CONSENSUS", "HOSPITAL_PROTOCOL", "UNIVERSITY_TEACHING", "INTL_GUIDELINE", "EXPERT_OPINION", "TRIAL_REGISTRY"].includes(d.class) ? L.source_class[d.class] : (L.doc_type[d.type] ?? d.type)))}</span>`;
   const issuer = (d) => d.issuer ?? d.journal ?? "Nguồn";
   /** Where a statement comes from: issuer, number, year, page, validity. */
   const source = (id, page) => { const d = data.doc.get(id); if (!d) return ""; return `<span class="src">${a(docPath(data, d, page), `${esc(issuer(d))}${d.number ? ` ${esc(d.number)}` : ""}${d.year ? `, ${d.year}` : ""}`)}${page ? `<span class="muted">trang ${page}</span>` : ""}${d.country ? `<span class="muted">${esc(L.country[d.country] ?? d.country)}</span>` : ""}${kindOf(d)}${validity(d)}</span>`; };

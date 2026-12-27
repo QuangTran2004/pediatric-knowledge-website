@@ -101,6 +101,22 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "nhiem-phe-cau-xam-lan:f6",
+   "section": "labs",
+   "text": "CRP, procalcitonin giúp phân tầng nguy cơ, không cho biết vi khuẩn",
+   "doc": "pmid-29261971",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-phe-cau-xam-lan:f7",
+   "section": "labs",
+   "text": "Tìm phế cầu bằng cấy máu, đờm",
+   "doc": "pmid-29261971",
+   "locator": "Evaluation",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "nhiem-phe-cau-xam-lan:a6",
    "section": "labs",
    "text": "Ở trẻ em, xét nghiệm kháng nguyên phế cầu trong nước tiểu kém tin cậy vì 21–54% trẻ mang vi khuẩn ở mũi họng cho kết quả dương tính giả.",
@@ -204,6 +220,14 @@
    "text": "Kháng sinh và hỗ trợ, gồm thở máy khi cần.",
    "doc": "pmid-29261971",
    "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "nhiem-phe-cau-xam-lan:f5",
+   "section": "workup",
+   "text": "Thở nhanh, thiếu oxy hoặc sốt: cần thăm dò thêm",
+   "doc": "pmid-29261971",
+   "locator": "History and Physical",
    "status": "SOURCE_CHECKED"
   }
  ],
@@ -471,7 +495,61 @@
      ]
     }
    ]
+  },
+  {
+   "id": "chan-doan",
+   "kind": "DIAGNOSIS",
+   "title": "Nghi nhiễm phế cầu xâm lấn",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Sốt, khó thở, ho, đau ngực kiểu màng phổi",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a4"
+     ]
+    },
+    {
+     "t": "Thở nhanh, thiếu oxy hoặc sốt: cần thăm dò thêm",
+     "c": [
+      "nhiem-phe-cau-xam-lan:f5"
+     ]
+    },
+    {
+     "t": "Loại trừ viêm phổi do virus, gồm cả cúm",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a7"
+     ]
+    },
+    {
+     "t": "CRP, procalcitonin giúp phân tầng nguy cơ, không cho biết vi khuẩn",
+     "c": [
+      "nhiem-phe-cau-xam-lan:f6"
+     ]
+    },
+    {
+     "t": "Tìm phế cầu bằng cấy máu, đờm",
+     "c": [
+      "nhiem-phe-cau-xam-lan:f7"
+     ],
+     "list": [
+      {
+       "t": "Kháng nguyên phế cầu trong nước tiểu kém tin cậy ở trẻ em",
+       "c": [
+        "nhiem-phe-cau-xam-lan:a6"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tìm biến chứng viêm xương chũm, viêm mê nhĩ",
+     "c": [
+      "nhiem-phe-cau-xam-lan:a11"
+     ],
+     "tone": "alert"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

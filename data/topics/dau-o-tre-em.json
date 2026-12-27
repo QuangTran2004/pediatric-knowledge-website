@@ -368,6 +368,96 @@
    "doc": "rch-acute-pain-management",
    "locator": "Acute pain management › Key points",
    "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f20",
+   "section": "etiology",
+   "text": "Tổn thương mô: chấn thương, viêm, sau mổ",
+   "doc": "pmid-42794201",
+   "locator": "1. Introduction",
+   "quote": "The most common pain mechanism in children is nociceptive pain involving tissue injury, as seen in musculoskeletal injuries, inflammatory disorders, dental conditions, and postoperative states.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f21",
+   "section": "etiology",
+   "text": "Tổn thương dây thần kinh: sau mổ, hóa trị, đái tháo đường",
+   "doc": "pmid-42794201",
+   "locator": "1. Introduction",
+   "quote": "In children experiencing diabetic peripheral neuropathy, chemotherapy-induced peripheral neuropathy, traumatic or surgical nerve injury, or complex regional pain syndrome type II (CRPS II), a mechanistic diagnosis of neuropathic pain is postulated [3,4].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f22",
+   "section": "etiology",
+   "text": "Đau bụng chức năng, đau đầu mạn tính, đau xơ cơ thiếu niên",
+   "doc": "pmid-42794201",
+   "locator": "1. Introduction",
+   "quote": "Finally, in functional abdominal pain disorders, juvenile fibromyalgia, chronic primary headache, and complex regional pain syndrome type I (CRPS I), a nociplastic pain mechanism is implicated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f27",
+   "section": "etiology",
+   "text": "Đau thần kinh",
+   "doc": "pmid-42794201",
+   "locator": "1. Introduction",
+   "quote": "In children experiencing diabetic peripheral neuropathy, chemotherapy-induced peripheral neuropathy, traumatic or surgical nerve injury, or complex regional pain syndrome type II (CRPS II), a mechanistic diagnosis of neuropathic pain is postulated [3,4].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f28",
+   "section": "etiology",
+   "text": "Đau do rối loạn xử lý tín hiệu đau (nociplastic)",
+   "doc": "pmid-42794201",
+   "locator": "1. Introduction",
+   "quote": "Finally, in functional abdominal pain disorders, juvenile fibromyalgia, chronic primary headache, and complex regional pain syndrome type I (CRPS I), a nociplastic pain mechanism is implicated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f23",
+   "section": "pathophysiology",
+   "text": "Kích hoạt thụ thể đau ở ngoại vi",
+   "doc": "pmid-42794201",
+   "locator": "4. Nociceptive Pain Phenotype",
+   "quote": "Nociceptive pain is the most prevalent pain phenotype in the pediatric population, arising from the activation of peripheral nociceptors in response to actual or threatened tissue injury and subsequent inflammation.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f24",
+   "section": "pathophysiology",
+   "text": "Tăng nhạy cảm ở tủy sống và vỏ não",
+   "doc": "pmid-42794201",
+   "locator": "6. Neuropathic Pain Phenotype",
+   "quote": "Crucially, pediatric neuropathic pain is rarely a purely isolated biological phenomenon; it is sustained by an intricate interplay between peripheral nerve injury, spinal/cortical central sensitization, and prominent psychosocial factors.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f25",
+   "section": "pathophysiology",
+   "text": "Xử lý tín hiệu đau bị thay đổi, không thấy tổn thương mô",
+   "doc": "pmid-42794201",
+   "locator": "7. Pharmacologic Treatment of Nociplastic Pain",
+   "quote": "Under nociplastic conditions—where pain arises from altered nociceptive processing and central sensitization without objective evidence of actual or threatened tissue damage or somatosensory lesions—pharmacotherapy must be conceptualized as an adjunct rather than a primary treatment modality [61,62,63].",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "dau-o-tre-em:f26",
+   "section": "pathophysiology",
+   "text": "Đau cảm thụ, thường gặp nhất",
+   "doc": "pmid-42794201",
+   "locator": "4. Nociceptive Pain Phenotype",
+   "quote": "Nociceptive pain is the most prevalent pain phenotype in the pediatric population, arising from the activation of peripheral nociceptors in response to actual or threatened tissue injury and subsequent inflammation.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
   }
  ],
  "article": {
@@ -704,7 +794,120 @@
      ]
     }
    ]
+  },
+  {
+   "id": "co-che",
+   "kind": "MECHANISM",
+   "title": "Ba cơ chế đau ở trẻ em",
+   "for": "Trẻ em",
+   "updated": "2026-12-26",
+   "nodes": [
+    {
+     "id": "a",
+     "role": "cause",
+     "t": "Tổn thương mô: chấn thương, viêm, sau mổ",
+     "c": [
+      "dau-o-tre-em:f20"
+     ]
+    },
+    {
+     "id": "b",
+     "role": "cause",
+     "t": "Tổn thương dây thần kinh: sau mổ, hóa trị, đái tháo đường",
+     "c": [
+      "dau-o-tre-em:f21"
+     ]
+    },
+    {
+     "id": "c",
+     "role": "cause",
+     "t": "Đau bụng chức năng, đau đầu mạn tính, đau xơ cơ thiếu niên",
+     "c": [
+      "dau-o-tre-em:f22"
+     ]
+    },
+    {
+     "id": "d",
+     "role": "cell",
+     "t": "Kích hoạt thụ thể đau ở ngoại vi",
+     "c": [
+      "dau-o-tre-em:f23"
+     ]
+    },
+    {
+     "id": "e",
+     "role": "cell",
+     "t": "Tăng nhạy cảm ở tủy sống và vỏ não",
+     "c": [
+      "dau-o-tre-em:f24"
+     ]
+    },
+    {
+     "id": "f",
+     "role": "cell",
+     "t": "Xử lý tín hiệu đau bị thay đổi, không thấy tổn thương mô",
+     "c": [
+      "dau-o-tre-em:f25"
+     ]
+    },
+    {
+     "id": "g",
+     "role": "sign",
+     "t": "Đau cảm thụ, thường gặp nhất",
+     "c": [
+      "dau-o-tre-em:f26"
+     ]
+    },
+    {
+     "id": "h",
+     "role": "sign",
+     "t": "Đau thần kinh",
+     "c": [
+      "dau-o-tre-em:f27"
+     ]
+    },
+    {
+     "id": "i",
+     "role": "sign",
+     "t": "Đau do rối loạn xử lý tín hiệu đau (nociplastic)",
+     "c": [
+      "dau-o-tre-em:f28"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "from": "a",
+     "to": "d",
+     "how": "lead"
+    },
+    {
+     "from": "d",
+     "to": "g",
+     "how": "lead"
+    },
+    {
+     "from": "b",
+     "to": "e",
+     "how": "lead"
+    },
+    {
+     "from": "e",
+     "to": "h",
+     "how": "lead"
+    },
+    {
+     "from": "c",
+     "to": "f",
+     "how": "lead"
+    },
+    {
+     "from": "f",
+     "to": "i",
+     "how": "lead"
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

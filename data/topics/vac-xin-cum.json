@@ -1,0 +1,435 @@
+{
+ "slug": "vac-xin-cum",
+ "kind": "VACCINE",
+ "name_vi": "Vắc xin cúm mùa",
+ "name_en": "Seasonal influenza vaccines",
+ "synonyms_vi": [
+  "vắc xin cúm",
+  "tiêm phòng cúm"
+ ],
+ "lay_vi": [
+  "Influvac",
+  "Vaxigrip",
+  "Ivacflu-S"
+ ],
+ "synonyms_en": [
+  "flu vaccine",
+  "influenza vaccine"
+ ],
+ "abbreviations": [
+  "IIV",
+  "LAIV"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung",
+  "truyen-nhiem-nhi"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "vac-xin-cum:a9",
+   "section": "vax_program",
+   "text": "Cúm không thuộc danh mục tiêm thường xuyên của Chương trình mở rộng, nhưng có trong danh mục tiêm chủng chống dịch.",
+   "doc": "tt-byt-13-2026",
+   "locator": "Thông tư 13/2026/TT-BYT quy định về hoạt động tiêm chủng do Bộ trưởng Bộ Y tế ban hành",
+   "quote": "Danh mục bệnh phải sử dụng vắc xin, sinh phẩm bắt buộc trong tiêm chủng chống dịch 1. […] Bệnh bạch hầu. […] Bệnh bại liệt. […] Bệnh ho gà. […] Bệnh rubella. […] Bệnh sởi. […] Bệnh tả. […] Bệnh viêm não Nhật Bản. […] Bệnh dại. […] Bệnh cúm. […] Bệnh COVID-19.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a7",
+   "section": "vax_indication",
+   "text": "WHO: có thể cân nhắc đưa trẻ em vào nhóm ưu tiên, tùy gánh nặng bệnh và nguồn lực.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 15 · 2 COVID-19",
+   "page": 15,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a16",
+   "section": "vax_precaution",
+   "text": "Dị ứng trứng: WHO cho phép tiêm vắc xin nuôi trên trứng, theo dõi ít nhất 15 phút tại nơi có thể xử trí dị ứng.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 15 · 2 COVID-19",
+   "page": 15,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a17",
+   "section": "vax_precaution",
+   "text": "WHO không khuyến cáo vắc xin sống xịt mũi cho trẻ dưới 2 tuổi.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 15 · 2 COVID-19",
+   "page": 15,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a12",
+   "section": "vax_schedule",
+   "text": "WHO: tiêm trước khi mùa cúm bắt đầu; vùng nhiệt đới thì trước đợt cao điểm chính.",
+   "doc": "who-immunization-table-2",
+   "locator": "tr. 15 · 2 COVID-19",
+   "page": 15,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a15",
+   "section": "vax_contraindication",
+   "text": "Phản vệ sau một liều vắc xin cúm trước, hoặc với một thành phần của vắc xin (trừ trứng).",
+   "warning": true,
+   "doc": "cdc-schedule-contraindications",
+   "locator": "Child Immunization Schedule Appendix › Appendix – Guide to Contraindications and Precautions to Commonly Used Vaccines › COVID-19 and influenza Vaccines",
+   "quote": "Influenza, egg-based, inactivated injectable (IIV3) | Contraindicated or Not Recommended1: Severe allergic reaction (e.g., anaphylaxis) after previous dose of any influenza vaccine (i.e., any egg-based IIV, ccIIV, RIV, or LAIV of any valency) Severe allergic reaction (e.g., anaphylaxis) to any vaccine component4 (excluding egg)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a21",
+   "section": "vax_interval",
+   "text": "Mức tối thiểu theo CDC: vắc xin bất hoạt từ 6 tháng tuổi, vắc xin sống xịt mũi từ 2 tuổi, hai liều trong mùa đầu cách nhau 4 tuần.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status › TABLE 3-1. Types of Vaccines › TABLE 3-2. Recommended and minimum ages and intervals between vaccine doses (a), (b), (c), (d)",
+   "quote": "Vaccine and dose number: Influenza, inactivated(o) | Recommended age for this dose: ≥6 months | Minimum age for this dose: 6 months(p) | Recommended interval to next dose: 4 weeks | Minimum interval to next dose: 4 weeks […] Vaccine and dose number: LAIV(o) | Recommended age for this dose: 2-49 years(r) | Minimum age for this dose: 2 years | Recommended interval to next dose: 4 weeks | Minimum interval to next dose: 4 weeks",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a18",
+   "section": "vax_serious",
+   "text": "Vắc xin cúm bất hoạt tiêm cùng lúc với PCV13 từng liên quan với thêm khoảng 1 ca co giật do sốt trên 2200 trẻ ở nhóm 16 tháng tuổi; CDC vẫn khuyến cáo tiêm cùng lúc.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Simultaneous administration",
+   "quote": "The risk for febrile seizures peaked in children aged 16 months and were more common when the 2 vaccines were given during the same health-care visit. […] In this group, about one additional febrile seizure occurred among every 2,200 children vaccinated. […] After assessing benefits and risks, ACIP continues to recommend IIV and PCV13 be given concomitantly if both are recommended 25 26 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a27",
+   "section": "vax_contraindication",
+   "text": "Vắc xin sống không dùng cho trẻ đang điều trị bằng salicylat.",
+   "warning": true,
+   "doc": "ema-fluenz",
+   "locator": "tr. 3 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.3 Contraindications",
+   "page": 3,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a28",
+   "section": "vax_precaution",
+   "text": "Vắc xin sống không dùng cho trẻ hen nặng hoặc đang khò khè.",
+   "warning": true,
+   "doc": "ema-fluenz",
+   "locator": "tr. 4 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.4 Special warnings and precautions for use",
+   "page": 4,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a30",
+   "section": "vax_precaution",
+   "text": "Trẻ dưới 2 tuổi dùng vắc xin sống bị khò khè và nhập viện nhiều hơn, nên không dùng.",
+   "warning": true,
+   "doc": "ema-fluenz",
+   "locator": "tr. 3 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.2 Posology and method of administration",
+   "page": 3,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a22",
+   "section": "vax_products",
+   "text": "Fluenz (sống, xịt mũi), theo EMA: từ 2 đến dưới 18 tuổi, 0,2 ml, mỗi bên mũi 0,1 ml.",
+   "doc": "ema-fluenz",
+   "locator": "tr. 3 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.2 Posology and method of administration",
+   "page": 3,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a25",
+   "section": "vax_reaction",
+   "text": "Vắc xin sống: ngạt mũi, chảy mũi gặp ở 56,7%.",
+   "doc": "ema-fluenz",
+   "locator": "tr. 5 · ANNEX I SUMMARY OF PRODUCT CHARACTERISTICS › 4. CLINICAL PARTICULARS › 4.8 Undesirable effects",
+   "page": 5,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a19",
+   "section": "vax_coadmin",
+   "text": "Vắc xin bất hoạt tiêm cùng ngày hoặc cách bất kỳ khoảng nào với vắc xin khác, ở vị trí khác nhau.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccination Schedule",
+   "quote": "Both IIV and RIV may be administered on the same day or any time before or after other inactivated vaccines or live vaccines. […] If given on the same day with other injectable vaccines, the vaccines should be administered at separate anatomic sites.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a20",
+   "section": "vax_coadmin",
+   "text": "Vắc xin sống xịt mũi không dùng cùng ngày thì cách vắc xin sống khác ít nhất 4 tuần.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccination Schedule",
+   "quote": "If LAIV is not administered on the same day with other live vaccines, then at least 4 weeks should separate administration of LAIV and other live vaccines.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a2",
+   "section": "vax_composition",
+   "text": "Vắc xin ba thành phần gồm hai chủng cúm A (H1N1, H3N2) và một chủng cúm B.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Influenza Vaccines › Influenza Vaccines",
+   "quote": "Trivalent vaccine contains three inactivated viruses: type A(H1N1), type A(H3N2), and type B.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a3",
+   "section": "vax_composition",
+   "text": "Thành phần được rà soát và cập nhật mỗi năm vì virus cúm thay đổi liên tục.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Influenza Vaccines › Influenza Vaccines",
+   "quote": "Vaccine composition is reviewed and updated each year since the influenza virus is constantly changing",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a4",
+   "section": "vax_composition",
+   "text": "Vắc xin nuôi trên trứng còn ít protein trứng.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Influenza Vaccines › Influenza Vaccine Characteristics › Inactivated Influenza Vaccines (IIV)",
+   "quote": "The final products from egg-based IIV contain residual egg protein.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a13",
+   "section": "vax_dose",
+   "text": "Vắc xin bất hoạt tiêm bắp.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccination Schedule",
+   "quote": "IIV and RIV should be administered by intramuscular injection.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a14",
+   "section": "vax_dose",
+   "text": "Vắc xin sống xịt mũi.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Influenza Vaccines › Influenza Vaccine Characteristics › Live, Attenuated Influenza Vaccine (LAIV)",
+   "quote": "LAIV is administered intranasally.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a5",
+   "section": "vax_efficacy",
+   "text": "Khi chủng vắc xin giống chủng lưu hành, vắc xin giảm 40–60% nguy cơ mắc cúm.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccine Efficacy",
+   "quote": "Vaccination is effective in reducing the risk of influenza illness by 40% to 60% in the overall population when vaccine strains and circulating viruses are similar.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a6",
+   "section": "vax_efficacy",
+   "text": "Miễn dịch kéo dài dưới một năm.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccine Efficacy",
+   "quote": "For practical purposes, the duration of immunity following influenza vaccination is less than one year because of vaccine-induced antibody waning and antigenic drift of circulating influenza viruses.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a8",
+   "section": "vax_indication",
+   "text": "CDC: tiêm cho trẻ từ 6 tháng tuổi trở lên mỗi mùa cúm.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccination Schedule",
+   "quote": "1 dose each influenza season for persons age 9 years or older 1 or 2 doses each influenza season for children age 6 months through 8 years",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a29",
+   "section": "vax_precaution",
+   "text": "Hội chứng Guillain-Barré trong vòng 6 tuần sau một lần tiêm cúm trước là lý do thận trọng.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Contraindications and Precautions to Vaccination › Inactivated Influenza Vaccine (IIV) and Recombinant Influenza Vaccine (RIV)",
+   "quote": "History of Guillain-Barré syndrome within 6 weeks of receipt of influenza vaccine is a precaution to vaccination for all influenza vaccines licensed in the United States.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a23",
+   "section": "vax_reaction",
+   "text": "Vắc xin bất hoạt: đau, đỏ, sưng tại chỗ là hay gặp nhất, thường kéo dài 1–2 ngày.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccine Safety › Inactivated Influenza Vaccine (IIV)",
+   "quote": "Local reactions are the most common adverse reactions following vaccination with IIV. […] These include soreness, redness, tenderness, or swelling at the injection site. […] These reactions are transient, generally lasting 1 to 2 days.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a24",
+   "section": "vax_reaction",
+   "text": "Sốt, rét run, mệt, đau cơ ít gặp hơn, thường xuất hiện 6–12 giờ sau tiêm và kéo dài 1–2 ngày.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccine Safety › Inactivated Influenza Vaccine (IIV)",
+   "quote": "Nonspecific systemic symptoms, including fever, chills, malaise, and myalgia, occur less often. […] Symptoms usually occur within 6 to 12 hours of IIV vaccination and last 1 to 2 days.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a10",
+   "section": "vax_schedule",
+   "text": "Từ 6 tháng đến 8 tuổi, chưa có ít nhất 2 liều trước đây: 2 liều cách nhau ít nhất 4 tuần.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccination Schedule",
+   "quote": "Children age 6 months through 8 years who do not have documentation showing receipt of 2 or more doses of any influenza vaccine prior to July 1 should receive 2 doses of a licensed age-appropriate vaccine. […] This 2-dose series should be administered at least 4 weeks apart.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a11",
+   "section": "vax_schedule",
+   "text": "Từ 9 tuổi: 1 liều mỗi mùa.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccination Schedule and Use › Influenza Vaccination Schedule",
+   "quote": "Persons age 9 years or older should receive 1 dose of a licensed age-appropriate vaccine each influenza season.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a26",
+   "section": "vax_serious",
+   "text": "Nếu vắc xin bất hoạt có làm tăng nguy cơ hội chứng Guillain-Barré thì không quá 1–2 ca trên một triệu người tiêm.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccine Safety › Inactivated Influenza Vaccine (IIV)",
+   "quote": "If there is a risk of GBS from IIV, it would be no more than 1 to 2 cases per million people vaccinated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a31",
+   "section": "vax_storage",
+   "text": "Bảo quản ở 2–8 °C.",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Vaccine Storage and Handling",
+   "quote": "Influenza vaccines (IIV, RIV and LAIV) should be maintained at refrigerator temperature between 2°C and 8°C (36°F and 46°F).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "vac-xin-cum:a1",
+   "section": "vax_type",
+   "text": "Có vắc xin bất hoạt (IIV), vắc xin sống giảm độc lực (LAIV) và vắc xin tái tổ hợp (RIV).",
+   "doc": "cdc-pinkbook-influenza",
+   "locator": "Chapter 12: Influenza › Influenza Vaccines › Influenza Vaccines",
+   "quote": "Three types of influenza vaccine are available in the United States: inactivated influenza vaccine (IIV); live, attenuated influenza vaccine (LAIV); and recombinant influenza vaccine (RIV).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_type": [
+   [
+    "vac-xin-cum:a1"
+   ]
+  ],
+  "vax_composition": [
+   [
+    "vac-xin-cum:a2",
+    "vac-xin-cum:a3",
+    "vac-xin-cum:a4"
+   ]
+  ],
+  "vax_efficacy": [
+   [
+    "vac-xin-cum:a5",
+    "vac-xin-cum:a6"
+   ]
+  ],
+  "vax_indication": [
+   [
+    "vac-xin-cum:a7",
+    "vac-xin-cum:a8"
+   ]
+  ],
+  "vax_program": [
+   [
+    "vac-xin-cum:a9"
+   ]
+  ],
+  "vax_schedule": [
+   [
+    "vac-xin-cum:a10",
+    "vac-xin-cum:a11",
+    "vac-xin-cum:a12"
+   ]
+  ],
+  "vax_dose": [
+   [
+    "vac-xin-cum:a13",
+    "vac-xin-cum:a14"
+   ]
+  ],
+  "vax_contraindication": [
+   [
+    "vac-xin-cum:a15"
+   ],
+   [
+    "vac-xin-cum:a27"
+   ]
+  ],
+  "vax_precaution": [
+   [
+    "vac-xin-cum:a16",
+    "vac-xin-cum:a17"
+   ],
+   [
+    "vac-xin-cum:a28",
+    "vac-xin-cum:a29",
+    "vac-xin-cum:a30"
+   ]
+  ],
+  "vax_serious": [
+   [
+    "vac-xin-cum:a18"
+   ],
+   [
+    "vac-xin-cum:a26"
+   ]
+  ],
+  "vax_coadmin": [
+   [
+    "vac-xin-cum:a19",
+    "vac-xin-cum:a20"
+   ]
+  ],
+  "vax_interval": [
+   [
+    "vac-xin-cum:a21"
+   ]
+  ],
+  "vax_products": [
+   [
+    "vac-xin-cum:a22"
+   ]
+  ],
+  "vax_reaction": [
+   [
+    "vac-xin-cum:a23",
+    "vac-xin-cum:a24",
+    "vac-xin-cum:a25"
+   ]
+  ],
+  "vax_storage": [
+   [
+    "vac-xin-cum:a31"
+   ]
+  ]
+ },
+ "updated": "2026-12-27"
+}

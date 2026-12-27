@@ -1,0 +1,383 @@
+{
+ "slug": "tiem-chung-bu",
+ "kind": "VACCINE",
+ "name_vi": "Tiêm chủng bù",
+ "name_en": "Catch-up vaccination",
+ "synonyms_vi": [
+  "tiêm bù",
+  "tiêm vét",
+  "lỡ lịch tiêm",
+  "tiêm bù liều",
+  "trễ lịch tiêm"
+ ],
+ "lay_vi": [
+  "bỏ mũi tiêm",
+  "mất sổ tiêm"
+ ],
+ "synonyms_en": [
+  "interrupted immunization schedule"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "tiem-chung-bu:a10",
+   "section": "vax_catchup",
+   "text": "Phế cầu trong Chương trình mở rộng: trẻ từ 3 tháng đến dưới 24 tháng chưa tiêm thì tiêm 2 liều cách nhau ít nhất 2 tháng.",
+   "doc": "kh-vsdttu-2398-2026",
+   "locator": "Tải Kế hoạch 2398/KH-VSDTTƯ",
+   "quote": "Lịch tiêm chủng bù liều: Đối với trẻ từ 3 tháng tuổi đến dưới 24 tháng tuổi chưa tiêm vắc xin phế cầu trước đó, áp dụng lịch tiêm 2 liều như sau: […] - Tiêm lần 1: ngay khi có thể. - Tiêm lần 2: ít nhất 2 tháng sau tiêm lần 1.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a20",
+   "section": "vax_catchup",
+   "text": "Mũi tiêm ở dịch vụ bằng vắc xin có thành phần tương đương vẫn được tính khi rà soát sổ tiêm, ví dụ DPT-IPV-Hib thay cho mũi DPT, hoặc MMR thay cho mũi sởi – rubella (theo hướng dẫn của Sở Y tế Quảng Ngãi).",
+   "doc": "syt-quang-ngai-lich-tcmr-2026",
+   "locator": "tr. 2 · QUY TRÌNH VÀ CÁC BIỂU MẪU THỐNG KÊ, BÁO CÁO",
+   "page": 2,
+   "quote": "Một số trường hợp trẻ tiêm sớm hoặc muộn hơn so với lịch tiêm chủng trong TCMR nhưng mũi tiêm được coi là đủ điều kiện: […] Trẻ sử dụng vắc xin ngoài TCMR có chứa thành phần tương đương: *:Sử dụng vắc xin trong Chương trình TCMR (DPT, DPT-viêm gan B-Hib hoặc sử dụng vắc xin dịch vụ chứa thành phần tương tự (vắc xin DPT-IPV, DPT-IPV-Hib, DPT-IPV-viêm gan B-Hib) […] sử dụng vắc xin dịch vụ chứa thành phần sởi, rueblla (vắc xin MR, MMR)",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a3",
+   "section": "vax_principle",
+   "text": "Trong nước cũng vậy: trẻ tiêm chậm hơn lịch thì không cần tiêm lại các mũi trước.",
+   "doc": "syt-quang-ngai-lich-tcmr-2026",
+   "locator": "tr. 2 · QUY TRÌNH VÀ CÁC BIỂU MẪU THỐNG KÊ, BÁO CÁO",
+   "page": 2,
+   "quote": "Trẻ tiêm chậm hơn lịch tiêm các vắc xin trong Chương trình TCMR. […] Trường hợp này không cần tiêm lại các mũi trước đó.",
+   "quote_lang": "vi",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a9",
+   "section": "vax_catchup",
+   "text": "Mỗi vắc xin có quy tắc riêng, không dùng một quy tắc chung: Hib không cần cho trẻ khỏe mạnh trên 5 tuổi; rota không khuyến cáo sau 24 tháng tuổi.",
+   "warning": true,
+   "doc": "who-immunization-table-3",
+   "locator": "tr. 5",
+   "page": 5,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a11",
+   "section": "vax_catchup",
+   "text": "Sởi: không giới hạn tuổi tiêm bù ở trẻ trên 1 tuổi, trẻ lớn và vị thành niên.",
+   "doc": "who-immunization-table-3",
+   "locator": "tr. 6",
+   "page": 6,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a12",
+   "section": "vax_catchup",
+   "text": "Bạch hầu – ho gà – uốn ván: tiêm tiếp, không lặp lại liều cũ.",
+   "doc": "who-immunization-table-3",
+   "locator": "tr. 5",
+   "page": 5,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a13",
+   "section": "vax_catchup",
+   "text": "Bại liệt: trẻ bắt đầu sau 3 tháng tuổi tiêm IPV ngay lần đầu, cùng với bOPV.",
+   "doc": "who-immunization-table-3",
+   "locator": "tr. 4",
+   "page": 4,
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a19",
+   "section": "vax_contraindication",
+   "text": "Tiêm thừa giải độc tố uốn ván quá sớm làm tăng nguy cơ phản ứng nặng tại chỗ.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Simultaneous administration › Extra doses of vaccine antigens",
+   "quote": "Administration of extra doses of tetanus toxoid vaccines earlier than the recommended intervals can increase the risk for severe local reactions 21 34 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a4",
+   "section": "vax_interval",
+   "text": "Không tiêm sớm hơn khoảng cách tối thiểu hoặc trước tuổi tối thiểu.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Spacing of multiple doses of the same antigen",
+   "quote": "Vaccine doses should not be administered at intervals less than these minimum intervals or at an age that is younger than the minimum age. * (a)",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a5",
+   "section": "vax_interval",
+   "text": "Theo CDC, tiêm sớm tối đa 4 ngày so với mức tối thiểu vẫn được tính.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Spacing of multiple doses of the same antigen",
+   "quote": "Known as the “grace period”, vaccine doses administered ≤4 days before the minimum interval or age are considered valid; however, local or state mandates might supersede this 4-day guideline 7 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a6",
+   "section": "vax_interval",
+   "text": "Tiêm sớm từ 5 ngày trở lên thì không tính và phải tiêm lại.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Spacing of multiple doses of the same antigen",
+   "quote": "Doses of any vaccine administered ≥5 days earlier than the minimum interval or age should not be counted as valid doses and should be repeated as age appropriate.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a7",
+   "section": "vax_interval",
+   "text": "Mũi tiêm lại phải cách mũi không hợp lệ ít nhất một khoảng cách tối thiểu.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Spacing of multiple doses of the same antigen",
+   "quote": "The repeat dose should be spaced after the invalid dose by the recommended minimum interval (Table 3-2).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a8",
+   "section": "vax_interval",
+   "text": "Quy tắc 4 ngày không áp dụng cho khoảng cách 4 tuần giữa hai vắc xin sống khác nhau.",
+   "warning": true,
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Non-simultaneous administration",
+   "quote": "The 4-day grace period discussed earlier, which may be used to shorten the minimum interval between doses of the same vaccine, should not be applied to this 4-week interval between 2 different live vaccines 56 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a14",
+   "section": "vax_practice",
+   "text": "Chỉ tính mũi tiêm có ghi chép ngày tháng.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status",
+   "quote": "providers should only accept written, dated records as evidence of vaccination",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a15",
+   "section": "vax_practice",
+   "text": "Tìm sổ tiêm và tra cứu cơ sở dữ liệu, nhưng không hoãn tiêm vì mất sổ.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status",
+   "quote": "Although vaccinations should not be postponed if records cannot be found, an attempt to locate missing records should be made by contacting previous health care providers, reviewing state or local IISs, and searching for a personally held record.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a16",
+   "section": "vax_practice",
+   "text": "Không tìm được trong thời gian hợp lý thì coi như chưa tiêm và bắt đầu theo tuổi.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status",
+   "quote": "If records cannot be located within a reasonable time, these persons should be considered susceptible and started on the age-appropriate vaccination schedule.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a17",
+   "section": "vax_practice",
+   "text": "Không nên làm xét nghiệm huyết thanh chỉ để biết trẻ đã có miễn dịch.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Unknown or uncertain vaccination status",
+   "quote": "While serology should generally NOT be performed to ascertain evidence of immunity",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a18",
+   "section": "vax_practice",
+   "text": "Không hoãn tiêm vì không có hoặc không biết nhãn hiệu đã dùng.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Interchangeability of single-component vaccines from different manufacturers",
+   "quote": "For vaccines in general, vaccination should not be deferred because the brand used for previous doses is not available or is unknown 29 78 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a1",
+   "section": "vax_principle",
+   "text": "Khoảng cách dài hơn khuyến cáo thường không làm giảm nồng độ kháng thể cuối cùng, nhưng trẻ chỉ được bảo vệ khi đã đủ liều.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Lapsed vaccination schedule",
+   "quote": "However, intervals between doses that are longer than recommended typically do not reduce final antibody concentrations, although protection might not be attained until the recommended number of doses has been administered.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "tiem-chung-bu:a2",
+   "section": "vax_principle",
+   "text": "Ngắt quãng lịch tiêm không cần làm lại từ đầu hay thêm liều, trừ vài ngoại lệ như thương hàn uống.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › Lapsed vaccination schedule",
+   "quote": "With some exceptions (e.g. oral typhoid vaccine) an interruption in the vaccination schedule does not require restarting the entire series of a vaccine or toxoid or addition of extra doses 7 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_principle": [
+   [
+    "tiem-chung-bu:a1",
+    "tiem-chung-bu:a2",
+    "tiem-chung-bu:a3"
+   ]
+  ],
+  "vax_interval": [
+   [
+    "tiem-chung-bu:a4",
+    "tiem-chung-bu:a5",
+    "tiem-chung-bu:a6",
+    "tiem-chung-bu:a7",
+    "tiem-chung-bu:a8"
+   ]
+  ],
+  "vax_catchup": [
+   [
+    "tiem-chung-bu:a9",
+    "tiem-chung-bu:a10",
+    "tiem-chung-bu:a11",
+    "tiem-chung-bu:a12",
+    "tiem-chung-bu:a13"
+   ],
+   [
+    "tiem-chung-bu:a20"
+   ]
+  ],
+  "vax_practice": [
+   [
+    "tiem-chung-bu:a14",
+    "tiem-chung-bu:a15",
+    "tiem-chung-bu:a16",
+    "tiem-chung-bu:a17",
+    "tiem-chung-bu:a18"
+   ]
+  ],
+  "vax_contraindication": [
+   [
+    "tiem-chung-bu:a19"
+   ]
+  ]
+ },
+ "figures": [
+  {
+   "id": "tiem-bu",
+   "kind": "APPROACH",
+   "title": "Trẻ lỡ lịch tiêm: các bước xác định mũi cần tiêm",
+   "for": "Mọi vắc xin, trước khi tra quy tắc riêng",
+   "updated": "2026-12-26",
+   "section": "vx-tiem-bu",
+   "flow": [
+    {
+     "t": "Tìm sổ tiêm và tra cứu cơ sở dữ liệu",
+     "c": [
+      "tiem-chung-bu:a15"
+     ]
+    },
+    {
+     "t": "Mũi đã tiêm có ghi chép ngày tháng?",
+     "c": [
+      "tiem-chung-bu:a14"
+     ],
+     "if": [
+      {
+       "a": "Không, và không tìm được trong thời gian hợp lý",
+       "then": [
+        {
+         "t": "Coi như chưa tiêm, bắt đầu theo tuổi",
+         "c": [
+          "tiem-chung-bu:a16"
+         ]
+        },
+        {
+         "go": "quy-tac"
+        }
+       ]
+      },
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Mũi đó tiêm sớm hơn tuổi hoặc khoảng cách tối thiểu từ 5 ngày trở lên?",
+         "c": [
+          "tiem-chung-bu:a6"
+         ],
+         "if": [
+          {
+           "a": "Có",
+           "then": [
+            {
+             "t": "Không tính; tiêm lại, cách mũi không hợp lệ ít nhất một khoảng cách tối thiểu",
+             "c": [
+              "tiem-chung-bu:a6",
+              "tiem-chung-bu:a7"
+             ]
+            },
+            {
+             "go": "quy-tac"
+            }
+           ]
+          },
+          {
+           "a": "Không",
+           "then": [
+            {
+             "t": "Tính mũi đó, tiêm tiếp, không làm lại từ đầu",
+             "c": [
+              "tiem-chung-bu:a2",
+              "tiem-chung-bu:a3",
+              "tiem-chung-bu:a5"
+             ],
+             "tone": "ok"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Tra quy tắc riêng của từng vắc xin theo tuổi hiện tại",
+     "c": [
+      "tiem-chung-bu:a9"
+     ],
+     "id": "quy-tac",
+     "list": [
+      {
+       "t": "Hib: không cần cho trẻ khỏe mạnh trên 5 tuổi",
+       "c": [
+        "tiem-chung-bu:a9"
+       ]
+      },
+      {
+       "t": "Rota: không khuyến cáo sau 24 tháng tuổi",
+       "c": [
+        "tiem-chung-bu:a9"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "Không tiêm sớm hơn khoảng cách tối thiểu hoặc trước tuổi tối thiểu",
+     "c": [
+      "tiem-chung-bu:a4"
+     ]
+    }
+   ]
+  }
+ ],
+ "updated": "2026-12-27"
+}

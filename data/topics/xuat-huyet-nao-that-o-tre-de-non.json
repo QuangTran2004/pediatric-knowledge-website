@@ -76,6 +76,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f5",
+   "section": "nonpharm",
+   "text": "Giữ đầu ở đường giữa, hỗ trợ hô hấp đủ, giữ huyết áp ổn định, giảm đau",
+   "doc": "pmid-30855894",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xuat-huyet-nao-that-o-tre-de-non:ab58941",
    "section": "pathogenesis",
    "text": "Do vỡ mạch của chất mầm quanh não thất, có thể lan vào não thất.",
@@ -132,6 +140,14 @@
    "status": "SOURCE_CHECKED"
   },
   {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f9",
+   "section": "pharm",
+   "text": "Cân nhắc điều chỉnh thiếu máu, giảm tiểu cầu, rối loạn đông máu nặng",
+   "doc": "pmid-30855894",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
    "key": "xuat-huyet-nao-that-o-tre-de-non:a11",
    "section": "prevention",
    "text": "Dùng corticosteroid trước sinh khi dự kiến đẻ non và chuyển mẹ tới nơi có đủ điều kiện chăm sóc trước khi đẻ.",
@@ -151,6 +167,14 @@
    "key": "xuat-huyet-nao-that-o-tre-de-non:a13",
    "section": "prevention",
    "text": "Các biện pháp bảo vệ nên áp dụng ít nhất trong 72 giờ đầu.",
+   "doc": "pmid-30855894",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f10",
+   "section": "procedure",
+   "text": "Giãn não thất tiến triển: có thể phải phẫu thuật",
    "doc": "pmid-30855894",
    "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
@@ -179,6 +203,30 @@
    "text": "Yếu tố nguy cơ gồm tuổi thai từ 32 tuần trở xuống, mẹ không dùng corticosteroid trước sinh, suy hô hấp, thông khí áp lực dương, tràn khí màng phổi và còn ống động mạch.",
    "doc": "pmid-30855894",
    "locator": "History and Physical",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f7",
+   "section": "treatment_goals",
+   "text": "Không có can thiệp nào ngăn được chảy máu lan rộng; điều trị hỗ trợ",
+   "doc": "pmid-30855894",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f6",
+   "section": "warning",
+   "text": "Tránh truyền dịch nhanh",
+   "doc": "pmid-30855894",
+   "locator": "Treatment / Management",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "xuat-huyet-nao-that-o-tre-de-non:f8",
+   "section": "warning",
+   "text": "Phát hiện và xử trí co giật",
+   "doc": "pmid-30855894",
+   "locator": "Treatment / Management",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -484,7 +532,93 @@
      ]
     }
    ]
+  },
+  {
+   "id": "xu-tri",
+   "kind": "TREATMENT",
+   "title": "Phòng và xử trí xuất huyết não thất ở trẻ đẻ non",
+   "for": "Trẻ đẻ non",
+   "updated": "2026-12-26",
+   "flow": [
+    {
+     "t": "Trước sinh: corticosteroid, chuyển mẹ tới nơi đủ điều kiện (câu trích không nêu liều)",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a11"
+     ]
+    },
+    {
+     "t": "Kẹp dây rốn muộn",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a12"
+     ]
+    },
+    {
+     "t": "72 giờ đầu: giữ đầu ở đường giữa, huyết áp ổn định, hỗ trợ hô hấp, giảm đau",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a13",
+      "xuat-huyet-nao-that-o-tre-de-non:f5"
+     ]
+    },
+    {
+     "t": "Tránh truyền dịch nhanh",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:f6"
+     ],
+     "tone": "alert"
+    },
+    {
+     "t": "Đã xuất huyết?",
+     "c": [
+      "xuat-huyet-nao-that-o-tre-de-non:a5",
+      "xuat-huyet-nao-that-o-tre-de-non:a6"
+     ],
+     "if": [
+      {
+       "a": "Có",
+       "then": [
+        {
+         "t": "Không có can thiệp nào ngăn được chảy máu lan rộng; điều trị hỗ trợ",
+         "c": [
+          "xuat-huyet-nao-that-o-tre-de-non:f7"
+         ]
+        },
+        {
+         "t": "Phát hiện và xử trí co giật",
+         "c": [
+          "xuat-huyet-nao-that-o-tre-de-non:f8"
+         ],
+         "tone": "alert"
+        },
+        {
+         "t": "Cân nhắc điều chỉnh thiếu máu, giảm tiểu cầu, rối loạn đông máu nặng",
+         "c": [
+          "xuat-huyet-nao-that-o-tre-de-non:f9"
+         ]
+        },
+        {
+         "t": "Giãn não thất tiến triển: có thể phải phẫu thuật",
+         "c": [
+          "xuat-huyet-nao-that-o-tre-de-non:f10"
+         ],
+         "tone": "refer"
+        }
+       ]
+      },
+      {
+       "a": "Chưa",
+       "then": [
+        {
+         "t": "Siêu âm sàng lọc lúc 7–10 ngày tuổi ở trẻ sinh từ 30 tuần trở xuống",
+         "c": [
+          "xuat-huyet-nao-that-o-tre-de-non:a8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

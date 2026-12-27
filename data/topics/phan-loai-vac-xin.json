@@ -1,0 +1,372 @@
+{
+ "slug": "phan-loai-vac-xin",
+ "kind": "VACCINE",
+ "name_vi": "Các loại vắc xin và thành phần",
+ "name_en": "Vaccine types and components",
+ "synonyms_vi": [
+  "tá dược vắc xin",
+  "vắc xin bất hoạt",
+  "vắc xin sống giảm độc lực"
+ ],
+ "lay_vi": [
+  "giải độc tố",
+  "vắc xin vector",
+  "vắc xin liên hợp"
+ ],
+ "synonyms_en": [
+  "vaccine adjuvants",
+  "inactivated vaccine",
+  "live attenuated vaccine"
+ ],
+ "abbreviations": [
+  "mRNA"
+ ],
+ "specialties": [
+  "du-phong-tiem-chung"
+ ],
+ "codes": {},
+ "claims": [
+  {
+   "key": "phan-loai-vac-xin:a10",
+   "section": "vax_composition",
+   "text": "Phản ứng dị ứng có thể do kháng nguyên, protein động vật còn sót, kháng sinh, chất bảo quản, chất ổn định hoặc thành phần khác.",
+   "doc": "cdc-gbp-adverse",
+   "locator": "Preventing and Managing Adverse Reactions › Preventing adverse reactions",
+   "quote": "Acute allergic reactions following vaccinations might be caused by the vaccine antigen, residual animal protein, antimicrobial agents, preservatives, stabilizers, or other vaccine components 7 .",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a8",
+   "section": "vax_type",
+   "text": "Vắc xin mRNA hoặc DNA không chứa kháng nguyên mà hướng dẫn tế bào người tiêm tự tạo ra kháng nguyên.",
+   "doc": "cdc-gbp-timing",
+   "locator": "Timing and Spacing of Immunobiologics › General principles for vaccine scheduling",
+   "quote": "Several recently developed non-live vaccines do not contain antigen but employ RNA or DNA to instruct the recipient’s own cellular mechanism to generate antigenic material.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a9",
+   "section": "vax_composition",
+   "text": "Tá dược, như muối nhôm, được thêm vào để tăng tính sinh miễn dịch.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Types of Immunity › Active Immunity",
+   "quote": "the presence of an adjuvant (e.g., aluminum-containing material added to improve immunogenicity of the vaccine",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a12",
+   "section": "vax_precaution",
+   "text": "Vắc xin sống có thể gây nhiễm trùng nặng ở người suy giảm miễn dịch.",
+   "warning": true,
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Live, Attenuated Vaccines",
+   "quote": "A live, attenuated vaccine may cause severe or fatal infections as a result of uncontrolled replication of the vaccine virus or bacteria. […] However, this only occurs in persons with a weakened immune system (e.g., from leukemia, treatment with certain drugs, or human immunodeficiency virus [HIV] infection).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a13",
+   "section": "vax_precaution",
+   "text": "Vắc xin bất hoạt ít bị kháng thể trong máu cản trở nên tiêm được cả khi vừa dùng chế phẩm máu.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "Inactivated antigens are less affected by circulating antibody than are live antigens, so they may be given when antibody is present in the blood (e.g., in infancy or following receipt of antibody-containing blood products).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a11",
+   "section": "vax_storage",
+   "text": "Vắc xin sống dễ hỏng vì nhiệt và ánh sáng.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Live, Attenuated Vaccines",
+   "quote": "Live, attenuated vaccines are fragile and can be damaged or destroyed by heat and light.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a1",
+   "section": "vax_type",
+   "text": "Hai nhóm lớn: vắc xin sống giảm độc lực và vắc xin bất hoạt.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines",
+   "quote": "There are two basic types of vaccines: Live, attenuated, and Inactivated.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a2",
+   "section": "vax_type",
+   "text": "Vắc xin sống giảm độc lực: virus hoặc vi khuẩn được làm yếu, thường bằng nuôi cấy nhiều lần.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Live, Attenuated Vaccines",
+   "quote": "These wild viruses or bacteria are attenuated (weakened) in a laboratory, usually by repeated culturing.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a3",
+   "section": "vax_type",
+   "text": "Ví dụ: sởi – quai bị – rubella, thủy đậu, rota, cúm xịt mũi, BCG.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Live, Attenuated Vaccines",
+   "quote": "The live, attenuated viral vaccines currently available and routinely recommended in the United States are MMR, varicella, rotavirus, and influenza (intranasal). […] Other non-routinely recommended live vaccines include adenovirus vaccine (used by the military), typhoid vaccine (Ty21a), and Bacille Calmette-Guerin (BCG).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a4",
+   "section": "vax_type",
+   "text": "Vắc xin bất hoạt không sống, không nhân lên, không gây bệnh kể cả ở người suy giảm miễn dịch.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "Inactivated vaccines are not live and cannot replicate. […] These vaccines cannot cause disease, even in an immunodeficient person.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a5",
+   "section": "vax_type",
+   "text": "Vắc xin bất hoạt gồm loại toàn tế bào (bại liệt tiêm, viêm gan A, dại), loại tiểu đơn vị (cúm, phế cầu), giải độc tố (bạch hầu, uốn ván) và loại tái tổ hợp (viêm gan B, HPV).",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "Inactivated vaccines include whole-cell inactivated vaccines (e.g., polio, hepatitis A, and rabies vaccines), subunit vaccines (e.g., influenza and pneumococcal vaccines), toxoids (e.g., diphtheria and tetanus toxoid), and recombinant vaccines (e.g., hepatitis B, human papillomavirus [HPV], and influenza [Flublok brand]).",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a6",
+   "section": "vax_type",
+   "text": "Vắc xin liên hợp gắn polysaccharid bề mặt vi khuẩn với một protein, ví dụ Hib và phế cầu liên hợp.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "Conjugate subunit vaccines (e.g., Haemophilus influenzae type b and pneumococcal conjugate vaccines) are produced by chemically attaching a polysaccharide from the surface of bacteria to a protein molecule through a process called conjugation.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "phan-loai-vac-xin:a7",
+   "section": "vax_type",
+   "text": "Giải độc tố làm từ độc tố vi khuẩn đã được bất hoạt bằng nhiệt hoặc hóa chất.",
+   "doc": "cdc-pinkbook-principles",
+   "locator": "Chapter 1: Principles of Vaccination › Classification of Vaccines › Inactivated Vaccines",
+   "quote": "Toxoid vaccines are made using inactivated toxins produced by bacteria. […] These protein-based toxins are inactivated using heat, chemicals, or other methods.",
+   "quote_lang": "en",
+   "status": "SOURCE_CHECKED"
+  }
+ ],
+ "article": {
+  "vax_type": [
+   [
+    "phan-loai-vac-xin:a1",
+    "phan-loai-vac-xin:a2",
+    "phan-loai-vac-xin:a3",
+    "phan-loai-vac-xin:a4",
+    "phan-loai-vac-xin:a5",
+    "phan-loai-vac-xin:a6",
+    "phan-loai-vac-xin:a7",
+    "phan-loai-vac-xin:a8"
+   ]
+  ],
+  "vax_composition": [
+   [
+    "phan-loai-vac-xin:a9",
+    "phan-loai-vac-xin:a10"
+   ]
+  ],
+  "vax_storage": [
+   [
+    "phan-loai-vac-xin:a11"
+   ]
+  ],
+  "vax_precaution": [
+   [
+    "phan-loai-vac-xin:a12",
+    "phan-loai-vac-xin:a13"
+   ]
+  ]
+ },
+ "figures": [
+  {
+   "id": "cac-loai",
+   "kind": "PROTOCOL",
+   "title": "Các loại vắc xin theo cách tạo ra kháng nguyên",
+   "for": "Vắc xin dùng ở trẻ em",
+   "updated": "2026-12-26",
+   "section": "vax_type",
+   "cols": [
+    "Loại",
+    "Đặc điểm",
+    "Ví dụ"
+   ],
+   "rows": [
+    [
+     [
+      {
+       "t": "Sống giảm độc lực",
+       "c": [
+        "phan-loai-vac-xin:a2"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Virus hoặc vi khuẩn được làm yếu",
+       "c": [
+        "phan-loai-vac-xin:a2"
+       ]
+      },
+      {
+       "t": "Có thể gây nhiễm trùng nặng ở người suy giảm miễn dịch",
+       "c": [
+        "phan-loai-vac-xin:a12"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Sởi – quai bị – rubella, thủy đậu, rota, cúm xịt mũi, BCG",
+       "c": [
+        "phan-loai-vac-xin:a3"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Bất hoạt toàn tế bào",
+       "c": [
+        "phan-loai-vac-xin:a5"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Không sống, không nhân lên, không gây bệnh",
+       "c": [
+        "phan-loai-vac-xin:a4"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Bại liệt tiêm, viêm gan A, dại",
+       "c": [
+        "phan-loai-vac-xin:a5"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Tiểu đơn vị",
+       "c": [
+        "phan-loai-vac-xin:a5"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Không sống, không nhân lên",
+       "c": [
+        "phan-loai-vac-xin:a4"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Cúm, phế cầu",
+       "c": [
+        "phan-loai-vac-xin:a5"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Liên hợp",
+       "c": [
+        "phan-loai-vac-xin:a6"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Polysaccharid bề mặt vi khuẩn gắn với một protein",
+       "c": [
+        "phan-loai-vac-xin:a6"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Hib, phế cầu liên hợp",
+       "c": [
+        "phan-loai-vac-xin:a6"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "Giải độc tố",
+       "c": [
+        "phan-loai-vac-xin:a7"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Độc tố vi khuẩn đã được bất hoạt bằng nhiệt hoặc hóa chất",
+       "c": [
+        "phan-loai-vac-xin:a7"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Bạch hầu, uốn ván",
+       "c": [
+        "phan-loai-vac-xin:a5"
+       ]
+      }
+     ]
+    ],
+    [
+     [
+      {
+       "t": "mRNA hoặc DNA",
+       "c": [
+        "phan-loai-vac-xin:a8"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Không chứa kháng nguyên, hướng dẫn tế bào người tiêm tự tạo ra",
+       "c": [
+        "phan-loai-vac-xin:a8"
+       ]
+      }
+     ],
+     [
+      {
+       "t": "Vắc xin COVID loại mRNA",
+       "c": [
+        "vac-xin-covid-19:a1"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ ],
+ "updated": "2026-12-27"
+}
