@@ -9,9 +9,12 @@ import { drawBars, tag, visualAnchor } from "./visuals.mjs";
 export const figureAnchor = (f) => visualAnchor(f.id);
 export const figureTexts = (f) => { const out = [], walk = (xs) => { for (const s of xs) { if (s.t) out.push(s.t); for (const i of s.list ?? []) out.push(i.t); for (const b of s.if ?? []) { out.push(b.a); walk(b.then); } } }; walk(f.flow ?? []); for (const r of f.rows ?? []) for (const c of r) for (const i of c) out.push(i.t); for (const b of f.bars ?? []) out.push(`${b.t} ${b.v}${f.unit}`); for (const n of f.nodes ?? []) out.push(n.t); return out; };
 
-/** Whose guidance the figure follows, in the order in which it counts for a doctor in Vietnam. A hospital protocol is never called national guidance. */
-export function authority(docs) {
+/** Whose guidance the figure follows, in the order in which it counts for a doctor in Vietnam. A hospital protocol is never called national guidance.
+ *  perStatement: the document of every statement in the figure. A source behind fewer than half of them is named as one of several: the figure as a whole is not its guidance. */
+export function authority(docs, perStatement = docs) {
   const vn = docs.filter((d) => d.country === "VN");
+  const [cls, name] = [["MOH_NATIONAL", () => "hướng dẫn của Bộ Y tế Việt Nam"], ["NATIONAL_CONSENSUS", (d) => `khuyến cáo của ${d.issuer}`], ["HOSPITAL_PROTOCOL", (d) => `phác đồ của ${d.issuer} (không phải hướng dẫn quốc gia)`]].find(([c]) => vn.some((d) => d.class === c)) ?? [];
+  if (cls && perStatement.filter((d) => d.country === "VN" && d.class === cls).length * 2 < perStatement.length) return `Tổng hợp từ nhiều nguồn, trong đó có ${name(vn.find((d) => d.class === cls))}; số sau mỗi ô cho biết nguồn của ô đó.`;
   if (vn.some((d) => d.class === "MOH_NATIONAL")) return docs.every((d) => d.class === "MOH_NATIONAL") ? "Theo hướng dẫn của Bộ Y tế Việt Nam." : "Theo hướng dẫn của Bộ Y tế Việt Nam, có bổ sung từ nguồn khác; số sau mỗi ô cho biết nguồn của ô đó.";
   const society = vn.find((d) => d.class === "NATIONAL_CONSENSUS"); if (society) return `Theo khuyến cáo của ${society.issuer}.`;
   const hospital = vn.find((d) => d.class === "HOSPITAL_PROTOCOL"); if (hospital) return `Theo phác đồ của ${hospital.issuer}, không phải hướng dẫn quốc gia.`;
@@ -35,10 +38,10 @@ export function drawFigure(f, { data, S, byKey, mark, label, own }) {
   };
   const flow = (xs) => `<ol class="flow">${xs.map((s, i) => step(s, i > 0 && !!xs[i - 1].if)).join("")}</ol>`;
   const table = () => `<div class="tablewrap"><table class="table proto"><thead><tr>${f.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${f.rows.map((r) => `<tr>${r.map((c, i) => { const inner = c.length > 1 ? `<ul>${c.map((x) => `<li>${esc(x.t)}${cites(x.c)}</li>`).join("")}</ul>` : `${esc(c[0].t)}${cites(c[0].c)}`; return i ? `<td data-l="${esc(f.cols[i])}"><div>${inner}</div></td>` : `<th scope="row"><div>${inner}</div></th>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
-  const docs = [...new Set([...figureKeys(f)].map((k) => byKey(k)?.doc).filter(Boolean))].map((x) => data.doc.get(x));
+  const perStatement = [...figureKeys(f)].map((k) => byKey(k)?.doc).filter(Boolean).map((x) => data.doc.get(x)), docs = [...new Set(perStatement)];
   if (!docs.length) throw new Error(`${f.title}: hình không có nguồn`);
   const src = docs.map((d) => `${S.a(docPath(data, d), esc([d.class === "MOH_NATIONAL" ? "Bộ Y tế" : (d.acronym ?? S.issuer(d)), d.number].filter(Boolean).join(" ")))}${d.year || d.updated ? ` (${d.year ?? d.updated.slice(0, 4)})` : ""}`).join("; ");
   const chart = () => drawBars(f, `<p class="small muted">Số liệu${cites([...figureKeys(f)])}</p>`);
   const mechanism = () => drawMechanism(f, { id, numbers: (x) => [...cites(x.c).matchAll(/#tl-(\d+)/g)].map((m) => m[1]), cites: (x) => cites(x.c) });
-  return `<figure class="algo${f.nodes ? " mech" : ""}" id="${id}" data-kind="${visualType(f)}"><figcaption><p class="small muted"><strong class="n">${tag(id)}</strong>${f.bars ? "" : ` ${esc(label)}`}</p><h3>${esc(f.title)}</h3><p class="small muted">Áp dụng: ${esc(f.for)}</p></figcaption><div class="canvas">${f.flow ? flow(f.flow) : f.bars ? chart() : f.nodes ? mechanism() : table()}</div><div class="algofoot small muted">${f.note ? `<p>${esc(f.note)}</p>` : ""}<p>${f.nodes ? "" : `${authority(docs)} `}Nguồn: ${src}.</p><p>${f.nodes ? "Hình minh họa cơ chế, không phải ảnh thật. Sơ đồ" : f.bars ? "Biểu đồ" : f.flow ? "Sơ đồ" : "Bảng"} do trang này dựng từ các phát biểu đã đối chiếu, chưa có bác sĩ duyệt. Cập nhật ${day(f.updated)}.</p></div></figure>`;
+  return `<figure class="algo${f.nodes ? " mech" : ""}" id="${id}" data-kind="${visualType(f)}"><figcaption><p class="small muted"><strong class="n">${tag(id)}</strong>${f.bars ? "" : ` ${esc(label)}`}</p><h3>${esc(f.title)}</h3><p class="small muted">Áp dụng: ${esc(f.for)}</p></figcaption><div class="canvas">${f.flow ? flow(f.flow) : f.bars ? chart() : f.nodes ? mechanism() : table()}</div><div class="algofoot small muted">${f.note ? `<p>${esc(f.note)}</p>` : ""}<p>${f.nodes ? "" : `${authority(docs, perStatement)} `}Nguồn: ${src}.</p><p>${f.nodes ? "Hình minh họa cơ chế, không phải ảnh thật. Sơ đồ" : f.bars ? "Biểu đồ" : f.flow ? "Sơ đồ" : "Bảng"} do trang này dựng từ các phát biểu đã đối chiếu, chưa có bác sĩ duyệt. Cập nhật ${day(f.updated)}.</p></div></figure>`;
 }
