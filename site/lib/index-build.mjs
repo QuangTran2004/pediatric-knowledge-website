@@ -68,6 +68,13 @@ export function buildIndex(data, tools) {
 
   if (data.reasoning.length) { const x = "Tiếp cận theo hội chứng và đọc xét nghiệm trong bối cảnh từng trẻ: tóm tắt dữ liệu, vấn đề, cơ chế, đối chiếu, chẩn đoán phân biệt, bước tiếp theo, giới hạn", t = "Tiếp cận bệnh nhân và lập luận lâm sàng", ws = ["tiếp cận bệnh nhân", "lập luận lâm sàng", "biện luận lâm sàng", "clinical reasoning", "patient assessment"], id = unit({ cat: cat("cong-cu"), src: SELF, set: setOf([]), prior: 17, month: 0, view: { t, u: "/tiep-can/", x, k: "Tiếp cận bệnh nhân" } }, () => { add(t, 9, P); add(x, 2, B); for (const w of ws) add(w, 7, P); }); names.push({ t, s: ws, c: "cong-cu", p: "/tiep-can/", u: id, w: 1 }); }
 
+  // the pages by syndrome, found by the syndrome, by "tiếp cận" and by the words of each part
+  for (const p of data.approach) {
+    const said = (xs) => xs.map((x) => x.t ?? data.claim.get(x.c[0]).text), all = p.parts.flatMap((x) => x.blocks.flatMap((b) => [b.h, ...said(b.say ?? []), ...(b.causes ?? []).flatMap((g) => [g.group, ...g.rows.flatMap((r) => [r.name, ...said(r.say)])]), ...(b.tests ?? []).flatMap((r) => [r.name, ...said(r.why)]), ...(b.errors ?? []).flatMap((r) => [r.wrong, ...said(r.say)])])).filter(Boolean), u = `/tiep-can/${p.slug}/`, ws = p.words.split(", ");
+    const id = unit({ cat: cat("tiep-can"), src: SELF, set: setOf(data.topic.get(p.topic).specialties ?? []), prior: 16, month: 0, view: { t: p.name, s: p.en, u, x: cut(said(p.now).join(" "), 260), k: "Tiếp cận theo hội chứng, mười phần" } }, () => { add(p.name, 12, P); add(p.en, 8, P); for (const w of ws) add(w, 7, P); add("tiếp cận hội chứng chẩn đoán phân biệt xử trí", 5, P); tag(`~${p.topic}`, 8); for (const x of all) add(x, 1, B); });
+    names.push({ t: p.name, s: [p.en, ...ws.slice(0, 5)], c: "tiep-can", p: u, u: id, w: 2 });
+  }
+
   // the pages of the immunization section, and each product by its trade name
   if (data.immunization) {
     const I = data.immunization, set = setOf(["du-phong-tiem-chung"]), put1 = (u, t, x, k, ws, prior = 18) => { const id = unit({ cat: cat("tiem-chung"), src: SELF, set, prior, month: 0, view: { t, u, x: cut(x, 260), k } }, () => { add(t, 9, P); add(x, 3, B); for (const w of ws) add(w, 7, P); }); names.push({ t, s: ws.slice(0, 6), c: "tiem-chung", p: u, u: id, w: 2 }); };

@@ -10,6 +10,7 @@ export function loadData(root) {
   data.doc = new Map(documents.map((d) => [d.id, d])); data.topic = new Map(topics.map((t) => [t.slug, t])); data.drug = new Map(drugs.map((d) => [d.slug, d])); data.guide = new Map(guidelines.map((g) => [g.id, g])); data.license = new Map(data.licenses.map((l) => [l.code, l])); data.sign = new Map(data.signs.map((s) => [s.hpo, s])); data.rareBy = new Map(data.rare.map((r) => [r.slug, r]));
   data.immunization = existsSync(path.join(root, "immunization.json")) ? read("immunization.json") : null;
   data.reasoning = existsSync(path.join(root, "reasoning.json")) ? read("reasoning.json") : [];
+  data.approach = existsSync(path.join(root, "approach.json")) ? read("approach.json") : [];
   data.claim = new Map([...topics, ...drugs].flatMap((t) => (t.claims ?? []).map((c) => [c.key, c])));
   data.section = new Map(data.labels.sections.map((s, i) => [s.key, { ...s, i }]));
   data.image = new Map(data.images.map((i) => [i.id, i])); data.visualsOf = new Map(); for (const v of data.visuals) { if (!data.visualsOf.has(v.article_id)) data.visualsOf.set(v.article_id, []); data.visualsOf.get(v.article_id).push(v); }

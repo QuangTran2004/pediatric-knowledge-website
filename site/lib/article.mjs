@@ -14,7 +14,7 @@ const BY_SOURCE = new Set(["classification", "criteria", "workup", "labs", "imag
 const GUIDE = (d) => ["MOH_NATIONAL", "NATIONAL_CONSENSUS", "INTL_GUIDELINE", "HOSPITAL_PROTOCOL"].includes(d.class) || ["GUIDELINE", "CONSENSUS"].includes(d.type);
 /** Six groups of sources, in the order in which they count for a doctor in Vietnam (directive 13, III.1): 1 Ministry, 2 societies in Vietnam, 3 hospitals in Vietnam, 4 guidance from abroad, 5 research, 6 textbooks and reviews. */
 export const tier = (d) => (d.class === "MOH_NATIONAL" ? 1 : d.country === "VN" && ["NATIONAL_CONSENSUS", "EXPERT_OPINION"].includes(d.class) ? 2 : d.country === "VN" && GUIDE(d) ? 3 : GUIDE(d) ? 4 : d.type === "TEXTBOOK" || d.type === "REVIEW" ? 6 : 5);
-const SOURCE_KIND = (d) => d.kind_vi ?? (d.class === "MOH_NATIONAL" ? "Hướng dẫn của Bộ Y tế" : d.class === "HOSPITAL_PROTOCOL" ? (d.country === "VN" ? "Phác đồ bệnh viện trong nước" : "Phác đồ bệnh viện nước ngoài") : GUIDE(d) ? (d.country === "VN" ? "Khuyến cáo của hội chuyên ngành trong nước" : "Hướng dẫn quốc tế") : d.class === "DRUG_LABEL" ? "Nhãn thuốc" : d.class === "EXPERT_OPINION" ? "Ý kiến chuyên gia" : d.type === "TEXTBOOK" ? "Tài liệu giáo dục" : ["SYSTEMATIC_REVIEW", "META_ANALYSIS", "NETWORK_META_ANALYSIS", "REVIEW"].includes(d.type) ? "Tổng quan học thuật" : ["CASE_REPORT", "CASE_SERIES"].includes(d.type) ? "Báo cáo ca bệnh" : d.type === "TRIAL" ? "Thử nghiệm đăng ký" : "Nghiên cứu gốc");
+export const SOURCE_KIND = (d) => d.kind_vi ?? (d.class === "MOH_NATIONAL" ? "Hướng dẫn của Bộ Y tế" : d.class === "HOSPITAL_PROTOCOL" ? (d.country === "VN" ? "Phác đồ bệnh viện trong nước" : "Phác đồ bệnh viện nước ngoài") : GUIDE(d) ? (d.country === "VN" ? "Khuyến cáo của hội chuyên ngành trong nước" : "Hướng dẫn quốc tế") : d.class === "DRUG_LABEL" ? "Nhãn thuốc" : d.class === "EXPERT_OPINION" ? "Ý kiến chuyên gia" : d.type === "TEXTBOOK" ? "Tài liệu giáo dục" : ["SYSTEMATIC_REVIEW", "META_ANALYSIS", "NETWORK_META_ANALYSIS", "REVIEW"].includes(d.type) ? "Tổng quan học thuật" : ["CASE_REPORT", "CASE_SERIES"].includes(d.type) ? "Báo cáo ca bệnh" : d.type === "TRIAL" ? "Thử nghiệm đăng ký" : "Nghiên cứu gốc");
 /** Under these headings guidance from Vietnam is read first, whatever the order in which the paragraphs were written. */
 const VN_FIRST = new Set(["admission", "treatment_goals", "nonpharm", "pharm", "procedure", "monitoring", "discharge", "followup", "prevention"]);
 const stop = (s) => (/[.!?…:]$/.test(s.trim()) ? s.trim() : `${s.trim()}.`);
@@ -111,16 +111,19 @@ export function composeArticle(t, data, S, { doseText, images, atHead = {} }) {
   }
   const key = claims.filter((c) => c.warning && !["warning", "admission"].includes(c.section)); if (key.length > 1) add("diem-thuc-hanh", "Điểm thực hành quan trọng", `<div class="prose article"><ul>${key.slice(0, 10).map((c) => `<li>${esc(stop(c.text))}${cite(c, "Điểm thực hành")}</li>`).join("")}</ul></div>`);
 
-  const references = () => {
-    if (!refs.size) return "";
-    return `<ol class="refs">${[...refs].map(([id, n]) => {
-      const d = data.doc.get(id), l = data.license.get(d.license), names = d.authors?.length ? `${d.authors.slice(0, 3).join(", ")}${d.authors.length > 3 || d.more_authors ? " và cộng sự" : ""}` : S.issuer(d);
-      const line = [d.journal && d.authors?.length ? d.journal : d.authors?.length ? S.issuer(d) : "", d.number, d.year].filter(Boolean).join(", ");
-      return `<li id="tl-${n}"><p>${esc(names)}. ${a(docPath(data, d), `<span${d.title_vi || d.id.startsWith("qd-") ? "" : ' lang="en"'}>${esc(d.title_vi ?? d.title)}</span>`)}.${line ? ` ${esc(line)}.` : ""}${d.updated ? ` Cập nhật ${day(d.updated)}.` : ""}</p><p class="small muted"><span class="badge">${SOURCE_KIND(d)}</span> ${S.validity(d)} ${[d.pmid ? out(`https://pubmed.ncbi.nlm.nih.gov/${d.pmid}/`, `PMID ${d.pmid}`) : "", d.doi ? out(`https://doi.org/${d.doi}`, `DOI ${esc(d.doi)}`) : "", out(d.url, "Mở nguồn gốc"), d.checked ? `Truy cập ${day(d.checked)}` : "", l ? `Giấy phép: ${esc(l.name)}` : "", used.get(id).size ? `Dùng cho: ${esc([...used.get(id)].map((x) => x.toLowerCase()).join(", "))}` : ""].filter(Boolean).join(" · ")}</p></li>`;
-    }).join("")}</ol>`;
-  };
+  const references = () => referenceList(refs, used, data, S);
   const missing = ALL.slice(0, 10).filter(([, , ks]) => !ks.some((k) => by.has(k))).map(([, title]) => title.toLowerCase());
   const lost = [...opening.keys(), ...beside.keys()]; if (lost.length) throw new Error(`${t.slug}: hình không có chỗ trong bài (${lost.join(", ")})`);
   return { parts, titles, number, references, refs, missing, words: claims.reduce((n, c) => n + c.text.split(" ").length, 0) };
+}
+/** The numbered list at the end: refs gives each document its number, used the headings that lean on it. */
+export function referenceList(refs, used, data, S) {
+  const { a, out } = S;
+  if (!refs.size) return "";
+  return `<ol class="refs">${[...refs].map(([id, n]) => {
+    const d = data.doc.get(id), l = data.license.get(d.license), names = d.authors?.length ? `${d.authors.slice(0, 3).join(", ")}${d.authors.length > 3 || d.more_authors ? " và cộng sự" : ""}` : S.issuer(d);
+    const line = [d.journal && d.authors?.length ? d.journal : d.authors?.length ? S.issuer(d) : "", d.number, d.year].filter(Boolean).join(", ");
+    return `<li id="tl-${n}"><p>${esc(names)}. ${a(docPath(data, d), `<span${d.title_vi || d.id.startsWith("qd-") ? "" : ' lang="en"'}>${esc(d.title_vi ?? d.title)}</span>`)}.${line ? ` ${esc(line)}.` : ""}${d.updated ? ` Cập nhật ${day(d.updated)}.` : ""}</p><p class="small muted"><span class="badge">${SOURCE_KIND(d)}</span> ${S.validity(d)} ${[d.pmid ? out(`https://pubmed.ncbi.nlm.nih.gov/${d.pmid}/`, `PMID ${d.pmid}`) : "", d.doi ? out(`https://doi.org/${d.doi}`, `DOI ${esc(d.doi)}`) : "", out(d.url, "Mở nguồn gốc"), d.checked ? `Truy cập ${day(d.checked)}` : "", l ? `Giấy phép: ${esc(l.name)}` : "", used.get(id).size ? `Dùng cho: ${esc([...used.get(id)].map((x) => x.toLowerCase()).join(", "))}` : ""].filter(Boolean).join(" · ")}</p></li>`;
+  }).join("")}</ol>`;
 }
 export const articleHeading = (n, title, more = "") => `<div class="${cls("arthead", more && "sechead")}"><h2><span class="num" aria-hidden="true">${n}</span>${title}</h2>${more}</div>`;

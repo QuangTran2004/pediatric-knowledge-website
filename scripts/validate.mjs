@@ -97,6 +97,19 @@ if (reading.length) {
   if (cases < 6) bad("bộ đọc xét nghiệm thiếu ca chuẩn", String(cases));
 }
 
+// ------------------------------------------------------------ 2g. the pages by syndrome: ten fixed parts, every line on published statements in force, no number they do not say, every article and figure really there
+const ways = existsSync(path.join(DATA, "approach.json")) ? read("approach.json") : []; let wayRows = 0; const TEN = ["van-de", "benh-su", "kham", "canh-bao", "phan-biet", "xet-nghiem", "dien-giai", "xu-tri", "theo-doi", "sai-lam"]; unique("trang hội chứng", ways.map((p) => p.slug));
+for (const s of ["co-giat", "kho-tho", "nhiem-khuan-huyet", "viem-mang-nao"]) if (!ways.some((p) => p.slug === s)) bad("thiếu trang hội chứng", s);
+for (const p of ways) {
+  const rests = (at, x) => { wayRows++; const cs = (x.c ?? []).map((k) => said.get(k)); if (!cs.length || cs.some((c) => !c)) return bad("dòng của trang hội chứng không có phát biểu làm nguồn", at); for (const c of cs) { const d = doc.get(c.doc); if (!d || ["SUPERSEDED", "WITHDRAWN", "EXPIRED"].includes(d.validity)) bad("dòng của trang hội chứng dựa vào văn bản hết hiệu lực", `${at} → ${c.doc}`); } if (!x.t) return cs.length === 1 || bad("dòng của trang hội chứng gộp nhiều phát biểu mà không có lời riêng", at); const have = new Set(cs.flatMap((c) => nums(c.text))); for (const n of nums(x.t)) if (!have.has(n)) bad("số trong trang hội chứng không có trong phát biểu", `${at}: ${n} (${x.t})`); };
+  if (JSON.stringify(p.parts.map((x) => x.id)) !== JSON.stringify(TEN) || p.parts.some((x) => !x.blocks.length)) bad("trang hội chứng không đủ mười phần", p.slug); if (!(p.now?.length >= 2)) bad("trang hội chứng thiếu phần làm ngay", p.slug); for (const x of p.now ?? []) rests(`${p.slug}/lam-ngay`, x); for (const t of [p.topic, ...p.near]) if (!slugs.has(t)) bad("trang hội chứng dẫn tới bài không có", `${p.slug} → ${t}`);
+  for (const { id, blocks } of p.parts) for (const b of blocks) {
+    for (const x of b.say ?? []) rests(`${p.slug}/${id}`, x); for (const r of b.tests ?? []) for (const x of r.why) rests(`${p.slug}/${id}/${r.name}`, x); for (const r of b.errors ?? []) { rests(`${p.slug}/${id}/${r.wrong}`, { t: r.wrong, c: r.say.flatMap((x) => x.c) }); for (const x of r.say) rests(`${p.slug}/${id}/${r.wrong}`, x); }
+    for (const r of (b.causes ?? []).flatMap((g) => g.rows)) { if (r.topic && !slugs.has(r.topic)) bad("trang hội chứng dẫn tới bài không có", `${p.slug}/${r.name} → ${r.topic}`); for (const x of r.say) rests(`${p.slug}/${id}/${r.name}`, x); }
+    if (b.figure) { const [t, f] = b.figure.split("/"); if (!topics.find((x) => x.slug === t)?.figures?.some((x) => x.id === f)) bad("trang hội chứng có hình không có thật", `${p.slug} → ${b.figure}`); }
+  }
+}
+
 // ------------------------------------------------------------ 2d. what stands beside the text: every figure belongs to an article, to a heading of it, and to a source; every picture may be shown
 const visuals = read("visuals.json"), bySlug = new Map(topics.map((t) => [t.slug, t])), byImage = new Map(images.map((i) => [i.id, i])); unique("hình trong bài", visuals.map((v) => v.visual_id));
 const seenVisual = new Set(visuals.map((v) => v.visual_id)); for (const t of topics) for (const f of t.figures ?? []) if (!seenVisual.has(`${t.slug}/${f.id}`)) bad("lưu đồ không có trong danh mục hình", `${t.slug}/${f.id}`);
@@ -168,6 +181,8 @@ if (!process.argv.includes("--skip-dist")) {
   // the tools that read a result: the rules stand in the page, and it says that no clinician and no study has confirmed them
   for (const m of reading) { const f = path.join(DIST, "cong-cu", m.slug, "index.html"), h = existsSync(f) ? readFileSync(f, "utf8") : ""; if (!h.includes(`data-reasoning="${m.slug}"`) || !/assets\/reasoning\.js/.test(h)) bad("trang đọc xét nghiệm thiếu", m.slug); else if (!h.includes("Chưa có bác sĩ duyệt và chưa có nghiên cứu thẩm định trên bệnh nhân") || !h.includes("không lưu và không gửi đi")) bad("trang đọc xét nghiệm thiếu giới hạn sử dụng", m.slug); }
   if (reading.length && !existsSync(path.join(DIST, "tiep-can/index.html"))) bad("trang thiếu", "tiep-can");
+  // the pages by syndrome: what to do at once, the ten parts in order, no two boxes of one name, and the plain word that no clinician has reviewed them
+  for (const p of ways) { const f = path.join(DIST, "tiep-can", p.slug, "index.html"), h = existsSync(f) ? readFileSync(f, "utf8") : ""; if (!h) { bad("trang hội chứng thiếu", p.slug); continue; } const at = ["lam-ngay", ...TEN, "tai-lieu-tham-khao"].map((id) => h.indexOf(`<section class="sec${id === "lam-ngay" ? "" : " part"}" id="${id}">`)), ids = [...h.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]); if (at.some((x, i) => x < 0 || (i && x < at[i - 1]))) bad("trang hội chứng thiếu phần hoặc sai thứ tự", p.slug); if (new Set(ids).size !== ids.length) bad("trang hội chứng có hai chỗ cùng tên", `${p.slug}: ${ids.filter((x, i) => ids.indexOf(x) !== i).slice(0, 3)}`); if (!h.includes("Chưa có bác sĩ duyệt") || !h.includes("không phải quy định chung của cả nước")) bad("trang hội chứng thiếu giới hạn sử dụng", p.slug); }
   // every entry of the index leads somewhere, and every record is in the index
   const meta = JSON.parse(readFileSync(path.join(DIST, "search/meta.json"), "utf8")), attrs = JSON.parse(readFileSync(path.join(DIST, "search/attrs.json"), "utf8")); let units = 0; const inIndex = new Set(), entryUrls = new Set();
   for (let b = 0; b * meta.block < meta.units; b++) for (const u of JSON.parse(readFileSync(path.join(DIST, `search/u/${b}.json`), "utf8"))) { units++; if (u.doc) inIndex.add(u.doc.id); const e = resolve("/index.html", base + u.u); if (e) bad("mục tìm kiếm dẫn tới chỗ trống", e); entryUrls.add(u.u.split("#")[0]); }
@@ -178,6 +193,7 @@ if (!process.argv.includes("--skip-dist")) {
 }
 if (vax) console.log(`Tiêm chủng: ${vax.schedules.length} lịch, ${vaxRows} dòng lịch, quy tắc, phản ứng và chế phẩm, dòng nào cũng có phát biểu còn hiệu lực làm nguồn.`);
 if (reading.length) console.log(`Đọc xét nghiệm: ${reading.length} bộ, ${readRows} dòng, dòng nào cũng có phát biểu còn hiệu lực làm nguồn; ${cases} ca chuẩn, đúng cả.`);
+if (ways.length) console.log(`Tiếp cận theo hội chứng: ${ways.length} trang, mỗi trang mười phần, ${wayRows} dòng, dòng nào cũng có phát biểu còn hiệu lực làm nguồn.`);
 if (drawings) console.log(`Lưu đồ, bảng và biểu đồ: ${drawings}, ${boxes} ô, ô nào cũng có nguồn. Hình trong bài: ${visuals.filter((v) => v.type === "IMAGE").length}, hình nào cũng có mục, nguồn và giấy phép. Công cụ tính: ${worked} ví dụ, đúng cả.`);
 console.log(`Dữ liệu ngày ${manifest.generated}: ${docs.length} tài liệu, ${topics.length} chủ đề, ${manifest.counts.statements} phát biểu, ${manifest.counts.doses} dòng liều, ${images.length} hình.`);
 for (const w of warnings) console.log(`Lưu ý: ${w}`);

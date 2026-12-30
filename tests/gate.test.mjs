@@ -69,4 +69,11 @@ run("bộ đọc xét nghiệm nêu liều thì chặn", () => readings((m) => {
 run("giả thuyết dẫn tới bài không có thì chặn", () => readings((m) => { m.causes[0].topic = "bai-khong-co"; }, /dẫn tới bài không có/));
 run("đổi ngưỡng làm ca chuẩn sai thì chặn", () => readings((m, d) => { for (const c of d.flatMap((x) => x.causes)) c.if = "khong_co_that"; }, /trả lời sai ca chuẩn/));
 run("mất một bộ đọc xét nghiệm thì chặn", () => readings((m, d) => { d.splice(d.indexOf(m), 1); }, /thiếu bộ đọc xét nghiệm/));
+// the pages by syndrome: the same rules, and ten parts or none
+const way = async (fn, re) => { const r = await broken("approach.json", (t) => { const d = JSON.parse(t); fn(d.find((p) => p.slug === "co-giat"), d); return JSON.stringify(d); }); assert.ok(!r.ok); assert.match(r.text, re); };
+run("dòng của trang hội chứng không có nguồn thì chặn", () => way((p) => { p.now[0].c = ["co-giat:khong-co"]; }, /dòng của trang hội chứng không có phát biểu làm nguồn/));
+run("dòng của trang hội chứng có số lạ thì chặn", () => way((p) => { p.now[0].t = "Cơn giật quá 987 phút."; }, /số trong trang hội chứng không có trong phát biểu/));
+run("trang hội chứng thiếu một phần thì chặn", () => way((p) => { p.parts.splice(3, 1); }, /không đủ mười phần/));
+run("trang hội chứng dẫn tới bài hoặc hình không có thì chặn", () => way((p) => { p.near.push("bai-khong-co"); p.parts[0].blocks.push({ figure: "co-giat/khong-co" }); }, /(?=[\s\S]*dẫn tới bài không có)(?=[\s\S]*hình không có thật)/));
+run("mất một trang hội chứng thì chặn", () => way((p, d) => { d.splice(d.indexOf(p), 1); }, /thiếu trang hội chứng/));
 });

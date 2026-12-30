@@ -1,0 +1,3745 @@
+[
+ {
+  "slug": "co-giat",
+  "name": "Tiếp cận trẻ co giật",
+  "en": "Approach to the convulsing child",
+  "topic": "co-giat",
+  "near": [
+   "co-giat-do-sot",
+   "co-giat-so-sinh",
+   "trang-thai-dong-kinh",
+   "dong-kinh",
+   "viem-mang-nao",
+   "viem-nao",
+   "ha-duong-huyet",
+   "ha-natri-mau",
+   "ha-calci-mau"
+  ],
+  "words": "co giật, lên cơn giật, động kinh, trẻ co giật kèm sốt, seizure, convulsion, status epilepticus, approach to seizure",
+  "updated": "2026-12-30",
+  "now": [
+   {
+    "c": [
+     "co-giat:a9"
+    ]
+   },
+   {
+    "c": [
+     "co-giat:airway.byt"
+    ]
+   },
+   {
+    "t": "Kiểm tra đường huyết tại giường; hạ đường huyết thì điều trị ngay bằng glucose tĩnh mạch.",
+    "c": [
+     "trang-thai-dong-kinh:a10",
+     "co-giat:f1",
+     "co-giat:glu.byt"
+    ]
+   },
+   {
+    "t": "Cơn từ 5 phút trở lên hoặc không rõ đã kéo dài bao lâu: dùng thuốc cắt cơn.",
+    "c": [
+     "trang-thai-dong-kinh:rksei23"
+    ]
+   },
+   {
+    "t": "Có sẵn bóng và mask giúp thở trước khi cho diazepam.",
+    "c": [
+     "co-giat:dzp.warn"
+    ]
+   }
+  ],
+  "parts": [
+   {
+    "id": "van-de",
+    "title": "Định nghĩa và xác định vấn đề",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "co-giat:def.byt"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a1"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a4"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Cơn có yếu tố thúc đẩy hay không",
+      "say": [
+       {
+        "c": [
+         "co-giat:a2"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a3"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Kéo dài bao lâu thì gọi là trạng thái động kinh",
+      "say": [
+       {
+        "c": [
+         "co-giat:a5"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:se.eu"
+        ]
+       },
+       {
+        "t": "Bài của Bộ Y tế dùng mốc khác: co giật liên tục là cơn kéo dài trên 30 phút, hoặc nhiều cơn liên tiếp không có khoảng tỉnh.",
+        "c": [
+         "co-giat:se.byt"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "benh-su",
+    "title": "Khai thác bệnh sử có trọng điểm",
+    "blocks": [
+     {
+      "h": "Cơn giật",
+      "say": [
+       {
+        "c": [
+         "co-giat:a6"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a8"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Tiền sử và hoàn cảnh",
+      "say": [
+       {
+        "c": [
+         "co-giat:hist.byt"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a7"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kham",
+    "title": "Khám lâm sàng",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "co-giat:exam.byt"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a10"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a11"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a12"
+        ]
+       },
+       {
+        "c": [
+         "trang-thai-dong-kinh:a9"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "canh-bao",
+    "title": "Dấu hiệu cảnh báo và cần xử trí khẩn cấp",
+    "blocks": [
+     {
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "co-giat:urgent.eu"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a13"
+        ]
+       },
+       {
+        "c": [
+         "co-giat-do-sot:red.rch"
+        ]
+       },
+       {
+        "c": [
+         "ha-natri-mau:rkhyp2"
+        ]
+       },
+       {
+        "t": "Trạng thái động kinh thể không co giật chỉ có rối loạn ý thức, có thể kèm dấu hiệu vận động kín đáo như mắt lệch cố định; phải có điện não đồ mới xác định được.",
+        "c": [
+         "trang-thai-dong-kinh:a8"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ sơ sinh",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "co-giat-so-sinh:a7"
+        ]
+       },
+       {
+        "c": [
+         "co-giat-so-sinh:ab14964"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phan-biet",
+    "title": "Chẩn đoán phân biệt theo nhóm nguyên nhân",
+    "blocks": [
+     {
+      "figure": "co-giat/tim-nguyen-nhan"
+     },
+     {
+      "causes": [
+       {
+        "group": "Sốt và nhiễm khuẩn thần kinh",
+        "rows": [
+         {
+          "name": "Co giật do sốt",
+          "topic": "co-giat-do-sot",
+          "say": [
+           {
+            "c": [
+             "co-giat-do-sot:def.byt"
+            ]
+           },
+           {
+            "c": [
+             "co-giat:etio.byt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm màng não",
+          "topic": "viem-mang-nao",
+          "say": [
+           {
+            "t": "Sốt, đau đầu, cứng gáy, thay đổi ý thức; trẻ còn thóp thường có thóp phồng hoặc căng.",
+            "c": [
+             "viem-mang-nao:warn.nice",
+             "viem-mang-nao:sign.byt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm não",
+          "topic": "viem-nao",
+          "say": [
+           {
+            "c": [
+             "viem-nao:a5"
+            ]
+           },
+           {
+            "c": [
+             "viem-nao:a6"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Các nguyên nhân khác khi trẻ co giật kèm sốt",
+          "say": [
+           {
+            "c": [
+             "co-giat-do-sot:ddx.byt"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Chuyển hóa, điện giải",
+        "rows": [
+         {
+          "name": "Hạ đường huyết",
+          "topic": "ha-duong-huyet",
+          "say": [
+           {
+            "t": "Thay đổi hành vi, lú lẫn, co giật, hôn mê khi não thiếu glucose; run, hồi hộp, vã mồ hôi, đói do phản ứng giao cảm.",
+            "c": [
+             "ha-duong-huyet:a5",
+             "ha-duong-huyet:a6"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hạ natri máu",
+          "topic": "ha-natri-mau",
+          "say": [
+           {
+            "c": [
+             "ha-natri-mau:a8"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hạ calci máu",
+          "topic": "ha-calci-mau",
+          "say": [
+           {
+            "c": [
+             "ha-calci-mau:a4"
+            ]
+           },
+           {
+            "c": [
+             "ha-calci-mau:a5"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Chấn thương, ngộ độc",
+        "rows": [
+         {
+          "name": "Chấn thương đầu",
+          "topic": "chan-thuong-so-nao",
+          "say": [
+           {
+            "c": [
+             "chan-thuong-so-nao:a8"
+            ]
+           },
+           {
+            "c": [
+             "chan-thuong-so-nao:rkhea3"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Thuốc, chất độc",
+          "topic": "ngo-doc-cap",
+          "say": [
+           {
+            "t": "Thuốc hoặc chất gây nghiện là một yếu tố thúc đẩy: hỏi trẻ đã ăn uống phải chất gì quanh cơn.",
+            "c": [
+             "co-giat:a2",
+             "co-giat:a6"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Động kinh",
+        "rows": [
+         {
+          "name": "Động kinh",
+          "topic": "dong-kinh",
+          "say": [
+           {
+            "c": [
+             "co-giat:a3"
+            ]
+           },
+           {
+            "c": [
+             "co-giat:a25"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Trẻ sơ sinh",
+        "rows": [
+         {
+          "name": "Co giật sơ sinh",
+          "topic": "co-giat-so-sinh",
+          "say": [
+           {
+            "c": [
+             "co-giat-so-sinh:vn40_3_4_5_6_7"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Cơn giống co giật nhưng không do động kinh",
+        "rows": [
+         {
+          "name": "Dấu hiệu chung",
+          "say": [
+           {
+            "c": [
+             "co-giat:a14"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Cơn khóc lặng",
+          "say": [
+           {
+            "c": [
+             "co-giat:a15"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Ngất",
+          "topic": "ngat",
+          "say": [
+           {
+            "c": [
+             "co-giat:a18"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hoảng sợ ban đêm",
+          "say": [
+           {
+            "c": [
+             "co-giat:a19"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Cơn tâm lý",
+          "say": [
+           {
+            "c": [
+             "co-giat:a20"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hội chứng Sandifer",
+          "topic": "trao-nguoc-da-day",
+          "say": [
+           {
+            "c": [
+             "co-giat:a21"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Tic",
+          "topic": "roi-loan-tic",
+          "say": [
+           {
+            "c": [
+             "co-giat:a22"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Run giật ở trẻ sơ sinh",
+          "say": [
+           {
+            "c": [
+             "co-giat:a16"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Giật cơ lành tính khi ngủ",
+          "say": [
+           {
+            "c": [
+             "co-giat:a17"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xet-nghiem",
+    "title": "Xét nghiệm cần chỉ định và lý do",
+    "blocks": [
+     {
+      "tests": [
+       {
+        "name": "Đường huyết",
+        "why": [
+         {
+          "c": [
+           "trang-thai-dong-kinh:a10"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Điện giải, calci",
+        "why": [
+         {
+          "t": "Làm khi không phải co giật do sốt.",
+          "c": [
+           "co-giat:labs.byt"
+          ]
+         },
+         {
+          "t": "Trẻ sơ sinh, xét nghiệm đầu tiên: đường máu mao mạch, điện giải đồ (Na, Ca, Mg).",
+          "c": [
+           "co-giat-so-sinh:vn40_43_44_45"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Chọc dò tủy sống",
+        "why": [
+         {
+          "c": [
+           "co-giat:a24"
+          ]
+         },
+         {
+          "c": [
+           "co-giat-do-sot:lp.byt"
+          ]
+         },
+         {
+          "c": [
+           "co-giat-do-sot:a13"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Công thức máu, CRP, urê, creatinin, khí máu, độc chất",
+        "why": [
+         {
+          "c": [
+           "co-giat:a23"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Hình ảnh sọ não",
+        "why": [
+         {
+          "c": [
+           "co-giat:a13"
+          ]
+         },
+         {
+          "c": [
+           "trang-thai-dong-kinh:a12"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Điện não đồ",
+        "why": [
+         {
+          "t": "Làm khi nghi động kinh.",
+          "c": [
+           "co-giat:labs.byt"
+          ]
+         },
+         {
+          "c": [
+           "co-giat-do-sot:eeg.byt"
+          ]
+         },
+         {
+          "t": "Trẻ sơ sinh: điện não đồ liên tục là tiêu chuẩn vàng để chẩn đoán.",
+          "c": [
+           "co-giat-so-sinh:vn40_36"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Khi không cần xét nghiệm thêm",
+      "say": [
+       {
+        "c": [
+         "co-giat-do-sot:inv.rch"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dien-giai",
+    "title": "Diễn giải kết quả",
+    "blocks": [
+     {
+      "tool": "dich-nao-tuy",
+      "why": "Đọc tế bào, protein, glucose dịch não tủy theo tuổi và bệnh cảnh."
+     },
+     {
+      "h": "Đường huyết",
+      "say": [
+       {
+        "c": [
+         "ha-duong-huyet:rkhyp1"
+        ]
+       },
+       {
+        "c": [
+         "ha-duong-huyet:vn25a_8_9_10"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Natri, calci",
+      "say": [
+       {
+        "c": [
+         "ha-natri-mau:a4"
+        ]
+       },
+       {
+        "t": "Hạ calci máu khi calci toàn phần dưới 9,0 mg/dL (dưới 2,25 mmol/L).",
+        "c": [
+         "ha-calci-mau:vn1"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Điện não đồ",
+      "say": [
+       {
+        "t": "Trong các cơn giống co giật nhưng không do động kinh, điện não đồ bình thường.",
+        "c": [
+         "co-giat:a14"
+        ]
+       },
+       {
+        "t": "Trạng thái động kinh không co giật chỉ xác định được bằng điện não đồ.",
+        "c": [
+         "trang-thai-dong-kinh:a8"
+        ]
+       }
+      ]
+     },
+     {
+      "gap": "Thư viện chưa có câu nguồn nào cho ngưỡng natri máu gây co giật ở trẻ em, nên trang không nêu con số."
+     }
+    ]
+   },
+   {
+    "id": "xu-tri",
+    "title": "Định hướng xử trí theo mức độ nặng",
+    "blocks": [
+     {
+      "figure": "co-giat/cat-con"
+     },
+     {
+      "h": "Cơn dưới 5 phút",
+      "say": [
+       {
+        "c": [
+         "trang-thai-dong-kinh:rksei1"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a29"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Cơn từ 5 phút",
+      "say": [
+       {
+        "c": [
+         "trang-thai-dong-kinh:rksei23"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:dzp.byt"
+        ]
+       },
+       {
+        "c": [
+         "trang-thai-dong-kinh:f13"
+        ]
+       },
+       {
+        "c": [
+         "trang-thai-dong-kinh:f2"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a34"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Còn co giật sau benzodiazepin",
+      "say": [
+       {
+        "c": [
+         "co-giat:second.byt"
+        ]
+       },
+       {
+        "c": [
+         "trang-thai-dong-kinh:f4"
+        ]
+       },
+       {
+        "c": [
+         "trang-thai-dong-kinh:f5"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a32"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:b6.byt"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:f6"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ sơ sinh",
+      "say": [
+       {
+        "c": [
+         "co-giat-so-sinh:vn40_90"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a33"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Điều trị nguyên nhân",
+      "say": [
+       {
+        "c": [
+         "co-giat:glu.byt"
+        ]
+       },
+       {
+        "t": "Co giật do hạ natri: natri clorid 3% 4–6 ml/kg bơm tĩnh mạch, có thể lặp lại lần 2 đến khi ngừng co giật hoặc natri máu trên 125 mEq/l (nguồn không nêu liều tối đa).",
+        "c": [
+         "ha-natri-mau:f1"
+        ]
+       },
+       {
+        "c": [
+         "ha-calci-mau:vn18"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chỗ các nguồn khác nhau",
+      "tone": "watch",
+      "say": [
+       {
+        "t": "Số liều benzodiazepin: Bộ Y tế ghi tối đa 3 liều, WHO ghi không quá hai liều.",
+        "c": [
+         "co-giat:a35",
+         "co-giat:a36"
+        ]
+       },
+       {
+        "t": "Trong miệng trẻ đang giật: Bộ Y tế ghi đặt cây đè lưỡi quấn gạc, WHO dặn không đặt bất cứ vật gì.",
+        "c": [
+         "co-giat:a37",
+         "co-giat:a38"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:dzp.conflict"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "theo-doi",
+    "title": "Nhập viện, chuyển tuyến và theo dõi",
+    "blocks": [
+     {
+      "h": "Nhập viện, chuyển tuyến",
+      "say": [
+       {
+        "c": [
+         "co-giat:f4"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a26"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a28"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:a27"
+        ]
+       },
+       {
+        "t": "Trẻ sơ sinh: chuyển viện an toàn lên tuyến trên, cho một liều kháng sinh tiêm bắp trước khi chuyển.",
+        "c": [
+         "co-giat-so-sinh:f4"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo dõi",
+      "say": [
+       {
+        "c": [
+         "co-giat:mon.byt"
+        ]
+       },
+       {
+        "c": [
+         "co-giat:f7"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Cho về và dặn gia đình",
+      "say": [
+       {
+        "c": [
+         "co-giat-do-sot:disc.rch"
+        ]
+       },
+       {
+        "t": "Khi nào gọi cấp cứu: WHO khi cơn trên 5 phút; Bộ Y tế khi cơn quá 10 phút, hoặc sau cơn 30 phút trẻ chưa trở lại bình thường.",
+        "c": [
+         "co-giat:a30",
+         "co-giat-do-sot:when.byt"
+        ]
+       },
+       {
+        "c": [
+         "co-giat-do-sot:aid.rch"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sai-lam",
+    "title": "Những sai lầm thường gặp",
+    "blocks": [
+     {
+      "errors": [
+       {
+        "wrong": "Trẻ giật kèm sốt thì chỉ nghĩ đến co giật do sốt",
+        "say": [
+         {
+          "c": [
+           "co-giat:a40"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Quên hỏi liều benzodiazepin đã cho trước khi đến viện",
+        "say": [
+         {
+          "c": [
+           "trang-thai-dong-kinh:rksei23"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Cho thuốc uống khi trẻ còn đang giật",
+        "say": [
+         {
+          "c": [
+           "co-giat:a39"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Phối hợp diazepam với phenobarbital mà chưa sẵn sàng giúp thở",
+        "say": [
+         {
+          "c": [
+           "co-giat:dzp.warn"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Co giật do hạ natri mà chỉ tăng thuốc chống co giật",
+        "say": [
+         {
+          "c": [
+           "ha-natri-mau:rkhyp2"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Bỏ sót cơn kín đáo",
+        "say": [
+         {
+          "c": [
+           "co-giat:a12"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "kho-tho",
+  "name": "Tiếp cận trẻ khó thở",
+  "en": "Approach to the child with difficult breathing",
+  "topic": "kho-tho",
+  "near": [
+   "suy-ho-hap-cap",
+   "suy-ho-hap",
+   "suy-ho-hap-so-sinh",
+   "kho-tho-thanh-quan",
+   "di-vat-duong-tho",
+   "viem-phoi",
+   "viem-tieu-phe-quan",
+   "hen-phe-quan",
+   "khi-mau-dong-mach"
+  ],
+  "words": "khó thở, suy hô hấp, thở nhanh, thở rít, khò khè, rút lõm lồng ngực, dyspnea, respiratory distress, breathing difficulty, stridor, wheeze",
+  "updated": "2026-12-30",
+  "now": [
+   {
+    "c": [
+     "kho-tho:a52"
+    ]
+   },
+   {
+    "c": [
+     "kho-tho:a53"
+    ]
+   },
+   {
+    "c": [
+     "kho-tho:a54"
+    ]
+   },
+   {
+    "c": [
+     "kho-tho:a56"
+    ]
+   },
+   {
+    "c": [
+     "kho-tho:a47"
+    ]
+   }
+  ],
+  "parts": [
+   {
+    "id": "van-de",
+    "title": "Định nghĩa và xác định vấn đề",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "kho-tho:a1"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a2"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a3"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a4"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Thở nhanh theo tuổi",
+      "say": [
+       {
+        "c": [
+         "viem-phoi:rr.byt"
+        ]
+       },
+       {
+        "t": "Trẻ sơ sinh: suy hô hấp khi thở trên 60 hoặc dưới 30 lần/phút; ngừng thở trên 20 giây, hoặc dưới 20 giây kèm nhịp tim dưới 100 lần/phút hay SpO₂ giảm.",
+        "c": [
+         "suy-ho-hap-so-sinh:vn14_9_10_11"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "benh-su",
+    "title": "Khai thác bệnh sử có trọng điểm",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "kho-tho:a5"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a6"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a7"
+        ]
+       },
+       {
+        "t": "Dị vật đường thở thường không ai chứng kiến: trẻ nhỏ có triệu chứng hô hấp phải hỏi tiền sử hít sặc, có thể đã xảy ra vài ngày hoặc vài tuần trước.",
+        "c": [
+         "di-vat-duong-tho:rkfor12"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kham",
+    "title": "Khám lâm sàng",
+    "blocks": [
+     {
+      "h": "Đường thở",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a8"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a9"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a10"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a11"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a12"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a13"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Gắng sức và hiệu quả thở",
+      "say": [
+       {
+        "t": "Đếm nhịp thở trọn 1 phút khi trẻ nằm yên.",
+        "c": [
+         "kho-tho:a14"
+        ]
+       },
+       {
+        "c": [
+         "suy-ho-hap-cap:vn23"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a15"
+        ]
+       },
+       {
+        "t": "Trẻ sơ sinh: phập phồng cánh mũi, rút lõm lồng ngực, thở rên, tím trung tâm, SpO₂ dưới 90%.",
+        "c": [
+         "suy-ho-hap-so-sinh:vn14_12_13_14_15_16"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Tuần hoàn, tri giác, da",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a16"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a17"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a18"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a19"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "canh-bao",
+    "title": "Dấu hiệu cảnh báo và cần xử trí khẩn cấp",
+    "blocks": [
+     {
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a20"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a21"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a22"
+        ]
+       },
+       {
+        "c": [
+         "suy-ho-hap-cap:vn25"
+        ]
+       },
+       {
+        "c": [
+         "suy-ho-hap-cap:vn29"
+        ]
+       },
+       {
+        "c": [
+         "suy-ho-hap-cap:vn35"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a23"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a24"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo bệnh",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a25"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho-thanh-quan:rkacu1"
+        ]
+       },
+       {
+        "c": [
+         "di-vat-duong-tho:rkfor0"
+        ]
+       },
+       {
+        "c": [
+         "tran-khi-mang-phoi:rktho0"
+        ]
+       },
+       {
+        "t": "Hen: trẻ trông không khỏe mà lồng ngực im lặng (không khò khè) có thể sắp suy sụp hô hấp.",
+        "c": [
+         "hen-phe-quan:silent.rch"
+        ]
+       },
+       {
+        "t": "Phản vệ độ III (nguy kịch): tiếng rít thanh quản, phù thanh quản; thở nhanh, khò khè, tím tái; vật vã, hôn mê, co giật; sốc, mạch nhanh nhỏ, tụt huyết áp. Mức độ có thể nặng lên rất nhanh.",
+        "c": [
+         "phan-ve:sev3.byt"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phan-biet",
+    "title": "Chẩn đoán phân biệt theo nhóm nguyên nhân",
+    "blocks": [
+     {
+      "figure": "kho-tho/tiep-can"
+     },
+     {
+      "causes": [
+       {
+        "group": "Đường thở trên: thở rít",
+        "rows": [
+         {
+          "name": "Cách nhận ra",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a26"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm thanh quản do virus",
+          "topic": "viem-thanh-khi-phe-quan",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a30"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Dị vật đường thở",
+          "topic": "di-vat-duong-tho",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a34"
+            ]
+           },
+           {
+            "c": [
+             "kho-tho:a27"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Phản vệ",
+          "topic": "phan-ve",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a29"
+            ]
+           },
+           {
+            "c": [
+             "kho-tho:a28"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm nắp thanh quản",
+          "topic": "viem-nap-thanh-quan-cap",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a31"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Bạch hầu",
+          "topic": "bach-hau",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a32"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Áp xe thành sau họng",
+          "topic": "ap-xe-thanh-sau-hong",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a33"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Đường thở dưới, phổi, màng phổi",
+        "rows": [
+         {
+          "name": "Hen",
+          "topic": "hen-phe-quan",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a35"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm tiểu phế quản",
+          "topic": "viem-tieu-phe-quan",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a36"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm phổi",
+          "topic": "viem-phoi",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a37"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Tràn khí màng phổi",
+          "topic": "tran-khi-mang-phoi",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a38"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Tràn dịch màng phổi",
+          "topic": "tran-dich-mang-phoi",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a39"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Tim",
+        "rows": [
+         {
+          "name": "Suy tim",
+          "topic": "suy-tim",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a40"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Tim bẩm sinh tím",
+          "topic": "tim-bam-sinh",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a41"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm cơ tim",
+          "topic": "viem-co-tim",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a42"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Tràn dịch màng ngoài tim",
+          "topic": "tran-dich-mang-ngoai-tim",
+          "say": [
+           {
+            "c": [
+             "kho-tho:gp1"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Ngoài tim phổi",
+        "rows": [
+         {
+          "name": "Thở nhanh mà không gắng sức",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a43"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Nhiễm toan ceton do đái tháo đường",
+          "topic": "nhiem-toan-ceton",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a44"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Thần kinh trung ương",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a45"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Ngộ độc",
+          "topic": "ngo-doc-cap",
+          "say": [
+           {
+            "c": [
+             "kho-tho:a46"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xet-nghiem",
+    "title": "Xét nghiệm cần chỉ định và lý do",
+    "blocks": [
+     {
+      "tests": [
+       {
+        "name": "SpO₂, glucose máu",
+        "why": [
+         {
+          "c": [
+           "kho-tho:a47"
+          ]
+         },
+         {
+          "c": [
+           "kho-tho:a48"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Khí máu",
+        "why": [
+         {
+          "t": "Làm sau khi đã cấp cứu và tình trạng tạm ổn định, hoặc lấy cùng các xét nghiệm máu khi có suy tuần hoàn.",
+          "c": [
+           "kho-tho:a50",
+           "kho-tho:a49"
+          ]
+         },
+         {
+          "c": [
+           "khi-mau-dong-mach:a73"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "X-quang ngực",
+        "why": [
+         {
+          "c": [
+           "kho-tho:a51"
+          ]
+         },
+         {
+          "t": "Viêm phổi: không làm X-quang ngực, xét nghiệm máu và vi sinh thường quy; X-quang được khuyến cáo khi nghi viêm phổi nặng hoặc có biến chứng.",
+          "c": [
+           "viem-phoi:inv.rch"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Điện tâm đồ",
+        "why": [
+         {
+          "t": "Làm sau khi đã cấp cứu và tình trạng tạm ổn định.",
+          "c": [
+           "kho-tho:a50"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Công thức máu, điện giải đồ, urê, creatinin, nhóm máu, cấy máu",
+        "why": [
+         {
+          "t": "Lấy máu khi có suy tuần hoàn.",
+          "c": [
+           "kho-tho:a49"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dien-giai",
+    "title": "Diễn giải kết quả",
+    "blocks": [
+     {
+      "tool": "khi-mau",
+      "why": "Đọc khí máu theo tuổi, FiO₂ và bệnh cảnh; nêu rối loạn, giả thuyết và phần còn thiếu."
+     },
+     {
+      "h": "Khí máu",
+      "say": [
+       {
+        "t": "Khoảng bình thường theo Bộ Y tế: PaCO₂ 35–45 mmHg, PaO₂ 80–100 mmHg; toan khi pH dưới 7,35, kiềm khi pH trên 7,45.",
+        "c": [
+         "khi-mau-dong-mach:a35",
+         "khi-mau-dong-mach:a38",
+         "khi-mau-dong-mach:a3"
+        ]
+       },
+       {
+        "c": [
+         "khi-mau-dong-mach:a72"
+        ]
+       },
+       {
+        "t": "PaO₂/FiO₂ là cách đánh giá oxy hóa đơn giản và hay dùng, nhưng còn phụ thuộc vào chính FiO₂ đang dùng.",
+        "c": [
+         "khi-mau-dong-mach:a74",
+         "khi-mau-dong-mach:a75"
+        ]
+       },
+       {
+        "t": "Trẻ sơ sinh: suy hô hấp khi PaO₂ dưới 60 mmHg và/hoặc PaCO₂ trên 40 mmHg.",
+        "c": [
+         "suy-ho-hap-so-sinh:vn14_27"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "SpO₂",
+      "say": [
+       {
+        "t": "Khi thở khí trời, SpO₂ dưới 85% báo hiệu tình trạng nguy kịch; ở trẻ dưới 5 tuổi có ho hoặc khó thở, SpO₂ dưới 90% là một dấu hiệu của viêm phổi nặng.",
+        "c": [
+         "kho-tho:a20",
+         "kho-tho:a25"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "X-quang ngực",
+      "say": [
+       {
+        "t": "Tràn khí màng phổi: vùng tăng sáng không có vân phổi, nhu mô phổi bị ép lại, tim và trung thất bị đẩy về bên lành.",
+        "c": [
+         "tran-khi-mang-phoi:vn20"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xu-tri",
+    "title": "Định hướng xử trí theo mức độ nặng",
+    "blocks": [
+     {
+      "h": "Nguy kịch: đường thở tắc, giảm thông khí, giảm tri giác hoặc suy tuần hoàn",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a54"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a56"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a57"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a58"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Khó thở, còn tự thở hiệu quả",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a53"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a55"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a64"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chỗ các nguồn khác nhau",
+      "tone": "watch",
+      "say": [
+       {
+        "t": "Khi nào cho thở oxy: Bộ Y tế cho mọi trẻ khó thở. WHO cho khi SpO₂ dưới 90% ở trẻ khó thở, hoặc dưới 94% ở trẻ khó thở nặng, li bì, co giật hay rối loạn ý thức.",
+        "c": [
+         "kho-tho:a68",
+         "kho-tho:a69"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo nguyên nhân nghi ngờ",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a59"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a61"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a62"
+        ]
+       },
+       {
+        "c": [
+         "di-vat-duong-tho:rkfor0"
+        ]
+       },
+       {
+        "c": [
+         "tran-khi-mang-phoi:rktho0"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Nghi phản vệ",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "phan-ve:when.byt"
+        ]
+       },
+       {
+        "c": [
+         "phan-ve:im.byt"
+        ]
+       },
+       {
+        "c": [
+         "phan-ve:rep.byt"
+        ]
+       },
+       {
+        "c": [
+         "hen-phe-quan:ana.rch"
+        ]
+       }
+      ]
+     },
+     {
+      "figure": "kho-tho-thanh-quan/xu-tri"
+     }
+    ]
+   },
+   {
+    "id": "theo-doi",
+    "title": "Nhập viện, chuyển tuyến và theo dõi",
+    "blocks": [
+     {
+      "h": "Nhập viện, chuyển tuyến",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a65"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a66"
+        ]
+       },
+       {
+        "c": [
+         "kho-tho:a67"
+        ]
+       },
+       {
+        "c": [
+         "viem-phoi:out.byt"
+        ]
+       },
+       {
+        "t": "Viêm phổi, theo Bệnh viện Nhi Hoàng gia Melbourne: nhập viện khi trẻ cần thở oxy, cần bù dịch qua ống thông hoặc tĩnh mạch, hoặc gắng sức hô hấp vừa đến nặng.",
+        "c": [
+         "viem-phoi:admit.rch"
+        ]
+       },
+       {
+        "t": "Viêm tiểu phế quản, theo NICE: nhập viện nếu có bất kỳ dấu hiệu nào: ngừng thở; SpO₂ khí trời dai dẳng dưới 90% ở trẻ từ 6 tuần tuổi, hoặc dưới 92% ở trẻ dưới 6 tuần tuổi hay trẻ có bệnh nền; uống không đủ (50–75% lượng thường ngày); suy hô hấp nặng kéo dài (thở rên, rút lõm lồng ngực rõ, nhịp thở trên 70 lần/phút).",
+        "c": [
+         "viem-tieu-phe-quan:admit.nice"
+        ]
+       },
+       {
+        "c": [
+         "hen-phe-quan:adm.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo dõi",
+      "say": [
+       {
+        "c": [
+         "kho-tho:a63"
+        ]
+       },
+       {
+        "c": [
+         "suy-ho-hap-cap:vn43"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sai-lam",
+    "title": "Những sai lầm thường gặp",
+    "blocks": [
+     {
+      "errors": [
+       {
+        "wrong": "Yên tâm khi trẻ gắng sức lâu bớt rút lõm hoặc thở chậm lại",
+        "say": [
+         {
+          "c": [
+           "suy-ho-hap-cap:vn25"
+          ]
+         },
+         {
+          "c": [
+           "suy-ho-hap-cap:vn21"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Đo độ nặng bằng tiếng thở to hay nhỏ",
+        "say": [
+         {
+          "c": [
+           "suy-ho-hap-cap:vn28"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Yên tâm khi trẻ hen hết khò khè",
+        "say": [
+         {
+          "c": [
+           "hen-phe-quan:silent.rch"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Yên tâm vì PaO₂ bình thường",
+        "say": [
+         {
+          "c": [
+           "khi-mau-dong-mach:a72"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Loại trừ phản vệ vì không thấy dấu hiệu da",
+        "say": [
+         {
+          "c": [
+           "phan-ve:skin.rch"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Bắt trẻ đổi tư thế để khám",
+        "say": [
+         {
+          "c": [
+           "kho-tho:a71"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Loại trừ nhiễm khuẩn vì trẻ không sốt",
+        "say": [
+         {
+          "c": [
+           "kho-tho:a70"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Cho kháng sinh chỉ vì trẻ ho",
+        "say": [
+         {
+          "c": [
+           "kho-tho:a72"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Coi mọi trẻ khò khè là hen",
+        "say": [
+         {
+          "c": [
+           "hen-phe-quan:a8"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "nhiem-khuan-huyet",
+  "name": "Tiếp cận trẻ nghi nhiễm khuẩn huyết",
+  "en": "Approach to the child with suspected sepsis",
+  "topic": "nhiem-khuan-huyet",
+  "near": [
+   "soc-nhiem-khuan",
+   "nhiem-khuan-so-sinh",
+   "sot-tre-nho-khong-ro-nguyen-nhan",
+   "nhiem-nao-mo-cau",
+   "viem-mang-nao",
+   "sot-xuat-huyet-dengue",
+   "tang-lactat-mau"
+  ],
+  "words": "nghi nhiễm khuẩn huyết, nhiễm trùng huyết, sốc nhiễm khuẩn, trẻ sốt trông nặng, sepsis, septic shock, suspected sepsis, bacteraemia",
+  "updated": "2026-12-30",
+  "now": [
+   {
+    "t": "Tìm dấu hiệu nguy cơ cao và dấu hiệu sốc trước; huyết áp bình thường không loại trừ sốc.",
+    "c": [
+     "nhiem-khuan-huyet:high.nice",
+     "soc-nhiem-khuan:early.byt"
+    ]
+   },
+   {
+    "t": "Lấy máu cấy trước khi tiêm kháng sinh, cùng lúc đo glucose và lactat.",
+    "c": [
+     "nhiem-khuan-huyet:labs.byt",
+     "nhiem-khuan-huyet:a23"
+    ]
+   },
+   {
+    "t": "Có từ một tiêu chuẩn nguy cơ cao: kháng sinh phổ rộng trong vòng 1 giờ, không chờ kết quả xét nghiệm.",
+    "c": [
+     "nhiem-khuan-huyet:time.nice",
+     "nhiem-khuan-huyet:lact.rch"
+    ]
+   },
+   {
+    "t": "Có sốc: truyền dịch tinh thể từng đợt, đánh giá lại sau mỗi đợt.",
+    "c": [
+     "soc-nhiem-khuan:fluid.byt"
+    ]
+   }
+  ],
+  "parts": [
+   {
+    "id": "van-de",
+    "title": "Định nghĩa và xác định vấn đề",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:def.byt"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:def.rch"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a4"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a22"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Hai bộ tiêu chuẩn",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:crit.byt"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:crit.phoenix"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "benh-su",
+    "title": "Khai thác bệnh sử có trọng điểm",
+    "blocks": [
+     {
+      "h": "Diễn biến",
+      "say": [
+       {
+        "t": "Hỏi thời gian sốt hoặc hạ thân nhiệt, bệnh có nặng lên nhanh không, đã phải tái khám chưa; thay đổi ý thức, bú hoặc ăn kém, tiểu ít, đau dữ dội không rõ nguyên nhân; kháng sinh đã dùng, nơi vừa đi đến.",
+        "c": [
+         "nhiem-khuan-huyet:a8",
+         "nhiem-khuan-huyet:a9"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a10"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Yếu tố làm hạ ngưỡng nghi ngờ",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:risk.rch"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:risk.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ sơ sinh",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-so-sinh:vn50_16_17_18_19_20_21"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kham",
+    "title": "Khám lâm sàng",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:a11"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a12"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a13"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a15"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a36"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Tìm ổ nhiễm khuẩn",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:a14"
+        ]
+       },
+       {
+        "c": [
+         "soc-nhiem-khuan:a3"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "canh-bao",
+    "title": "Dấu hiệu cảnh báo và cần xử trí khẩn cấp",
+    "blocks": [
+     {
+      "h": "Trẻ dưới 2 tháng",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:a16"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a17"
+        ]
+       },
+       {
+        "t": "Trẻ sơ sinh, theo NICE: ngừng thở; co giật; cần hồi sức tim phổi; cần thở máy; dấu hiệu sốc.",
+        "c": [
+         "nhiem-khuan-so-sinh:red.nice"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ nhỏ, nguy cơ cao",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:high.nice"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a18"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a19"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ nhỏ, nguy cơ trung bình đến cao",
+      "tone": "watch",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:a20"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Dấu hiệu của sốc và của bệnh rất nặng",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "soc-nhiem-khuan:early.byt"
+        ]
+       },
+       {
+        "c": [
+         "soc-nhiem-khuan:type.byt"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:temp.rch"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-nao-mo-cau:rkfev0"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phan-biet",
+    "title": "Chẩn đoán phân biệt theo nhóm nguyên nhân",
+    "blocks": [
+     {
+      "figure": "nhiem-khuan-huyet/tiep-can"
+     },
+     {
+      "causes": [
+       {
+        "group": "Nhiễm khuẩn có thể đi cùng",
+        "rows": [
+         {
+          "name": "Viêm phổi",
+          "topic": "viem-phoi",
+          "say": [
+           {
+            "t": "Viêm phổi nặng: đồng thời nghĩ đến nhiễm khuẩn huyết.",
+            "c": [
+             "viem-phoi:sev.rch"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm màng não",
+          "topic": "viem-mang-nao",
+          "say": [
+           {
+            "c": [
+             "viem-mang-nao:warn.nice"
+            ]
+           },
+           {
+            "c": [
+             "viem-mang-nao:vn51_1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Nhiễm não mô cầu",
+          "topic": "nhiem-nao-mo-cau",
+          "say": [
+           {
+            "c": [
+             "nhiem-nao-mo-cau:a8"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hội chứng sốc nhiễm độc",
+          "topic": "hoi-chung-soc-nhiem-doc",
+          "say": [
+           {
+            "c": [
+             "hoi-chung-soc-nhiem-doc:ab37270"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Nhiễm trùng khác dễ nhầm",
+        "rows": [
+         {
+          "name": "Sốt xuất huyết Dengue",
+          "topic": "sot-xuat-huyet-dengue",
+          "say": [
+           {
+            "c": [
+             "sot-xuat-huyet-dengue:crit"
+            ]
+           },
+           {
+            "c": [
+             "sot-xuat-huyet-dengue:f4"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Sốt rét",
+          "topic": "sot-ret",
+          "say": [
+           {
+            "c": [
+             "sot-ret:vnr1_34"
+            ]
+           },
+           {
+            "c": [
+             "sot-ret:a7"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "MIS-C",
+          "topic": "mis-c",
+          "say": [
+           {
+            "c": [
+             "mis-c:ab79760"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Không do nhiễm khuẩn",
+        "rows": [
+         {
+          "name": "Suy thượng thận",
+          "topic": "suy-thuong-than",
+          "say": [
+           {
+            "c": [
+             "suy-thuong-than:rkadr1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm cơ tim",
+          "topic": "viem-co-tim",
+          "say": [
+           {
+            "c": [
+             "viem-co-tim:warn.byt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hẹp eo động mạch chủ ở trẻ sơ sinh",
+          "topic": "hep-eo-dong-mach-chu",
+          "say": [
+           {
+            "c": [
+             "hep-eo-dong-mach-chu:a6"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Rối loạn chuyển hóa bẩm sinh",
+          "topic": "roi-loan-chuyen-hoa-bam-sinh",
+          "say": [
+           {
+            "c": [
+             "tang-lactat-mau:vn18"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Các bệnh khác",
+          "say": [
+           {
+            "c": [
+             "nhiem-khuan-huyet:a5"
+            ]
+           },
+           {
+            "c": [
+             "soc-nhiem-khuan:a9"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xet-nghiem",
+    "title": "Xét nghiệm cần chỉ định và lý do",
+    "blocks": [
+     {
+      "tests": [
+       {
+        "name": "Cấy máu",
+        "why": [
+         {
+          "t": "Lấy trước khi tiêm kháng sinh.",
+          "c": [
+           "nhiem-khuan-huyet:labs.byt"
+          ]
+         },
+         {
+          "c": [
+           "nhiem-khuan-huyet:a24"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Khí máu, lactat, glucose",
+        "why": [
+         {
+          "c": [
+           "soc-nhiem-khuan:a8"
+          ]
+         },
+         {
+          "t": "Lấy ngay cùng cấy máu khi có từ một tiêu chuẩn nguy cơ cao.",
+          "c": [
+           "nhiem-khuan-huyet:a23"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Công thức máu, CRP hoặc procalcitonin",
+        "why": [
+         {
+          "t": "Bạch cầu nằm trong tiêu chuẩn nghi ngờ của Bộ Y tế; CRP hoặc procalcitonin làm khi có điều kiện.",
+          "c": [
+           "nhiem-khuan-huyet:crit.byt",
+           "nhiem-khuan-huyet:labs.byt"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Điện giải, creatinin, chức năng gan, đông máu",
+        "why": [
+         {
+          "t": "Tìm rối loạn cơ quan.",
+          "c": [
+           "nhiem-khuan-huyet:a23",
+           "nhiem-khuan-huyet:a25"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Cấy bệnh phẩm ổ nhiễm",
+        "why": [
+         {
+          "t": "Lấy ở ổ nhiễm trùng nghi ngờ.",
+          "c": [
+           "nhiem-khuan-huyet:labs.byt"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Nước tiểu, dịch não tủy ở trẻ rất nhỏ",
+        "why": [
+         {
+          "c": [
+           "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Xét nghiệm ở trẻ sơ sinh",
+        "why": [
+         {
+          "c": [
+           "nhiem-khuan-so-sinh:cult.nice"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dien-giai",
+    "title": "Diễn giải kết quả",
+    "blocks": [
+     {
+      "tool": "khi-mau",
+      "why": "Đọc toan chuyển hóa, lactat và khoảng trống anion trong bệnh cảnh của trẻ."
+     },
+     {
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:a21"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Lactat",
+      "say": [
+       {
+        "t": "Trên 2 mmol/L khi nghi nhiễm khuẩn huyết là đáng lo; trên 4 mmol/L liên quan tử vong cao hơn. Kết quả bình thường không loại trừ bệnh.",
+        "c": [
+         "nhiem-khuan-huyet:lact.rch"
+        ]
+       },
+       {
+        "c": [
+         "tang-lactat-mau:a8"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Rối loạn cơ quan",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:a25"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "CRP và dấu ấn viêm ở trẻ sơ sinh",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-so-sinh:vn50_38_39"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-so-sinh:bio.ch"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xu-tri",
+    "title": "Định hướng xử trí theo mức độ nặng",
+    "blocks": [
+     {
+      "figure": "nhiem-khuan-huyet/xu-tri"
+     },
+     {
+      "h": "Nguy cơ cao hoặc nghi sốc: kháng sinh trong giờ đầu",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "soc-nhiem-khuan:abx.byt"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:time.nice"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:time.se"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chọn kháng sinh ban đầu",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:abxy.byt"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:abx.byt"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:abx.rch"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:abx.nice"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a34"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Có sốc: bù dịch",
+      "say": [
+       {
+        "c": [
+         "soc-nhiem-khuan:fluid.byt"
+        ]
+       },
+       {
+        "t": "WHO gợi ý dung dịch tinh thể hơn dung dịch keo cho trẻ 2 tháng–12 tuổi bị sốc không do chảy máu, ưu tiên tinh thể cân bằng.",
+        "c": [
+         "nhiem-khuan-huyet:a28",
+         "nhiem-khuan-huyet:a29"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a31"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a32"
+        ]
+       },
+       {
+        "c": [
+         "soc-nhiem-khuan:goal.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Còn sốc sau bù dịch: thuốc vận mạch, corticosteroid",
+      "say": [
+       {
+        "c": [
+         "soc-nhiem-khuan:vaso.byt"
+        ]
+       },
+       {
+        "c": [
+         "soc-nhiem-khuan:vaso.rch"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a35"
+        ]
+       },
+       {
+        "c": [
+         "soc-nhiem-khuan:ste.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "figure": "soc-nhiem-khuan/gio-dau"
+     },
+     {
+      "h": "Kiểm soát ổ nhiễm",
+      "say": [
+       {
+        "c": [
+         "soc-nhiem-khuan:source.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chỗ các nguồn khác nhau",
+      "tone": "watch",
+      "say": [
+       {
+        "t": "Thể tích mỗi lần bù: Bộ Y tế 20 ml/kg trong 15 phút, lặp lại đến 60 ml/kg.",
+        "c": [
+         "soc-nhiem-khuan:fluid.byt"
+        ]
+       },
+       {
+        "t": "NICE: 10 ml/kg trong dưới 10 phút, mỗi bolus tối đa 250 ml.",
+        "c": [
+         "nhiem-khuan-huyet:a26"
+        ]
+       },
+       {
+        "t": "Sổ tay WHO: 10–20 ml/kg trong 30 phút, lặp lại tới 40–60 ml/kg trong giờ đầu.",
+        "c": [
+         "nhiem-khuan-huyet:a27"
+        ]
+       },
+       {
+        "c": [
+         "soc-nhiem-khuan:conflict.byt"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "theo-doi",
+    "title": "Nhập viện, chuyển tuyến và theo dõi",
+    "blocks": [
+     {
+      "h": "Nhập viện, chuyển tuyến",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:ref.nice"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a37"
+        ]
+       },
+       {
+        "t": "Trẻ sốt 22–28 ngày tuổi (tuổi hiệu chỉnh): vẫn phải nhập viện. Nếu trông khỏe và chỉ số viêm nguy cơ thấp thì có thể hoãn chọc dò tủy sống và kháng sinh.",
+        "c": [
+         "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1"
+        ]
+       },
+       {
+        "c": [
+         "soc-nhiem-khuan:icu.rch"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo dõi",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:mon.nice"
+        ]
+       },
+       {
+        "c": [
+         "soc-nhiem-khuan:a7"
+        ]
+       },
+       {
+        "c": [
+         "nhiem-khuan-huyet:a33"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Đánh giá lại kháng sinh",
+      "say": [
+       {
+        "c": [
+         "nhiem-khuan-huyet:dur.byt"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sai-lam",
+    "title": "Những sai lầm thường gặp",
+    "blocks": [
+     {
+      "errors": [
+       {
+        "wrong": "Loại trừ nhiễm khuẩn huyết vì thân nhiệt bình thường",
+        "say": [
+         {
+          "c": [
+           "nhiem-khuan-huyet:temp.rch"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Chờ huyết áp tụt mới nghĩ đến sốc",
+        "say": [
+         {
+          "c": [
+           "nhiem-khuan-huyet:a13"
+          ]
+         },
+         {
+          "c": [
+           "nhiem-khuan-huyet:a39"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Chờ kết quả xét nghiệm rồi mới điều trị, hoặc yên tâm vì lactat bình thường",
+        "say": [
+         {
+          "c": [
+           "nhiem-khuan-huyet:lact.rch"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Quy sốt cho virus ở trẻ nặng",
+        "say": [
+         {
+          "c": [
+           "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb3"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Coi SIRS là nhiễm khuẩn huyết",
+        "say": [
+         {
+          "c": [
+           "nhiem-khuan-huyet:a38"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Mất thời gian phân biệt sốc nóng với sốc lạnh",
+        "say": [
+         {
+          "c": [
+           "soc-nhiem-khuan:type.rch"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Hồi sức bằng hydroxyethyl starch",
+        "say": [
+         {
+          "c": [
+           "nhiem-khuan-huyet:a30"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "viem-mang-nao",
+  "name": "Tiếp cận trẻ nghi viêm màng não",
+  "en": "Approach to the child with suspected meningitis",
+  "topic": "viem-mang-nao",
+  "near": [
+   "viem-nao",
+   "dich-nao-tuy",
+   "nhiem-nao-mo-cau",
+   "nhiem-khuan-huyet",
+   "nhiem-khuan-so-sinh",
+   "herpes-simplex",
+   "lao",
+   "co-giat"
+  ],
+  "words": "nghi viêm màng não, viêm màng não mủ, cứng gáy, thóp phồng, hội chứng màng não, meningitis, suspected meningitis, neck stiffness, lumbar puncture",
+  "updated": "2026-12-30",
+  "now": [
+   {
+    "c": [
+     "viem-mang-nao:f1"
+    ]
+   },
+   {
+    "t": "Lấy máu cấy và chọc dò tủy sống sớm, trước kháng sinh, khi không có chống chỉ định.",
+    "c": [
+     "viem-mang-nao:a26",
+     "viem-mang-nao:a19"
+    ]
+   },
+   {
+    "t": "Chọc dò phải hoãn hoặc làm chậm trên 30 phút: cho kháng sinh tĩnh mạch trước.",
+    "c": [
+     "viem-mang-nao:rkmen1",
+     "viem-mang-nao:lp.rch"
+    ]
+   },
+   {
+    "t": "Kháng sinh tĩnh mạch trong vòng 1 giờ từ lúc đến bệnh viện.",
+    "c": [
+     "viem-mang-nao:time.nice"
+    ]
+   }
+  ],
+  "parts": [
+   {
+    "id": "van-de",
+    "title": "Định nghĩa và xác định vấn đề",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:def.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a6"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a15"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a17"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Tác nhân theo tuổi",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:etio.nhitw"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "benh-su",
+    "title": "Khai thác bệnh sử có trọng điểm",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:a12"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a13"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:sym.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Yếu tố nguy cơ",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:risk.rch"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a10"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kham",
+    "title": "Khám lâm sàng",
+    "blocks": [
+     {
+      "h": "Dấu hiệu màng não",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:sign.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a14"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ sơ sinh",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:neo.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a8"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:vn51_17"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "canh-bao",
+    "title": "Dấu hiệu cảnh báo và cần xử trí khẩn cấp",
+    "blocks": [
+     {
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:warn.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:warn.nice"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a16"
+        ]
+       },
+       {
+        "t": "Nhiễm não mô cầu có thể gây tử vong nhanh, kể cả khi đã điều trị.",
+        "c": [
+         "nhiem-nao-mo-cau:rkacu0"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ sơ sinh nghi nhiễm herpes simplex",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:hsvss"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phan-biet",
+    "title": "Chẩn đoán phân biệt theo nhóm nguyên nhân",
+    "blocks": [
+     {
+      "figure": "viem-mang-nao/chan-doan"
+     },
+     {
+      "causes": [
+       {
+        "group": "Nhiễm khuẩn hệ thần kinh trung ương khác",
+        "rows": [
+         {
+          "name": "Viêm màng não do virus",
+          "say": [
+           {
+            "c": [
+             "viem-mang-nao:a18"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm não",
+          "topic": "viem-nao",
+          "say": [
+           {
+            "c": [
+             "viem-nao:rkmen0"
+            ]
+           },
+           {
+            "c": [
+             "viem-nao:sign.byt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm não do herpes simplex",
+          "topic": "herpes-simplex",
+          "say": [
+           {
+            "c": [
+             "viem-nao:hsv.rch"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Lao màng não",
+          "topic": "lao",
+          "say": [
+           {
+            "t": "Nghĩ tới khi trẻ nhỏ tiếp xúc gần với người bệnh lao.",
+            "c": [
+             "viem-mang-nao:a10"
+            ]
+           },
+           {
+            "t": "Điểm lâm sàng của Bộ Y tế: bệnh trên 5 ngày; sút cân, ra mồ hôi đêm hoặc ho trên 2 tuần; tiếp xúc nguồn lây; tổn thương thần kinh sọ, thay đổi tính tình.",
+            "c": [
+             "dich-nao-tuy:a38"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Không phải nhiễm khuẩn màng não",
+        "rows": [
+         {
+          "name": "Co giật do sốt",
+          "topic": "co-giat-do-sot",
+          "say": [
+           {
+            "c": [
+             "co-giat-do-sot:simple.byt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Các bệnh cần loại trừ khi nghi viêm não",
+          "say": [
+           {
+            "c": [
+             "viem-nao:ddx.byt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hôn mê chưa rõ nguyên nhân",
+          "topic": "hon-me",
+          "say": [
+           {
+            "c": [
+             "hon-me:f2"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xet-nghiem",
+    "title": "Xét nghiệm cần chỉ định và lý do",
+    "blocks": [
+     {
+      "tests": [
+       {
+        "name": "Chọc dò tủy sống",
+        "why": [
+         {
+          "c": [
+           "viem-mang-nao:lp.byt"
+          ]
+         },
+         {
+          "c": [
+           "viem-mang-nao:a19"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Phải làm trên dịch não tủy",
+        "why": [
+         {
+          "t": "Nhuộm Gram; đếm và phân loại bạch cầu; protein, glucose và tỷ số glucose dịch não tủy/máu; nuôi cấy kèm kháng sinh đồ; PCR tìm tác nhân phù hợp.",
+          "c": [
+           "viem-mang-nao:a21",
+           "viem-mang-nao:a22",
+           "viem-mang-nao:a23",
+           "viem-mang-nao:a24"
+          ]
+         },
+         {
+          "c": [
+           "dich-nao-tuy:a10"
+          ]
+         },
+         {
+          "c": [
+           "dich-nao-tuy:a11"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Cấy máu",
+        "why": [
+         {
+          "c": [
+           "viem-mang-nao:a26"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Công thức máu, glucose, khí máu có lactat, urê, điện giải",
+        "why": [
+         {
+          "c": [
+           "viem-mang-nao:a27"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Chụp sọ não trước chọc dò",
+        "why": [
+         {
+          "c": [
+           "viem-mang-nao:img.nice"
+          ]
+         },
+         {
+          "c": [
+           "viem-mang-nao:a28"
+          ]
+         },
+         {
+          "c": [
+           "viem-mang-nao:a29"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dien-giai",
+    "title": "Diễn giải kết quả",
+    "blocks": [
+     {
+      "tool": "dich-nao-tuy",
+      "why": "Đọc tế bào, protein, glucose theo tuổi; đặt viêm màng não do vi khuẩn, virus, lao cạnh dữ kiện của trẻ."
+     },
+     {
+      "h": "Kiểu biến đổi dịch não tủy",
+      "say": [
+       {
+        "c": [
+         "dich-nao-tuy:a26"
+        ]
+       },
+       {
+        "c": [
+         "dich-nao-tuy:a30"
+        ]
+       },
+       {
+        "c": [
+         "dich-nao-tuy:a35"
+        ]
+       },
+       {
+        "c": [
+         "dich-nao-tuy:a31"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ sơ sinh",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:vn51_30"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:vn51_32"
+        ]
+       },
+       {
+        "c": [
+         "dich-nao-tuy:a29"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Khi kết quả không rõ",
+      "say": [
+       {
+        "c": [
+         "dich-nao-tuy:a62"
+        ]
+       },
+       {
+        "t": "Trẻ sơ sinh: vi khuẩn học dịch não tủy âm tính không loại trừ viêm màng não.",
+        "c": [
+         "viem-mang-nao:vn51_34"
+        ]
+       },
+       {
+        "c": [
+         "dich-nao-tuy:a59"
+        ]
+       },
+       {
+        "c": [
+         "dich-nao-tuy:a44"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:ddx.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Xét nghiệm máu",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:a36"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xu-tri",
+    "title": "Định hướng xử trí theo mức độ nặng",
+    "blocks": [
+     {
+      "figure": "viem-mang-nao/xu-tri"
+     },
+     {
+      "h": "Rất nặng hoặc chưa chọc dò được",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:rklum1"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a30"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:f1"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:fluid.rch"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Kháng sinh ban đầu theo tuổi",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:abx0.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:vn51_61"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:neo.rch"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:abx.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:abx5.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:abx.rch"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chưa loại trừ được viêm não",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:a31"
+        ]
+       },
+       {
+        "c": [
+         "viem-nao:abx.rch"
+        ]
+       },
+       {
+        "c": [
+         "viem-nao:acv.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-nao:acv.rch"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Dexamethason",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:dexa.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:dexa.nice"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:dexa.rch"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Co giật, tăng áp lực nội sọ",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:seiz.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:osm.nice"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chỗ các nguồn khác nhau",
+      "tone": "watch",
+      "say": [
+       {
+        "t": "Thời hạn kháng sinh: NICE trong vòng 1 giờ từ lúc đến bệnh viện, Bệnh viện Nhi Hoàng gia Melbourne trong vòng 30 phút từ khi quyết định điều trị.",
+        "c": [
+         "viem-mang-nao:time.nice",
+         "viem-mang-nao:time.rch"
+        ]
+       },
+       {
+        "t": "Aciclovir khi nghi viêm não do herpes simplex, truyền tĩnh mạch mỗi 8 giờ: Bộ Y tế 10 mg/kg; Bệnh viện Nhi Hoàng gia Melbourne 500 mg/m² hoặc 20 mg/kg cho trẻ 3 tháng đến 12 tuổi, 10 mg/kg cho trẻ trên 12 tuổi (cả hai nguồn không nêu liều tối đa).",
+        "c": [
+         "viem-nao:acv.byt",
+         "viem-nao:acv.rch"
+        ]
+       },
+       {
+        "t": "Dexamethason: Bộ Y tế 0,2–0,4 mg/kg/ngày trong 3 ngày đầu, cho trường hợp nặng (nguồn không nêu liều tối đa); Bệnh viện Nhi Hoàng gia Melbourne 0,15 mg/kg (tối đa 10 mg) mỗi 6 giờ trong 4 ngày, từ 2 tháng tuổi.",
+        "c": [
+         "viem-mang-nao:dexa.byt",
+         "viem-mang-nao:dexa.rch"
+        ]
+       },
+       {
+        "t": "Dịch duy trì: NICE không hạn chế thường quy xuống dưới nhu cầu, Bệnh viện Nhi Hoàng gia Melbourne cho tối đa 2/3 nhu cầu.",
+        "c": [
+         "viem-mang-nao:fluid.nice",
+         "viem-mang-nao:fluid.rch"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "theo-doi",
+    "title": "Nhập viện, chuyển tuyến và theo dõi",
+    "blocks": [
+     {
+      "h": "Nhập viện, chuyển tuyến",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:a33"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:f2"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a34"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a35"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo dõi khi nằm viện",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:mon.rch"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:mon.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:a32"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:vn51_62"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Ra viện và tái khám",
+      "say": [
+       {
+        "c": [
+         "viem-mang-nao:dis.byt"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:fu.nice"
+        ]
+       },
+       {
+        "c": [
+         "viem-mang-nao:fu.rch"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sai-lam",
+    "title": "Những sai lầm thường gặp",
+    "blocks": [
+     {
+      "errors": [
+       {
+        "wrong": "Loại trừ bệnh ở trẻ sơ sinh vì không có dấu hiệu màng não",
+        "say": [
+         {
+          "c": [
+           "viem-mang-nao:a7"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Hoãn chọc dò để chờ kết quả máu",
+        "say": [
+         {
+          "c": [
+           "viem-mang-nao:a36"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Chậm điều trị để chờ chụp sọ não",
+        "say": [
+         {
+          "c": [
+           "viem-mang-nao:a30"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Dùng CT sọ não bình thường để cho phép chọc dò",
+        "say": [
+         {
+          "c": [
+           "viem-mang-nao:img.rch"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Hoãn chọc dò chỉ vì trẻ thở nhanh, tim nhanh",
+        "say": [
+         {
+          "c": [
+           "viem-mang-nao:a20"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Yên tâm vì vi khuẩn học dịch não tủy âm tính ở trẻ sơ sinh",
+        "say": [
+         {
+          "c": [
+           "viem-mang-nao:vn51_34"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Áp dụng hướng dẫn viêm màng não của WHO cho trẻ sơ sinh",
+        "say": [
+         {
+          "c": [
+           "viem-mang-nao:a37"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -138,3 +138,19 @@ test("đọc xét nghiệm: trang có đủ quy tắc, nguồn, giới hạn, v�
   }
   assert.ok(links >= 30, String(links)); for (const p of ["", "cap-cuu/", "trieu-chung/", "benh/viem-phoi/"]) assert.match(html(p), /href="[^"]*\/tiep-can\/"/, p);
 });
+test("tiếp cận theo hội chứng: tìm được trang, và bài bệnh vẫn đứng đầu khi tìm tên bệnh", async () => {
+  await among("tiếp cận co giật", "/tiep-can/co-giat/", 2); await among("tiếp cận trẻ khó thở", "/tiep-can/kho-tho/", 2); await first("lưu đồ khó thở", "/chu-de/kho-tho/#hinh-tiep-can"); await among("nghi nhiễm khuẩn huyết", "/tiep-can/nhiem-khuan-huyet/", 3); await among("nghi viêm màng não", "/tiep-can/viem-mang-nao/", 3); await among("approach to seizure", "/tiep-can/co-giat/", 3);
+  for (const [q, u] of [["co giật", "/co-giat/"], ["khó thở", "/kho-tho/"], ["nhiễm khuẩn huyết", "/nhiem-khuan-huyet/"], ["viêm màng não", "/viem-mang-nao/"]]) { const at = placeOf(u.split("/")[1]); await among(q, `/${at}`, 2); }
+});
+test("tiếp cận theo hội chứng: đủ mười phần, dòng nào cũng nêu nguồn, dẫn hai chiều với bài", () => {
+  const A = DATASET("approach.json"), hub = html("tiep-can/"); assert.equal(A.length, 4);
+  for (const p of A) {
+    const h = html(`tiep-can/${p.slug}/`), at = placeOf(p.topic); assert.equal((h.match(/<section class="sec part"/g) ?? []).length, 11, p.slug); assert.ok(hub.includes(`/tiep-can/${p.slug}/"`), p.slug); assert.ok(html(at).includes(`/tiep-can/${p.slug}/"`), `${at} → ${p.slug}`); assert.ok(h.includes(`/${at}"`), `${p.slug} → ${at}`);
+    for (const s of ["Chưa có bác sĩ duyệt", "không phải quy định chung của cả nước", "không thay cho đánh giá tại giường bệnh"]) assert.ok(h.includes(s), `${p.slug}: ${s}`);
+    // a number in the text leads to an entry of the list, and no line of the ten parts stands without one
+    const list = new Set([...h.matchAll(/ id="(tl-\d+)"/g)].map((m) => m[1])), marks = [...h.matchAll(/href="#(tl-\d+)"/g)].map((m) => m[1]); assert.ok(list.size >= 10 && marks.length > 80, p.slug); for (const m of marks) assert.ok(list.has(m), `${p.slug}: ${m}`);
+    for (const m of h.matchAll(/<dd>(.*?)<\/dd>/gs)) assert.ok(m[1].includes('class="cite"'), `${p.slug}: ${m[1].slice(0, 90)}`); for (const c of p.parts[4].blocks.flatMap((b) => b.causes ?? []).flatMap((g) => g.rows)) if (c.topic) assert.ok(h.includes(`/${placeOf(c.topic)}"`), `${p.slug} → ${c.topic}`);
+  }
+  // a hospital is named as a hospital, never by an acronym that a reader may take for a national body
+  for (const p of A) assert.doesNotMatch(html(`tiep-can/${p.slug}/`), /class="from">(?:RCH|NHP)/);
+});
