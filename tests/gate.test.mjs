@@ -61,4 +61,12 @@ run("lịch tự nhận đã được chuyên gia duyệt mà không có tên th
 run("lịch mở rộng thiếu phạm vi triển khai thì chặn", () => vaxed((d, s) => { delete s.rows[1].rollout; }, /phạm vi triển khai/));
 run("quy tắc tiêm bù có số lạ thì chặn", () => vaxed((d) => { d.catchup[0].rule += ", nhắc sau 99 tuần"; }, /số trong bảng tiêm chủng/));
 run("bỏ dữ liệu tiêm chủng mà còn bài về vắc xin thì chặn", async () => { const r = await broken("immunization.json", () => JSON.stringify({ labels: { kind: {}, status: {}, rollout: {} }, schedules: [], catchup: [], minimum: [], spacing: [], reactions: [], products: [], catalogue: { vaccines: [], topics: [] } })); assert.ok(!r.ok); assert.match(r.text, /đúng một lịch tiêm chủng mở rộng/); });
+// reading a laboratory result: a row without source, with a number of its own, with a dose, or a worked case gone wrong does not get out
+const readings = async (fn, re) => { const r = await broken("reasoning.json", (t) => { const d = JSON.parse(t); fn(d.find((m) => m.slug === "khi-mau"), d); return JSON.stringify(d); }); assert.ok(!r.ok); assert.match(r.text, re); };
+run("dòng đọc xét nghiệm không có nguồn thì chặn", () => readings((m) => { m.findings.find((x) => !x.tool).c = []; }, /dòng đọc xét nghiệm không có phát biểu làm nguồn/));
+run("dòng đọc xét nghiệm có số lạ thì chặn", () => readings((m) => { m.mechanisms.find((x) => !x.tool).t += " Mức 987."; }, /số trong bộ đọc xét nghiệm không có trong phát biểu/));
+run("bộ đọc xét nghiệm nêu liều thì chặn", () => readings((m) => { m.next.find((x) => !x.tool).t += " Bù mL/kg."; }, /bộ đọc xét nghiệm nêu liều/));
+run("giả thuyết dẫn tới bài không có thì chặn", () => readings((m) => { m.causes[0].topic = "bai-khong-co"; }, /dẫn tới bài không có/));
+run("đổi ngưỡng làm ca chuẩn sai thì chặn", () => readings((m, d) => { for (const c of d.flatMap((x) => x.causes)) c.if = "khong_co_that"; }, /trả lời sai ca chuẩn/));
+run("mất một bộ đọc xét nghiệm thì chặn", () => readings((m, d) => { d.splice(d.indexOf(m), 1); }, /thiếu bộ đọc xét nghiệm/));
 });

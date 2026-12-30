@@ -1,0 +1,6 @@
+// Small pieces that the forms of the calculators and of the readings share.
+const NS = "http://www.w3.org/2000/svg";
+export const h = (tag, attrs, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs ?? {})) { if (v === null || v === undefined || v === false) continue; if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (k === "class") e.className = v; else e.setAttribute(k, v === true ? "" : v); } e.append(...kids.flat(9).filter((x) => x !== null && x !== undefined && x !== false && x !== "")); return e; };
+export const s = (tag, attrs, ...kids) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); e.append(...kids); return e; };
+export const field = (label, control, help) => h("label", { class: "field" }, label, control, help ? h("small", null, help) : null), text = (name) => h("input", { class: "input", name, inputmode: "decimal", autocomplete: "off" }), select = (name, opts, first = "Chọn") => h("select", { class: "input", name }, first === null ? null : h("option", { value: "" }, first), opts.map(([v, l]) => h("option", { value: v }, l)));
+export const note = (tone, ...k) => h("p", { class: `note ${tone}` }, ...k);

@@ -9,7 +9,7 @@ import { createEngine } from "../site/client/engine.js";
 const DIST = path.resolve(process.env.DIST_DIR ?? "dist"), DATA = path.resolve(process.env.DATA_DIR ?? "data"), html = (p) => readFileSync(path.join(DIST, p, p.endsWith(".html") ? "" : "index.html"), "utf8").toString();
 let bytes = 0; const engine = createEngine(async (p) => { const s = readFileSync(path.join(DIST, p), "utf8"); bytes += gzipSync(s).length; return JSON.parse(s); });
 const find = (q, o) => engine.search(q, { size: 20, ...o }), urls = async (q, n = 3, o) => (await find(q, o)).items.slice(0, n).map((i) => i.u), title = (i) => i.t ?? i.doc.title_vi ?? i.doc.title;
-const placeOf = (id) => `${["tiem-chung", "benh", "chu-de"].find((k) => existsSync(path.join(DIST, k, id)))}/${id}/`;
+const placeOf = (id) => id === "tiem-chung" ? "tiem-chung/tong-quan/" : `${["tiem-chung", "benh", "chu-de"].find((k) => existsSync(path.join(DIST, k, id)))}/${id}/`;
 const first = async (q, u) => assert.equal((await urls(q, 1))[0], u, q), among = async (q, u, n = 5, o) => { const l = await urls(q, n, o); assert.ok(l.some((x) => x.startsWith(u)), `${q}: ${l.join(" | ")}`); };
 
 test("tên bệnh, có dấu và không dấu", async () => { for (const q of ["viêm phổi", "viem phoi", "VIÊM PHỔI", "viêm  phổi "]) await first(q, "/benh/viem-phoi/"); await first("tay chân miệng", "/benh/tay-chan-mieng/"); await first("sot xuat huyet dengue", "/benh/sot-xuat-huyet-dengue/"); });
@@ -73,7 +73,7 @@ test("nhóm tiếp cận gồm triệu chứng và lưu đồ chẩn đoán; l�
 test("tìm được phác đồ, hướng dẫn, thuốc, công cụ theo tên trong gợi ý", async () => { const has = async (q, cat) => assert.ok((await engine.suggest(q, 10)).some((x) => x.c === cat), `${q} → ${cat}`); await has("cắt cơn co giật", "luu-do"); await has("parac", "thuoc"); await has("khoảng trống anion", "cong-cu"); await has("hen ph", "benh"); });
 test("mọi hình, lưu đồ, bảng của danh mục đứng trong bài, được đánh số và có trong mục lục", () => {
   const v = DATASET("visuals.json"), pics = v.filter((x) => x.type === "IMAGE"); assert.ok(pics.length > 150 && v.length > 400);
-  for (const x of v.filter((_, i) => i % 7 === 0)) { const h = html(placeOf(x.article_id)), id = `hinh-${x.visual_id.split("/")[1]}`; assert.ok(h.includes(`id="${id}" data-kind="${x.type}"`), x.visual_id); assert.match(h, new RegExp(`<a href="#${id}"><span class="muted">(Hình|Lưu đồ|Bảng|Biểu đồ|Sơ đồ) \\d+</span>`)); }
+  const seen = new Map(), at = (s) => seen.get(s) ?? (seen.set(s, html(placeOf(s))), seen.get(s)); for (const x of v) { const h = at(x.article_id), id = `hinh-${x.visual_id.split("/")[1]}`; assert.ok(h.includes(`id="${id}" data-kind="${x.type}"`), x.visual_id); assert.match(h, new RegExp(`<a href="#${id}"><span class="muted">(Hình|Lưu đồ|Bảng|Biểu đồ|Sơ đồ) \\d+</span>`)); }
   const k = html("benh/benh-kawasaki/"), fig = k.slice(k.indexOf('id="hinh-da-niem-mac"'), k.indexOf("</figure>", k.indexOf('id="hinh-da-niem-mac"'))); for (const s of ["Hình 1.", "Nguồn:", "CC-BY-4.0", "chưa có bác sĩ duyệt", "width=", "loading=\"lazy\""]) assert.ok(fig.includes(s), s); assert.ok(k.indexOf('id="lam-sang"') < k.indexOf('id="hinh-da-niem-mac"') && k.indexOf('id="hinh-da-niem-mac"') < k.indexOf('id="chan-doan"'));
   const near = pics.filter((x) => x.after); assert.ok(near.length > 80); for (const x of near) assert.match(html(placeOf(x.article_id)), new RegExp(`href="#hinh-${x.visual_id.split("/")[1]}">\\(Hình \\d+\\)</a>`), x.visual_id);
 });
@@ -123,3 +123,18 @@ test("tiêm chủng: mỗi bệnh phòng được dẫn sang vắc xin và ngư�
 });
 test("tiêm chủng: tóm tắt của vắc xin nói ngay phạm vi triển khai, không để hiểu là miễn phí cả nước", () => { const brief = (s) => { const h = html(`tiem-chung/${s}/`), i = h.indexOf('id="tom-tat"'); return h.slice(i, h.indexOf("</dl>", i)); }; for (const s of ["vac-xin-hpv", "vac-xin-phe-cau"]) { assert.ok(brief(s).includes("Chỉ ở địa phương đang triển khai"), s); assert.ok(!brief(s).includes("trên cả nước"), s); } assert.ok(brief("vac-xin-bcg").includes("Tiêm miễn phí trên cả nước")); assert.ok(!brief("vac-xin-thuy-dau").includes("Tiêm miễn phí")); });
 test("tiêm chủng: công cụ nói rõ không kết luận đủ điều kiện tiêm, không gửi dữ liệu đi", () => { for (const p of ["lich-tiem-theo-tuoi", "tra-tiem-bu", "khoang-cach-tiem"]) { const h = html(`cong-cu/${p}/`); assert.ok(h.includes("không kết luận trẻ đủ điều kiện tiêm") && h.includes("không gửi đi"), p); assert.match(h, /data-vax-(plan|catch|gap)=/); } });
+// ------------------------------------------------------------------ clinical reasoning (directive 18)
+test("đọc xét nghiệm: tìm được công cụ, và không che bài bệnh", async () => {
+  await among("đọc khí máu", "/cong-cu/khi-mau/", 2); await among("ABG", "/cong-cu/khi-mau/", 5); await among("khí máu động mạch", "/chu-de/khi-mau-dong-mach/", 3); await among("đọc dịch não tủy", "/cong-cu/dich-nao-tuy/", 2); await among("dịch não tủy", "/chu-de/dich-nao-tuy/", 3); await among("tiếp cận bệnh nhân", "/tiep-can/", 1);
+  for (const [q, u] of [["viêm màng não", "/benh/viem-mang-nao/"], ["nhiễm toan ceton", "/benh/nhiem-toan-ceton/"], ["lao màng não", "/benh/lao-mang-nao/"]]) if (existsSync(path.join(DIST, u))) await among(q, u, 2);
+});
+test("đọc xét nghiệm: trang có đủ quy tắc, nguồn, giới hạn, và dẫn hai chiều với bài", () => {
+  const R = DATASET("reasoning.json"); assert.equal(R.length, 2); const hub = html("tiep-can/"); let links = 0;
+  for (const m of R) {
+    const h = html(`cong-cu/${m.slug}/`), { cited, names } = JSON.parse(h.match(/ data-rules="([^"]*)"/)[1].replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;/g, "'").replace(/&amp;/g, "&")); assert.ok(hub.includes(`/cong-cu/${m.slug}/"`)); assert.match(h, /assets\/reasoning\.js\?v=/);
+    for (const s of ["Chưa có bác sĩ duyệt và chưa có nghiên cứu thẩm định trên bệnh nhân", "không lưu và không gửi đi", "không kết luận chẩn đoán và không chỉ định thuốc hay liều"]) assert.ok(h.includes(s), `${m.slug}: ${s}`);
+    for (const c of m.causes) { assert.ok(html(placeOf(c.topic)).includes(`/cong-cu/${m.slug}/"`), `${c.topic} → ${m.slug}`); assert.ok(names[c.topic][1].endsWith(`/${placeOf(c.topic)}`), c.topic); links++; } for (const [k, [text, label, at, , page]] of Object.entries(cited)) assert.ok(text && label && at && page, k);
+    const own = { "khi-mau": "chu-de/khi-mau-dong-mach", "dich-nao-tuy": "chu-de/dich-nao-tuy" }[m.slug]; assert.ok(html(`${own}/`).includes(`/cong-cu/${m.slug}/"`), `${own} → công cụ`);
+  }
+  assert.ok(links >= 30, String(links)); for (const p of ["", "cap-cuu/", "trieu-chung/", "benh/viem-phoi/"]) assert.match(html(p), /href="[^"]*\/tiep-can\/"/, p);
+});

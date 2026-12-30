@@ -7,7 +7,7 @@ export const cls = (...c) => c.filter(Boolean).join(" ");
 export const DEDICATION = "Dành tặng em yêu ĐTL 🖤";
 /** The seven ways in, always in sight; the rest one click away. */
 export const NAV = [["/chuyen-khoa/", "Chuyên khoa"], ["/benh/", "Bệnh học"], ["/thuoc/", "Thuốc"], ["/luu-do/", "Phác đồ"], ["/tiem-chung/", "Tiêm chủng"], ["/huong-dan/", "Hướng dẫn"], ["/cong-cu/", "Công cụ"]];
-export const MORE = [["/cap-cuu/", "Cấp cứu"], ["/trieu-chung/", "Triệu chứng"], ["/tieu-chuan/", "Tiêu chuẩn chẩn đoán"], ["/so-sanh/", "So sánh hướng dẫn"], ["/xet-nghiem/", "Xét nghiệm"], ["/hinh-anh/", "Hình ảnh"], ["/benh-hiem/", "Bệnh hiếm"], ["/tai-lieu/", "Tài liệu tham khảo"], ["/thuat-ngu/", "Từ điển thuật ngữ"], ["/da-luu/", "Đã lưu, đã xem"], ["/gioi-thieu/", "Giới thiệu"]];
+export const MORE = [["/tiep-can/", "Tiếp cận bệnh nhân"], ["/cap-cuu/", "Cấp cứu"], ["/trieu-chung/", "Triệu chứng"], ["/tieu-chuan/", "Tiêu chuẩn chẩn đoán"], ["/so-sanh/", "So sánh hướng dẫn"], ["/xet-nghiem/", "Xét nghiệm"], ["/hinh-anh/", "Hình ảnh"], ["/benh-hiem/", "Bệnh hiếm"], ["/tai-lieu/", "Tài liệu tham khảo"], ["/thuat-ngu/", "Từ điển thuật ngữ"], ["/da-luu/", "Đã lưu, đã xem"], ["/gioi-thieu/", "Giới thiệu"]];
 export const day = (d) => (!d ? "" : /^\d{4}-\d{2}(-\d{2})?$/.test(d) ? d.split("-").reverse().join("/") : d);
 export const int = (n) => new Intl.NumberFormat("vi-VN").format(n);
 /** Clinical values: thousands set apart by a space, because "1.500" reads as one and a half next to sources that write decimals with a dot. */
@@ -31,7 +31,7 @@ export function makeSite(data, o) {
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>${esc(full)}</title><meta name="description" content="${esc(description ?? title)}">${noindex ? '<meta name="robots" content="noindex">' : ""}${refresh ? `<meta http-equiv="refresh" content="0; url=${esc(url(refresh))}">` : ""}
 ${o.origin ? `<link rel="canonical" href="${esc(o.origin + url(path))}">` : ""}<link rel="icon" href="${url("/assets/icon.svg")}" type="image/svg+xml">
-<link rel="stylesheet" href="${url(`/assets/${o.css}`)}"><script type="module" src="${url(`/assets/${o.js}`)}"></script>${reader ? `<script type="module" src="${url(`/assets/${o.reader}`)}"></script>` : ""}${script ? `<script type="module" src="${url(`/assets/${o.tools}`)}"></script>` : ""}<script src="${url(`/assets/${o.pre}`)}"></script>
+<link rel="stylesheet" href="${url(`/assets/${o.css}`)}"><script type="module" src="${url(`/assets/${o.js}`)}"></script>${reader ? `<script type="module" src="${url(`/assets/${o.reader}`)}"></script>` : ""}${script ? `<script type="module" src="${url(`/assets/${script === "reasoning" ? o.reasoning : o.tools}`)}"></script>` : ""}<script src="${url(`/assets/${o.pre}`)}"></script>
 </head>
 <body>
 <a class="skip" href="#noi-dung">Tới nội dung chính</a>

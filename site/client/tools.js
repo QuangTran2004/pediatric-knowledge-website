@@ -1,16 +1,13 @@
 // Calculators. The formulas are the tested ones of the private project (site/tools); this file only draws the forms. Nothing typed here is sent or stored.
 import { get } from "./net.js";
+import { field, h, note, s, select, text } from "./form.js";
 import { CALCULATORS, run } from "../tools/calculators.ts";
 import { amountUnits, computeDose, doseText, pumpRate, range } from "../tools/dose.ts";
 import { FLAGS, addSpan, ageAt, catchUp, checkDoses, corrected, interval, parseDay, plan, vi } from "../tools/immunization.ts";
 import { band, IMPLAUSIBLE, INDICATOR_VI, lmsValue, percentile, WEIGHT_BASED, whoZ } from "../tools/growth.ts";
 
-const BASE = document.documentElement.dataset.base ?? "", V = __VERSION__, NS = "http://www.w3.org/2000/svg";
-const h = (tag, attrs, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs ?? {})) { if (v === null || v === undefined || v === false) continue; if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (k === "class") e.className = v; else e.setAttribute(k, v === true ? "" : v); } e.append(...kids.flat(9).filter((x) => x !== null && x !== undefined && x !== false && x !== "")); return e; };
-const s = (tag, attrs, ...kids) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); e.append(...kids); return e; };
+const BASE = document.documentElement.dataset.base ?? "", V = __VERSION__;
 const num = (x) => { const t = String(x ?? "").trim().replace(",", "."); return t === "" || !Number.isFinite(Number(t)) ? undefined : Number(t); };
-const field = (label, control, help) => h("label", { class: "field" }, label, control, help ? h("small", null, help) : null), text = (name) => h("input", { class: "input", name, inputmode: "decimal", autocomplete: "off" }), select = (name, opts, first = "Chọn") => h("select", { class: "input", name }, first === null ? null : h("option", { value: "" }, first), opts.map(([v, l]) => h("option", { value: v }, l)));
-const note = (tone, ...k) => h("p", { class: `note ${tone}` }, ...k);
 
 // ------------------------------------------------------------------ bedside formulas
 for (const el of document.querySelectorAll("[data-calculator]")) {

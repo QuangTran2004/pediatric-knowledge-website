@@ -82,6 +82,21 @@ if (vax) {
   const listed = new Set([...vax.catalogue.vaccines, ...vax.catalogue.topics].flatMap((g) => g.items.map((x) => x.slug))); for (const s of vaxSlugs) if (s !== "tiem-chung" && !listed.has(s)) bad("bài tiêm chủng không có trong danh mục", s); for (const g of vax.catalogue.vaccines) for (const x of g.items) for (const d of x.prevents ?? []) if (!slugs.has(d)) bad("vắc xin dẫn tới bệnh không có bài", `${x.slug} → ${d}`);
 }
 
+// ------------------------------------------------------------ 2f. reading a laboratory result beside the child: every row rests on published statements in force, says no number they do not say, and names no dose; the worked cases come out as computed by hand
+const reading = existsSync(path.join(DATA, "reasoning.json")) ? read("reasoning.json") : []; let readRows = 0, cases = 0;
+for (const s of ["khi-mau", "dich-nao-tuy"]) if (!reading.some((m) => m.slug === s)) bad("thiếu bộ đọc xét nghiệm", s);
+for (const m of reading) {
+  const rests = (at, text, keys) => { readRows++; const cs = (keys ?? []).map((k) => said.get(k)), t = text.replace(/\{\w+\}/g, "…"); if (!cs.length || cs.some((c) => !c)) return bad("dòng đọc xét nghiệm không có phát biểu làm nguồn", at); for (const c of cs) { const d = doc.get(c.doc); if (!d || ["SUPERSEDED", "WITHDRAWN", "EXPIRED"].includes(d.validity)) bad("dòng đọc xét nghiệm dựa vào văn bản hết hiệu lực", `${at} → ${c.doc}`); } const have = new Set(cs.flatMap((c) => nums(c.text))); for (const n of nums(t)) if (!have.has(n)) bad("số trong bộ đọc xét nghiệm không có trong phát biểu", `${at}: ${n} (${t})`); if (/(mg|µg|mcg|g|mL|ml|mmol|mEq|IU)\/kg/.test(t)) bad("bộ đọc xét nghiệm nêu liều", at); };
+  for (const [k, x] of Object.entries(m.limits)) rests(`${m.slug}/ngưỡng ${k}`, x.t, x.c); for (const x of m.refs) rests(`${m.slug}/${x.id}`, x.t, x.c);
+  for (const x of ["problems", "findings", "mechanisms", "patterns", "match", "missing", "caveats", "next"].flatMap((k) => m[k])) { if (!x.tool) rests(`${m.slug}/${x.id}`, x.t, x.c); if (x.topic && !slugs.has(x.topic)) bad("bộ đọc xét nghiệm dẫn tới bài không có", `${m.slug}/${x.id} → ${x.topic}`); }
+  for (const x of m.causes) { if (!slugs.has(x.topic)) bad("bộ đọc xét nghiệm dẫn tới bài không có", `${m.slug}/${x.id} → ${x.topic}`); for (const s of x.signs) for (const t of [s.yes, s.no]) if (t) rests(`${m.slug}/${x.id}`, t, s.c); for (const n of x.next ?? []) rests(`${m.slug}/${x.id}`, n.t, n.c); }
+}
+if (reading.length) {
+  const { build: bundle } = await import("esbuild"), dir = path.join(ROOT, "site/tools"), out = await bundle({ stdin: { contents: 'export { analyse } from "./reasoning.ts"; export { abg, ABG_FIELDS } from "./reasoning-abg.ts"; export { csf, CSF_FIELDS } from "./reasoning-csf.ts";', resolveDir: dir }, bundle: true, format: "esm", write: false, logLevel: "error" }), E = await import(`data:text/javascript;base64,${Buffer.from(out.outputFiles[0].text).toString("base64")}`), tool = { "khi-mau": [E.abg, E.ABG_FIELDS], "dich-nao-tuy": [E.csf, E.CSF_FIELDS] };
+  for (const e of JSON.parse(readFileSync(arg("examples", "site/tools/examples.json"), "utf8")).readings ?? []) { const m = reading.find((x) => x.slug === e.slug); if (!m) continue; cases++; let r; try { r = E.analyse(...tool[e.slug], m, Object.fromEntries(e.in.split(" ").map((x) => x.split("="))), e.mode); } catch (x) { bad("bộ đọc xét nghiệm lỗi", `${e.slug}: ${x.message}`); continue; } const all = JSON.stringify(r).replace(/[\u00a0\u202f]/g, " "), read1 = "mode" in r; if (!!e.refuse === read1 || (e.says ?? []).some((s) => !all.includes(s)) || (e.level && r.level !== e.level) || (e.first !== undefined && (r.causes?.[0]?.id ?? "") !== e.first)) bad("bộ đọc xét nghiệm trả lời sai ca chuẩn", `${e.slug}: ${e.in}`); }
+  if (cases < 6) bad("bộ đọc xét nghiệm thiếu ca chuẩn", String(cases));
+}
+
 // ------------------------------------------------------------ 2d. what stands beside the text: every figure belongs to an article, to a heading of it, and to a source; every picture may be shown
 const visuals = read("visuals.json"), bySlug = new Map(topics.map((t) => [t.slug, t])), byImage = new Map(images.map((i) => [i.id, i])); unique("hình trong bài", visuals.map((v) => v.visual_id));
 const seenVisual = new Set(visuals.map((v) => v.visual_id)); for (const t of topics) for (const f of t.figures ?? []) if (!seenVisual.has(`${t.slug}/${f.id}`)) bad("lưu đồ không có trong danh mục hình", `${t.slug}/${f.id}`);
@@ -150,6 +165,9 @@ if (!process.argv.includes("--skip-dist")) {
     if (!hub.includes("không gộp làm một") || !hub.includes("chưa có nghĩa là mọi trẻ")) bad("trang tiêm chủng", "thiếu lời nhắc về ba loại lịch hoặc về phạm vi miễn phí");
     for (const p of ["lich-tiem-theo-tuoi", "tra-tiem-bu", "khoang-cach-tiem"]) if (!at(`/cong-cu/${p}/`).includes("không kết luận trẻ đủ điều kiện tiêm")) bad("công cụ tiêm chủng thiếu giới hạn sử dụng", p);
   }
+  // the tools that read a result: the rules stand in the page, and it says that no clinician and no study has confirmed them
+  for (const m of reading) { const f = path.join(DIST, "cong-cu", m.slug, "index.html"), h = existsSync(f) ? readFileSync(f, "utf8") : ""; if (!h.includes(`data-reasoning="${m.slug}"`) || !/assets\/reasoning\.js/.test(h)) bad("trang đọc xét nghiệm thiếu", m.slug); else if (!h.includes("Chưa có bác sĩ duyệt và chưa có nghiên cứu thẩm định trên bệnh nhân") || !h.includes("không lưu và không gửi đi")) bad("trang đọc xét nghiệm thiếu giới hạn sử dụng", m.slug); }
+  if (reading.length && !existsSync(path.join(DIST, "tiep-can/index.html"))) bad("trang thiếu", "tiep-can");
   // every entry of the index leads somewhere, and every record is in the index
   const meta = JSON.parse(readFileSync(path.join(DIST, "search/meta.json"), "utf8")), attrs = JSON.parse(readFileSync(path.join(DIST, "search/attrs.json"), "utf8")); let units = 0; const inIndex = new Set(), entryUrls = new Set();
   for (let b = 0; b * meta.block < meta.units; b++) for (const u of JSON.parse(readFileSync(path.join(DIST, `search/u/${b}.json`), "utf8"))) { units++; if (u.doc) inIndex.add(u.doc.id); const e = resolve("/index.html", base + u.u); if (e) bad("mục tìm kiếm dẫn tới chỗ trống", e); entryUrls.add(u.u.split("#")[0]); }
@@ -159,6 +177,7 @@ if (!process.argv.includes("--skip-dist")) {
   console.log(`Trang: ${html.length} trang, ${files.length} tệp, ${(size / MB).toFixed(0)} MB; ${done.size} liên kết nội bộ; ${units} mục tìm kiếm, ${postings} vị trí; ${count.shown} phát biểu có đủ trên trang bài.`);
 }
 if (vax) console.log(`Tiêm chủng: ${vax.schedules.length} lịch, ${vaxRows} dòng lịch, quy tắc, phản ứng và chế phẩm, dòng nào cũng có phát biểu còn hiệu lực làm nguồn.`);
+if (reading.length) console.log(`Đọc xét nghiệm: ${reading.length} bộ, ${readRows} dòng, dòng nào cũng có phát biểu còn hiệu lực làm nguồn; ${cases} ca chuẩn, đúng cả.`);
 if (drawings) console.log(`Lưu đồ, bảng và biểu đồ: ${drawings}, ${boxes} ô, ô nào cũng có nguồn. Hình trong bài: ${visuals.filter((v) => v.type === "IMAGE").length}, hình nào cũng có mục, nguồn và giấy phép. Công cụ tính: ${worked} ví dụ, đúng cả.`);
 console.log(`Dữ liệu ngày ${manifest.generated}: ${docs.length} tài liệu, ${topics.length} chủ đề, ${manifest.counts.statements} phát biểu, ${manifest.counts.doses} dòng liều, ${images.length} hình.`);
 for (const w of warnings) console.log(`Lưu ý: ${w}`);

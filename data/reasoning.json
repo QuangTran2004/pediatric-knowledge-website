@@ -1,0 +1,5601 @@
+[
+ {
+  "slug": "dich-nao-tuy",
+  "limits": {
+   "bc_ss": {
+    "v": [
+     21,
+     30
+    ],
+    "t": "đủ tháng 0–21, đẻ non 0–30 tế bào/mm³",
+    "c": [
+     "dich-nao-tuy:gp1"
+    ]
+   },
+   "bc_tre": {
+    "v": [
+     5
+    ],
+    "t": "trên 1 tháng: không quá 5 tế bào có nhân/µL",
+    "c": [
+     "dich-nao-tuy:a12"
+    ]
+   },
+   "bc_nc": {
+    "v": [
+     15,
+     9
+    ],
+    "t": "15 tế bào/mm³ khi không quá 28 ngày, 9 tế bào/mm³ khi 29–60 ngày",
+    "c": [
+     "dich-nao-tuy:a13"
+    ]
+   },
+   "uu_the": {
+    "v": [
+     50
+    ],
+    "t": "trên 50%",
+    "c": [
+     "dich-nao-tuy:a37"
+    ]
+   },
+   "at": {
+    "v": [
+     10,
+     10
+    ],
+    "t": "trên 10 bạch cầu ái toan/mm³ hoặc trên 10%",
+    "c": [
+     "dich-nao-tuy:a42"
+    ]
+   },
+   "hc_bc": {
+    "v": [
+     877
+    ],
+    "t": "877 hồng cầu cho 1 bạch cầu",
+    "c": [
+     "dich-nao-tuy:a56"
+    ]
+   },
+   "hc_pro": {
+    "v": [
+     1000,
+     1.1
+    ],
+    "t": "1 000 hồng cầu/mm³: protein tăng 1,1 mg/dL",
+    "c": [
+     "dich-nao-tuy:a58"
+    ]
+   },
+   "pro_nn": {
+    "v": [
+     132,
+     100,
+     89,
+     83
+    ],
+    "t": "132 mg/dL lúc 0–14 ngày, 100 mg/dL lúc 15–28 ngày, 89 mg/dL lúc 29–42 ngày, 83 mg/dL lúc 43–56 ngày",
+    "c": [
+     "dich-nao-tuy:a14"
+    ]
+   },
+   "pro_tre": {
+    "v": [
+     0.25,
+     0.28,
+     0.34
+    ],
+    "t": "0,25 g/L từ 6 tháng đến 6 tuổi, 0,28 g/L từ 6 đến 12 tuổi, 0,34 g/L từ 12 đến 18 tuổi",
+    "c": [
+     "dich-nao-tuy:a15"
+    ]
+   },
+   "pro_ss": {
+    "v": [
+     150,
+     100
+    ],
+    "t": "trên 150 mg/dL ở trẻ đẻ non, trên 100 mg/dL ở trẻ đủ tháng",
+    "c": [
+     "dich-nao-tuy:gp2"
+    ]
+   },
+   "pro_1": {
+    "v": [
+     1
+    ],
+    "t": "trên 1 g/L",
+    "c": [
+     "dich-nao-tuy:a26"
+    ]
+   },
+   "glu_ss": {
+    "v": [
+     30,
+     20
+    ],
+    "t": "dưới 30 mg/dL ở trẻ đủ tháng, dưới 20 mg/dL ở trẻ đẻ non",
+    "c": [
+     "dich-nao-tuy:gp3"
+    ]
+   },
+   "glu_nua": {
+    "v": [
+     50
+    ],
+    "t": "glucose dưới 50% glucose máu",
+    "c": [
+     "dich-nao-tuy:a37"
+    ]
+   },
+   "glu_22": {
+    "v": [
+     2.2
+    ],
+    "t": "dưới 2,2 mmol/L",
+    "c": [
+     "dich-nao-tuy:a46"
+    ]
+   },
+   "lac": {
+    "v": [
+     3
+    ],
+    "t": "từ 3 mmol/L trở lên",
+    "c": [
+     "dich-nao-tuy:a45"
+    ]
+   },
+   "ap": {
+    "v": [
+     8,
+     28.9,
+     11.8,
+     35
+    ],
+    "t": "1–96 tháng: 8–28,9; trên 96 tháng: 11,8–35",
+    "c": [
+     "dich-nao-tuy:a25"
+    ]
+   },
+   "hsv": {
+    "v": [
+     10,
+     200,
+     500
+    ],
+    "t": "10–200, hiếm khi trên 500",
+    "c": [
+     "dich-nao-tuy:a32"
+    ]
+   },
+   "bms": {
+    "v": [
+     1000,
+     80,
+     10000
+    ],
+    "t": "bạch cầu trung tính dịch não tủy từ 1 000/mm³, protein từ 80 mg/dL, bạch cầu trung tính máu từ 10 000/mm³",
+    "c": [
+     "dich-nao-tuy:a49"
+    ]
+   },
+   "lao_bc": {
+    "v": [
+     10,
+     500
+    ],
+    "t": "10–500 tế bào/mm³",
+    "c": [
+     "dich-nao-tuy:a37"
+    ]
+   },
+   "lao_nguong": {
+    "v": [
+     10
+    ],
+    "t": "trên 10 nếu không có phim sọ não",
+    "c": [
+     "dich-nao-tuy:a39"
+    ]
+   }
+  },
+  "refs": [
+   {
+    "id": "w0",
+    "label": "0–4 tuần",
+    "from": [
+     0,
+     "ngay"
+    ],
+    "r": {
+     "glu": [
+      1.9,
+      5.6
+     ],
+     "ts": [
+      0.42,
+      1.1
+     ],
+     "lac": [
+      0.9,
+      2.5
+     ]
+    },
+    "t": "0–4 tuần: glucose 1,9–5,6 mmol/L; tỷ số 0,42–1,10; lactat 0,9–2,5 mmol/L",
+    "c": [
+     "dich-nao-tuy:a17"
+    ]
+   },
+   {
+    "id": "w4",
+    "label": "4–8 tuần",
+    "from": [
+     29,
+     "ngay"
+    ],
+    "r": {
+     "glu": [
+      1.7,
+      5.6
+     ],
+     "ts": [
+      0.36,
+      1.2
+     ],
+     "lac": [
+      0.9,
+      2.2
+     ]
+    },
+    "t": "4 đến 8 tuần: glucose 1,7–5,6 mmol/L; tỷ số 0,36–1,20; lactat 0,9–2,2 mmol/L",
+    "c": [
+     "dich-nao-tuy:a18"
+    ]
+   },
+   {
+    "id": "m2",
+    "label": "2–6 tháng",
+    "from": [
+     2,
+     "thang"
+    ],
+    "r": {
+     "glu": [
+      1.9,
+      4.9
+     ],
+     "ts": [
+      0.39,
+      1.1
+     ],
+     "lac": [
+      1,
+      2.2
+     ]
+    },
+    "t": "2 đến 6 tháng: glucose 1,9–4,9 mmol/L; tỷ số 0,39–1,10; lactat 1,0–2,2 mmol/L",
+    "c": [
+     "dich-nao-tuy:a19"
+    ]
+   },
+   {
+    "id": "m6",
+    "label": "6–12 tháng",
+    "from": [
+     6,
+     "thang"
+    ],
+    "r": {
+     "glu": [
+      2.4,
+      4.9
+     ],
+     "ts": [
+      0.44,
+      1.05
+     ],
+     "lac": [
+      1.1,
+      2.2
+     ]
+    },
+    "t": "6 đến 12 tháng: glucose 2,4–4,9 mmol/L; tỷ số 0,44–1,05; lactat 1,1–2,2 mmol/L",
+    "c": [
+     "dich-nao-tuy:a20"
+    ]
+   },
+   {
+    "id": "y1",
+    "label": "1–3 tuổi",
+    "from": [
+     1,
+     "nam"
+    ],
+    "r": {
+     "glu": [
+      2.4,
+      4.2
+     ],
+     "ts": [
+      0.44,
+      0.84
+     ],
+     "lac": [
+      1,
+      2
+     ]
+    },
+    "t": "1 đến 3 tuổi: glucose 2,4–4,2 mmol/L; tỷ số 0,44–0,84; lactat 1,0–2,0 mmol/L",
+    "c": [
+     "dich-nao-tuy:a21"
+    ]
+   },
+   {
+    "id": "y3",
+    "label": "3–4 tuổi",
+    "from": [
+     3,
+     "nam"
+    ],
+    "r": {
+     "glu": [
+      2.4,
+      3.8
+     ],
+     "ts": [
+      0.43,
+      0.86
+     ],
+     "lac": [
+      1,
+      2
+     ]
+    },
+    "t": "3 đến 4 tuổi: glucose 2,4–3,8 mmol/L; tỷ số 0,43–0,86; lactat 1,0–2,0 mmol/L",
+    "c": [
+     "dich-nao-tuy:a22"
+    ]
+   },
+   {
+    "id": "y4",
+    "label": "4–10 tuổi",
+    "from": [
+     4,
+     "nam"
+    ],
+    "r": {
+     "glu": [
+      2.5,
+      4
+     ],
+     "ts": [
+      0.45,
+      0.84
+     ],
+     "lac": [
+      1.1,
+      2.1
+     ]
+    },
+    "t": "4 đến 10 tuổi: glucose 2,5–4,0 mmol/L; tỷ số 0,45–0,84; lactat 1,1–2,1 mmol/L",
+    "c": [
+     "dich-nao-tuy:a23"
+    ]
+   },
+   {
+    "id": "y10",
+    "label": "10–18 tuổi",
+    "from": [
+     10,
+     "nam"
+    ],
+    "r": {
+     "glu": [
+      2.6,
+      4.3
+     ],
+     "ts": [
+      0.47,
+      0.83
+     ],
+     "lac": [
+      1.2,
+      2.2
+     ]
+    },
+    "t": "10 đến 18 tuổi: glucose 2,6–4,3 mmol/L; tỷ số 0,47–0,83; lactat 1,2–2,2 mmol/L",
+    "c": [
+     "dich-nao-tuy:a24"
+    ]
+   }
+  ],
+  "problems": [
+   {
+    "id": "vd-tong",
+    "if": "tong_sai",
+    "t": "Các tỷ lệ tế bào cộng lại được {tong}%. Kiểm lại phiếu; công cụ bỏ qua công thức tế bào cho đến khi sửa.",
+    "tone": "alert",
+    "tool": true
+   },
+   {
+    "id": "vd-vk",
+    "if": "vk_xac_dinh",
+    "t": "Cấy hoặc PCR tìm thấy vi khuẩn trong dịch não tủy: đạt tiêu chuẩn xác định viêm màng não mủ của Bộ Y tế.",
+    "c": [
+     "dich-nao-tuy:a27"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-gram",
+    "if": "gram_duong & ~vk_xac_dinh",
+    "t": "Nhuộm Gram thấy vi khuẩn trong dịch não tủy: xử trí như viêm màng não mủ trong khi chờ cấy hoặc PCR.",
+    "c": [
+     "viem-mang-nao:crit.byt",
+     "dich-nao-tuy:a27"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-ss",
+    "if": "so_sinh & bc_tang",
+    "t": "Trẻ sơ sinh có {bc} bạch cầu/mm³: Bộ Y tế chẩn đoán viêm màng não khi bạch cầu trên 21/mm³ (giới hạn của trẻ đẻ non là 30).",
+    "c": [
+     "dich-nao-tuy:a28",
+     "dich-nao-tuy:gp1"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-ss-21",
+    "if": "bc_ss_21 & ~bc_tang",
+    "t": "Trẻ sơ sinh có {bc} bạch cầu/mm³: trên 21/mm³ là mức Bộ Y tế chẩn đoán viêm màng não, dù khoảng bình thường của trẻ đẻ non ghi tới 30. Không coi là bình thường.",
+    "c": [
+     "dich-nao-tuy:a28",
+     "dich-nao-tuy:gp1"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-ss-ranh",
+    "if": "so_sinh & bc_giap_ranh & !bc_ss_21 & ~pro_tang & ~glu_thap",
+    "t": "Số bạch cầu ở vùng giáp ranh: chưa tới mức chẩn đoán viêm màng não của Bộ Y tế, nhưng riêng dịch não tủy không đủ để loại trừ.",
+    "c": [
+     "dich-nao-tuy:a28",
+     "dich-nao-tuy:a13",
+     "dich-nao-tuy:a65"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-ss-nn",
+    "if": "so_sinh & !bc_tang & (pro_tang | glu_thap)",
+    "t": "Trẻ sơ sinh: protein hoặc glucose dịch não tủy đạt mức Bộ Y tế nêu cho viêm màng não sơ sinh, dù số bạch cầu chưa tăng.",
+    "c": [
+     "dich-nao-tuy:gp2",
+     "dich-nao-tuy:gp3",
+     "dich-nao-tuy:a65"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-mu",
+    "if": "tre_lon & trung_tinh_uu & (pro_1 | glu_thap | lac_3 | duc)",
+    "t": "Tăng bạch cầu, chủ yếu trung tính, kèm biến đổi protein, glucose, lactat hoặc dịch đục: kiểu của viêm màng não do vi khuẩn.",
+    "c": [
+     "dich-nao-tuy:a26",
+     "dich-nao-tuy:a45"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-lao",
+    "if": "lao_duong",
+    "t": "Tìm thấy vi khuẩn lao trong dịch não tủy: đạt tiêu chuẩn xác định lao màng não của Bộ Y tế.",
+    "c": [
+     "dich-nao-tuy:a40"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "lao"
+   },
+   {
+    "id": "vd-lao-diem",
+    "if": "lao_cao & ~lao_duong",
+    "t": "Điểm lao màng não của Bộ Y tế đã được {lao_diem}, trong đó {lao_dich} điểm từ dịch não tủy: tổng điểm trên 10 là có khả năng lao màng não khi không có phim sọ não.",
+    "c": [
+     "dich-nao-tuy:a37",
+     "dich-nao-tuy:a38",
+     "dich-nao-tuy:a39"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "lao"
+   },
+   {
+    "id": "vd-hsv",
+    "if": "hsv_duong",
+    "t": "PCR HSV dương tính trong dịch não tủy: nghĩ tới viêm não do herpes simplex và điều trị aciclovir.",
+    "c": [
+     "viem-nao:hsv.rch",
+     "viem-nao:acv.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "viem-nao"
+   },
+   {
+    "id": "vd-nam",
+    "if": "crag_duong",
+    "t": "Tìm thấy Cryptococcus trong dịch não tủy, dù dịch thường chỉ biến đổi nhẹ.",
+    "c": [
+     "dich-nao-tuy:a41"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "nhiem-nam-xam-lan"
+   },
+   {
+    "id": "vd-at",
+    "if": "toan_tang",
+    "t": "Bạch cầu ái toan trên 10/mm³ hoặc trên 10%: đạt tiêu chuẩn viêm màng não tăng bạch cầu ái toan của Bộ Y tế.",
+    "c": [
+     "dich-nao-tuy:a42"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "viem-mang-nao-tang-bach-cau-ai-toan"
+   },
+   {
+    "id": "vd-lympho",
+    "if": "tre_lon & lympho_uu & ~lao_cao & ~lao_duong",
+    "t": "Tăng bạch cầu, chủ yếu lympho: đọc theo protein, glucose và diễn biến để tách nhóm virus với lao màng não.",
+    "c": [
+     "dich-nao-tuy:a30",
+     "dich-nao-tuy:a35",
+     "viem-mang-nao:ddx.byt"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "vd-tang-khac",
+    "if": "tre_lon & bc_tang & !trung_tinh_uu & !lympho_uu",
+    "t": "Tăng bạch cầu dịch não tủy, không nhóm nào chiếm trên 50%.",
+    "c": [
+     "dich-nao-tuy:a12",
+     "dich-nao-tuy:a37"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "vd-tang-chua",
+    "if": "tre_lon & bc_tang & !co_cong_thuc",
+    "t": "Có {bc} bạch cầu/mm³, cao hơn giới hạn 5 tế bào/mm³ của trẻ trên 1 tháng. Chưa có công thức tế bào nên chưa đọc được kiểu tăng.",
+    "c": [
+     "dich-nao-tuy:a12"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "vd-tach",
+    "if": "tre_lon & bc_bt & pro_tang",
+    "t": "Protein tăng mà bạch cầu không tăng.",
+    "c": [
+     "dich-nao-tuy:a43",
+     "dich-nao-tuy:a48"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "vd-duong",
+    "if": "tre_lon & bc_bt & glu_thap",
+    "t": "Glucose dịch não tủy thấp mà bạch cầu không tăng. Dịch não tủy không tăng bạch cầu vẫn không loại trừ viêm màng não.",
+    "c": [
+     "dich-nao-tuy:a26",
+     "dich-nao-tuy:a62"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-lac",
+    "if": "tre_lon & lac_3 & ~(trung_tinh_uu & (pro_1 | glu_thap | duc))",
+    "t": "Lactat dịch não tủy {lac} mmol/L, từ 3 mmol/L trở lên: nghiêng về vi khuẩn hơn virus.",
+    "c": [
+     "dich-nao-tuy:a45"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "vd-bt-pro",
+    "if": "bc_bt & !bc_giap_ranh & glu_bt & pro_khong_moc",
+    "t": "Bạch cầu không tăng, glucose không thấp; protein {pro} g/L chưa xếp loại được ở tuổi này. Kết quả này không loại trừ viêm màng não, nhất là khi chọc dò sớm.",
+    "c": [
+     "dich-nao-tuy:a62",
+     "dich-nao-tuy:a16"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   },
+   {
+    "id": "vd-bt",
+    "if": "dnt_bt",
+    "t": "Bạch cầu, protein và glucose đều trong giới hạn theo tuổi. Kết quả này không loại trừ viêm màng não, nhất là khi chọc dò sớm.",
+    "c": [
+     "dich-nao-tuy:a62"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   }
+  ],
+  "findings": [
+   {
+    "id": "bc-ss",
+    "if": "so_sinh & co_bc & !bc_tang & !bc_giap_ranh",
+    "t": "{bc} bạch cầu/mm³: trong khoảng của trẻ sơ sinh (đủ tháng 0–21, đẻ non 0–30).",
+    "c": [
+     "dich-nao-tuy:gp1"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "bc-ss-ranh",
+    "if": "so_sinh & bc_giap_ranh",
+    "t": "{bc} bạch cầu/mm³ nằm ở vùng giáp ranh: Bộ Y tế cho tới 21 (đủ tháng) hoặc 30 (đẻ non), còn một nghiên cứu lớn đặt giới hạn 15 khi không quá 28 ngày tuổi.",
+    "c": [
+     "dich-nao-tuy:gp1",
+     "dich-nao-tuy:a13"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bc-nn-ranh",
+    "if": "!so_sinh & bc_giap_ranh",
+    "t": "{bc} bạch cầu/mm³ nằm ở vùng giáp ranh: Bộ Y tế cho không quá 5 sau 1 tháng tuổi, còn một nghiên cứu lớn đặt giới hạn 9 khi 29–60 ngày tuổi.",
+    "c": [
+     "dich-nao-tuy:a12",
+     "dich-nao-tuy:a13"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bc-tt",
+    "if": "trung_tinh_uu & tt_1000",
+    "t": "Bạch cầu trung tính tuyệt đối: {bc} × {tt}% = {tt_tuyet_doi}/mm³, từ 1 000/mm³ trở lên.",
+    "c": [
+     "dich-nao-tuy:a49"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bc-at",
+    "if": "toan_tang & co_bc",
+    "t": "Bạch cầu ái toan tuyệt đối: {bc} × {at}% = {at_tuyet_doi}/mm³.",
+    "c": [
+     "dich-nao-tuy:a42"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bc-500",
+    "if": "lympho_uu & bc_500",
+    "t": "Trên 500 tế bào/mm³ mà chủ yếu lympho: ít gặp trong viêm não do herpes simplex và vượt mức 10–500 của thang điểm lao màng não.",
+    "c": [
+     "dich-nao-tuy:a32",
+     "dich-nao-tuy:a37"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "hc-it",
+    "if": "co_hc & !hc_dang_ke",
+    "t": "Có {hc} hồng cầu/mm³, bình thường không có. Số này chưa đủ để kéo theo 1 bạch cầu, theo tỷ lệ 877 hồng cầu cho 1 bạch cầu tìm được ở trẻ không quá 60 ngày tuổi.",
+    "c": [
+     "dich-nao-tuy:a12",
+     "dich-nao-tuy:a56"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "hc-co",
+    "if": "hc_dang_ke",
+    "t": "Có {hc} hồng cầu/mm³, bình thường không có. Công cụ đọc trên số bạch cầu chưa hiệu chỉnh vì các tỷ lệ hiệu chỉnh còn tranh cãi.",
+    "c": [
+     "dich-nao-tuy:a12",
+     "dich-nao-tuy:a57"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "hc-bc",
+    "if": "hc_dang_ke & hc_tinh_bc & bc_tang",
+    "t": "Để tham khảo ở trẻ không quá 60 ngày tuổi: trừ 1 bạch cầu cho mỗi 877 hồng cầu còn {bc_hc}/mm³. Cách trừ này làm độ nhạy với viêm màng não do vi khuẩn giảm từ 88% xuống 67%.",
+    "c": [
+     "dich-nao-tuy:a56"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "hc-ss",
+    "if": "hc_dang_ke & so_sinh",
+    "t": "Trẻ sơ sinh: theo Bộ Y tế, không công thức hiệu chỉnh chạm mạch nào đáng tin cậy.",
+    "c": [
+     "dich-nao-tuy:a54"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "hc-pro",
+    "if": "hc_dang_ke & hc_tinh_pro & pro_tang",
+    "t": "Protein sau khi trừ 1,1 mg/dL cho mỗi 1 000 hồng cầu/mm³: {pro_hc} g/L.",
+    "c": [
+     "dich-nao-tuy:a58"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "pro-1",
+    "if": "pro_1 & tre_lon",
+    "t": "Protein {pro} g/L, trên 1 g/L: mức thường gặp trong viêm màng não mủ và lao màng não.",
+    "c": [
+     "dich-nao-tuy:a26",
+     "dich-nao-tuy:a35"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "pro-nhe",
+    "if": "tre_lon & pro_nhe",
+    "t": "Protein {pro} g/L, cao hơn giới hạn theo tuổi ({pro_tren} g/L) nhưng không quá 1 g/L.",
+    "c": [
+     "dich-nao-tuy:a14",
+     "dich-nao-tuy:a15",
+     "dich-nao-tuy:a26"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "pro-ss",
+    "if": "so_sinh & pro_tang",
+    "t": "Protein {pro_mg} mg/dL: vượt mức Bộ Y tế nêu cho viêm màng não sơ sinh (trên 150 mg/dL ở trẻ đẻ non, trên 100 mg/dL ở trẻ đủ tháng).",
+    "c": [
+     "dich-nao-tuy:gp2"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "pro-khong",
+    "if": "pro_khong_moc",
+    "t": "Trong 6 tháng đầu, protein dao động nhiều (trung vị 0,47 g/L, khoảng tứ phân vị 0,26–0,65); từ sau 56 ngày tuổi đến 6 tháng, nguồn không cho giới hạn trên, nên công cụ không xếp loại.",
+    "c": [
+     "dich-nao-tuy:a16",
+     "dich-nao-tuy:a14"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "glu-ts",
+    "if": "ti_so_co & !ti_so_bo",
+    "t": "Tỷ số glucose dịch não tủy/máu = {glu} ÷ {glum} = {ti_so}.",
+    "c": [
+     "dich-nao-tuy:a26",
+     "dich-nao-tuy:a17"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "glu-bo",
+    "if": "ti_so_bo",
+    "t": "Tỷ số glucose tính ra {ti_so} nhưng công cụ không dùng: ở trẻ sơ sinh bệnh nặng, glucose máu thay đổi khi stress hoặc truyền glucose. Nếu trẻ không nặng và không truyền glucose, hãy bấm “Không” ở câu đó.",
+    "c": [
+     "dich-nao-tuy:a29"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "glu-ranh",
+    "if": "glu_ranh",
+    "t": "Tỷ số {ti_so}: thấp hơn một nửa glucose máu theo tiêu chuẩn của Bộ Y tế, nhưng còn trong khoảng tham chiếu của tuổi ({ts_khoang}) theo một nghiên cứu. Đọc cùng tế bào và protein.",
+    "c": [
+     "dich-nao-tuy:a26",
+     "dich-nao-tuy:a18",
+     "dich-nao-tuy:a19",
+     "dich-nao-tuy:a20",
+     "dich-nao-tuy:a21",
+     "dich-nao-tuy:a22",
+     "dich-nao-tuy:a23",
+     "dich-nao-tuy:a24"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "glu-thap",
+    "if": "glu_thap & tre_lon & !glu_ranh",
+    "t": "Glucose dịch não tủy thấp: dưới khoảng của tuổi hoặc dưới một nửa glucose máu.",
+    "c": [
+     "dich-nao-tuy:a26",
+     "dich-nao-tuy:a19",
+     "dich-nao-tuy:a20",
+     "dich-nao-tuy:a21",
+     "dich-nao-tuy:a22",
+     "dich-nao-tuy:a23",
+     "dich-nao-tuy:a24"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "glu-thap-ss",
+    "if": "glu_thap & so_sinh",
+    "t": "Glucose dịch não tủy {glu} mmol/L: thấp theo mức của Bộ Y tế cho trẻ sơ sinh (dưới 30 mg/dL ở trẻ đủ tháng, dưới 20 mg/dL ở trẻ đẻ non).",
+    "c": [
+     "dich-nao-tuy:gp3"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "glu-22",
+    "if": "glu_22 & tre_lon",
+    "t": "Glucose dịch não tủy dưới 2,2 mmol/L: trong nghiên cứu về lao màng não, độ đặc hiệu 0,96, độ nhạy 0,68.",
+    "c": [
+     "dich-nao-tuy:a46"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "glu-cao",
+    "if": "ti_so_cao & !ti_so_bo",
+    "t": "Tỷ số glucose cao hơn khoảng của tuổi: kiểm lại đơn vị và giờ lấy hai mẫu.",
+    "tone": "watch",
+    "tool": true
+   },
+   {
+    "id": "lac-cao",
+    "if": "lac_3",
+    "t": "Lactat từ 3 mmol/L trở lên: độ nhạy 0,90 và độ đặc hiệu 1,0 cho viêm màng não do vi khuẩn so với virus, trong một nghiên cứu.",
+    "c": [
+     "dich-nao-tuy:a45"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "mau-duc",
+    "if": "duc",
+    "t": "Dịch đục hoặc như mủ: gặp trong viêm màng não mủ.",
+    "c": [
+     "dich-nao-tuy:a26"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "mau-vang",
+    "if": "vang",
+    "t": "Dịch vàng: phân biệt lao màng não với xuất huyết não – màng não cũ.",
+    "c": [
+     "viem-mang-nao:ddx.byt",
+     "dich-nao-tuy:a43"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "ap-cao",
+    "if": "ap_cao",
+    "t": "Áp lực mở {ap} cmH₂O, trên bách phân vị 90 của tuổi.",
+    "c": [
+     "dich-nao-tuy:a25"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "ap-khong",
+    "if": "co_ap & !tuoi_co_ap",
+    "t": "Áp lực mở: nguồn chỉ cho khoảng từ 1 tháng tuổi, nên công cụ không xếp loại.",
+    "c": [
+     "dich-nao-tuy:a25"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "bms",
+    "if": "bms_co",
+    "t": "Thang điểm viêm màng não do vi khuẩn: {bms} điểm (Gram dương tính 2 điểm; bạch cầu trung tính dịch não tủy từ 1 000/mm³, protein từ 80 mg/dL, bạch cầu trung tính máu từ 10 000/mm³, co giật: mỗi yếu tố 1 điểm).",
+    "c": [
+     "dich-nao-tuy:a49"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bms-0",
+    "if": "bms_0",
+    "t": "Không có yếu tố nào của thang điểm: nguy cơ viêm màng não do vi khuẩn rất thấp (0,1%). Thang điểm không thay cho đánh giá lâm sàng: độ nhạy gộp 99,3%, vẫn có trẻ bị bỏ sót.",
+    "c": [
+     "dich-nao-tuy:a50",
+     "dich-nao-tuy:a51",
+     "dich-nao-tuy:a52"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   },
+   {
+    "id": "bms-cao",
+    "if": "bms_cao",
+    "t": "Có ít nhất một yếu tố của thang điểm: không xếp vào nhóm nguy cơ rất thấp. Độ đặc hiệu gộp chỉ 62,1%, nên điểm cao chưa có nghĩa là do vi khuẩn.",
+    "c": [
+     "dich-nao-tuy:a50",
+     "dich-nao-tuy:a51"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bms-cam",
+    "if": "bms_cam & bc_tang",
+    "t": "Không dùng thang điểm viêm màng não do vi khuẩn cho trẻ này: thang điểm loại trừ trẻ huyết động không ổn định, có thoát vị não, dẫn lưu hoặc mới phẫu thuật thần kinh, động kinh từ trước, suy giảm miễn dịch, nhiễm khuẩn khác cần kháng sinh tiêm hoặc đã dùng kháng sinh trong 72 giờ.",
+    "c": [
+     "dich-nao-tuy:a53"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bms-nho",
+    "if": "duoi_2_thang & bc_tang",
+    "t": "Không dùng thang điểm viêm màng não do vi khuẩn cho trẻ dưới 2 tháng: cả hai trẻ bị bỏ sót trong nghiên cứu gốc đều ở tuổi này.",
+    "c": [
+     "dich-nao-tuy:a52"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "lao-diem",
+    "if": "lao_tinh",
+    "t": "Thang điểm lao màng não của Bộ Y tế: {lao_diem} điểm từ các mục đã trả lời, trong đó {lao_dich} điểm từ dịch não tủy; nếu mọi mục chưa trả lời đều có thì tới {lao_max} điểm. Mốc của tổng điểm là trên 10 khi không có phim sọ não, trên 12 khi có phim.",
+    "c": [
+     "dich-nao-tuy:a37",
+     "dich-nao-tuy:a38",
+     "dich-nao-tuy:a39"
+    ],
+    "kind": "TINH",
+    "topic": "lao"
+   },
+   {
+    "id": "vs-am",
+    "if": "vk_du_am",
+    "t": "Gram, cấy và PCR vi khuẩn đều âm tính. Vi sinh âm tính không loại trừ viêm màng não.",
+    "c": [
+     "viem-mang-nao:vn51_34",
+     "dich-nao-tuy:a64"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "ev",
+    "if": "ev_duong",
+    "t": "PCR enterovirus hoặc parechovirus dương tính. Chưa có đồng thuận rằng chỉ tìm thấy RNA virus là đủ khẳng định nhiễm virus thần kinh trung ương.",
+    "c": [
+     "dich-nao-tuy:a11",
+     "dich-nao-tuy:a69"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "hsv-am",
+    "if": "hsv_am & (benh_1 | so_sinh)",
+    "t": "PCR HSV âm tính nhưng có thể âm tính giả trong 1–3 ngày đầu của bệnh.",
+    "c": [
+     "dich-nao-tuy:a66"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   }
+  ],
+  "mechanisms": [
+   {
+    "id": "cc-vk",
+    "if": "vk_duong | trung_tinh_uu",
+    "t": "Khi do vi khuẩn: vi khuẩn nhân lên trong khoang dưới nhện và gây viêm lan khắp khoang dưới nhện, não thất. Đáp ứng viêm làm tổn thương hàng rào máu não, dẫn tới phù não và thiếu máu não.",
+    "c": [
+     "viem-mang-nao:a2",
+     "viem-mang-nao:f5"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "cc-vr",
+    "if": "lympho_uu & than_kinh",
+    "t": "Khi do virus: virus nhân lên ngoài hệ thần kinh trung ương rồi tới não chủ yếu theo đường máu.",
+    "c": [
+     "viem-nao:a2"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "viem-nao"
+   },
+   {
+    "id": "cc-ss-md",
+    "if": "so_sinh & (vk_duong | bc_tang | bc_ss_21)",
+    "t": "Trẻ sơ sinh dễ mắc viêm màng não vì hệ miễn dịch chưa trưởng thành; trẻ đẻ non còn thiếu kháng thể mẹ truyền.",
+    "c": [
+     "viem-mang-nao:a4"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "cc-hsv",
+    "if": "hc_dang_ke & (hsv_duong | than_kinh)",
+    "t": "Trong viêm não do herpes simplex, nhu mô não hoại tử xuất huyết nên có thể thấy hồng cầu trong dịch.",
+    "c": [
+     "dich-nao-tuy:a33"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-ks",
+    "if": "ks_co",
+    "t": "Kháng sinh dùng trước làm glucose dịch cao hơn và protein thấp hơn, nhưng không làm đổi số bạch cầu.",
+    "c": [
+     "dich-nao-tuy:a59"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-hc",
+    "if": "hc_dang_ke & nhu_nhi",
+    "t": "Máu lẫn vào mẫu mang theo cả bạch cầu và protein, nên hai trị số này có thể cao hơn thật.",
+    "c": [
+     "dich-nao-tuy:a56",
+     "dich-nao-tuy:a58"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-at",
+    "if": "toan_tang",
+    "t": "Ký sinh trùng trong thần kinh trung ương gây phản ứng viêm tại chỗ mạnh với bạch cầu ái toan.",
+    "c": [
+     "viem-mang-nao-tang-bach-cau-ai-toan:a4"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-ss",
+    "if": "ti_so_bo",
+    "t": "Ở trẻ sơ sinh, glucose máu thay đổi khi stress hoặc truyền glucose, làm sai tỷ số.",
+    "c": [
+     "dich-nao-tuy:a29"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-ivh",
+    "if": "so_sinh & xhnt",
+    "t": "Xuất huyết từ chất mầm quanh não thất có thể lan vào não thất; vài ngày sau, dịch não tủy có thể giống viêm màng não.",
+    "c": [
+     "xuat-huyet-nao-that-o-tre-de-non:ab58941",
+     "dich-nao-tuy:a47"
+    ],
+    "kind": "NHAN_DINH"
+   }
+  ],
+  "patterns": [
+   {
+    "id": "gap-mu",
+    "if": "tre_lon & trung_tinh_uu",
+    "t": "Viêm màng não mủ: dịch đục, protein thường trên 1 g/L, glucose dưới một nửa glucose máu, vài trăm tới hàng nghìn tế bào/mm³, chủ yếu trung tính. Virus cũng có thể cho trung tính ưu thế, không chỉ trong 24 giờ đầu.",
+    "c": [
+     "dich-nao-tuy:a26",
+     "dich-nao-tuy:a44"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "gap-virus",
+    "if": "tre_lon & lympho_uu & ~pro_1 & ~glu_thap",
+    "t": "Viêm màng não do virus: dịch trong, protein thường dưới 1 g/L, vài chục đến vài trăm bạch cầu/mm³, chủ yếu lympho và mono.",
+    "c": [
+     "dich-nao-tuy:a30"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "gap-lao",
+    "if": "tre_lon & lympho_uu & (pro_1 | glu_thap)",
+    "t": "Lao màng não: dịch trong hoặc vàng chanh, protein trên 1 g/L, thường vài trăm tế bào/mm³, chủ yếu lympho.",
+    "c": [
+     "dich-nao-tuy:a35"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "lao"
+   },
+   {
+    "id": "gap-nao",
+    "if": "tre_lon & lympho_uu & bc_10_200",
+    "t": "Viêm não do herpes simplex: 10–200 bạch cầu/mm³, đa số là lympho, protein thường tăng nhẹ dưới 1 g/L.",
+    "c": [
+     "dich-nao-tuy:a32"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "viem-nao"
+   },
+   {
+    "id": "gap-at",
+    "if": "toan_tang",
+    "t": "Tác nhân chính của viêm màng não tăng bạch cầu ái toan là giun Angiostrongylus cantonensis, nhiễm qua ốc, sên.",
+    "c": [
+     "viem-mang-nao-tang-bach-cau-ai-toan:a1",
+     "viem-mang-nao-tang-bach-cau-ai-toan:a2"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "viem-mang-nao-tang-bach-cau-ai-toan"
+   },
+   {
+    "id": "gap-pro",
+    "if": "tre_lon & bc_bt & pro_tang",
+    "t": "Protein tăng đơn độc gặp ở 85% trẻ hội chứng Guillain-Barré, và trong xuất huyết não – màng não cũ.",
+    "c": [
+     "dich-nao-tuy:a48",
+     "dich-nao-tuy:a43"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "gap-ss",
+    "if": "so_sinh & bc_tang",
+    "t": "Ở trẻ sơ sinh, viêm màng não và giai đoạn vài ngày sau xuất huyết trong não thất có thể cho dịch não tủy giống nhau.",
+    "c": [
+     "dich-nao-tuy:a47"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "viem-mang-nao"
+   }
+  ],
+  "match": [
+   {
+    "id": "dc-mnm",
+    "if": "sot & (trung_tinh_uu | vk_duong)",
+    "t": "Khớp: sốt kèm dịch não tủy có vi khuẩn hoặc tăng bạch cầu trung tính. Viêm màng não mủ thường sốt cao đột ngột, quấy khóc hoặc li bì, bú kém, nôn.",
+    "c": [
+     "viem-mang-nao:sym.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "dc-vnao",
+    "if": "sot & lympho_uu & than_kinh",
+    "t": "Khớp: sốt, triệu chứng thần kinh và tăng lympho trong dịch. Viêm não thường gặp nhất là sốt, đau đầu, co giật và rối loạn ý thức.",
+    "c": [
+     "viem-nao:a5"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "viem-nao"
+   },
+   {
+    "id": "dc-bt-sot",
+    "if": "(dnt_bt | (co_bc & !bc_tang & glu_bt)) & sot",
+    "t": "Trẻ sốt hoặc nghi nhiễm khuẩn mà dịch não tủy không tăng bạch cầu: không loại trừ viêm màng não. Cả 10 trẻ được chọc dò lần hai trong một tổng quan đều có dịch bất thường.",
+    "c": [
+     "dich-nao-tuy:a62",
+     "dich-nao-tuy:a63"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "dc-som",
+    "if": "benh_1 & (dnt_bt | (co_bc & !bc_tang))",
+    "t": "Mới bệnh trong 24 giờ đầu: 80% số trẻ viêm màng não mà dịch chưa tăng bạch cầu được chọc dò trong khoảng thời gian này.",
+    "c": [
+     "dich-nao-tuy:a62"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-ss-bt",
+    "if": "so_sinh & co_bc & !bc_tang",
+    "t": "Trẻ sơ sinh: chỉ riêng các thông số dịch não tủy không đủ tin cậy để loại trừ viêm màng não.",
+    "c": [
+     "dich-nao-tuy:a65"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-ks",
+    "if": "ks_co & !ks_12",
+    "t": "Đã dùng kháng sinh trước chọc dò: não mô cầu có thể sạch khỏi dịch trong vòng 2 giờ, phế cầu bắt đầu sạch từ 4 giờ. Cấy âm tính lúc này ít giá trị loại trừ.",
+    "c": [
+     "dich-nao-tuy:a61"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-ks12",
+    "if": "ks_12",
+    "t": "Đã dùng kháng sinh từ 12 giờ trở lên: glucose dịch cao hơn và protein thấp hơn rõ, nên hai trị số này có thể bớt gợi ý vi khuẩn. Số bạch cầu không đổi.",
+    "c": [
+     "dich-nao-tuy:a59",
+     "dich-nao-tuy:a60"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-soc",
+    "if": "soc",
+    "t": "Có dấu hiệu sốc: đe dọa sốc hoặc nhiễm khuẩn nặng phải điều trị tại phòng cấp cứu hoặc hồi sức. Không chờ đủ kết quả dịch não tủy.",
+    "c": [
+     "viem-mang-nao:f1",
+     "viem-mang-nao:rklum1"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "soc-nhiem-khuan"
+   },
+   {
+    "id": "dc-ban",
+    "if": "banxh",
+    "t": "Ban xuất huyết: gặp trong nhiễm não mô cầu, là dấu hiệu nặng.",
+    "c": [
+     "viem-mang-nao:warn.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "nhiem-nao-mo-cau"
+   },
+   {
+    "id": "dc-tangap",
+    "if": "tangap",
+    "t": "Dấu hiệu tăng áp lực nội sọ: là chống chỉ định của chọc dò tủy sống khi nặng và có nguy cơ tụt kẹt. Cân nhắc kỹ trước khi chọc lại.",
+    "c": [
+     "dich-nao-tuy:a5",
+     "dich-nao-tuy:a6"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "tang-ap-luc-noi-so"
+   },
+   {
+    "id": "dc-nao",
+    "if": "than_kinh & (dnt_bt | lympho_uu | (co_bc & !bc_tang))",
+    "t": "Rối loạn tri giác, co giật hoặc dấu khu trú: nghĩ tới viêm não. Dịch não tủy có thể bình thường trong viêm não do herpes simplex.",
+    "c": [
+     "viem-nao:sign.byt",
+     "dich-nao-tuy:a34",
+     "viem-nao:hsv.rch"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "viem-nao"
+   },
+   {
+    "id": "dc-hsv-ss",
+    "if": "so_sinh & (herpes | cogiat) & ~hsv_duong",
+    "t": "Trẻ sơ sinh có yếu tố gợi ý herpes simplex: nghĩ tới viêm não do HSV và điều trị aciclovir; nếu PCR lần đầu âm tính thì làm lại trong tuần đầu.",
+    "c": [
+     "viem-nao:rkmen2",
+     "viem-mang-nao:hsvss",
+     "dich-nao-tuy:a67"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "herpes-simplex"
+   },
+   {
+    "id": "dc-ngay",
+    "if": "benh_5 & lympho_uu",
+    "t": "Bệnh trên 5 ngày kèm dịch tăng lympho: riêng thời gian bệnh đã được 4 điểm trong thang điểm lao màng não.",
+    "c": [
+     "dich-nao-tuy:a38"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "lao"
+   },
+   {
+    "id": "dc-laosom",
+    "if": "(txlao | sutcan) & trung_tinh_uu",
+    "t": "Có yếu tố gợi ý lao: giai đoạn sớm của lao màng não, bạch cầu trung tính có thể tăng. Trung tính ưu thế không loại trừ lao.",
+    "c": [
+     "dich-nao-tuy:a36"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "lao"
+   },
+   {
+    "id": "dc-md",
+    "if": "mdich & ~crag_duong",
+    "t": "Trẻ suy giảm miễn dịch: viêm màng não do Cryptococcus thường chỉ làm dịch biến đổi nhẹ, nên dịch gần bình thường không loại trừ.",
+    "c": [
+     "dich-nao-tuy:a41"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "nhiem-nam-xam-lan"
+   },
+   {
+    "id": "dc-oc",
+    "if": "ocsen & toan_tang",
+    "t": "Khớp: ăn ốc, sên hoặc rau sống và tăng bạch cầu ái toan trong dịch.",
+    "c": [
+     "viem-mang-nao-tang-bach-cau-ai-toan:a2",
+     "viem-mang-nao-tang-bach-cau-ai-toan:a6"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok",
+    "topic": "viem-mang-nao-tang-bach-cau-ai-toan"
+   },
+   {
+    "id": "dc-gbs",
+    "if": "lietmem & bc_bt & pro_tang",
+    "t": "Khớp: yếu liệt mềm kèm protein tăng mà bạch cầu không tăng, gợi ý hội chứng Guillain-Barré.",
+    "c": [
+     "dich-nao-tuy:a48",
+     "hoi-chung-guillain-barre:a7"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "hoi-chung-guillain-barre"
+   },
+   {
+    "id": "dc-ivh",
+    "if": "xhnt & (bc_tang | pro_tang | vang)",
+    "t": "Trẻ đã có xuất huyết trong não thất: vài ngày sau, dịch não tủy có thể giống viêm màng não. Vẫn phải loại trừ nhiễm khuẩn.",
+    "c": [
+     "dich-nao-tuy:a47",
+     "dich-nao-tuy:a65"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "xuat-huyet-nao-that-o-tre-de-non"
+   }
+  ],
+  "causes": [
+   {
+    "id": "vk",
+    "group": "Do vi khuẩn",
+    "name": "Viêm màng não do vi khuẩn",
+    "topic": "viem-mang-nao",
+    "keep": true,
+    "if": "bc_tang | vk_duong | pro_tang | glu_thap | lac_3 | duc | sot | soc | banxh | (so_sinh & co_bc)",
+    "signs": [
+     {
+      "if": "vk_duong",
+      "yes": "nhuộm Gram, cấy hoặc PCR có vi khuẩn",
+      "no": "nhuộm Gram, cấy và PCR chưa thấy vi khuẩn (không loại trừ)",
+      "c": [
+       "dich-nao-tuy:a27",
+       "viem-mang-nao:crit.byt",
+       "viem-mang-nao:vn51_34"
+      ]
+     },
+     {
+      "if": "bc_tang",
+      "yes": "bạch cầu dịch não tủy tăng",
+      "no": "bạch cầu dịch não tủy không tăng (không loại trừ)",
+      "c": [
+       "dich-nao-tuy:a26",
+       "dich-nao-tuy:a62"
+      ]
+     },
+     {
+      "if": "trung_tinh_uu",
+      "yes": "bạch cầu trung tính chiếm ưu thế",
+      "c": [
+       "dich-nao-tuy:a26"
+      ]
+     },
+     {
+      "if": "so_sinh | !tt_it",
+      "no": "bạch cầu tăng nhưng trung tính không chiếm ưu thế",
+      "c": [
+       "dich-nao-tuy:a26"
+      ]
+     },
+     {
+      "if": "glu_thap",
+      "yes": "glucose dịch não tủy thấp",
+      "no": "glucose dịch não tủy không thấp",
+      "c": [
+       "dich-nao-tuy:a26",
+       "dich-nao-tuy:gp3"
+      ]
+     },
+     {
+      "if": "pro_1 & tre_lon",
+      "yes": "protein trên 1 g/L",
+      "c": [
+       "dich-nao-tuy:a26"
+      ]
+     },
+     {
+      "if": "so_sinh | pro_1",
+      "no": "protein không quá 1 g/L",
+      "c": [
+       "dich-nao-tuy:a26"
+      ]
+     },
+     {
+      "if": "pro_tang & so_sinh",
+      "yes": "protein vượt mức của viêm màng não sơ sinh",
+      "c": [
+       "dich-nao-tuy:gp2"
+      ]
+     },
+     {
+      "if": "lac_3",
+      "yes": "lactat từ 3 mmol/L trở lên",
+      "no": "lactat dưới 3 mmol/L",
+      "c": [
+       "dich-nao-tuy:a45"
+      ]
+     },
+     {
+      "if": "duc",
+      "yes": "dịch đục hoặc như mủ",
+      "c": [
+       "dich-nao-tuy:a26"
+      ]
+     },
+     {
+      "if": "soc | banxh",
+      "yes": "có dấu hiệu sốc hoặc ban xuất huyết",
+      "c": [
+       "viem-mang-nao:warn.byt"
+      ]
+     },
+     {
+      "if": "!bms_0",
+      "no": "không có yếu tố nào của thang điểm viêm màng não do vi khuẩn",
+      "c": [
+       "dich-nao-tuy:a50"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Cấy và PCR vi khuẩn (não mô cầu, phế cầu) trong dịch não tủy; cấy máu",
+      "c": [
+       "dich-nao-tuy:a11",
+       "dich-nao-tuy:a2",
+       "dich-nao-tuy:a70"
+      ],
+      "unless": "vk_xac_dinh",
+      "topic": "viem-mang-nao"
+     }
+    ]
+   },
+   {
+    "id": "do-dang",
+    "group": "Do vi khuẩn",
+    "name": "Viêm màng não do vi khuẩn đã điều trị dở",
+    "topic": "viem-mang-nao",
+    "if": "ks_co & ~vk_duong & (bc_tang | pro_tang | glu_thap | sot)",
+    "signs": [
+     {
+      "if": "ks_4",
+      "yes": "đã dùng kháng sinh từ 4 giờ trở lên: cấy có thể âm tính",
+      "c": [
+       "dich-nao-tuy:a61"
+      ]
+     },
+     {
+      "if": "bc_tang",
+      "yes": "bạch cầu vẫn tăng: kháng sinh không làm đổi số này",
+      "no": "bạch cầu không tăng, dù kháng sinh không làm đổi số này",
+      "c": [
+       "dich-nao-tuy:a59"
+      ]
+     },
+     {
+      "if": "glu_thap",
+      "yes": "glucose dịch não tủy thấp, dù kháng sinh thường làm glucose cao hơn",
+      "c": [
+       "dich-nao-tuy:a26",
+       "dich-nao-tuy:a59",
+       "dich-nao-tuy:gp3"
+      ]
+     },
+     {
+      "if": "pro_1 & tre_lon",
+      "yes": "protein trên 1 g/L, dù kháng sinh thường làm protein thấp hơn",
+      "c": [
+       "dich-nao-tuy:a26",
+       "dich-nao-tuy:a59"
+      ]
+     },
+     {
+      "if": "vk_du_am",
+      "yes": "Gram, cấy và PCR vi khuẩn âm tính",
+      "c": [
+       "dich-nao-tuy:a61"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "PCR vi khuẩn trong dịch não tủy khi cấy âm tính sau kháng sinh",
+      "c": [
+       "dich-nao-tuy:a11",
+       "dich-nao-tuy:a27"
+      ],
+      "unless": "vk_xac_dinh",
+      "topic": "viem-mang-nao"
+     }
+    ]
+   },
+   {
+    "id": "toan",
+    "group": "Do lao, nấm, ký sinh trùng",
+    "name": "Viêm màng não tăng bạch cầu ái toan",
+    "topic": "viem-mang-nao-tang-bach-cau-ai-toan",
+    "if": "toan_tang | (ocsen & bc_tang)",
+    "signs": [
+     {
+      "if": "toan_tang",
+      "yes": "bạch cầu ái toan trên 10/mm³ hoặc trên 10%",
+      "no": "bạch cầu ái toan không tăng",
+      "c": [
+       "dich-nao-tuy:a42"
+      ]
+     },
+     {
+      "if": "ocsen",
+      "yes": "ăn ốc, sên hoặc rau sống",
+      "no": "không ăn ốc, sên hoặc rau sống",
+      "c": [
+       "viem-mang-nao-tang-bach-cau-ai-toan:a2",
+       "viem-mang-nao-tang-bach-cau-ai-toan:a6"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Đếm riêng bạch cầu ái toan trong dịch não tủy",
+      "c": [
+       "dich-nao-tuy:a42"
+      ],
+      "unless": "toan_tang",
+      "topic": "viem-mang-nao-tang-bach-cau-ai-toan"
+     },
+     {
+      "t": "Hỏi việc đi tới vùng lưu hành, ăn thức ăn chưa nấu chín hoặc rau sống nhiễm ốc, sên",
+      "c": [
+       "viem-mang-nao-tang-bach-cau-ai-toan:a6"
+      ],
+      "unless": "ocsen_co",
+      "topic": "viem-mang-nao-tang-bach-cau-ai-toan"
+     }
+    ]
+   },
+   {
+    "id": "virus",
+    "group": "Do virus",
+    "name": "Viêm màng não do virus",
+    "topic": "viem-mang-nao",
+    "if": "(bc_tang | ev_duong) & ~vk_xac_dinh & ~lao_duong",
+    "signs": [
+     {
+      "if": "ev_duong",
+      "yes": "PCR enterovirus hoặc parechovirus dương tính",
+      "no": "PCR enterovirus và parechovirus âm tính",
+      "c": [
+       "dich-nao-tuy:a11",
+       "dich-nao-tuy:a69"
+      ]
+     },
+     {
+      "if": "lympho_uu",
+      "yes": "lympho chiếm ưu thế",
+      "no": "lympho không chiếm ưu thế (không loại trừ)",
+      "c": [
+       "dich-nao-tuy:a30",
+       "dich-nao-tuy:a44"
+      ]
+     },
+     {
+      "if": "!pro_1 & tre_lon",
+      "yes": "protein không quá 1 g/L",
+      "c": [
+       "dich-nao-tuy:a30"
+      ]
+     },
+     {
+      "if": "so_sinh | !pro_1",
+      "no": "protein trên 1 g/L",
+      "c": [
+       "dich-nao-tuy:a30"
+      ]
+     },
+     {
+      "if": "!glu_thap",
+      "yes": "glucose dịch não tủy không thấp",
+      "no": "glucose dịch não tủy thấp",
+      "c": [
+       "dich-nao-tuy:a26"
+      ]
+     },
+     {
+      "if": "!lac_3",
+      "yes": "lactat dưới 3 mmol/L",
+      "no": "lactat từ 3 mmol/L trở lên",
+      "c": [
+       "dich-nao-tuy:a45"
+      ]
+     },
+     {
+      "if": "trong",
+      "yes": "dịch trong",
+      "c": [
+       "dich-nao-tuy:a30"
+      ]
+     },
+     {
+      "if": "bms_0",
+      "yes": "không có yếu tố nào của thang điểm viêm màng não do vi khuẩn",
+      "c": [
+       "dich-nao-tuy:a50"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "PCR enterovirus, parechovirus trong dịch não tủy",
+      "c": [
+       "dich-nao-tuy:a11"
+      ],
+      "unless": "co_ev"
+     }
+    ]
+   },
+   {
+    "id": "hsv",
+    "group": "Do virus",
+    "name": "Viêm não do herpes simplex",
+    "topic": "herpes-simplex",
+    "keep": true,
+    "if": "hsv_duong | than_kinh | herpes | (so_sinh & (bc_tang | sot))",
+    "signs": [
+     {
+      "if": "hsv_duong",
+      "yes": "PCR HSV dương tính",
+      "no": "PCR HSV âm tính (có thể âm tính giả trong 1–3 ngày đầu)",
+      "c": [
+       "dich-nao-tuy:a66"
+      ]
+     },
+     {
+      "if": "than_kinh",
+      "yes": "rối loạn tri giác, co giật hoặc dấu khu trú",
+      "no": "không có dấu hiệu thần kinh",
+      "c": [
+       "viem-nao:sign.byt",
+       "viem-nao:hsv.rch"
+      ]
+     },
+     {
+      "if": "bc_10_200",
+      "yes": "10–200 bạch cầu/mm³",
+      "c": [
+       "dich-nao-tuy:a32"
+      ]
+     },
+     {
+      "if": "!bc_500",
+      "no": "trên 500 bạch cầu/mm³, hiếm gặp",
+      "c": [
+       "dich-nao-tuy:a32"
+      ]
+     },
+     {
+      "if": "hc_dang_ke & ~hc_giai_thich",
+      "yes": "có hồng cầu trong dịch",
+      "c": [
+       "dich-nao-tuy:a33"
+      ]
+     },
+     {
+      "if": "herpes",
+      "yes": "có mụn nước trên da, hoặc mẹ nhiễm herpes sinh dục",
+      "c": [
+       "viem-mang-nao:hsvss"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "PCR HSV trong dịch não tủy",
+      "c": [
+       "dich-nao-tuy:a11",
+       "viem-nao:csf.byt"
+      ],
+      "unless": "co_hsv",
+      "topic": "herpes-simplex"
+     },
+     {
+      "t": "Làm lại PCR HSV nếu mẫu lấy trong 1–3 ngày đầu và vẫn nghi ngờ",
+      "c": [
+       "dich-nao-tuy:a66",
+       "dich-nao-tuy:a67"
+      ],
+      "unless": "~hsv_am",
+      "topic": "herpes-simplex"
+     }
+    ]
+   },
+   {
+    "id": "viem-nao",
+    "group": "Do virus",
+    "name": "Viêm não do virus khác",
+    "topic": "viem-nao",
+    "if": "(trigiac | khutru | cogiat) & !so_sinh & ~vk_xac_dinh & ~hsv_duong & ~lao_duong",
+    "signs": [
+     {
+      "if": "trigiac",
+      "yes": "rối loạn tri giác",
+      "no": "không có rối loạn tri giác",
+      "c": [
+       "viem-nao:sign.byt"
+      ]
+     },
+     {
+      "if": "!trung_tinh_uu",
+      "yes": "không ưu thế trung tính",
+      "no": "trung tính chiếm ưu thế",
+      "c": [
+       "dich-nao-tuy:a31"
+      ]
+     },
+     {
+      "if": "!glu_thap",
+      "yes": "glucose dịch não tủy không thấp",
+      "no": "glucose dịch não tủy thấp",
+      "c": [
+       "dich-nao-tuy:a31"
+      ]
+     },
+     {
+      "if": "sot",
+      "yes": "sốt",
+      "c": [
+       "viem-nao:crit.nhitw"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Gửi PCR, ELISA tìm virus trong dịch não tủy",
+      "c": [
+       "viem-nao:csf.byt"
+      ],
+      "topic": "viem-nao"
+     }
+    ]
+   },
+   {
+    "id": "lao",
+    "group": "Do lao, nấm, ký sinh trùng",
+    "name": "Lao màng não",
+    "topic": "lao",
+    "if": "lao_duong | txlao | (tre_lon & (benh_5 | sutcan | vang | (lympho_uu & (pro_1 | glu_22 | glu_nua))))",
+    "signs": [
+     {
+      "if": "lao_duong",
+      "yes": "tìm thấy vi khuẩn lao",
+      "no": "chưa tìm thấy vi khuẩn lao",
+      "c": [
+       "dich-nao-tuy:a40"
+      ]
+     },
+     {
+      "if": "benh_5",
+      "yes": "bệnh trên 5 ngày",
+      "no": "bệnh không quá 5 ngày",
+      "c": [
+       "dich-nao-tuy:a38"
+      ]
+     },
+     {
+      "if": "txlao",
+      "yes": "tiếp xúc nguồn lây hoặc test dương tính",
+      "no": "không biết nguồn lây lao",
+      "c": [
+       "dich-nao-tuy:a38"
+      ]
+     },
+     {
+      "if": "sutcan",
+      "yes": "sút cân, ra mồ hôi đêm hoặc ho trên 2 tuần",
+      "c": [
+       "dich-nao-tuy:a38"
+      ]
+     },
+     {
+      "if": "lympho_uu",
+      "yes": "lympho chiếm ưu thế",
+      "no": "lympho không chiếm ưu thế (không loại trừ giai đoạn sớm)",
+      "c": [
+       "dich-nao-tuy:a35",
+       "dich-nao-tuy:a36"
+      ]
+     },
+     {
+      "if": "pro_1 & tre_lon",
+      "yes": "protein trên 1 g/L",
+      "c": [
+       "dich-nao-tuy:a35",
+       "dich-nao-tuy:a46"
+      ]
+     },
+     {
+      "if": "so_sinh | pro_1",
+      "no": "protein không quá 1 g/L",
+      "c": [
+       "dich-nao-tuy:a35",
+       "dich-nao-tuy:a46"
+      ]
+     },
+     {
+      "if": "(glu_22 | glu_nua) & tre_lon",
+      "yes": "glucose dưới 2,2 mmol/L hoặc dưới 50% glucose máu",
+      "c": [
+       "dich-nao-tuy:a37",
+       "dich-nao-tuy:a46"
+      ]
+     },
+     {
+      "if": "so_sinh | glu_22 | glu_nua",
+      "no": "glucose không thấp",
+      "c": [
+       "dich-nao-tuy:a37",
+       "dich-nao-tuy:a46"
+      ]
+     },
+     {
+      "if": "bc_10_500",
+      "yes": "10–500 tế bào/mm³",
+      "c": [
+       "dich-nao-tuy:a37"
+      ]
+     },
+     {
+      "if": "tksso",
+      "yes": "tổn thương dây thần kinh sọ",
+      "c": [
+       "dich-nao-tuy:a38"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Tìm lao trong dịch não tủy: AFB, nuôi cấy, xét nghiệm sinh học phân tử",
+      "c": [
+       "dich-nao-tuy:a40"
+      ],
+      "unless": "lao_duong",
+      "topic": "lao"
+     },
+     {
+      "t": "Chụp sọ não: phim được tính trong thang điểm lao màng não",
+      "c": [
+       "dich-nao-tuy:a39"
+      ],
+      "topic": "lao"
+     }
+    ]
+   },
+   {
+    "id": "nam",
+    "group": "Do lao, nấm, ký sinh trùng",
+    "name": "Viêm màng não do Cryptococcus",
+    "topic": "nhiem-nam-xam-lan",
+    "if": "crag_duong | mdich",
+    "signs": [
+     {
+      "if": "crag_duong",
+      "yes": "tìm thấy Cryptococcus",
+      "no": "chưa tìm thấy Cryptococcus",
+      "c": [
+       "dich-nao-tuy:a41"
+      ]
+     },
+     {
+      "if": "mdich",
+      "yes": "suy giảm miễn dịch hoặc nhiễm HIV",
+      "c": [
+       "nhiem-nam-xam-lan:a6",
+       "dich-nao-tuy:a41"
+      ]
+     },
+     {
+      "if": "!bc_500",
+      "yes": "dịch không biến đổi nhiều",
+      "c": [
+       "dich-nao-tuy:a41"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Nhuộm mực tàu, tìm kháng nguyên CrAg, nuôi cấy nấm",
+      "c": [
+       "dich-nao-tuy:a41"
+      ],
+      "unless": "co_crag",
+      "topic": "nhiem-nam-xam-lan"
+     }
+    ]
+   },
+   {
+    "id": "ivh",
+    "group": "Không do nhiễm khuẩn",
+    "name": "Sau xuất huyết trong não thất",
+    "topic": "xuat-huyet-nao-that-o-tre-de-non",
+    "if": "so_sinh & (xhnt | vang | hc_dang_ke)",
+    "signs": [
+     {
+      "if": "xhnt",
+      "yes": "đã biết xuất huyết trong não thất",
+      "no": "không có xuất huyết trong não thất",
+      "c": [
+       "dich-nao-tuy:a47"
+      ]
+     },
+     {
+      "if": "vang",
+      "yes": "dịch vàng",
+      "c": [
+       "dich-nao-tuy:a43"
+      ]
+     },
+     {
+      "if": "hc_dang_ke & ~hc_giai_thich",
+      "yes": "có hồng cầu trong dịch",
+      "c": [
+       "dich-nao-tuy:a47"
+      ]
+     },
+     {
+      "if": "!vk_duong",
+      "yes": "chưa thấy vi khuẩn",
+      "no": "có vi khuẩn trong dịch",
+      "c": [
+       "dich-nao-tuy:a47",
+       "dich-nao-tuy:a64"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xuat-huyet-cu",
+    "group": "Không do nhiễm khuẩn",
+    "name": "Xuất huyết não – màng não cũ",
+    "topic": "xuat-huyet-noi-so",
+    "if": "tre_lon & vang",
+    "signs": [
+     {
+      "if": "vang",
+      "yes": "dịch vàng",
+      "c": [
+       "dich-nao-tuy:a43"
+      ]
+     },
+     {
+      "if": "pro_tang",
+      "yes": "protein tăng",
+      "no": "protein không tăng",
+      "c": [
+       "dich-nao-tuy:a43"
+      ]
+     },
+     {
+      "if": "!bc_tang",
+      "yes": "bạch cầu không tăng",
+      "no": "bạch cầu tăng",
+      "c": [
+       "dich-nao-tuy:a43"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gbs",
+    "group": "Không do nhiễm khuẩn",
+    "name": "Hội chứng Guillain-Barré",
+    "topic": "hoi-chung-guillain-barre",
+    "if": "tre_lon & (lietmem | (bc_bt & pro_tang)) & ~vk_duong",
+    "signs": [
+     {
+      "if": "lietmem",
+      "yes": "yếu liệt mềm tăng dần, giảm phản xạ gân xương",
+      "no": "không yếu liệt mềm",
+      "c": [
+       "hoi-chung-guillain-barre:a7"
+      ]
+     },
+     {
+      "if": "pro_tang",
+      "yes": "protein tăng",
+      "no": "protein không tăng (không loại trừ)",
+      "c": [
+       "dich-nao-tuy:a48"
+      ]
+     },
+     {
+      "if": "!bc_tang",
+      "yes": "bạch cầu không tăng",
+      "no": "bạch cầu tăng",
+      "c": [
+       "dich-nao-tuy:a48"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Khám thần kinh, điện sinh lý thần kinh",
+      "c": [
+       "hoi-chung-guillain-barre:a7"
+      ],
+      "topic": "hoi-chung-guillain-barre"
+     }
+    ]
+   }
+  ],
+  "next": [
+   {
+    "id": "tt-ks",
+    "if": "vk_duong | (trung_tinh_uu & (glu_thap | pro_1 | lac_3 | duc)) | (so_sinh & (bc_tang | bc_ss_21 | (bc_giap_ranh & (sot | cogiat)))) | soc | banxh",
+    "t": "Kháng sinh tĩnh mạch theo kinh nghiệm, không chờ đủ kết quả: trong vòng 1 giờ từ khi đến viện, sau khi lấy máu và chọc dò",
+    "c": [
+     "dich-nao-tuy:a70",
+     "dich-nao-tuy:a71",
+     "viem-mang-nao:time.nice"
+    ],
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "tt-acv",
+    "if": "((trigiac & tre_lon) | (so_sinh & (bc_tang | sot) & ~herpes & ~cogiat)) & ~hsv_duong & ~hsv_am & ~vk_xac_dinh",
+    "t": "Trẻ có bệnh não, hoặc trẻ sơ sinh: nghĩ đến viêm não do herpes simplex và điều trị bằng aciclovir",
+    "c": [
+     "viem-nao:rkmen2",
+     "viem-nao:hsv.rch"
+    ],
+    "topic": "viem-nao"
+   },
+   {
+    "id": "tt-ks-kn",
+    "if": "bc_tang & ~(vk_duong | (trung_tinh_uu & (glu_thap | pro_1 | lac_3 | duc)) | (so_sinh & (bc_tang | bc_ss_21 | (bc_giap_ranh & (sot | cogiat)))) | soc | banxh) & ~vk_xac_dinh & ~lao_duong & ~ev_duong & ~toan_tang",
+    "t": "Viêm màng não chưa rõ nguyên nhân: điều trị kháng sinh theo kinh nghiệm cho đến khi rõ nguyên nhân",
+    "c": [
+     "dich-nao-tuy:a71"
+    ],
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "tt-chaclai",
+    "if": "(hc_dang_ke & (bc_tang | bc_giap_ranh)) | (dnt_bt & sot) | (so_sinh & bc_giap_ranh)",
+    "t": "Chọc dò lại sau 24–48 giờ khi mẫu chạm mạch hoặc còn nghi ngờ nhiều",
+    "c": [
+     "dich-nao-tuy:a55"
+    ]
+   },
+   {
+    "id": "tt-sosinh",
+    "if": "so_sinh & (bc_tang | vk_duong)",
+    "t": "Chọc dò lại sau 48–72 giờ điều trị để đánh giá sạch khuẩn",
+    "c": [
+     "dich-nao-tuy:a72"
+    ],
+    "topic": "viem-mang-nao"
+   },
+   {
+    "id": "tt-chongcd",
+    "if": "tangap | soc | khutru | cogiat",
+    "t": "Trước khi chọc lại, soát chống chỉ định: tăng áp lực nội sọ nặng, sốc, suy hô hấp chưa ổn định, đang co giật, tri giác giảm nhiều, rối loạn đông máu, nhiễm khuẩn tại chỗ chọc",
+    "c": [
+     "dich-nao-tuy:a5",
+     "dich-nao-tuy:a7"
+    ]
+   }
+  ],
+  "missing": [
+   {
+    "id": "th-bc",
+    "if": "!co_bc",
+    "t": "Số bạch cầu dịch não tủy: các tiêu chuẩn đều bắt đầu từ số này.",
+    "c": [
+     "dich-nao-tuy:a2",
+     "dich-nao-tuy:a26"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-ct",
+    "if": "bc_tang & !co_cong_thuc",
+    "t": "Công thức bạch cầu: chưa tách được kiểu trung tính ưu thế với lympho ưu thế.",
+    "c": [
+     "dich-nao-tuy:a26",
+     "dich-nao-tuy:a30"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-pro",
+    "if": "!co_pro",
+    "t": "Protein dịch não tủy.",
+    "c": [
+     "dich-nao-tuy:a2",
+     "dich-nao-tuy:a26"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-glu",
+    "if": "!co_glu",
+    "t": "Glucose dịch não tủy.",
+    "c": [
+     "dich-nao-tuy:a2",
+     "dich-nao-tuy:a26"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-glum",
+    "if": "co_glu & !co_glum & !so_sinh",
+    "t": "Glucose máu lấy cùng lúc: chưa so được với mốc một nửa glucose máu.",
+    "c": [
+     "dich-nao-tuy:a10",
+     "dich-nao-tuy:a26"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-vs",
+    "if": "!co_vi_sinh & (bc_tang | sot | so_sinh)",
+    "t": "Nhuộm Gram, cấy hoặc PCR vi khuẩn: các chỉ số tế bào và sinh hóa không xác định được căn nguyên.",
+    "c": [
+     "dich-nao-tuy:a2",
+     "dich-nao-tuy:a27"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-ga",
+    "if": "so_sinh & !co_ga",
+    "t": "Tuổi thai lúc sinh: ngưỡng bạch cầu, protein và glucose khác nhau giữa trẻ đủ tháng và đẻ non.",
+    "c": [
+     "dich-nao-tuy:gp1",
+     "dich-nao-tuy:gp2",
+     "dich-nao-tuy:gp3"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-ks",
+    "if": "boi_canh & !ks_ro",
+    "t": "Kháng sinh trước khi chọc dò: làm thay đổi glucose, protein và khả năng cấy ra vi khuẩn.",
+    "c": [
+     "dich-nao-tuy:a59",
+     "dich-nao-tuy:a61"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-bms",
+    "if": "bms_thieu",
+    "t": "Thang điểm viêm màng não do vi khuẩn cần đủ năm mục: nhuộm Gram, bạch cầu trung tính dịch não tủy, protein, bạch cầu trung tính máu và co giật. Còn thiếu ít nhất một mục.",
+    "c": [
+     "dich-nao-tuy:a49"
+    ]
+   },
+   {
+    "id": "th-bms-ro",
+    "if": "bms_chua_ro & boi_canh",
+    "t": "Thang điểm viêm màng não do vi khuẩn: chưa trả lời hết các điều loại trừ (kháng sinh trước đó, sốc, suy giảm miễn dịch, phẫu thuật thần kinh, động kinh), nên công cụ chưa tính.",
+    "c": [
+     "dich-nao-tuy:a53"
+    ]
+   },
+   {
+    "id": "th-lac",
+    "if": "bc_tang & !co_lac",
+    "t": "Lactat dịch não tủy: giúp phân biệt vi khuẩn với virus.",
+    "c": [
+     "dich-nao-tuy:a45"
+    ]
+   }
+  ],
+  "caveats": [
+   {
+    "id": "gh-ss",
+    "if": "so_sinh",
+    "t": "Trẻ sơ sinh: các nguồn cho giới hạn khác nhau. Công cụ dùng số của Bộ Y tế trong hướng dẫn riêng cho sơ sinh, và ghi rõ khi một nguồn khác chặt hơn.",
+    "c": [
+     "dich-nao-tuy:gp1",
+     "dich-nao-tuy:a13"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "gh-pro",
+    "if": "tre_lon & co_pro & !pro_khong_moc",
+    "t": "Giới hạn protein theo tuổi lấy từ nghiên cứu, thấp hơn mức 1 g/L dùng trong tiêu chuẩn chẩn đoán. Đối chiếu khoảng tham chiếu của phòng xét nghiệm.",
+    "c": [
+     "dich-nao-tuy:a14",
+     "dich-nao-tuy:a15",
+     "dich-nao-tuy:a26"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "gh-hc",
+    "if": "hc_dang_ke & hc_giai_thich & bc_tang",
+    "t": "Số bạch cầu tăng có thể do máu lẫn vào mẫu. Không dùng phép trừ để bỏ qua viêm màng não.",
+    "c": [
+     "dich-nao-tuy:a56",
+     "dich-nao-tuy:a54"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   }
+  ]
+ },
+ {
+  "slug": "khi-mau",
+  "limits": {
+   "hh": {
+    "v": [
+     6.1,
+     0.03
+    ],
+    "t": "pH = 6,1 + log [HCO₃⁻ / (0,03 × PaCO₂)]",
+    "c": [
+     "khi-mau-dong-mach:a49"
+    ]
+   },
+   "lech": {
+    "v": [
+     0.05
+    ],
+    "t": "lệch quá 0,05",
+    "c": [
+     "khi-mau-dong-mach:a50"
+    ]
+   },
+   "nen": {
+    "v": [
+     24,
+     40
+    ],
+    "t": "HCO₃⁻ 24 mmol/L, PaCO₂ 40 mmHg",
+    "c": [
+     "khi-mau-dong-mach:a55"
+    ]
+   },
+   "toan18": {
+    "v": [
+     18
+    ],
+    "t": "HCO₃⁻ dưới 18 mmol/L",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a5"
+    ]
+   },
+   "nang": {
+    "v": [
+     7.2
+    ],
+    "t": "pH dưới 7,2",
+    "c": [
+     "nhiem-toan-chuyen-hoa:ab63056"
+    ]
+   },
+   "bu_mac": {
+    "v": [
+     1,
+     1.4
+    ],
+    "t": "1–1,4 mmHg cho mỗi 1 mEq/L",
+    "c": [
+     "khi-mau-dong-mach:a56"
+    ]
+   },
+   "bu_mal": {
+    "v": [
+     0.5,
+     1
+    ],
+    "t": "0,5–1 mmHg cho mỗi 1 mEq/L",
+    "c": [
+     "khi-mau-dong-mach:a57"
+    ]
+   },
+   "bu_rac": {
+    "v": [
+     0.1,
+     0.4
+    ],
+    "t": "0,1 mEq/L khi cấp, 0,4 mEq/L khi mạn",
+    "c": [
+     "khi-mau-dong-mach:a58"
+    ]
+   },
+   "bu_ral": {
+    "v": [
+     0.2,
+     0.4,
+     0.5
+    ],
+    "t": "0,2 mEq/L khi cấp, 0,4–0,5 mEq/L khi mạn",
+    "c": [
+     "khi-mau-dong-mach:a59"
+    ]
+   },
+   "winter": {
+    "v": [
+     1.5,
+     8,
+     2
+    ],
+    "t": "(1,5 × HCO₃⁻ + 8) ± 2",
+    "c": [
+     "khi-mau-dong-mach:a60",
+     "khi-mau-dong-mach:a67"
+    ]
+   },
+   "winter_mal": {
+    "v": [
+     0.7,
+     20,
+     5
+    ],
+    "t": "(0,7 × HCO₃⁻ + 20) ± 5",
+    "c": [
+     "khi-mau-dong-mach:a68"
+    ]
+   },
+   "ss_mal": {
+    "v": [
+     0.7
+    ],
+    "t": "0,7 mmHg",
+    "c": [
+     "khi-mau-dong-mach:a61"
+    ]
+   },
+   "ss_rac": {
+    "v": [
+     1,
+     3.5
+    ],
+    "t": "PaCO₂ tăng 10 mmHg: HCO₃⁻ tăng 1 mEq/L khi cấp, 3,5 mEq/L khi mạn",
+    "c": [
+     "khi-mau-dong-mach:a62",
+     "khi-mau-dong-mach:a63"
+    ]
+   },
+   "ss_ral": {
+    "v": [
+     2,
+     4
+    ],
+    "t": "PaCO₂ giảm 10 mmHg: HCO₃⁻ giảm 2 mEq/L khi cấp, 4 mEq/L khi mạn",
+    "c": [
+     "khi-mau-dong-mach:a65",
+     "khi-mau-dong-mach:a66"
+    ]
+   },
+   "ag": {
+    "v": [
+     12,
+     4
+    ],
+    "t": "12 ± 4 mEq/L",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a9"
+    ]
+   },
+   "ag_ss": {
+    "v": [
+     8,
+     16,
+     18
+    ],
+    "t": "8–16 mEq/L, tới 18 mEq/L ở trẻ dưới 1 000 g",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a10"
+    ]
+   },
+   "ag20": {
+    "v": [
+     20
+    ],
+    "t": "từ 20 mmol/L trở lên",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a13"
+    ]
+   },
+   "alb": {
+    "v": [
+     40,
+     0.25
+    ],
+    "t": "0,25 mmol/L cho mỗi 1 g/L albumin dưới 40 g/L",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a14"
+    ]
+   },
+   "ti_so": {
+    "v": [
+     1,
+     2
+    ],
+    "t": "tỷ số 1–2",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a19"
+    ]
+   },
+   "dc": {
+    "v": [
+     30,
+     23,
+     12
+    ],
+    "t": "HCO₃⁻ đo được + (AG − 12); trên 30, dưới 23 mEq/L",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a22"
+    ]
+   },
+   "lac": {
+    "v": [
+     4,
+     7.35
+    ],
+    "t": "lactat trên 4 mmol/L, pH dưới 7,35",
+    "c": [
+     "tang-lactat-mau:ab20260"
+    ]
+   },
+   "lac2": {
+    "v": [
+     2
+    ],
+    "t": "lactat trên 2 mmol/L",
+    "c": [
+     "nhiem-khuan-huyet:lact.rch"
+    ]
+   },
+   "dka": {
+    "v": [
+     11,
+     7.3,
+     18,
+     3,
+     2
+    ],
+    "t": "glucose trên 11 mmol/L; pH dưới 7,3 hoặc bicarbonat dưới 18 mmol/L; beta-hydroxybutyrat từ 3 mmol/L hoặc ceton niệu từ 2+",
+    "c": [
+     "nhiem-toan-ceton:crit.byt"
+    ]
+   },
+   "dka_muc": {
+    "v": [
+     7.2,
+     10,
+     7.1,
+     5
+    ],
+    "t": "trung bình: pH dưới 7,2 hoặc HCO₃ dưới 10; nặng: pH dưới 7,1 hoặc HCO₃ dưới 5 mmol/L",
+    "c": [
+     "nhiem-toan-ceton:sev.byt"
+    ]
+   },
+   "ha_ss": {
+    "v": [
+     2.3,
+     2.6,
+     2.8,
+     4,
+     24
+    ],
+    "t": "dưới 2,3 mmol/L trước 4 giờ tuổi; dưới 2,6 mmol/L từ 4–24 giờ; dưới 2,8 mmol/L sau 24 giờ tuổi",
+    "c": [
+     "ha-duong-huyet:vn25a_8_9_10"
+    ]
+   },
+   "ha": {
+    "v": [
+     3,
+     2.6
+    ],
+    "t": "dưới 3,0 mmol/L kèm triệu chứng, hoặc dưới 2,6 mmol/L",
+    "c": [
+     "ha-duong-huyet:rkhyp1"
+    ]
+   },
+   "k": {
+    "v": [
+     3.5,
+     5,
+     6
+    ],
+    "t": "dưới 3,5 mEq/l; trên 5 mEq/l; sơ sinh trên 6 mmol/L",
+    "c": [
+     "ha-kali-mau:vn85",
+     "tang-kali-mau:vn112",
+     "tang-kali-mau:vn29_88"
+    ]
+   },
+   "hieu_ph": {
+    "v": [
+     1.9,
+     2
+    ],
+    "t": "dưới 1,9; trên 2",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a23"
+    ]
+   },
+   "cl_nieu": {
+    "v": [
+     20
+    ],
+    "t": "dưới 20 mmol/L",
+    "c": [
+     "khi-mau-dong-mach:a90"
+    ]
+   },
+   "oxy100": {
+    "v": [
+     100
+    ],
+    "t": "FiO₂ 100%",
+    "c": [
+     "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8"
+    ]
+   },
+   "po2_60": {
+    "v": [
+     60,
+     40
+    ],
+    "t": "60 mmHg, 40 mmHg",
+    "c": [
+     "khi-mau-dong-mach:a71"
+    ]
+   },
+   "co2_70": {
+    "v": [
+     70
+    ],
+    "t": "trên 70 mmHg",
+    "c": [
+     "khi-mau-dong-mach:a87"
+    ]
+   },
+   "oi_ss": {
+    "v": [
+     15,
+     25,
+     40
+    ],
+    "t": "15, 25, 40",
+    "c": [
+     "khi-mau-dong-mach:a77"
+    ]
+   },
+   "oi": {
+    "v": [
+     4,
+     16
+    ],
+    "t": "từ 4, từ 16",
+    "c": [
+     "khi-mau-dong-mach:a78"
+    ]
+   },
+   "pf": {
+    "v": [
+     300,
+     100
+    ],
+    "t": "300, 100",
+    "c": [
+     "khi-mau-dong-mach:a79"
+    ]
+   },
+   "mon_vi": {
+    "v": [
+     3,
+     6
+    ],
+    "t": "3–6 tuần tuổi",
+    "c": [
+     "hep-phi-dai-mon-vi:a8"
+    ]
+   },
+   "aa": {
+    "v": [
+     47,
+     0.8
+    ],
+    "t": "(760 − 47) × 0,21 − 40/0,8",
+    "c": [
+     "khi-mau-dong-mach:a83"
+    ]
+   }
+  },
+  "refs": [
+   {
+    "id": "tre",
+    "label": "trẻ em, máu động mạch hoặc mao mạch",
+    "r": {
+     "ph": [
+      7.35,
+      7.45
+     ],
+     "pco2": [
+      35,
+      45
+     ],
+     "hco3": [
+      22,
+      26
+     ],
+     "po2": [
+      80,
+      100
+     ],
+     "be": [
+      -2,
+      2
+     ]
+    },
+    "t": "pH 7,35–7,45; PaCO₂ 35–45 mmHg; HCO₃⁻ 22–26; PaO₂ 80–100 mmHg; BE ± 2",
+    "c": [
+     "khi-mau-dong-mach:a34",
+     "khi-mau-dong-mach:a35",
+     "khi-mau-dong-mach:a36",
+     "khi-mau-dong-mach:a37",
+     "khi-mau-dong-mach:a38"
+    ]
+   },
+   {
+    "id": "tinh-mach",
+    "label": "máu tĩnh mạch ngoại vi",
+    "r": {
+     "ph": [
+      7.32,
+      7.43
+     ],
+     "pco2": [
+      41,
+      50
+     ],
+     "hco3": [
+      23,
+      27
+     ]
+    },
+    "t": "pH 7,32–7,43; PCO₂ 41–50 mmHg; HCO₃⁻ 23–27",
+    "c": [
+     "khi-mau-dong-mach:a46"
+    ]
+   },
+   {
+    "id": "du-thang",
+    "label": "sơ sinh đủ tháng",
+    "ga": [
+     37,
+     45
+    ],
+    "r": {
+     "ph": [
+      7.32,
+      7.38
+     ],
+     "pco2": [
+      35,
+      45
+     ],
+     "hco3": [
+      24,
+      26
+     ],
+     "po2": [
+      80,
+      95
+     ],
+     "be": [
+      -3,
+      3
+     ]
+    },
+    "t": "pH 7,32–7,38; PaCO₂ 35–45; PaO₂ 80–95; BE ±3; HCO₃⁻ 24–26",
+    "c": [
+     "khi-mau-dong-mach:a40"
+    ]
+   },
+   {
+    "id": "30-36",
+    "label": "sơ sinh đẻ non 30–36 tuần",
+    "ga": [
+     30,
+     37
+    ],
+    "r": {
+     "ph": [
+      7.3,
+      7.35
+     ],
+     "pco2": [
+      35,
+      45
+     ],
+     "hco3": [
+      22,
+      25
+     ],
+     "po2": [
+      60,
+      80
+     ],
+     "be": [
+      -3,
+      3
+     ]
+    },
+    "t": "pH 7,30–7,35; PaCO₂ 35–45; PaO₂ 60–80; BE ±3; HCO₃⁻ 22–25",
+    "c": [
+     "khi-mau-dong-mach:a41"
+    ]
+   },
+   {
+    "id": "duoi-30",
+    "label": "sơ sinh đẻ non dưới 30 tuần",
+    "ga": [
+     22,
+     30
+    ],
+    "r": {
+     "ph": [
+      7.27,
+      7.32
+     ],
+     "pco2": [
+      38,
+      50
+     ],
+     "hco3": [
+      19,
+      22
+     ],
+     "po2": [
+      45,
+      60
+     ],
+     "be": [
+      -4,
+      4
+     ]
+    },
+    "t": "pH 7,27–7,32; PaCO₂ 38–50; PaO₂ 45–60; BE ±4; HCO₃⁻ 19–22",
+    "c": [
+     "khi-mau-dong-mach:a42"
+    ]
+   },
+   {
+    "id": "so-sinh",
+    "label": "định nghĩa rối loạn ở mọi trẻ sơ sinh",
+    "r": {
+     "ph": [
+      7.35,
+      7.45
+     ],
+     "pco2": [
+      35,
+      45
+     ],
+     "hco3": [
+      22,
+      26
+     ]
+    },
+    "t": "pH 7,35; 7,45; PCO₂ 35; 45; HCO₃⁻ 22; 26",
+    "c": [
+     "khi-mau-dong-mach:a43",
+     "khi-mau-dong-mach:a44",
+     "khi-mau-dong-mach:a45"
+    ]
+   }
+  ],
+  "problems": [
+   {
+    "id": "vd-lech",
+    "if": "lech",
+    "t": "Kết quả không nhất quán: pH tính từ PaCO₂ và HCO₃⁻ là {ph_tinh}, máy báo {ph}, lệch {lech}. Khi lệch quá 0,05 phải ngờ sai số và làm lại xét nghiệm; công cụ không phân loại rối loạn trên các số này.",
+    "c": [
+     "khi-mau-dong-mach:a49",
+     "khi-mau-dong-mach:a50"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert"
+   },
+   {
+    "id": "vd-lech-dv",
+    "if": "lech_don_vi",
+    "t": "Nếu PaCO₂ này được ghi theo {don_vi_khac} thì các số khớp nhau. Kiểm lại đơn vị trên phiếu.",
+    "tone": "watch",
+    "tool": true
+   },
+   {
+    "id": "vd-nang",
+    "if": "toan_nang",
+    "t": "Toan máu nặng: pH dưới 7,2 gây giãn mạch, giảm co bóp cơ tim và giảm đáp ứng với catecholamin.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:ab63056"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "vd-co2-70",
+    "if": "co2_70 & toan_hh",
+    "t": "PaCO₂ trên 70 mmHg: theo Bộ Y tế, toan hô hấp nặng cấp tính ở mức này phải thở máy.",
+    "c": [
+     "khi-mau-dong-mach:a87"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "vd-dka-nang",
+    "if": "dka_nang",
+    "t": "Có đủ ba nhóm tiêu chuẩn nhiễm toan ceton do đái tháo đường, mức nặng (pH dưới 7,1 hoặc HCO₃ dưới 5 mmol/L): Bộ Y tế nêu nên điều trị tại hồi sức cấp cứu.",
+    "c": [
+     "nhiem-toan-ceton:crit.byt",
+     "nhiem-toan-ceton:sev.byt",
+     "nhiem-toan-ceton:icu.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "nhiem-toan-ceton"
+   },
+   {
+    "id": "vd-dka",
+    "if": "dka & !dka_nang",
+    "t": "Có đủ ba nhóm tiêu chuẩn nhiễm toan ceton do đái tháo đường: glucose trên 11 mmol/L, toan máu, tăng ceton.",
+    "c": [
+     "nhiem-toan-ceton:crit.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "nhiem-toan-ceton"
+   },
+   {
+    "id": "vd-lac",
+    "if": "lac_4",
+    "t": "Lactat {lac} mmol/L, trên 4 mmol/L. Tìm ngay tình trạng giảm tưới máu, nhiễm khuẩn huyết, ngộ độc và rối loạn chuyển hóa bẩm sinh.",
+    "c": [
+     "tang-lactat-mau:ab20260",
+     "tang-lactat-mau:a8"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "tang-lactat-mau"
+   },
+   {
+    "id": "vd-ha",
+    "if": "glu_thap",
+    "t": "Glucose máu {glu} mmol/L, dưới ngưỡng hạ đường huyết của tuổi này ({ha_moc} mmol/L).",
+    "c": [
+     "ha-duong-huyet:vn25a_8_9_10",
+     "ha-duong-huyet:rkhyp1"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "ha-duong-huyet"
+   },
+   {
+    "id": "vd-ha-gan",
+    "if": "glu_sat",
+    "t": "Glucose máu {glu} mmol/L: dưới 3,0 mmol/L là hạ đường huyết nếu kèm triệu chứng.",
+    "c": [
+     "ha-duong-huyet:rkhyp1"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "ha-duong-huyet"
+   },
+   {
+    "id": "vd-po2-40",
+    "if": "po2_40 & tre_lon",
+    "t": "Thiếu oxy máu nặng: PaO₂ {po2} mmHg, dưới 40 mmHg (thang của một tổng quan dùng cho người lớn).",
+    "c": [
+     "khi-mau-dong-mach:a71"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "vd-po2-60",
+    "if": "po2_60 & !po2_40 & tre_lon",
+    "t": "Thiếu oxy máu mức vừa: PaO₂ {po2} mmHg, trong khoảng 40–59 mmHg (thang của một tổng quan dùng cho người lớn).",
+    "c": [
+     "khi-mau-dong-mach:a71"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "vd-po2-ss",
+    "if": "so_sinh & po2_60 & ~duoi_30",
+    "t": "PaO₂ {po2} mmHg: dưới 60 mmHg là một tiêu chuẩn suy hô hấp ở trẻ sơ sinh theo Bộ Y tế.",
+    "c": [
+     "suy-ho-hap-so-sinh:vn14_27"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "suy-ho-hap-so-sinh"
+   },
+   {
+    "id": "vd-po2-ss30",
+    "if": "duoi_30 & so_sinh & po2_60",
+    "t": "PaO₂ {po2} mmHg: Bộ Y tế lấy mốc dưới 60 mmHg cho suy hô hấp sơ sinh, nhưng khoảng bình thường của trẻ dưới 30 tuần là 45–60 mmHg. Đọc theo tuổi thai và gắng sức thở.",
+    "c": [
+     "suy-ho-hap-so-sinh:vn14_27",
+     "khi-mau-dong-mach:a42"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "suy-ho-hap-so-sinh"
+   },
+   {
+    "id": "vd-hai-toan",
+    "if": "hai_toan",
+    "t": "Toan máu do cả hai phía: toan chuyển hóa (HCO₃⁻ giảm) và toan hô hấp (PaCO₂ tăng).",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a5"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-hai-kiem",
+    "if": "hai_kiem",
+    "t": "Kiềm máu do cả hai phía: kiềm chuyển hóa (HCO₃⁻ tăng) và kiềm hô hấp (PaCO₂ giảm).",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a5"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-mac",
+    "if": "chinh_toan_ch & !xu_huong",
+    "t": "Rối loạn tiên phát: toan chuyển hóa. PaCO₂ không tăng, HCO₃⁻ giảm, pH giảm.",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a53"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "vd-mal",
+    "if": "chinh_kiem_ch & !xu_huong",
+    "t": "Rối loạn tiên phát: kiềm chuyển hóa. HCO₃⁻ tăng, pH tăng.",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a53"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-rac",
+    "if": "chinh_toan_hh & !xu_huong",
+    "t": "Rối loạn tiên phát: toan hô hấp. PaCO₂ tăng, ngược chiều với pH.",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a53"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-ral",
+    "if": "chinh_kiem_hh & !xu_huong",
+    "t": "Rối loạn tiên phát: kiềm hô hấp. PaCO₂ giảm, ngược chiều với pH.",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a53"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-xh-mac",
+    "if": "chinh_toan_ch & xu_huong",
+    "t": "pH trong khoảng bình thường; thay đổi lớn hơn thuộc về HCO₃⁻, nghiêng về toan chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a51"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "vd-xh-mal",
+    "if": "chinh_kiem_ch & xu_huong",
+    "t": "pH trong khoảng bình thường; thay đổi lớn hơn thuộc về HCO₃⁻, nghiêng về kiềm chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a51"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-xh-rac",
+    "if": "chinh_toan_hh & xu_huong",
+    "t": "pH trong khoảng bình thường; thay đổi lớn hơn thuộc về PaCO₂, nghiêng về toan hô hấp.",
+    "c": [
+     "khi-mau-dong-mach:a51"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-xh-ral",
+    "if": "chinh_kiem_hh & xu_huong",
+    "t": "pH trong khoảng bình thường; thay đổi lớn hơn thuộc về PaCO₂, nghiêng về kiềm hô hấp.",
+    "c": [
+     "khi-mau-dong-mach:a51"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-an",
+    "if": "toan_an",
+    "t": "Khoảng trống anion {ag_dung} mmol/L: từ 20 mmol/L trở lên là có toan chuyển hóa, dù pH và HCO₃⁻ không cho thấy.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a13"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "vd-hon-hop",
+    "if": "hon_hop & !hai_toan & !hai_kiem",
+    "t": "Có dấu hiệu của rối loạn hỗn hợp: nhiều rối loạn tiên phát cùng lúc.",
+    "c": [
+     "khi-mau-dong-mach:a5",
+     "khi-mau-dong-mach:a69"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "vd-lech-ch",
+    "if": "lech_ch",
+    "t": "Khoảng trống anion tăng không tương xứng với mức giảm HCO₃⁻: gợi ý có hai rối loạn chuyển hóa cùng lúc.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a20",
+     "nhiem-toan-chuyen-hoa:a21",
+     "nhiem-toan-chuyen-hoa:a22"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "vd-binh-thuong",
+    "if": "binh_thuong",
+    "t": "pH, PaCO₂ và HCO₃⁻ đều trong khoảng dùng để đọc. Kết quả này không loại trừ rối loạn toan kiềm khi chưa có khoảng trống anion.",
+    "c": [
+     "khi-mau-dong-mach:a70"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   },
+   {
+    "id": "vd-chua-ten",
+    "if": "chua_ten",
+    "t": "pH lệch nhẹ nhưng PaCO₂ và HCO₃⁻ đều chưa ra khỏi khoảng dùng để đọc, nên công cụ không gọi tên rối loạn.",
+    "tone": "watch",
+    "tool": true
+   }
+  ],
+  "findings": [
+   {
+    "id": "tg-hh",
+    "if": "khop",
+    "t": "Kiểm nhất quán: pH tính ra {ph_tinh}, máy báo {ph}, lệch {lech}, không quá 0,05.",
+    "c": [
+     "khi-mau-dong-mach:a49",
+     "khi-mau-dong-mach:a50"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "tg-hco3",
+    "if": "hco3_tinh",
+    "t": "HCO₃⁻ {hco3} mmol/L được tính từ pH và PaCO₂ bằng pH = 6,1 + log [HCO₃⁻ / (0,03 × PaCO₂)], không phải trị số máy báo.",
+    "c": [
+     "khi-mau-dong-mach:a49"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "tg-giap-ranh",
+    "if": "ph_giap_ranh & so_sinh & ph_bt",
+    "t": "pH {ph} nằm ở vùng giáp ranh: cùng một chương của Bộ Y tế cho khoảng bình thường theo tuổi thai, nhưng lại gọi là toan khi pH dưới 7,35 và là kiềm khi trên 7,45.",
+    "c": [
+     "khi-mau-dong-mach:a40",
+     "khi-mau-dong-mach:a41",
+     "khi-mau-dong-mach:a42",
+     "khi-mau-dong-mach:a43"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "tg-pt",
+    "if": "xu_huong_hai",
+    "t": "So với trị số bình thường, PaCO₂ thay đổi {pt_co2}%, HCO₃⁻ thay đổi {pt_hco3}%.",
+    "c": [
+     "khi-mau-dong-mach:a51"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "tg-pt-2",
+    "if": "hai_phia",
+    "t": "So với trị số bình thường, PaCO₂ thay đổi {pt_co2}%, HCO₃⁻ thay đổi {pt_hco3}%.",
+    "c": [
+     "khi-mau-dong-mach:a51"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "tg-hai-lech",
+    "if": "xu_huong_hai",
+    "t": "pH bình thường trong khi PaCO₂ và HCO₃⁻ đều bất thường. Bù trừ hiếm khi đưa pH về hẳn bình thường, nên phải nghĩ tới rối loạn hỗn hợp.",
+    "c": [
+     "khi-mau-dong-mach:a6",
+     "khi-mau-dong-mach:a7"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "tg-nhe",
+    "if": "toan_ch & !toan_hco3_18 & tre_lon & ~toan_an",
+    "t": "HCO₃⁻ giảm nhưng chưa dưới 18 mmol/L, mốc Bộ Y tế dùng để chẩn đoán toan chuyển hóa ở trẻ em: toan nhẹ hoặc giai đoạn sớm.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a5"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "bu-mac",
+    "if": "chinh_toan_ch & bu_tinh & tre_lon",
+    "t": "PaCO₂ dự đoán {cach_1} mmHg theo bảng của Bộ Y tế (giảm 1–1,4 mmHg cho mỗi 1 mEq/L HCO₃⁻ giảm), {cach_2} mmHg theo công thức (1,5 × HCO₃⁻ + 8) ± 2; đo được {pco2} mmHg.",
+    "c": [
+     "khi-mau-dong-mach:a55",
+     "khi-mau-dong-mach:a56",
+     "khi-mau-dong-mach:a67"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bu-mac-ss",
+    "if": "chinh_toan_ch & bu_tinh & so_sinh",
+    "t": "PaCO₂ dự đoán {cach_1} mmHg theo (1,5 × HCO₃⁻ + 8) ± 2, công thức cho trẻ sơ sinh của Bộ Y tế; đo được {pco2} mmHg.",
+    "c": [
+     "khi-mau-dong-mach:a60"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bu-mal",
+    "if": "chinh_kiem_ch & bu_tinh & tre_lon",
+    "t": "PaCO₂ dự đoán {cach_1} mmHg theo bảng của Bộ Y tế (tăng 0,5–1 mmHg cho mỗi 1 mEq/L HCO₃⁻ tăng), {cach_2} mmHg theo công thức (0,7 × HCO₃⁻ + 20) ± 5; đo được {pco2} mmHg.",
+    "c": [
+     "khi-mau-dong-mach:a55",
+     "khi-mau-dong-mach:a57",
+     "khi-mau-dong-mach:a68"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bu-mal-ss",
+    "if": "chinh_kiem_ch & bu_tinh & so_sinh",
+    "t": "PaCO₂ dự đoán {cach_1} mmHg (tăng 0,7 mmHg cho mỗi 1 mEq/L HCO₃⁻ tăng); đo được {pco2} mmHg.",
+    "c": [
+     "khi-mau-dong-mach:a61"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bu-rac",
+    "if": "chinh_toan_hh & bu_tinh_hh & tre_lon",
+    "t": "HCO₃⁻ dự đoán {bu_cap} mmol/L nếu toan hô hấp cấp, {bu_man} mmol/L nếu mạn (tăng 0,1 và 0,4 mEq/L cho mỗi mmHg PaCO₂ tăng); đang là {hco3} mmol/L.",
+    "c": [
+     "khi-mau-dong-mach:a55",
+     "khi-mau-dong-mach:a58"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bu-rac-ss",
+    "if": "chinh_toan_hh & bu_tinh_hh & so_sinh",
+    "t": "HCO₃⁻ dự đoán {bu_cap} mmol/L nếu toan hô hấp cấp, {bu_man} mmol/L nếu mạn (PaCO₂ tăng 10 mmHg thì HCO₃⁻ tăng 1 và 3,5 mEq/L); đang là {hco3} mmol/L.",
+    "c": [
+     "khi-mau-dong-mach:a62",
+     "khi-mau-dong-mach:a63"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bu-ral",
+    "if": "chinh_kiem_hh & bu_tinh_hh & tre_lon",
+    "t": "HCO₃⁻ dự đoán {bu_cap} mmol/L nếu kiềm hô hấp cấp, {bu_man} mmol/L nếu mạn (giảm 0,2 và 0,4–0,5 mEq/L cho mỗi mmHg PaCO₂ giảm); đang là {hco3} mmol/L.",
+    "c": [
+     "khi-mau-dong-mach:a55",
+     "khi-mau-dong-mach:a59"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bu-ral-ss",
+    "if": "chinh_kiem_hh & bu_tinh_hh & so_sinh",
+    "t": "HCO₃⁻ dự đoán {bu_cap} mmol/L nếu kiềm hô hấp cấp, {bu_man} mmol/L nếu mạn (PaCO₂ giảm 10 mmHg thì HCO₃⁻ giảm 2 và 4 mEq/L); đang là {hco3} mmol/L.",
+    "c": [
+     "khi-mau-dong-mach:a65",
+     "khi-mau-dong-mach:a66"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "bu-dung",
+    "if": "(chinh_toan_ch | chinh_kiem_ch) & bu_dung & !bu_mot_cach",
+    "t": "Phổi bù đúng mức dự đoán: chưa thấy rối loạn hô hấp kèm theo.",
+    "c": [
+     "khi-mau-dong-mach:a69"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "bu-mot-cach",
+    "if": "bu_mot_cach",
+    "t": "PaCO₂ chỉ khớp với một trong hai cách tính. Coi là ở ranh giới, đối chiếu lâm sàng và khí máu lần sau.",
+    "c": [
+     "khi-mau-dong-mach:a56",
+     "khi-mau-dong-mach:a57",
+     "khi-mau-dong-mach:a67",
+     "khi-mau-dong-mach:a68"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bu-cao",
+    "if": "(chinh_toan_ch | chinh_kiem_ch) & toan_hh",
+    "t": "PaCO₂ cao hơn mức dự đoán: kèm toan hô hấp, trẻ thông khí không đủ so với nhu cầu bù.",
+    "c": [
+     "khi-mau-dong-mach:a67",
+     "khi-mau-dong-mach:a68"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bu-thap",
+    "if": "(chinh_toan_ch | chinh_kiem_ch) & kiem_hh",
+    "t": "PaCO₂ thấp hơn mức dự đoán: kèm kiềm hô hấp.",
+    "c": [
+     "khi-mau-dong-mach:a67",
+     "khi-mau-dong-mach:a68"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bu-sat",
+    "if": "bu_lech_nho",
+    "t": "PaCO₂ chỉ ra ngoài mức dự đoán {bu_lech} mmHg. Chênh nhỏ như vậy có thể do làm tròn hoặc sai số đo: đối chiếu lâm sàng và khí máu lần sau trước khi coi là có rối loạn hô hấp kèm theo.",
+    "tone": "watch",
+    "tool": true
+   },
+   {
+    "id": "bu-hh-cap",
+    "if": "(chinh_toan_hh | chinh_kiem_hh) & bu_theo_cap & !bu_theo_man",
+    "t": "HCO₃⁻ khớp với rối loạn hô hấp cấp.",
+    "c": [
+     "khi-mau-dong-mach:a58",
+     "khi-mau-dong-mach:a59"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "bu-hh-man",
+    "if": "(chinh_toan_hh | chinh_kiem_hh) & bu_theo_man & !bu_theo_cap",
+    "t": "HCO₃⁻ khớp với rối loạn hô hấp đã kéo dài và được thận bù.",
+    "c": [
+     "khi-mau-dong-mach:a58",
+     "khi-mau-dong-mach:a59"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "bu-hh-ca-hai",
+    "if": "(chinh_toan_hh | chinh_kiem_hh) & bu_theo_cap & bu_theo_man",
+    "t": "HCO₃⁻ khớp với cả mức bù cấp và mạn vì PaCO₂ chưa lệch nhiều. Thời gian bệnh quyết định cách đọc.",
+    "c": [
+     "khi-mau-dong-mach:a58",
+     "khi-mau-dong-mach:a59"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "bu-hh-giua",
+    "if": "(chinh_toan_hh | chinh_kiem_hh) & bu_giua",
+    "t": "HCO₃⁻ nằm giữa mức bù cấp và mạn: thận đang bù dở, hoặc có thêm một rối loạn chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a58",
+     "khi-mau-dong-mach:a59",
+     "khi-mau-dong-mach:a69"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "bu-hon-cap",
+    "if": "bu_hon_cap",
+    "t": "Mức bù vượt quá mức của một rối loạn hô hấp cấp, không khớp với thời gian đã nhập: bệnh có thể đã lâu hơn, hoặc kèm rối loạn chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a58",
+     "khi-mau-dong-mach:a59",
+     "khi-mau-dong-mach:a69"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bu-chua-man",
+    "if": "bu_chua_man",
+    "t": "Mức bù chưa đạt mức của một rối loạn hô hấp mạn, dù thời gian đã nhập là dài: có thể có đợt cấp trên nền mạn, hoặc kèm rối loạn chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a16",
+     "khi-mau-dong-mach:a58",
+     "khi-mau-dong-mach:a59",
+     "khi-mau-dong-mach:a69"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "bu-hh-toan",
+    "if": "(chinh_toan_hh | chinh_kiem_hh) & toan_ch & ~toan_an",
+    "t": "HCO₃⁻ thấp hơn mức bù dự đoán: kèm toan chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a69"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "bu-hh-kiem",
+    "if": "(chinh_toan_hh | chinh_kiem_hh) & kiem_ch",
+    "t": "HCO₃⁻ cao hơn mức bù dự đoán: kèm kiềm chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a69"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "ag",
+    "if": "ag_co",
+    "t": "Khoảng trống anion = {na} − ({hco3} + {cl}) = {ag} mmol/L.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a9"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "ag-hc",
+    "if": "ag_hieu_chinh",
+    "t": "Albumin {alb} g/L: cộng 0,25 mmol/L cho mỗi 1 g/L dưới 40 g/L, khoảng trống anion hiệu chỉnh là {ag_hc} mmol/L.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a14"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "ag-cao",
+    "if": "toan_ag_cao & ~toan_an",
+    "t": "Toan chuyển hóa có khoảng trống anion tăng (trên {ag_tren} mmol/L): có acid tích lại như lactat, ceton hoặc chất chuyển hóa độc.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a2",
+     "nhiem-toan-chuyen-hoa:a9",
+     "nhiem-toan-chuyen-hoa:a10"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "ag-bt",
+    "if": "toan_ag_bt",
+    "t": "Toan chuyển hóa có khoảng trống anion không tăng: do mất HCO₃⁻ hoặc do nhận thêm clo.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a3"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "ag-nhe",
+    "if": "ag_cao & ~toan_ch",
+    "t": "Khoảng trống anion cao hơn {ag_tren} mmol/L trong khi chưa thấy toan chuyển hóa. Khoảng tham chiếu thay đổi theo phòng xét nghiệm; theo dõi và làm lại.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a12",
+     "khi-mau-dong-mach:a70"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "ag-thap",
+    "if": "ag_thap",
+    "t": "Khoảng trống anion thấp: kiểm lại điện giải; albumin giảm cũng làm trị số này thấp giả.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a14"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "ts",
+    "if": "ti_so_co",
+    "t": "Tỷ số (khoảng trống anion − 12) / (24 − HCO₃⁻) = {ti_so}.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a18"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "ts-giua",
+    "if": "ti_so_giua",
+    "t": "Tỷ số trong khoảng 1–2: thường là toan tăng khoảng trống anion đơn thuần.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a19"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "ts-thap",
+    "if": "ti_so_thap",
+    "t": "Tỷ số dưới 1: gợi ý kèm toan có khoảng trống anion bình thường, thí dụ do tiêu chảy.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a20",
+     "nhiem-toan-chuyen-hoa:a28"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "ts-cao",
+    "if": "ti_so_cao",
+    "t": "Tỷ số trên 2: gợi ý kèm kiềm chuyển hóa hoặc HCO₃⁻ đã cao từ trước.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a21"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "ts-sat",
+    "if": "sat_moc",
+    "t": "Kết quả này sát mốc: khoảng trống anion chỉ cần sai lệch 2 mmol/L là đổi sang phía bên kia. Đối chiếu lâm sàng và kết quả lần sau trước khi coi là có rối loạn chuyển hóa thứ hai.",
+    "tone": "watch",
+    "tool": true
+   },
+   {
+    "id": "ts-che",
+    "if": "kiem_che",
+    "t": "HCO₃⁻ không giảm dù khoảng trống anion tăng nhiều: gợi ý kèm kiềm chuyển hóa hoặc HCO₃⁻ đã cao từ trước.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a13",
+     "nhiem-toan-chuyen-hoa:a21"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc",
+    "if": "dc_co",
+    "t": "Trẻ sơ sinh, HCO₃⁻ điều chỉnh = HCO₃⁻ đo được + (khoảng trống anion − 12) = {hco3_dc} mEq/L.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a22"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "dc-cao",
+    "if": "dc_cao",
+    "t": "HCO₃⁻ điều chỉnh trên 30 mEq/L: kèm kiềm chuyển hóa.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a22"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-thap",
+    "if": "dc_thap",
+    "t": "HCO₃⁻ điều chỉnh dưới 23 mEq/L: kèm mất HCO₃⁻.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a22"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "lac-toan",
+    "if": "toan_lactic",
+    "t": "Lactat {lac} mmol/L kèm pH dưới 7,35: phù hợp với toan lactic (lactat trên 4 mmol/L).",
+    "c": [
+     "tang-lactat-mau:ab20260"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "tang-lactat-mau"
+   },
+   {
+    "id": "lac-vua",
+    "if": "lac_2 & !lac_4",
+    "t": "Lactat {lac} mmol/L, trên 2 mmol/L: đáng lo khi nghi nhiễm khuẩn huyết.",
+    "c": [
+     "nhiem-khuan-huyet:lact.rch"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-khuan-huyet"
+   },
+   {
+    "id": "ceton-khong-duong",
+    "if": "ceton_cao & !glu_cao",
+    "t": "Ceton tăng mà glucose không quá 11 mmol/L: phải phân biệt nhiễm ceton do nhịn đói với đái tháo đường.",
+    "c": [
+     "nhiem-toan-ceton:a9",
+     "nhiem-toan-ceton:crit.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-ceton"
+   },
+   {
+    "id": "k-thap",
+    "if": "kali_thap",
+    "t": "Kali máu dưới 3,5 mEq/l: hạ kali máu.",
+    "c": [
+     "ha-kali-mau:vn85"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "ha-kali-mau"
+   },
+   {
+    "id": "k-cao",
+    "if": "kali_cao & tre_lon",
+    "t": "Kali máu trên 5 mEq/l: tăng kali máu.",
+    "c": [
+     "tang-kali-mau:vn112"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "tang-kali-mau"
+   },
+   {
+    "id": "k-cao-ss",
+    "if": "kali_cao & so_sinh",
+    "t": "Trẻ sơ sinh: tăng kali máu khi trên 6 mmol/L và mẫu không tan máu.",
+    "c": [
+     "tang-kali-mau:vn29_88"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "tang-kali-mau"
+   },
+   {
+    "id": "nieu-ph",
+    "if": "nieu_ph_co & toan_ch",
+    "t": "pH máu trừ pH niệu = {hieu_ph}. Dưới 1,9 gợi ý nguyên nhân tại thận, trên 2 gợi ý ngoài thận.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a23"
+    ],
+    "kind": "TINH",
+    "topic": "toan-hoa-ong-than"
+   },
+   {
+    "id": "nieu-uag",
+    "if": "uag_co & toan_ch",
+    "t": "Khoảng trống anion niệu = Na⁺ + K⁺ − Cl⁻ niệu = {uag} mmol/L. Âm hoặc bằng không gợi ý ngoài thận như tiêu chảy, dương gợi ý tại thận.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a24",
+     "nhiem-toan-chuyen-hoa:a25"
+    ],
+    "kind": "TINH",
+    "topic": "toan-hoa-ong-than"
+   },
+   {
+    "id": "nieu-trai",
+    "if": "nieu_trai & toan_ch",
+    "t": "Hai chỉ số nước tiểu chỉ về hai phía khác nhau; công cụ không kết luận nguyên nhân tại thận hay ngoài thận.",
+    "tone": "watch",
+    "tool": true
+   },
+   {
+    "id": "nieu-cl",
+    "if": "cl_nieu_co & cl_nieu_thap & kiem_ch",
+    "t": "Clo niệu {cl_nieu} mmol/L, dưới 20 mmol/L: thuộc nhóm kiềm chuyển hóa đáp ứng với natri clorid.",
+    "c": [
+     "khi-mau-dong-mach:a90"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "nieu-cl-cao",
+    "if": "cl_nieu_co & !cl_nieu_thap & kiem_ch",
+    "t": "Clo niệu {cl_nieu} mmol/L, không dưới 20 mmol/L: không thuộc nhóm đáp ứng với natri clorid. Lợi tiểu mới dùng có thể làm khó đọc.",
+    "c": [
+     "khi-mau-dong-mach:a90"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "oxy-tn",
+    "if": "po2_thap & khi_troi",
+    "t": "PaO₂ thấp hơn khoảng của tuổi khi thở khí trời.",
+    "c": [
+     "khi-mau-dong-mach:a38",
+     "khi-mau-dong-mach:a40",
+     "khi-mau-dong-mach:a41",
+     "khi-mau-dong-mach:a42"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "oxy-bt",
+    "if": "po2_co & !po2_thap & tho_oxy",
+    "t": "PaO₂ không thấp khi đang được hỗ trợ oxy: không loại trừ suy hô hấp. PaCO₂ nhạy hơn trong phát hiện suy thông khí.",
+    "c": [
+     "khi-mau-dong-mach:a72",
+     "khi-mau-dong-mach:a73"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "oxy-pf",
+    "if": "pf_co",
+    "t": "PaO₂/FiO₂ = {pf} mmHg với FiO₂ {fio2}%. Trị số này còn phụ thuộc vào chính FiO₂ đang dùng.",
+    "c": [
+     "khi-mau-dong-mach:a74",
+     "khi-mau-dong-mach:a75"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "oxy-oi",
+    "if": "oi_co",
+    "t": "Chỉ số oxy hóa OI = áp lực đường thở trung bình × FiO₂ ÷ PaO₂ × 100 = {oi}.",
+    "c": [
+     "khi-mau-dong-mach:a76"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "oxy-oi-ss",
+    "if": "oi_ss",
+    "t": "Nếu trẻ có tăng áp phổi tồn tại ở sơ sinh, OI này thuộc mức {oi_muc}.",
+    "c": [
+     "khi-mau-dong-mach:a77"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "tang-ap-phoi-dai-dang-o-tre-so-sinh"
+   },
+   {
+    "id": "oxy-niv",
+    "if": "niv_300 & !niv_100",
+    "t": "Trẻ thở máy không xâm lấn có PaO₂/FiO₂ từ 300 trở xuống: đạt ngưỡng oxy hóa của hội chứng nguy kịch hô hấp cấp. Còn phải có tổn thương mới trên phim, khởi phát trong vòng 7 ngày và loại trừ bệnh phổi chu sinh.",
+    "c": [
+     "khi-mau-dong-mach:a78",
+     "khi-mau-dong-mach:a79"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "oxy-niv-nang",
+    "if": "niv_100",
+    "t": "Trẻ thở máy không xâm lấn có PaO₂/FiO₂ từ 100 trở xuống: ngưỡng nặng của hội chứng nguy kịch hô hấp cấp, nếu đủ các tiêu chuẩn khác.",
+    "c": [
+     "khi-mau-dong-mach:a79"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "oxy-oi4",
+    "if": "pards_xl & !pards_nang",
+    "t": "OI từ 4 trở lên khi thở máy xâm lấn: đạt ngưỡng oxy hóa của hội chứng nguy kịch hô hấp cấp ở trẻ em. Còn phải có tổn thương mới trên phim, trong vòng 7 ngày và loại trừ bệnh phổi chu sinh.",
+    "c": [
+     "khi-mau-dong-mach:a78"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "oxy-oi16",
+    "if": "pards_nang",
+    "t": "OI từ 16 trở lên khi thở máy xâm lấn: ngưỡng nặng của hội chứng nguy kịch hô hấp cấp ở trẻ em, nếu đủ các tiêu chuẩn khác.",
+    "c": [
+     "khi-mau-dong-mach:a78"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "oxy-khong-chia",
+    "if": "khong_chia_muc & (pf_co | oi_co)",
+    "t": "Trẻ có bệnh phổi mạn hoặc tim bẩm sinh tím: không xếp mức độ hội chứng nguy kịch hô hấp cấp theo OI.",
+    "c": [
+     "khi-mau-dong-mach:a80"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "oxy-aa",
+    "if": "aa_co",
+    "t": "Áp suất oxy phế nang = FiO₂ × ({patm} − 47) − PaCO₂/0,8 = {pao2_pn} mmHg; hiệu số phế nang – động mạch = {aa} mmHg.",
+    "c": [
+     "khi-mau-dong-mach:a81",
+     "khi-mau-dong-mach:a83"
+    ],
+    "kind": "TINH"
+   },
+   {
+    "id": "oxy-aa-doc",
+    "if": "aa_co & khi_troi",
+    "t": "Giảm thông khí đơn thuần không làm hiệu số này tăng; viêm phổi làm hiệu số tăng. Nguồn trong thư viện không cho ngưỡng theo tuổi trẻ em, nên công cụ chỉ nêu trị số.",
+    "c": [
+     "khi-mau-dong-mach:a84",
+     "khi-mau-dong-mach:a85"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "oxy-aa-o2",
+    "if": "aa_co & tho_oxy",
+    "t": "Hiệu số dự đoán chỉ đúng khi thở khí trời, kém chính xác khi FiO₂ cao: dùng để theo dõi cùng một trẻ, không để so với ngưỡng.",
+    "c": [
+     "khi-mau-dong-mach:a86"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "oxy-aa-sai",
+    "if": "aa_sai",
+    "t": "PaO₂ cao hơn áp suất oxy phế nang tính ra: kiểm lại FiO₂, áp suất khí quyển hoặc bọt khí trong mẫu.",
+    "tone": "watch",
+    "tool": true
+   }
+  ],
+  "mechanisms": [
+   {
+    "id": "cc-mac",
+    "if": "toan_ch",
+    "t": "HCO₃⁻ giảm tiên phát kéo pH xuống; cơ thể bù bằng cách tăng thông khí, làm PaCO₂ giảm.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a1"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "cc-ag-cao",
+    "if": "toan_ag_cao",
+    "t": "Lactat, ceton hoặc chất chuyển hóa độc tích lại; anion không đo được tăng nên khoảng trống anion rộng ra.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a2"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-ag-bt",
+    "if": "toan_ag_bt",
+    "t": "HCO₃⁻ mất đi hoặc clo nhận thêm, trong khi không có anion lạ.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a3"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-lac",
+    "if": "lac_4",
+    "t": "Ở đa số người bệnh, lactat tăng do vừa sản xuất nhiều vừa giảm đào thải; gan và thận là nơi chuyển hóa chính.",
+    "c": [
+     "tang-lactat-mau:a1",
+     "tang-lactat-mau:a2"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-ceton",
+    "if": "dka",
+    "t": "Thiếu insulin và tăng hormon đối kháng làm gan, thận tăng tạo glucose, mô ngoại vi giảm sử dụng glucose, gan tạo thể ceton.",
+    "c": [
+     "nhiem-toan-ceton:a4",
+     "nhiem-toan-ceton:f3"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-ceton"
+   },
+   {
+    "id": "cc-mal",
+    "if": "kiem_ch",
+    "t": "HCO₃⁻ tăng tiên phát, PaCO₂ tăng để bù. Thường do mất acid dạ dày hoặc mất clo.",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a17",
+     "khi-mau-dong-mach:a19"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-rac",
+    "if": "toan_hh",
+    "t": "Thông khí giảm, CO₂ bị giữ lại; thận tăng HCO₃⁻ để bù.",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a13"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-ral",
+    "if": "kiem_hh",
+    "t": "PaCO₂ giảm do tăng thông khí; HCO₃⁻ giảm để bù.",
+    "c": [
+     "khi-mau-dong-mach:a4",
+     "khi-mau-dong-mach:a21",
+     "roi-loan-chu-trinh-ure:a10"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "cc-ss",
+    "if": "so_sinh & !binh_thuong",
+    "t": "Ở trẻ sơ sinh, chức năng thận và hệ đệm bicarbonat chưa hoàn chỉnh, bù trừ của phổi và thận kém hiệu quả, nên pH về bình thường chậm hơn.",
+    "c": [
+     "khi-mau-dong-mach:a9",
+     "khi-mau-dong-mach:a10"
+    ],
+    "kind": "NHAN_DINH"
+   }
+  ],
+  "patterns": [
+   {
+    "id": "gap-ag-cao",
+    "if": "toan_ag_cao",
+    "t": "Toan có khoảng trống anion tăng gặp trong đái tháo đường, suy hô hấp, sốc, suy thận, ngộ độc aspirin hoặc rượu, rối loạn chuyển hóa bẩm sinh.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a27"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "gap-ag-bt",
+    "if": "toan_ag_bt",
+    "t": "Toan có khoảng trống anion bình thường gặp trong tiêu chảy, toan hóa ống thận, hoặc khi dùng NH₄Cl hay acid amin.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a28"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "gap-mal",
+    "if": "kiem_ch",
+    "t": "Kiềm chuyển hóa gặp khi nôn nhiều, hút dịch dạ dày, dùng thuốc lợi tiểu, cường aldosteron, hội chứng Bartter, hạ kali máu, dùng nhiều dung dịch kiềm.",
+    "c": [
+     "khi-mau-dong-mach:a17",
+     "khi-mau-dong-mach:a18"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "gap-rac",
+    "if": "toan_hh",
+    "t": "Toan hô hấp gặp trong bệnh thần kinh trung ương, bệnh thần kinh – cơ, biến dạng lồng ngực và bệnh phổi như viêm phổi, hen phế quản, xẹp phổi, dị vật đường thở.",
+    "c": [
+     "khi-mau-dong-mach:a13",
+     "khi-mau-dong-mach:a14"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   },
+   {
+    "id": "gap-ral",
+    "if": "kiem_hh",
+    "t": "Kiềm hô hấp gặp trong ngộ độc aspirin, bệnh não, thở máy quá mức; ở sơ sinh còn khi nhiễm khuẩn, đau hoặc stress sau mổ.",
+    "c": [
+     "khi-mau-dong-mach:a21",
+     "khi-mau-dong-mach:a22"
+    ],
+    "kind": "NHAN_DINH",
+    "topic": "khi-mau-dong-mach"
+   }
+  ],
+  "match": [
+   {
+    "id": "dc-tieuchay",
+    "if": "tieuchay & toan_ag_bt",
+    "t": "Khớp: tiêu chảy làm mất HCO₃⁻ qua phân, hay gây toan có khoảng trống anion bình thường.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a30"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok",
+    "topic": "tieu-chay-cap"
+   },
+   {
+    "id": "dc-tieuchay-cao",
+    "if": "tieuchay & toan_ag_cao",
+    "t": "Tiêu chảy đơn thuần thường cho khoảng trống anion bình thường. Ở đây khoảng trống anion tăng: tìm thêm sốc, thiếu oxy, suy thận hoặc nhịn đói.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a30",
+     "nhiem-toan-chuyen-hoa:a27",
+     "nhiem-toan-chuyen-hoa:a29"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "tieu-chay-cap"
+   },
+   {
+    "id": "dc-soc-lac",
+    "if": "soc & lac_4",
+    "t": "Khớp: có dấu hiệu sốc và lactat tăng, phù hợp với giảm tưới máu mô.",
+    "c": [
+     "tang-lactat-mau:a8",
+     "tang-lactat-mau:vn7"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "tang-lactat-mau"
+   },
+   {
+    "id": "dc-soc-khong-lac",
+    "if": "soc & co_lac & !lac_2",
+    "t": "Có dấu hiệu sốc mà lactat không tăng. Lactat bình thường không loại trừ nhiễm khuẩn huyết; không lùi xử trí sốc vì con số này.",
+    "c": [
+     "nhiem-khuan-huyet:lact.rch"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "soc-nhiem-khuan"
+   },
+   {
+    "id": "dc-sot-lac",
+    "if": "sot & lac_2",
+    "t": "Sốt hoặc nghi nhiễm khuẩn kèm lactat trên 2 mmol/L: đáng lo về nhiễm khuẩn huyết; trên 4 mmol/L cần bác sĩ có kinh nghiệm đánh giá khẩn.",
+    "c": [
+     "nhiem-khuan-huyet:lact.rch"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "nhiem-khuan-huyet"
+   },
+   {
+    "id": "dc-garo",
+    "if": "garo & lac_2 & ~soc",
+    "t": "Buộc garo hoặc lấy máu khó là nguyên nhân phổ biến nhất làm lactat tăng: lấy lại mẫu trước khi quy cho bệnh.",
+    "c": [
+     "tang-lactat-mau:vn5"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "tang-lactat-mau"
+   },
+   {
+    "id": "dc-non",
+    "if": "non_nhieu & kiem_ch",
+    "t": "Khớp: nôn nhiều hoặc hút dịch dạ dày làm mất acid và clo, gây kiềm chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a17",
+     "khi-mau-dong-mach:a19"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   },
+   {
+    "id": "dc-non-toan",
+    "if": "non_nhieu & toan_ch & ~kiem_ch & ~kiem_che",
+    "t": "Nôn nhiều thường gây kiềm chuyển hóa. Ở đây là toan: tìm nguyên nhân khác như nhiễm toan ceton, rối loạn chuyển hóa bẩm sinh, sốc.",
+    "c": [
+     "khi-mau-dong-mach:a17",
+     "nhiem-toan-chuyen-hoa:a27"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-non-che",
+    "if": "non_nhieu & kiem_che",
+    "t": "Khớp với hai quá trình cùng lúc: nôn nhiều gây kiềm chuyển hóa, che một phần toan chuyển hóa nên HCO₃⁻ không giảm.",
+    "c": [
+     "khi-mau-dong-mach:a17",
+     "nhiem-toan-chuyen-hoa:a21"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-hh",
+    "if": "suyhohap & toan_hh",
+    "t": "Khớp: trẻ có biểu hiện hô hấp và PaCO₂ tăng. Rút lõm giảm đi khi trẻ suy yếu không phải là khá lên.",
+    "c": [
+     "khi-mau-dong-mach:a13",
+     "suy-ho-hap-cap:vn25"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "dc-hh-kho",
+    "if": "suyhohap & toan_ch & ~toan_hh",
+    "t": "Thở nhanh, sâu có thể là bù cho toan chuyển hóa, không hẳn do bệnh phổi. Đối chiếu nghe phổi, SpO₂ và phim ngực.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:vn68"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "dc-kho-binh-thuong",
+    "if": "suyhohap & chinh_toan_ch & bu_dung & lac_4",
+    "t": "Lactat tăng kèm khó thở: nếu đang điều trị hen bằng thuốc cắt cơn liều cao, toan lactic do thuốc có thể bị nhầm với cơn hen nặng lên.",
+    "c": [
+     "hen-phe-quan:saba.gina"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "hen-phe-quan"
+   },
+   {
+    "id": "dc-tri-giac",
+    "if": "trigiac & (toan_ch | toan_hh)",
+    "t": "Lơ mơ, hôn mê là dấu hiệu nặng của cả toan chuyển hóa và toan hô hấp.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:vn68",
+     "khi-mau-dong-mach:a23"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert"
+   },
+   {
+    "id": "dc-an-than",
+    "if": "anthan & toan_hh",
+    "t": "Khớp: opioid và thuốc ức chế thần kinh trung ương gây toan hô hấp cấp.",
+    "c": [
+     "khi-mau-dong-mach:a15"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "ngo-doc-opioid"
+   },
+   {
+    "id": "dc-co-giat",
+    "if": "cogiat & lac_4",
+    "t": "Cơn giật kéo dài tự nó gây toan lactic. Làm lại lactat sau khi hết cơn trước khi quy cho nguyên nhân khác.",
+    "c": [
+     "dong-kinh:f10"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "dong-kinh"
+   },
+   {
+    "id": "dc-muoi",
+    "if": "muoi & toan_ag_bt",
+    "t": "Khớp: truyền nhiều natri clorid đẳng trương cũng gây toan có khoảng trống anion bình thường ở trẻ tiêu chảy.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a31"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   },
+   {
+    "id": "dc-loi-tieu",
+    "if": "loitieu & kiem_ch",
+    "t": "Khớp: thuốc lợi tiểu làm mất clo và gây kiềm chuyển hóa.",
+    "c": [
+     "khi-mau-dong-mach:a17"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   },
+   {
+    "id": "dc-dtd",
+    "if": "(dtd | daikhat) & dka",
+    "t": "Khớp: bệnh cảnh đái tháo đường và đủ ba nhóm tiêu chuẩn nhiễm toan ceton.",
+    "c": [
+     "nhiem-toan-ceton:crit.byt",
+     "nhiem-toan-ceton:def.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "alert",
+    "topic": "nhiem-toan-ceton"
+   },
+   {
+    "id": "dc-dtd-thieu",
+    "if": "(dtd | daikhat) & toan_ch & !dka_ro",
+    "t": "Bệnh cảnh gợi đái tháo đường và có toan chuyển hóa, nhưng chưa đủ kết quả glucose hoặc ceton để đối chiếu tiêu chuẩn. Đo ngay.",
+    "c": [
+     "nhiem-toan-ceton:crit.byt",
+     "nhiem-toan-ceton:labs.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "nhiem-toan-ceton"
+   },
+   {
+    "id": "dc-nuoc-tieu",
+    "if": "vonieu & toan_ch",
+    "t": "Đái ít hoặc vô niệu cùng toan chuyển hóa: thận giảm thải acid có thể là nguyên nhân hoặc là hậu quả của sốc.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a27",
+     "ton-thuong-than-cap:comp.byt"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "ton-thuong-than-cap"
+   },
+   {
+    "id": "dc-may-ral",
+    "if": "tho_may & kiem_hh",
+    "t": "Trẻ đang thở máy và PaCO₂ thấp: thở máy quá mức gây kiềm hô hấp. Xem lại thông số máy.",
+    "c": [
+     "khi-mau-dong-mach:a21",
+     "khi-mau-dong-mach:a92"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-may-rac",
+    "if": "tho_may & toan_hh",
+    "t": "Trẻ đang thở máy mà PaCO₂ còn cao: khí máu là căn cứ để chỉnh thông số máy thở.",
+    "c": [
+     "khi-mau-dong-mach:a92"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "dc-kiem-na",
+    "if": "toan_hh & toan_ch & !bu_lech_nho",
+    "t": "Còn toan hô hấp: chỉ bù kiềm khi toan hô hấp đã được giải quyết, vì NaHCO₃ có thể làm tăng CO₂.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a41",
+     "khi-mau-dong-mach:a88"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "dc-dau",
+    "if": "dau & kiem_hh",
+    "t": "Khớp: ở trẻ sơ sinh, đau hoặc stress sau mổ gây kiềm hô hấp.",
+    "c": [
+     "khi-mau-dong-mach:a22"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   },
+   {
+    "id": "dc-ngat",
+    "if": "ngat & toan_ch",
+    "t": "Khớp: 50–70% trẻ ngạt lúc sinh có toan chuyển hóa.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a34"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "ok"
+   },
+   {
+    "id": "dc-phoi-man",
+    "if": "phoiman & chinh_toan_hh",
+    "t": "Trẻ có bệnh phổi mạn: so với khí máu lúc ổn định của chính trẻ. Một đợt cấp như viêm phổi có thể gây thêm bất tương xứng thông khí – tưới máu trên nền đã bù.",
+    "c": [
+     "khi-mau-dong-mach:a16",
+     "loan-san-phe-quan-phoi:a8"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch",
+    "topic": "loan-san-phe-quan-phoi"
+   },
+   {
+    "id": "dc-khong-khop",
+    "if": "binh_thuong & (soc | trigiac | suyhohap)",
+    "t": "Kết quả gần bình thường không khớp với tình trạng nặng của trẻ: cân nhắc lấy lại mẫu, và không lùi xử trí.",
+    "c": [
+     "khi-mau-dong-mach:a33",
+     "khi-mau-dong-mach:a72"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   }
+  ],
+  "causes": [
+   {
+    "id": "dka",
+    "group": "Toan chuyển hóa, khoảng trống anion tăng",
+    "name": "Nhiễm toan ceton do đái tháo đường",
+    "topic": "nhiem-toan-ceton",
+    "if": "toan_ch & (glu_cao | ceton_cao | dtd | daikhat | (toan_ag_cao & !glu_co & tre_lon))",
+    "signs": [
+     {
+      "if": "glu_cao",
+      "yes": "glucose trên 11 mmol/L",
+      "no": "glucose không quá 11 mmol/L",
+      "c": [
+       "nhiem-toan-ceton:crit.byt"
+      ]
+     },
+     {
+      "if": "ceton_cao",
+      "yes": "ceton tăng: beta-hydroxybutyrat từ 3 mmol/L hoặc ceton niệu từ 2+",
+      "no": "ceton chưa đạt mức của tiêu chuẩn",
+      "c": [
+       "nhiem-toan-ceton:crit.byt"
+      ]
+     },
+     {
+      "if": "ag_cao",
+      "yes": "khoảng trống anion tăng",
+      "no": "khoảng trống anion không tăng",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a27"
+      ]
+     },
+     {
+      "if": "dtd | daikhat",
+      "yes": "đã biết đái tháo đường, hoặc uống nhiều, đái nhiều, sút cân",
+      "c": [
+       "nhiem-toan-ceton:def.byt",
+       "nhiem-toan-ceton:a6"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Glucose, beta-hydroxybutyrat, điện giải đồ, urê, creatinin",
+      "c": [
+       "nhiem-toan-ceton:labs.byt"
+      ],
+      "unless": "dka & crea_co",
+      "topic": "nhiem-toan-ceton"
+     }
+    ]
+   },
+   {
+    "id": "lactic-soc",
+    "group": "Toan chuyển hóa, khoảng trống anion tăng",
+    "name": "Toan lactic do giảm tưới máu hoặc nhiễm khuẩn huyết",
+    "topic": "soc-nhiem-khuan",
+    "if": "toan_ch & (lac_2 | soc | sot)",
+    "signs": [
+     {
+      "if": "lac_4",
+      "yes": "lactat trên 4 mmol/L",
+      "no": "lactat không quá 4 mmol/L",
+      "c": [
+       "tang-lactat-mau:ab20260"
+      ]
+     },
+     {
+      "if": "soc",
+      "yes": "có dấu hiệu sốc",
+      "no": "không có dấu hiệu sốc",
+      "c": [
+       "tang-lactat-mau:vn7",
+       "tang-lactat-mau:a8"
+      ]
+     },
+     {
+      "if": "sot",
+      "yes": "sốt hoặc nghi nhiễm khuẩn",
+      "c": [
+       "tang-lactat-mau:vn7",
+       "tang-lactat-mau:a8"
+      ]
+     },
+     {
+      "if": "ag_cao",
+      "yes": "khoảng trống anion tăng",
+      "no": "khoảng trống anion không tăng",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a2"
+      ]
+     },
+     {
+      "if": "!garo_co",
+      "no": "lấy máu khó hoặc garo lâu: lactat có thể tăng giả",
+      "c": [
+       "tang-lactat-mau:vn5"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Đo lactat, và đo lại sau xử trí",
+      "c": [
+       "soc-nhiem-khuan:a8",
+       "soc-nhiem-khuan:goal.byt"
+      ],
+      "topic": "soc-nhiem-khuan"
+     },
+     {
+      "t": "Tìm ổ nhiễm khuẩn, cấy máu khi nghi nhiễm khuẩn huyết",
+      "c": [
+       "soc-nhiem-khuan:crit.byt"
+      ],
+      "topic": "nhiem-khuan-huyet"
+     }
+    ]
+   },
+   {
+    "id": "lactic-thieu-oxy",
+    "group": "Toan chuyển hóa, khoảng trống anion tăng",
+    "name": "Toan lactic do thiếu oxy hoặc co giật kéo dài",
+    "topic": "tang-lactat-mau",
+    "if": "toan_ch & (lac_4 | toan_ag_cao) & (cogiat | po2_60 | suyhohap | ngat)",
+    "signs": [
+     {
+      "if": "lac_4",
+      "yes": "lactat trên 4 mmol/L",
+      "no": "lactat không quá 4 mmol/L",
+      "c": [
+       "tang-lactat-mau:ab20260"
+      ]
+     },
+     {
+      "if": "po2_60",
+      "yes": "PaO₂ dưới 60 mmHg",
+      "c": [
+       "khi-mau-dong-mach:a71",
+       "tang-lactat-mau:vn7"
+      ]
+     },
+     {
+      "if": "cogiat",
+      "yes": "vừa co giật kéo dài",
+      "c": [
+       "dong-kinh:f10"
+      ]
+     },
+     {
+      "if": "ngat",
+      "yes": "ngạt lúc sinh",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a32",
+       "nhiem-toan-chuyen-hoa:a34"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Làm lại lactat và khí máu sau khi đủ oxy hoặc hết cơn giật",
+      "c": [
+       "tang-lactat-mau:vn7",
+       "dong-kinh:f10"
+      ],
+      "topic": "tang-lactat-mau"
+     }
+    ]
+   },
+   {
+    "id": "than",
+    "group": "Toan chuyển hóa, khoảng trống anion tăng",
+    "name": "Toan do suy thận",
+    "topic": "ton-thuong-than-cap",
+    "if": "toan_ch & (crea_cao | vonieu | benhthan)",
+    "signs": [
+     {
+      "if": "crea_cao",
+      "yes": "creatinin cao so với tuổi",
+      "no": "creatinin trong khoảng theo tuổi",
+      "c": [
+       "ton-thuong-than-cap:def.byt",
+       "nhiem-toan-chuyen-hoa:a27"
+      ]
+     },
+     {
+      "if": "vonieu",
+      "yes": "đái ít hoặc vô niệu",
+      "c": [
+       "ton-thuong-than-cap:def.byt"
+      ]
+     },
+     {
+      "if": "kali_cao",
+      "yes": "kali máu tăng",
+      "c": [
+       "ton-thuong-than-cap:comp.byt"
+      ]
+     },
+     {
+      "if": "ag_cao",
+      "yes": "khoảng trống anion tăng",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a27"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Urê, creatinin, tổng phân tích nước tiểu; kali máu và điện tim nếu kali tăng",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a7",
+       "ton-thuong-than-cap:comp.byt"
+      ],
+      "topic": "ton-thuong-than-cap"
+     }
+    ]
+   },
+   {
+    "id": "ngo-doc",
+    "group": "Toan chuyển hóa, khoảng trống anion tăng",
+    "name": "Ngộ độc: salicylat, methanol, ethylen glycol",
+    "topic": "ngo-doc-salicylat",
+    "if": "toan_ch & (ngodoc | (toan_ag_cao & !giai_thich))",
+    "signs": [
+     {
+      "if": "ngodoc",
+      "yes": "có thể đã uống nhầm thuốc hoặc hóa chất",
+      "no": "không có hoàn cảnh nghi ngộ độc",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a27",
+       "nhiem-toan-chuyen-hoa:a26"
+      ]
+     },
+     {
+      "if": "ag_cao",
+      "yes": "khoảng trống anion tăng",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a27",
+       "ngo-doc-methanol:a6"
+      ]
+     },
+     {
+      "if": "kiem_hh",
+      "yes": "kèm kiềm hô hấp, hay gặp ở ngộ độc salicylat",
+      "c": [
+       "ngo-doc-salicylat:a2"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Đo nồng độ salicylat nhiều lần, kèm paracetamol",
+      "c": [
+       "ngo-doc-salicylat:a5",
+       "ngo-doc-salicylat:a6"
+      ],
+      "topic": "ngo-doc-salicylat"
+     },
+     {
+      "t": "Áp lực thẩm thấu máu và khoảng trống thẩm thấu: trên 10 mOsm/kg gợi ý methanol hoặc ethylen glycol",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a26"
+      ],
+      "topic": "ngo-doc-methanol"
+     }
+    ]
+   },
+   {
+    "id": "rlch",
+    "group": "Toan chuyển hóa, khoảng trống anion tăng",
+    "name": "Rối loạn chuyển hóa bẩm sinh",
+    "topic": "roi-loan-chuyen-hoa-bam-sinh",
+    "if": "toan_ch & !dka_dung & (bukem | giadinh | glu_thap | so_sinh | (toan_ag_cao & toan_nang))",
+    "signs": [
+     {
+      "if": "toan_nang",
+      "yes": "toan chuyển hóa nặng",
+      "c": [
+       "tang-lactat-mau:vn18"
+      ]
+     },
+     {
+      "if": "ag_cao",
+      "yes": "khoảng trống anion tăng",
+      "no": "khoảng trống anion không tăng",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a27",
+       "acid-propionic-mau:vc14"
+      ]
+     },
+     {
+      "if": "bukem | trigiac",
+      "yes": "bú kém, li bì không rõ nguyên nhân",
+      "c": [
+       "roi-loan-chuyen-hoa-bam-sinh:a3",
+       "roi-loan-chuyen-hoa-bam-sinh:rkmet1"
+      ]
+     },
+     {
+      "if": "glu_thap",
+      "yes": "hạ đường huyết",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a29"
+      ]
+     },
+     {
+      "if": "giadinh",
+      "yes": "gia đình có trẻ tử vong sớm không rõ nguyên nhân",
+      "c": [
+       "roi-loan-chuyen-hoa-bam-sinh:vnhs"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Amoniac máu; lấy máu và nước tiểu ngay trong đợt bệnh cấp, hội chẩn chuyển hóa",
+      "c": [
+       "roi-loan-chuyen-hoa-bam-sinh:rkmet23",
+       "roi-loan-chu-trinh-ure:ab39858"
+      ],
+      "topic": "roi-loan-chuyen-hoa-bam-sinh"
+     }
+    ]
+   },
+   {
+    "id": "nhin-doi",
+    "group": "Toan chuyển hóa, khoảng trống anion tăng",
+    "name": "Nhiễm ceton do nhịn đói",
+    "topic": "nhiem-toan-ceton",
+    "if": "toan_ch & ~glu_cao & (ceton_cao | nhindoi)",
+    "signs": [
+     {
+      "if": "ceton_cao",
+      "yes": "ceton tăng",
+      "c": [
+       "nhiem-toan-ceton:a9"
+      ]
+     },
+     {
+      "if": "!glu_cao",
+      "yes": "glucose không quá 11 mmol/L",
+      "c": [
+       "nhiem-toan-ceton:crit.byt"
+      ]
+     },
+     {
+      "if": "nhindoi",
+      "yes": "nhịn đói hoặc ăn rất kém",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a29",
+       "nhiem-toan-ceton:a9"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "tieu-chay",
+    "group": "Toan chuyển hóa, khoảng trống anion bình thường",
+    "name": "Mất HCO₃⁻ do tiêu chảy",
+    "topic": "tieu-chay-cap",
+    "if": "toan_ch & (tieuchay | (toan_ag_bt & !tieuchay_khong))",
+    "signs": [
+     {
+      "if": "tieuchay",
+      "yes": "đang tiêu chảy",
+      "no": "không tiêu chảy",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a30"
+      ]
+     },
+     {
+      "if": "ag_bt",
+      "yes": "khoảng trống anion bình thường",
+      "no": "khoảng trống anion tăng",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a30"
+      ]
+     },
+     {
+      "if": "kali_thap",
+      "yes": "kali máu thấp",
+      "c": [
+       "toan-hoa-ong-than:a13"
+      ]
+     },
+     {
+      "if": "!tai_than",
+      "yes": "chỉ số nước tiểu gợi ý nguyên nhân ngoài thận",
+      "no": "chỉ số nước tiểu gợi ý nguyên nhân tại thận",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a24",
+       "nhiem-toan-chuyen-hoa:a25"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Đánh giá mức mất nước và bù dịch theo phác đồ tiêu chảy",
+      "c": [
+       "tieu-chay-cap:dehyd"
+      ],
+      "topic": "tieu-chay-cap"
+     }
+    ]
+   },
+   {
+    "id": "ong-than",
+    "group": "Toan chuyển hóa, khoảng trống anion bình thường",
+    "name": "Toan hóa ống thận",
+    "topic": "toan-hoa-ong-than",
+    "if": "toan_ch & (toan_ag_bt | tai_than | benhthan)",
+    "signs": [
+     {
+      "if": "ag_bt",
+      "yes": "khoảng trống anion bình thường",
+      "no": "khoảng trống anion tăng",
+      "c": [
+       "toan-hoa-ong-than:a1"
+      ]
+     },
+     {
+      "if": "tai_than",
+      "yes": "chỉ số nước tiểu gợi ý nguyên nhân tại thận",
+      "no": "chỉ số nước tiểu gợi ý ngoài thận",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a23",
+       "nhiem-toan-chuyen-hoa:a25"
+      ]
+     },
+     {
+      "if": "!tieuchay_co",
+      "no": "đang tiêu chảy, một nguyên nhân khác đủ giải thích",
+      "c": [
+       "toan-hoa-ong-than:a13"
+      ]
+     },
+     {
+      "if": "kali_thap",
+      "yes": "kali máu thấp, gặp ở typ 1 và typ 2",
+      "c": [
+       "toan-hoa-ong-than:a10"
+      ]
+     },
+     {
+      "if": "kali_cao",
+      "yes": "kali máu cao, gặp ở typ 4",
+      "c": [
+       "toan-hoa-ong-than:a10"
+      ]
+     },
+     {
+      "if": "!crea_cao",
+      "yes": "creatinin trong khoảng theo tuổi: mức lọc cầu thận còn tương đối bình thường",
+      "c": [
+       "toan-hoa-ong-than:a1"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "pH niệu; Na⁺, K⁺, Cl⁻ niệu để tính khoảng trống anion niệu",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a24",
+       "toan-hoa-ong-than:a18"
+      ],
+      "unless": "uag_co & nieu_ph_co",
+      "topic": "toan-hoa-ong-than"
+     },
+     {
+      "t": "Đường niệu, phosphat niệu và acid amin niệu khi nghi hội chứng Fanconi",
+      "c": [
+       "hoi-chung-fanconi:a12"
+      ],
+      "topic": "hoi-chung-fanconi"
+     }
+    ]
+   },
+   {
+    "id": "truyen-muoi",
+    "group": "Toan chuyển hóa, khoảng trống anion bình thường",
+    "name": "Truyền nhiều natri clorid",
+    "topic": "nhiem-toan-chuyen-hoa",
+    "if": "toan_ch & muoi",
+    "signs": [
+     {
+      "if": "ag_bt",
+      "yes": "khoảng trống anion bình thường",
+      "no": "khoảng trống anion tăng",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a31"
+      ]
+     },
+     {
+      "if": "muoi",
+      "yes": "đã truyền nhiều natri clorid đẳng trương",
+      "c": [
+       "nhiem-toan-chuyen-hoa:a31"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phoi",
+    "group": "Toan hô hấp",
+    "name": "Bệnh phổi, đường thở hoặc màng phổi",
+    "topic": "suy-ho-hap-cap",
+    "if": "toan_hh & tre_lon",
+    "signs": [
+     {
+      "if": "suyhohap",
+      "yes": "có khó thở, thở rên hoặc thở yếu",
+      "no": "không có biểu hiện hô hấp",
+      "c": [
+       "khi-mau-dong-mach:a14"
+      ]
+     },
+     {
+      "if": "po2_thap",
+      "yes": "PaO₂ thấp",
+      "c": [
+       "khi-mau-dong-mach:a14",
+       "khi-mau-dong-mach:a85"
+      ]
+     },
+     {
+      "if": "sot",
+      "yes": "sốt, gợi ý viêm phổi",
+      "c": [
+       "khi-mau-dong-mach:a14",
+       "khi-mau-dong-mach:a16"
+      ]
+     },
+     {
+      "if": "phoiman",
+      "yes": "có bệnh phổi mạn",
+      "c": [
+       "khi-mau-dong-mach:a16"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "X-quang ngực; nghe phổi, tìm tràn khí, tràn dịch, dị vật",
+      "c": [
+       "khi-mau-dong-mach:a14",
+       "suy-ho-hap:f3"
+      ],
+      "topic": "suy-ho-hap-cap"
+     }
+    ]
+   },
+   {
+    "id": "tim-tim",
+    "group": "Thiếu oxy máu ở trẻ sơ sinh",
+    "name": "Tim bẩm sinh tím",
+    "topic": "tim-bam-sinh",
+    "keep": true,
+    "if": "so_sinh & po2_60 & po2_thap & tho_oxy & ~timtim",
+    "signs": [
+     {
+      "if": "po2_60 & tho_oxy",
+      "yes": "PaO₂ dưới 60 mmHg khi đang thở oxy",
+      "c": [
+       "sieu-am-tim:gp1",
+       "suy-ho-hap-so-sinh:vn14_27"
+      ]
+     },
+     {
+      "if": "oxy_100",
+      "yes": "kém đáp ứng: PaO₂ vẫn thấp ở FiO₂ 100%",
+      "c": [
+       "sieu-am-tim:gp2",
+       "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Siêu âm tim để loại trừ tim bẩm sinh: cần cho mọi trẻ sơ sinh suy hô hấp phải thở oxy mức cao",
+      "c": [
+       "sieu-am-tim:gp1"
+      ],
+      "topic": "sieu-am-tim"
+     }
+    ]
+   },
+   {
+    "id": "tang-ap-phoi",
+    "group": "Thiếu oxy máu ở trẻ sơ sinh",
+    "name": "Tăng áp phổi dai dẳng ở trẻ sơ sinh",
+    "topic": "tang-ap-phoi-dai-dang-o-tre-so-sinh",
+    "keep": true,
+    "if": "so_sinh & po2_60 & po2_thap & tho_oxy",
+    "signs": [
+     {
+      "if": "po2_60 & tho_oxy",
+      "yes": "PaO₂ dưới 60 mmHg khi đang thở oxy",
+      "c": [
+       "suy-ho-hap-so-sinh:vn14_27",
+       "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_0"
+      ]
+     },
+     {
+      "if": "oxy_100",
+      "yes": "kém đáp ứng: PaO₂ vẫn thấp ở FiO₂ 100%",
+      "c": [
+       "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "So PaO₂ hoặc SpO₂ trước ống và sau ống động mạch; X-quang ngực, siêu âm tim",
+      "c": [
+       "tang-ap-phoi-dai-dang-o-tre-so-sinh:vn19_8",
+       "tang-ap-phoi-dai-dang-o-tre-so-sinh:a5"
+      ],
+      "topic": "tang-ap-phoi-dai-dang-o-tre-so-sinh"
+     }
+    ]
+   },
+   {
+    "id": "phoi-ss",
+    "group": "Toan hô hấp",
+    "name": "Suy hô hấp sơ sinh",
+    "topic": "suy-ho-hap-so-sinh",
+    "if": "toan_hh & so_sinh",
+    "signs": [
+     {
+      "if": "suyhohap",
+      "yes": "có khó thở, thở rên hoặc thở yếu",
+      "no": "không có biểu hiện hô hấp",
+      "c": [
+       "suy-ho-hap-so-sinh:vn14_12_13_14_15_16"
+      ]
+     },
+     {
+      "if": "non",
+      "yes": "trẻ đẻ non: hội chứng nguy kịch hô hấp hay kèm toan hô hấp",
+      "c": [
+       "khi-mau-dong-mach:a12"
+      ]
+     },
+     {
+      "if": "po2_60",
+      "yes": "PaO₂ dưới 60 mmHg",
+      "c": [
+       "suy-ho-hap-so-sinh:vn14_27"
+      ]
+     },
+     {
+      "if": "sot",
+      "yes": "nghi nhiễm khuẩn",
+      "c": [
+       "suy-ho-hap:f5"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "X-quang ngực; tìm nguyên nhân tại phổi và ngoài phổi",
+      "c": [
+       "suy-ho-hap:f3",
+       "suy-ho-hap:gp2"
+      ],
+      "topic": "suy-ho-hap-so-sinh"
+     }
+    ]
+   },
+   {
+    "id": "than-kinh-tw",
+    "group": "Toan hô hấp",
+    "name": "Giảm thông khí do thần kinh trung ương hoặc thuốc",
+    "topic": "ngo-doc-opioid",
+    "if": "toan_hh & (trigiac | anthan | cogiat | ngodoc)",
+    "signs": [
+     {
+      "if": "anthan",
+      "yes": "đang dùng opioid hoặc thuốc an thần",
+      "c": [
+       "khi-mau-dong-mach:a15"
+      ]
+     },
+     {
+      "if": "trigiac",
+      "yes": "lơ mơ hoặc hôn mê (có thể là nguyên nhân, cũng có thể là hậu quả của ứ CO₂)",
+      "c": [
+       "khi-mau-dong-mach:a13",
+       "khi-mau-dong-mach:a23"
+      ]
+     },
+     {
+      "if": "cogiat",
+      "yes": "vừa co giật kéo dài",
+      "c": [
+       "dong-kinh:f10"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Tìm chấn thương sọ não, xuất huyết não, viêm não – màng não; rà soát thuốc đã dùng",
+      "c": [
+       "khi-mau-dong-mach:a13",
+       "khi-mau-dong-mach:a15"
+      ],
+      "topic": "hon-me"
+     }
+    ]
+   },
+   {
+    "id": "than-kinh-co",
+    "group": "Toan hô hấp",
+    "name": "Yếu cơ hô hấp",
+    "topic": "hoi-chung-guillain-barre",
+    "if": "toan_hh & thanco",
+    "signs": [
+     {
+      "if": "thanco",
+      "yes": "có bệnh thần kinh – cơ hoặc yếu cơ",
+      "c": [
+       "khi-mau-dong-mach:a14"
+      ]
+     },
+     {
+      "if": "bu_theo_man",
+      "yes": "HCO₃⁻ khớp với toan hô hấp kéo dài",
+      "c": [
+       "khi-mau-dong-mach:a58"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Khám cơ lực, phản xạ gân xương; theo dõi khí máu",
+      "c": [
+       "khi-mau-dong-mach:a14",
+       "ran-can:a7"
+      ],
+      "topic": "hoi-chung-guillain-barre"
+     }
+    ]
+   },
+   {
+    "id": "mat-dich-vi",
+    "group": "Kiềm chuyển hóa",
+    "name": "Mất acid dạ dày do nôn hoặc hút dịch",
+    "topic": "hep-phi-dai-mon-vi",
+    "if": "kiem_ch & !non_nhieu_khong",
+    "signs": [
+     {
+      "if": "non_nhieu",
+      "yes": "nôn nhiều hoặc hút dịch dạ dày",
+      "no": "không nôn",
+      "c": [
+       "khi-mau-dong-mach:a17"
+      ]
+     },
+     {
+      "if": "kali_thap",
+      "yes": "kali máu thấp",
+      "c": [
+       "hep-phi-dai-mon-vi:a7"
+      ]
+     },
+     {
+      "if": "cl_nieu_thap",
+      "yes": "clo niệu dưới 20 mmol/L",
+      "no": "clo niệu không thấp",
+      "c": [
+       "khi-mau-dong-mach:a90"
+      ]
+     },
+     {
+      "if": "tuoi_mon_vi & non_nhieu_co",
+      "yes": "tuổi hay gặp hẹp phì đại môn vị: nôn vọt bắt đầu lúc 3–6 tuần tuổi",
+      "c": [
+       "hep-phi-dai-mon-vi:a8"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Trẻ nhỏ nôn vọt: khám và siêu âm tìm hẹp phì đại môn vị",
+      "c": [
+       "hep-phi-dai-mon-vi:a8",
+       "hep-phi-dai-mon-vi:a13"
+      ],
+      "topic": "hep-phi-dai-mon-vi"
+     }
+    ]
+   },
+   {
+    "id": "loi-tieu",
+    "group": "Kiềm chuyển hóa",
+    "name": "Do thuốc lợi tiểu hoặc sau tăng CO₂ máu",
+    "topic": "khi-mau-dong-mach",
+    "if": "kiem_ch & (loitieu | phoiman)",
+    "signs": [
+     {
+      "if": "loitieu",
+      "yes": "đang dùng thuốc lợi tiểu",
+      "c": [
+       "khi-mau-dong-mach:a17"
+      ]
+     },
+     {
+      "if": "phoiman",
+      "yes": "có bệnh phổi mạn, có thể đã từng ứ CO₂",
+      "c": [
+       "khi-mau-dong-mach:a17"
+      ]
+     },
+     {
+      "if": "kali_thap",
+      "yes": "kali máu thấp",
+      "c": [
+       "hoi-chung-bartter:a21"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bartter",
+    "group": "Kiềm chuyển hóa",
+    "name": "Hội chứng Bartter, Gitelman, cường aldosteron",
+    "topic": "hoi-chung-bartter",
+    "if": "kiem_ch & (kali_thap | !cl_nieu_thap) & ~loitieu",
+    "signs": [
+     {
+      "if": "kali_thap",
+      "yes": "kali máu thấp",
+      "no": "kali máu không thấp",
+      "c": [
+       "hoi-chung-bartter:a11",
+       "khi-mau-dong-mach:a18"
+      ]
+     },
+     {
+      "if": "!cl_nieu_thap",
+      "yes": "clo niệu không dưới 20 mmol/L",
+      "no": "clo niệu dưới 20 mmol/L",
+      "c": [
+       "khi-mau-dong-mach:a90"
+      ]
+     },
+     {
+      "if": "!non_nhieu",
+      "yes": "không nôn để giải thích kiềm máu",
+      "no": "đang nôn, một nguyên nhân khác đủ giải thích",
+      "c": [
+       "hoi-chung-bartter:a21"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Clo niệu, renin và aldosteron; đo huyết áp",
+      "c": [
+       "khi-mau-dong-mach:a90",
+       "hoi-chung-bartter:a11",
+       "hoi-chung-bartter:a22"
+      ],
+      "topic": "hoi-chung-bartter"
+     }
+    ]
+   },
+   {
+    "id": "dua-kiem",
+    "group": "Kiềm chuyển hóa",
+    "name": "Dùng nhiều dung dịch kiềm",
+    "topic": "khi-mau-dong-mach",
+    "if": "kiem_ch & kiemvao",
+    "signs": [
+     {
+      "if": "kiemvao",
+      "yes": "đã dùng nhiều dung dịch kiềm",
+      "c": [
+       "khi-mau-dong-mach:a18"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "benh-nao",
+    "group": "Kiềm hô hấp",
+    "name": "Bệnh não hoặc tăng amoniac máu",
+    "topic": "roi-loan-chu-trinh-ure",
+    "if": "kiem_hh & (trigiac | bukem | cogiat | so_sinh | ~(trigiac_khong & cogiat_khong))",
+    "signs": [
+     {
+      "if": "trigiac | bukem",
+      "yes": "lơ mơ, li bì hoặc hôn mê",
+      "c": [
+       "khi-mau-dong-mach:a21",
+       "roi-loan-chu-trinh-ure:a5"
+      ]
+     },
+     {
+      "if": "sot",
+      "yes": "sốt, phải nghĩ tới viêm não",
+      "c": [
+       "khi-mau-dong-mach:a21"
+      ]
+     },
+     {
+      "if": "giadinh",
+      "yes": "gia đình có trẻ tử vong sớm",
+      "c": [
+       "roi-loan-chu-trinh-ure:a3"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Amoniac máu ở trẻ li bì có kiềm hô hấp",
+      "c": [
+       "roi-loan-chu-trinh-ure:a10",
+       "roi-loan-chu-trinh-ure:ab39858"
+      ],
+      "topic": "roi-loan-chu-trinh-ure"
+     }
+    ]
+   },
+   {
+    "id": "salicylat",
+    "group": "Kiềm hô hấp",
+    "name": "Ngộ độc salicylat",
+    "topic": "ngo-doc-salicylat",
+    "if": "kiem_hh & ~toan_ch & !ngodoc_khong",
+    "signs": [
+     {
+      "if": "ngodoc",
+      "yes": "có thể đã uống nhầm thuốc",
+      "c": [
+       "ngo-doc-salicylat:a2",
+       "ngo-doc-salicylat:a3"
+      ]
+     }
+    ],
+    "next": [
+     {
+      "t": "Đo nồng độ salicylat nhiều lần, kèm paracetamol",
+      "c": [
+       "ngo-doc-salicylat:a5",
+       "ngo-doc-salicylat:a6"
+      ],
+      "topic": "ngo-doc-salicylat"
+     }
+    ]
+   },
+   {
+    "id": "thong-khi",
+    "group": "Kiềm hô hấp",
+    "name": "Thở máy quá mức",
+    "topic": "khi-mau-dong-mach",
+    "if": "kiem_hh & (tho_may | tho_niv)",
+    "signs": [
+     {
+      "if": "tho_may | tho_niv",
+      "yes": "đang được thở máy",
+      "c": [
+       "khi-mau-dong-mach:a21"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dau-nk",
+    "group": "Kiềm hô hấp",
+    "name": "Nhiễm khuẩn, đau hoặc stress ở trẻ sơ sinh",
+    "topic": "khi-mau-dong-mach",
+    "if": "kiem_hh & so_sinh & (sot | dau)",
+    "signs": [
+     {
+      "if": "sot",
+      "yes": "nghi nhiễm khuẩn",
+      "c": [
+       "khi-mau-dong-mach:a22"
+      ]
+     },
+     {
+      "if": "dau",
+      "yes": "đau nhiều hoặc sau mổ",
+      "c": [
+       "khi-mau-dong-mach:a22"
+      ]
+     }
+    ]
+   }
+  ],
+  "next": [
+   {
+    "id": "tt-lam-lai",
+    "if": "lech",
+    "t": "Lấy lại mẫu và chạy lại khí máu",
+    "c": [
+     "khi-mau-dong-mach:a50",
+     "khi-mau-dong-mach:a33"
+    ]
+   },
+   {
+    "id": "tt-hh",
+    "if": "toan_hh & tre_lon & !bu_lech_nho",
+    "t": "Làm thông thoáng đường thở và cho thở oxy",
+    "c": [
+     "khi-mau-dong-mach:a87"
+    ],
+    "topic": "suy-ho-hap-cap"
+   },
+   {
+    "id": "tt-hh-ss",
+    "if": "toan_hh & so_sinh & !bu_lech_nho",
+    "t": "Trẻ sơ sinh được hỗ trợ hô hấp: làm khí máu để chỉnh thông số máy thở",
+    "c": [
+     "khi-mau-dong-mach:a92"
+    ],
+    "topic": "suy-ho-hap-so-sinh"
+   },
+   {
+    "id": "tt-nn",
+    "if": "toan_ch",
+    "t": "Bộ xét nghiệm ban đầu của toan chuyển hóa, phần nào chưa có thì làm: khí máu, điện giải đồ, glucose, urê, creatinin, tổng phân tích nước tiểu",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a7"
+    ],
+    "topic": "nhiem-toan-chuyen-hoa"
+   },
+   {
+    "id": "tt-lac",
+    "if": "toan_ag_cao & !co_lac",
+    "t": "Đo lactat khi khoảng trống anion tăng",
+    "c": [
+     "tang-lactat-mau:a6"
+    ],
+    "topic": "tang-lactat-mau"
+   },
+   {
+    "id": "tt-dm",
+    "if": "(tinh_mach | mao_mach) & suyhohap",
+    "t": "Lấy máu động mạch để đánh giá đúng oxy hóa và thông khí",
+    "c": [
+     "khi-mau-dong-mach:a30"
+    ]
+   },
+   {
+    "id": "tt-kiem",
+    "if": "chinh_kiem_ch | hai_kiem",
+    "t": "Clo niệu, kali máu; bù khối lượng tuần hoàn, kali và clo nếu thiếu",
+    "c": [
+     "khi-mau-dong-mach:a89",
+     "khi-mau-dong-mach:a90"
+    ]
+   },
+   {
+    "id": "tt-sau-bu",
+    "if": "toan_ch & toan_nang",
+    "t": "Nếu phải bù kiềm: làm lại khí máu và điện giải đồ sau mỗi bước điều trị",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a44"
+    ]
+   }
+  ],
+  "missing": [
+   {
+    "id": "th-ag",
+    "if": "thieu_ag & (toan_ch | binh_thuong | chua_ten | kiem_ch | toan_hh | kiem_hh)",
+    "t": "Natri hoặc clo máu: chưa tính được khoảng trống anion, nên chưa tách được toan do tích acid với toan do mất HCO₃⁻, và chưa loại trừ được toan chuyển hóa ẩn.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a2",
+     "nhiem-toan-chuyen-hoa:a3",
+     "khi-mau-dong-mach:a70"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-alb",
+    "if": "thieu_alb & !ag_cao",
+    "t": "Albumin máu: khoảng trống anion có thể thấp giả khi albumin giảm, và 57% trẻ trong một nghiên cứu hồi sức hạ albumin máu lúc nhập viện.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a14",
+     "nhiem-toan-chuyen-hoa:a16"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-alb-cao",
+    "if": "thieu_alb & ag_cao",
+    "t": "Albumin máu: nếu thấp, khoảng trống anion thật còn cao hơn trị số đã tính.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a14"
+    ]
+   },
+   {
+    "id": "th-lac",
+    "if": "!co_lac & (toan_ag_cao | (toan_ch & thieu_ag) | soc)",
+    "t": "Lactat máu: chưa biết toan có phải do giảm tưới máu hoặc thiếu oxy hay không.",
+    "c": [
+     "tang-lactat-mau:a6",
+     "tang-lactat-mau:a8"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-glu",
+    "if": "!glu_co & toan_ch",
+    "t": "Glucose máu: chưa đối chiếu được nhiễm toan ceton và hạ đường huyết.",
+    "c": [
+     "nhiem-toan-ceton:crit.byt",
+     "nhiem-toan-chuyen-hoa:a29"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-ceton",
+    "if": "!ceton_co & toan_ch & (glu_cao | toan_ag_cao)",
+    "t": "Ceton máu hoặc niệu: chưa đủ để đối chiếu tiêu chuẩn nhiễm toan ceton.",
+    "c": [
+     "nhiem-toan-ceton:crit.byt"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-crea",
+    "if": "!crea_co & toan_ch",
+    "t": "Creatinin máu: chưa biết thận có giảm thải acid hay không.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a27"
+    ]
+   },
+   {
+    "id": "th-hco3",
+    "if": "hco3_tinh",
+    "t": "HCO₃⁻ do máy báo: không kiểm được các số có nhất quán với nhau hay không.",
+    "c": [
+     "khi-mau-dong-mach:a50"
+    ]
+   },
+   {
+    "id": "th-ga",
+    "if": "so_sinh & !co_ga",
+    "t": "Tuổi thai lúc sinh: khoảng bình thường của pH, HCO₃⁻ và PaO₂ ở trẻ sơ sinh thay đổi theo tuổi thai. Công cụ tạm dùng mốc định nghĩa chung cho mọi trẻ sơ sinh.",
+    "c": [
+     "khi-mau-dong-mach:a40",
+     "khi-mau-dong-mach:a41",
+     "khi-mau-dong-mach:a42",
+     "khi-mau-dong-mach:a43"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-tg",
+    "if": "chua_ro_tg",
+    "t": "Thời gian của rối loạn hô hấp: mức HCO₃⁻ dự đoán khác nhau giữa cấp và mạn.",
+    "c": [
+     "khi-mau-dong-mach:a58",
+     "khi-mau-dong-mach:a59"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-mau-tm",
+    "if": "bu_bo_tm",
+    "t": "Mẫu động mạch hoặc mao mạch: các công thức bù trừ tính từ PaCO₂ động mạch; PCO₂ tĩnh mạch cao hơn 2–8 mmHg nên không đem so.",
+    "c": [
+     "khi-mau-dong-mach:a47"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-tm-ss",
+    "if": "tinh_mach & so_sinh",
+    "t": "Mẫu động mạch hoặc mao mạch: thư viện không có khoảng tham chiếu máu tĩnh mạch cho trẻ sơ sinh, nên không phân loại.",
+    "c": [
+     "khi-mau-dong-mach:a40",
+     "khi-mau-dong-mach:a46"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-bu-30",
+    "if": "bu_thieu_ga & duoi_30",
+    "t": "Mốc bù trừ: bảng của Bộ Y tế tính từ trị số bình thường, còn HCO₃⁻ bình thường của trẻ dưới 30 tuần đã thấp hơn; công cụ không tính mức bù cho kiềm chuyển hóa ở nhóm này.",
+    "c": [
+     "khi-mau-dong-mach:a42",
+     "khi-mau-dong-mach:a61"
+    ]
+   },
+   {
+    "id": "th-po2",
+    "if": "thieu_po2 & suyhohap",
+    "t": "PaO₂: chưa đánh giá được oxy hóa máu.",
+    "c": [
+     "khi-mau-dong-mach:a30"
+    ]
+   },
+   {
+    "id": "th-tm-o2",
+    "if": "(tinh_mach | mao_mach) & suyhohap",
+    "t": "PaO₂ động mạch: mẫu này không dùng để đánh giá oxy hóa.",
+    "c": [
+     "khi-mau-dong-mach:a30",
+     "khi-mau-dong-mach:a48"
+    ]
+   },
+   {
+    "id": "th-fio2",
+    "if": "thieu_fio2",
+    "t": "FiO₂ hoặc hình thức hỗ trợ hô hấp: PaO₂ bình thường khi đang thở oxy không loại trừ suy hô hấp.",
+    "c": [
+     "khi-mau-dong-mach:a72"
+    ],
+    "big": true
+   },
+   {
+    "id": "th-map",
+    "if": "thieu_map",
+    "t": "Áp lực đường thở trung bình: chưa tính được chỉ số oxy hóa OI.",
+    "c": [
+     "khi-mau-dong-mach:a76"
+    ]
+   },
+   {
+    "id": "th-patm",
+    "if": "thieu_patm",
+    "t": "Áp suất khí quyển: chưa tính được hiệu số phế nang – động mạch (ở mực nước biển là 760).",
+    "c": [
+     "khi-mau-dong-mach:a81",
+     "khi-mau-dong-mach:a83"
+    ]
+   },
+   {
+    "id": "th-nieu",
+    "if": "toan_ag_bt & !uag_co & ~tieuchay",
+    "t": "Điện giải niệu, pH niệu: chưa phân biệt được nguyên nhân tại thận với ngoài thận.",
+    "c": [
+     "nhiem-toan-chuyen-hoa:a23",
+     "nhiem-toan-chuyen-hoa:a24",
+     "nhiem-toan-chuyen-hoa:a25"
+    ]
+   }
+  ],
+  "caveats": [
+   {
+    "id": "gh-kiem-hh",
+    "if": "kiem_hh & tre_lon",
+    "t": "Thư viện mới có nguồn cho ba nhóm nguyên nhân kiềm hô hấp ngoài tuổi sơ sinh. Danh sách giả thuyết ở đây chưa đủ, không nên dừng ở đó.",
+    "tool": true
+   },
+   {
+    "id": "gh-mm",
+    "if": "mao_mach & soc",
+    "t": "Mẫu mao mạch ở trẻ sốc hoặc tưới máu kém: phải đối chiếu với mẫu động mạch.",
+    "c": [
+     "khi-mau-dong-mach:a29"
+    ],
+    "kind": "NHAN_DINH",
+    "tone": "watch"
+   },
+   {
+    "id": "gh-mm-2",
+    "if": "mao_mach",
+    "t": "Mẫu mao mạch dùng được để đánh giá toan kiềm và thông khí khi lấy ở nơi tưới máu tốt và phân tích trong vòng 15 phút; không dùng để đánh giá oxy hóa.",
+    "c": [
+     "khi-mau-dong-mach:a27",
+     "khi-mau-dong-mach:a28",
+     "khi-mau-dong-mach:a30"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "gh-tm",
+    "if": "tinh_mach",
+    "t": "Máu tĩnh mạch: pH thấp hơn động mạch 0,02–0,05, PCO₂ cao hơn 2–8 mmHg, PO₂ không dùng để đánh giá oxy hóa. Khoảng tham chiếu tĩnh mạch ở đây lấy từ một tổng quan, không riêng cho trẻ em.",
+    "c": [
+     "khi-mau-dong-mach:a46",
+     "khi-mau-dong-mach:a47",
+     "khi-mau-dong-mach:a48"
+    ],
+    "kind": "NHAN_DINH"
+   },
+   {
+    "id": "gh-non",
+    "if": "non_qua_28",
+    "t": "Trẻ đẻ non đã quá 28 ngày sau sinh ({tuoi_hc}): bảng theo tuổi thai chỉ dùng cho giai đoạn sơ sinh, nên công cụ đọc theo khoảng của trẻ em. Đối chiếu thêm khoảng của phòng xét nghiệm.",
+    "tool": true
+   },
+   {
+    "id": "gh-ss-alb",
+    "if": "so_sinh & ag_co",
+    "t": "Trẻ sơ sinh: công cụ không hiệu chỉnh khoảng trống anion theo albumin, vì nguồn đang có không dành cho sơ sinh.",
+    "tool": true
+   },
+   {
+    "id": "gh-nguon",
+    "if": "tre_lon & (oi_co | pf_co | ti_so_co)",
+    "t": "Công thức tỷ số và phân độ thiếu oxy lấy từ tổng quan chung cho mọi tuổi; khoảng tham chiếu, bù trừ và khoảng trống anion lấy từ tài liệu nhi khoa của Bộ Y tế.",
+    "tool": true
+   }
+  ]
+ }
+]

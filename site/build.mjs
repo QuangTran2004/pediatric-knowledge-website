@@ -8,6 +8,7 @@ import { loadData } from "./lib/data.mjs";
 import { buildIndex } from "./lib/index-build.mjs";
 import { buildPages } from "./lib/pages.mjs";
 import { VAX_TOOLS } from "./lib/immunization.mjs";
+import { READINGS } from "./lib/reasoning.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), ROOT = path.dirname(HERE), arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return path.resolve(i > 0 ? process.argv[i + 1] : d); };
 const DATA = arg("data", path.join(ROOT, "data")), IMAGES = arg("images", path.join(ROOT, "images")), OUT = arg("out", path.join(ROOT, "dist"));
@@ -23,7 +24,7 @@ const data = loadData(DATA); step(`đọc ${data.documents.length} tài liệu, 
 const tmp = path.join(OUT, ".tools.mjs"); await bundle({ entryPoints: [path.join(HERE, "tools/calculators.ts")], bundle: true, format: "esm", outfile: tmp, logLevel: "error" });
 const { CALCULATORS } = await import(pathToFileURL(tmp).href); rmSync(tmp);
 const openTools = new Set(data.calculators.filter((c) => c.open).map((c) => c.slug)); // a formula without a checked source stays closed
-const tools = [{ slug: "lieu-thuoc", name: "Tính liều thuốc theo cân nặng và tuổi", purpose: "Chọn thuốc, nhập cân nặng và tuổi; chỉ tính dòng liều trẻ em có nguồn, đúng nhóm tuổi.", words: "liều thuốc trẻ em mg/kg dose calculator tính liều" }, { slug: "tang-truong", name: "Đánh giá tăng trưởng theo WHO", purpose: "Z-score và bách phân vị cân nặng, chiều cao, BMI, vòng đầu, 0–19 tuổi.", words: "biểu đồ tăng trưởng suy dinh dưỡng béo phì z-score growth chart percentile BMI" }, ...CALCULATORS.filter((c) => openTools.has(c.slug)).map(({ slug, name, purpose, version, population, ageRange, formula, limitations }) => ({ slug, name, purpose, version, population, ageRange, formula, limitations })), ...(data.immunization ? VAX_TOOLS.map((t) => ({ ...t, vax: true })) : [])].map((t) => ({ ...t, path: `/cong-cu/${t.slug}/`, topics: data.navigation.tools[t.slug] }));
+const tools = [{ slug: "lieu-thuoc", name: "Tính liều thuốc theo cân nặng và tuổi", purpose: "Chọn thuốc, nhập cân nặng và tuổi; chỉ tính dòng liều trẻ em có nguồn, đúng nhóm tuổi.", words: "liều thuốc trẻ em mg/kg dose calculator tính liều" }, { slug: "tang-truong", name: "Đánh giá tăng trưởng theo WHO", purpose: "Z-score và bách phân vị cân nặng, chiều cao, BMI, vòng đầu, 0–19 tuổi.", words: "biểu đồ tăng trưởng suy dinh dưỡng béo phì z-score growth chart percentile BMI" }, ...CALCULATORS.filter((c) => openTools.has(c.slug)).map(({ slug, name, purpose, version, population, ageRange, formula, limitations }) => ({ slug, name, purpose, version, population, ageRange, formula, limitations })), ...(data.immunization ? VAX_TOOLS.map((t) => ({ ...t, vax: true })) : []), ...READINGS.filter((r) => data.reasoning.some((m) => m.slug === r.slug)).map((r) => ({ ...r, reading: true }))].map((t) => ({ ...t, path: `/cong-cu/${t.slug}/`, topics: t.reading ? t.topics.filter((k) => data.topic.has(k)) : data.navigation.tools[t.slug] }));
 
 const { files, stats } = some ? { files: new Map(), stats: {} } : buildIndex(data, tools); if (!some) step(`chỉ mục: ${stats.units} mục, ${stats.terms} từ khóa, ${stats.shards} tệp`);
 const texts = [...files].map(([p, v]) => [p, JSON.stringify(v)]), version = some ? JSON.parse(readFileSync(path.join(OUT, "build.json"), "utf8")).version : sha(texts.map(([, s]) => s).join("") + readFileSync(path.join(HERE, "client/app.js")));
@@ -37,7 +38,7 @@ const css = readFileSync(path.join(HERE, "styles.css"), "utf8"), cssFile = `site
 const pre = readFileSync(path.join(HERE, "client/theme.js"), "utf8"); write("assets/theme.js", pre);
 const card = readFileSync(path.join(HERE, "card.css"), "utf8"), cardCss = `card.css?v=${sha(card)}`; write("assets/card.css", card); // the welcome card: its own files, fetched only when it opens
 const cardJs = await js("card");
-const o = { base: process.env.BASE_PATH ?? "", origin: process.env.SITE_ORIGIN ?? "", repo: process.env.REPO_URL ?? "", css: cssFile, js: await js("app", { __CARD_JS__: JSON.stringify(`/assets/${cardJs}`), __CARD_CSS__: JSON.stringify(`/assets/${cardCss}`) }), tools: await js("tools"), reader: await js("reader"), pre: `theme.js?v=${sha(pre)}`, images: IMAGES };
+const o = { base: process.env.BASE_PATH ?? "", origin: process.env.SITE_ORIGIN ?? "", repo: process.env.REPO_URL ?? "", css: cssFile, js: await js("app", { __CARD_JS__: JSON.stringify(`/assets/${cardJs}`), __CARD_CSS__: JSON.stringify(`/assets/${cardCss}`) }), tools: await js("tools"), reasoning: await js("reasoning"), reader: await js("reader"), pre: `theme.js?v=${sha(pre)}`, images: IMAGES };
 
 let pages = 0; const urls = []; for (const p of buildPages(data, o, tools)) { if (some && !some.has(p.path)) continue; write(p.path.endsWith("/") ? `${p.path}index.html` : p.path, p.html); pages++; if (!/^\/(404|tim-kiem|chu-de\/(tiem-chung|vac-xin-hpv)\/)/.test(p.path)) urls.push(p.path); } step(`${pages} trang`);
 if (some) process.exit(0);
