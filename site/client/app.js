@@ -3,6 +3,7 @@ import { get, pictures } from "./net.js";
 import { CAT_VI, GROUPS, GROUP_OF, createEngine, identifier } from "./engine.js";
 import { forget, lastSearch, saved, seen, theme } from "./store.js";
 import { fold, norm, words } from "./text.js";
+import { setUp } from "./phone.js";
 
 const BASE = document.documentElement.dataset.base ?? "", V = __VERSION__, $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const at = (p) => (/^https?:/.test(p) ? p : BASE + p);
@@ -21,7 +22,8 @@ const ext = (href, label, c) => (/^https?:\/\//.test(href ?? "") ? h("a", { href
   if (b) { paint(); dark.addEventListener("change", paint); b.addEventListener("click", () => { const to = is() ? "sang" : "toi"; theme.set((to === "toi") === dark.matches ? null : to); paint(); }); } }
 
 // ------------------------------------------------------------------ suggestions
-for (const form of $$("[data-suggest]")) {
+/** Gives a search box its list of suggestions. */
+function suggest(form) {
   const input = $("input", form); let box = null, items = [], on = -1, turn = 0;
   input.setAttribute("role", "combobox"); input.setAttribute("aria-expanded", "false"); input.setAttribute("aria-autocomplete", "list");
   const close = () => { box?.remove(); box = null; on = -1; input.setAttribute("aria-expanded", "false"); input.removeAttribute("aria-activedescendant"); };
@@ -43,6 +45,8 @@ for (const form of $$("[data-suggest]")) {
   });
   input.addEventListener("blur", () => setTimeout(close, 180)); form.addEventListener("submit", () => { turn++; close(); });
 }
+for (const form of $$("[data-suggest]")) suggest(form);
+setUp({ $, $$, h, at, suggest, base: BASE });
 
 // ------------------------------------------------------------------ results
 const L = { DOC: { GUIDELINE: "Hướng dẫn thực hành", CONSENSUS: "Đồng thuận", SYSTEMATIC_REVIEW: "Tổng quan hệ thống", META_ANALYSIS: "Phân tích gộp", NETWORK_META_ANALYSIS: "Phân tích gộp mạng lưới", RCT: "Thử nghiệm ngẫu nhiên (RCT)", NON_RANDOMIZED: "Can thiệp không ngẫu nhiên", COHORT: "Nghiên cứu thuần tập", CASE_CONTROL: "Nghiên cứu bệnh chứng", CROSS_SECTIONAL: "Nghiên cứu cắt ngang", DIAGNOSTIC_ACCURACY: "Độ chính xác chẩn đoán", PROGNOSTIC: "Nghiên cứu tiên lượng", CASE_SERIES: "Loạt ca bệnh", CASE_REPORT: "Báo cáo ca bệnh", MECHANISTIC: "Nghiên cứu cơ chế", REVIEW: "Tổng quan tường thuật", OBSERVATIONAL: "Nghiên cứu quan sát", OTHER_ARTICLE: "Bài báo khác", TEXTBOOK: "Sách, chương sách", DRUG_LABEL: "Nhãn thuốc", DATASET: "Bộ dữ liệu", TRIAL: "Thử nghiệm đăng ký" }, CLASS: { MOH_NATIONAL: "Hướng dẫn quốc gia của Bộ Y tế", NATIONAL_CONSENSUS: "Đồng thuận trong nước", HOSPITAL_PROTOCOL: "Phác đồ bệnh viện", INTL_GUIDELINE: "Hướng dẫn quốc tế" }, VALID: { CURRENT: ["Còn hiệu lực", "badge-ok"], PARTLY_SUPERSEDED: ["Một phần đã bị thay thế", "badge-watch"], SUPERSEDED: ["Đã bị thay thế", "badge-alert"], UNKNOWN: ["Chưa xác định hiệu lực", ""] } };
@@ -147,8 +151,9 @@ if (gallery) (async () => {
 // ------------------------------------------------------------------ lists: filter by name, specialty and flag; order
 {
   const boxes = $$("[data-filter]"), ck = $("[data-filter-ck]"), flags = $$("[data-only]"), none = $("[data-none]");
-  const apply = () => { const ws = words(boxes[0]?.value ?? "").map(fold), need = flags.filter((f) => f.checked).map((f) => f.dataset.only), sp = ck?.value; let any = false;
-    for (const g of $$("[data-group]")) { let here = false; for (const i of $$("[data-item]", g)) { const ok = ws.every((w) => i.dataset.item.includes(w)) && (!sp || (i.dataset.ck ?? "").split(" ").includes(sp)) && need.every((k) => (i.dataset.has ?? "").split(" ").includes(k)); i.hidden = !ok; here ||= ok; } g.hidden = !here; any ||= here; } if (none) none.hidden = any; };
+  const all = $$("[data-item]"); /* words typed next to each other are looked for together first: "phan ve" is anaphylaxis, not every name with both syllables */
+  const apply = () => { const ws = words(boxes[0]?.value ?? "").map(fold), said = ws.join(" "), near = ws.length > 1 && all.some((i) => i.dataset.item.includes(said)), has = (t) => (near ? t.includes(said) : ws.every((w) => t.includes(w))), need = flags.filter((f) => f.checked).map((f) => f.dataset.only), sp = ck?.value; let any = false;
+    for (const g of $$("[data-group]")) { let here = false; for (const i of $$("[data-item]", g)) { const ok = has(i.dataset.item) && (!sp || (i.dataset.ck ?? "").split(" ").includes(sp)) && need.every((k) => (i.dataset.has ?? "").split(" ").includes(k)); i.hidden = !ok; here ||= ok; } g.hidden = !here; any ||= here; } if (none) none.hidden = any; document.documentElement.classList.toggle("asked", ws.length > 0 || need.length > 0 || Boolean(sp)); };
   for (const b of boxes) b.addEventListener("input", apply); for (const f of flags) f.addEventListener("change", apply);
   if (ck) { const want = new URLSearchParams(location.search).get("ck"); if (want && [...ck.options].some((o) => o.value === want)) { ck.value = want; apply(); } ck.addEventListener("change", () => { history.replaceState(null, "", ck.value ? `?ck=${ck.value}` : location.pathname); apply(); }); }
   for (const s of $$("[data-sort]")) s.addEventListener("change", () => { const l = $(".sortable"), v = (e) => [e.dataset.u, Number(e.dataset.n), Number(e.dataset.i)]; l.append(...$$("li", l).sort((a, b) => { const [au, an, ai] = v(a), [bu, bn, bi] = v(b); return (s.value === "moi" ? bu.localeCompare(au) : s.value === "nhieu" ? bn - an : 0) || ai - bi; })); });
