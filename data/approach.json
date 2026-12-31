@@ -1997,6 +1997,998 @@
   ]
  },
  {
+  "slug": "mat-nuoc",
+  "name": "Tiếp cận trẻ mất nước",
+  "en": "Approach to the dehydrated child",
+  "topic": "mat-nuoc",
+  "near": [
+   "tieu-chay-cap",
+   "soc-giam-the-tich",
+   "tang-natri-mau",
+   "ha-natri-mau",
+   "nhiem-toan-ceton",
+   "suy-dinh-duong-cap",
+   "nhiem-toan-chuyen-hoa"
+  ],
+  "words": "mất nước, bù nước, bù dịch, oresol, ORS, tiêu chảy mất nước, trẻ nôn nhiều, khô môi mắt trũng, dehydration, rehydration, hypovolaemia",
+  "updated": "2026-12-31",
+  "now": [
+   {
+    "t": "Tìm dấu hiệu sốc trước: giảm ý thức, mạch nhanh yếu, thở nhanh, tụt huyết áp, da nổi vân tím, chi lạnh. Chỉ cần một dấu hiệu.",
+    "c": [
+     "mat-nuoc:a23",
+     "mat-nuoc:a11"
+    ]
+   },
+   {
+    "t": "Có sốc: lập đường truyền tĩnh mạch hoặc truyền trong xương, bù dịch ngay.",
+    "c": [
+     "soc-giam-the-tich:f2",
+     "soc-giam-the-tich:f3"
+    ]
+   },
+   {
+    "t": "Cân trẻ; so với cân nặng trong 2 tuần trước nếu có.",
+    "c": [
+     "mat-nuoc:a2"
+    ]
+   },
+   {
+    "t": "Trẻ suy dinh dưỡng nặng, nhiễm toan ceton hoặc nghi tăng natri máu: không bù theo phác đồ thông thường, xem phần xử trí.",
+    "c": [
+     "suy-dinh-duong-cap:shock",
+     "mat-nuoc:a45",
+     "mat-nuoc:a46"
+    ]
+   },
+   {
+    "t": "Chưa có sốc và uống được: bắt đầu bằng oresol.",
+    "c": [
+     "mat-nuoc:a39"
+    ]
+   }
+  ],
+  "parts": [
+   {
+    "id": "van-de",
+    "title": "Định nghĩa và xác định vấn đề",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a1"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a2"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a3"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ nào dễ mất nước hoặc dễ nặng",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a7"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a8"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a9"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "benh-su",
+    "title": "Khai thác bệnh sử có trọng điểm",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a4"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a5"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a6"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kham",
+    "title": "Khám lâm sàng",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a10"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a12"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a13"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a14"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Phân độ, Bộ Y tế, trẻ tiêu chảy",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a17"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a18"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a19"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a20"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a21"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo phần trăm cân nặng",
+      "say": [
+       {
+        "c": [
+         "tieu-chay-cap:dehyd"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a22"
+        ]
+       }
+      ]
+     },
+     {
+      "gap": "Các đoạn đã trích của Bộ Y tế chỉ nêu bảng dấu hiệu cho trẻ đến 5 tuổi. Trẻ lớn hơn, trang này dựa vào cân nặng và bảng của BV Nhi Melbourne."
+     },
+     {
+      "h": "Khi còn phân vân",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a15"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a16"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "canh-bao",
+    "title": "Dấu hiệu cảnh báo và cần xử trí khẩn cấp",
+    "blocks": [
+     {
+      "h": "Sốc",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a23"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a11"
+        ]
+       },
+       {
+        "t": "Huyết áp giảm là dấu hiệu muộn.",
+        "c": [
+         "soc-giam-the-tich:f1"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Nghi tăng natri máu",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a24"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Có thể không phải viêm dạ dày ruột",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a36"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Sốc không rõ nguyên nhân",
+      "tone": "watch",
+      "say": [
+       {
+        "c": [
+         "suy-thuong-than:rkadr1"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phan-biet",
+    "title": "Chẩn đoán phân biệt theo nhóm nguyên nhân",
+    "blocks": [
+     {
+      "figure": "mat-nuoc/danh-gia"
+     },
+     {
+      "causes": [
+       {
+        "group": "Mất qua tiêu hóa",
+        "rows": [
+         {
+          "name": "Tiêu chảy cấp",
+          "topic": "tieu-chay-cap",
+          "say": [
+           {
+            "c": [
+             "tieu-chay-cap:def"
+            ]
+           },
+           {
+            "c": [
+             "tieu-chay-cap:etio"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Nôn mà không tiêu chảy",
+          "topic": "non",
+          "say": [
+           {
+            "c": [
+             "mat-nuoc:a37"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Lồng ruột",
+          "topic": "long-ruot",
+          "say": [
+           {
+            "t": "Trẻ nhỏ, từng cơn khóc thét kèm tái và mềm nhũn, nôn, khối ở bụng; phân nhầy máu là dấu hiệu muộn.",
+            "c": [
+             "mat-nuoc:a38"
+            ]
+           },
+           {
+            "c": [
+             "long-ruot:sign.rch"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Mất qua thận",
+        "rows": [
+         {
+          "name": "Nhiễm toan ceton do đái tháo đường",
+          "topic": "nhiem-toan-ceton",
+          "say": [
+           {
+            "c": [
+             "nhiem-toan-ceton:a6"
+            ]
+           },
+           {
+            "c": [
+             "nhiem-toan-ceton:crit.byt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Đái tháo nhạt",
+          "topic": "dai-thao-nhat",
+          "say": [
+           {
+            "c": [
+             "dai-thao-nhat:vn3"
+            ]
+           },
+           {
+            "c": [
+             "dai-thao-nhat:vn4"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Suy thượng thận",
+          "topic": "suy-thuong-than",
+          "say": [
+           {
+            "c": [
+             "suy-thuong-than:rkadr2"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Mất qua da",
+        "rows": [
+         {
+          "name": "Bỏng",
+          "topic": "bong",
+          "say": [
+           {
+            "c": [
+             "bong:a17"
+            ]
+           },
+           {
+            "c": [
+             "bong:a2"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Vã mồ hôi nhiều",
+          "topic": "say-nang-say-nong",
+          "say": [
+           {
+            "t": "Vã mồ hôi quá nhiều cũng gây mất nước.",
+            "c": [
+             "mat-nuoc:a1"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Thoát dịch, ăn uống kém",
+        "rows": [
+         {
+          "name": "Nhiễm khuẩn huyết, tắc ruột",
+          "topic": "nhiem-khuan-huyet",
+          "say": [
+           {
+            "t": "Dịch thoát vào khoang thứ ba.",
+            "c": [
+             "mat-nuoc:a1"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Ăn uống kém",
+          "say": [
+           {
+            "t": "Bất cứ bệnh nào làm trẻ ăn uống kém đều có thể gây mất nước.",
+            "c": [
+             "mat-nuoc:a1"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xet-nghiem",
+    "title": "Xét nghiệm cần chỉ định và lý do",
+    "blocks": [
+     {
+      "h": "Khi không cần",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a25"
+        ]
+       },
+       {
+        "c": [
+         "tieu-chay-cap:labs"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Khi cần",
+      "tests": [
+       {
+        "name": "Điện giải, đường huyết",
+        "why": [
+         {
+          "c": [
+           "mat-nuoc:a26"
+          ]
+         },
+         {
+          "c": [
+           "mat-nuoc:a27"
+          ]
+         },
+         {
+          "c": [
+           "mat-nuoc:a31"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Khí máu, clorua",
+        "why": [
+         {
+          "c": [
+           "mat-nuoc:a30"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Công thức máu, CRP",
+        "why": [
+         {
+          "c": [
+           "mat-nuoc:a28"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Cấy phân",
+        "why": [
+         {
+          "c": [
+           "mat-nuoc:a29"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Đường huyết và ceton khi nghi nhiễm toan ceton",
+        "why": [
+         {
+          "c": [
+           "nhiem-toan-ceton:suspect.nice"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dien-giai",
+    "title": "Diễn giải kết quả",
+    "blocks": [
+     {
+      "h": "Natri máu",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a32"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a33"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a34"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Toan kiềm",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a35"
+        ]
+       }
+      ]
+     },
+     {
+      "tool": "khi-mau",
+      "why": "Phân loại toan chuyển hóa, tính khoảng trống anion."
+     }
+    ]
+   },
+   {
+    "id": "xu-tri",
+    "title": "Định hướng xử trí theo mức độ nặng",
+    "blocks": [
+     {
+      "h": "Có sốc",
+      "say": [
+       {
+        "c": [
+         "soc-giam-the-tich:f3"
+        ]
+       },
+       {
+        "c": [
+         "soc-giam-the-tich:f4"
+        ]
+       },
+       {
+        "c": [
+         "soc-giam-the-tich:f5"
+        ]
+       },
+       {
+        "c": [
+         "soc-giam-the-tich:f11"
+        ]
+       }
+      ]
+     },
+     {
+      "figure": "tieu-chay-cap/bu-dich"
+     },
+     {
+      "h": "Mất nước nặng do tiêu chảy (phác đồ C)",
+      "say": [
+       {
+        "c": [
+         "tieu-chay-cap:f4"
+        ]
+       },
+       {
+        "c": [
+         "tieu-chay-cap:f5"
+        ]
+       },
+       {
+        "c": [
+         "tieu-chay-cap:f6"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Có mất nước, vừa và nhẹ (phác đồ B)",
+      "say": [
+       {
+        "c": [
+         "tieu-chay-cap:ors"
+        ]
+       },
+       {
+        "c": [
+         "tieu-chay-cap:f2"
+        ]
+       },
+       {
+        "c": [
+         "tieu-chay-cap:f3"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a41"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a42"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chưa mất nước (phác đồ A)",
+      "say": [
+       {
+        "c": [
+         "tieu-chay-cap:f1"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chọn dịch và đường bù",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a39"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a40"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a43"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a44"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a47"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ không được bù như thường lệ",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a45"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a46"
+        ]
+       },
+       {
+        "t": "Trẻ suy dinh dưỡng cấp nặng, có sốc: truyền 15 ml/kg trong 1 giờ (Ringer lactat và glucose 5%, hoặc natri clorid 0,45% và glucose 5%), theo dõi phù phổi.",
+        "c": [
+         "suy-dinh-duong-cap:shock"
+        ]
+       },
+       {
+        "t": "Trẻ suy dinh dưỡng cấp nặng, không sốc và uống được: ưu tiên ReSoMal, trừ tả và tiêu chảy xuất tiết nhiều; 5 ml/kg mỗi 30 phút trong 2 giờ đầu.",
+        "c": [
+         "suy-dinh-duong-cap:oral"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a48"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Ăn uống và thuốc trong tiêu chảy",
+      "say": [
+       {
+        "c": [
+         "tieu-chay-cap:feed"
+        ]
+       },
+       {
+        "c": [
+         "tieu-chay-cap:zinc"
+        ]
+       },
+       {
+        "c": [
+         "tieu-chay-cap:abx"
+        ]
+       },
+       {
+        "c": [
+         "tieu-chay-cap:noanti"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chỗ các nguồn khác nhau",
+      "tone": "watch",
+      "say": [
+       {
+        "t": "Mỗi lần bù khi sốc: Bộ Y tế ghi 20 ml/kg trong 5–15 phút, BV Nhi Melbourne 10–20 ml/kg, NICE 10 ml/kg.",
+        "c": [
+         "soc-giam-the-tich:f3",
+         "mat-nuoc:a61",
+         "mat-nuoc:a62"
+        ]
+       },
+       {
+        "t": "Oresol trong 4 giờ đầu: Bộ Y tế và WHO châu Âu tính cân nặng nhân 75 ml, NICE tính 50 ml/kg cộng dịch duy trì.",
+        "c": [
+         "tieu-chay-cap:ors",
+         "mat-nuoc:a63",
+         "mat-nuoc:a64"
+        ]
+       },
+       {
+        "t": "Bù tĩnh mạch khi không sốc: Bộ Y tế truyền 100 ml/kg theo phác đồ C trong mất nước nặng, WHO châu Âu cũng truyền nhanh 30 ml/kg lúc đầu; BV Nhi Melbourne bù tối đa 5% trong 24 giờ đầu rồi đánh giá lại, vì ước lượng phần trăm mất nước không đáng tin cậy.",
+        "c": [
+         "tieu-chay-cap:f4",
+         "mat-nuoc:a67",
+         "mat-nuoc:a65",
+         "mat-nuoc:a66"
+        ]
+       },
+       {
+        "t": "Khi nào tìm nguyên nhân sốc khác: Bộ Y tế ghi sau 60 ml/kg, BV Nhi Melbourne ghi sau tối đa 40 ml/kg.",
+        "c": [
+         "soc-giam-the-tich:f11",
+         "mat-nuoc:a55"
+        ]
+       },
+       {
+        "t": "Kẽm: Bộ Y tế ghi 10 mg/ngày hoặc 20 mg/ngày tùy tuổi, WHO nay gợi ý 5 mg/ngày.",
+        "c": [
+         "tieu-chay-cap:a14",
+         "tieu-chay-cap:a15"
+        ]
+       },
+       {
+        "t": "Thuốc chống nôn: Bộ Y tế ghi không dùng; WHO châu Âu cho phép cân nhắc một liều ondansetron ở trẻ trên 6 tháng nôn liên tục.",
+        "c": [
+         "tieu-chay-cap:a16",
+         "mat-nuoc:a49"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "theo-doi",
+    "title": "Nhập viện, chuyển tuyến và theo dõi",
+    "blocks": [
+     {
+      "h": "Nhập viện, chuyển tuyến",
+      "say": [
+       {
+        "c": [
+         "tieu-chay-cap:admit"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a53"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a54"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a55"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a56"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo dõi khi bù dịch",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a50"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a51"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a52"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Đích cần đạt khi có sốc",
+      "say": [
+       {
+        "c": [
+         "soc-giam-the-tich:f6"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Cho về và dặn gia đình",
+      "say": [
+       {
+        "c": [
+         "mat-nuoc:a57"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a58"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a59"
+        ]
+       },
+       {
+        "c": [
+         "mat-nuoc:a60"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sai-lam",
+    "title": "Những sai lầm thường gặp",
+    "blocks": [
+     {
+      "errors": [
+       {
+        "wrong": "Truyền glucose 5% để bù thiếu hụt",
+        "say": [
+         {
+          "c": [
+           "mat-nuoc:a44"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Hạ natri máu quá nhanh ở trẻ mất nước tăng natri",
+        "say": [
+         {
+          "c": [
+           "tang-natri-mau:rkhyp1"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Coi mọi trẻ nôn là viêm dạ dày ruột",
+        "say": [
+         {
+          "c": [
+           "mat-nuoc:a37"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Chờ tụt huyết áp mới gọi là sốc",
+        "say": [
+         {
+          "t": "Huyết áp giảm là dấu hiệu muộn.",
+          "c": [
+           "soc-giam-the-tich:f1"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Tiếp tục cho oresol khi mi mắt đã sưng húp",
+        "say": [
+         {
+          "c": [
+           "mat-nuoc:a42"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Bắt trẻ nhịn ăn khi tiêu chảy",
+        "say": [
+         {
+          "c": [
+           "tieu-chay-cap:feed"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Còn sốc sau nhiều lần bù mà vẫn chỉ nghĩ đến mất nước",
+        "say": [
+         {
+          "c": [
+           "mat-nuoc:a55"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Cho kháng sinh mọi trẻ tiêu chảy",
+        "say": [
+         {
+          "c": [
+           "tieu-chay-cap:abx"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "slug": "nhiem-khuan-huyet",
   "name": "Tiếp cận trẻ nghi nhiễm khuẩn huyết",
   "en": "Approach to the child with suspected sepsis",
@@ -2906,6 +3898,2307 @@
          {
           "c": [
            "nhiem-khuan-huyet:a30"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "roi-loan-y-thuc",
+  "name": "Tiếp cận trẻ rối loạn ý thức",
+  "en": "Approach to the child with altered consciousness",
+  "topic": "hon-me",
+  "near": [
+   "ha-duong-huyet",
+   "viem-nao",
+   "viem-mang-nao",
+   "ngo-doc-cap",
+   "chan-thuong-so-nao",
+   "tang-ap-luc-noi-so",
+   "nhiem-toan-ceton",
+   "trang-thai-dong-kinh"
+  ],
+  "words": "rối loạn ý thức, hôn mê, li bì, lơ mơ, lú lẫn, trẻ không tỉnh, khó đánh thức, altered consciousness, altered mental status, coma, lethargy, unconscious child",
+  "updated": "2026-12-31",
+  "now": [
+   {
+    "c": [
+     "hon-me:a53"
+    ]
+   },
+   {
+    "t": "Tắc đường thở, cơn ngừng thở, tím tái, sốc, co giật: xử trí cấp cứu ngay.",
+    "c": [
+     "hon-me:a29"
+    ]
+   },
+   {
+    "t": "Thông đường thở, thở oxy, đặt nội khí quản nếu cần; lập đường truyền, lấy máu xét nghiệm.",
+    "c": [
+     "hon-me:f4"
+    ]
+   },
+   {
+    "t": "Đo đường huyết ngay; hạ đường huyết thì tiêm glucose tĩnh mạch.",
+    "c": [
+     "hon-me:a7",
+     "hon-me:f1"
+    ]
+   },
+   {
+    "t": "Có thể do chấn thương: cố định cột sống cổ, hội chẩn ngoại thần kinh.",
+    "c": [
+     "hon-me:a58"
+    ]
+   },
+   {
+    "t": "Đánh giá nhanh bằng thang AVPU, có suy giảm thì chấm điểm Glasgow.",
+    "c": [
+     "hon-me:a22",
+     "hon-me:a23"
+    ]
+   }
+  ],
+  "parts": [
+   {
+    "id": "van-de",
+    "title": "Định nghĩa và xác định vấn đề",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "hon-me:a13"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a15"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:vn9"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Đo mức độ",
+      "say": [
+       {
+        "c": [
+         "hon-me:a22"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a23"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a24"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a25"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chỗ các nguồn khác nhau",
+      "tone": "watch",
+      "say": [
+       {
+        "t": "Bộ Y tế gọi là hôn mê khi điểm Glasgow từ 10 trở xuống. BV Nhi Melbourne gọi là rối loạn ý thức khi điểm dưới 15.",
+        "c": [
+         "hon-me:a24",
+         "hon-me:a14"
+        ]
+       },
+       {
+        "t": "Thang Glasgow cho trẻ nhỏ: Bộ Y tế chia ở 2 tuổi, BV Nhi Melbourne chia ở 4 tuổi.",
+        "c": [
+         "hon-me:a72",
+         "hon-me:a73"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "benh-su",
+    "title": "Khai thác bệnh sử có trọng điểm",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "hon-me:a20"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a21"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a5"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Hỏi ai",
+      "say": [
+       {
+        "c": [
+         "hon-me:a4"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:rkalt1"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Nghi ngộ độc",
+      "say": [
+       {
+        "c": [
+         "ngo-doc-cap:sus.byt"
+        ]
+       },
+       {
+        "c": [
+         "ngo-doc-cap:hist.byt"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kham",
+    "title": "Khám lâm sàng",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "hon-me:a26"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a27"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a28"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:vn79"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Dấu hiệu gợi ý chất độc",
+      "say": [
+       {
+        "c": [
+         "ngo-doc-cap:opi.byt"
+        ]
+       },
+       {
+        "c": [
+         "ngo-doc-cap:chol.byt"
+        ]
+       },
+       {
+        "c": [
+         "ngo-doc-cap:anti.byt"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "canh-bao",
+    "title": "Dấu hiệu cảnh báo và cần xử trí khẩn cấp",
+    "blocks": [
+     {
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "hon-me:a29"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Tăng áp lực nội sọ",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "hon-me:a30"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a31"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:vn15"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:vn16"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ nhỏ có dấu chấn thương",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "hon-me:rkalt2"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phan-biet",
+    "title": "Chẩn đoán phân biệt theo nhóm nguyên nhân",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "hon-me:a18"
+        ]
+       }
+      ]
+     },
+     {
+      "figure": "hon-me/tim-nguyen-nhan"
+     },
+     {
+      "causes": [
+       {
+        "group": "Bệnh trong sọ",
+        "rows": [
+         {
+          "name": "Chấn thương sọ não",
+          "topic": "chan-thuong-so-nao",
+          "say": [
+           {
+            "t": "Bệnh sử chấn thương đầu, dấu hiệu thần kinh khu trú.",
+            "c": [
+             "hon-me:a39"
+            ]
+           },
+           {
+            "c": [
+             "chan-thuong-so-nao:rkhea3"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm màng não mủ",
+          "topic": "viem-mang-nao",
+          "say": [
+           {
+            "t": "Sốt, nôn, cứng gáy, thóp phồng; có ban máu khi do não mô cầu.",
+            "c": [
+             "hon-me:a42"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm não",
+          "topic": "viem-nao",
+          "say": [
+           {
+            "t": "Sốt, thường kèm co giật; tri giác giảm từ ngủ gà, li bì đến hôn mê.",
+            "c": [
+             "hon-me:a43",
+             "viem-nao:sign.byt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Sốt rét thể não",
+          "topic": "sot-ret",
+          "say": [
+           {
+            "t": "Ở hoặc đến vùng dịch tễ, thiếu máu, gan lách to, vàng da, có ký sinh trùng trong máu.",
+            "c": [
+             "hon-me:a41"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Đột quỵ, xuất huyết não",
+          "topic": "dot-quy-o-tre-em",
+          "say": [
+           {
+            "t": "Khởi phát đột ngột gợi ý chảy máu dưới nhện, chảy máu não hoặc ngộ độc thuốc.",
+            "c": [
+             "hon-me:a5"
+            ]
+           },
+           {
+            "c": [
+             "dot-quy-o-tre-em:a5"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Co giật và sau cơn",
+          "topic": "trang-thai-dong-kinh",
+          "say": [
+           {
+            "t": "Có bệnh sử co giật.",
+            "c": [
+             "hon-me:a50"
+            ]
+           },
+           {
+            "c": [
+             "trang-thai-dong-kinh:a8"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Tắc van dẫn lưu não thất – ổ bụng",
+          "say": [
+           {
+            "t": "Nghĩ đến ở trẻ đang mang van dẫn lưu.",
+            "c": [
+             "hon-me:a19"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Chuyển hóa, nội tiết",
+        "rows": [
+         {
+          "name": "Hạ đường huyết",
+          "topic": "ha-duong-huyet",
+          "say": [
+           {
+            "t": "Glucose máu giảm, đáp ứng với glucose tiêm tĩnh mạch.",
+            "c": [
+             "hon-me:a40"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Nhiễm toan ceton do đái tháo đường",
+          "topic": "nhiem-toan-ceton",
+          "say": [
+           {
+            "t": "Đường huyết cao, uống nhiều, tiểu nhiều, dấu hiệu mất nước, thở nhanh sâu.",
+            "c": [
+             "hon-me:a47"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hạ natri máu",
+          "topic": "ha-natri-mau",
+          "say": [
+           {
+            "c": [
+             "ha-natri-mau:vn24"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Tăng natri máu",
+          "topic": "tang-natri-mau",
+          "say": [
+           {
+            "c": [
+             "tang-natri-mau:vn62"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Suy gan cấp",
+          "topic": "suy-gan-cap",
+          "say": [
+           {
+            "c": [
+             "suy-gan-cap:a5"
+            ]
+           },
+           {
+            "c": [
+             "suy-gan-cap:a8"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Tăng amoniac máu",
+          "topic": "tang-amoniac-mau",
+          "say": [
+           {
+            "c": [
+             "tang-amoniac-mau:ab14360"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Cơn suy thượng thận",
+          "topic": "suy-thuong-than",
+          "say": [
+           {
+            "c": [
+             "suy-thuong-than:a6"
+            ]
+           },
+           {
+            "c": [
+             "suy-thuong-than:rkadr2"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Ngộ độc và tác nhân bên ngoài",
+        "rows": [
+         {
+          "name": "Ngộ độc",
+          "topic": "ngo-doc-cap",
+          "say": [
+           {
+            "t": "Tiền sử uống thuốc hoặc hóa chất, dấu hiệu riêng của từng chất.",
+            "c": [
+             "hon-me:a44"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Say nóng",
+          "topic": "say-nang-say-nong",
+          "say": [
+           {
+            "t": "Phơi nắng, sảng, ảo giác, thất điều, nhịp tim nhanh, thở nhanh, nôn, tiêu chảy.",
+            "c": [
+             "hon-me:a49"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Bệnh toàn thân",
+        "rows": [
+         {
+          "name": "Sốc",
+          "topic": "soc-giam-the-tich",
+          "say": [
+           {
+            "t": "Mạch nhanh nhẹ, huyết áp tụt, đổ đầy mao mạch trên 3 giây.",
+            "c": [
+             "hon-me:a45"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Nhiễm khuẩn huyết",
+          "topic": "nhiem-khuan-huyet",
+          "say": [
+           {
+            "t": "Đang có bệnh sốt, trẻ rất nặng, da ấm hoặc lạnh, có thể có ban xuất huyết.",
+            "c": [
+             "hon-me:a51"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Mất nước nặng",
+          "topic": "mat-nuoc",
+          "say": [
+           {
+            "t": "Tiêu chảy, nôn hoặc bỏng rộng.",
+            "c": [
+             "hon-me:a48"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm cầu thận cấp",
+          "topic": "viem-cau-than-cap",
+          "say": [
+           {
+            "t": "Huyết áp cao, phù mặt và chi, tiểu ít, hồng cầu trong nước tiểu.",
+            "c": [
+             "hon-me:a46"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xet-nghiem",
+    "title": "Xét nghiệm cần chỉ định và lý do",
+    "blocks": [
+     {
+      "tests": [
+       {
+        "name": "Đường huyết, điện giải",
+        "why": [
+         {
+          "c": [
+           "hon-me:a7"
+          ]
+         },
+         {
+          "t": "Hạ đường huyết và rối loạn điện giải là nguyên nhân thường gặp có điều trị đặc hiệu.",
+          "c": [
+           "hon-me:f2",
+           "hon-me:a17"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Công thức máu, ký sinh trùng sốt rét, nước tiểu",
+        "why": [
+         {
+          "c": [
+           "hon-me:a32"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Khí máu, amoniac, cortisol, cấy máu, độc chất",
+        "why": [
+         {
+          "c": [
+           "hon-me:a34"
+          ]
+         },
+         {
+          "c": [
+           "ngo-doc-cap:lab.byt"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Điện tâm đồ",
+        "why": [
+         {
+          "c": [
+           "hon-me:a35"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Hình ảnh sọ não",
+        "why": [
+         {
+          "c": [
+           "hon-me:a38"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Chọc dò tủy sống",
+        "why": [
+         {
+          "c": [
+           "hon-me:f5"
+          ]
+         },
+         {
+          "c": [
+           "hon-me:a36"
+          ]
+         },
+         {
+          "c": [
+           "hon-me:a37"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Xét nghiệm theo hướng chẩn đoán",
+        "why": [
+         {
+          "c": [
+           "hon-me:a33"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dien-giai",
+    "title": "Diễn giải kết quả",
+    "blocks": [
+     {
+      "tool": "khi-mau",
+      "why": "Tính khoảng trống anion và tìm hướng nguyên nhân khi trẻ hôn mê có toan chuyển hóa."
+     },
+     {
+      "tool": "dich-nao-tuy",
+      "why": "Đọc tế bào, protein, glucose dịch não tủy theo tuổi và bệnh cảnh."
+     },
+     {
+      "h": "Đường huyết",
+      "say": [
+       {
+        "c": [
+         "ha-duong-huyet:rkhyp1"
+        ]
+       },
+       {
+        "c": [
+         "ha-duong-huyet:vn25a_8_9_10"
+        ]
+       },
+       {
+        "t": "Sốt rét: đường huyết dưới 2,2 mmol/L là dấu hiệu ác tính.",
+        "c": [
+         "sot-ret:vnr1_61"
+        ]
+       },
+       {
+        "t": "Nhiễm toan ceton do đái tháo đường: glucose huyết tương trên 11 mmol/L; pH dưới 7,3 hoặc bicarbonat dưới 18 mmol/L; beta-hydroxybutyrat từ 3 mmol/L hoặc ceton niệu từ 2+.",
+        "c": [
+         "nhiem-toan-ceton:crit.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Natri",
+      "say": [
+       {
+        "t": "Hạ natri máu nặng, dưới 120 mEq/L: đau đầu, nôn, kích thích, li bì, co giật, hôn mê.",
+        "c": [
+         "ha-natri-mau:vn24"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Amoniac",
+      "say": [
+       {
+        "t": "Gọi là tăng khi trên 100 µmol/L ở trẻ sơ sinh, trên 50 µmol/L ở trẻ lớn hơn và người lớn.",
+        "c": [
+         "tang-amoniac-mau:ab14364"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xu-tri",
+    "title": "Định hướng xử trí theo mức độ nặng",
+    "blocks": [
+     {
+      "figure": "hon-me/xu-tri"
+     },
+     {
+      "say": [
+       {
+        "c": [
+         "hon-me:a52"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:rkalt0"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a10"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Đường thở, thở",
+      "say": [
+       {
+        "c": [
+         "hon-me:a54"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a55"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a56"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a57"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Dịch truyền",
+      "say": [
+       {
+        "c": [
+         "hon-me:a59"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a60"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Hạ đường huyết",
+      "say": [
+       {
+        "c": [
+         "hon-me:f1"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo nguyên nhân",
+      "say": [
+       {
+        "c": [
+         "hon-me:a61"
+        ]
+       },
+       {
+        "t": "Nghi viêm não do herpes simplex: aciclovir tĩnh mạch; liều của Bộ Y tế và BV Nhi Melbourne khác nhau, xem bài viêm não.",
+        "c": [
+         "viem-nao:acv.byt",
+         "viem-nao:acv.rch"
+        ]
+       },
+       {
+        "t": "Hôn mê kèm đồng tử co nhỏ: nghĩ đến ngộ độc opiat, có thể dùng thử naloxon (liều: xem bài ngộ độc opioid).",
+        "c": [
+         "hon-me:vn152"
+        ]
+       },
+       {
+        "t": "Hạ natri máu có co giật: natri clorid 3% 4–6 ml/kg bơm tĩnh mạch, có thể lặp lại lần 2 (nguồn không nêu liều tối đa).",
+        "c": [
+         "ha-natri-mau:f1"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a62"
+        ]
+       },
+       {
+        "t": "Hôn mê có chấn thương đầu hoặc dấu thần kinh khu trú: hội chẩn ngoại thần kinh.",
+        "c": [
+         "hon-me:f3"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Tăng áp lực nội sọ",
+      "say": [
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a28"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a9"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a17"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a16"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a21"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a22"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a27"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a19"
+        ]
+       },
+       {
+        "c": [
+         "tang-ap-luc-noi-so:a23"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chỗ các nguồn khác nhau",
+      "tone": "watch",
+      "say": [
+       {
+        "t": "Glucose cho hôn mê do hạ đường huyết: Bộ Y tế ghi dextrose 30% 2 ml/kg cho trẻ lớn, dextrose 10% 2 ml/kg cho trẻ sơ sinh; WHO châu Âu ghi glucose 10% 3 ml/kg tiêm chậm. Các đoạn này không nêu liều tối đa.",
+        "c": [
+         "hon-me:a68",
+         "hon-me:a69"
+        ]
+       },
+       {
+        "t": "Dịch duy trì: Bộ Y tế ghi dextrose 5–10% trong natri clorid 0,2–0,45%; hướng dẫn mới hơn của WHO khuyến cáo dịch đẳng trương cho trẻ 2 tháng đến 12 tuổi bị nhiễm trùng cấp.",
+        "c": [
+         "hon-me:a70",
+         "hon-me:a71"
+        ]
+       },
+       {
+        "t": "Chọc dò tủy sống: Bộ Y tế liệt kê chống chỉ định; BV Nhi Melbourne không làm ở mọi trẻ có điểm Glasgow giảm.",
+        "c": [
+         "hon-me:a36",
+         "hon-me:a37"
+        ]
+       },
+       {
+        "t": "Thuốc giải độc: Bộ Y tế ghi chỉ dùng khi biết chắc chất gây độc, nhưng cũng ghi có thể dùng thử naloxon khi trẻ hôn mê có đồng tử co nhỏ.",
+        "c": [
+         "ngo-doc-cap:ad.byt",
+         "hon-me:vn152"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "theo-doi",
+    "title": "Nhập viện, chuyển tuyến và theo dõi",
+    "blocks": [
+     {
+      "h": "Chuyển tuyến, hội chẩn",
+      "say": [
+       {
+        "c": [
+         "hon-me:a64"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a65"
+        ]
+       },
+       {
+        "c": [
+         "hon-me:a66"
+        ]
+       },
+       {
+        "t": "Nghi đột quỵ: hội chẩn sớm chuyên khoa thần kinh nhi.",
+        "c": [
+         "dot-quy-o-tre-em:rkstr1"
+        ]
+       },
+       {
+        "c": [
+         "sot-ret:vnr1_82"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Theo dõi",
+      "say": [
+       {
+        "c": [
+         "hon-me:a63"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Khi nào cho về",
+      "say": [
+       {
+        "c": [
+         "hon-me:a67"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sai-lam",
+    "title": "Những sai lầm thường gặp",
+    "blocks": [
+     {
+      "errors": [
+       {
+        "wrong": "Đi tìm nguyên nhân trước khi giữ đường thở, hô hấp và tuần hoàn",
+        "say": [
+         {
+          "c": [
+           "hon-me:a10"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Quên đo đường huyết",
+        "say": [
+         {
+          "c": [
+           "hon-me:a7"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Chọc dò tủy sống khi đang có dấu hiệu tăng áp lực nội sọ",
+        "say": [
+         {
+          "c": [
+           "hon-me:a36"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Đưa trẻ đi chụp sọ não khi chưa hồi sức",
+        "say": [
+         {
+          "c": [
+           "hon-me:a38"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Chờ đủ bộ ba Cushing mới nghĩ đến tăng áp lực nội sọ",
+        "say": [
+         {
+          "c": [
+           "hon-me:a31"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Trẻ hạ natri co giật mà chỉ tăng thuốc chống co giật",
+        "say": [
+         {
+          "c": [
+           "ha-natri-mau:rkhyp2"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Không nghĩ đến bạo hành khi trẻ nhỏ có dấu chấn thương",
+        "say": [
+         {
+          "c": [
+           "hon-me:rkalt2"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Dùng corticosteroid cho tăng áp lực nội sọ do chấn thương hoặc xuất huyết não",
+        "say": [
+         {
+          "c": [
+           "tang-ap-luc-noi-so:a25"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Truyền quá nhiều dịch khi chống sốc",
+        "say": [
+         {
+          "c": [
+           "hon-me:a60"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "sot",
+  "name": "Tiếp cận trẻ sốt",
+  "en": "Approach to the febrile child",
+  "topic": "sot",
+  "near": [
+   "sot-tre-nho-khong-ro-nguyen-nhan",
+   "sot-giam-bach-cau-hat",
+   "nhiem-khuan-huyet",
+   "viem-mang-nao",
+   "sot-xuat-huyet-dengue",
+   "sot-ret",
+   "nhiem-trung-tieu",
+   "viem-phoi",
+   "benh-kawasaki",
+   "co-giat-do-sot"
+  ],
+  "words": "sốt, sốt cao, trẻ sốt, sốt không rõ nguyên nhân, sốt kéo dài, sốt phát ban, sốt ở trẻ dưới 3 tháng, fever, febrile child, fever without source, prolonged fever",
+  "updated": "2026-12-31",
+  "now": [
+   {
+    "t": "Nhìn trẻ trước, đo nhiệt độ sau: tuổi, vẻ ngoài và hành vi cho biết độ nặng rõ hơn mức sốt.",
+    "c": [
+     "sot:a26"
+    ]
+   },
+   {
+    "t": "Có vấn đề đường thở, hô hấp, tuần hoàn hoặc giảm ý thức: chuyển cấp cứu ngay.",
+    "c": [
+     "sot:a104",
+     "sot:a89"
+    ]
+   },
+   {
+    "t": "Đo nhiệt độ, nhịp tim, nhịp thở, thời gian đổ đầy mao mạch ở mọi trẻ sốt.",
+    "c": [
+     "sot:a15"
+    ]
+   },
+   {
+    "t": "Sốc, không đánh thức được hoặc có dấu hiệu bệnh não mô cầu: kháng sinh đường tiêm ngay.",
+    "c": [
+     "sot:a80"
+    ]
+   },
+   {
+    "t": "Trẻ dưới 3 tháng có nhiệt độ từ 38 °C: xếp vào nhóm nguy cơ cao, dù trông khỏe.",
+    "c": [
+     "sot:a23",
+     "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+    ]
+   }
+  ],
+  "parts": [
+   {
+    "id": "van-de",
+    "title": "Định nghĩa và xác định vấn đề",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "sot:a1"
+        ]
+       },
+       {
+        "c": [
+         "sot:a2"
+        ]
+       },
+       {
+        "c": [
+         "sot:a3"
+        ]
+       },
+       {
+        "c": [
+         "sot:ab60050"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Sốt kiểu nào",
+      "say": [
+       {
+        "c": [
+         "sot:a13"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ nào dễ bị nhiễm khuẩn nặng",
+      "say": [
+       {
+        "c": [
+         "sot:a4"
+        ]
+       },
+       {
+        "c": [
+         "sot:a5"
+        ]
+       },
+       {
+        "c": [
+         "sot:a6"
+        ]
+       },
+       {
+        "c": [
+         "sot:a7"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "benh-su",
+    "title": "Khai thác bệnh sử có trọng điểm",
+    "blocks": [
+     {
+      "h": "Đợt sốt này",
+      "say": [
+       {
+        "c": [
+         "sot:a8"
+        ]
+       },
+       {
+        "c": [
+         "sot:a9"
+        ]
+       },
+       {
+        "c": [
+         "sot:a10"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Lời kể của gia đình",
+      "say": [
+       {
+        "c": [
+         "sot:a11"
+        ]
+       },
+       {
+        "c": [
+         "sot:a29"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Dịch tễ, nơi đã đến",
+      "say": [
+       {
+        "c": [
+         "sot:a12"
+        ]
+       },
+       {
+        "c": [
+         "sot-ret:rkmal01"
+        ]
+       },
+       {
+        "t": "Sống hoặc đi đến vùng có dịch sốt xuất huyết Dengue, sốt từ 7 ngày trở xuống: hỏi buồn nôn, nôn, phát ban, đau cơ, đau khớp, nhức hai hố mắt, chảy máu.",
+        "c": [
+         "sot-xuat-huyet-dengue:crit"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kham",
+    "title": "Khám lâm sàng",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "sot:a15"
+        ]
+       },
+       {
+        "c": [
+         "sot:a16"
+        ]
+       },
+       {
+        "c": [
+         "sot:a14"
+        ]
+       },
+       {
+        "c": [
+         "sot:a17"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "canh-bao",
+    "title": "Dấu hiệu cảnh báo và cần xử trí khẩn cấp",
+    "blocks": [
+     {
+      "h": "Dấu hiệu bệnh nặng theo Bộ Y tế",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "sot:a27"
+        ]
+       },
+       {
+        "c": [
+         "sot:a28"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Nguy cơ cao ở trẻ dưới 5 tuổi, theo NICE",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "sot:a18"
+        ]
+       },
+       {
+        "c": [
+         "sot:a19"
+        ]
+       },
+       {
+        "c": [
+         "sot:a23"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Ít nhất nguy cơ trung bình ở trẻ dưới 5 tuổi, theo NICE",
+      "tone": "watch",
+      "say": [
+       {
+        "c": [
+         "sot:a20"
+        ]
+       },
+       {
+        "c": [
+         "sot:a21"
+        ]
+       },
+       {
+        "c": [
+         "sot:a22"
+        ]
+       },
+       {
+        "c": [
+         "sot:a24"
+        ]
+       },
+       {
+        "c": [
+         "sot:a31"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Dấu hiệu cảnh báo của sốt xuất huyết Dengue",
+      "tone": "alert",
+      "say": [
+       {
+        "c": [
+         "sot-xuat-huyet-dengue:warn"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "phan-biet",
+    "title": "Chẩn đoán phân biệt theo nhóm nguyên nhân",
+    "blocks": [
+     {
+      "figure": "sot/tiep-can"
+     },
+     {
+      "causes": [
+       {
+        "group": "Bệnh đe dọa tính mạng",
+        "rows": [
+         {
+          "name": "Viêm màng não",
+          "topic": "viem-mang-nao",
+          "say": [
+           {
+            "t": "Cứng gáy, thóp phồng, giảm ý thức, đau đầu, co giật.",
+            "c": [
+             "sot:a32"
+            ]
+           },
+           {
+            "c": [
+             "sot:a50"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm não",
+          "topic": "viem-nao",
+          "say": [
+           {
+            "t": "Thay đổi tri giác, dấu hiệu thần kinh khu trú, co giật cục bộ, đau đầu.",
+            "c": [
+             "sot:a33"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Nhiễm khuẩn huyết",
+          "topic": "nhiem-khuan-huyet",
+          "say": [
+           {
+            "t": "Trẻ trông ốm nặng mà không rõ nguyên nhân, dấu hiệu sốc, ban xuất huyết, thở nhanh; trẻ nhỏ có thể hạ thân nhiệt.",
+            "c": [
+             "sot:a34"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Bệnh não mô cầu",
+          "topic": "nao-mo-cau",
+          "say": [
+           {
+            "c": [
+             "sot:a49"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Sốt xuất huyết Dengue",
+          "topic": "sot-xuat-huyet-dengue",
+          "say": [
+           {
+            "c": [
+             "sot-xuat-huyet-dengue:sympt"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Sốt rét",
+          "topic": "sot-ret",
+          "say": [
+           {
+            "t": "Hỏi nơi đã đến; mọi trường hợp nghi ngờ đều phải xét nghiệm tìm ký sinh trùng.",
+            "c": [
+             "sot-ret:a8",
+             "sot-ret:vnr1_21"
+            ]
+           },
+           {
+            "c": [
+             "sot-ret:vnr1_35"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm phổi nặng",
+          "topic": "viem-phoi",
+          "say": [
+           {
+            "t": "Thở rên, rút lõm lồng ngực nặng, thở nhanh, tím, SpO₂ dưới 90%.",
+            "c": [
+             "sot:a35"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm cơ tim",
+          "topic": "viem-co-tim",
+          "say": [
+           {
+            "t": "Nhịp tim nhanh không tương xứng với mức sốt, đau ngực, sốc tim, loạn nhịp, suy tim.",
+            "c": [
+             "sot:a36"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Áp xe thành sau họng",
+          "say": [
+           {
+            "t": "Khó nuốt, chảy nước dãi, giọng ngạt, hạch cổ đau, thở rít.",
+            "c": [
+             "sot:a37"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm phúc mạc",
+          "say": [
+           {
+            "t": "Đau bụng cấp, bụng cứng không di động theo nhịp thở, giảm tiếng ruột.",
+            "c": [
+             "sot:a38"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Say nóng",
+          "topic": "say-nang-say-nong",
+          "say": [
+           {
+            "t": "Phơi nắng, sảng, co giật, ảo giác, thất điều, hôn mê.",
+            "c": [
+             "sot:a39"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Hội chứng viêm đa hệ thống",
+          "topic": "mis-c",
+          "say": [
+           {
+            "t": "Ban, viêm miệng, viêm kết mạc, rối loạn chức năng tim, triệu chứng tiêu hóa cấp sau khi tiếp xúc hoặc mắc COVID-19.",
+            "c": [
+             "sot:a40"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Sốt ở trẻ suy giảm miễn dịch",
+        "rows": [
+         {
+          "name": "Sốt giảm bạch cầu hạt",
+          "topic": "sot-giam-bach-cau-hat",
+          "say": [
+           {
+            "c": [
+             "sot-giam-bach-cau-hat:rkfev0"
+            ]
+           },
+           {
+            "t": "Hỏi đợt hóa trị, thuốc đang dùng, dị ứng; cấy máu trước khi dùng ngay kháng sinh phổ rộng.",
+            "c": [
+             "sot-giam-bach-cau-hat:a5",
+             "sot-giam-bach-cau-hat:a6"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Sốt chưa thấy ổ nhiễm",
+        "rows": [
+         {
+          "name": "Nhiễm khuẩn tiết niệu",
+          "topic": "nhiem-trung-tieu",
+          "say": [
+           {
+            "t": "Hay gặp ở trẻ nhỏ: tiểu nhiều lần, tiểu đau, đái dầm trở lại, đau bụng hoặc hông lưng, nôn, ăn kém, li bì.",
+            "c": [
+             "sot:a41"
+            ]
+           },
+           {
+            "c": [
+             "nhiem-trung-tieu:a7"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Do thuốc hoặc vắc xin",
+          "say": [
+           {
+            "t": "Vừa dùng thuốc hoặc vừa tiêm, đau cơ, sốt kéo dài mà không có triệu chứng khác.",
+            "c": [
+             "sot:a42"
+            ]
+           },
+           {
+            "c": [
+             "sot:a30"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Sốt có dấu hiệu khu trú",
+        "rows": [
+         {
+          "name": "Ho, chảy mũi, khó thở",
+          "say": [
+           {
+            "t": "Cảm lạnh, viêm mũi xoang, viêm phổi, cúm, COVID-19.",
+            "c": [
+             "sot:a43"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm tai giữa cấp",
+          "topic": "viem-tai-giua-cap",
+          "say": [
+           {
+            "t": "Màng nhĩ phồng, có dịch tai giữa, trẻ nhỏ kích thích.",
+            "c": [
+             "sot:a44"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm amidan",
+          "topic": "viem-amidan",
+          "say": [
+           {
+            "t": "Đau họng, nuốt đau, hạch cổ to.",
+            "c": [
+             "sot:a45"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm ruột thừa",
+          "topic": "viem-ruot-thua",
+          "say": [
+           {
+            "t": "Đau và ấn đau kéo dài ở hố chậu phải, chán ăn, nôn.",
+            "c": [
+             "sot:a46"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm khớp nhiễm khuẩn",
+          "topic": "viem-khop-nhiem-khuan",
+          "say": [
+           {
+            "t": "Khớp nóng, sưng, đau cả khi nghỉ; trẻ không chịu cử động chi hoặc không chịu đứng.",
+            "c": [
+             "sot:a47"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Viêm xương tủy",
+          "topic": "viem-xuong-tuy",
+          "say": [
+           {
+            "t": "Khởi phát bán cấp, đau và sưng khu trú trên xương, không chịu cử động chi.",
+            "c": [
+             "sot:a48"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "group": "Sốt từ 5 ngày hoặc trên 7 ngày",
+        "rows": [
+         {
+          "name": "Bệnh Kawasaki",
+          "topic": "benh-kawasaki",
+          "say": [
+           {
+            "c": [
+             "benh-kawasaki:crit.byt"
+            ]
+           },
+           {
+            "c": [
+             "benh-kawasaki:rkkaw3"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Nhiễm trùng kéo dài",
+          "say": [
+           {
+            "t": "Nhiễm khuẩn tiết niệu, lao, áp xe, viêm xương tủy, viêm nội tâm mạc nhiễm khuẩn, thương hàn.",
+            "c": [
+             "sot:a51"
+            ]
+           }
+          ]
+         },
+         {
+          "name": "Bệnh thấp, bệnh ác tính",
+          "say": [
+           {
+            "t": "Thấp tim, viêm khớp tự phát thiếu niên, lupus ban đỏ hệ thống, ung thư: tìm tái, bầm tím, gan lách to, hạch to, đau xương, sụt cân.",
+            "c": [
+             "sot:a52"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "xet-nghiem",
+    "title": "Xét nghiệm cần chỉ định và lý do",
+    "blocks": [
+     {
+      "h": "Khi không cần xét nghiệm",
+      "say": [
+       {
+        "c": [
+         "sot:a53"
+        ]
+       },
+       {
+        "c": [
+         "sot:a60"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Khi cần",
+      "tests": [
+       {
+        "name": "Nước tiểu",
+        "why": [
+         {
+          "c": [
+           "sot:a54"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Trẻ dưới 3 tháng",
+        "why": [
+         {
+          "c": [
+           "sot:a55"
+          ]
+         },
+         {
+          "c": [
+           "sot:a56"
+          ]
+         },
+         {
+          "t": "Trẻ từ 21 ngày tuổi trở xuống: làm đủ cấy máu, nước tiểu, dịch não tủy.",
+          "c": [
+           "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Sốt không rõ ổ, có dấu hiệu nguy cơ cao",
+        "why": [
+         {
+          "c": [
+           "sot:a57"
+          ]
+         },
+         {
+          "c": [
+           "sot:a58"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Sốt không rõ ổ, chỉ có dấu hiệu nguy cơ trung bình",
+        "why": [
+         {
+          "c": [
+           "sot:a59"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Ký sinh trùng sốt rét",
+        "why": [
+         {
+          "t": "Làm cho mọi trường hợp nghi ngờ. Soi lam lần đầu âm tính mà vẫn nghi ngờ thì làm lại sau 8–24 giờ.",
+          "c": [
+           "sot-ret:vnr1_21",
+           "sot-ret:vnr1_22"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "NS1 hoặc kháng thể Dengue",
+        "why": [
+         {
+          "c": [
+           "sot-xuat-huyet-dengue:labs"
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Sốt kéo dài",
+        "why": [
+         {
+          "c": [
+           "sot:a61"
+          ]
+         },
+         {
+          "c": [
+           "sot-tre-nho-khong-ro-nguyen-nhan:rkpro23"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dien-giai",
+    "title": "Diễn giải kết quả",
+    "blocks": [
+     {
+      "say": [
+       {
+        "c": [
+         "sot:a62"
+        ]
+       },
+       {
+        "c": [
+         "sot:a63"
+        ]
+       },
+       {
+        "c": [
+         "sot:a64"
+        ]
+       },
+       {
+        "c": [
+         "sot:a65"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Tiêu chuẩn nhiễm khuẩn tiết niệu của Bộ Y tế",
+      "say": [
+       {
+        "c": [
+         "nhiem-trung-tieu:crit.byt"
+        ]
+       }
+      ]
+     },
+     {
+      "tool": "dich-nao-tuy",
+      "why": "Đọc tế bào, protein, glucose dịch não tủy theo tuổi và bệnh cảnh."
+     },
+     {
+      "tool": "khi-mau",
+      "why": "Đọc khí máu khi trẻ sốt có dấu hiệu nặng."
+     },
+     {
+      "gap": "Thư viện chưa có câu nguồn cho một ngưỡng CRP hay bạch cầu dùng riêng để loại trừ nhiễm khuẩn nặng ở mọi trẻ sốt, nên trang không nêu con số chung."
+     }
+    ]
+   },
+   {
+    "id": "xu-tri",
+    "title": "Định hướng xử trí theo mức độ nặng",
+    "blocks": [
+     {
+      "figure": "sot-tre-nho-khong-ro-nguyen-nhan/khang-sinh"
+     },
+     {
+      "say": [
+       {
+        "c": [
+         "sot:a66"
+        ]
+       },
+       {
+        "c": [
+         "sot:a67"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ nặng",
+      "say": [
+       {
+        "c": [
+         "sot:a80"
+        ]
+       },
+       {
+        "c": [
+         "sot:a81"
+        ]
+       },
+       {
+        "c": [
+         "sot:a82"
+        ]
+       },
+       {
+        "c": [
+         "sot:a83"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ dưới 3 tháng",
+      "say": [
+       {
+        "t": "Trẻ từ 21 ngày tuổi trở xuống: kháng sinh tĩnh mạch theo kinh nghiệm, dù trông khỏe.",
+        "c": [
+         "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb0"
+        ]
+       },
+       {
+        "c": [
+         "sot:a84"
+        ]
+       },
+       {
+        "c": [
+         "sot:a85"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Kháng sinh ở trẻ lớn hơn",
+      "say": [
+       {
+        "c": [
+         "sot:a78"
+        ]
+       },
+       {
+        "c": [
+         "sot:a79"
+        ]
+       },
+       {
+        "c": [
+         "sot:a86"
+        ]
+       },
+       {
+        "c": [
+         "sot:a87"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Thuốc hạ sốt",
+      "say": [
+       {
+        "c": [
+         "sot:a71"
+        ]
+       },
+       {
+        "c": [
+         "sot:a72"
+        ]
+       },
+       {
+        "c": [
+         "sot:a73"
+        ]
+       },
+       {
+        "c": [
+         "sot:a74"
+        ]
+       },
+       {
+        "c": [
+         "sot:a75"
+        ]
+       },
+       {
+        "c": [
+         "sot:a105"
+        ]
+       },
+       {
+        "c": [
+         "sot:a76"
+        ]
+       },
+       {
+        "t": "Sốt xuất huyết Dengue: không dùng NSAID (aspirin, ibuprofen, diclofenac…) vì có thể gây xuất huyết, toan máu.",
+        "c": [
+         "sot-xuat-huyet-dengue:nsaid"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chăm sóc",
+      "say": [
+       {
+        "c": [
+         "sot:a68"
+        ]
+       },
+       {
+        "c": [
+         "sot:a69"
+        ]
+       },
+       {
+        "c": [
+         "sot:a70"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Chỗ các nguồn khác nhau",
+      "tone": "watch",
+      "say": [
+       {
+        "t": "Trẻ 22–28 ngày tuổi trông khỏe, chỉ số viêm nguy cơ thấp: BV Nhi Melbourne cho phép hoãn chọc dò tủy sống và kháng sinh nhưng vẫn nhập viện; NICE làm cả hai cho mọi trẻ dưới 1 tháng.",
+        "c": [
+         "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb1",
+         "sot:a56",
+         "sot:a84"
+        ]
+       },
+       {
+        "t": "Hai thuốc hạ sốt: WHO châu Âu ghi không phối hợp, không xen kẽ; NICE cho cân nhắc xen kẽ khi trẻ vẫn khó chịu, nhưng không cho cùng lúc.",
+        "c": [
+         "sot:a102",
+         "sot:a103"
+        ]
+       },
+       {
+        "t": "Mốc nghĩ đến bệnh Kawasaki: Bộ Y tế và NICE lấy sốt từ 5 ngày, BV Nhi Melbourne lấy từ 4 ngày.",
+        "c": [
+         "benh-kawasaki:crit.byt",
+         "sot:a100",
+         "sot:a101"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "theo-doi",
+    "title": "Nhập viện, chuyển tuyến và theo dõi",
+    "blocks": [
+     {
+      "h": "Chuyển viện hoặc nhập viện",
+      "say": [
+       {
+        "c": [
+         "sot:a90"
+        ]
+       },
+       {
+        "c": [
+         "sot:a91"
+        ]
+       },
+       {
+        "c": [
+         "sot:a92"
+        ]
+       },
+       {
+        "c": [
+         "sot:a93"
+        ]
+       },
+       {
+        "c": [
+         "sot:a94"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Trẻ nằm viện",
+      "say": [
+       {
+        "c": [
+         "sot:a88"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Khi nào cho về",
+      "say": [
+       {
+        "c": [
+         "sot:a95"
+        ]
+       },
+       {
+        "c": [
+         "sot:a96"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Dặn gia đình tái khám",
+      "say": [
+       {
+        "c": [
+         "sot:a97"
+        ]
+       },
+       {
+        "c": [
+         "sot:a98"
+        ]
+       },
+       {
+        "c": [
+         "sot:a99"
+        ]
+       }
+      ]
+     },
+     {
+      "h": "Dặn thêm khi nghi sốt xuất huyết Dengue",
+      "say": [
+       {
+        "c": [
+         "sot-xuat-huyet-dengue:ret"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sai-lam",
+    "title": "Những sai lầm thường gặp",
+    "blocks": [
+     {
+      "errors": [
+       {
+        "wrong": "Dựa vào mức sốt, hoặc vào việc trẻ hạ sốt sau khi uống thuốc, để cho là bệnh nhẹ",
+        "say": [
+         {
+          "c": [
+           "sot:a26"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Yên tâm vì xét nghiệm virus dương tính",
+        "say": [
+         {
+          "c": [
+           "sot-tre-nho-khong-ro-nguyen-nhan:rkfeb3"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Quy sốt cho mọc răng hoặc mũi tiêm vừa rồi ở trẻ trông không khỏe",
+        "say": [
+         {
+          "c": [
+           "sot:a30"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Chờ có cứng gáy mới nghĩ đến viêm màng não ở trẻ nhỏ",
+        "say": [
+         {
+          "c": [
+           "sot:a50"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Cho kháng sinh uống khi chưa thấy ổ nhiễm",
+        "say": [
+         {
+          "c": [
+           "sot:a79"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Dùng thuốc hạ sốt để phòng co giật",
+        "say": [
+         {
+          "c": [
+           "sot:a77"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Dùng ibuprofen hoặc aspirin khi còn có thể là sốt xuất huyết Dengue",
+        "say": [
+         {
+          "t": "Bộ Y tế ghi không dùng NSAID trong bệnh này vì có thể gây xuất huyết, toan máu.",
+          "c": [
+           "sot-xuat-huyet-dengue:nsaid"
+          ]
+         }
+        ]
+       },
+       {
+        "wrong": "Thấy trẻ Dengue hết sốt thì cho là đã khỏi",
+        "say": [
+         {
+          "c": [
+           "sot-xuat-huyet-dengue:a8"
           ]
          }
         ]
