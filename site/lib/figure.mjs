@@ -7,6 +7,8 @@ import { figureKeys, visualType } from "./parts.mjs";
 import { drawBars, tag, visualAnchor } from "./visuals.mjs";
 
 export const figureAnchor = (f) => visualAnchor(f.id);
+/** A cell in which the source says nothing: a dash without a source, and no line of its own where the table is read as a list on a phone. */
+const blank = (cell) => cell.length === 1 && cell[0].t === "–";
 export const figureTexts = (f) => { const out = [], walk = (xs) => { for (const s of xs) { if (s.t) out.push(s.t); for (const i of s.list ?? []) out.push(i.t); for (const b of s.if ?? []) { out.push(b.a); walk(b.then); } } }; walk(f.flow ?? []); for (const r of f.rows ?? []) for (const c of r) for (const i of c) out.push(i.t); for (const b of f.bars ?? []) out.push(`${b.t} ${b.v}${f.unit}`); for (const n of f.nodes ?? []) out.push(n.t); return out; };
 
 /** Whose guidance the figure follows, in the order in which it counts for a doctor in Vietnam. A hospital protocol is never called national guidance.
@@ -40,7 +42,7 @@ export function drawFigure(f, { data, S, byKey, mark, label, own }) {
     return `<li${after ? ' class="join"' : ""}>${box}${s.if ? `<ul class="fork n${Math.min(s.if.length, 5)}">${s.if.map((b) => `<li><p class="when">${esc(b.a)}</p>${flow(b.then)}</li>`).join("")}</ul>` : ""}</li>`;
   };
   const flow = (xs) => `<ol class="flow">${xs.map((s, i) => step(s, i > 0 && !!xs[i - 1].if)).join("")}</ol>`;
-  const table = () => `<div class="tablewrap"><table class="table proto"><thead><tr>${f.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${f.rows.map((r) => `<tr>${r.map((c, i) => { const inner = c.length > 1 ? `<ul>${c.map((x) => `<li>${esc(x.t)}${cites(x.c)}</li>`).join("")}</ul>` : `${esc(c[0].t)}${cites(c[0].c)}`; return i ? `<td data-l="${esc(f.cols[i])}"><div>${inner}</div></td>` : `<th scope="row"><div>${inner}</div></th>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
+  const table = () => `<div class="tablewrap"><table class="table proto"><thead><tr>${f.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${f.rows.map((r) => `<tr>${r.map((c, i) => { const inner = c.length > 1 ? `<ul>${c.map((x) => `<li>${esc(x.t)}${cites(x.c)}</li>`).join("")}</ul>` : `${esc(c[0].t)}${cites(c[0].c)}`; return i ? (blank(c) ? `<td class="blank"><div>–</div></td>` : `<td data-l="${esc(f.cols[i])}"><div>${inner}</div></td>`) : `<th scope="row"><div>${inner}</div></th>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
   const perStatement = [...figureKeys(f)].map((k) => byKey(k)?.doc).filter(Boolean).map((x) => data.doc.get(x)), docs = [...new Set(perStatement)];
   if (!docs.length) throw new Error(`${f.title}: hình không có nguồn`);
   const src = docs.map((d) => `${S.a(docPath(data, d), esc([d.class === "MOH_NATIONAL" ? "Bộ Y tế" : (d.acronym ?? S.issuer(d)), d.number].filter(Boolean).join(" ")))}${d.year || d.updated ? ` (${d.year ?? d.updated.slice(0, 4)})` : ""}`).join("; ");

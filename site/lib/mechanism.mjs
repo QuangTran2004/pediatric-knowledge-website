@@ -31,10 +31,10 @@ function draw(f, { W, cols, size, gapY, numbers, order, title, uid }) {
   let best = rows.map((r) => [...r]), least = crossings();
   for (let k = 0; k < 14 && least; k++) { const down = k % 2 === 0, seq = down ? rows.keys() : [...rows.keys()].reverse(); for (const r of seq) { const p = spot(), mean = (x) => { const ns = near.get(x.id)[down ? "up" : "down"]; return ns.length ? ns.reduce((s, y) => s + p.get(y), 0) / ns.length : p.get(x.id); }; rows[r] = rows[r].map((x) => [mean(x), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]); } const n = crossings(); if (n < least) { least = n; best = rows.map((r) => [...r]); } }
   best.forEach((r, i) => { rows[i] = r; });
-  // size of every box: as wide as its words ask for, so that the lines come out even
+  // size of every box: as wide as its words ask for, so that the lines come out even; a full row leaves one point on either side for the border
   const sep = (a, b) => (a.box && b.box ? 14 : 7);
   for (const r of rows) {
-    const boxes = r.filter((x) => x.box), spare = room - r.slice(1).reduce((s, x, i) => s + sep(r[i], x), 0) - 8 * (r.length - boxes.length), cap = Math.min(spare / boxes.length, W > 500 ? 330 : 290);
+    const boxes = r.filter((x) => x.box), spare = room - 2 - r.slice(1).reduce((s, x, i) => s + sep(r[i], x), 0) - 8 * (r.length - boxes.length), cap = Math.min(spare / boxes.length, W > 500 ? 330 : 290);
     for (const x of boxes) {
       const nums = numbers(x.box).join(", "), tail = nums ? textWidth(nums, size * 0.72) + 3 : 0, words = x.box.t.split(/\s+/), one = words.reduce((s, w) => s + textWidth(w, size) + textWidth(" ", size), 0) + tail, inner = cap - 2 * PAD, tag = textWidth(tagOf(x.box), TAG, 600) + 2;
       const lines = Math.ceil(one / inner), want = Math.min(inner, Math.max(tag, lines > 1 ? (one / lines) * 1.14 : one + 2, 92)); x.lines = wrap(words, want, size, tail); x.nums = nums; x.w = want + 2 * PAD; x.h = PAD * 1.7 + TAG + 5 + x.lines.length * LH;
