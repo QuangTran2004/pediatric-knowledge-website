@@ -106,10 +106,19 @@
   {
    "key": "viem-khop-nhiem-khuan:rkthe2",
    "section": "warning",
-   "text": "Khớp sưng và đau dữ dội khu trú, nhất là kèm sốt: nghĩ đến viêm khớp nhiễm khuẩn, một cấp cứu chỉnh hình.",
+   "text": "Sốt, đau khu trú và hạn chế vận động, da đỏ hoặc sưng, thường ở một khớp: nghĩ đến viêm khớp nhiễm khuẩn hoặc viêm xương tủy.",
    "warning": true,
    "doc": "rch-the-acutely-swollen-joint",
    "locator": "The acutely swollen joint › Key points",
+   "status": "SOURCE_CHECKED"
+  },
+  {
+   "key": "viem-khop-nhiem-khuan:rkthe3",
+   "section": "warning",
+   "text": "Viêm khớp nhiễm khuẩn là cấp cứu chỉnh hình: phải hỏi ý kiến chuyên khoa chỉnh hình khẩn.",
+   "warning": true,
+   "doc": "rch-the-acutely-swollen-joint",
+   "locator": "The acutely swollen joint › Management › Treatment",
    "status": "SOURCE_CHECKED"
   },
   {
@@ -579,7 +588,7 @@
    "updated": "2026-12-26",
    "flow": [
     {
-     "t": "Khớp sưng, đau dữ dội khu trú, nhất là kèm sốt?",
+     "t": "Sốt, đau khu trú một khớp, hạn chế vận động, da đỏ hoặc sưng?",
      "c": [
       "viem-khop-nhiem-khuan:rkthe2"
      ],
@@ -588,9 +597,9 @@
        "a": "Có",
        "then": [
         {
-         "t": "Cấp cứu chỉnh hình",
+         "t": "Cấp cứu chỉnh hình: hỏi ý kiến chuyên khoa chỉnh hình khẩn",
          "c": [
-          "viem-khop-nhiem-khuan:rkthe2"
+          "viem-khop-nhiem-khuan:rkthe3"
          ],
          "tone": "alert"
         },
@@ -637,5 +646,5 @@
    ]
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-31"
 }
