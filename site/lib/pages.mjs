@@ -5,7 +5,7 @@ import { GROUPS, figureLabel } from "./parts.mjs";
 import { buildHubs } from "./hubs.mjs";
 import { immunization } from "./immunization.mjs";
 import { approachPages, approachPath, approachTopics } from "./approach.mjs";
-import { reasoning } from "./reasoning.mjs";
+import { asksFor, reasoning } from "./reasoning.mjs";
 import { tag, visualAnchor } from "./visuals.mjs";
 import { figureAnchor } from "./figure.mjs";
 import { CAT_VI } from "../client/engine.js";
@@ -57,7 +57,7 @@ export function* buildPages(data, o, tools) {
   const STATUS = `<span class="badge badge-ok">Đã đối chiếu với nguồn</span><span class="badge badge-watch">Chưa có bác sĩ duyệt</span>`;
 
   // ------------------------------------------------------------ topics
-  const toolsOf = new Map(); const suggests = (slug) => data.reasoning.find((m) => m.slug === slug)?.causes.map((c) => c.topic) ?? []; for (const t of tools) for (const k of new Set([...(t.topics ?? []), ...(t.reading ? suggests(t.slug) : [])])) toolsOf.set(k, [...(toolsOf.get(k) ?? []), t]);
+  const toolsOf = new Map(); const suggests = (slug) => data.reasoning.find((m) => m.slug === slug)?.causes.map((c) => c.topic) ?? []; for (const t of tools) for (const k of new Set([...(t.topics ?? []), ...(t.reading ? [...suggests(t.slug), ...asksFor(t, data.topics)] : [])])) toolsOf.set(k, [...(toolsOf.get(k) ?? []), t]);
   // an article leads to the page that approaches the child from the syndrome; the article the page rests on names it under its title
   const wayTo = new Map(); for (const p of data.approach) for (const k of approachTopics(p)) wayTo.set(k, [...(wayTo.get(k) ?? []), p]);
   const NEAR = ["DIFFERENTIAL", "SUBTYPE_OF", "COMPLICATED_BY", "ASSOCIATED_WITH", "RISK_FACTOR"], pathOf = (r) => (r.kind === "DRUG" ? (data.drug.has(r.slug) ? drugPath(r) : null) : data.topic.has(r.slug) ? topicPath(data.topic.get(r.slug)) : null);

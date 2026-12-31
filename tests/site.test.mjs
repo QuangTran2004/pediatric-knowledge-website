@@ -136,6 +136,8 @@ test("đọc xét nghiệm: trang có đủ quy tắc, nguồn, giới hạn, v�
     for (const c of m.causes) { assert.ok(html(placeOf(c.topic)).includes(`/cong-cu/${m.slug}/"`), `${c.topic} → ${m.slug}`); assert.ok(names[c.topic][1].endsWith(`/${placeOf(c.topic)}`), c.topic); links++; } for (const [k, [text, label, at, , page]] of Object.entries(cited)) assert.ok(text && label && at && page, k);
     const own = { "khi-mau": "chu-de/khi-mau-dong-mach", "dich-nao-tuy": "chu-de/dich-nao-tuy" }[m.slug]; assert.ok(html(`${own}/`).includes(`/cong-cu/${m.slug}/"`), `${own} → công cụ`);
   }
+  // an article that calls for the test leads to the tool, also when no rule names the article
+  for (const [k, tool] of [["ngung-tuan-hoan", "khi-mau"], ["viem-ruot-hoai-tu", "khi-mau"], ["trang-thai-dong-kinh", "dich-nao-tuy"]]) assert.ok(html(placeOf(k)).includes(`/cong-cu/${tool}/"`), `${k} → ${tool}`);
   assert.ok(links >= 30, String(links)); for (const p of ["", "cap-cuu/", "trieu-chung/", "benh/viem-phoi/"]) assert.match(html(p), /href="[^"]*\/tiep-can\/"/, p);
 });
 test("tiếp cận theo hội chứng: tìm được trang, và bài bệnh vẫn đứng đầu khi tìm tên bệnh", async () => {

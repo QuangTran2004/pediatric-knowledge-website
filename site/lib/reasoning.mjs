@@ -5,9 +5,12 @@ import { esc } from "./html.mjs";
 import { figureAnchor } from "./figure.mjs";
 import { approachPath } from "./approach.mjs";
 
+/** An article whose own statements on testing or monitoring call for the test (`asked`) leads to the tool that reads it. */
+const ASKING = new Set(["workup", "labs", "criteria", "monitoring"]);
+export const asksFor = (tool, topics) => tool.asked ? topics.filter((t) => (t.claims ?? []).some((c) => ASKING.has(c.section) && tool.asked.test(c.text))).map((t) => t.slug) : [];
 export const READINGS = [
-  { slug: "khi-mau", name: "Đọc khí máu và toan kiềm", purpose: "Nhập khí máu, rồi thêm điện giải, lactat và bệnh cảnh khi có. Công cụ kiểm số liệu, nêu rối loạn, cơ chế, giả thuyết phù hợp và chưa phù hợp, và phần còn thiếu.", words: "khí máu động mạch toan kiềm ABG blood gas pH PaCO2 HCO3 khoảng trống anion anion gap toan chuyển hóa toan hô hấp kiềm chuyển hóa kiềm hô hấp bù trừ đọc khí máu", version: "1.0.0", topics: ["khi-mau-dong-mach", "nhiem-toan-chuyen-hoa", "tang-lactat-mau", "nhiem-toan-ceton", "suy-ho-hap-cap"] },
-  { slug: "dich-nao-tuy", name: "Đọc dịch não tủy", purpose: "Nhập tế bào, protein, glucose, vi sinh và bệnh cảnh. Công cụ đọc theo tuổi, tính các thang điểm có nguồn, và đặt từng giả thuyết cạnh dữ kiện ủng hộ, chưa phù hợp.", words: "dịch não tủy CSF chọc dò tủy sống lumbar puncture viêm màng não mủ virus lao bạch cầu protein glucose lactat dịch não tủy chạm mạch bacterial meningitis score", version: "1.0.0", topics: ["dich-nao-tuy", "viem-mang-nao", "viem-nao", "herpes-simplex"] },
+  { slug: "khi-mau", name: "Đọc khí máu và toan kiềm", purpose: "Nhập khí máu, rồi thêm điện giải, lactat và bệnh cảnh khi có. Công cụ kiểm số liệu, nêu rối loạn, cơ chế, giả thuyết phù hợp và chưa phù hợp, và phần còn thiếu.", words: "khí máu động mạch toan kiềm ABG blood gas pH PaCO2 HCO3 khoảng trống anion anion gap toan chuyển hóa toan hô hấp kiềm chuyển hóa kiềm hô hấp bù trừ đọc khí máu", version: "1.0.0", asked: /khí máu|toan chuyển hóa|khoảng trống anion/i, topics: ["khi-mau-dong-mach", "nhiem-toan-chuyen-hoa", "tang-lactat-mau", "nhiem-toan-ceton", "suy-ho-hap-cap"] },
+  { slug: "dich-nao-tuy", name: "Đọc dịch não tủy", purpose: "Nhập tế bào, protein, glucose, vi sinh và bệnh cảnh. Công cụ đọc theo tuổi, tính các thang điểm có nguồn, và đặt từng giả thuyết cạnh dữ kiện ủng hộ, chưa phù hợp.", words: "dịch não tủy CSF chọc dò tủy sống lumbar puncture viêm màng não mủ virus lao bạch cầu protein glucose lactat dịch não tủy chạm mạch bacterial meningitis score", version: "1.0.0", asked: /chọc dò (tủy sống|dịch não)|dịch não tủy/i, topics: ["dich-nao-tuy", "viem-mang-nao", "viem-nao", "herpes-simplex"] },
 ];
 /** The syndromes of directive 18, II.1, with the articles and approach charts the library holds, and the reading that belongs to each. */
 const SYNDROMES = [
